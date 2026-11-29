@@ -145,6 +145,19 @@
       "redistribution_rights": "UNKNOWN",
       "full_text_stored": false,
       "notes": "SESSION-0339 释义卷二网页l255游神取法见证，未校古刻及具体版本，不存全文。"
+    },
+    {
+      "id": "DLR-SRC-0012",
+      "work_title": "大六壬断案（亨集）",
+      "author_attribution": "传统署邵彦和；具体例归属待考",
+      "user_holds_physical": false,
+      "user_edition": "未核",
+      "source_class": "ONLINE_TEXT_LOCATOR",
+      "online_location": "https://shuyuan.zhiming.life/read/大六壬断案(亨集)/7",
+      "digital_status": "ONLINE_TRANSCRIPTION_TARGETED_READ",
+      "redistribution_rights": "UNKNOWN",
+      "full_text_stored": false,
+      "notes": "0414读亨集网页l5–19、36，编者疑前二例非邵公；不可作确证。"
     }
   ],
   "external_witnesses": [
@@ -7332,6 +7345,45 @@
       "evidence_grade": "ONLINE_TEXT_DIRECT_READ",
       "accessed_date": "2026-11-29",
       "limits": "数字录文，未核古刻或独立传本；与WIT-0500同一作品不同网页章节，不视为不同作品证据。",
+      "rights": "LINK_AND_ORIGINAL_SUMMARY_ONLY"
+    },
+    {
+      "id": "DLR-WIT-0507",
+      "related_source": "DLR-SRC-0001",
+      "url": "https://www.zhaosir.online/Books/BookChapterDetail.aspx?did=841",
+      "provider": "zhaosir.online《六壬金针》疾病占",
+      "facts_checked": [
+        "直接读l233–251，第二例数字盘、解释及报告结果，与私人原照对照"
+      ],
+      "evidence_grade": "ONLINE_TEXT_DIRECT_READ",
+      "accessed_date": "2026-11-29",
+      "limits": "同0503数字录文，未绑定实体印次；非独立传本/医学证据。",
+      "rights": "LINK_AND_ORIGINAL_SUMMARY_ONLY"
+    },
+    {
+      "id": "DLR-WIT-0508",
+      "related_source": "DLR-SRC-0004",
+      "url": "https://www.shidianguji.com/book/SK1599/chapter/1k1lqkvtq53pm",
+      "provider": "识典古籍《六壬大全》引从课",
+      "facts_checked": [
+        "直接读l7–11，日辰引从、夹拱及条件"
+      ],
+      "evidence_grade": "ONLINE_TEXT_DIRECT_READ",
+      "accessed_date": "2026-11-29",
+      "limits": "数字录文，未核古刻、独立传本及效验。",
+      "rights": "LINK_AND_ORIGINAL_SUMMARY_ONLY"
+    },
+    {
+      "id": "DLR-WIT-0509",
+      "related_source": "DLR-SRC-0012",
+      "url": "https://shuyuan.zhiming.life/read/大六壬断案(亨集)/7",
+      "provider": "知命书院《大六壬断案》亨集",
+      "facts_checked": [
+        "直接读l5–19、36，未加寅及编者存疑"
+      ],
+      "evidence_grade": "ONLINE_TEXT_DIRECT_READ",
+      "accessed_date": "2026-11-29",
+      "limits": "数字录文；归属疑问保留，未核古刻或效验。",
       "rights": "LINK_AND_ORIGINAL_SUMMARY_ONLY"
     }
   ]
