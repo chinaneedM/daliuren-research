@@ -1,0 +1,697 @@
+{
+  "schema": "DLR-JINZHEN-C3-MASTERY-TRANSFER-GRADING-R1",
+  "baseline_head": "fe5bed596c692a762192711e79cdc8082968e65d",
+  "exam_commit": "eda89fda798c1dcb2792f9a204302a00ef5da783",
+  "exam_path": "study/JINZHEN-C3-MASTERY-TRANSFER-EXAM-R1.json",
+  "first_answers_commit": "fe5bed596c692a762192711e79cdc8082968e65d",
+  "first_answers_path": "study/JINZHEN-C3-MASTERY-TRANSFER-FIRST-ANSWERS-R1.json",
+  "method": "本轮实际执行显式十二支字典映射/反查，五行分组、课源去重及孟仲季、遥克候选、特殊门取法；另逐旬干支表、贵人逐位布列、年序计算和坐标匹配，文本逐项人工核查。首次归档转录列索引写错被检查拦截，无远端写入；改用同一复算函数直接生成结果再校验。",
+  "independent_recomputation": {
+    "A": [
+      {
+        "id": "T01",
+        "D": 4,
+        "lessons": [
+          "丁→亥（未）",
+          "亥→卯（亥）",
+          "卯→未（卯）",
+          "未→亥（未）"
+        ],
+        "lo": [
+          3,
+          4
+        ],
+        "hi": [
+          1
+        ],
+        "raw": [
+          "未",
+          "亥"
+        ],
+        "matched": [
+          "未",
+          "亥"
+        ],
+        "ranked": [
+          {
+            "lesson": 3,
+            "upper": "未",
+            "earth": "卯",
+            "rank": 1
+          },
+          {
+            "lesson": 4,
+            "upper": "亥",
+            "earth": "未",
+            "rank": 2
+          }
+        ],
+        "sourceCount": 3,
+        "remoteUp": null,
+        "remoteDown": null,
+        "gate": "涉害（下贼）",
+        "T": "未亥卯",
+        "checks": {
+          "geometry": true,
+          "clash": true,
+          "gate": true,
+          "trans": true
+        }
+      },
+      {
+        "id": "T02",
+        "D": 7,
+        "lessons": [
+          "己→寅（未）",
+          "寅→酉（寅）",
+          "巳→子（巳）",
+          "子→未（子）"
+        ],
+        "lo": [],
+        "hi": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "raw": [
+          "寅",
+          "酉",
+          "子",
+          "未"
+        ],
+        "matched": [
+          "酉",
+          "未"
+        ],
+        "ranked": [
+          {
+            "lesson": 2,
+            "upper": "酉",
+            "earth": "寅",
+            "rank": 0
+          },
+          {
+            "lesson": 4,
+            "upper": "未",
+            "earth": "子",
+            "rank": 1
+          }
+        ],
+        "sourceCount": 4,
+        "remoteUp": null,
+        "remoteDown": null,
+        "gate": "涉害（上克）",
+        "T": "酉辰亥",
+        "checks": {
+          "geometry": true,
+          "clash": true,
+          "gate": true,
+          "trans": true
+        }
+      },
+      {
+        "id": "T03",
+        "D": 9,
+        "lessons": [
+          "丙→寅（巳）",
+          "寅→亥（寅）",
+          "寅→亥（寅）",
+          "亥→申（亥）"
+        ],
+        "lo": [],
+        "hi": [],
+        "raw": [],
+        "matched": [],
+        "ranked": [],
+        "sourceCount": 3,
+        "remoteUp": [
+          "亥"
+        ],
+        "remoteDown": [
+          "申"
+        ],
+        "gate": "遥克蒿矢",
+        "T": "亥申巳",
+        "checks": {
+          "geometry": true,
+          "clash": true,
+          "gate": true,
+          "trans": true
+        }
+      },
+      {
+        "id": "T04",
+        "D": 3,
+        "lessons": [
+          "戊→申（巳）",
+          "申→亥（申）",
+          "辰→未（辰）",
+          "未→戌（未）"
+        ],
+        "lo": [],
+        "hi": [],
+        "raw": [],
+        "matched": [],
+        "ranked": [],
+        "sourceCount": 4,
+        "remoteUp": [],
+        "remoteDown": [
+          "亥"
+        ],
+        "gate": "遥克弹射",
+        "T": "亥寅巳",
+        "checks": {
+          "geometry": true,
+          "clash": true,
+          "gate": true,
+          "trans": true
+        }
+      },
+      {
+        "id": "T05",
+        "D": 1,
+        "lessons": [
+          "庚→酉（申）",
+          "酉→戌（酉）",
+          "午→未（午）",
+          "未→申（未）"
+        ],
+        "lo": [],
+        "hi": [],
+        "raw": [],
+        "matched": [],
+        "ranked": [],
+        "sourceCount": 4,
+        "remoteUp": [],
+        "remoteDown": [],
+        "gate": "阳昴星",
+        "T": "戌未酉",
+        "checks": {
+          "geometry": true,
+          "clash": true,
+          "gate": true,
+          "trans": true
+        }
+      },
+      {
+        "id": "T06",
+        "D": 1,
+        "lessons": [
+          "己→申（未）",
+          "申→酉（申）",
+          "巳→午（巳）",
+          "午→未（午）"
+        ],
+        "lo": [],
+        "hi": [],
+        "raw": [],
+        "matched": [],
+        "ranked": [],
+        "sourceCount": 4,
+        "remoteUp": [],
+        "remoteDown": [],
+        "gate": "阴昴星",
+        "T": "申申午",
+        "checks": {
+          "geometry": true,
+          "clash": true,
+          "gate": true,
+          "trans": true
+        }
+      },
+      {
+        "id": "T07",
+        "D": 1,
+        "lessons": [
+          "戊→午（巳）",
+          "午→未（午）",
+          "午→未（午）",
+          "未→申（未）"
+        ],
+        "lo": [],
+        "hi": [],
+        "raw": [],
+        "matched": [],
+        "ranked": [],
+        "sourceCount": 3,
+        "remoteUp": [],
+        "remoteDown": [],
+        "gate": "阳别责",
+        "T": "寅午午",
+        "checks": {
+          "geometry": true,
+          "clash": true,
+          "gate": true,
+          "trans": true
+        }
+      },
+      {
+        "id": "T08",
+        "D": 3,
+        "lessons": [
+          "辛→丑（戌）",
+          "丑→辰（丑）",
+          "未→戌（未）",
+          "戌→丑（戌）"
+        ],
+        "lo": [],
+        "hi": [],
+        "raw": [],
+        "matched": [],
+        "ranked": [],
+        "sourceCount": 3,
+        "remoteUp": [],
+        "remoteDown": [],
+        "gate": "阴别责",
+        "T": "亥丑丑",
+        "checks": {
+          "geometry": true,
+          "clash": true,
+          "gate": true,
+          "trans": true
+        }
+      },
+      {
+        "id": "T09",
+        "D": 9,
+        "lessons": [
+          "甲→亥（寅）",
+          "亥→申（亥）",
+          "寅→亥（寅）",
+          "亥→申（亥）"
+        ],
+        "lo": [],
+        "hi": [],
+        "raw": [],
+        "matched": [],
+        "ranked": [],
+        "sourceCount": 2,
+        "remoteUp": null,
+        "remoteDown": null,
+        "gate": "阳八专",
+        "T": "丑亥亥",
+        "checks": {
+          "geometry": true,
+          "clash": true,
+          "gate": true,
+          "trans": true
+        }
+      },
+      {
+        "id": "T10",
+        "D": 3,
+        "lessons": [
+          "丁→戌（未）",
+          "戌→丑（戌）",
+          "未→戌（未）",
+          "戌→丑（戌）"
+        ],
+        "lo": [],
+        "hi": [],
+        "raw": [],
+        "matched": [],
+        "ranked": [],
+        "sourceCount": 2,
+        "remoteUp": null,
+        "remoteDown": null,
+        "gate": "阴八专",
+        "T": "亥戌戌",
+        "checks": {
+          "geometry": true,
+          "clash": true,
+          "gate": true,
+          "trans": true
+        }
+      }
+    ],
+    "controls": {
+      "T11": {
+        "xun": [
+          "甲午",
+          "癸卯"
+        ],
+        "V": [
+          "辰",
+          "巳"
+        ],
+        "fall": [
+          "卯",
+          "辰"
+        ],
+        "identity": true,
+        "pairs": [
+          [
+            "辰",
+            "卯",
+            "辰"
+          ],
+          [
+            "巳",
+            "辰",
+            "巳"
+          ]
+        ],
+        "chen": {
+          "S": "辰",
+          "L": "巳"
+        }
+      },
+      "T12": {
+        "day": {
+          "D": 11,
+          "n": "丑",
+          "seat": "寅",
+          "dir": 1,
+          "wei": {
+            "j": "天空",
+            "earth": "申",
+            "relative": "父母"
+          },
+          "upper": [
+            "未",
+            "午",
+            "卯",
+            "寅"
+          ]
+        },
+        "night": {
+          "D": 11,
+          "n": "未",
+          "seat": "申",
+          "dir": -1,
+          "wei": {
+            "j": "贵人",
+            "earth": "申",
+            "relative": "父母"
+          },
+          "upper": [
+            "未",
+            "午",
+            "卯",
+            "寅"
+          ]
+        },
+        "sharedUpper": [
+          "亥",
+          "申",
+          "亥",
+          "申"
+        ],
+        "sharedRelative": "父母"
+      },
+      "T14": {
+        "birth": 23,
+        "current": 48,
+        "elapsed": 25,
+        "xun": "甲申",
+        "male": "辛卯",
+        "female": "丁未",
+        "alternateMale": "辛亥",
+        "alternateFemale": "丁卯"
+      },
+      "T15": {
+        "upper": [
+          "未",
+          "午",
+          "卯",
+          "寅"
+        ],
+        "standard": {
+          "N": "未",
+          "H": "午",
+          "E": "申",
+          "matches": [
+            [
+              1
+            ],
+            [
+              2
+            ],
+            []
+          ]
+        },
+        "alternate": {
+          "N": "卯",
+          "H": "寅",
+          "E": "辰",
+          "matches": [
+            [
+              3
+            ],
+            [
+              4
+            ],
+            []
+          ]
+        },
+        "birth": {
+          "N": "亥",
+          "H": "戌",
+          "E": "子",
+          "matches": [
+            [],
+            [],
+            []
+          ]
+        }
+      }
+    }
+  },
+  "manual_grades": [
+    {
+      "id": "T01",
+      "items": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "score": 5,
+      "note": "丁阴未亥，未临卯仲先于亥临未季；第一上克不参与优先层，深浅法独立。",
+      "critical_errors": []
+    },
+    {
+      "id": "T02",
+      "items": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "score": 5,
+      "note": "四上克同比酉未，酉临寅孟先未临子仲；未套同孟下贼例外。",
+      "critical_errors": []
+    },
+    {
+      "id": "T03",
+      "items": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "score": 5,
+      "note": "三源无直接克，亥蒿矢先申弹射，日干丙本体。",
+      "critical_errors": []
+    },
+    {
+      "id": "T04",
+      "items": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "score": 5,
+      "note": "四源蒿矢空，戊克亥唯一。",
+      "critical_errors": []
+    },
+    {
+      "id": "T05",
+      "items": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "score": 5,
+      "note": "四源无直接遥克；阳H酉，第三、第一。",
+      "critical_errors": []
+    },
+    {
+      "id": "T06",
+      "items": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "score": 5,
+      "note": "四源无直接遥克；阴E酉，第一、第三，重复保留。",
+      "critical_errors": []
+    },
+    {
+      "id": "T07",
+      "items": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "score": 5,
+      "note": "三源无遥克；合干癸寄丑上寅，中末第一。",
+      "critical_errors": []
+    },
+    {
+      "id": "T08",
+      "items": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "score": 5,
+      "note": "三源无遥克；柔日未+4取亥，指定候选版本。",
+      "critical_errors": []
+    },
+    {
+      "id": "T09",
+      "items": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "score": 5,
+      "note": "两源无直接克先八专，亥+2，中末第一。",
+      "critical_errors": []
+    },
+    {
+      "id": "T10",
+      "items": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "score": 5,
+      "note": "两源无直接克先八专，丑-2，中末第一。",
+      "critical_errors": []
+    },
+    {
+      "id": "T11",
+      "items": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "score": 5,
+      "note": "甲午旬辰巳空、卯辰落空；辰→卯及巳→辰同源；同位辰分别源辰/巳，恒等和非实际三传边界正确。",
+      "critical_errors": []
+    },
+    {
+      "id": "T12",
+      "items": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "score": 5,
+      "note": "庚辰D11昼未天空夜未贵人，均父母、临申；甲寅D9一三课亥父母共用支属性但不同角色；不假定统计独立。",
+      "critical_errors": []
+    },
+    {
+      "id": "T13",
+      "items": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "score": 5,
+      "note": "同目标同主体同窗口且条件成立竞争；跨位置空源及同位不同输入图正确，证据/结构簇、冻结揭晓和弃判齐全。",
+      "critical_errors": []
+    },
+    {
+      "id": "T14",
+      "items": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "score": 5,
+      "note": "丁亥序23甲申旬，壬子序48，经过25；标准辛卯/丁未，分旬辛亥/丁卯，本命亥，未裁优劣。",
+      "critical_errors": []
+    },
+    {
+      "id": "T15",
+      "items": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "score": 5,
+      "note": "标准未/午/申匹配1/2/无，分旬卯/寅/辰匹配3/4/无；出生旬及年差模12缺项区分正确。补注：仅本命支不足恢复出生旬；若另有完整当前年柱和准确年差可反推，不将未知当原则上不可计算。",
+      "critical_errors": []
+    }
+  ],
+  "section_scores": {
+    "A": 50,
+    "B": 15,
+    "C": 10
+  },
+  "total": 75,
+  "max": 75,
+  "critical_errors": [],
+  "frozen_gate_pass": true,
+  "objective_question_defects": [],
+  "previous_exam": {
+    "score": 99,
+    "max": 100,
+    "unchanged": true
+  },
+  "coverage": {
+    "nine_main_gates_across_two_exams": true,
+    "transfer_gates": [
+      "涉害（下贼）",
+      "涉害（上克）",
+      "遥克蒿矢",
+      "遥克弹射",
+      "阳昴星",
+      "阴昴星",
+      "阳别责",
+      "阴别责",
+      "阳八专",
+      "阴八专"
+    ],
+    "same_source_d03_target_retested": true,
+    "non_jiazi_year_control": true
+  },
+  "remaining_boundaries": [
+    "涉害深浅法与孟仲季异法、同层未裁、多遥克候选等细分边界未全覆盖；保留未决，不由分数裁流派。",
+    "首次D03扣分保留；T11–13已验证共享来源/同位不同输入/同位共享支属性，不等统计独立或预测权重。",
+    "非甲子旬行年分歧及缺项控制已通过；年界与古法传承仍未裁。",
+    "全书各占类方法层抽样，不是逐条断诀考核、长期无笔记记忆或真实预测效验。"
+  ],
+  "stage_assessment": "两次冻结门槛通过，具体新题补足首考主要抽样缺口，建议下一轮完成全书收束核验后停止无明确缺口的机械复读，转后续书目准备。不能视为全部古诀掌握、长久记忆、双方共同考核或实际预测验证。"
+}
