@@ -1,0 +1,151 @@
+{
+  "schema": "DLR-JINZHEN-C3-FULL-BOOK-CLOSEOUT-R1",
+  "baseline_head": "fb128f1058ece2323fa14a6e8fb073b62b06f439",
+  "review_date": "2026-12-01",
+  "decision": "STAGE_COMPLETE_RETAIN_OPEN_RESEARCH_AND_TARGETED_REVISITS",
+  "coverage": {
+    "joint_first_sequential_complete_user_confirmed": true,
+    "joint_evidence": "docs/JOINT-STUDY-METHOD-R1.md",
+    "historical_original_pages": 269,
+    "C2_original_pages": 143,
+    "volume4_systematic_original_pages": 126,
+    "C3_original_pages": 269,
+    "C3_batches": 67,
+    "C3_coverage_index": "study/JINZHEN-C3-KNOWLEDGE-FRAMEWORK-R1.json",
+    "page_chain_exact": true,
+    "all_batch_paths_and_state_entries_present": true,
+    "volumes": [
+      {
+        "id": "INTRO",
+        "pages": 5,
+        "batches": 1
+      },
+      {
+        "id": "V1",
+        "pages": 42,
+        "batches": 14
+      },
+      {
+        "id": "V2",
+        "pages": 59,
+        "batches": 14
+      },
+      {
+        "id": "V3",
+        "pages": 37,
+        "batches": 9
+      },
+      {
+        "id": "V4",
+        "pages": 126,
+        "batches": 29
+      }
+    ],
+    "limits": "本轮核档案链及索引，未重开269张原照或重读67份全部正文；共同顺读与助手复读分开。"
+  },
+  "knowledge": {
+    "framework": "study/JINZHEN-C3-KNOWLEDGE-FRAMEWORK-R1.json",
+    "cores": 3,
+    "layers": 7,
+    "systems": 9,
+    "domains": 11,
+    "dependency_nodes": 32,
+    "dependency_edges": 109,
+    "concept_count": 188,
+    "rule_count": 135,
+    "rule_concept_issue_references_valid": true,
+    "graph_acyclic": true,
+    "issue_routing": "study/JINZHEN-C3-ISSUE-ROUTING-R1.json",
+    "issue_counts": {
+      "all": 105,
+      "by_status": {
+        "OPEN": 104,
+        "CLOSED": 1
+      },
+      "by_primary_route": {
+        "SOURCE_COLLATION": 34,
+        "EMPIRICAL_VALIDATION": 8,
+        "CONDITION_AND_INTERPRETATION": 52,
+        "CALCULATION_BOUNDARY": 10,
+        "HISTORICAL_CLOSED": 1
+      },
+      "open_by_primary_route": {
+        "SOURCE_COLLATION": 34,
+        "EMPIRICAL_VALIDATION": 8,
+        "CONDITION_AND_INTERPRETATION": 52,
+        "CALCULATION_BOUNDARY": 10
+      },
+      "rule_linked": 102,
+      "concept_linked": 102,
+      "source_linked": 102
+    }
+  },
+  "mastery": {
+    "scores": [
+      {
+        "exam_path": "study/JINZHEN-C3-MASTERY-EXAM-R1.json",
+        "first_answer_path": "study/JINZHEN-C3-MASTERY-FIRST-ANSWERS-R1.json",
+        "grading_path": "study/JINZHEN-C3-MASTERY-GRADING-R1.json",
+        "exam_commit": "268b853c551d11c3783daf6ec985a5009e40ca99",
+        "first_answer_commit": "77ae0e4ec8b04aba4cb400967bc1e04df6c6a709",
+        "questions": 28,
+        "score": 99,
+        "max": 100,
+        "critical_errors": 0,
+        "pass": true,
+        "frozen_artifacts_unchanged": true
+      },
+      {
+        "exam_path": "study/JINZHEN-C3-MASTERY-TRANSFER-EXAM-R1.json",
+        "first_answer_path": "study/JINZHEN-C3-MASTERY-TRANSFER-FIRST-ANSWERS-R1.json",
+        "grading_path": "study/JINZHEN-C3-MASTERY-TRANSFER-GRADING-R1.json",
+        "exam_commit": "eda89fda798c1dcb2792f9a204302a00ef5da783",
+        "first_answer_commit": "fe5bed596c692a762192711e79cdc8082968e65d",
+        "questions": 15,
+        "score": 75,
+        "max": 75,
+        "critical_errors": 0,
+        "pass": true,
+        "frozen_artifacts_unchanged": true
+      }
+    ],
+    "total_questions": 43,
+    "main_nine_gates_sampled": true,
+    "initial_D03_deduction_preserved": true,
+    "transfer_target_retested": true,
+    "limitations": "同一助手设计、答题和评分，非严格盲测、第三方考试、长期记忆、全部规则掌握或实际预测验证。"
+  },
+  "remaining": {
+    "open": 104,
+    "closed": 1,
+    "primary_routes": {
+      "SOURCE_COLLATION": 34,
+      "EMPIRICAL_VALIDATION": 8,
+      "CONDITION_AND_INTERPRETATION": 52,
+      "CALCULATION_BOUNDARY": 10
+    },
+    "p0": "DLR-OPEN-0001",
+    "private_backup_verified": false,
+    "edition_and_license_unverified": true,
+    "production": "固定地盘、天盘及四课；未实现三传、天将或断课。",
+    "rule_detail": "135核心规则/规则族非全诀可执行算法；保留异法和专项。",
+    "prediction_validation": "NOT_ESTABLISHED"
+  },
+  "next_book_preparation": {
+    "source_id": "DLR-SRC-0002",
+    "title": "大六壬指南",
+    "author_attribution": "陈公献",
+    "user_edition": "华龄出版社，准确印次及编校未核",
+    "known_original_evidence": "SESSION-0020曾核私人印刷p1心印赋；不等全书原页或准确版次。",
+    "prior_crosswalk": "docs/CHAPTER-TOPIC-CROSSWALK-R1.md",
+    "prior_bibliography": "docs/RESEARCH-BATCH-0002-GUIDE-EDITION-CROSSWALK.md",
+    "entry_conditions": [
+      "核实用户本封面、版权页、完整目录，或合法可读明确版本的历史影像，分开版本身份。",
+      "复用旧书目及p1，不要求重复拍照；优先合法在线原页或转录，避免付费和未经许可再分发。",
+      "核四卷五卷分界、缺卷、原注后注，再从心印赋按书序完整研习。",
+      "关联现有问题路由，会纂及占验重点互证，不以专题替代顺读。"
+    ],
+    "status": "PREPARATION_ONLY_NO_NEW_BOOK_SEQUENTIAL_STUDY_STARTED"
+  },
+  "decision_reason": "两套冻结检验通过，主要抽样缺口已补；停止无明确目标的机械复读，按实质缺口和新证据回查。"
+}
