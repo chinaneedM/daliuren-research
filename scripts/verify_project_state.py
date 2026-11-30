@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check state consistency. Limited chart-math tests run as a separate CI step."""
+"""Check state consistency. Deterministic chart tests run as a separate CI step."""
 import argparse
 import json
 import re
@@ -51,7 +51,7 @@ def verify():
         "Unexpected modern full text status; review rights and update this gate first"
     )
     print("PASS: foundational records and semantic handoff are internally consistent.")
-    print("NOTE: Only limited plate/four-lesson tests run separately; no full chart or divination validation.")
+    print("NOTE: Deterministic chart tests run separately; no full chart or divination validation.")
 
 def resume(head):
     assert re.fullmatch(r"[0-9a-f]{40}", head), "Use the full commit SHA identified on GitHub"
