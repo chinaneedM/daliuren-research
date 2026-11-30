@@ -1,0 +1,1600 @@
+{
+  "schema": "DLR-JINZHEN-C3-FRAMEWORK-R1",
+  "baseline_head": "e214541587f570a6157ec6cd87133521d01d3af6",
+  "status": "RESEARCH_ONLY",
+  "source_id": "DLR-SRC-0001",
+  "inherits": [
+    "study/JINZHEN-C2-KNOWLEDGE-FRAMEWORK-R1.json",
+    "study/JINZHEN-C1-CONCEPT-REFERENCE-INDEX-R1.json",
+    "study/JINZHEN-C1-RULE-INDEX-R1.json",
+    "study/JINZHEN-C2-CONCEPT-REFERENCE-DELTA-R1.json",
+    "study/JINZHEN-C2-RULE-INDEX-DELTA-R1.json"
+  ],
+  "coverage": {
+    "pages": 269,
+    "batches": [
+      {
+        "session": 465,
+        "first": 1,
+        "last": 5,
+        "path": "study/SESSION-0465-JINZHEN-CUMULATIVE-ORIGINAL-PASS3-PP1-5-R1.md"
+      },
+      {
+        "session": 466,
+        "first": 6,
+        "last": 9,
+        "path": "study/SESSION-0466-JINZHEN-CUMULATIVE-ORIGINAL-PASS3-PP6-9-R1.md"
+      },
+      {
+        "session": 467,
+        "first": 10,
+        "last": 14,
+        "path": "study/SESSION-0467-JINZHEN-CUMULATIVE-ORIGINAL-PASS3-PP10-14-R1.md"
+      },
+      {
+        "session": 468,
+        "first": 15,
+        "last": 17,
+        "path": "study/SESSION-0468-JINZHEN-CUMULATIVE-ORIGINAL-PASS3-PP15-17-R1.md"
+      },
+      {
+        "session": 469,
+        "first": 18,
+        "last": 20,
+        "path": "study/SESSION-0469-JINZHEN-CUMULATIVE-ORIGINAL-PASS3-PP18-20-R1.md"
+      },
+      {
+        "session": 470,
+        "first": 21,
+        "last": 22,
+        "path": "study/SESSION-0470-JINZHEN-CUMULATIVE-ORIGINAL-PASS3-PP21-22-R1.md"
+      },
+      {
+        "session": 471,
+        "first": 23,
+        "last": 24,
+        "path": "study/SESSION-0471-JINZHEN-CUMULATIVE-ORIGINAL-PASS3-PP23-24-R1.md"
+      },
+      {
+        "session": 472,
+        "first": 25,
+        "last": 26,
+        "path": "study/SESSION-0472-JINZHEN-CUMULATIVE-ORIGINAL-PASS3-PP25-26-R1.md"
+      },
+      {
+        "session": 473,
+        "first": 27,
+        "last": 29,
+        "path": "study/SESSION-0473-JINZHEN-CUMULATIVE-ORIGINAL-PASS3-PP27-29-R1.md"
+      },
+      {
+        "session": 474,
+        "first": 30,
+        "last": 32,
+        "path": "study/SESSION-0474-JINZHEN-CUMULATIVE-ORIGINAL-PASS3-PP30-32-R1.md"
+      },
+      {
+        "session": 475,
+        "first": 33,
+        "last": 35,
+        "path": "study/SESSION-0475-JINZHEN-CUMULATIVE-ORIGINAL-PASS3-PP33-35-R1.md"
+      },
+      {
+        "session": 476,
+        "first": 36,
+        "last": 38,
+        "path": "study/SESSION-0476-JINZHEN-CUMULATIVE-ORIGINAL-PASS3-PP36-38-R1.md"
+      },
+      {
+        "session": 477,
+        "first": 39,
+        "last": 41,
+        "path": "study/SESSION-0477-JINZHEN-CUMULATIVE-ORIGINAL-PASS3-PP39-41-R1.md"
+      },
+      {
+        "session": 478,
+        "first": 42,
+        "last": 44,
+        "path": "study/SESSION-0478-JINZHEN-CUMULATIVE-ORIGINAL-PASS3-PP42-44-R1.md"
+      },
+      {
+        "session": 479,
+        "first": 45,
+        "last": 47,
+        "path": "study/SESSION-0479-JINZHEN-CUMULATIVE-ORIGINAL-PASS3-PP45-47-R1.md"
+      },
+      {
+        "session": 480,
+        "first": 48,
+        "last": 52,
+        "path": "study/SESSION-0480-JINZHEN-CUMULATIVE-ORIGINAL-PASS3-PP48-52-R1.md"
+      },
+      {
+        "session": 481,
+        "first": 53,
+        "last": 56,
+        "path": "study/SESSION-0481-JINZHEN-CUMULATIVE-ORIGINAL-PASS3-PP53-56-R1.md"
+      },
+      {
+        "session": 482,
+        "first": 57,
+        "last": 59,
+        "path": "study/SESSION-0482-JINZHEN-CUMULATIVE-ORIGINAL-PASS3-PP57-59-R1.md"
+      },
+      {
+        "session": 483,
+        "first": 60,
+        "last": 63,
+        "path": "study/SESSION-0483-JINZHEN-CUMULATIVE-ORIGINAL-PASS3-PP60-63-R1.md"
+      },
+      {
+        "session": 484,
+        "first": 64,
+        "last": 68,
+        "path": "study/SESSION-0484-JINZHEN-CUMULATIVE-ORIGINAL-PASS3-PP64-68-R1.md"
+      },
+      {
+        "session": 485,
+        "first": 69,
+        "last": 72,
+        "path": "study/SESSION-0485-JINZHEN-CUMULATIVE-ORIGINAL-PASS3-PP69-72-R1.md"
+      },
+      {
+        "session": 486,
+        "first": 73,
+        "last": 76,
+        "path": "study/SESSION-0486-JINZHEN-CUMULATIVE-ORIGINAL-PASS3-PP73-76-R1.md"
+      },
+      {
+        "session": 487,
+        "first": 77,
+        "last": 80,
+        "path": "study/SESSION-0487-JINZHEN-CUMULATIVE-ORIGINAL-PASS3-PP77-80-R1.md"
+      },
+      {
+        "session": 488,
+        "first": 81,
+        "last": 85,
+        "path": "study/SESSION-0488-JINZHEN-CUMULATIVE-ORIGINAL-PASS3-PP81-85-R1.md"
+      },
+      {
+        "session": 489,
+        "first": 86,
+        "last": 89,
+        "path": "study/SESSION-0489-JINZHEN-CUMULATIVE-ORIGINAL-PASS3-PP86-89-R1.md"
+      },
+      {
+        "session": 490,
+        "first": 90,
+        "last": 93,
+        "path": "study/SESSION-0490-JINZHEN-CUMULATIVE-ORIGINAL-PASS3-PP90-93-R1.md"
+      },
+      {
+        "session": 491,
+        "first": 94,
+        "last": 97,
+        "path": "study/SESSION-0491-JINZHEN-CUMULATIVE-ORIGINAL-PASS3-PP94-97-R1.md"
+      },
+      {
+        "session": 492,
+        "first": 98,
+        "last": 101,
+        "path": "study/SESSION-0492-JINZHEN-CUMULATIVE-ORIGINAL-PASS3-PP98-101-R1.md"
+      },
+      {
+        "session": 493,
+        "first": 102,
+        "last": 106,
+        "path": "study/SESSION-0493-JINZHEN-CUMULATIVE-ORIGINAL-PASS3-PP102-106-R1.md"
+      },
+      {
+        "session": 494,
+        "first": 107,
+        "last": 113,
+        "path": "study/SESSION-0494-JINZHEN-CUMULATIVE-ORIGINAL-PASS3-PP107-113-R1.md"
+      },
+      {
+        "session": 495,
+        "first": 114,
+        "last": 119,
+        "path": "study/SESSION-0495-JINZHEN-CUMULATIVE-ORIGINAL-PASS3-PP114-119-R1.md"
+      },
+      {
+        "session": 496,
+        "first": 120,
+        "last": 123,
+        "path": "study/SESSION-0496-JINZHEN-CUMULATIVE-ORIGINAL-PASS3-PP120-123-R1.md"
+      },
+      {
+        "session": 497,
+        "first": 124,
+        "last": 126,
+        "path": "study/SESSION-0497-JINZHEN-CUMULATIVE-ORIGINAL-PASS3-PP124-126-R1.md"
+      },
+      {
+        "session": 498,
+        "first": 127,
+        "last": 130,
+        "path": "study/SESSION-0498-JINZHEN-CUMULATIVE-ORIGINAL-PASS3-PP127-130-R1.md"
+      },
+      {
+        "session": 499,
+        "first": 131,
+        "last": 134,
+        "path": "study/SESSION-0499-JINZHEN-CUMULATIVE-ORIGINAL-PASS3-PP131-134-R1.md"
+      },
+      {
+        "session": 500,
+        "first": 135,
+        "last": 136,
+        "path": "study/SESSION-0500-JINZHEN-CUMULATIVE-ORIGINAL-PASS3-PP135-136-R1.md"
+      },
+      {
+        "session": 501,
+        "first": 137,
+        "last": 139,
+        "path": "study/SESSION-0501-JINZHEN-CUMULATIVE-ORIGINAL-PASS3-PP137-139-R1.md"
+      },
+      {
+        "session": 502,
+        "first": 140,
+        "last": 143,
+        "path": "study/SESSION-0502-JINZHEN-CUMULATIVE-ORIGINAL-PASS3-PP140-143-R1.md"
+      },
+      {
+        "session": 503,
+        "first": 144,
+        "last": 148,
+        "path": "study/SESSION-0503-JINZHEN-CUMULATIVE-ORIGINAL-PASS3-PP144-148-R1.md"
+      },
+      {
+        "session": 504,
+        "first": 149,
+        "last": 152,
+        "path": "study/SESSION-0504-JINZHEN-CUMULATIVE-ORIGINAL-PASS3-PP149-152-R1.md"
+      },
+      {
+        "session": 505,
+        "first": 153,
+        "last": 154,
+        "path": "study/SESSION-0505-JINZHEN-CUMULATIVE-ORIGINAL-PASS3-PP153-154-R1.md"
+      },
+      {
+        "session": 506,
+        "first": 155,
+        "last": 159,
+        "path": "study/SESSION-0506-JINZHEN-CUMULATIVE-ORIGINAL-PASS3-PP155-159-R1.md"
+      },
+      {
+        "session": 507,
+        "first": 160,
+        "last": 162,
+        "path": "study/SESSION-0507-JINZHEN-CUMULATIVE-ORIGINAL-PASS3-PP160-162-R1.md"
+      },
+      {
+        "session": 508,
+        "first": 163,
+        "last": 165,
+        "path": "study/SESSION-0508-JINZHEN-CUMULATIVE-ORIGINAL-PASS3-PP163-165-R1.md"
+      },
+      {
+        "session": 509,
+        "first": 166,
+        "last": 170,
+        "path": "study/SESSION-0509-JINZHEN-CUMULATIVE-ORIGINAL-PASS3-PP166-170-R1.md"
+      },
+      {
+        "session": 510,
+        "first": 171,
+        "last": 174,
+        "path": "study/SESSION-0510-JINZHEN-CUMULATIVE-ORIGINAL-PASS3-PP171-174-R1.md"
+      },
+      {
+        "session": 511,
+        "first": 175,
+        "last": 178,
+        "path": "study/SESSION-0511-JINZHEN-CUMULATIVE-ORIGINAL-PASS3-PP175-178-R1.md"
+      },
+      {
+        "session": 512,
+        "first": 179,
+        "last": 181,
+        "path": "study/SESSION-0512-JINZHEN-CUMULATIVE-ORIGINAL-PASS3-PP179-181-R1.md"
+      },
+      {
+        "session": 513,
+        "first": 182,
+        "last": 187,
+        "path": "study/SESSION-0513-JINZHEN-CUMULATIVE-ORIGINAL-PASS3-PP182-187-R1.md"
+      },
+      {
+        "session": 514,
+        "first": 188,
+        "last": 192,
+        "path": "study/SESSION-0514-JINZHEN-CUMULATIVE-ORIGINAL-PASS3-PP188-192-R1.md"
+      },
+      {
+        "session": 515,
+        "first": 193,
+        "last": 198,
+        "path": "study/SESSION-0515-JINZHEN-CUMULATIVE-ORIGINAL-PASS3-PP193-198-R1.md"
+      },
+      {
+        "session": 516,
+        "first": 199,
+        "last": 203,
+        "path": "study/SESSION-0516-JINZHEN-CUMULATIVE-ORIGINAL-PASS3-PP199-203-R1.md"
+      },
+      {
+        "session": 517,
+        "first": 204,
+        "last": 208,
+        "path": "study/SESSION-0517-JINZHEN-CUMULATIVE-ORIGINAL-PASS3-PP204-208-R1.md"
+      },
+      {
+        "session": 518,
+        "first": 209,
+        "last": 214,
+        "path": "study/SESSION-0518-JINZHEN-CUMULATIVE-ORIGINAL-PASS3-PP209-214-R1.md"
+      },
+      {
+        "session": 519,
+        "first": 215,
+        "last": 218,
+        "path": "study/SESSION-0519-JINZHEN-CUMULATIVE-ORIGINAL-PASS3-PP215-218-R1.md"
+      },
+      {
+        "session": 520,
+        "first": 219,
+        "last": 223,
+        "path": "study/SESSION-0520-JINZHEN-CUMULATIVE-ORIGINAL-PASS3-PP219-223-R1.md"
+      },
+      {
+        "session": 521,
+        "first": 224,
+        "last": 228,
+        "path": "study/SESSION-0521-JINZHEN-CUMULATIVE-ORIGINAL-PASS3-PP224-228-R1.md"
+      },
+      {
+        "session": 522,
+        "first": 229,
+        "last": 232,
+        "path": "study/SESSION-0522-JINZHEN-CUMULATIVE-ORIGINAL-PASS3-PP229-232-R1.md"
+      },
+      {
+        "session": 523,
+        "first": 233,
+        "last": 236,
+        "path": "study/SESSION-0523-JINZHEN-CUMULATIVE-ORIGINAL-PASS3-PP233-236-R1.md"
+      },
+      {
+        "session": 524,
+        "first": 237,
+        "last": 242,
+        "path": "study/SESSION-0524-JINZHEN-CUMULATIVE-ORIGINAL-PASS3-PP237-242-R1.md"
+      },
+      {
+        "session": 525,
+        "first": 243,
+        "last": 247,
+        "path": "study/SESSION-0525-JINZHEN-CUMULATIVE-ORIGINAL-PASS3-PP243-247-R1.md"
+      },
+      {
+        "session": 526,
+        "first": 248,
+        "last": 251,
+        "path": "study/SESSION-0526-JINZHEN-CUMULATIVE-ORIGINAL-PASS3-PP248-251-R1.md"
+      },
+      {
+        "session": 527,
+        "first": 252,
+        "last": 256,
+        "path": "study/SESSION-0527-JINZHEN-CUMULATIVE-ORIGINAL-PASS3-PP252-256-R1.md"
+      },
+      {
+        "session": 528,
+        "first": 257,
+        "last": 260,
+        "path": "study/SESSION-0528-JINZHEN-CUMULATIVE-ORIGINAL-PASS3-PP257-260-R1.md"
+      },
+      {
+        "session": 529,
+        "first": 261,
+        "last": 263,
+        "path": "study/SESSION-0529-JINZHEN-CUMULATIVE-ORIGINAL-PASS3-PP261-263-R1.md"
+      },
+      {
+        "session": 530,
+        "first": 264,
+        "last": 267,
+        "path": "study/SESSION-0530-JINZHEN-CUMULATIVE-ORIGINAL-PASS3-PP264-267-R1.md"
+      },
+      {
+        "session": 531,
+        "first": 268,
+        "last": 269,
+        "path": "study/SESSION-0531-JINZHEN-CUMULATIVE-ORIGINAL-PASS3-PP268-269-R1.md"
+      }
+    ],
+    "volumes": [
+      {
+        "id": "INTRO",
+        "first": 1,
+        "last": 5,
+        "pages": 5,
+        "sessions": [
+          465
+        ]
+      },
+      {
+        "id": "V1",
+        "first": 6,
+        "last": 47,
+        "pages": 42,
+        "sessions": [
+          466,
+          467,
+          468,
+          469,
+          470,
+          471,
+          472,
+          473,
+          474,
+          475,
+          476,
+          477,
+          478,
+          479
+        ]
+      },
+      {
+        "id": "V2",
+        "first": 48,
+        "last": 106,
+        "pages": 59,
+        "sessions": [
+          480,
+          481,
+          482,
+          483,
+          484,
+          485,
+          486,
+          487,
+          488,
+          489,
+          490,
+          491,
+          492,
+          493
+        ]
+      },
+      {
+        "id": "V3",
+        "first": 107,
+        "last": 143,
+        "pages": 37,
+        "sessions": [
+          494,
+          495,
+          496,
+          497,
+          498,
+          499,
+          500,
+          501,
+          502
+        ]
+      },
+      {
+        "id": "V4",
+        "first": 144,
+        "last": 269,
+        "pages": 126,
+        "sessions": [
+          503,
+          504,
+          505,
+          506,
+          507,
+          508,
+          509,
+          510,
+          511,
+          512,
+          513,
+          514,
+          515,
+          516,
+          517,
+          518,
+          519,
+          520,
+          521,
+          522,
+          523,
+          524,
+          525,
+          526,
+          527,
+          528,
+          529,
+          530,
+          531
+        ]
+      }
+    ],
+    "private_backup_verified": false,
+    "method": "C3 path and state batch coverage audit, not new original reading"
+  },
+  "cores": [
+    {
+      "id": "C01",
+      "name": "起课",
+      "layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "C02",
+      "name": "分析",
+      "layers": [
+        "L4",
+        "L5"
+      ]
+    },
+    {
+      "id": "C03",
+      "name": "占断",
+      "layers": [
+        "L6",
+        "L7"
+      ]
+    }
+  ],
+  "layers": [
+    {
+      "id": "L1",
+      "name": "基础理论",
+      "scope": "干支、阴阳五行、寄宫、刑冲合害破、孟仲季、长生基础表",
+      "evidence": "0166–0167、0192–0193",
+      "evidence_origin": "C2 historical evidence; C3 via coverage and domain index"
+    },
+    {
+      "id": "L2",
+      "name": "起课与个人输入",
+      "scope": "日历时间、月建月将、实际时间与选定占时、昼夜、出生年、岁序及未知输入",
+      "evidence": "0168、0177–0179、0197、0201",
+      "evidence_origin": "C2 historical evidence; C3 via coverage and domain index"
+    },
+    {
+      "id": "L3",
+      "name": "课式结构",
+      "scope": "天地盘双向映射、四课课源、取传分流、有序三传、天将、双遁、年命及神煞定位",
+      "evidence": "0167–0179、0197、0201–0202",
+      "evidence_origin": "C2 historical evidence; C3 via coverage and domain index"
+    },
+    {
+      "id": "L4",
+      "name": "关系分析",
+      "scope": "支本、将本体、遁干六亲及有向生克、合刑冲破害、合局和角色",
+      "evidence": "0175、0181–0189、0192、0194–0198、0202",
+      "evidence_origin": "C2 historical evidence; C3 via coverage and domain index"
+    },
+    {
+      "id": "L5",
+      "name": "状态分析",
+      "scope": "旬空落空及源、四时与盘面旺衰、长生参照、禄刃、神煞条件",
+      "evidence": "0176、0190–0193、0196–0199",
+      "evidence_origin": "C2 historical evidence; C3 via coverage and domain index"
+    },
+    {
+      "id": "L6",
+      "name": "占事与类象",
+      "scope": "主体对象、占类、目标期限、九系统象义、类神候选及显现域；现实属性、事件阶段、已知背景、输出粒度",
+      "evidence": "0180–0185、0194–0202",
+      "evidence_origin": "C2 historical evidence; C3 via coverage and domain index"
+    },
+    {
+      "id": "L7",
+      "name": "综合判断",
+      "scope": "课体、组合、适用条件、冲突例外、事前筛选及独立评价；同源、竞争解释、干预、事前冻结与独立评价",
+      "evidence": "0185–0193、0196–0202",
+      "evidence_origin": "C2 historical evidence; C3 via coverage and domain index"
+    }
+  ],
+  "systems": [
+    {
+      "id": "X01",
+      "name": "干支定位",
+      "pages": [
+        108,
+        113
+      ],
+      "layer_ids": [
+        "L1",
+        "L3",
+        "L4",
+        "L6"
+      ],
+      "source_session": 194,
+      "boundary": "本体、寄宫、角色及上下位置分开",
+      "graph_nodes": [
+        "I_DAY",
+        "P_PLATE",
+        "P_LESSONS",
+        "I_QUERY",
+        "R_REL",
+        "F_ROLE"
+      ],
+      "c3_sessions": [
+        494
+      ],
+      "source_session_scope": "C2 historical reference"
+    },
+    {
+      "id": "X02",
+      "name": "支神",
+      "pages": [
+        113,
+        119
+      ],
+      "layer_ids": [
+        "L1",
+        "L3",
+        "L4",
+        "L6"
+      ],
+      "source_session": 195,
+      "boundary": "基本象与引申象、阴神查向及占类条件",
+      "graph_nodes": [
+        "P_PLATE",
+        "I_QUERY",
+        "F_ROLE",
+        "F_STATE"
+      ],
+      "c3_sessions": [
+        494,
+        495
+      ],
+      "source_session_scope": "C2 historical reference"
+    },
+    {
+      "id": "X03",
+      "name": "天将",
+      "pages": [
+        119,
+        123
+      ],
+      "layer_ids": [
+        "L2",
+        "L3",
+        "L4",
+        "L5",
+        "L6"
+      ],
+      "source_session": 196,
+      "boundary": "本体、乘支、所临地盘及象义分开",
+      "graph_nodes": [
+        "I_DAY",
+        "I_TIME",
+        "P_PLATE",
+        "P_GENERAL",
+        "R_REL",
+        "F_STATE"
+      ],
+      "c3_sessions": [
+        495,
+        496
+      ],
+      "source_session_scope": "C2 historical reference"
+    },
+    {
+      "id": "X04",
+      "name": "神煞",
+      "pages": [
+        123,
+        126
+      ],
+      "layer_ids": [
+        "L2",
+        "L3",
+        "L5",
+        "L6"
+      ],
+      "source_session": 197,
+      "boundary": "岁月季干支参照、同名异法、旬遁关联",
+      "graph_nodes": [
+        "I_DAY",
+        "I_CAL",
+        "I_TIME",
+        "P_PLATE",
+        "P_XUN",
+        "P_SHENSHA",
+        "F_STATE"
+      ],
+      "c3_sessions": [
+        496,
+        497
+      ],
+      "source_session_scope": "C2 historical reference"
+    },
+    {
+      "id": "X05",
+      "name": "六亲",
+      "pages": [
+        127,
+        130
+      ],
+      "layer_ids": [
+        "L1",
+        "L4",
+        "L6"
+      ],
+      "source_session": 198,
+      "boundary": "支本六亲、将本体、暗六亲及局六亲分列",
+      "graph_nodes": [
+        "I_DAY",
+        "P_PLATE",
+        "P_DUN",
+        "P_GENERAL",
+        "R_REL"
+      ],
+      "c3_sessions": [
+        498
+      ],
+      "source_session_scope": "C2 historical reference"
+    },
+    {
+      "id": "X06",
+      "name": "十二长生",
+      "pages": [
+        130,
+        134
+      ],
+      "layer_ids": [
+        "L1",
+        "L4",
+        "L5",
+        "L6"
+      ],
+      "source_session": 199,
+      "boundary": "本位、交叉、统一日干、目标自身阶段；禄刃另列",
+      "graph_nodes": [
+        "I_DAY",
+        "P_PLATE",
+        "P_STAGE",
+        "F_STATE"
+      ],
+      "c3_sessions": [
+        498,
+        499
+      ],
+      "source_session_scope": "C2 historical reference"
+    },
+    {
+      "id": "X07",
+      "name": "课体",
+      "pages": [
+        135,
+        136
+      ],
+      "layer_ids": [
+        "L3",
+        "L4",
+        "L5",
+        "L6",
+        "L7"
+      ],
+      "source_session": 200,
+      "boundary": "有序组合、分流、来源及例外，非独立观测",
+      "graph_nodes": [
+        "P_LESSONS",
+        "P_TRANS",
+        "P_GENERAL",
+        "R_REL",
+        "F_STATE",
+        "P_YEAR",
+        "P_SHENSHA",
+        "P_DUN",
+        "F_PATTERN"
+      ],
+      "c3_sessions": [
+        500
+      ],
+      "source_session_scope": "C2 historical reference"
+    },
+    {
+      "id": "X08",
+      "name": "年命",
+      "pages": [
+        136,
+        139
+      ],
+      "layer_ids": [
+        "L2",
+        "L3",
+        "L4",
+        "L6"
+      ],
+      "source_session": 201,
+      "boundary": "本命行年及本支、上神、所临地盘；代占角色",
+      "graph_nodes": [
+        "I_PERSON",
+        "I_CAL",
+        "P_PLATE",
+        "I_QUERY",
+        "P_YEAR",
+        "F_ROLE"
+      ],
+      "c3_sessions": [
+        500,
+        501
+      ],
+      "source_session_scope": "C2 historical reference"
+    },
+    {
+      "id": "X09",
+      "name": "遁干",
+      "pages": [
+        139,
+        143
+      ],
+      "layer_ids": [
+        "L3",
+        "L4",
+        "L5",
+        "L6"
+      ],
+      "source_session": 202,
+      "boundary": "旬遁与元遁并列，空值不填，混合规则须事前固定",
+      "graph_nodes": [
+        "I_DAY",
+        "P_XUN",
+        "P_PLATE",
+        "P_DUN",
+        "R_REL",
+        "F_STATE"
+      ],
+      "c3_sessions": [
+        501,
+        502
+      ],
+      "source_session_scope": "C2 historical reference"
+    }
+  ],
+  "domains": [
+    {
+      "id": "D01",
+      "name": "家宅",
+      "pages": [
+        144,
+        154
+      ],
+      "synthesis_paths": [
+        "study/SESSION-0244-JINZHEN-VOL4-HOUSE-GEOMANCY-CROSS-DOMAIN-R1.md"
+      ],
+      "c3_sessions": [
+        503,
+        504,
+        505
+      ],
+      "targets": [
+        "宅况",
+        "人宅适配",
+        "成交",
+        "迁居"
+      ],
+      "role_boundary": "干人支宅、干旧支新按问题绑定；宅本体与利人分开",
+      "method_families": "位置、邻位、买卖目标、救应",
+      "limits": "邻位异说及原图反馈",
+      "layer_ids": [
+        "L6",
+        "L7"
+      ],
+      "status": "RESEARCH_INDEX_ONLY",
+      "independent_predictive_validation": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "D02",
+      "name": "舆地（阴宅）",
+      "pages": [
+        155,
+        165
+      ],
+      "synthesis_paths": [
+        "study/SESSION-0244-JINZHEN-VOL4-HOUSE-GEOMANCY-CROSS-DOMAIN-R1.md"
+      ],
+      "c3_sessions": [
+        506,
+        507,
+        508
+      ],
+      "targets": [
+        "地势",
+        "坐向",
+        "适人"
+      ],
+      "role_boundary": "干生人支阴地，固定/机动搜索域",
+      "method_families": "相对方位、盘面坐标、龙虎参照",
+      "limits": "古今空间、配将与土法异说",
+      "layer_ids": [
+        "L6",
+        "L7"
+      ],
+      "status": "RESEARCH_INDEX_ONLY",
+      "independent_predictive_validation": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "D03",
+      "name": "胎产",
+      "pages": [
+        165,
+        181
+      ],
+      "synthesis_paths": [
+        "study/SESSION-0268-JINZHEN-VOL4-PREGNANCY-SYNTHESIS-THREE-DOMAIN-TRANSFER-R1.md"
+      ],
+      "c3_sessions": [
+        508,
+        509,
+        510,
+        511,
+        512
+      ],
+      "targets": [
+        "怀孕",
+        "维持",
+        "生产阶段"
+      ],
+      "role_boundary": "母子及代占角色分别绑定",
+      "method_families": "胎神、参照、空态、阶段",
+      "limits": "传统医学/性别类象不作现实判断；历日与胎法疑点",
+      "layer_ids": [
+        "L6",
+        "L7"
+      ],
+      "status": "RESEARCH_INDEX_ONLY",
+      "independent_predictive_validation": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "D04",
+      "name": "功名",
+      "pages": [
+        181,
+        197
+      ],
+      "synthesis_paths": [
+        "study/SESSION-0288-JINZHEN-VOL4-CAREER-RULE-SYNTHESIS-FOUR-DOMAIN-TRANSFER-R1.md"
+      ],
+      "c3_sessions": [
+        512,
+        513,
+        514,
+        515
+      ],
+      "targets": [
+        "资格",
+        "评审",
+        "任命",
+        "在任",
+        "变动"
+      ],
+      "role_boundary": "本人、职位、权责与机构分开",
+      "method_families": "官贵德禄、组合条件、递传",
+      "limits": "古今制度及应期；不将官鬼固定吉凶",
+      "layer_ids": [
+        "L6",
+        "L7"
+      ],
+      "status": "RESEARCH_INDEX_ONLY",
+      "independent_predictive_validation": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "D05",
+      "name": "职业",
+      "pages": [
+        198,
+        214
+      ],
+      "synthesis_paths": [
+        "study/SESSION-0319-JINZHEN-VOL4-OCCUPATION-SYNTHESIS-FIVE-DOMAIN-TRANSFER-R1.md"
+      ],
+      "c3_sessions": [
+        515,
+        516,
+        517,
+        518
+      ],
+      "targets": [
+        "就业",
+        "单位",
+        "岗位",
+        "任务",
+        "待遇",
+        "变动"
+      ],
+      "role_boundary": "本人/单位、顾客/经营者依问题；职业属性多对多",
+      "method_families": "禄长生、职业类象、范围及候选筛选",
+      "limits": "同职业不同任务；不能判断真实能力",
+      "layer_ids": [
+        "L6",
+        "L7"
+      ],
+      "status": "RESEARCH_INDEX_ONLY",
+      "independent_predictive_validation": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "D06",
+      "name": "考试",
+      "pages": [
+        214,
+        218
+      ],
+      "synthesis_paths": [
+        "study/SESSION-0328-JINZHEN-VOL4-EXAM-SYNTHESIS-SIX-DOMAIN-TRANSFER-R1.md"
+      ],
+      "c3_sessions": [
+        518,
+        519
+      ],
+      "targets": [
+        "成绩",
+        "录取",
+        "资格",
+        "通知送达"
+      ],
+      "role_boundary": "考生、学校、考试机构、文书功能",
+      "method_families": "类神优先非排他；指定目标与结果",
+      "limits": "第四课配将及空态疑误；通知不等录取",
+      "layer_ids": [
+        "L6",
+        "L7"
+      ],
+      "status": "RESEARCH_INDEX_ONLY",
+      "independent_predictive_validation": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "D07",
+      "name": "行人",
+      "pages": [
+        219,
+        232
+      ],
+      "synthesis_paths": [
+        "study/SESSION-0346-JINZHEN-VOL4-TRAVEL-SYNTHESIS-SEVEN-DOMAIN-TRANSFER-R1.md"
+      ],
+      "c3_sessions": [
+        520,
+        521,
+        522
+      ],
+      "targets": [
+        "意愿",
+        "出发",
+        "途中",
+        "到达",
+        "办事",
+        "音信"
+      ],
+      "role_boundary": "观察者、行人、原点及目的地",
+      "method_families": "内外参照、动象、搜索域、时窗",
+      "limits": "错课正断待研究；不作真实寻人定位或安全判断",
+      "layer_ids": [
+        "L6",
+        "L7"
+      ],
+      "status": "RESEARCH_INDEX_ONLY",
+      "independent_predictive_validation": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "D08",
+      "name": "股彩",
+      "pages": [
+        232,
+        236
+      ],
+      "synthesis_paths": [
+        "study/SESSION-0358-JINZHEN-VOL4-MARKET-SYNTHESIS-EIGHT-DOMAIN-TRANSFER-R1.md"
+      ],
+      "c3_sessions": [
+        522,
+        523
+      ],
+      "targets": [
+        "标的",
+        "方向",
+        "幅度",
+        "行为",
+        "净收益"
+      ],
+      "role_boundary": "指数/个股、价格/收益、开奖/购买分开",
+      "method_families": "时间窗、竞争方向、干预及基线",
+      "limits": "传统符号不作交易博彩建议；无完整号码算法",
+      "layer_ids": [
+        "L6",
+        "L7"
+      ],
+      "status": "RESEARCH_INDEX_ONLY",
+      "independent_predictive_validation": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "D09",
+      "name": "词讼",
+      "pages": [
+        236,
+        251
+      ],
+      "synthesis_paths": [
+        "study/SESSION-0394-JINZHEN-VOL4-LITIGATION-KNOWLEDGE-RECONSTRUCTION-R1.md",
+        "study/SESSION-0395-JINZHEN-VOL4-LITIGATION-NINE-DOMAIN-TRANSFER-R1.md"
+      ],
+      "c3_sessions": [
+        523,
+        524,
+        525,
+        526
+      ],
+      "targets": [
+        "争议发生",
+        "程序",
+        "裁判",
+        "诉求",
+        "履行"
+      ],
+      "role_boundary": "原告/被告与主客不等价；按阶段绑定",
+      "method_families": "文书功能、制化路径、竞争及应期",
+      "limits": "古今制度；不推现实罪责或法律结果",
+      "layer_ids": [
+        "L6",
+        "L7"
+      ],
+      "status": "RESEARCH_INDEX_ONLY",
+      "independent_predictive_validation": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "D10",
+      "name": "疾病",
+      "pages": [
+        251,
+        262
+      ],
+      "synthesis_paths": [
+        "study/SESSION-0419-JINZHEN-VOL4-DISEASE-KNOWLEDGE-RECONSTRUCTION-R1.md",
+        "study/SESSION-0420-JINZHEN-VOL4-DISEASE-TEN-DOMAIN-TRANSFER-R1.md"
+      ],
+      "c3_sessions": [
+        526,
+        527,
+        528,
+        529
+      ],
+      "targets": [
+        "症状",
+        "诊断",
+        "治疗节点",
+        "出院",
+        "康复"
+      ],
+      "role_boundary": "占问者/被占者/代占关系",
+      "method_families": "重神、作用对象、空态及证据分层",
+      "limits": "只作历史研究，不作诊疗、预后或生死判断",
+      "layer_ids": [
+        "L6",
+        "L7"
+      ],
+      "status": "RESEARCH_INDEX_ONLY",
+      "independent_predictive_validation": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "D11",
+      "name": "杂占",
+      "pages": [
+        263,
+        269
+      ],
+      "synthesis_paths": [
+        "study/SESSION-0435-JINZHEN-VOL4-MISC-RECONSTRUCTION-ELEVEN-DOMAIN-TRANSFER-R1.md"
+      ],
+      "c3_sessions": [
+        529,
+        530,
+        531
+      ],
+      "targets": [
+        "合作",
+        "行政手续",
+        "日运",
+        "商品",
+        "人数",
+        "融资"
+      ],
+      "role_boundary": "按具体对象/事件目标、群体与角色绑定",
+      "method_families": "多阶段、取数、干预、证据簇与结构簇",
+      "limits": "例1/7重复、选数及反馈未决；非实际金融判断",
+      "layer_ids": [
+        "L6",
+        "L7"
+      ],
+      "status": "RESEARCH_INDEX_ONLY",
+      "independent_predictive_validation": "NOT_ESTABLISHED"
+    }
+  ],
+  "target_axes": [
+    "存在或结果",
+    "过程",
+    "时间",
+    "属性",
+    "数量",
+    "原因"
+  ],
+  "research_gap_candidates": [
+    {
+      "name": "婚恋",
+      "status": "NO_DEDICATED_SECTION_IN_THIS_BOOK",
+      "targets": [
+        "相识",
+        "关系建立",
+        "婚期",
+        "婚后",
+        "伴侣属性"
+      ]
+    },
+    {
+      "name": "投资及合伙合作",
+      "status": "PARTIAL_CASES_IN_MISC",
+      "targets": [
+        "签约",
+        "资金到位",
+        "经营",
+        "退出"
+      ]
+    },
+    {
+      "name": "射覆",
+      "status": "NO_DEDICATED_SECTION_IN_THIS_BOOK",
+      "targets": [
+        "物类",
+        "属性",
+        "位置",
+        "数量"
+      ]
+    },
+    {
+      "name": "生死",
+      "status": "HISTORICAL_MATERIAL_IN_DISEASE_NO_DEDICATED_SECTION",
+      "targets": [
+        "历史文献研究，非真实个体预测"
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "id": "I_DAY",
+      "name": "日柱",
+      "deps": []
+    },
+    {
+      "id": "I_CAL",
+      "name": "年月节令历法",
+      "deps": []
+    },
+    {
+      "id": "I_TIME",
+      "name": "月将选定时昼夜",
+      "deps": []
+    },
+    {
+      "id": "I_PERSON",
+      "name": "个人出生年岁序",
+      "deps": []
+    },
+    {
+      "id": "I_QUERY",
+      "name": "占问目标对象期限",
+      "deps": []
+    },
+    {
+      "id": "I_RULE",
+      "name": "规则版本",
+      "deps": []
+    },
+    {
+      "id": "P_PLATE",
+      "name": "天地盘",
+      "deps": [
+        "I_TIME",
+        "I_RULE"
+      ]
+    },
+    {
+      "id": "P_LESSONS",
+      "name": "四课",
+      "deps": [
+        "I_DAY",
+        "P_PLATE",
+        "I_RULE"
+      ]
+    },
+    {
+      "id": "P_TRANS",
+      "name": "取传分流三传",
+      "deps": [
+        "P_LESSONS",
+        "I_DAY",
+        "P_PLATE",
+        "I_RULE"
+      ]
+    },
+    {
+      "id": "P_GENERAL",
+      "name": "天将",
+      "deps": [
+        "I_DAY",
+        "I_TIME",
+        "P_PLATE",
+        "I_RULE"
+      ]
+    },
+    {
+      "id": "P_XUN",
+      "name": "旬首尾空支",
+      "deps": [
+        "I_DAY",
+        "I_RULE"
+      ]
+    },
+    {
+      "id": "P_DUN",
+      "name": "双遁干",
+      "deps": [
+        "I_DAY",
+        "P_XUN",
+        "I_RULE"
+      ]
+    },
+    {
+      "id": "P_YEAR",
+      "name": "年命坐标",
+      "deps": [
+        "I_PERSON",
+        "I_CAL",
+        "P_PLATE",
+        "I_RULE"
+      ]
+    },
+    {
+      "id": "P_SHENSHA",
+      "name": "神煞定位",
+      "deps": [
+        "I_DAY",
+        "I_CAL",
+        "I_TIME",
+        "P_XUN",
+        "P_PLATE",
+        "I_RULE"
+      ]
+    },
+    {
+      "id": "P_STAGE",
+      "name": "长生参照",
+      "deps": [
+        "I_DAY",
+        "P_PLATE",
+        "I_RULE"
+      ]
+    },
+    {
+      "id": "R_REL",
+      "name": "有向关系及六亲",
+      "deps": [
+        "I_DAY",
+        "P_PLATE",
+        "P_LESSONS",
+        "P_TRANS",
+        "P_GENERAL",
+        "P_DUN",
+        "P_YEAR",
+        "I_RULE"
+      ]
+    },
+    {
+      "id": "F_STATE",
+      "name": "空亡旺衰状态",
+      "deps": [
+        "P_XUN",
+        "P_PLATE",
+        "P_STAGE",
+        "I_CAL",
+        "P_SHENSHA",
+        "I_RULE"
+      ]
+    },
+    {
+      "id": "F_ROLE",
+      "name": "类象实例",
+      "deps": [
+        "I_QUERY",
+        "P_PLATE",
+        "P_LESSONS",
+        "P_TRANS",
+        "P_YEAR",
+        "P_GENERAL",
+        "R_REL",
+        "F_STATE",
+        "P_SHENSHA",
+        "P_DUN",
+        "F_TARGET",
+        "F_SCOPE"
+      ]
+    },
+    {
+      "id": "F_PATTERN",
+      "name": "课体结构",
+      "deps": [
+        "P_LESSONS",
+        "P_TRANS",
+        "P_GENERAL",
+        "R_REL",
+        "F_STATE",
+        "P_YEAR",
+        "P_SHENSHA",
+        "P_DUN",
+        "I_RULE"
+      ]
+    },
+    {
+      "id": "F_SELECT",
+      "name": "事前筛选",
+      "deps": [
+        "I_QUERY",
+        "F_ROLE",
+        "F_PATTERN",
+        "F_STATE",
+        "R_REL",
+        "I_RULE",
+        "F_COMPETE"
+      ]
+    },
+    {
+      "id": "F_PRED",
+      "name": "冻结断语",
+      "deps": [
+        "F_SELECT",
+        "I_QUERY",
+        "I_PROTOCOL"
+      ]
+    },
+    {
+      "id": "I_OUTCOME",
+      "name": "独立实际结果",
+      "deps": []
+    },
+    {
+      "id": "V_EVAL",
+      "name": "独立评价",
+      "deps": [
+        "F_PRED",
+        "I_OUTCOME",
+        "I_QUERY",
+        "I_PROTOCOL",
+        "I_INTERVENTION",
+        "V_CLUSTER"
+      ]
+    },
+    {
+      "id": "I_KNOWN",
+      "name": "事前已知背景与信息截止点",
+      "deps": []
+    },
+    {
+      "id": "I_PROTOCOL",
+      "name": "事前冻结的评价标准与可用信息",
+      "deps": []
+    },
+    {
+      "id": "F_TARGET",
+      "name": "占问领域与可观察目标、阶段、主体绑定",
+      "deps": [
+        "I_QUERY",
+        "I_KNOWN",
+        "I_RULE"
+      ]
+    },
+    {
+      "id": "F_SCOPE",
+      "name": "候选类神搜索域与可用输入状态",
+      "deps": [
+        "F_TARGET",
+        "I_RULE"
+      ]
+    },
+    {
+      "id": "F_CONDITION",
+      "name": "条件真/假/未知/不适用及适用性",
+      "deps": [
+        "F_TARGET",
+        "F_SCOPE",
+        "F_ROLE",
+        "F_PATTERN",
+        "F_STATE",
+        "R_REL",
+        "I_RULE"
+      ]
+    },
+    {
+      "id": "F_DEPENDENCY",
+      "name": "候选证据的同源、蕴含及作用关系",
+      "deps": [
+        "F_CONDITION",
+        "F_ROLE",
+        "F_PATTERN",
+        "F_STATE",
+        "R_REL"
+      ]
+    },
+    {
+      "id": "F_COMPETE",
+      "name": "同目标同主体同时间窗的竞争与弃判",
+      "deps": [
+        "F_TARGET",
+        "F_CONDITION",
+        "F_DEPENDENCY",
+        "I_RULE"
+      ]
+    },
+    {
+      "id": "I_INTERVENTION",
+      "name": "断语后行为干预记录",
+      "deps": []
+    },
+    {
+      "id": "V_CLUSTER",
+      "name": "案例证据簇与课式结构簇评价分组",
+      "deps": [
+        "I_OUTCOME",
+        "I_INTERVENTION",
+        "I_QUERY",
+        "F_PRED",
+        "P_TRANS",
+        "I_RULE"
+      ]
+    }
+  ],
+  "axes": [
+    "来源版本与证据等级",
+    "角色坐标参照方向与派生依赖",
+    "输入充分性与未决状态",
+    "占事适用与事前验证",
+    "已知背景与未知目标分账",
+    "事件证据簇与课式结构簇",
+    "干预及反馈时间、观察口径"
+  ],
+  "validation": {
+    "page_ranges_exact_once": true,
+    "batch_count": 67,
+    "unique_pages": 269,
+    "domain_union_pages": 126,
+    "domain_section_overlap_pages": [
+      165,
+      181,
+      214,
+      232,
+      236,
+      251
+    ],
+    "dag_acyclic": true,
+    "dependency_nodes": 32,
+    "dependency_edges": 109,
+    "reference_integrity": true,
+    "outcome_and_post_prediction_intervention_excluded_from_prediction_ancestors": true,
+    "issue_counts": {
+      "OPEN": 104,
+      "CLOSED": 1
+    }
+  },
+  "limitations": "粗粒度可能依赖，不是强制输入或预测因果图。缺失输入仅使依赖该输入的规则未知。I_KNOWN及I_PROTOCOL必须在断语前冻结。结构簇、证据簇为评价辅助，不证明统计独立；原书与现代研究分开。未新增原页、古本、独立占验或生产规则。"
+}
