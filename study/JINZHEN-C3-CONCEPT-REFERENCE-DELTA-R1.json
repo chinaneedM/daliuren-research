@@ -1,0 +1,1371 @@
+{
+  "schema": "DLR-JINZHEN-C3-CONCEPT-DELTA-R1",
+  "baseline_head": "9edfc7efe53d9f157a69d58cea021295c36e7bd1",
+  "source_id": "DLR-SRC-0001",
+  "base_indexes": [
+    "study/JINZHEN-C1-CONCEPT-REFERENCE-INDEX-R1.json",
+    "study/JINZHEN-C2-CONCEPT-REFERENCE-DELTA-R1.json"
+  ],
+  "framework": "study/JINZHEN-C3-KNOWLEDGE-FRAMEWORK-R1.json",
+  "counts": {
+    "c1": 102,
+    "c2": 50,
+    "added": 36,
+    "combined": 188,
+    "annotations": 16,
+    "domains": 11
+  },
+  "entries": [
+    {
+      "id": "DLR-C3-C001",
+      "name": "占类",
+      "layer": "L6",
+      "entity_type": "研究概念",
+      "subject_reference_direction": "现实问题领域的非封闭分类；与具体目标分开。",
+      "boundary": "仅研究定义和条件索引；非原书逐字定义或已验证预测法。",
+      "source_pages": [
+        144,
+        144
+      ],
+      "c3_sessions": [
+        503
+      ],
+      "domain_ids": [
+        "D01"
+      ],
+      "graph_node": "F_TARGET",
+      "related_prior_ids": [
+        "DLR-C1-C087",
+        "DLR-C2-C027"
+      ],
+      "designation": "RESEARCH_DEFINITION"
+    },
+    {
+      "id": "DLR-C3-C002",
+      "name": "事件阶段",
+      "layer": "L6",
+      "entity_type": "研究概念",
+      "subject_reference_direction": "申请、审批、签发、出行等独立环节；三传不自动等于固定阶段。",
+      "boundary": "仅研究定义和条件索引；非原书逐字定义或已验证预测法。",
+      "source_pages": [
+        264,
+        265
+      ],
+      "c3_sessions": [
+        530
+      ],
+      "domain_ids": [
+        "D11"
+      ],
+      "graph_node": "F_TARGET",
+      "related_prior_ids": [
+        "DLR-C1-C097",
+        "DLR-C2-C027"
+      ],
+      "designation": "RESEARCH_DEFINITION"
+    },
+    {
+      "id": "DLR-C3-C003",
+      "name": "占问者",
+      "layer": "L6",
+      "entity_type": "研究概念",
+      "subject_reference_direction": "提出问题的人；不默认日干或被占者。",
+      "boundary": "仅研究定义和条件索引；非原书逐字定义或已验证预测法。",
+      "source_pages": [
+        261,
+        262
+      ],
+      "c3_sessions": [
+        529
+      ],
+      "domain_ids": [
+        "D10"
+      ],
+      "graph_node": "F_TARGET",
+      "related_prior_ids": [
+        "DLR-C1-C088",
+        "DLR-C2-C001"
+      ],
+      "designation": "RESEARCH_DEFINITION"
+    },
+    {
+      "id": "DLR-C3-C004",
+      "name": "被占者",
+      "layer": "L6",
+      "entity_type": "研究概念",
+      "subject_reference_direction": "所问事件涉及的主体；与问者及符号角色分开。",
+      "boundary": "仅研究定义和条件索引；非原书逐字定义或已验证预测法。",
+      "source_pages": [
+        261,
+        262
+      ],
+      "c3_sessions": [
+        529
+      ],
+      "domain_ids": [
+        "D10"
+      ],
+      "graph_node": "F_TARGET",
+      "related_prior_ids": [
+        "DLR-C1-C088",
+        "DLR-C2-C001"
+      ],
+      "designation": "RESEARCH_DEFINITION"
+    },
+    {
+      "id": "DLR-C3-C005",
+      "name": "代占关系",
+      "layer": "L6",
+      "entity_type": "研究概念",
+      "subject_reference_direction": "问者和被占者的关系；不可凭反馈倒选六亲。",
+      "boundary": "仅研究定义和条件索引；非原书逐字定义或已验证预测法。",
+      "source_pages": [
+        261,
+        262
+      ],
+      "c3_sessions": [
+        529
+      ],
+      "domain_ids": [
+        "D10"
+      ],
+      "graph_node": "F_TARGET",
+      "related_prior_ids": [
+        "DLR-C1-C088",
+        "DLR-C2-C026"
+      ],
+      "designation": "RESEARCH_DEFINITION"
+    },
+    {
+      "id": "DLR-C3-C006",
+      "name": "现实属性",
+      "layer": "L6",
+      "entity_type": "研究概念",
+      "subject_reference_direction": "对象的任务、用途、媒介、机构等可观察属性；语义相似非效验。",
+      "boundary": "仅研究定义和条件索引；非原书逐字定义或已验证预测法。",
+      "source_pages": [
+        209,
+        214
+      ],
+      "c3_sessions": [
+        518
+      ],
+      "domain_ids": [
+        "D05"
+      ],
+      "graph_node": "F_ROLE",
+      "related_prior_ids": [
+        "DLR-C1-C091",
+        "DLR-C2-C005"
+      ],
+      "designation": "RESEARCH_DEFINITION"
+    },
+    {
+      "id": "DLR-C3-C007",
+      "name": "目标粒度",
+      "layer": "L6",
+      "entity_type": "研究概念",
+      "subject_reference_direction": "类别、属性、具体实例分别评分；电器不等相机。",
+      "boundary": "仅研究定义和条件索引；非原书逐字定义或已验证预测法。",
+      "source_pages": [
+        264,
+        264
+      ],
+      "c3_sessions": [
+        530
+      ],
+      "domain_ids": [
+        "D11"
+      ],
+      "graph_node": "F_TARGET",
+      "related_prior_ids": [
+        "DLR-C1-C087",
+        "DLR-C2-C027"
+      ],
+      "designation": "RESEARCH_DEFINITION"
+    },
+    {
+      "id": "DLR-C3-C008",
+      "name": "事前已知信息",
+      "layer": "L6",
+      "entity_type": "研究概念",
+      "subject_reference_direction": "断语前已经获得的事实；不能当未知预测命中。",
+      "boundary": "仅研究定义和条件索引；非原书逐字定义或已验证预测法。",
+      "source_pages": [
+        261,
+        262
+      ],
+      "c3_sessions": [
+        529
+      ],
+      "domain_ids": [
+        "D10"
+      ],
+      "graph_node": "I_KNOWN",
+      "related_prior_ids": [
+        "DLR-C1-C087",
+        "DLR-C2-C027"
+      ],
+      "designation": "RESEARCH_DEFINITION"
+    },
+    {
+      "id": "DLR-C3-C009",
+      "name": "现实空间参照",
+      "layer": "L6",
+      "entity_type": "研究概念",
+      "subject_reference_direction": "观察者、原点、方位、距离单位；盘位不自动等现实空间。",
+      "boundary": "仅研究定义和条件索引；非原书逐字定义或已验证预测法。",
+      "source_pages": [
+        155,
+        158
+      ],
+      "c3_sessions": [
+        506
+      ],
+      "domain_ids": [
+        "D02"
+      ],
+      "graph_node": "F_TARGET",
+      "related_prior_ids": [
+        "DLR-C1-C098",
+        "DLR-C2-C002"
+      ],
+      "designation": "RESEARCH_DEFINITION"
+    },
+    {
+      "id": "DLR-C3-C010",
+      "name": "固定搜索域",
+      "layer": "L6",
+      "entity_type": "研究概念",
+      "subject_reference_direction": "指定规则要求全盘或固定位置查找；非所有象均适用。",
+      "boundary": "仅研究定义和条件索引；非原书逐字定义或已验证预测法。",
+      "source_pages": [
+        155,
+        158
+      ],
+      "c3_sessions": [
+        506
+      ],
+      "domain_ids": [
+        "D02"
+      ],
+      "graph_node": "F_SCOPE",
+      "related_prior_ids": [
+        "DLR-C1-C092",
+        "DLR-C2-C012"
+      ],
+      "designation": "RESEARCH_DEFINITION"
+    },
+    {
+      "id": "DLR-C3-C011",
+      "name": "机动搜索域",
+      "layer": "L6",
+      "entity_type": "研究概念",
+      "subject_reference_direction": "依问题在课传、年命等范围查找；域外非不存在。",
+      "boundary": "仅研究定义和条件索引；非原书逐字定义或已验证预测法。",
+      "source_pages": [
+        155,
+        158
+      ],
+      "c3_sessions": [
+        506
+      ],
+      "domain_ids": [
+        "D02"
+      ],
+      "graph_node": "F_SCOPE",
+      "related_prior_ids": [
+        "DLR-C1-C092",
+        "DLR-C2-C012"
+      ],
+      "designation": "RESEARCH_DEFINITION"
+    },
+    {
+      "id": "DLR-C3-C012",
+      "name": "候选搜索顺位",
+      "layer": "L6",
+      "entity_type": "研究概念",
+      "subject_reference_direction": "优先查找与后备查找；不等删除其他候选。",
+      "boundary": "仅研究定义和条件索引；非原书逐字定义或已验证预测法。",
+      "source_pages": [
+        219,
+        221
+      ],
+      "c3_sessions": [
+        520
+      ],
+      "domain_ids": [
+        "D07"
+      ],
+      "graph_node": "F_SCOPE",
+      "related_prior_ids": [
+        "DLR-C1-C092",
+        "DLR-C2-C043"
+      ],
+      "designation": "RESEARCH_DEFINITION"
+    },
+    {
+      "id": "DLR-C3-C013",
+      "name": "目标主体绑定",
+      "layer": "L6",
+      "entity_type": "研究概念",
+      "subject_reference_direction": "每项目标明确受益受损或被判断主体；宅体与居住者分开。",
+      "boundary": "仅研究定义和条件索引；非原书逐字定义或已验证预测法。",
+      "source_pages": [
+        144,
+        147
+      ],
+      "c3_sessions": [
+        503
+      ],
+      "domain_ids": [
+        "D01"
+      ],
+      "graph_node": "F_TARGET",
+      "related_prior_ids": [
+        "DLR-C1-C088",
+        "DLR-C2-C001"
+      ],
+      "designation": "RESEARCH_DEFINITION"
+    },
+    {
+      "id": "DLR-C3-C014",
+      "name": "作用对象",
+      "layer": "L4",
+      "entity_type": "研究概念",
+      "subject_reference_direction": "生克制化边的端点；日干本体、寄宫及上神不能混用。",
+      "boundary": "仅研究定义和条件索引；非原书逐字定义或已验证预测法。",
+      "source_pages": [
+        248,
+        251
+      ],
+      "c3_sessions": [
+        526
+      ],
+      "domain_ids": [
+        "D09"
+      ],
+      "graph_node": "R_REL",
+      "related_prior_ids": [
+        "DLR-C1-C100",
+        "DLR-C2-C035"
+      ],
+      "designation": "RESEARCH_DEFINITION"
+    },
+    {
+      "id": "DLR-C3-C015",
+      "name": "直接作用",
+      "layer": "L4",
+      "entity_type": "研究概念",
+      "subject_reference_direction": "依算法和位置成立的作用边；共现不等直接作用。",
+      "boundary": "仅研究定义和条件索引；非原书逐字定义或已验证预测法。",
+      "source_pages": [
+        248,
+        251
+      ],
+      "c3_sessions": [
+        526
+      ],
+      "domain_ids": [
+        "D09"
+      ],
+      "graph_node": "R_REL",
+      "related_prior_ids": [
+        "DLR-C1-C100",
+        "DLR-C2-C015"
+      ],
+      "designation": "RESEARCH_DEFINITION"
+    },
+    {
+      "id": "DLR-C3-C016",
+      "name": "条件作用范围",
+      "layer": "L7",
+      "entity_type": "研究概念",
+      "subject_reference_direction": "规则适用占类、位置、主体及输入；取传优先非占断优先。",
+      "boundary": "仅研究定义和条件索引；非原书逐字定义或已验证预测法。",
+      "source_pages": [
+        233,
+        236
+      ],
+      "c3_sessions": [
+        523
+      ],
+      "domain_ids": [
+        "D08"
+      ],
+      "graph_node": "F_CONDITION",
+      "related_prior_ids": [
+        "DLR-C1-C102",
+        "DLR-C2-C033"
+      ],
+      "designation": "RESEARCH_DEFINITION"
+    },
+    {
+      "id": "DLR-C3-C017",
+      "name": "条件量词",
+      "layer": "L7",
+      "entity_type": "研究概念",
+      "subject_reference_direction": "任一、全部、同时、至少及阈值；歧义留候选。",
+      "boundary": "仅研究定义和条件索引；非原书逐字定义或已验证预测法。",
+      "source_pages": [
+        219,
+        223
+      ],
+      "c3_sessions": [
+        520
+      ],
+      "domain_ids": [
+        "D07"
+      ],
+      "graph_node": "F_CONDITION",
+      "related_prior_ids": [
+        "DLR-C1-C102",
+        "DLR-C2-C033"
+      ],
+      "designation": "RESEARCH_DEFINITION"
+    },
+    {
+      "id": "DLR-C3-C018",
+      "name": "条件真值",
+      "layer": "L7",
+      "entity_type": "研究概念",
+      "subject_reference_direction": "真、假、未知、不适用；不将缺失当假。",
+      "boundary": "仅研究定义和条件索引；非原书逐字定义或已验证预测法。",
+      "source_pages": [
+        264,
+        267
+      ],
+      "c3_sessions": [
+        530
+      ],
+      "domain_ids": [
+        "D11"
+      ],
+      "graph_node": "F_CONDITION",
+      "related_prior_ids": [
+        "DLR-C1-C102",
+        "DLR-C2-C043"
+      ],
+      "designation": "RESEARCH_DEFINITION"
+    },
+    {
+      "id": "DLR-C3-C019",
+      "name": "规则优先级",
+      "layer": "L7",
+      "entity_type": "研究概念",
+      "subject_reference_direction": "有据的适用规则次序；非预测权重。",
+      "boundary": "仅研究定义和条件索引；非原书逐字定义或已验证预测法。",
+      "source_pages": [
+        248,
+        251
+      ],
+      "c3_sessions": [
+        526
+      ],
+      "domain_ids": [
+        "D09"
+      ],
+      "graph_node": "F_COMPETE",
+      "related_prior_ids": [
+        "DLR-C1-C101",
+        "DLR-C2-C034"
+      ],
+      "designation": "RESEARCH_DEFINITION"
+    },
+    {
+      "id": "DLR-C3-C020",
+      "name": "竞争解释",
+      "layer": "L7",
+      "entity_type": "研究概念",
+      "subject_reference_direction": "同主体、目标、时窗且不相容的候选；不事后改阶段消解。",
+      "boundary": "仅研究定义和条件索引；非原书逐字定义或已验证预测法。",
+      "source_pages": [
+        179,
+        181
+      ],
+      "c3_sessions": [
+        512
+      ],
+      "domain_ids": [
+        "D03"
+      ],
+      "graph_node": "F_COMPETE",
+      "related_prior_ids": [
+        "DLR-C1-C100",
+        "DLR-C2-C034"
+      ],
+      "designation": "RESEARCH_DEFINITION"
+    },
+    {
+      "id": "DLR-C3-C021",
+      "name": "弃判",
+      "layer": "L7",
+      "entity_type": "研究概念",
+      "subject_reference_direction": "缺充分依据时不给确定结论；非事件不发生。",
+      "boundary": "仅研究定义和条件索引；非原书逐字定义或已验证预测法。",
+      "source_pages": [
+        268,
+        269
+      ],
+      "c3_sessions": [
+        531
+      ],
+      "domain_ids": [
+        "D11"
+      ],
+      "graph_node": "F_COMPETE",
+      "related_prior_ids": [
+        "DLR-C1-C102",
+        "DLR-C2-C034"
+      ],
+      "designation": "RESEARCH_DEFINITION"
+    },
+    {
+      "id": "DLR-C3-C022",
+      "name": "观察时间窗",
+      "layer": "L6",
+      "entity_type": "研究概念",
+      "subject_reference_direction": "事前限定起止、历法、单位；月内需指定口径。",
+      "boundary": "仅研究定义和条件索引；非原书逐字定义或已验证预测法。",
+      "source_pages": [
+        261,
+        262
+      ],
+      "c3_sessions": [
+        529
+      ],
+      "domain_ids": [
+        "D10"
+      ],
+      "graph_node": "F_TARGET",
+      "related_prior_ids": [
+        "DLR-C1-C087",
+        "DLR-C2-C024"
+      ],
+      "designation": "RESEARCH_DEFINITION"
+    },
+    {
+      "id": "DLR-C3-C023",
+      "name": "时间粒度",
+      "layer": "L6",
+      "entity_type": "研究概念",
+      "subject_reference_direction": "相对快慢、日时月及区间分别定义。",
+      "boundary": "仅研究定义和条件索引；非原书逐字定义或已验证预测法。",
+      "source_pages": [
+        233,
+        236
+      ],
+      "c3_sessions": [
+        523
+      ],
+      "domain_ids": [
+        "D08"
+      ],
+      "graph_node": "F_TARGET",
+      "related_prior_ids": [
+        "DLR-C1-C097",
+        "DLR-C2-C024"
+      ],
+      "designation": "RESEARCH_DEFINITION"
+    },
+    {
+      "id": "DLR-C3-C024",
+      "name": "应期触发条件",
+      "layer": "L7",
+      "entity_type": "研究概念",
+      "subject_reference_direction": "候选日期满足何条件；出旬、填实、同五行日不等价。",
+      "boundary": "仅研究定义和条件索引；非原书逐字定义或已验证预测法。",
+      "source_pages": [
+        235,
+        236
+      ],
+      "c3_sessions": [
+        523
+      ],
+      "domain_ids": [
+        "D08"
+      ],
+      "graph_node": "F_CONDITION",
+      "related_prior_ids": [
+        "DLR-C1-C074",
+        "DLR-C2-C024"
+      ],
+      "designation": "RESEARCH_DEFINITION"
+    },
+    {
+      "id": "DLR-C3-C025",
+      "name": "文书功能",
+      "layer": "L6",
+      "entity_type": "研究概念",
+      "subject_reference_direction": "申请、证明、通知、裁判等功能；文书出现不证批准或送达。",
+      "boundary": "仅研究定义和条件索引；非原书逐字定义或已验证预测法。",
+      "source_pages": [
+        264,
+        265
+      ],
+      "c3_sessions": [
+        530
+      ],
+      "domain_ids": [
+        "D11"
+      ],
+      "graph_node": "F_ROLE",
+      "related_prior_ids": [
+        "DLR-C1-C091",
+        "DLR-C2-C008"
+      ],
+      "designation": "RESEARCH_DEFINITION"
+    },
+    {
+      "id": "DLR-C3-C026",
+      "name": "结果与原因",
+      "layer": "L7",
+      "entity_type": "研究概念",
+      "subject_reference_direction": "达成与成因分开；谈判失败不证明对方动机。",
+      "boundary": "仅研究定义和条件索引；非原书逐字定义或已验证预测法。",
+      "source_pages": [
+        269,
+        269
+      ],
+      "c3_sessions": [
+        531
+      ],
+      "domain_ids": [
+        "D11"
+      ],
+      "graph_node": "F_PRED",
+      "related_prior_ids": [
+        "DLR-C1-C102",
+        "DLR-C2-C027"
+      ],
+      "designation": "RESEARCH_DEFINITION"
+    },
+    {
+      "id": "DLR-C3-C027",
+      "name": "行为干预",
+      "layer": "L7",
+      "entity_type": "研究概念",
+      "subject_reference_direction": "断语后采取的可能影响结果的行动；不回填事前。",
+      "boundary": "仅研究定义和条件索引；非原书逐字定义或已验证预测法。",
+      "source_pages": [
+        267,
+        267
+      ],
+      "c3_sessions": [
+        530
+      ],
+      "domain_ids": [
+        "D11"
+      ],
+      "graph_node": "I_INTERVENTION",
+      "related_prior_ids": [
+        "DLR-C1-C102",
+        "DLR-C2-C027"
+      ],
+      "designation": "RESEARCH_DEFINITION"
+    },
+    {
+      "id": "DLR-C3-C028",
+      "name": "反事实结果",
+      "layer": "L7",
+      "entity_type": "研究概念",
+      "subject_reference_direction": "另一行动条件下未观察结果；未购买不验证不中。",
+      "boundary": "仅研究定义和条件索引；非原书逐字定义或已验证预测法。",
+      "source_pages": [
+        233,
+        235
+      ],
+      "c3_sessions": [
+        523
+      ],
+      "domain_ids": [
+        "D08"
+      ],
+      "graph_node": "V_EVAL",
+      "related_prior_ids": [
+        "DLR-C1-C102",
+        "DLR-C2-C027"
+      ],
+      "designation": "RESEARCH_DEFINITION"
+    },
+    {
+      "id": "DLR-C3-C029",
+      "name": "书载反馈",
+      "layer": "L7",
+      "entity_type": "研究概念",
+      "subject_reference_direction": "书中记录结果；不自动是独立观察。",
+      "boundary": "仅研究定义和条件索引；非原书逐字定义或已验证预测法。",
+      "source_pages": [
+        268,
+        269
+      ],
+      "c3_sessions": [
+        531
+      ],
+      "domain_ids": [
+        "D11"
+      ],
+      "graph_node": "I_OUTCOME",
+      "related_prior_ids": [
+        "DLR-C1-C102",
+        "DLR-C2-C034"
+      ],
+      "designation": "RESEARCH_DEFINITION"
+    },
+    {
+      "id": "DLR-C3-C030",
+      "name": "独立反馈",
+      "layer": "L7",
+      "entity_type": "研究概念",
+      "subject_reference_direction": "可追溯且独立于解释形成的结果；仍须核对来源和时窗。",
+      "boundary": "仅研究定义和条件索引；非原书逐字定义或已验证预测法。",
+      "source_pages": [
+        268,
+        269
+      ],
+      "c3_sessions": [
+        531
+      ],
+      "domain_ids": [
+        "D11"
+      ],
+      "graph_node": "I_OUTCOME",
+      "related_prior_ids": [
+        "DLR-C1-C102",
+        "DLR-C2-C034"
+      ],
+      "designation": "RESEARCH_DEFINITION"
+    },
+    {
+      "id": "DLR-C3-C031",
+      "name": "事前冻结断语",
+      "layer": "L7",
+      "entity_type": "研究概念",
+      "subject_reference_direction": "事前固定输出、规则、输入、评价与时间戳；修订另测。",
+      "boundary": "仅研究定义和条件索引；非原书逐字定义或已验证预测法。",
+      "source_pages": [
+        264,
+        269
+      ],
+      "c3_sessions": [
+        530,
+        531
+      ],
+      "domain_ids": [
+        "D11"
+      ],
+      "graph_node": "F_PRED",
+      "related_prior_ids": [
+        "DLR-C1-C102",
+        "DLR-C2-C027"
+      ],
+      "designation": "RESEARCH_DEFINITION"
+    },
+    {
+      "id": "DLR-C3-C032",
+      "name": "案例证据簇",
+      "layer": "L7",
+      "entity_type": "研究概念",
+      "subject_reference_direction": "同事件来源断语反馈去重；例1/7同簇。",
+      "boundary": "仅研究定义和条件索引；非原书逐字定义或已验证预测法。",
+      "source_pages": [
+        263,
+        269
+      ],
+      "c3_sessions": [
+        529,
+        530,
+        531
+      ],
+      "domain_ids": [
+        "D11"
+      ],
+      "graph_node": "V_CLUSTER",
+      "related_prior_ids": [
+        "DLR-C1-C102",
+        "DLR-C2-C035"
+      ],
+      "designation": "RESEARCH_DEFINITION"
+    },
+    {
+      "id": "DLR-C3-C033",
+      "name": "课式结构簇",
+      "layer": "L7",
+      "entity_type": "研究概念",
+      "subject_reference_direction": "按明示核心与规则版本分组；同盘不等同事件。",
+      "boundary": "仅研究定义和条件索引；非原书逐字定义或已验证预测法。",
+      "source_pages": [
+        263,
+        269
+      ],
+      "c3_sessions": [
+        529,
+        530,
+        531
+      ],
+      "domain_ids": [
+        "D11"
+      ],
+      "graph_node": "V_CLUSTER",
+      "related_prior_ids": [
+        "DLR-C1-C021",
+        "DLR-C2-C035"
+      ],
+      "designation": "RESEARCH_DEFINITION"
+    },
+    {
+      "id": "DLR-C3-C034",
+      "name": "取数表",
+      "layer": "L6",
+      "entity_type": "研究概念",
+      "subject_reference_direction": "支数、五行生数或成数等候选表；不按反馈选择。",
+      "boundary": "仅研究定义和条件索引；非原书逐字定义或已验证预测法。",
+      "source_pages": [
+        268,
+        269
+      ],
+      "c3_sessions": [
+        531
+      ],
+      "domain_ids": [
+        "D11"
+      ],
+      "graph_node": "F_ROLE",
+      "related_prior_ids": [
+        "DLR-C1-C091",
+        "DLR-C2-C005"
+      ],
+      "designation": "RESEARCH_DEFINITION"
+    },
+    {
+      "id": "DLR-C3-C035",
+      "name": "计数对象",
+      "layer": "L6",
+      "entity_type": "研究概念",
+      "subject_reference_direction": "不同人、物、次数、人次及截止点预定；角色多不等人数多。",
+      "boundary": "仅研究定义和条件索引；非原书逐字定义或已验证预测法。",
+      "source_pages": [
+        268,
+        269
+      ],
+      "c3_sessions": [
+        531
+      ],
+      "domain_ids": [
+        "D11"
+      ],
+      "graph_node": "F_TARGET",
+      "related_prior_ids": [
+        "DLR-C1-C088",
+        "DLR-C2-C027"
+      ],
+      "designation": "RESEARCH_DEFINITION"
+    },
+    {
+      "id": "DLR-C3-C036",
+      "name": "群体交集",
+      "layer": "L6",
+      "entity_type": "研究概念",
+      "subject_reference_direction": "重叠成员数；并集为两组之和减交集；不是人数预测法。",
+      "boundary": "仅研究定义和条件索引；非原书逐字定义或已验证预测法。",
+      "source_pages": [
+        268,
+        269
+      ],
+      "c3_sessions": [
+        531
+      ],
+      "domain_ids": [
+        "D11"
+      ],
+      "graph_node": "F_TARGET",
+      "related_prior_ids": [
+        "DLR-C1-C088",
+        "DLR-C2-C035"
+      ],
+      "designation": "RESEARCH_DEFINITION"
+    }
+  ],
+  "annotations": [
+    {
+      "target_id": "DLR-C1-C088",
+      "source_pages": [
+        144,
+        147
+      ],
+      "c3_sessions": [
+        503
+      ],
+      "note": "现实主体、符号角色、受益对象分列",
+      "original_designation_unchanged": true
+    },
+    {
+      "target_id": "DLR-C1-C092",
+      "source_pages": [
+        155,
+        158
+      ],
+      "c3_sessions": [
+        506
+      ],
+      "note": "固定域与机动域分开",
+      "original_designation_unchanged": true
+    },
+    {
+      "target_id": "DLR-C1-C053",
+      "source_pages": [
+        264,
+        264
+      ],
+      "c3_sessions": [
+        530
+      ],
+      "note": "寅财帛类象不改其官鬼六亲",
+      "original_designation_unchanged": true
+    },
+    {
+      "target_id": "DLR-C1-C044",
+      "source_pages": [
+        264,
+        265
+      ],
+      "c3_sessions": [
+        530
+      ],
+      "note": "实际天将与本家借象分开",
+      "original_designation_unchanged": true
+    },
+    {
+      "target_id": "DLR-C1-C070",
+      "source_pages": [
+        264,
+        265
+      ],
+      "c3_sessions": [
+        530
+      ],
+      "note": "旬空与下一传落空同源",
+      "original_designation_unchanged": true
+    },
+    {
+      "target_id": "DLR-C1-C071",
+      "source_pages": [
+        264,
+        265
+      ],
+      "c3_sessions": [
+        530
+      ],
+      "note": "落空查地盘本宫；天空不是空亡",
+      "original_designation_unchanged": true
+    },
+    {
+      "target_id": "DLR-C1-C097",
+      "source_pages": [
+        219,
+        223
+      ],
+      "c3_sessions": [
+        520
+      ],
+      "note": "初中末过程角色不固定日数",
+      "original_designation_unchanged": true
+    },
+    {
+      "target_id": "DLR-C1-C098",
+      "source_pages": [
+        269,
+        269
+      ],
+      "c3_sessions": [
+        531
+      ],
+      "note": "干外支内与干我支彼不同绑定",
+      "original_designation_unchanged": true
+    },
+    {
+      "target_id": "DLR-C1-C100",
+      "source_pages": [
+        248,
+        251
+      ],
+      "c3_sessions": [
+        526
+      ],
+      "note": "制鬼化鬼分作用路径",
+      "original_designation_unchanged": true
+    },
+    {
+      "target_id": "DLR-C1-C101",
+      "source_pages": [
+        248,
+        251
+      ],
+      "c3_sessions": [
+        526
+      ],
+      "note": "整体气势与类神优先无统一权重",
+      "original_designation_unchanged": true
+    },
+    {
+      "target_id": "DLR-C1-C102",
+      "source_pages": [
+        268,
+        269
+      ],
+      "c3_sessions": [
+        531
+      ],
+      "note": "结构、条件、断语、反馈分账",
+      "original_designation_unchanged": true
+    },
+    {
+      "target_id": "DLR-C2-C012",
+      "source_pages": [
+        155,
+        158
+      ],
+      "c3_sessions": [
+        506
+      ],
+      "note": "显现需指定域",
+      "original_designation_unchanged": true
+    },
+    {
+      "target_id": "DLR-C2-C024",
+      "source_pages": [
+        235,
+        236
+      ],
+      "c3_sessions": [
+        523
+      ],
+      "note": "应期预定时窗单位触发",
+      "original_designation_unchanged": true
+    },
+    {
+      "target_id": "DLR-C2-C027",
+      "source_pages": [
+        264,
+        269
+      ],
+      "c3_sessions": [
+        530,
+        531
+      ],
+      "note": "子目标增加阶段、粒度与评价主体",
+      "original_designation_unchanged": true
+    },
+    {
+      "target_id": "DLR-C2-C035",
+      "source_pages": [
+        263,
+        269
+      ],
+      "c3_sessions": [
+        529,
+        530,
+        531
+      ],
+      "note": "同源依赖与案例簇结构簇分别处理",
+      "original_designation_unchanged": true
+    },
+    {
+      "target_id": "DLR-C2-C043",
+      "source_pages": [
+        219,
+        221
+      ],
+      "c3_sessions": [
+        520
+      ],
+      "note": "行年未知不等已知不入域",
+      "original_designation_unchanged": true
+    }
+  ],
+  "domain_index": [
+    {
+      "domain_id": "D01",
+      "existing_synthesis_paths": [
+        "study/SESSION-0244-JINZHEN-VOL4-HOUSE-GEOMANCY-CROSS-DOMAIN-R1.md"
+      ],
+      "related_concept_ids": [
+        "DLR-C3-C001",
+        "DLR-C3-C013",
+        "DLR-C1-C087",
+        "DLR-C1-C088",
+        "DLR-C1-C089",
+        "DLR-C1-C090",
+        "DLR-C1-C091",
+        "DLR-C1-C092",
+        "DLR-C2-C001",
+        "DLR-C2-C010",
+        "DLR-C2-C027",
+        "DLR-C3-C002",
+        "DLR-C3-C007",
+        "DLR-C3-C022",
+        "DLR-C3-C031"
+      ]
+    },
+    {
+      "domain_id": "D02",
+      "existing_synthesis_paths": [
+        "study/SESSION-0244-JINZHEN-VOL4-HOUSE-GEOMANCY-CROSS-DOMAIN-R1.md"
+      ],
+      "related_concept_ids": [
+        "DLR-C3-C009",
+        "DLR-C3-C010",
+        "DLR-C3-C011",
+        "DLR-C1-C087",
+        "DLR-C1-C088",
+        "DLR-C1-C089",
+        "DLR-C1-C090",
+        "DLR-C1-C091",
+        "DLR-C1-C092",
+        "DLR-C2-C001",
+        "DLR-C2-C010",
+        "DLR-C2-C027",
+        "DLR-C3-C002",
+        "DLR-C3-C007",
+        "DLR-C3-C013",
+        "DLR-C3-C022",
+        "DLR-C3-C031"
+      ]
+    },
+    {
+      "domain_id": "D03",
+      "existing_synthesis_paths": [
+        "study/SESSION-0268-JINZHEN-VOL4-PREGNANCY-SYNTHESIS-THREE-DOMAIN-TRANSFER-R1.md"
+      ],
+      "related_concept_ids": [
+        "DLR-C3-C020",
+        "DLR-C1-C087",
+        "DLR-C1-C088",
+        "DLR-C1-C089",
+        "DLR-C1-C090",
+        "DLR-C1-C091",
+        "DLR-C1-C092",
+        "DLR-C2-C001",
+        "DLR-C2-C010",
+        "DLR-C2-C027",
+        "DLR-C3-C002",
+        "DLR-C3-C007",
+        "DLR-C3-C013",
+        "DLR-C3-C022",
+        "DLR-C3-C031"
+      ]
+    },
+    {
+      "domain_id": "D04",
+      "existing_synthesis_paths": [
+        "study/SESSION-0288-JINZHEN-VOL4-CAREER-RULE-SYNTHESIS-FOUR-DOMAIN-TRANSFER-R1.md"
+      ],
+      "related_concept_ids": [
+        "DLR-C1-C087",
+        "DLR-C1-C088",
+        "DLR-C1-C089",
+        "DLR-C1-C090",
+        "DLR-C1-C091",
+        "DLR-C1-C092",
+        "DLR-C2-C001",
+        "DLR-C2-C010",
+        "DLR-C2-C027",
+        "DLR-C3-C002",
+        "DLR-C3-C007",
+        "DLR-C3-C013",
+        "DLR-C3-C022",
+        "DLR-C3-C031"
+      ]
+    },
+    {
+      "domain_id": "D05",
+      "existing_synthesis_paths": [
+        "study/SESSION-0319-JINZHEN-VOL4-OCCUPATION-SYNTHESIS-FIVE-DOMAIN-TRANSFER-R1.md"
+      ],
+      "related_concept_ids": [
+        "DLR-C3-C006",
+        "DLR-C1-C087",
+        "DLR-C1-C088",
+        "DLR-C1-C089",
+        "DLR-C1-C090",
+        "DLR-C1-C091",
+        "DLR-C1-C092",
+        "DLR-C2-C001",
+        "DLR-C2-C010",
+        "DLR-C2-C027",
+        "DLR-C3-C002",
+        "DLR-C3-C007",
+        "DLR-C3-C013",
+        "DLR-C3-C022",
+        "DLR-C3-C031"
+      ]
+    },
+    {
+      "domain_id": "D06",
+      "existing_synthesis_paths": [
+        "study/SESSION-0328-JINZHEN-VOL4-EXAM-SYNTHESIS-SIX-DOMAIN-TRANSFER-R1.md"
+      ],
+      "related_concept_ids": [
+        "DLR-C1-C087",
+        "DLR-C1-C088",
+        "DLR-C1-C089",
+        "DLR-C1-C090",
+        "DLR-C1-C091",
+        "DLR-C1-C092",
+        "DLR-C2-C001",
+        "DLR-C2-C010",
+        "DLR-C2-C027",
+        "DLR-C3-C002",
+        "DLR-C3-C007",
+        "DLR-C3-C013",
+        "DLR-C3-C022",
+        "DLR-C3-C031"
+      ]
+    },
+    {
+      "domain_id": "D07",
+      "existing_synthesis_paths": [
+        "study/SESSION-0346-JINZHEN-VOL4-TRAVEL-SYNTHESIS-SEVEN-DOMAIN-TRANSFER-R1.md"
+      ],
+      "related_concept_ids": [
+        "DLR-C3-C012",
+        "DLR-C3-C017",
+        "DLR-C1-C087",
+        "DLR-C1-C088",
+        "DLR-C1-C089",
+        "DLR-C1-C090",
+        "DLR-C1-C091",
+        "DLR-C1-C092",
+        "DLR-C2-C001",
+        "DLR-C2-C010",
+        "DLR-C2-C027",
+        "DLR-C3-C002",
+        "DLR-C3-C007",
+        "DLR-C3-C013",
+        "DLR-C3-C022",
+        "DLR-C3-C031"
+      ]
+    },
+    {
+      "domain_id": "D08",
+      "existing_synthesis_paths": [
+        "study/SESSION-0358-JINZHEN-VOL4-MARKET-SYNTHESIS-EIGHT-DOMAIN-TRANSFER-R1.md"
+      ],
+      "related_concept_ids": [
+        "DLR-C3-C016",
+        "DLR-C3-C023",
+        "DLR-C3-C024",
+        "DLR-C3-C028",
+        "DLR-C1-C087",
+        "DLR-C1-C088",
+        "DLR-C1-C089",
+        "DLR-C1-C090",
+        "DLR-C1-C091",
+        "DLR-C1-C092",
+        "DLR-C2-C001",
+        "DLR-C2-C010",
+        "DLR-C2-C027",
+        "DLR-C3-C002",
+        "DLR-C3-C007",
+        "DLR-C3-C013",
+        "DLR-C3-C022",
+        "DLR-C3-C031"
+      ]
+    },
+    {
+      "domain_id": "D09",
+      "existing_synthesis_paths": [
+        "study/SESSION-0394-JINZHEN-VOL4-LITIGATION-KNOWLEDGE-RECONSTRUCTION-R1.md",
+        "study/SESSION-0395-JINZHEN-VOL4-LITIGATION-NINE-DOMAIN-TRANSFER-R1.md"
+      ],
+      "related_concept_ids": [
+        "DLR-C3-C014",
+        "DLR-C3-C015",
+        "DLR-C3-C019",
+        "DLR-C1-C087",
+        "DLR-C1-C088",
+        "DLR-C1-C089",
+        "DLR-C1-C090",
+        "DLR-C1-C091",
+        "DLR-C1-C092",
+        "DLR-C2-C001",
+        "DLR-C2-C010",
+        "DLR-C2-C027",
+        "DLR-C3-C002",
+        "DLR-C3-C007",
+        "DLR-C3-C013",
+        "DLR-C3-C022",
+        "DLR-C3-C031"
+      ]
+    },
+    {
+      "domain_id": "D10",
+      "existing_synthesis_paths": [
+        "study/SESSION-0419-JINZHEN-VOL4-DISEASE-KNOWLEDGE-RECONSTRUCTION-R1.md",
+        "study/SESSION-0420-JINZHEN-VOL4-DISEASE-TEN-DOMAIN-TRANSFER-R1.md"
+      ],
+      "related_concept_ids": [
+        "DLR-C3-C003",
+        "DLR-C3-C004",
+        "DLR-C3-C005",
+        "DLR-C3-C008",
+        "DLR-C3-C022",
+        "DLR-C1-C087",
+        "DLR-C1-C088",
+        "DLR-C1-C089",
+        "DLR-C1-C090",
+        "DLR-C1-C091",
+        "DLR-C1-C092",
+        "DLR-C2-C001",
+        "DLR-C2-C010",
+        "DLR-C2-C027",
+        "DLR-C3-C002",
+        "DLR-C3-C007",
+        "DLR-C3-C013",
+        "DLR-C3-C031"
+      ]
+    },
+    {
+      "domain_id": "D11",
+      "existing_synthesis_paths": [
+        "study/SESSION-0435-JINZHEN-VOL4-MISC-RECONSTRUCTION-ELEVEN-DOMAIN-TRANSFER-R1.md"
+      ],
+      "related_concept_ids": [
+        "DLR-C3-C002",
+        "DLR-C3-C007",
+        "DLR-C3-C018",
+        "DLR-C3-C021",
+        "DLR-C3-C025",
+        "DLR-C3-C026",
+        "DLR-C3-C027",
+        "DLR-C3-C029",
+        "DLR-C3-C030",
+        "DLR-C3-C031",
+        "DLR-C3-C032",
+        "DLR-C3-C033",
+        "DLR-C3-C034",
+        "DLR-C3-C035",
+        "DLR-C3-C036",
+        "DLR-C1-C087",
+        "DLR-C1-C088",
+        "DLR-C1-C089",
+        "DLR-C1-C090",
+        "DLR-C1-C091",
+        "DLR-C1-C092",
+        "DLR-C2-C001",
+        "DLR-C2-C010",
+        "DLR-C2-C027",
+        "DLR-C3-C013",
+        "DLR-C3-C022"
+      ]
+    }
+  ],
+  "validation": {
+    "ids_and_names_unique": true,
+    "prior_refs_valid": true,
+    "page_batch_domain_graph_layer_refs_valid": true,
+    "domain_synthesis_refs_valid": true,
+    "prior_designations_preserved": true
+  },
+  "limitations": "概念级索引，非完整古诀词典、古籍校勘、预测验证或生产实现。引用C3已有研习档，不是本轮重开原页。"
+}
