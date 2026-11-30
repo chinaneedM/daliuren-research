@@ -1,0 +1,1994 @@
+{
+  "schema": "DLR-JINZHEN-C3-RULE-DELTA-R1",
+  "baseline_head": "db6a3be3154903cff2a0aa98a8654d8ea93c3009",
+  "source_id": "DLR-SRC-0001",
+  "base_rule_indexes": [
+    "study/JINZHEN-C1-RULE-INDEX-R1.json",
+    "study/JINZHEN-C2-RULE-INDEX-DELTA-R1.json"
+  ],
+  "concept_indexes": [
+    "study/JINZHEN-C1-CONCEPT-REFERENCE-INDEX-R1.json",
+    "study/JINZHEN-C2-CONCEPT-REFERENCE-DELTA-R1.json",
+    "study/JINZHEN-C3-CONCEPT-REFERENCE-DELTA-R1.json"
+  ],
+  "framework": "study/JINZHEN-C3-KNOWLEDGE-FRAMEWORK-R1.json",
+  "counts": {
+    "base": 106,
+    "added": 29,
+    "combined": 135,
+    "new_concepts_linked": 36,
+    "domains": 11,
+    "by_kind": {
+      "RESEARCH_HYPOTHESIS": 9,
+      "STRUCTURAL_CANDIDATE": 6,
+      "TRADITIONAL_INTERPRETATION": 14
+    }
+  },
+  "entries": [
+    {
+      "id": "DLR-C3-R001",
+      "name": "占类目标及阶段冻结",
+      "kind": "RESEARCH_HYPOTHESIS",
+      "layer": "L6",
+      "domain_ids": [
+        "D01",
+        "D11"
+      ],
+      "source_pages": [
+        144,
+        269
+      ],
+      "c3_sessions": [
+        503,
+        504,
+        505,
+        506,
+        507,
+        508,
+        509,
+        510,
+        511,
+        512,
+        513,
+        514,
+        515,
+        516,
+        517,
+        518,
+        519,
+        520,
+        521,
+        522,
+        523,
+        524,
+        525,
+        526,
+        527,
+        528,
+        529,
+        530,
+        531
+      ],
+      "concept_ids": [
+        "DLR-C3-C001",
+        "DLR-C3-C002",
+        "DLR-C3-C007",
+        "DLR-C3-C008",
+        "DLR-C3-C013",
+        "DLR-C3-C022",
+        "DLR-C3-C023",
+        "DLR-C3-C031",
+        "DLR-C1-C087",
+        "DLR-C2-C027",
+        "DLR-C1-C097",
+        "DLR-C1-C088",
+        "DLR-C2-C001",
+        "DLR-C2-C024",
+        "DLR-C1-C102"
+      ],
+      "related_prior_rule_ids": [
+        "DLR-C1-R056"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0059",
+        "DLR-OPEN-0093",
+        "DLR-OPEN-0103"
+      ],
+      "inputs": "原问、主体、已知背景、时间窗、评价粒度",
+      "rule_or_condition": "解释前按领域及可观察阶段登记，允许多标签，保存已知与未知",
+      "output": "冻结目标及评价字段",
+      "exceptions_and_limits": "阶段不是三传固定映射；不得事后改问",
+      "example_or_counterexample": "签证批准与签发分开",
+      "evidence_status": "C3_ARCHIVED_REVIEW_AND_EXISTING_SYNTHESIS",
+      "implementation_status": "RESEARCH_ONLY",
+      "verification_status": "PROPOSED",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "version_scope": "C3_R1_RESEARCH_INDEX",
+      "dependencies_note": "继承所列前序规则；仅按显式条件应用，不将关联当作必需输入或独立证据。"
+    },
+    {
+      "id": "DLR-C3-R002",
+      "name": "代占主体及角色显式绑定",
+      "kind": "RESEARCH_HYPOTHESIS",
+      "layer": "L6",
+      "domain_ids": [
+        "D10"
+      ],
+      "source_pages": [
+        261,
+        262
+      ],
+      "c3_sessions": [
+        529
+      ],
+      "concept_ids": [
+        "DLR-C3-C003",
+        "DLR-C3-C004",
+        "DLR-C3-C005",
+        "DLR-C3-C013",
+        "DLR-C3-C014",
+        "DLR-C1-C088",
+        "DLR-C2-C001",
+        "DLR-C2-C026",
+        "DLR-C1-C100",
+        "DLR-C2-C035"
+      ],
+      "related_prior_rule_ids": [
+        "DLR-C2-R030"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0099",
+        "DLR-OPEN-0102"
+      ],
+      "inputs": "占问者、被占者、关系、规则版本",
+      "rule_or_condition": "分别保存现实角色、干支角色及六亲计算参照；未知保留",
+      "output": "角色候选及缺失状态",
+      "exceptions_and_limits": "不能从已知结果倒选关系；非现实健康判断",
+      "example_or_counterexample": "行年空白不填",
+      "evidence_status": "C3_ARCHIVED_REVIEW_AND_EXISTING_SYNTHESIS",
+      "implementation_status": "RESEARCH_ONLY",
+      "verification_status": "PROPOSED",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "version_scope": "C3_R1_RESEARCH_INDEX",
+      "dependencies_note": "继承所列前序规则；仅按显式条件应用，不将关联当作必需输入或独立证据。"
+    },
+    {
+      "id": "DLR-C3-R003",
+      "name": "现代属性与类象候选映射",
+      "kind": "RESEARCH_HYPOTHESIS",
+      "layer": "L6",
+      "domain_ids": [
+        "D05"
+      ],
+      "source_pages": [
+        198,
+        214
+      ],
+      "c3_sessions": [
+        515,
+        516,
+        517,
+        518
+      ],
+      "concept_ids": [
+        "DLR-C3-C006",
+        "DLR-C3-C007",
+        "DLR-C3-C008",
+        "DLR-C3-C025",
+        "DLR-C1-C091",
+        "DLR-C2-C005",
+        "DLR-C1-C087",
+        "DLR-C2-C027",
+        "DLR-C2-C008"
+      ],
+      "related_prior_rule_ids": [
+        "DLR-C2-R004"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0078",
+        "DLR-OPEN-0079"
+      ],
+      "inputs": "现实对象、功能、属性、传统象义来源",
+      "rule_or_condition": "生成多对多候选并记录语义桥、必要条件及反例；已知属性不计识别",
+      "output": "属性候选及证据层",
+      "exceptions_and_limits": "不以职业名称推资质或能力；无验证权重",
+      "example_or_counterexample": "岗位名称与实际职责不同",
+      "evidence_status": "C3_ARCHIVED_REVIEW_AND_EXISTING_SYNTHESIS",
+      "implementation_status": "RESEARCH_ONLY",
+      "verification_status": "PROPOSED",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "version_scope": "C3_R1_RESEARCH_INDEX",
+      "dependencies_note": "继承所列前序规则；仅按显式条件应用，不将关联当作必需输入或独立证据。"
+    },
+    {
+      "id": "DLR-C3-R004",
+      "name": "固定机动搜索域及顺位",
+      "kind": "STRUCTURAL_CANDIDATE",
+      "layer": "L6",
+      "domain_ids": [
+        "D02",
+        "D07"
+      ],
+      "source_pages": [
+        155,
+        228
+      ],
+      "c3_sessions": [
+        506,
+        507,
+        508,
+        509,
+        510,
+        511,
+        512,
+        513,
+        514,
+        515,
+        516,
+        517,
+        518,
+        519,
+        520,
+        521
+      ],
+      "concept_ids": [
+        "DLR-C3-C010",
+        "DLR-C3-C011",
+        "DLR-C3-C012",
+        "DLR-C3-C016",
+        "DLR-C3-C018",
+        "DLR-C1-C092",
+        "DLR-C2-C012",
+        "DLR-C2-C043",
+        "DLR-C1-C102",
+        "DLR-C2-C033"
+      ],
+      "related_prior_rule_ids": [
+        "DLR-C2-R009"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0067",
+        "DLR-OPEN-0086"
+      ],
+      "inputs": "占类、类神类别、全盘及课传年命坐标",
+      "rule_or_condition": "规则指定固定域或机动域；先标存在/域内/未知，再按明示顺位查找",
+      "output": "候选集、命中范围与缺项",
+      "exceptions_and_limits": "优先不等硬排除；域外不等不存在",
+      "example_or_counterexample": "舆地固定八将与行人后备候选",
+      "evidence_status": "C3_ARCHIVED_REVIEW_AND_EXISTING_SYNTHESIS",
+      "implementation_status": "RESEARCH_ONLY",
+      "verification_status": "PARTIAL_OR_UNVALIDATED",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "version_scope": "C3_R1_RESEARCH_INDEX",
+      "dependencies_note": "继承所列前序规则；仅按显式条件应用，不将关联当作必需输入或独立证据。"
+    },
+    {
+      "id": "DLR-C3-R005",
+      "name": "有向作用端点与路径",
+      "kind": "STRUCTURAL_CANDIDATE",
+      "layer": "L4",
+      "domain_ids": [
+        "D09"
+      ],
+      "source_pages": [
+        241,
+        251
+      ],
+      "c3_sessions": [
+        524,
+        525,
+        526
+      ],
+      "concept_ids": [
+        "DLR-C3-C014",
+        "DLR-C3-C015",
+        "DLR-C3-C016",
+        "DLR-C3-C020",
+        "DLR-C1-C100",
+        "DLR-C2-C035",
+        "DLR-C2-C015",
+        "DLR-C1-C102",
+        "DLR-C2-C033",
+        "DLR-C2-C034"
+      ],
+      "related_prior_rule_ids": [
+        "DLR-C2-R021"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0095",
+        "DLR-OPEN-0096",
+        "DLR-OPEN-0097"
+      ],
+      "inputs": "源、目标、坐标、五行及作用域",
+      "rule_or_condition": "直接克制与两段相生分别表示；每边单独验条件，不能以共现替代",
+      "output": "有向关系候选与路径",
+      "exceptions_and_limits": "关系存在不保证实际作用或吉凶；不自动传播全部关系",
+      "example_or_counterexample": "子孙制鬼与父母化鬼不同",
+      "evidence_status": "C3_ARCHIVED_REVIEW_AND_EXISTING_SYNTHESIS",
+      "implementation_status": "RESEARCH_ONLY",
+      "verification_status": "PARTIAL_OR_UNVALIDATED",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "version_scope": "C3_R1_RESEARCH_INDEX",
+      "dependencies_note": "继承所列前序规则；仅按显式条件应用，不将关联当作必需输入或独立证据。"
+    },
+    {
+      "id": "DLR-C3-R006",
+      "name": "条件量词与四态判定",
+      "kind": "RESEARCH_HYPOTHESIS",
+      "layer": "L7",
+      "domain_ids": [
+        "D07",
+        "D11"
+      ],
+      "source_pages": [
+        219,
+        269
+      ],
+      "c3_sessions": [
+        520,
+        521,
+        522,
+        523,
+        524,
+        525,
+        526,
+        527,
+        528,
+        529,
+        530,
+        531
+      ],
+      "concept_ids": [
+        "DLR-C3-C016",
+        "DLR-C3-C017",
+        "DLR-C3-C018",
+        "DLR-C3-C021",
+        "DLR-C1-C102",
+        "DLR-C2-C033",
+        "DLR-C2-C043",
+        "DLR-C2-C034"
+      ],
+      "related_prior_rule_ids": [
+        "DLR-C1-R068"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0087",
+        "DLR-OPEN-0104",
+        "DLR-OPEN-0105"
+      ],
+      "inputs": "条件表达式、输入值、适用域",
+      "rule_or_condition": "真/假/未知/不适用分列；合取析取未明时并存版本，不按缺失判假",
+      "output": "条件记录、未知原因",
+      "exceptions_and_limits": "未提出统一传统判决逻辑；不适用不等失败",
+      "example_or_counterexample": "行年未知与不入域分开",
+      "evidence_status": "C3_ARCHIVED_REVIEW_AND_EXISTING_SYNTHESIS",
+      "implementation_status": "RESEARCH_ONLY",
+      "verification_status": "PROPOSED",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "version_scope": "C3_R1_RESEARCH_INDEX",
+      "dependencies_note": "继承所列前序规则；仅按显式条件应用，不将关联当作必需输入或独立证据。"
+    },
+    {
+      "id": "DLR-C3-R007",
+      "name": "竞争解释与弃判",
+      "kind": "RESEARCH_HYPOTHESIS",
+      "layer": "L7",
+      "domain_ids": [
+        "D03",
+        "D09"
+      ],
+      "source_pages": [
+        179,
+        251
+      ],
+      "c3_sessions": [
+        512,
+        513,
+        514,
+        515,
+        516,
+        517,
+        518,
+        519,
+        520,
+        521,
+        522,
+        523,
+        524,
+        525,
+        526
+      ],
+      "concept_ids": [
+        "DLR-C3-C019",
+        "DLR-C3-C020",
+        "DLR-C3-C021",
+        "DLR-C3-C013",
+        "DLR-C3-C022",
+        "DLR-C1-C088",
+        "DLR-C2-C001",
+        "DLR-C1-C101",
+        "DLR-C2-C034",
+        "DLR-C1-C100",
+        "DLR-C1-C102",
+        "DLR-C1-C087",
+        "DLR-C2-C024"
+      ],
+      "related_prior_rule_ids": [
+        "DLR-C1-R068"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0070",
+        "DLR-OPEN-0075",
+        "DLR-OPEN-0096"
+      ],
+      "inputs": "候选断语及其条件、主体、目标、时窗",
+      "rule_or_condition": "同主体同目标同时窗且结论互斥才列竞争；无明确规则则保留或弃判",
+      "output": "竞争集及弃判理由",
+      "exceptions_and_limits": "不同阶段可能并存，不得事后改阶段；不赋权重",
+      "example_or_counterexample": "类神与整体气势竞争",
+      "evidence_status": "C3_ARCHIVED_REVIEW_AND_EXISTING_SYNTHESIS",
+      "implementation_status": "RESEARCH_ONLY",
+      "verification_status": "PROPOSED",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "version_scope": "C3_R1_RESEARCH_INDEX",
+      "dependencies_note": "继承所列前序规则；仅按显式条件应用，不将关联当作必需输入或独立证据。"
+    },
+    {
+      "id": "DLR-C3-R008",
+      "name": "应期窗口与候选触发",
+      "kind": "RESEARCH_HYPOTHESIS",
+      "layer": "L6",
+      "domain_ids": [
+        "D07",
+        "D08"
+      ],
+      "source_pages": [
+        219,
+        236
+      ],
+      "c3_sessions": [
+        520,
+        521,
+        522,
+        523
+      ],
+      "concept_ids": [
+        "DLR-C3-C022",
+        "DLR-C3-C023",
+        "DLR-C3-C024",
+        "DLR-C3-C002",
+        "DLR-C1-C097",
+        "DLR-C2-C027",
+        "DLR-C1-C087",
+        "DLR-C2-C024",
+        "DLR-C1-C074"
+      ],
+      "related_prior_rule_ids": [
+        "DLR-C2-R018"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0088",
+        "DLR-OPEN-0093"
+      ],
+      "inputs": "起点、截止、历法口径、候选触发条件",
+      "rule_or_condition": "将相对快慢、日期与区间分别列出；记录冲合、填实、出旬等不同条件",
+      "output": "时间候选与未决条件",
+      "exceptions_and_limits": "不得按反馈选择日期；月内需固定口径",
+      "example_or_counterexample": "次交易日与数月后不能混用",
+      "evidence_status": "C3_ARCHIVED_REVIEW_AND_EXISTING_SYNTHESIS",
+      "implementation_status": "RESEARCH_ONLY",
+      "verification_status": "PROPOSED",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "version_scope": "C3_R1_RESEARCH_INDEX",
+      "dependencies_note": "继承所列前序规则；仅按显式条件应用，不将关联当作必需输入或独立证据。"
+    },
+    {
+      "id": "DLR-C3-R009",
+      "name": "文书功能与事件效力分离",
+      "kind": "RESEARCH_HYPOTHESIS",
+      "layer": "L6",
+      "domain_ids": [
+        "D06",
+        "D09",
+        "D11"
+      ],
+      "source_pages": [
+        214,
+        265
+      ],
+      "c3_sessions": [
+        518,
+        519,
+        520,
+        521,
+        522,
+        523,
+        524,
+        525,
+        526,
+        527,
+        528,
+        529,
+        530
+      ],
+      "concept_ids": [
+        "DLR-C3-C025",
+        "DLR-C3-C002",
+        "DLR-C3-C007",
+        "DLR-C3-C026",
+        "DLR-C1-C097",
+        "DLR-C2-C027",
+        "DLR-C1-C087",
+        "DLR-C1-C091",
+        "DLR-C2-C008",
+        "DLR-C1-C102"
+      ],
+      "related_prior_rule_ids": [
+        "DLR-C2-R007"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0083",
+        "DLR-OPEN-0085",
+        "DLR-OPEN-0095",
+        "DLR-OPEN-0103"
+      ],
+      "inputs": "文书候选、机构、角色、事件阶段",
+      "rule_or_condition": "分别记录申请、通知、裁判、签发等功能及送达/生效条件",
+      "output": "功能候选及阶段输出",
+      "exceptions_and_limits": "朱雀或天空出现不证批准、内容或效力",
+      "example_or_counterexample": "通知送达不等录取",
+      "evidence_status": "C3_ARCHIVED_REVIEW_AND_EXISTING_SYNTHESIS",
+      "implementation_status": "RESEARCH_ONLY",
+      "verification_status": "PROPOSED",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "version_scope": "C3_R1_RESEARCH_INDEX",
+      "dependencies_note": "继承所列前序规则；仅按显式条件应用，不将关联当作必需输入或独立证据。"
+    },
+    {
+      "id": "DLR-C3-R010",
+      "name": "断语与行为干预分账",
+      "kind": "RESEARCH_HYPOTHESIS",
+      "layer": "L7",
+      "domain_ids": [
+        "D08",
+        "D11"
+      ],
+      "source_pages": [
+        233,
+        267
+      ],
+      "c3_sessions": [
+        523,
+        524,
+        525,
+        526,
+        527,
+        528,
+        529,
+        530
+      ],
+      "concept_ids": [
+        "DLR-C3-C026",
+        "DLR-C3-C027",
+        "DLR-C3-C028",
+        "DLR-C3-C029",
+        "DLR-C3-C030",
+        "DLR-C3-C031",
+        "DLR-C1-C102",
+        "DLR-C2-C027",
+        "DLR-C2-C034"
+      ],
+      "related_prior_rule_ids": [
+        "DLR-C1-R069"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0091",
+        "DLR-OPEN-0092",
+        "DLR-OPEN-0103"
+      ],
+      "inputs": "冻结断语、行动时间、实际观察",
+      "rule_or_condition": "记录断语后行动及结果，不推未观察反事实；分别评价事前未知目标",
+      "output": "干预记录及评价限制",
+      "exceptions_and_limits": "未买不验证不中；换货协助后的结果不能验证未干预情形",
+      "example_or_counterexample": "原问与反馈分别存",
+      "evidence_status": "C3_ARCHIVED_REVIEW_AND_EXISTING_SYNTHESIS",
+      "implementation_status": "RESEARCH_ONLY",
+      "verification_status": "PROPOSED",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "version_scope": "C3_R1_RESEARCH_INDEX",
+      "dependencies_note": "继承所列前序规则；仅按显式条件应用，不将关联当作必需输入或独立证据。"
+    },
+    {
+      "id": "DLR-C3-R011",
+      "name": "证据簇与课式簇去重",
+      "kind": "RESEARCH_HYPOTHESIS",
+      "layer": "L7",
+      "domain_ids": [
+        "D11"
+      ],
+      "source_pages": [
+        263,
+        269
+      ],
+      "c3_sessions": [
+        529,
+        530,
+        531
+      ],
+      "concept_ids": [
+        "DLR-C3-C029",
+        "DLR-C3-C030",
+        "DLR-C3-C031",
+        "DLR-C3-C032",
+        "DLR-C3-C033",
+        "DLR-C1-C102",
+        "DLR-C2-C034",
+        "DLR-C2-C027",
+        "DLR-C2-C035",
+        "DLR-C1-C021"
+      ],
+      "related_prior_rule_ids": [
+        "DLR-C2-R026"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0103",
+        "DLR-OPEN-0105"
+      ],
+      "inputs": "事件、时间、来源、盘式、原问、断语、反馈",
+      "rule_or_condition": "同一事件的重复记载归证据簇，另按版本和核心输入分结构簇",
+      "output": "分组键及重复标记",
+      "exceptions_and_limits": "同核心不同事件非重复；不同事件也不必统计独立",
+      "example_or_counterexample": "例1/7同簇，p196与p269仅同核心",
+      "evidence_status": "C3_ARCHIVED_REVIEW_AND_EXISTING_SYNTHESIS",
+      "implementation_status": "RESEARCH_ONLY",
+      "verification_status": "PROPOSED",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "version_scope": "C3_R1_RESEARCH_INDEX",
+      "dependencies_note": "继承所列前序规则；仅按显式条件应用，不将关联当作必需输入或独立证据。"
+    },
+    {
+      "id": "DLR-C3-R012",
+      "name": "取数表与计数集合约束",
+      "kind": "STRUCTURAL_CANDIDATE",
+      "layer": "L6",
+      "domain_ids": [
+        "D11"
+      ],
+      "source_pages": [
+        268,
+        269
+      ],
+      "c3_sessions": [
+        531
+      ],
+      "concept_ids": [
+        "DLR-C3-C034",
+        "DLR-C3-C035",
+        "DLR-C3-C036",
+        "DLR-C3-C007",
+        "DLR-C1-C087",
+        "DLR-C2-C027",
+        "DLR-C1-C091",
+        "DLR-C2-C005",
+        "DLR-C1-C088",
+        "DLR-C2-C035"
+      ],
+      "related_prior_rule_ids": [
+        "DLR-C1-R067"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0105"
+      ],
+      "inputs": "数表、所选位置、运算、计数集合及截止点",
+      "rule_or_condition": "数表和位置事前固定；若A/B为人数集合，并集=A+B-交集",
+      "output": "数值候选和交集未知项",
+      "exceptions_and_limits": "群体互斥未证不直接相加；不推真实人数",
+      "example_or_counterexample": "书载13可由多候选得到",
+      "evidence_status": "C3_ARCHIVED_REVIEW_AND_EXISTING_SYNTHESIS",
+      "implementation_status": "RESEARCH_ONLY",
+      "verification_status": "PARTIAL_OR_UNVALIDATED",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "version_scope": "C3_R1_RESEARCH_INDEX",
+      "dependencies_note": "继承所列前序规则；仅按显式条件应用，不将关联当作必需输入或独立证据。"
+    },
+    {
+      "id": "DLR-C3-R013",
+      "name": "家宅角色及邻位候选",
+      "kind": "TRADITIONAL_INTERPRETATION",
+      "layer": "L7",
+      "domain_ids": [
+        "D01"
+      ],
+      "source_pages": [
+        144,
+        148
+      ],
+      "c3_sessions": [
+        503
+      ],
+      "concept_ids": [
+        "DLR-C3-C009",
+        "DLR-C3-C013",
+        "DLR-C3-C016",
+        "DLR-C1-C098",
+        "DLR-C2-C002",
+        "DLR-C1-C088",
+        "DLR-C2-C001",
+        "DLR-C1-C102",
+        "DLR-C2-C033"
+      ],
+      "related_prior_rule_ids": [
+        "DLR-C1-R057"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0059",
+        "DLR-OPEN-0061"
+      ],
+      "inputs": "占问目标、日干日支、四课上神及方向",
+      "rule_or_condition": "宅况干人支宅，迁居干旧支新；邻位按书内第二/第四课及异派分列",
+      "output": "宅、邻、前后角色候选",
+      "exceptions_and_limits": "排版不能证明物理方位；不跨域套用",
+      "example_or_counterexample": "左右邻两派",
+      "evidence_status": "C3_ARCHIVED_REVIEW_AND_EXISTING_SYNTHESIS",
+      "implementation_status": "RESEARCH_ONLY",
+      "verification_status": "PARTIAL_OR_UNVALIDATED",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "version_scope": "C3_R1_RESEARCH_INDEX",
+      "dependencies_note": "继承所列前序规则；仅按显式条件应用，不将关联当作必需输入或独立证据。"
+    },
+    {
+      "id": "DLR-C3-R014",
+      "name": "家宅利人与宅体评价分离",
+      "kind": "TRADITIONAL_INTERPRETATION",
+      "layer": "L7",
+      "domain_ids": [
+        "D01"
+      ],
+      "source_pages": [
+        145,
+        152
+      ],
+      "c3_sessions": [
+        503,
+        504
+      ],
+      "concept_ids": [
+        "DLR-C3-C013",
+        "DLR-C3-C014",
+        "DLR-C3-C020",
+        "DLR-C1-C088",
+        "DLR-C2-C001",
+        "DLR-C1-C100",
+        "DLR-C2-C035",
+        "DLR-C2-C034"
+      ],
+      "related_prior_rule_ids": [
+        "DLR-C1-R066"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0059",
+        "DLR-OPEN-0060",
+        "DLR-OPEN-0062",
+        "DLR-OPEN-0063"
+      ],
+      "inputs": "宅体、人、干支上神、三传关系、空旺",
+      "rule_or_condition": "记录支上生合干上与相对日干旺禄长生财等候选；三传脱支生干另记录",
+      "output": "宅体及人宅适配候选",
+      "exceptions_and_limits": "利人不必宅体佳；买卖租迁评价可能不同",
+      "example_or_counterexample": "同合对购入与售出评价不同",
+      "evidence_status": "C3_ARCHIVED_REVIEW_AND_EXISTING_SYNTHESIS",
+      "implementation_status": "RESEARCH_ONLY",
+      "verification_status": "PARTIAL_OR_UNVALIDATED",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "version_scope": "C3_R1_RESEARCH_INDEX",
+      "dependencies_note": "继承所列前序规则；仅按显式条件应用，不将关联当作必需输入或独立证据。"
+    },
+    {
+      "id": "DLR-C3-R015",
+      "name": "阴宅坐向及龙虎参照",
+      "kind": "TRADITIONAL_INTERPRETATION",
+      "layer": "L7",
+      "domain_ids": [
+        "D02"
+      ],
+      "source_pages": [
+        155,
+        165
+      ],
+      "c3_sessions": [
+        506,
+        507,
+        508
+      ],
+      "concept_ids": [
+        "DLR-C3-C009",
+        "DLR-C3-C010",
+        "DLR-C3-C011",
+        "DLR-C3-C014",
+        "DLR-C1-C098",
+        "DLR-C2-C002",
+        "DLR-C1-C092",
+        "DLR-C2-C012",
+        "DLR-C1-C100",
+        "DLR-C2-C035"
+      ],
+      "related_prior_rule_ids": [
+        "DLR-C2-R002"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0064",
+        "DLR-OPEN-0065",
+        "DLR-OPEN-0066",
+        "DLR-OPEN-0067"
+      ],
+      "inputs": "第三第四课、实际天将、地盘坐标",
+      "rule_or_condition": "第三课坐向、第四课主山、对冲案山；青龙白虎相对左右另列",
+      "output": "传统空间候选",
+      "exceptions_and_limits": "不作实际堪舆或物理定位；古今坐标与绝对方位未裁",
+      "example_or_counterexample": "玄武所临地盘有布将限制",
+      "evidence_status": "C3_ARCHIVED_REVIEW_AND_EXISTING_SYNTHESIS",
+      "implementation_status": "RESEARCH_ONLY",
+      "verification_status": "PARTIAL_OR_UNVALIDATED",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "version_scope": "C3_R1_RESEARCH_INDEX",
+      "dependencies_note": "继承所列前序规则；仅按显式条件应用，不将关联当作必需输入或独立证据。"
+    },
+    {
+      "id": "DLR-C3-R016",
+      "name": "胎位算法与异文保留",
+      "kind": "STRUCTURAL_CANDIDATE",
+      "layer": "L7",
+      "domain_ids": [
+        "D03"
+      ],
+      "source_pages": [
+        165,
+        166
+      ],
+      "c3_sessions": [
+        508,
+        509
+      ],
+      "concept_ids": [
+        "DLR-C3-C014",
+        "DLR-C3-C018",
+        "DLR-C3-C020",
+        "DLR-C1-C100",
+        "DLR-C2-C035",
+        "DLR-C1-C102",
+        "DLR-C2-C043",
+        "DLR-C2-C034"
+      ],
+      "related_prior_rule_ids": [
+        "DLR-C1-R050"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0068",
+        "DLR-OPEN-0071"
+      ],
+      "inputs": "五行长生表、参照、土法版本",
+      "rule_or_condition": "按所选五行长生顺行胎阶段查询；木酉火子金卯水午为该口径候选；土随火/水分支",
+      "output": "胎位计算及原印对照",
+      "exceptions_and_limits": "原印金酉保留；不据复算改原文；非实际孕产判断",
+      "example_or_counterexample": "金长生巳至胎卯",
+      "evidence_status": "C3_ARCHIVED_REVIEW_AND_EXISTING_SYNTHESIS",
+      "implementation_status": "RESEARCH_ONLY",
+      "verification_status": "PARTIAL_OR_UNVALIDATED",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "version_scope": "C3_R1_RESEARCH_INDEX",
+      "dependencies_note": "继承所列前序规则；仅按显式条件应用，不将关联当作必需输入或独立证据。"
+    },
+    {
+      "id": "DLR-C3-R017",
+      "name": "胎孕与生产条件分账",
+      "kind": "TRADITIONAL_INTERPRETATION",
+      "layer": "L7",
+      "domain_ids": [
+        "D03"
+      ],
+      "source_pages": [
+        165,
+        181
+      ],
+      "c3_sessions": [
+        508,
+        509,
+        510,
+        511,
+        512
+      ],
+      "concept_ids": [
+        "DLR-C3-C002",
+        "DLR-C3-C005",
+        "DLR-C3-C013",
+        "DLR-C3-C016",
+        "DLR-C3-C020",
+        "DLR-C3-C024",
+        "DLR-C1-C097",
+        "DLR-C2-C027",
+        "DLR-C1-C088",
+        "DLR-C2-C026",
+        "DLR-C2-C001",
+        "DLR-C1-C102",
+        "DLR-C2-C033",
+        "DLR-C1-C100",
+        "DLR-C2-C034",
+        "DLR-C1-C074",
+        "DLR-C2-C024"
+      ],
+      "related_prior_rule_ids": [
+        "DLR-C2-R023"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0069",
+        "DLR-OPEN-0070",
+        "DLR-OPEN-0071",
+        "DLR-OPEN-0072"
+      ],
+      "inputs": "阶段、传统胎神、年命、旺衰、两空",
+      "rule_or_condition": "分别索引胎孕显现、传统维持、产期、过程条件及母子参照；保留阴阳及全局异说",
+      "output": "文献规则候选与冲突",
+      "exceptions_and_limits": "不用于现实妊娠、性别、医疗或安全判断；五例反馈未独立",
+      "example_or_counterexample": "胎与产不同目标",
+      "evidence_status": "C3_ARCHIVED_REVIEW_AND_EXISTING_SYNTHESIS",
+      "implementation_status": "RESEARCH_ONLY",
+      "verification_status": "PARTIAL_OR_UNVALIDATED",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "version_scope": "C3_R1_RESEARCH_INDEX",
+      "dependencies_note": "继承所列前序规则；仅按显式条件应用，不将关联当作必需输入或独立证据。"
+    },
+    {
+      "id": "DLR-C3-R018",
+      "name": "功名职位角色及六处",
+      "kind": "TRADITIONAL_INTERPRETATION",
+      "layer": "L7",
+      "domain_ids": [
+        "D04"
+      ],
+      "source_pages": [
+        181,
+        197
+      ],
+      "c3_sessions": [
+        512,
+        513,
+        514,
+        515
+      ],
+      "concept_ids": [
+        "DLR-C3-C002",
+        "DLR-C3-C012",
+        "DLR-C3-C013",
+        "DLR-C3-C019",
+        "DLR-C1-C097",
+        "DLR-C2-C027",
+        "DLR-C1-C092",
+        "DLR-C2-C043",
+        "DLR-C1-C088",
+        "DLR-C2-C001",
+        "DLR-C1-C101",
+        "DLR-C2-C034"
+      ],
+      "related_prior_rule_ids": [
+        "DLR-C2-R020"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0073",
+        "DLR-OPEN-0074",
+        "DLR-OPEN-0075",
+        "DLR-OPEN-0077"
+      ],
+      "inputs": "求取资格/任命/在任目标、官贵德禄、年命、课传",
+      "rule_or_condition": "太岁月将等职位等级候选与河魁幕贵分列；六处为限定观察域",
+      "output": "传统职位相关候选",
+      "exceptions_and_limits": "官鬼非固定吉凶；两种第一类神与适用阶段未裁",
+      "example_or_counterexample": "任命与在任非同结论",
+      "evidence_status": "C3_ARCHIVED_REVIEW_AND_EXISTING_SYNTHESIS",
+      "implementation_status": "RESEARCH_ONLY",
+      "verification_status": "PARTIAL_OR_UNVALIDATED",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "version_scope": "C3_R1_RESEARCH_INDEX",
+      "dependencies_note": "继承所列前序规则；仅按显式条件应用，不将关联当作必需输入或独立证据。"
+    },
+    {
+      "id": "DLR-C3-R019",
+      "name": "功名格局及阶段制化",
+      "kind": "TRADITIONAL_INTERPRETATION",
+      "layer": "L7",
+      "domain_ids": [
+        "D04"
+      ],
+      "source_pages": [
+        185,
+        197
+      ],
+      "c3_sessions": [
+        513,
+        514,
+        515
+      ],
+      "concept_ids": [
+        "DLR-C3-C014",
+        "DLR-C3-C016",
+        "DLR-C3-C019",
+        "DLR-C3-C020",
+        "DLR-C3-C024",
+        "DLR-C1-C100",
+        "DLR-C2-C035",
+        "DLR-C1-C102",
+        "DLR-C2-C033",
+        "DLR-C1-C101",
+        "DLR-C2-C034",
+        "DLR-C1-C074",
+        "DLR-C2-C024"
+      ],
+      "related_prior_rule_ids": [
+        "DLR-C2-R025"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0075",
+        "DLR-OPEN-0076",
+        "DLR-OPEN-0077"
+      ],
+      "inputs": "有序三传、天将、日干、职位阶段及规则版本",
+      "rule_or_condition": "六阳、进退、催官、德禄、闭口等按既有专项条件索引",
+      "output": "格局候选及竞争",
+      "exceptions_and_limits": "不以格名代前提；求进求退反转未裁；不作人事决策",
+      "example_or_counterexample": "五阳补格非普适必要条件",
+      "evidence_status": "C3_ARCHIVED_REVIEW_AND_EXISTING_SYNTHESIS",
+      "implementation_status": "RESEARCH_ONLY",
+      "verification_status": "PARTIAL_OR_UNVALIDATED",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "version_scope": "C3_R1_RESEARCH_INDEX",
+      "dependencies_note": "继承所列前序规则；仅按显式条件应用，不将关联当作必需输入或独立证据。"
+    },
+    {
+      "id": "DLR-C3-R020",
+      "name": "职业泛问与指定单位",
+      "kind": "TRADITIONAL_INTERPRETATION",
+      "layer": "L7",
+      "domain_ids": [
+        "D05"
+      ],
+      "source_pages": [
+        198,
+        214
+      ],
+      "c3_sessions": [
+        515,
+        516,
+        517,
+        518
+      ],
+      "concept_ids": [
+        "DLR-C3-C002",
+        "DLR-C3-C006",
+        "DLR-C3-C007",
+        "DLR-C3-C012",
+        "DLR-C3-C013",
+        "DLR-C1-C097",
+        "DLR-C2-C027",
+        "DLR-C1-C091",
+        "DLR-C2-C005",
+        "DLR-C1-C087",
+        "DLR-C1-C092",
+        "DLR-C2-C043",
+        "DLR-C1-C088",
+        "DLR-C2-C001"
+      ],
+      "related_prior_rule_ids": [
+        "DLR-C2-R001"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0078",
+        "DLR-OPEN-0079",
+        "DLR-OPEN-0081",
+        "DLR-OPEN-0082"
+      ],
+      "inputs": "就业目标、是否指定单位/岗位、禄长生、干支及年命",
+      "rule_or_condition": "泛问禄长生；指定单位另绑定干本人支单位，保留职位候选",
+      "output": "职业规则入口及范围",
+      "exceptions_and_limits": "录取、聘任、到岗分开；不现不等失败",
+      "example_or_counterexample": "指定单位不成不等整体失业",
+      "evidence_status": "C3_ARCHIVED_REVIEW_AND_EXISTING_SYNTHESIS",
+      "implementation_status": "RESEARCH_ONLY",
+      "verification_status": "PARTIAL_OR_UNVALIDATED",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "version_scope": "C3_R1_RESEARCH_INDEX",
+      "dependencies_note": "继承所列前序规则；仅按显式条件应用，不将关联当作必需输入或独立证据。"
+    },
+    {
+      "id": "DLR-C3-R021",
+      "name": "经营收支与受益对象",
+      "kind": "TRADITIONAL_INTERPRETATION",
+      "layer": "L7",
+      "domain_ids": [
+        "D05"
+      ],
+      "source_pages": [
+        198,
+        204
+      ],
+      "c3_sessions": [
+        515,
+        516,
+        517
+      ],
+      "concept_ids": [
+        "DLR-C3-C002",
+        "DLR-C3-C013",
+        "DLR-C3-C014",
+        "DLR-C3-C026",
+        "DLR-C1-C097",
+        "DLR-C2-C027",
+        "DLR-C1-C088",
+        "DLR-C2-C001",
+        "DLR-C1-C100",
+        "DLR-C2-C035",
+        "DLR-C1-C102"
+      ],
+      "related_prior_rule_ids": [
+        "DLR-C1-R066"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0080",
+        "DLR-OPEN-0081",
+        "DLR-OPEN-0082"
+      ],
+      "inputs": "顾客经营方角色、关系、收支目标",
+      "rule_or_condition": "干顾客支公司为原书候选，分别查干上生支上及三传脱干生支等",
+      "output": "经营类象与角色竞争",
+      "exceptions_and_limits": "例1干角色变化未裁；客户支出不等净利润；非投资建议",
+      "example_or_counterexample": "自营角色切换",
+      "evidence_status": "C3_ARCHIVED_REVIEW_AND_EXISTING_SYNTHESIS",
+      "implementation_status": "RESEARCH_ONLY",
+      "verification_status": "PARTIAL_OR_UNVALIDATED",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "version_scope": "C3_R1_RESEARCH_INDEX",
+      "dependencies_note": "继承所列前序规则；仅按显式条件应用，不将关联当作必需输入或独立证据。"
+    },
+    {
+      "id": "DLR-C3-R022",
+      "name": "考试成绩录取与通知",
+      "kind": "TRADITIONAL_INTERPRETATION",
+      "layer": "L7",
+      "domain_ids": [
+        "D06"
+      ],
+      "source_pages": [
+        214,
+        218
+      ],
+      "c3_sessions": [
+        518,
+        519
+      ],
+      "concept_ids": [
+        "DLR-C3-C002",
+        "DLR-C3-C007",
+        "DLR-C3-C012",
+        "DLR-C3-C025",
+        "DLR-C1-C097",
+        "DLR-C2-C027",
+        "DLR-C1-C087",
+        "DLR-C1-C092",
+        "DLR-C2-C043",
+        "DLR-C1-C091",
+        "DLR-C2-C008"
+      ],
+      "related_prior_rule_ids": [
+        "DLR-C2-R020"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0083",
+        "DLR-OPEN-0084",
+        "DLR-OPEN-0085"
+      ],
+      "inputs": "考试类型、目标学校、朱雀父母河魁禄长生等",
+      "rule_or_condition": "成绩、录取、资格、通知各自按专项条件检索；固定目标学校坐标候选",
+      "output": "传统考试候选",
+      "exceptions_and_limits": "不据类象判真实能力；两例空态及配将疑误保留",
+      "example_or_counterexample": "录取已知时只评送达",
+      "evidence_status": "C3_ARCHIVED_REVIEW_AND_EXISTING_SYNTHESIS",
+      "implementation_status": "RESEARCH_ONLY",
+      "verification_status": "PARTIAL_OR_UNVALIDATED",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "version_scope": "C3_R1_RESEARCH_INDEX",
+      "dependencies_note": "继承所列前序规则；仅按显式条件应用，不将关联当作必需输入或独立证据。"
+    },
+    {
+      "id": "DLR-C3-R023",
+      "name": "行人来归角色及运动阶段",
+      "kind": "TRADITIONAL_INTERPRETATION",
+      "layer": "L7",
+      "domain_ids": [
+        "D07"
+      ],
+      "source_pages": [
+        219,
+        232
+      ],
+      "c3_sessions": [
+        520,
+        521,
+        522
+      ],
+      "concept_ids": [
+        "DLR-C3-C002",
+        "DLR-C3-C009",
+        "DLR-C3-C012",
+        "DLR-C3-C013",
+        "DLR-C3-C022",
+        "DLR-C3-C024",
+        "DLR-C1-C097",
+        "DLR-C2-C027",
+        "DLR-C1-C098",
+        "DLR-C2-C002",
+        "DLR-C1-C092",
+        "DLR-C2-C043",
+        "DLR-C1-C088",
+        "DLR-C2-C001",
+        "DLR-C1-C087",
+        "DLR-C2-C024",
+        "DLR-C1-C074"
+      ],
+      "related_prior_rule_ids": [
+        "DLR-C2-R032"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0086",
+        "DLR-OPEN-0087",
+        "DLR-OPEN-0088",
+        "DLR-OPEN-0089"
+      ],
+      "inputs": "观察者、目的地、行年本命日马、课传及时间窗",
+      "rule_or_condition": "来访/归家分别绑定干支，按书内行年本命驿马候选及进退空态索引",
+      "output": "传统过程及时间候选",
+      "exceptions_and_limits": "归意、出发、到达、办事分离；不用于真实寻人定位安全判断",
+      "example_or_counterexample": "错课正断未证",
+      "evidence_status": "C3_ARCHIVED_REVIEW_AND_EXISTING_SYNTHESIS",
+      "implementation_status": "RESEARCH_ONLY",
+      "verification_status": "PARTIAL_OR_UNVALIDATED",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "version_scope": "C3_R1_RESEARCH_INDEX",
+      "dependencies_note": "继承所列前序规则；仅按显式条件应用，不将关联当作必需输入或独立证据。"
+    },
+    {
+      "id": "DLR-C3-R024",
+      "name": "市场方向与个人收益分列",
+      "kind": "TRADITIONAL_INTERPRETATION",
+      "layer": "L7",
+      "domain_ids": [
+        "D08"
+      ],
+      "source_pages": [
+        232,
+        236
+      ],
+      "c3_sessions": [
+        522,
+        523
+      ],
+      "concept_ids": [
+        "DLR-C3-C002",
+        "DLR-C3-C007",
+        "DLR-C3-C019",
+        "DLR-C3-C020",
+        "DLR-C3-C022",
+        "DLR-C3-C028",
+        "DLR-C1-C097",
+        "DLR-C2-C027",
+        "DLR-C1-C087",
+        "DLR-C1-C101",
+        "DLR-C2-C034",
+        "DLR-C1-C100",
+        "DLR-C2-C024",
+        "DLR-C1-C102"
+      ],
+      "related_prior_rule_ids": [
+        "DLR-C1-R068"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0090",
+        "DLR-OPEN-0091",
+        "DLR-OPEN-0092",
+        "DLR-OPEN-0093"
+      ],
+      "inputs": "标的、观察时间窗、三传五行天将、行为目标",
+      "rule_or_condition": "按专项保存五行方向、旺衰速度、空态及天将竞争标签；个人财另列",
+      "output": "文献候选及不可辨识缺口",
+      "exceptions_and_limits": "无验证权重；不提供交易投注选号；未买不验证不中",
+      "example_or_counterexample": "方向与净收益分开",
+      "evidence_status": "C3_ARCHIVED_REVIEW_AND_EXISTING_SYNTHESIS",
+      "implementation_status": "RESEARCH_ONLY",
+      "verification_status": "PARTIAL_OR_UNVALIDATED",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "version_scope": "C3_R1_RESEARCH_INDEX",
+      "dependencies_note": "继承所列前序规则；仅按显式条件应用，不将关联当作必需输入或独立证据。"
+    },
+    {
+      "id": "DLR-C3-R025",
+      "name": "词讼主体主类与制化",
+      "kind": "TRADITIONAL_INTERPRETATION",
+      "layer": "L7",
+      "domain_ids": [
+        "D09"
+      ],
+      "source_pages": [
+        236,
+        251
+      ],
+      "c3_sessions": [
+        523,
+        524,
+        525,
+        526
+      ],
+      "concept_ids": [
+        "DLR-C3-C003",
+        "DLR-C3-C004",
+        "DLR-C3-C013",
+        "DLR-C3-C014",
+        "DLR-C3-C015",
+        "DLR-C3-C019",
+        "DLR-C3-C020",
+        "DLR-C3-C025",
+        "DLR-C1-C088",
+        "DLR-C2-C001",
+        "DLR-C1-C100",
+        "DLR-C2-C035",
+        "DLR-C2-C015",
+        "DLR-C1-C101",
+        "DLR-C2-C034",
+        "DLR-C1-C091",
+        "DLR-C2-C008"
+      ],
+      "related_prior_rule_ids": [
+        "DLR-C2-R021"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0094",
+        "DLR-OPEN-0095",
+        "DLR-OPEN-0096",
+        "DLR-OPEN-0097",
+        "DLR-OPEN-0098"
+      ],
+      "inputs": "法律程序目标、双方角色、勾陈朱雀阴神及制化条件",
+      "rule_or_condition": "主客/原被告按语境；主类优先与后备候选分列；检查直接制鬼与化鬼路径",
+      "output": "文献规则及冲突记录",
+      "exceptions_and_limits": "不作现实罪责、裁判或法律行动判断；制度和应期未裁",
+      "example_or_counterexample": "朱雀文书不等判决结果",
+      "evidence_status": "C3_ARCHIVED_REVIEW_AND_EXISTING_SYNTHESIS",
+      "implementation_status": "RESEARCH_ONLY",
+      "verification_status": "PARTIAL_OR_UNVALIDATED",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "version_scope": "C3_R1_RESEARCH_INDEX",
+      "dependencies_note": "继承所列前序规则；仅按显式条件应用，不将关联当作必需输入或独立证据。"
+    },
+    {
+      "id": "DLR-C3-R026",
+      "name": "疾病重神及药类候选",
+      "kind": "TRADITIONAL_INTERPRETATION",
+      "layer": "L7",
+      "domain_ids": [
+        "D10"
+      ],
+      "source_pages": [
+        251,
+        262
+      ],
+      "c3_sessions": [
+        526,
+        527,
+        528,
+        529
+      ],
+      "concept_ids": [
+        "DLR-C3-C005",
+        "DLR-C3-C013",
+        "DLR-C3-C014",
+        "DLR-C3-C015",
+        "DLR-C3-C016",
+        "DLR-C3-C020",
+        "DLR-C1-C088",
+        "DLR-C2-C026",
+        "DLR-C2-C001",
+        "DLR-C1-C100",
+        "DLR-C2-C035",
+        "DLR-C2-C015",
+        "DLR-C1-C102",
+        "DLR-C2-C033",
+        "DLR-C2-C034"
+      ],
+      "related_prior_rule_ids": [
+        "DLR-C2-R021"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0099",
+        "DLR-OPEN-0100",
+        "DLR-OPEN-0101",
+        "DLR-OPEN-0102"
+      ],
+      "inputs": "传统问题分类、白虎乘支、五行参照、重神候选",
+      "rule_or_condition": "天地同五行、将支同五行、本家精确位置分别算；医药类神依原文条件候选",
+      "output": "历史规则索引",
+      "exceptions_and_limits": "不用于诊断、选医用药、预后或生死判断；无验证阈值",
+      "example_or_counterexample": "共现不等直接制鬼",
+      "evidence_status": "C3_ARCHIVED_REVIEW_AND_EXISTING_SYNTHESIS",
+      "implementation_status": "RESEARCH_ONLY",
+      "verification_status": "PARTIAL_OR_UNVALIDATED",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "version_scope": "C3_R1_RESEARCH_INDEX",
+      "dependencies_note": "继承所列前序规则；仅按显式条件应用，不将关联当作必需输入或独立证据。"
+    },
+    {
+      "id": "DLR-C3-R027",
+      "name": "商务纵合横冲同源",
+      "kind": "STRUCTURAL_CANDIDATE",
+      "layer": "L7",
+      "domain_ids": [
+        "D11"
+      ],
+      "source_pages": [
+        263,
+        269
+      ],
+      "c3_sessions": [
+        529,
+        530,
+        531
+      ],
+      "concept_ids": [
+        "DLR-C3-C013",
+        "DLR-C3-C014",
+        "DLR-C3-C020",
+        "DLR-C3-C026",
+        "DLR-C3-C032",
+        "DLR-C3-C033",
+        "DLR-C1-C088",
+        "DLR-C2-C001",
+        "DLR-C1-C100",
+        "DLR-C2-C035",
+        "DLR-C2-C034",
+        "DLR-C1-C102",
+        "DLR-C2-C027",
+        "DLR-C1-C021"
+      ],
+      "related_prior_rule_ids": [
+        "DLR-C1-R067"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0103",
+        "DLR-OPEN-0104"
+      ],
+      "inputs": "寄宫r、日支z、天盘位移D、固定角色",
+      "rule_or_condition": "a=H(r),c=H(z)；冲(a,c)等价冲(r,z)；双纵合独立检查",
+      "output": "形式结构及同源标签",
+      "exceptions_and_limits": "不推商务达成或诚信；双纵合与横冲可并存",
+      "example_or_counterexample": "0529 720结构计数",
+      "evidence_status": "C3_ARCHIVED_REVIEW_AND_EXISTING_SYNTHESIS",
+      "implementation_status": "RESEARCH_ONLY",
+      "verification_status": "CHECKED_IN_PRIOR_LIMITED_DOMAIN",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "version_scope": "C3_R1_RESEARCH_INDEX",
+      "dependencies_note": "继承所列前序规则；仅按显式条件应用，不将关联当作必需输入或独立证据。"
+    },
+    {
+      "id": "DLR-C3-R028",
+      "name": "三传旬空落空来源",
+      "kind": "STRUCTURAL_CANDIDATE",
+      "layer": "L7",
+      "domain_ids": [
+        "D11"
+      ],
+      "source_pages": [
+        264,
+        267
+      ],
+      "c3_sessions": [
+        530
+      ],
+      "concept_ids": [
+        "DLR-C3-C014",
+        "DLR-C3-C016",
+        "DLR-C3-C018",
+        "DLR-C3-C020",
+        "DLR-C1-C100",
+        "DLR-C2-C035",
+        "DLR-C1-C102",
+        "DLR-C2-C033",
+        "DLR-C2-C043",
+        "DLR-C2-C034"
+      ],
+      "related_prior_rule_ids": [
+        "DLR-C1-R047"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0104"
+      ],
+      "inputs": "连续相因传T与旬空S、天盘映射H",
+      "rule_or_condition": "L(x)=S(H逆(x))，初旬空=中落空，中旬空=末落空；保存各角色及来源",
+      "output": "空态来源和依赖标记",
+      "exceptions_and_limits": "限连续H取传，不套伏吟刑传等；天空独立",
+      "example_or_counterexample": "0530 488限定结构",
+      "evidence_status": "C3_ARCHIVED_REVIEW_AND_EXISTING_SYNTHESIS",
+      "implementation_status": "RESEARCH_ONLY",
+      "verification_status": "CHECKED_IN_PRIOR_LIMITED_DOMAIN",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "version_scope": "C3_R1_RESEARCH_INDEX",
+      "dependencies_note": "继承所列前序规则；仅按显式条件应用，不将关联当作必需输入或独立证据。"
+    },
+    {
+      "id": "DLR-C3-R029",
+      "name": "杂占数量与通变规则缺口",
+      "kind": "TRADITIONAL_INTERPRETATION",
+      "layer": "L7",
+      "domain_ids": [
+        "D11"
+      ],
+      "source_pages": [
+        263,
+        269
+      ],
+      "c3_sessions": [
+        529,
+        530,
+        531
+      ],
+      "concept_ids": [
+        "DLR-C3-C001",
+        "DLR-C3-C006",
+        "DLR-C3-C007",
+        "DLR-C3-C017",
+        "DLR-C3-C021",
+        "DLR-C3-C034",
+        "DLR-C3-C035",
+        "DLR-C3-C036",
+        "DLR-C1-C087",
+        "DLR-C2-C027",
+        "DLR-C1-C091",
+        "DLR-C2-C005",
+        "DLR-C1-C102",
+        "DLR-C2-C033",
+        "DLR-C2-C034",
+        "DLR-C1-C088",
+        "DLR-C2-C035"
+      ],
+      "related_prior_rule_ids": [
+        "DLR-C2-R004"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0103",
+        "DLR-OPEN-0105"
+      ],
+      "inputs": "非典型目标、类神候选、数表及计数对象",
+      "rule_or_condition": "先按现实属性与目标限定候选；传统取数按原档列选位、数表、运算待决",
+      "output": "可追溯候选及无法判断",
+      "exceptions_and_limits": "无统一选数法，不能倒选13；不视通变为任意联想",
+      "example_or_counterexample": "0531交集敏感性",
+      "evidence_status": "C3_ARCHIVED_REVIEW_AND_EXISTING_SYNTHESIS",
+      "implementation_status": "RESEARCH_ONLY",
+      "verification_status": "PARTIAL_OR_UNVALIDATED",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "version_scope": "C3_R1_RESEARCH_INDEX",
+      "dependencies_note": "继承所列前序规则；仅按显式条件应用，不将关联当作必需输入或独立证据。"
+    }
+  ],
+  "domains": [
+    {
+      "domain_id": "D01",
+      "name": "家宅",
+      "source_pages": [
+        144,
+        154
+      ],
+      "existing_synthesis_paths": [
+        "study/SESSION-0244-JINZHEN-VOL4-HOUSE-GEOMANCY-CROSS-DOMAIN-R1.md"
+      ],
+      "c3_sessions": [
+        503,
+        504,
+        505
+      ],
+      "domain_rule_ids": [
+        "DLR-C3-R001",
+        "DLR-C3-R013",
+        "DLR-C3-R014"
+      ],
+      "common_method_rule_ids": [
+        "DLR-C3-R001",
+        "DLR-C3-R002",
+        "DLR-C3-R003",
+        "DLR-C3-R004",
+        "DLR-C3-R005",
+        "DLR-C3-R006",
+        "DLR-C3-R007",
+        "DLR-C3-R008",
+        "DLR-C3-R009",
+        "DLR-C3-R010",
+        "DLR-C3-R011",
+        "DLR-C3-R012"
+      ],
+      "unexpanded_detail": "专项中具体歌诀、条件、课例及异法保留原路径；本批索引规则族而非逐条全部编码。"
+    },
+    {
+      "domain_id": "D02",
+      "name": "舆地（阴宅）",
+      "source_pages": [
+        155,
+        165
+      ],
+      "existing_synthesis_paths": [
+        "study/SESSION-0244-JINZHEN-VOL4-HOUSE-GEOMANCY-CROSS-DOMAIN-R1.md"
+      ],
+      "c3_sessions": [
+        506,
+        507,
+        508
+      ],
+      "domain_rule_ids": [
+        "DLR-C3-R004",
+        "DLR-C3-R015"
+      ],
+      "common_method_rule_ids": [
+        "DLR-C3-R001",
+        "DLR-C3-R002",
+        "DLR-C3-R003",
+        "DLR-C3-R004",
+        "DLR-C3-R005",
+        "DLR-C3-R006",
+        "DLR-C3-R007",
+        "DLR-C3-R008",
+        "DLR-C3-R009",
+        "DLR-C3-R010",
+        "DLR-C3-R011",
+        "DLR-C3-R012"
+      ],
+      "unexpanded_detail": "专项中具体歌诀、条件、课例及异法保留原路径；本批索引规则族而非逐条全部编码。"
+    },
+    {
+      "domain_id": "D03",
+      "name": "胎产",
+      "source_pages": [
+        165,
+        181
+      ],
+      "existing_synthesis_paths": [
+        "study/SESSION-0268-JINZHEN-VOL4-PREGNANCY-SYNTHESIS-THREE-DOMAIN-TRANSFER-R1.md"
+      ],
+      "c3_sessions": [
+        508,
+        509,
+        510,
+        511,
+        512
+      ],
+      "domain_rule_ids": [
+        "DLR-C3-R007",
+        "DLR-C3-R016",
+        "DLR-C3-R017"
+      ],
+      "common_method_rule_ids": [
+        "DLR-C3-R001",
+        "DLR-C3-R002",
+        "DLR-C3-R003",
+        "DLR-C3-R004",
+        "DLR-C3-R005",
+        "DLR-C3-R006",
+        "DLR-C3-R007",
+        "DLR-C3-R008",
+        "DLR-C3-R009",
+        "DLR-C3-R010",
+        "DLR-C3-R011",
+        "DLR-C3-R012"
+      ],
+      "unexpanded_detail": "专项中具体歌诀、条件、课例及异法保留原路径；本批索引规则族而非逐条全部编码。"
+    },
+    {
+      "domain_id": "D04",
+      "name": "功名",
+      "source_pages": [
+        181,
+        197
+      ],
+      "existing_synthesis_paths": [
+        "study/SESSION-0288-JINZHEN-VOL4-CAREER-RULE-SYNTHESIS-FOUR-DOMAIN-TRANSFER-R1.md"
+      ],
+      "c3_sessions": [
+        512,
+        513,
+        514,
+        515
+      ],
+      "domain_rule_ids": [
+        "DLR-C3-R018",
+        "DLR-C3-R019"
+      ],
+      "common_method_rule_ids": [
+        "DLR-C3-R001",
+        "DLR-C3-R002",
+        "DLR-C3-R003",
+        "DLR-C3-R004",
+        "DLR-C3-R005",
+        "DLR-C3-R006",
+        "DLR-C3-R007",
+        "DLR-C3-R008",
+        "DLR-C3-R009",
+        "DLR-C3-R010",
+        "DLR-C3-R011",
+        "DLR-C3-R012"
+      ],
+      "unexpanded_detail": "专项中具体歌诀、条件、课例及异法保留原路径；本批索引规则族而非逐条全部编码。"
+    },
+    {
+      "domain_id": "D05",
+      "name": "职业",
+      "source_pages": [
+        198,
+        214
+      ],
+      "existing_synthesis_paths": [
+        "study/SESSION-0319-JINZHEN-VOL4-OCCUPATION-SYNTHESIS-FIVE-DOMAIN-TRANSFER-R1.md"
+      ],
+      "c3_sessions": [
+        515,
+        516,
+        517,
+        518
+      ],
+      "domain_rule_ids": [
+        "DLR-C3-R003",
+        "DLR-C3-R020",
+        "DLR-C3-R021"
+      ],
+      "common_method_rule_ids": [
+        "DLR-C3-R001",
+        "DLR-C3-R002",
+        "DLR-C3-R003",
+        "DLR-C3-R004",
+        "DLR-C3-R005",
+        "DLR-C3-R006",
+        "DLR-C3-R007",
+        "DLR-C3-R008",
+        "DLR-C3-R009",
+        "DLR-C3-R010",
+        "DLR-C3-R011",
+        "DLR-C3-R012"
+      ],
+      "unexpanded_detail": "专项中具体歌诀、条件、课例及异法保留原路径；本批索引规则族而非逐条全部编码。"
+    },
+    {
+      "domain_id": "D06",
+      "name": "考试",
+      "source_pages": [
+        214,
+        218
+      ],
+      "existing_synthesis_paths": [
+        "study/SESSION-0328-JINZHEN-VOL4-EXAM-SYNTHESIS-SIX-DOMAIN-TRANSFER-R1.md"
+      ],
+      "c3_sessions": [
+        518,
+        519
+      ],
+      "domain_rule_ids": [
+        "DLR-C3-R009",
+        "DLR-C3-R022"
+      ],
+      "common_method_rule_ids": [
+        "DLR-C3-R001",
+        "DLR-C3-R002",
+        "DLR-C3-R003",
+        "DLR-C3-R004",
+        "DLR-C3-R005",
+        "DLR-C3-R006",
+        "DLR-C3-R007",
+        "DLR-C3-R008",
+        "DLR-C3-R009",
+        "DLR-C3-R010",
+        "DLR-C3-R011",
+        "DLR-C3-R012"
+      ],
+      "unexpanded_detail": "专项中具体歌诀、条件、课例及异法保留原路径；本批索引规则族而非逐条全部编码。"
+    },
+    {
+      "domain_id": "D07",
+      "name": "行人",
+      "source_pages": [
+        219,
+        232
+      ],
+      "existing_synthesis_paths": [
+        "study/SESSION-0346-JINZHEN-VOL4-TRAVEL-SYNTHESIS-SEVEN-DOMAIN-TRANSFER-R1.md"
+      ],
+      "c3_sessions": [
+        520,
+        521,
+        522
+      ],
+      "domain_rule_ids": [
+        "DLR-C3-R004",
+        "DLR-C3-R006",
+        "DLR-C3-R008",
+        "DLR-C3-R023"
+      ],
+      "common_method_rule_ids": [
+        "DLR-C3-R001",
+        "DLR-C3-R002",
+        "DLR-C3-R003",
+        "DLR-C3-R004",
+        "DLR-C3-R005",
+        "DLR-C3-R006",
+        "DLR-C3-R007",
+        "DLR-C3-R008",
+        "DLR-C3-R009",
+        "DLR-C3-R010",
+        "DLR-C3-R011",
+        "DLR-C3-R012"
+      ],
+      "unexpanded_detail": "专项中具体歌诀、条件、课例及异法保留原路径；本批索引规则族而非逐条全部编码。"
+    },
+    {
+      "domain_id": "D08",
+      "name": "股彩",
+      "source_pages": [
+        232,
+        236
+      ],
+      "existing_synthesis_paths": [
+        "study/SESSION-0358-JINZHEN-VOL4-MARKET-SYNTHESIS-EIGHT-DOMAIN-TRANSFER-R1.md"
+      ],
+      "c3_sessions": [
+        522,
+        523
+      ],
+      "domain_rule_ids": [
+        "DLR-C3-R008",
+        "DLR-C3-R010",
+        "DLR-C3-R024"
+      ],
+      "common_method_rule_ids": [
+        "DLR-C3-R001",
+        "DLR-C3-R002",
+        "DLR-C3-R003",
+        "DLR-C3-R004",
+        "DLR-C3-R005",
+        "DLR-C3-R006",
+        "DLR-C3-R007",
+        "DLR-C3-R008",
+        "DLR-C3-R009",
+        "DLR-C3-R010",
+        "DLR-C3-R011",
+        "DLR-C3-R012"
+      ],
+      "unexpanded_detail": "专项中具体歌诀、条件、课例及异法保留原路径；本批索引规则族而非逐条全部编码。"
+    },
+    {
+      "domain_id": "D09",
+      "name": "词讼",
+      "source_pages": [
+        236,
+        251
+      ],
+      "existing_synthesis_paths": [
+        "study/SESSION-0394-JINZHEN-VOL4-LITIGATION-KNOWLEDGE-RECONSTRUCTION-R1.md",
+        "study/SESSION-0395-JINZHEN-VOL4-LITIGATION-NINE-DOMAIN-TRANSFER-R1.md"
+      ],
+      "c3_sessions": [
+        523,
+        524,
+        525,
+        526
+      ],
+      "domain_rule_ids": [
+        "DLR-C3-R005",
+        "DLR-C3-R007",
+        "DLR-C3-R009",
+        "DLR-C3-R025"
+      ],
+      "common_method_rule_ids": [
+        "DLR-C3-R001",
+        "DLR-C3-R002",
+        "DLR-C3-R003",
+        "DLR-C3-R004",
+        "DLR-C3-R005",
+        "DLR-C3-R006",
+        "DLR-C3-R007",
+        "DLR-C3-R008",
+        "DLR-C3-R009",
+        "DLR-C3-R010",
+        "DLR-C3-R011",
+        "DLR-C3-R012"
+      ],
+      "unexpanded_detail": "专项中具体歌诀、条件、课例及异法保留原路径；本批索引规则族而非逐条全部编码。"
+    },
+    {
+      "domain_id": "D10",
+      "name": "疾病",
+      "source_pages": [
+        251,
+        262
+      ],
+      "existing_synthesis_paths": [
+        "study/SESSION-0419-JINZHEN-VOL4-DISEASE-KNOWLEDGE-RECONSTRUCTION-R1.md",
+        "study/SESSION-0420-JINZHEN-VOL4-DISEASE-TEN-DOMAIN-TRANSFER-R1.md"
+      ],
+      "c3_sessions": [
+        526,
+        527,
+        528,
+        529
+      ],
+      "domain_rule_ids": [
+        "DLR-C3-R002",
+        "DLR-C3-R026"
+      ],
+      "common_method_rule_ids": [
+        "DLR-C3-R001",
+        "DLR-C3-R002",
+        "DLR-C3-R003",
+        "DLR-C3-R004",
+        "DLR-C3-R005",
+        "DLR-C3-R006",
+        "DLR-C3-R007",
+        "DLR-C3-R008",
+        "DLR-C3-R009",
+        "DLR-C3-R010",
+        "DLR-C3-R011",
+        "DLR-C3-R012"
+      ],
+      "unexpanded_detail": "专项中具体歌诀、条件、课例及异法保留原路径；本批索引规则族而非逐条全部编码。"
+    },
+    {
+      "domain_id": "D11",
+      "name": "杂占",
+      "source_pages": [
+        263,
+        269
+      ],
+      "existing_synthesis_paths": [
+        "study/SESSION-0435-JINZHEN-VOL4-MISC-RECONSTRUCTION-ELEVEN-DOMAIN-TRANSFER-R1.md"
+      ],
+      "c3_sessions": [
+        529,
+        530,
+        531
+      ],
+      "domain_rule_ids": [
+        "DLR-C3-R001",
+        "DLR-C3-R006",
+        "DLR-C3-R009",
+        "DLR-C3-R010",
+        "DLR-C3-R011",
+        "DLR-C3-R012",
+        "DLR-C3-R027",
+        "DLR-C3-R028",
+        "DLR-C3-R029"
+      ],
+      "common_method_rule_ids": [
+        "DLR-C3-R001",
+        "DLR-C3-R002",
+        "DLR-C3-R003",
+        "DLR-C3-R004",
+        "DLR-C3-R005",
+        "DLR-C3-R006",
+        "DLR-C3-R007",
+        "DLR-C3-R008",
+        "DLR-C3-R009",
+        "DLR-C3-R010",
+        "DLR-C3-R011",
+        "DLR-C3-R012"
+      ],
+      "unexpanded_detail": "专项中具体歌诀、条件、课例及异法保留原路径；本批索引规则族而非逐条全部编码。"
+    }
+  ],
+  "validation": {
+    "ids_names_unique": true,
+    "prior_rule_concept_issue_refs_valid": true,
+    "all_c3_new_concepts_linked": true,
+    "all_eleven_domain_paths_valid": true,
+    "page_batch_refs_valid": true,
+    "prior_rules_unchanged": true
+  },
+  "limitations": "规则族与共用研究方法索引，不是卷四逐句断法全集，不是生产算法、独立预测验证或古籍定本；原有专项继续保留。"
+}
