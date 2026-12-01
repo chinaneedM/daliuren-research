@@ -1,3 +1,4 @@
+param([string]$AuditModule = "scripts.windows_bundle_audit")
 $ErrorActionPreference = "Stop"
 $repo = (Resolve-Path (Join-Path $PSScriptRoot "..")).Path
 Push-Location $repo
@@ -10,7 +11,7 @@ try {
     @("Git commit:", (git rev-parse HEAD), "Python:", (python --version), "Dependencies:") |
         Set-Content -Encoding UTF8 $manifest
     python -m pip freeze | Add-Content -Encoding UTF8 $manifest
-    python -m scripts.windows_bundle_audit --bundle $bundle
+    python -m $AuditModule --bundle $bundle
     if ($LASTEXITCODE -ne 0) { throw "Bundle notice/inventory audit failed: $LASTEXITCODE" }
     $zip = Join-Path $repo "dist\Daliuren-R1-windows-x64.zip"
     Compress-Archive -Path $bundle -DestinationPath $zip -Force

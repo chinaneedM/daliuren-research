@@ -76,3 +76,5 @@
 2026-12-01 SOFTWARE-0033 0032四项CI通过（Ubuntu214、Windows9），实际ZIP审查发现许可/微软DLL缺口，新增包内许可、原生清单及外部系统运行库策略；冻结R1验收矩阵，待新HEAD验证。[范围](SOFTWARE-IMPLEMENTATION-0033-PACKAGE-AUDIT-R1.md) · [验收矩阵](SOFTWARE-R1-ACCEPTANCE-MATRIX.json)
 
 2026-12-01 SOFTWARE-0034 0033四项CI及实际ZIP许可/原生清单核验通过；统一四类文件原子不覆盖保存、故障与并发测试提交，评估维护运行时待下轮。[范围](SOFTWARE-IMPLEMENTATION-0034-ATOMIC-STORAGE-R1.md)
+
+2026-12-01 SOFTWARE-0035 0034四项CI通过（223全量、Windows7存储），新增独立3.14.10候选及731指纹双向复算、候选EXE测试与许可清单，不发布候选二进制；五项CI待核。[范围](SOFTWARE-IMPLEMENTATION-0035-RUNTIME-PARITY-R1.md)

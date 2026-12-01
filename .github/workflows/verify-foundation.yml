@@ -83,3 +83,52 @@ jobs:
             dist/Daliuren-R1-windows-x64.zip.sha256
             dist/frozen-self-test.txt
           if-no-files-found: error
+
+  desktop-windows-314-candidate:
+    runs-on: windows-latest
+    timeout-minutes: 30
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11.9'
+          architecture: x64
+      - name: Record baseline runtime fingerprints
+        shell: pwsh
+        run: |
+          python -m pip install -r requirements-desktop.txt
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          "DLR_BASE_PY=$((Get-Command python).Source)" | Add-Content $env:GITHUB_ENV
+          python -m scripts.runtime_parity generate parity-311
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.14.10'
+          architecture: x64
+      - name: Install candidate build dependencies
+        run: python -m pip install -r requirements-windows-314-candidate.txt
+      - name: Verify candidate complete regression
+        run: python -m unittest discover -s tests -v
+      - name: Verify exact runtime parity both directions
+        shell: pwsh
+        run: |
+          python -m scripts.runtime_parity generate parity-314
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          python -m scripts.runtime_parity compare parity-311 parity-314
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          & $env:DLR_BASE_PY -m scripts.runtime_parity compare parity-311 parity-314
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+      - name: Build and exercise candidate EXE without publication
+        shell: pwsh
+        run: ./scripts/build_windows.ps1 -AuditModule scripts.windows_314_candidate_audit
+      - uses: actions/upload-artifact@v4
+        with:
+          name: windows-314-candidate-evidence
+          path: |
+            parity-311/manifest.json
+            parity-314/manifest.json
+            dist/Daliuren-R1/NATIVE-INVENTORY.json
+            dist/Daliuren-R1/BUILD-MANIFEST.txt
+            dist/frozen-self-test.txt
+          if-no-files-found: error

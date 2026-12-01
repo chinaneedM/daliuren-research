@@ -1,0 +1,61 @@
+{
+  "scope": "Candidate 3.14.10 Windows build; actual native inventory and linked-component coverage require review before promoting",
+  "source_build": "https://github.com/python/cpython/blob/v3.14.10/PCbuild/get_externals.bat",
+  "sources": [
+    {
+      "file": "CPython-LICENSE.txt",
+      "source": "https://github.com/python/cpython/blob/v3.14.10/LICENSE",
+      "git_blob": "20cf39097c68baa17cc566b64e76d34ebf034044"
+    },
+    {
+      "file": "CPython-third-party-license.rst",
+      "source": "https://github.com/python/cpython/blob/v3.14.10/Doc/license.rst",
+      "git_blob": "56073c9118f672e29917f0eaea7073edf253d884"
+    },
+    {
+      "file": "Tcl-license.terms",
+      "source": "https://github.com/tcltk/tcl/blob/core-9-0-4/license.terms",
+      "git_blob": "d8049cd9e7ca055f7e584a76f88861a294b30c9c"
+    },
+    {
+      "file": "Tk-license.terms",
+      "source": "https://github.com/tcltk/tk/blob/core-9-0-4/license.terms",
+      "git_blob": "01264352c87ca7e34771bd1ee18bed5201ef139f"
+    },
+    {
+      "file": "OpenSSL-LICENSE.txt",
+      "source": "https://github.com/openssl/openssl/blob/openssl-3.5.9/LICENSE.txt",
+      "git_blob": "49cc83d2ee29d13453188217f0e4edd70c7f842f"
+    },
+    {
+      "file": "bzip2-LICENSE.txt",
+      "source": "https://github.com/python/cpython-source-deps/blob/bzip2-1.0.8/LICENSE",
+      "git_blob": "81a37eab7a5be1a34456f38adb74928cc9073e9b"
+    },
+    {
+      "file": "xz-COPYING.txt",
+      "source": "https://github.com/python/cpython-source-deps/blob/xz-5.2.5/COPYING",
+      "git_blob": "20e60d5b2427334e1fec6701e7c5ad0da0bc8a5d"
+    },
+    {
+      "file": "mpdecimal-COPYRIGHT.txt",
+      "source": "https://github.com/python/cpython-source-deps/blob/mpdecimal-4.0.0/COPYRIGHT.txt",
+      "git_blob": "a78c3f6abf749f384a54d1fad0a2800457cfead7"
+    },
+    {
+      "file": "zlib-ng-LICENSE.md",
+      "source": "https://github.com/python/cpython-source-deps/blob/zlib-ng-2.2.4/LICENSE.md",
+      "git_blob": "e866d7ac18620a2229727e3a0512ab688176cbd8"
+    },
+    {
+      "file": "zstd-LICENSE.txt",
+      "source": "https://github.com/python/cpython-source-deps/blob/zstd-1.5.7/LICENSE",
+      "git_blob": "75800288cc243f164b9d130f125e2ffae28f8e39"
+    },
+    {
+      "file": "PyInstaller-COPYING.txt",
+      "source": "https://github.com/pyinstaller/pyinstaller/blob/v6.22.3/COPYING.txt",
+      "git_blob": "d6caec5ab5778c36bd7e26d8d7a48eba1ac23dee"
+    }
+  ]
+}

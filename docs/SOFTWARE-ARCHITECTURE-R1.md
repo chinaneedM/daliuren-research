@@ -151,3 +151,7 @@ Windows打包入口复用原Tk程序及烟测，携带节气与IANA时区数据�
 ## 2026-12-01 SOFTWARE-0034
 
 四类本地研究文件复用统一原子发布，不覆盖，不改变数据模型及术理计算。明确强杀残留、同步错误及文件系统限制；不替代备份。[范围](SOFTWARE-IMPLEMENTATION-0034-ATOMIC-STORAGE-R1.md)
+
+## 2026-12-01 SOFTWARE-0035
+
+运行时升级采用并行候选，逐字节排盘文件与候选报告指纹验证，不改变算法或历法。候选证据与正式构建分离。[范围](SOFTWARE-IMPLEMENTATION-0035-RUNTIME-PARITY-R1.md)
