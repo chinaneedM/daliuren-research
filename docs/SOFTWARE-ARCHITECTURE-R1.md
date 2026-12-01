@@ -47,3 +47,7 @@
 ## 2026-12-01 SOFTWARE-0008
 
 `daliuren.lifecycle.build_lifecycle` 在已定课盘结构上计算十二长生、日干旺位及两种来源明确的羊刃标记。十二长生随每个天盘支保留日干、日支和自临地宫的参照，土子胎另附候选。[规则来源与范围](SOFTWARE-IMPLEMENTATION-0008-LIFECYCLE-R1.md)
+
+## 2026-12-01 SOFTWARE-0009
+
+`daliuren.year_life.resolve_year_life` 将个人年柱、岁序、行年取法及其盘位连接到已定课盘。本支与上神可分别查课传出现位置。缺出生旬、年差或方向时按可知程度输出。[本命、行年与盘位](SOFTWARE-IMPLEMENTATION-0009-YEAR-LIFE-R1.md)
