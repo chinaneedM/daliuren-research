@@ -75,3 +75,7 @@
 ## 2026-12-01 SOFTWARE-0015
 
 `daliuren.seasonal_markers` 保留月德天干本体、寄宫支及数字疑文；季煞天喜、游神两表独立候选；月季缺失及节气交接分立。见 [SOFTWARE-0015](SOFTWARE-IMPLEMENTATION-0015-SEASONAL-MARKERS-R1.md)。
+
+## 2026-12-01 SOFTWARE-0016
+
+`daliuren.pardon_markers` 区分季煞天赦、指定旬遁匹配、实际干支日与两张皇恩月表；同用月季输入校验，缺值未知、末月录文隔离。见 [SOFTWARE-0016](SOFTWARE-IMPLEMENTATION-0016-PARDON-MARKERS-R1.md)。

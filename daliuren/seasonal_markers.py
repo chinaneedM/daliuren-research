@@ -19,6 +19,20 @@ class Season(StrEnum):
     WINTER = "冬"
 
 
+def resolve_month_season(month_branch: str | None, season: Season | None
+                         ) -> tuple[int | None, Season | None]:
+    """Resolve a traditional month index and season without guessing missing inputs."""
+    if month_branch is not None and month_branch not in BRANCHES:
+        raise ValueError("Expected a selected month branch")
+    if season is not None and not isinstance(season, Season):
+        raise ValueError("Expected a Season or None")
+    m = None if month_branch is None else MONTHS.index(month_branch)
+    inferred = None if m is None else tuple(Season)[m // 3]
+    if season is not None and inferred is not None and season != inferred:
+        raise ValueError("Season conflicts with selected month branch")
+    return m, season if season is not None else inferred
+
+
 class SeasonalKind(StrEnum):
     MONTH_VIRTUE = "月德"
     HEAVEN_JOY = "天喜"
@@ -86,15 +100,7 @@ def build_seasonal_markers(chart: ChartStructure, *, month_branch: str | None = 
     require the same traditional three-month grouping. Month virtue remains
     unknown without month branch, even if season is available.
     """
-    if month_branch is not None and month_branch not in BRANCHES:
-        raise ValueError("Expected a selected month branch")
-    if season is not None and not isinstance(season, Season):
-        raise ValueError("Expected a Season or None")
-    m = None if month_branch is None else MONTHS.index(month_branch)
-    inferred = None if m is None else tuple(Season)[m // 3]
-    if season is not None and inferred is not None and season != inferred:
-        raise ValueError("Season conflicts with selected month branch")
-    season = season if season is not None else inferred
+    m, season = resolve_month_season(month_branch, season)
     dungan = build_dungan_plate(chart.day_stem, chart.day_branch, chart.plate)
 
     def marker(kind, reference, branch, witnesses, stem=None):
