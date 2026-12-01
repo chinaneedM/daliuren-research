@@ -51,3 +51,7 @@
 ## 2026-12-01 SOFTWARE-0009
 
 `daliuren.year_life.resolve_year_life` 将个人年柱、岁序、行年取法及其盘位连接到已定课盘。本支与上神可分别查课传出现位置。缺出生旬、年差或方向时按可知程度输出。[本命、行年与盘位](SOFTWARE-IMPLEMENTATION-0009-YEAR-LIFE-R1.md)
+
+## 2026-12-01 SOFTWARE-0010
+
+`daliuren.shensha.build_shensha` 组合四课结构与旬遁宫位，按日干、日支、旬遁分别定位五项标记。课传投影保留输入顺序及重复传位，别称与共用空态可逐项核查。[计算与证据](SOFTWARE-IMPLEMENTATION-0010-DAY-XUN-SHENSHA-R1.md)
