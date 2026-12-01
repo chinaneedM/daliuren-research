@@ -56,3 +56,28 @@ jobs:
           name: desktop-r1-linux-screenshot
           path: desktop-r1.png
           if-no-files-found: error
+
+  desktop-windows-package:
+    runs-on: windows-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          architecture: x64
+      - name: Install packaging tool and timezone data
+        run: python -m pip install -r requirements-windows-build.txt
+      - name: Build ZIP and test extracted Windows EXE
+        shell: pwsh
+        run: ./scripts/build_windows.ps1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Daliuren-R1-windows-x64
+          path: |
+            dist/Daliuren-R1-windows-x64.zip
+            dist/Daliuren-R1-windows-x64.zip.sha256
+            dist/frozen-self-test.txt
+          if-no-files-found: error

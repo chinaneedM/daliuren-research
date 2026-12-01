@@ -54,3 +54,14 @@ class DesktopModelTests(unittest.TestCase):
         self.assertEqual(r.clock.active_number, 1)
         self.assertEqual(len(r.scenarios), 1)
         self.assertEqual(r.selected.chart.inputs.month_general, "戌")
+
+    def test_compact_palace_preserves_terms(self):
+        from daliuren.desktop_model import palace_cell_text
+        r = manual_record("丁","亥","戌","巳")
+        for p in r.palaces:
+            text = palace_cell_text(p)
+            self.assertEqual(len(text.splitlines()), 5)
+            self.assertIn("地盘" + p.earth_branch, text)
+            self.assertIn("天盘" + p.heaven_branch, text)
+            self.assertIn("五子元遁" + p.dungan.wuzi_yuandun_stem, text)
+            self.assertIn(p.general.display_name, text)

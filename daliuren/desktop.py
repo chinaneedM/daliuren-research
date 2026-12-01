@@ -1,14 +1,14 @@
 """Offline Tk desktop prototype. Run: python -m daliuren.desktop."""
 import json
 import tkinter as tk
-from tkinter import ttk, filedialog, messagebox
+from tkinter import ttk, filedialog, messagebox, font as tkfont
 from dataclasses import asdict
 from .foundation import BRANCHES
 from .transmissions import STEMS
 from .chart_time import DayBoundary
 from .solar_months import MonthGeneralBoundary
 from .chart_file import save_chart, load_chart, dumps_chart
-from .desktop_model import manual_record, civil_record, scenario_views, palace_text
+from .desktop_model import manual_record, civil_record, scenario_views, palace_text, palace_cell_text
 from .civil_record import CivilChartBatch
 from .year_life import AnnualDirection
 from .seasonal_markers import Season
@@ -21,7 +21,10 @@ class Desktop:
         self.views = ()
         root.title("大六壬 · 确定性排盘 R1")
         root.geometry("1120x800")
-        root.minsize(850, 650)
+        root.minsize(1000, 740)
+        self.palace_font = tkfont.nametofont("TkDefaultFont", root=root).copy()
+        self.palace_font.configure(size=-12)
+        ttk.Style(root).configure("Palace.TButton", font=self.palace_font, padding=2)
         bar = ttk.Frame(root, padding=8)
         bar.pack(fill="x")
         ttk.Button(bar, text="打开课盘 JSON", command=self.open_file).pack(side="left")
@@ -110,6 +113,14 @@ class Desktop:
     def resize_board(self, event):
         side = max(1, min(event.width, event.height))
         self.board.place(relx=.5, rely=.5, anchor="center", width=side, height=side)
+        # Fit the longest complete line and all five rows using measured font metrics.
+        cell = side // 4 - 4
+        for pixels in range(16, 7, -1):
+            self.palace_font.configure(size=-pixels)
+            widest = max(self.palace_font.measure(x) for x in
+                         ("地盘巳 天盘戌", "五子元遁丙", "贵人 父母", "旬空 落空"))
+            if widest + 14 <= cell and self.palace_font.metrics("linespace") * 5 + 14 <= cell:
+                break
 
     def advanced_values(self, civil):
         exclude = {"season"} if civil else {"supplied_month_branch", "supplied_month_general"}
@@ -219,7 +230,7 @@ class Desktop:
         for r, row in enumerate(view.grid):
             for c, p in enumerate(row):
                 if p is not None:
-                    ttk.Button(self.board, text=palace_text(p),
+                    ttk.Button(self.board, style="Palace.TButton", text=palace_cell_text(p),
                                command=lambda p=p: self.show_palace(p)).grid(
                                    row=r, column=c, sticky="nsew", padx=2, pady=2)
         a = view.record.inputs

@@ -84,3 +84,15 @@ def palace_text(p):
             f"{p.general.display_name}  {d.branch_relative}\n"
             f"旬遁 {d.xun_dun_stem or '无'}  五子元遁 {d.wuzi_yuandun_stem}\n"
             f"{empty}")
+
+def palace_cell_text(p):
+    """Five compact lines; keep full terminology and all two-void states."""
+    d = p.dungan
+    empty = " ".join(name for name, source in (
+        ("旬空", d.xun_void_source), ("落空", d.landing_void_source))
+        if source is not None) or "无两空"
+    return (f"地盘{p.earth_branch} 天盘{p.heaven_branch}\n"
+            f"{p.general.display_name} {d.branch_relative}\n"
+            f"旬遁{d.xun_dun_stem or '无'}\n"
+            f"五子元遁{d.wuzi_yuandun_stem}\n"
+            f"{empty}")

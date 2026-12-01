@@ -10,6 +10,15 @@ from daliuren.desktop_model import manual_record, civil_record
 from daliuren.chart_file import save_chart, load_chart
 
 
+def assert_palaces_fit(app):
+    buttons = [w for w in app.board.winfo_children() if isinstance(w, ttk.Button)]
+    assert len(buttons) == 12
+    for w in buttons:
+        assert w.winfo_ismapped()
+        assert w.winfo_reqwidth() <= w.winfo_width(), (w.cget("text"), w.winfo_reqwidth(), w.winfo_width())
+        assert w.winfo_reqheight() <= w.winfo_height(), (w.cget("text"), w.winfo_reqheight(), w.winfo_height())
+
+
 def run(screenshot=None):
     root = tk.Tk()
     try:
@@ -25,7 +34,7 @@ def run(screenshot=None):
         assert root.winfo_ismapped()
         assert app.board.winfo_width() == app.board.winfo_height() > 200
         buttons = [w for w in app.board.winfo_children() if isinstance(w, ttk.Button)]
-        assert len(buttons) == 12 and all(w.winfo_ismapped() for w in buttons)
+        assert_palaces_fit(app)
         assert len(app.roles.winfo_children()) == 30
         buttons[0].invoke()
         assert "宫位" in app.details.get("1.0","end")
@@ -34,6 +43,7 @@ def run(screenshot=None):
         root.geometry("1000x740")
         root.update()
         assert app.board.winfo_width() == app.board.winfo_height() > 200
+        assert_palaces_fit(app)
         batch = civil_record("2026-03-20 22:46","Asia/Shanghai","MIDNIGHT","TERM_INSTANT_CANDIDATE")
         app.install(batch)
         root.update()
@@ -57,6 +67,7 @@ def run(screenshot=None):
         assert app.advanced["elapsed_years"].get() == "42"
         assert app.advanced["birth_year"].get() == "甲子"
         assert app.scenario.current() == 0
+        assert_palaces_fit(app)
         if screenshot:
             subprocess.run(["scrot", "--overwrite", screenshot], check=True)
             assert Path(screenshot).stat().st_size > 0

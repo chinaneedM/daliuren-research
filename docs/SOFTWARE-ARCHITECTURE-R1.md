@@ -131,3 +131,7 @@
 ## 2026-12-01 SOFTWARE-0029
 
 桌面适配扩充年命和历法候选输入，原盘文件读回与再次起课分开，固定正方形布局，真实Tk烟测及截图CI待核。[范围](SOFTWARE-IMPLEMENTATION-0029-DESKTOP-WINDOW-R1.md)
+
+## 2026-12-01 SOFTWARE-0030
+
+Windows打包入口复用原Tk程序及烟测，携带节气与IANA时区数据，ZIP解压后实际EXE自测；截图所见裁切修复，待精确HEAD CI。[范围](SOFTWARE-IMPLEMENTATION-0030-WINDOWS-PACKAGE-R1.md)

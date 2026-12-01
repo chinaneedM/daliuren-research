@@ -66,3 +66,5 @@
 2026-12-01 SOFTWARE-0028 M06 199 tests通过，M07 Tk离线桌面原型及Windows适配器CI提交。[入口及边界](SOFTWARE-IMPLEMENTATION-0028-DESKTOP-R1.md)
 
 2026-12-01 SOFTWARE-0029 上轮 Ubuntu 203/203 与 Windows 4/4 通过。高级输入、正方形布局、真实窗口烟测与截图CI已提交，待新HEAD验证。[范围](SOFTWARE-IMPLEMENTATION-0029-DESKTOP-WINDOW-R1.md)
+
+2026-12-01 SOFTWARE-0030 0029三项CI通过（Ubuntu205、Windows6、双平台实际窗口），截图发现宫位裁切；修复并加入实际尺寸断言。Windows冻结EXE及ZIP解压自测流程提交，新HEAD待核。[范围](SOFTWARE-IMPLEMENTATION-0030-WINDOWS-PACKAGE-R1.md)

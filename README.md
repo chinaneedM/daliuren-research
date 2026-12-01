@@ -36,3 +36,5 @@ Actions、当前状态和协议指定的工作文件，再推进最高优先级�
 ## 排盘软件 R1（2026-12-01 更新）
 
 上述早期能力说明仅作历史记录。当前 M06 限定范围已通过验收；M07 桌面原型开发中。Python 3.11+（含 Tk），安装 `python -m pip install -r requirements-desktop.txt` 后运行 `python -m daliuren.desktop`。尚未验收 Windows 可执行文件或实际窗口。见 [建设计划](docs/SOFTWARE-R1-BUILD-PLAN.md)。
+
+Windows x64 研究测试包构建流程：见 [构建与验收](docs/SOFTWARE-IMPLEMENTATION-0030-WINDOWS-PACKAGE-R1.md)。待对应提交的打包CI成功后使用完整ZIP解压启动，尚非正式发行。
