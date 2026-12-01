@@ -31,3 +31,7 @@
 ## 2026-12-01 SOFTWARE-0004
 
 已选日柱、月将、占时可通过 `daliuren.dungan.build_dungan_plate` 计算旬首、旬尾、旬遁、五子元遁和两空。天盘支、地盘本宫及两种空源均有独立字段，四课上神和三传可按天盘支查询同一宫位。断法适用条件与原书异文仍见对应研究档案。实现范围和测试见 [SOFTWARE-0004](SOFTWARE-IMPLEMENTATION-0004-DUNGAN-VOID-R1.md)。
+
+## 2026-12-01 SOFTWARE-0005
+
+`daliuren.chart_time.resolve_chart_time` 解析起课地民用时间，输出可核对的 UTC 时刻、日柱日期、日柱、钟表时支和选定占时支。历法层可用真实时刻计算节与中气，排盘层使用选定占时支。已知日柱、月将和占时的课例可直接输入既有排盘接口。[时间规则和基准](SOFTWARE-IMPLEMENTATION-0005-CIVIL-TIME-R1.md)
