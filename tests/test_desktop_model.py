@@ -31,3 +31,26 @@ class DesktopModelTests(unittest.TestCase):
     def test_import_desktop(self):
         from daliuren.desktop import Desktop
         self.assertTrue(callable(Desktop))
+
+    def test_year_inputs_and_conflicts(self):
+        r = manual_record("丁","亥","戌","巳", year="午", natal="子",
+                          current_year="丙午", birth_year="甲子", elapsed_years="42",
+                          annual_direction="MALE_FORWARD")
+        self.assertEqual(r.year_life.distance.nominal_age, 43)
+        self.assertEqual(r.year_life.birth_year.stem, "甲")
+        self.assertTrue(all(x.direction.value == "MALE_FORWARD" for x in r.year_life.annual_candidates))
+        for kwargs in (dict(birth_year="甲丑"), dict(elapsed_years="-1"),
+                       dict(current_year="丙午", birth_year="甲子", elapsed_years="41"),
+                       dict(elapsed_mod_12="12")):
+            with self.assertRaises(ValueError):
+                manual_record("丁","亥","戌","巳", **kwargs)
+
+    def test_no_implicit_midnight_or_zero_active(self):
+        for wall, active in [("2026-03-20",""), ("2026-03-20 22:46","0")]:
+            with self.assertRaises(ValueError):
+                civil_record(wall,"Asia/Shanghai","MIDNIGHT","TERM_INSTANT_CANDIDATE", active=active)
+        r = civil_record("2026-03-20 22:46","Asia/Shanghai","MIDNIGHT",
+                         "TERM_INSTANT_CANDIDATE", active="1", supplied_month_general="戌")
+        self.assertEqual(r.clock.active_number, 1)
+        self.assertEqual(len(r.scenarios), 1)
+        self.assertEqual(r.selected.chart.inputs.month_general, "戌")

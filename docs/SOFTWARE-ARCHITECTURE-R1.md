@@ -127,3 +127,7 @@
 ## 2026-12-01 SOFTWARE-0028
 
 `daliuren.desktop_model` 和 `daliuren.desktop` 提供无GUI规则适配与Tk窗口原型，复用既有统一记录与文件；[实际验收边界](SOFTWARE-IMPLEMENTATION-0028-DESKTOP-R1.md)。
+
+## 2026-12-01 SOFTWARE-0029
+
+桌面适配扩充年命和历法候选输入，原盘文件读回与再次起课分开，固定正方形布局，真实Tk烟测及截图CI待核。[范围](SOFTWARE-IMPLEMENTATION-0029-DESKTOP-WINDOW-R1.md)

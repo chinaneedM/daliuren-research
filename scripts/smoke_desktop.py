@@ -1,0 +1,71 @@
+"""Real Tk window smoke test; optional screenshot under a real/Xvfb display."""
+import argparse
+import subprocess
+import tempfile
+from pathlib import Path
+import tkinter as tk
+from tkinter import ttk
+from daliuren.desktop import Desktop
+from daliuren.desktop_model import manual_record, civil_record
+from daliuren.chart_file import save_chart, load_chart
+
+
+def run(screenshot=None):
+    root = tk.Tk()
+    try:
+        app = Desktop(root)
+        root.update()
+        for var, value in zip(app.m, ("丁","亥","戌","巳","","","")):
+            var.set(value)
+        # No dialogs in the smoke path: call the same adapter and install.
+        record = manual_record(*(x.get() for x in app.m))
+        app.install(record)
+        root.update_idletasks()
+        root.update()
+        assert root.winfo_ismapped()
+        assert app.board.winfo_width() == app.board.winfo_height() > 200
+        buttons = [w for w in app.board.winfo_children() if isinstance(w, ttk.Button)]
+        assert len(buttons) == 12 and all(w.winfo_ismapped() for w in buttons)
+        assert len(app.roles.winfo_children()) == 30
+        buttons[0].invoke()
+        assert "宫位" in app.details.get("1.0","end")
+        app.return_summary()
+        assert "四课" in app.details.get("1.0","end")
+        root.geometry("1000x740")
+        root.update()
+        assert app.board.winfo_width() == app.board.winfo_height() > 200
+        batch = civil_record("2026-03-20 22:46","Asia/Shanghai","MIDNIGHT","TERM_INSTANT_CANDIDATE")
+        app.install(batch)
+        root.update()
+        assert app.scenario.current() == -1 and not app.board.winfo_children()
+        app.scenario.current(1)
+        app.render()
+        root.update()
+        assert app.record is batch and batch.selected is None
+        with tempfile.TemporaryDirectory() as tmp:
+            p = Path(tmp) / "课盘.json"
+            save_chart(p, batch)
+            app.open_record(load_chart(p))
+            root.update()
+            assert app.scenario.current() == -1
+            assert app.c[1].get() == "Asia/Shanghai"
+            assert app.c[3].get() == "TERM_INSTANT_CANDIDATE"
+        app.open_record(manual_record("丁","亥","戌","巳", current_year="丙午",
+                                      birth_year="甲子", elapsed_years="42"))
+        root.geometry("1120x800+20+20")
+        root.update()
+        assert app.advanced["elapsed_years"].get() == "42"
+        assert app.advanced["birth_year"].get() == "甲子"
+        assert app.scenario.current() == 0
+        if screenshot:
+            subprocess.run(["scrot", "--overwrite", screenshot], check=True)
+            assert Path(screenshot).stat().st_size > 0
+        print("DLR_TK_SMOKE_OK")
+    finally:
+        root.destroy()
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--screenshot")
+    run(parser.parse_args().screenshot)
