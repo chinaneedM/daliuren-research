@@ -28,3 +28,5 @@
 2026-12-01 SOFTWARE-0009 实现本命、标准行年与分旬对照法，返回三种盘位及四课、三传出现位置。[本命、行年与盘位](SOFTWARE-IMPLEMENTATION-0009-YEAR-LIFE-R1.md)
 
 2026-12-01 SOFTWARE-0010 实现日德、日支驿马、旬丁、旬首和旬尾位置，保留起算依据、异名及同位空态。[日德、日支驿马与旬遁神煞](SOFTWARE-IMPLEMENTATION-0010-DAY-XUN-SHENSHA-R1.md)
+
+2026-12-01 SOFTWARE-0011 实现太岁岁破、月建及两种月破口径候选、实际月将定位；节气候选逐组重建，缺年支不推定。[岁月历法标记](SOFTWARE-IMPLEMENTATION-0011-CALENDAR-MARKERS-R1.md)

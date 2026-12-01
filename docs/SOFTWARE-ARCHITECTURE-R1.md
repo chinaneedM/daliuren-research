@@ -55,3 +55,7 @@
 ## 2026-12-01 SOFTWARE-0010
 
 `daliuren.shensha.build_shensha` 组合四课结构与旬遁宫位，按日干、日支、旬遁分别定位五项标记。课传投影保留输入顺序及重复传位，别称与共用空态可逐项核查。[计算与证据](SOFTWARE-IMPLEMENTATION-0010-DAY-XUN-SHENSHA-R1.md)
+
+## 2026-12-01 SOFTWARE-0011
+
+`daliuren.calendar_markers` 对已选课盘或节气候选逐组计算岁月标记，显式保留年支未知、月破对冲与p246六破称法候选及同源空态。见 [SOFTWARE-0011](SOFTWARE-IMPLEMENTATION-0011-CALENDAR-MARKERS-R1.md)。
