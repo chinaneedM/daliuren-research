@@ -2,6 +2,7 @@
 import json
 from datetime import datetime, timedelta
 from pathlib import Path
+from .atomic_file import write_new_text
 from .solar_months import SolarTerm, SolarTermTable
 
 FORMAT = "DLR_SOLAR_TERM_TABLE_R1"
@@ -52,5 +53,4 @@ def load_table(path):
 
 
 def save_table(path, table):
-    with Path(path).open("x", encoding="utf-8", newline="\n") as stream:
-        stream.write(dumps_table(table))
+    write_new_text(path, dumps_table(table))

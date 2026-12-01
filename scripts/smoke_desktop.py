@@ -113,6 +113,18 @@ def run(screenshot=None):
         if screenshot:
             subprocess.run(["scrot", "--overwrite", screenshot], check=True)
             assert Path(screenshot).stat().st_size > 0
+        from daliuren.atomic_file import write_new_text
+        with tempfile.TemporaryDirectory() as tmp:
+            target = Path(tmp) / "报告.txt"
+            write_new_text(target, "复算")
+            try:
+                write_new_text(target, "overwrite")
+            except FileExistsError:
+                pass
+            else:
+                raise AssertionError("Existing file overwritten")
+            assert target.read_text(encoding="utf-8") == "复算"
+            assert not list(target.parent.glob(".dlr-pending-*"))
         print("DLR_TK_SMOKE_OK")
     finally:
         root.destroy()

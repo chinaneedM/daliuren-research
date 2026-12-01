@@ -147,3 +147,7 @@ Windows打包入口复用原Tk程序及烟测，携带节气与IANA时区数据�
 ## 2026-12-01 SOFTWARE-0033
 
 发布包审计与核心独立：固定实际构建版本、原生依赖清单、明确数据来源、拒绝未审DLL、不随包分发微软运行库；新包仍待CI及最终许可检查。见[范围](SOFTWARE-IMPLEMENTATION-0033-PACKAGE-AUDIT-R1.md)。
+
+## 2026-12-01 SOFTWARE-0034
+
+四类本地研究文件复用统一原子发布，不覆盖，不改变数据模型及术理计算。明确强杀残留、同步错误及文件系统限制；不替代备份。[范围](SOFTWARE-IMPLEMENTATION-0034-ATOMIC-STORAGE-R1.md)

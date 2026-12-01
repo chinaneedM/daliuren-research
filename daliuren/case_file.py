@@ -1,6 +1,7 @@
 """Editable local research-case records; recorded evidence is not computed output."""
 import json
 from pathlib import Path
+from .atomic_file import write_new_text
 from .case_replay import CaseRecord
 from .chart_record import SelectedChartInput
 from .chart_file import _snapshot, _decode_input, _unique_object, _reject_constant
@@ -46,9 +47,7 @@ def load_case(path):
 
 
 def save_case(path, case):
-    data = dumps_case(case)
-    with Path(path).open("x", encoding="utf-8", newline="\n") as stream:
-        stream.write(data)
+    write_new_text(path, dumps_case(case))
 
 
 def draft_case_text(inputs=None):

@@ -1,15 +1,18 @@
 {
   "schema": "DLR_R1_ACCEPTANCE_MATRIX_R1",
   "baseline": {
-    "commit": "9b0bd6ec760bfaaa0f54e9fd569c4f78f71e0467",
-    "run_id": 46600893477,
-    "ubuntu_tests": 214,
+    "commit": "1ab152f990c03008bf12f6fe0c6e7910e41e4035",
+    "run_id": 46601968416,
+    "ubuntu_tests": 216,
     "windows_adapter_tests": 9,
     "linux_tk": true,
     "windows_tk": true,
     "frozen_exe": true,
-    "package_artifact_id": 15463931739,
-    "package_sha256": "a99c03c23b801d3ffe66e1e9ad92ba64e78cd79803526e4c914d7a4011caf29d"
+    "package_artifact_id": 15463484014,
+    "package_sha256": "48e756ebb7b9e2f8b5bc35ce6e20bcfe98b3439693687ca0fa8343991e34050b",
+    "native_files_verified": 14,
+    "notice_files_verified": 15,
+    "removed_microsoft_runtime_verified": 44
   },
   "scope": "金针来源限定确定性排盘、研究复算、自用Windows桌面；非全流派/自动断课/预测效验",
   "modules": [
@@ -65,7 +68,8 @@
         "tests/test_chart_record.py",
         "tests/test_chart_file.py",
         "tests/test_case_replay.py",
-        "tests/test_case_file.py"
+        "tests/test_case_file.py",
+        "tests/test_atomic_file.py"
       ],
       "status": "BASELINE_PASS",
       "limit": "同版本严格复算、课例来源记录；非完整预测验证数据库"
@@ -78,7 +82,7 @@
         "scripts/build_windows.ps1",
         "scripts/windows_bundle_audit.py"
       ],
-      "status": "RECHECK_REQUIRED",
+      "status": "BASELINE_PASS",
       "limit": "新包不复制Microsoft DLL，需核实际ZIP及冻结自测；用户物理机与DPI未核"
     }
   ],
@@ -91,17 +95,20 @@
     {
       "id": "G02",
       "requirement": "第三方实际许可与数据来源随包，Microsoft DLL不随包，原生未知依赖不得通过",
-      "status": "PENDING"
+      "status": "BASELINE_PASS",
+      "note": "0033实包15许可/来源、14原生文件哈希一致，44微软DLL已排除；非完整SBOM或法律认证，换运行时必须重审"
     },
     {
       "id": "G03",
       "requirement": "课盘、课例、历表保存崩溃安全及不覆盖；损坏/并发等反例验收",
-      "status": "PENDING"
+      "status": "PENDING",
+      "note": "0034实现统一原子不覆盖保存，新增7项跨平台测试待核；不承诺断电绝对安全，残留临时文件保留"
     },
     {
       "id": "G04",
       "requirement": "Windows 10/11 x64依赖前提、维护版本风险、干净目标机运行边界明确",
-      "status": "PENDING"
+      "status": "PENDING",
+      "note": "0033旧构建3.11.9已过期安全修补，官方Windows二进制停止更新；评估维护中3.14分支并重新构建许可清单，不能将旧包定为最终发布基准"
     },
     {
       "id": "G05",

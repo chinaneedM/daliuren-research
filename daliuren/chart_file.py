@@ -5,6 +5,7 @@ from enum import Enum
 from hashlib import sha256
 import json
 from pathlib import Path
+from .atomic_file import write_new_text
 from types import UnionType
 from typing import get_args, get_origin, get_type_hints
 
@@ -162,9 +163,7 @@ def loads_chart(data: str) -> ChartRecord | CivilChartBatch:
 
 def save_chart(path: str | Path, record: ChartRecord | CivilChartBatch) -> None:
     """Write UTF-8 JSON to a new file; existing records are never overwritten."""
-    data = dumps_chart(record)
-    with Path(path).open("x", encoding="utf-8", newline="\n") as stream:
-        stream.write(data)
+    write_new_text(path, dumps_chart(record))
 
 
 def load_chart(path: str | Path) -> ChartRecord | CivilChartBatch:

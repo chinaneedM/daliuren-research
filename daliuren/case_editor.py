@@ -1,7 +1,7 @@
 """Local-only research case editor. Source observations are entered by the reader."""
 import tkinter as tk
 from tkinter import ttk, filedialog
-from pathlib import Path
+from .atomic_file import write_new_text
 from .case_file import draft_case_text, dumps_case, loads_case, load_case, save_case
 from .case_fixtures import frozen_cases
 from .case_replay import replay_case
@@ -118,6 +118,5 @@ class CaseEditor:
             path = filedialog.asksaveasfilename(parent=self.window, defaultextension=".txt",
                                                filetypes=[("复算报告","*.txt")])
             if path:
-                with Path(path).open("x", encoding="utf-8", newline="\n") as stream:
-                    stream.write(case_report_text(report) + "\n")
+                write_new_text(path, case_report_text(report) + "\n")
         self.app.guarded(action)

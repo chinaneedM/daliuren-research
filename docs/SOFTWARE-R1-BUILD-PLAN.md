@@ -74,3 +74,5 @@
 2026-12-01 SOFTWARE-0032 0031四项CI通过（Ubuntu208、Windows9），新增本地自建课例格式、编辑、保存、复算与报告，待新HEAD CI。[范围](SOFTWARE-IMPLEMENTATION-0032-CASE-FILE-R1.md)
 
 2026-12-01 SOFTWARE-0033 0032四项CI通过（Ubuntu214、Windows9），实际ZIP审查发现许可/微软DLL缺口，新增包内许可、原生清单及外部系统运行库策略；冻结R1验收矩阵，待新HEAD验证。[范围](SOFTWARE-IMPLEMENTATION-0033-PACKAGE-AUDIT-R1.md) · [验收矩阵](SOFTWARE-R1-ACCEPTANCE-MATRIX.json)
+
+2026-12-01 SOFTWARE-0034 0033四项CI及实际ZIP许可/原生清单核验通过；统一四类文件原子不覆盖保存、故障与并发测试提交，评估维护运行时待下轮。[范围](SOFTWARE-IMPLEMENTATION-0034-ATOMIC-STORAGE-R1.md)
