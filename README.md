@@ -32,3 +32,7 @@ Actions、当前状态和协议指定的工作文件，再推进最高优先级�
 ```
 
 **当前仅有有限的确定性基础模块**：地盘/天盘位置和四课生成（非完整起课算法），测试见 [基础测试](tests/test_foundation.py)、[实现与证据边界](docs/SOFTWARE-IMPLEMENTATION-0001-PLATE-FOUR-LESSONS-R1.md)。三传、九宗门、天将、历法自动换算及断课等均未实现。共同研习下一个正文断点为《六壬金针》卷二p48，尚未取得原页。
+
+## 排盘软件 R1（2026-12-01 更新）
+
+上述早期能力说明仅作历史记录。当前 M06 限定范围已通过验收；M07 桌面原型开发中。Python 3.11+（含 Tk），安装 `python -m pip install -r requirements-desktop.txt` 后运行 `python -m daliuren.desktop`。尚未验收 Windows 可执行文件或实际窗口。见 [建设计划](docs/SOFTWARE-R1-BUILD-PLAN.md)。

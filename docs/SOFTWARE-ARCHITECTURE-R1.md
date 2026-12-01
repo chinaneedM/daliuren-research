@@ -123,3 +123,7 @@
 ## 2026-12-01 SOFTWARE-0027
 
 `daliuren.chart_view` 为既有统一记录提供无GUI依赖的固定方盘及有序角色投影；M06限定范围验收门槛及性能脚本见 [收口](SOFTWARE-IMPLEMENTATION-0027-M06-CLOSURE-R1.md)。
+
+## 2026-12-01 SOFTWARE-0028
+
+`daliuren.desktop_model` 和 `daliuren.desktop` 提供无GUI规则适配与Tk窗口原型，复用既有统一记录与文件；[实际验收边界](SOFTWARE-IMPLEMENTATION-0028-DESKTOP-R1.md)。
