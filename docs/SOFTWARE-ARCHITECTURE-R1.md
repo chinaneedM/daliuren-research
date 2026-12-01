@@ -87,3 +87,7 @@
 ## 2026-12-01 SOFTWARE-0018
 
 `daliuren.annual_markers` 复用太岁岁破，保留大耗别名、丧门吊客病符及未裁反向假设，显式年支、缺值未知。见 [SOFTWARE-0018](SOFTWARE-IMPLEMENTATION-0018-ANNUAL-MARKERS-R1.md)。
+
+## 2026-12-01 SOFTWARE-0019
+
+`daliuren.strength` 计算五态与明示参照的盘位双向观察，整月土旺仅研究敏感性方案，p105列项不裁断课权重。见 [SOFTWARE-0019](SOFTWARE-IMPLEMENTATION-0019-STRENGTH-R1.md)。
