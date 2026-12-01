@@ -17,6 +17,10 @@ GENERAL_NAMES = (
     "贵人", "腾蛇", "朱雀", "六合", "勾陈", "青龙", "天空", "白虎",
     "太常", "玄武", "太阴", "天后",
 )
+GENERAL_ELEMENTS = dict(zip(GENERAL_IDS, (
+    "earth", "fire", "fire", "wood", "earth", "wood",
+    "earth", "metal", "earth", "water", "metal", "water",
+)))
 DAY_NOBLE = dict(zip(STEMS, "丑子亥亥丑子丑午巳巳"))
 NIGHT_NOBLE = dict(zip(STEMS, "未申酉酉未申未寅卯卯"))
 DAY_HOURS = frozenset("卯辰巳午未申")

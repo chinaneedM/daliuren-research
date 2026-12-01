@@ -95,3 +95,7 @@
 ## 2026-12-01 SOFTWARE-0020
 
 `daliuren.course_features` 区分门法、来源限定名称、有序结构及条件投影；无预测权重，古名定义不全者保留。见 [SOFTWARE-0020](SOFTWARE-IMPLEMENTATION-0020-COURSE-FEATURES-R1.md)。
+
+## 2026-12-01 SOFTWARE-0021
+
+`daliuren.compound_features` 保留六种干支关系、四课有向边、天将本体、初传夹克/攒眉、旬首尾结构和条件分支。见 [SOFTWARE-0021](SOFTWARE-IMPLEMENTATION-0021-COMPOUND-FEATURES-R1.md)。
