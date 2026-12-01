@@ -67,3 +67,7 @@
 ## 2026-12-01 SOFTWARE-0013
 
 `daliuren.horses` 计算年、月、日支驿马和独立天马规则，记录各自来源、三合组和同宫标记；天马与月支马不合并，旬丁保持独立。见 [SOFTWARE-0013](SOFTWARE-IMPLEMENTATION-0013-HORSES-R1.md)。
+
+## 2026-12-01 SOFTWARE-0014
+
+`daliuren.du_markers` 按日干计算游都、鲁都，大全存验完整表与翠雨歌部分录文候选分立，疑字未知；与四时游神分离。见 [SOFTWARE-0014](SOFTWARE-IMPLEMENTATION-0014-DU-MARKERS-R1.md)。

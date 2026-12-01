@@ -34,3 +34,5 @@
 2026-12-01 SOFTWARE-0012 实现月煞生气死气、三种五行关系及八月数字录文异读隔离；支持逐节气候选投影。[月煞生死气](SOFTWARE-IMPLEMENTATION-0012-MONTH-QI-R1.md)
 
 2026-12-01 SOFTWARE-0013 实现年/月/日支驿马及独立天马月表、三合成员与同宫分组，保留缺失输入及月界候选。[驿马与天马](SOFTWARE-IMPLEMENTATION-0013-HORSES-R1.md)
+
+2026-12-01 SOFTWARE-0014 实现游都、鲁都完整表及翠雨歌异法独立候选，乙日疑字留未知。[游都鲁都](SOFTWARE-IMPLEMENTATION-0014-DU-MARKERS-R1.md)
