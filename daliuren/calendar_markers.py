@@ -99,7 +99,7 @@ def build_calendar_markers(chart: ChartStructure, *, current_year_branch: str | 
         plate=chart.plate, current_year_branch=y, month_branch=m,
         year=None if y is None else marker(CalendarKind.YEAR, CalendarSource.YEAR_BRANCH, y, y),
         year_break=None if y is None else marker(CalendarKind.YEAR_BREAK, CalendarSource.YEAR_BRANCH,
-                                                y, shift(y, 6)),
+                                                y, shift(y, 6), ("大耗",)),
         month=None if m is None else marker(CalendarKind.MONTH, CalendarSource.MONTH_BRANCH, m, m),
         month_break_opposition=None if m is None else marker(
             CalendarKind.MONTH_BREAK_OPPOSITION, CalendarSource.MONTH_BRANCH, m, shift(m, 6)),

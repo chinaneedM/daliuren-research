@@ -83,3 +83,7 @@
 ## 2026-12-01 SOFTWARE-0017
 
 `daliuren.binding_markers` 计算悬索、长绳、丝麻、绞神、勾神，记录对冲父项、同宫命中与未知种类；绞神复用既有六破，不将古籍片段当完整异法。见 [SOFTWARE-0017](SOFTWARE-IMPLEMENTATION-0017-BINDING-MARKERS-R1.md)。
+
+## 2026-12-01 SOFTWARE-0018
+
+`daliuren.annual_markers` 复用太岁岁破，保留大耗别名、丧门吊客病符及未裁反向假设，显式年支、缺值未知。见 [SOFTWARE-0018](SOFTWARE-IMPLEMENTATION-0018-ANNUAL-MARKERS-R1.md)。
