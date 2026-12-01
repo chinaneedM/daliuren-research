@@ -107,3 +107,7 @@
 ## 2026-12-01 SOFTWARE-0023
 
 `daliuren.chart_record` 提供统一已选课盘记录及公开入口，固定宫位键、同源标记索引、未选候选组和原模块证据。[实现及边界](SOFTWARE-IMPLEMENTATION-0023-CHART-RECORD-R1.md)。
+
+## 2026-12-01 SOFTWARE-0024
+
+`daliuren.civil_record` 接显式民用时间规则及原始节气表，生成独立候选统一课盘、保留历表指纹和原始未过滤候选；不推年界。[实现](SOFTWARE-IMPLEMENTATION-0024-CIVIL-RECORD-R1.md)。
