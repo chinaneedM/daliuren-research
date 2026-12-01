@@ -44,7 +44,17 @@ def run(screenshot=None):
         root.update()
         assert app.board.winfo_width() == app.board.winfo_height() > 200
         assert_palaces_fit(app)
-        batch = civil_record("2026-03-20 22:46","Asia/Shanghai","MIDNIGHT","TERM_INSTANT_CANDIDATE")
+        from daliuren.solar_months import SolarTermTable
+        from daliuren.solar_table_file import save_table, load_table
+        from daliuren.desktop_model import compare_text, frozen_case_report, case_report_text
+        original = app.active_table
+        custom = SolarTermTable("SMOKE_TEST_ONLY", original.time_tolerance, original.terms)
+        with tempfile.TemporaryDirectory() as tmp:
+            table_path = Path(tmp) / "节气表.json"
+            save_table(table_path, custom)
+            app.set_table(load_table(table_path))
+        batch = civil_record("2026-03-20 22:46","Asia/Shanghai","MIDNIGHT","TERM_INSTANT_CANDIDATE",
+                             table=app.active_table)
         app.install(batch)
         root.update()
         assert app.scenario.current() == -1 and not app.board.winfo_children()
@@ -60,6 +70,12 @@ def run(screenshot=None):
             assert app.scenario.current() == -1
             assert app.c[1].get() == "Asia/Shanghai"
             assert app.c[3].get() == "TERM_INSTANT_CANDIDATE"
+            assert app.active_table == custom
+            assert "差异：0 项" in compare_text(app.record, batch)
+        app.set_details(case_report_text(frozen_case_report("JINZHEN-C1-XINSI")))
+        assert "diagram_offset" in app.details.get("1.0","end")
+        app.reset_table()
+        assert app.active_table == original
         app.open_record(manual_record("丁","亥","戌","巳", current_year="丙午",
                                       birth_year="甲子", elapsed_years="42"))
         root.geometry("1120x800+20+20")

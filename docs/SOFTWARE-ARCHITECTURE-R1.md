@@ -135,3 +135,7 @@
 ## 2026-12-01 SOFTWARE-0030
 
 Windows打包入口复用原Tk程序及烟测，携带节气与IANA时区数据，ZIP解压后实际EXE自测；截图所见裁切修复，待精确HEAD CI。[范围](SOFTWARE-IMPLEMENTATION-0030-WINDOWS-PACKAGE-R1.md)
+
+## 2026-12-01 SOFTWARE-0031
+
+用户确认工程底板优先，不提前美化。独立历表交换模块、桌面复算比较入口使用现有核心，不重复排盘规则；[范围](SOFTWARE-IMPLEMENTATION-0031-RESEARCH-TOOLS-R1.md)。

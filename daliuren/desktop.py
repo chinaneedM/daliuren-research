@@ -8,7 +8,12 @@ from .transmissions import STEMS
 from .chart_time import DayBoundary
 from .solar_months import MonthGeneralBoundary
 from .chart_file import save_chart, load_chart, dumps_chart
-from .desktop_model import manual_record, civil_record, scenario_views, palace_text, palace_cell_text
+from .desktop_model import (manual_record, civil_record, scenario_views, palace_text,
+                            palace_cell_text, compare_text, case_report_text, frozen_case_report)
+from .case_fixtures import frozen_cases
+from .solar_months import bundled_solar_terms
+from .solar_table_file import load_table, save_table
+from .civil_record import term_table_fingerprint
 from .civil_record import CivilChartBatch
 from .year_life import AnnualDirection
 from .seasonal_markers import Season
@@ -19,6 +24,7 @@ class Desktop:
         self.root = root
         self.record = None
         self.views = ()
+        self.active_table = bundled_solar_terms()
         root.title("大六壬 · 确定性排盘 R1")
         root.geometry("1120x800")
         root.minsize(1000, 740)
@@ -45,6 +51,16 @@ class Desktop:
         self.advanced = {key: tk.StringVar(value="") for key, _, _ in self.advanced_specs}
         self.advanced_status = tk.StringVar(value="高级输入：未填写")
         ttk.Label(root, textvariable=self.advanced_status, wraplength=1050).pack(fill="x", padx=10)
+        research_bar = ttk.Frame(root, padding=(8, 2))
+        research_bar.pack(fill="x")
+        ttk.Button(research_bar, text="导入节气表", command=self.import_table).pack(side="left")
+        ttk.Button(research_bar, text="恢复内置历表", command=self.reset_table).pack(side="left", padx=4)
+        ttk.Button(research_bar, text="导出当前历表", command=self.export_table).pack(side="left")
+        ttk.Button(research_bar, text="比较课盘文件", command=self.compare_file).pack(side="left", padx=4)
+        ttk.Button(research_bar, text="原书课例复算", command=self.open_case_dialog).pack(side="left")
+        self.table_status = tk.StringVar()
+        ttk.Label(root, textvariable=self.table_status, wraplength=1000).pack(fill="x", padx=10)
+        self.refresh_table()
         self.tabs = ttk.Notebook(root)
         self.tabs.pack(fill="x", padx=8)
         manual = ttk.Frame(self.tabs, padding=8)
@@ -157,7 +173,7 @@ class Desktop:
 
     def run_civil(self):
         self.guarded(lambda: self.install(civil_record(
-            *(x.get() for x in self.c), **self.advanced_values(True))))
+            *(x.get() for x in self.c), table=self.active_table, **self.advanced_values(True))))
 
     def return_summary(self):
         idx = self.scenario.current()
@@ -192,9 +208,72 @@ class Desktop:
 
     def open_record(self, record):
         self.restore_inputs(record)
+        if isinstance(record, CivilChartBatch):
+            self.set_table(record.table)
         self.install(record)
         if isinstance(record, CivilChartBatch):
-            self.status.set(self.status.get() + "；读入已复算原文件历表；再次时间起课使用内置历表。")
+            self.status.set(self.status.get() + "；已恢复原文件历表，再次时间起课仍使用此历表。")
+
+    def refresh_table(self):
+        table = self.active_table
+        self.table_status.set(f"时间起课历表：{table.source} | {len(table.terms)}节气 | "
+                              f"{term_table_fingerprint(table)[:12]}")
+
+    def set_table(self, table):
+        self.active_table = table
+        self.refresh_table()
+
+    def import_table(self):
+        path = filedialog.askopenfilename(parent=self.root, filetypes=[("节气表 JSON","*.json")])
+        if path:
+            self.guarded(lambda: self.set_table(load_table(path)))
+
+    def reset_table(self):
+        self.set_table(bundled_solar_terms())
+
+    def export_table(self):
+        path = filedialog.asksaveasfilename(parent=self.root, defaultextension=".json",
+                                           filetypes=[("节气表 JSON","*.json")])
+        if path:
+            self.guarded(lambda: save_table(path, self.active_table))
+
+    def compare_file(self):
+        if self.record is None:
+            messagebox.showinfo("尚无课盘", "请先起课或打开左侧基准课盘。", parent=self.root)
+            return
+        path = filedialog.askopenfilename(parent=self.root, filetypes=[("课盘 JSON","*.json")])
+        if path:
+            self.guarded(lambda: self.set_details(compare_text(self.record, load_chart(path))))
+
+    def open_case_dialog(self):
+        dialog = tk.Toplevel(self.root)
+        dialog.title("冻结原书课例复算")
+        dialog.transient(self.root)
+        panel = ttk.Frame(dialog, padding=12)
+        panel.pack(fill="both", expand=True)
+        cases = frozen_cases()
+        selected = ttk.Combobox(panel, state="readonly", width=48,
+                                values=tuple(c.case_id for c in cases))
+        selected.pack(fill="x")
+        options = ttk.Combobox(panel, state="readonly", width=48)
+        options.pack(fill="x", pady=4)
+        report = None
+        def replay():
+            nonlocal report
+            report = frozen_case_report(selected.get())
+            self.set_details(case_report_text(report))
+            options.configure(values=tuple(key for key, _ in report.charts))
+            options.set("")
+        def open_replay():
+            if report is None or not options.get():
+                raise ValueError("请明确选择查看的复算输入")
+            chart = dict(report.charts)[options.get()]
+            self.open_record(chart)
+            self.status.set("复算输入仅供查看，不代表史实或规则裁决。")
+            dialog.destroy()
+        ttk.Button(panel, text="复算全部候选并比较", command=lambda: self.guarded(replay)).pack(fill="x")
+        ttk.Button(panel, text="打开指定输入课盘", command=lambda: self.guarded(open_replay)).pack(fill="x")
+        ttk.Label(panel, text="没有自动选中的最佳匹配课盘。").pack(anchor="w")
 
     def install(self, record):
         views = scenario_views(record)

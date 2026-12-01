@@ -65,3 +65,41 @@ class DesktopModelTests(unittest.TestCase):
             self.assertIn("天盘" + p.heaven_branch, text)
             self.assertIn("五子元遁" + p.dungan.wuzi_yuandun_stem, text)
             self.assertIn(p.general.display_name, text)
+
+    def test_custom_table_and_research_comparison(self):
+        from daliuren.solar_months import bundled_solar_terms, SolarTermTable
+        from daliuren.solar_table_file import loads_table, dumps_table
+        from daliuren.desktop_model import compare_text, frozen_case_report, case_report_text
+        original = bundled_solar_terms()
+        table = SolarTermTable("TEST_SOURCE_NOT_HISTORICAL", original.time_tolerance, original.terms)
+        self.assertEqual(loads_table(dumps_table(table)), table)
+        r = civil_record("2026-03-20 22:46","Asia/Shanghai","MIDNIGHT","TERM_INSTANT_CANDIDATE",table=table)
+        self.assertEqual(r.table, table)
+        self.assertEqual(loads_chart(dumps_chart(r)), r)
+        self.assertIn("差异：0 项", compare_text(r, r))
+        self.assertIn("/inputs", compare_text(manual_record("丁","亥","戌","巳"),
+                                              manual_record("丁","亥","戌","午")))
+        with self.assertRaises(ValueError):
+            compare_text(r, manual_record("丁","亥","戌","巳"))
+        report = frozen_case_report("JINZHEN-C1-XINSI")
+        self.assertEqual(len(report.charts), 2)
+        text = case_report_text(report)
+        self.assertIn("diagram_offset", text)
+        self.assertIn("header", text)
+
+    def test_invalid_table(self):
+        import json
+        from daliuren.solar_months import bundled_solar_terms
+        from daliuren.solar_table_file import loads_table, dumps_table
+        base = dumps_table(bundled_solar_terms())
+        for key, value in (("source", ""), ("tolerance_seconds", True), ("terms", [])):
+            bad = json.loads(base)
+            bad[key] = value
+            with self.assertRaises(ValueError):
+                loads_table(json.dumps(bad))
+        bad = json.loads(base)
+        bad["terms"][1]["longitude"] = bad["terms"][0]["longitude"]
+        with self.assertRaises(ValueError):
+            loads_table(json.dumps(bad))
+        with self.assertRaises(ValueError):
+            loads_table(base.replace('"source":', '"source":"duplicate","source":', 1))
