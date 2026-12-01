@@ -36,3 +36,5 @@
 2026-12-01 SOFTWARE-0013 实现年/月/日支驿马及独立天马月表、三合成员与同宫分组，保留缺失输入及月界候选。[驿马与天马](SOFTWARE-IMPLEMENTATION-0013-HORSES-R1.md)
 
 2026-12-01 SOFTWARE-0014 实现游都、鲁都完整表及翠雨歌异法独立候选，乙日疑字留未知。[游都鲁都](SOFTWARE-IMPLEMENTATION-0014-DU-MARKERS-R1.md)
+
+2026-12-01 SOFTWARE-0015 实现月德干与寄宫、天喜、游神季表异法及月季冲突检查。[月德与季煞](SOFTWARE-IMPLEMENTATION-0015-SEASONAL-MARKERS-R1.md)

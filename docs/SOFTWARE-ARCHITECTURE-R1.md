@@ -71,3 +71,7 @@
 ## 2026-12-01 SOFTWARE-0014
 
 `daliuren.du_markers` 按日干计算游都、鲁都，大全存验完整表与翠雨歌部分录文候选分立，疑字未知；与四时游神分离。见 [SOFTWARE-0014](SOFTWARE-IMPLEMENTATION-0014-DU-MARKERS-R1.md)。
+
+## 2026-12-01 SOFTWARE-0015
+
+`daliuren.seasonal_markers` 保留月德天干本体、寄宫支及数字疑文；季煞天喜、游神两表独立候选；月季缺失及节气交接分立。见 [SOFTWARE-0015](SOFTWARE-IMPLEMENTATION-0015-SEASONAL-MARKERS-R1.md)。
