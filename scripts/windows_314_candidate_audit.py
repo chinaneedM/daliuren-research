@@ -62,18 +62,29 @@ def prepare(bundle):
     origin = json.loads((SOURCE / "SOURCES.json").read_text(encoding="utf-8"))
     tcltk_identity = tcltk_binary_check(bundle, origin["tcltk_binary_origin"]["files"])
     print("DLR_CANDIDATE_TCLTK_IDENTITY", json.dumps(tcltk_identity))
+    if not all(row["matches_upstream"] for row in tcltk_identity):
+        raise ValueError("Tcl/Tk binary identity does not match the licensed upstream build")
+    if unknown:
+        raise ValueError("Unreviewed candidate native dependencies: " + repr(unknown))
     target = bundle / "THIRD-PARTY"
     shutil.copytree(SOURCE,target)
+    # Exact binary-distribution notices, not a Tk 8-specific data path.
+    for name in ("Tcl-binary-license.terms", "Tk-binary-license.terms"):
+        row = next(item for item in origin["sources"] if item["file"] == name)
+        if git_blob_id(target/name) != row["git_blob"]:
+            raise ValueError("Binary-distribution notice identity mismatch: " + name)
     installed = next((p for p in (Path(sys.base_prefix)/"LICENSE.txt",
                      Path(sys.base_prefix)/"LICENSE") if p.is_file()),None)
     if installed is None:
         raise ValueError("Missing installed CPython license")
     shutil.copy2(installed,target/"CPython-installed-license.txt")
     internal = bundle/"_internal"
+    # Tk 9 packaging may exclude demos/ and their license copy. The original
+    # amd64 distribution notices above are mandatory and exact; copy an installed
+    # notice when present as supplementary evidence only.
     tk = internal/"_tk_data"/"license.terms"
-    if not tk.is_file():
-        raise ValueError("Missing installed Tk license")
-    shutil.copy2(tk,target/"Tk-installed-license.terms")
+    if tk.is_file():
+        shutil.copy2(tk,target/"Tk-installed-license.terms")
     tz = internal/"tzdata-2025.2.dist-info"/"licenses"
     for rel,name in (("LICENSE","tzdata-LICENSE.txt"),
                      ("licenses/LICENSE_APACHE","tzdata-LICENSE_APACHE.txt")):
@@ -88,10 +99,8 @@ def prepare(bundle):
     (bundle/"NATIVE-INVENTORY.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",
                                                 encoding="utf-8")
     print("DLR_CANDIDATE_INVENTORY",len(native),len(removed),len(unknown))
-    if unknown:
-        print("DLR_CANDIDATE_UNREVIEWED",json.dumps(unknown))
-    # A candidate is built/tested locally only. Unknown DLLs prohibit promotion,
-    # not collection of diagnostic evidence in the private runner directory.
+    # Candidate evidence remains separate from a public software package.
+    # All identity/unknown-DLL gates must pass before frozen execution.
 
 
 if __name__ == "__main__":

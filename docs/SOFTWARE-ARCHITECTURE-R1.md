@@ -159,3 +159,7 @@ Windows打包入口复用原Tk程序及烟测，携带节气与IANA时区数据�
 ## 2026-12-01 SOFTWARE-0036
 
 Tcl/Tk9真实Windows DLL名和额外依赖由CPython构建及官方二进制标签核实，候选审计修复与来源身份检查独立于排盘核心。[范围](SOFTWARE-IMPLEMENTATION-0036-TK9-CANDIDATE-FIX-R1.md)
+
+## 2026-12-01 SOFTWARE-0037
+
+候选Tcl/Tk9许可绑定实际官方二进制发行源与Git blob，不依赖旧安装路径；未知DLL及身份不符阻断，不改变排盘核心。[范围](SOFTWARE-IMPLEMENTATION-0037-TK9-LICENSE-BINDING-R1.md)

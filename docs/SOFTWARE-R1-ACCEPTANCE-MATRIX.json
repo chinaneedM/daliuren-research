@@ -108,7 +108,7 @@
       "id": "G04",
       "requirement": "Windows 10/11 x64依赖前提、维护版本风险、干净目标机运行边界明确",
       "status": "PENDING",
-      "note": "0035 3.14全量223/223、731指纹一致、两边各12份文件严格复算成功；候选包审计失败：错误预设tk90.dll，0036据官方CPython Tcl/Tk构建修复为tcl9tk90.dll并补libtommath/zlib1来源、许可、上游二进制身份比对；实际冻结EXE仍待验收"
+      "note": "0036 225全量通过、731指纹两边一致且24份严格复算，候选19原生文件及4个Tcl/Tk二进制与官方完全一致；候选因Tk8许可路径假设失败，0037加入实际二进制发行原始许可证及严格Git blob身份校验，未知DLL/身份不符直接阻断；冻结EXE仍未完成"
     },
     {
       "id": "G05",
@@ -130,14 +130,18 @@
   ],
   "research_open": "104 OPEN/1 CLOSED；独立私人备份未核；不以软件验收关闭史料问题",
   "runtime_candidate_evidence": {
-    "commit": "3e7815811ea3773880b509e4a7a79a7f6ae8d29c",
-    "run_id": 46603661001,
-    "job_id": 142490875314,
-    "tests": 223,
+    "commit": "baab1001ce0c62328433202aafac144a10e3062c",
+    "run_id": 46604308817,
+    "job_id": 142493076222,
+    "tests": 225,
     "fingerprints": 731,
     "strict_file_replays_per_runtime": 12,
     "parity": "PASS",
-    "bundle": "FAIL_WRONG_TK_DLL_NAME",
+    "manifest_sha256": "81e14972360b6de9fee667f9b2e25575bc61c45fe6572a297bbefc44fcbe88fd",
+    "evidence_artifact_id": 15465781478,
+    "tcltk_identity_matches": 4,
+    "native_file_names": 19,
+    "bundle": "FAIL_OBSOLETE_TK_LICENSE_PATH",
     "promotion": false
   }
 }

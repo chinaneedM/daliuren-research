@@ -19,3 +19,8 @@ libtommath.dll and zlib1.dll from CPython's tcltk-9.0.4.0 binary dependency.
 The Tcl source dependency includes separate libtommath and zlib license texts.
 SOURCES.json records upstream binary Git blob IDs and sizes; actual candidate
 binary identity is checked before promotion.
+
+The original Tcl/Tk license texts distributed with the exact CPython amd64
+binary dependency are retained as Tcl-binary-license.terms and
+Tk-binary-license.terms. These are bound to the verified binary Git blob IDs;
+no reliance on a Tk 8-specific installed data-directory path is required.

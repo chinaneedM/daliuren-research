@@ -26,3 +26,11 @@ class CandidateAuditTests(unittest.TestCase):
             p.unlink()
             with self.assertRaises(ValueError):
                 tcltk_binary_check(root,origin)
+
+    def test_binary_distribution_notices_bound_to_source(self):
+        import json
+        from scripts.windows_314_candidate_audit import SOURCE
+        origin = json.loads((SOURCE/"SOURCES.json").read_text(encoding="utf-8"))
+        for name in ("Tcl-binary-license.terms", "Tk-binary-license.terms"):
+            row = next(x for x in origin["sources"] if x["file"] == name)
+            self.assertEqual(git_blob_id(SOURCE/name),row["git_blob"])
