@@ -80,7 +80,9 @@
         "tests/test_desktop_model.py",
         "scripts/smoke_desktop.py",
         "scripts/build_windows.ps1",
-        "scripts/windows_bundle_audit.py"
+        "scripts/windows_bundle_audit.py",
+        "scripts/windows_314_research_audit.py",
+        "scripts/verify_windows_zip.py"
       ],
       "status": "BASELINE_PASS",
       "limit": "新包不复制Microsoft DLL，需核实际ZIP及冻结自测；用户物理机与DPI未核"
@@ -96,7 +98,7 @@
       "id": "G02",
       "requirement": "第三方实际许可与数据来源随包，Microsoft DLL不随包，原生未知依赖不得通过",
       "status": "BASELINE_PASS",
-      "note": "0033实包15许可/来源、14原生文件哈希一致，44微软DLL已排除；非完整SBOM或法律认证，换运行时必须重审"
+      "note": "旧基线已验；0037新版候选19原生、20许可/来源、4官方身份、0未知DLL、45微软DLL移除；0038新ZIP内部逐哈希验证与实际下载复核待核；非完整SBOM或法律认证"
     },
     {
       "id": "G03",
@@ -108,7 +110,7 @@
       "id": "G04",
       "requirement": "Windows 10/11 x64依赖前提、维护版本风险、干净目标机运行边界明确",
       "status": "PENDING",
-      "note": "0036 225全量通过、731指纹两边一致且24份严格复算，候选19原生文件及4个Tcl/Tk二进制与官方完全一致；候选因Tk8许可路径假设失败，0037加入实际二进制发行原始许可证及严格Git blob身份校验，未知DLL/身份不符直接阻断；冻结EXE仍未完成"
+      "note": "0037候选全量226、731指纹、24严格复算、19原生/20许可/45移除/4官方身份/冻结EXE均通过；0038切换正式自用3.14基准，实际新ZIP与目标物理机未核"
     },
     {
       "id": "G05",
@@ -130,18 +132,21 @@
   ],
   "research_open": "104 OPEN/1 CLOSED；独立私人备份未核；不以软件验收关闭史料问题",
   "runtime_candidate_evidence": {
-    "commit": "baab1001ce0c62328433202aafac144a10e3062c",
-    "run_id": 46604308817,
-    "job_id": 142493076222,
-    "tests": 225,
+    "commit": "8b9c767b711e4397ded75a44808f307068bdeaa0",
+    "run_id": 46604791764,
+    "job_id": 142494718045,
+    "tests": 226,
     "fingerprints": 731,
     "strict_file_replays_per_runtime": 12,
-    "parity": "PASS",
     "manifest_sha256": "81e14972360b6de9fee667f9b2e25575bc61c45fe6572a297bbefc44fcbe88fd",
-    "evidence_artifact_id": 15465781478,
+    "evidence_artifact_id": 15465930285,
     "tcltk_identity_matches": 4,
     "native_file_names": 19,
-    "bundle": "FAIL_OBSOLETE_TK_LICENSE_PATH",
-    "promotion": false
+    "notice_files": 20,
+    "removed_microsoft_runtime": 45,
+    "unreviewed_native_files": 0,
+    "parity": "PASS",
+    "bundle": "PASS",
+    "promotion": "SELF_USE_RESEARCH_BASELINE_ONLY"
   }
 }

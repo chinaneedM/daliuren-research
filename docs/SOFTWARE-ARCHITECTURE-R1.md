@@ -163,3 +163,7 @@ Tcl/Tk9真实Windows DLL名和额外依赖由CPython构建及官方二进制标�
 ## 2026-12-01 SOFTWARE-0037
 
 候选Tcl/Tk9许可绑定实际官方二进制发行源与Git blob，不依赖旧安装路径；未知DLL及身份不符阻断，不改变排盘核心。[范围](SOFTWARE-IMPLEMENTATION-0037-TK9-LICENSE-BINDING-R1.md)
+
+## 2026-12-01 SOFTWARE-0038
+
+3.14维护运行时通过候选验证并切换自用构建；保留3.11兼容回归和五项CI，实际ZIP逐哈希、资源和冻结自测门槛不降级，不改变规则层。[范围](SOFTWARE-IMPLEMENTATION-0038-RUNTIME-PROMOTION-R1.md)

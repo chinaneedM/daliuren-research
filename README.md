@@ -31,10 +31,8 @@
 Actions、当前状态和协议指定的工作文件，再推进最高优先级未决事项。
 ```
 
-**当前仅有有限的确定性基础模块**：地盘/天盘位置和四课生成（非完整起课算法），测试见 [基础测试](tests/test_foundation.py)、[实现与证据边界](docs/SOFTWARE-IMPLEMENTATION-0001-PLATE-FOUR-LESSONS-R1.md)。三传、九宗门、天将、历法自动换算及断课等均未实现。共同研习下一个正文断点为《六壬金针》卷二p48，尚未取得原页。
-
 ## 排盘软件 R1（2026-12-01 更新）
 
-上述早期能力说明仅作历史记录。当前 M06 限定范围已通过验收；M07 桌面原型开发中。Python 3.11+（含 Tk），安装 `python -m pip install -r requirements-desktop.txt` 后运行 `python -m daliuren.desktop`。尚未验收 Windows 可执行文件或实际窗口。见 [建设计划](docs/SOFTWARE-R1-BUILD-PLAN.md)。
+《六壬金针》共同研习已完成阶段验收，M01–M06 限定范围确定性核心及研究工具已通过基线测试，M07 正进行最终自用产品验收。已实现天地盘、四课、九宗门三传、天将、六亲、旬遁与五子元遁、旬空落空、历法候选、明确范围内神煞/旺衰/课体、年命、课盘保存、历表与课例复算比较。保持异法候选和未知边界；不等同所有流派实现或预测验证。
 
-Windows x64 研究测试包构建流程：见 [构建与验收](docs/SOFTWARE-IMPLEMENTATION-0030-WINDOWS-PACKAGE-R1.md)。待对应提交的打包CI成功后使用完整ZIP解压启动，尚非正式发行。
+源码运行：Python 3.11+（含 Tk），安装 `python -m pip install -r requirements-desktop.txt` 后运行 `python -m daliuren.desktop`。Windows x64 独立程序研究构建基准切换至 CPython 3.14.10；0037 候选已通过实际冻结EXE与跨运行时验证，新的正式自用构建仍须精确HEAD CI和实际ZIP复核。见[使用说明](docs/DESKTOP-WINDOWS-README-R1.txt)、[建设计划](docs/SOFTWARE-R1-BUILD-PLAN.md)、[验收矩阵](docs/SOFTWARE-R1-ACCEPTANCE-MATRIX.json)。目标物理机与公开发行尚未验收。

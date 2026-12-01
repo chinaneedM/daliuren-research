@@ -1,4 +1,4 @@
-param([string]$AuditModule = "scripts.windows_bundle_audit")
+param([string]$AuditModule = "scripts.windows_314_research_audit")
 $ErrorActionPreference = "Stop"
 $repo = (Resolve-Path (Join-Path $PSScriptRoot "..")).Path
 Push-Location $repo
@@ -17,6 +17,10 @@ try {
     Compress-Archive -Path $bundle -DestinationPath $zip -Force
     $hash = (Get-FileHash -Algorithm SHA256 $zip).Hash.ToLowerInvariant()
     "$hash  Daliuren-R1-windows-x64.zip" | Set-Content -Encoding ASCII "$zip.sha256"
+    if ($AuditModule -eq "scripts.windows_314_research_audit") {
+        python -m scripts.verify_windows_zip --zip $zip --commit (git rev-parse HEAD)
+        if ($LASTEXITCODE -ne 0) { throw "ZIP inventory verification failed: $LASTEXITCODE" }
+    }
     # Test the actual extracted package outside the checkout, not Python source.
     $temp = Join-Path ([System.IO.Path]::GetTempPath()) ("dlr-" + [guid]::NewGuid().ToString())
     New-Item -ItemType Directory -Path $temp | Out-Null

@@ -12,7 +12,11 @@ from scripts.windows_bundle_audit import is_microsoft_runtime, digest
 SOURCE = Path(__file__).resolve().parents[1] / "docs" / "third-party" / "windows-314-candidate"
 TCLTK_DLLS = {"tcl90.dll","tcl9tk90.dll","libtommath.dll","zlib1.dll"}
 KNOWN = TCLTK_DLLS | {"python314.dll","libcrypto-3.dll","libssl-3.dll"}
-REQUIRED = TCLTK_DLLS | {"python314.dll","daliuren-r1.exe"}
+# Exact native filename set observed in the successful 0037 candidate.
+KNOWN_PYD = {"_bz2.pyd","_decimal.pyd","_hashlib.pyd","_lzma.pyd","_socket.pyd",
+             "_ssl.pyd","_tkinter.pyd","_zoneinfo.pyd","_zstd.pyd","select.pyd",
+             "unicodedata.pyd"}
+REQUIRED = KNOWN | KNOWN_PYD | {"daliuren-r1.exe"}
 
 
 def git_blob_id(path):
@@ -36,7 +40,7 @@ def tcltk_binary_check(bundle, origin):
     return rows
 
 
-def prepare(bundle):
+def prepare(bundle, *, research_build=False):
     if sys.platform != "win32" or sys.version_info[:3] != (3,14,10):
         raise ValueError("Unexpected runtime version")
     tcl = tkinter.Tcl().eval("info patchlevel")
@@ -53,12 +57,13 @@ def prepare(bundle):
             continue
         native.append(row)
         if (p.suffix.lower() == ".dll" and p.name.lower() not in KNOWN or
+                p.suffix.lower() == ".pyd" and p.name.lower() not in KNOWN_PYD or
                 p.suffix.lower() == ".exe" and p.name.lower() != "daliuren-r1.exe"):
             unknown.append(row)
     names = {Path(r["path"]).name.lower() for r in native}
     print("DLR_CANDIDATE_NATIVE_NAMES", json.dumps(sorted(names)))
-    if REQUIRED - names:
-        raise ValueError("Missing candidate runtime: " + repr(sorted(REQUIRED - names)))
+    if REQUIRED - names or len(names) != len(native):
+        raise ValueError("Missing or duplicate native runtime: " + repr(sorted(REQUIRED - names)))
     origin = json.loads((SOURCE / "SOURCES.json").read_text(encoding="utf-8"))
     tcltk_identity = tcltk_binary_check(bundle, origin["tcltk_binary_origin"]["files"])
     print("DLR_CANDIDATE_TCLTK_IDENTITY", json.dumps(tcltk_identity))
@@ -89,7 +94,13 @@ def prepare(bundle):
     for rel,name in (("LICENSE","tzdata-LICENSE.txt"),
                      ("licenses/LICENSE_APACHE","tzdata-LICENSE_APACHE.txt")):
         shutil.copy2(tz/rel,target/name)
-    report={"schema":"DLR_WINDOWS_314_CANDIDATE_INVENTORY_R1",
+    for resource in (internal/"daliuren"/"data"/"naoj_solar_terms_2024_2027.csv",
+                     internal/"tzdata"/"zoneinfo"/"Asia"/"Shanghai"):
+        if not resource.is_file():
+            raise ValueError("Missing required data resource: " + str(resource))
+    report={"schema":("DLR_WINDOWS_314_RESEARCH_INVENTORY_R1" if research_build else
+                      "DLR_WINDOWS_314_CANDIDATE_INVENTORY_R1"),
+            "build_kind":"SELF_USE_RESEARCH" if research_build else "CANDIDATE",
             "promotion_allowed":False,"python":sys.version.split()[0],"tcl":tcl,
             "openssl":ssl.OPENSSL_VERSION,"removed_microsoft_runtime":removed,
             "native_files":native,"unreviewed_native_files":unknown,

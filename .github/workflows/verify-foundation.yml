@@ -30,7 +30,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
-          python-version: '3.11'
+          python-version: '3.14.10'
       - name: Install desktop timezone dependency
         run: python -m pip install -r requirements-desktop.txt
       - name: Verify Tk import and desktop adapters
@@ -68,7 +68,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
-          python-version: '3.11.9'
+          python-version: '3.14.10'
           architecture: x64
       - name: Install packaging tool and timezone data
         run: python -m pip install -r requirements-windows-build.txt
@@ -84,7 +84,7 @@ jobs:
             dist/frozen-self-test.txt
           if-no-files-found: error
 
-  desktop-windows-314-candidate:
+  desktop-windows-runtime-parity:
     runs-on: windows-latest
     timeout-minutes: 30
     permissions:
@@ -106,9 +106,9 @@ jobs:
         with:
           python-version: '3.14.10'
           architecture: x64
-      - name: Install candidate build dependencies
-        run: python -m pip install -r requirements-windows-314-candidate.txt
-      - name: Verify candidate complete regression
+      - name: Install maintained runtime timezone dependency
+        run: python -m pip install -r requirements-desktop.txt
+      - name: Verify maintained runtime complete regression
         run: python -m unittest discover -s tests -v
       - name: Verify exact runtime parity both directions
         shell: pwsh
@@ -119,17 +119,11 @@ jobs:
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
           & $env:DLR_BASE_PY -m scripts.runtime_parity compare parity-311 parity-314
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
-      - name: Build and exercise candidate EXE without publication
-        shell: pwsh
-        run: ./scripts/build_windows.ps1 -AuditModule scripts.windows_314_candidate_audit
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: windows-314-candidate-evidence
+          name: windows-runtime-parity-evidence
           path: |
             parity-311/manifest.json
             parity-314/manifest.json
-            dist/Daliuren-R1/NATIVE-INVENTORY.json
-            dist/Daliuren-R1/BUILD-MANIFEST.txt
-            dist/frozen-self-test.txt
           if-no-files-found: error
