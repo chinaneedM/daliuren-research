@@ -99,3 +99,7 @@
 ## 2026-12-01 SOFTWARE-0021
 
 `daliuren.compound_features` 保留六种干支关系、四课有向边、天将本体、初传夹克/攒眉、旬首尾结构和条件分支。见 [SOFTWARE-0021](SOFTWARE-IMPLEMENTATION-0021-COMPOUND-FEATURES-R1.md)。
+
+## 2026-12-01 SOFTWARE-0022
+
+[M05范围清单](SOFTWARE-M05-SCOPE-R1.json) 记录15模块及候选、未裁、解释边界；跨模块一致性自动验收通过后进入M06，统一课盘仍待实现。

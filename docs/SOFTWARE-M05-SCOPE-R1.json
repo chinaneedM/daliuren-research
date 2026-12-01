@@ -1,0 +1,202 @@
+{
+  "schema": "DLR_M05_SCOPE_R1",
+  "scope": "已学金针的明确确定性结构；非所有古法、非预测验证",
+  "states": [
+    "IMPLEMENTED",
+    "CANDIDATE",
+    "UNRESOLVED",
+    "INTERPRETATION"
+  ],
+  "modules": [
+    {
+      "module": "daliuren.structure",
+      "test": "tests/test_structure.py",
+      "status": "IMPLEMENTED",
+      "implemented": "地支合冲刑害破、三合成员、坐标、日禄",
+      "rule_family": "C1 R036–043/R049",
+      "candidate_limit": "三合仅成员，不判合化；交车等需指定端点"
+    },
+    {
+      "module": "daliuren.lifecycle",
+      "test": "tests/test_lifecycle.py",
+      "status": "IMPLEMENTED",
+      "implemented": "五行十二长生、日干旺位、禄",
+      "rule_family": "C1 R048–050",
+      "candidate_limit": "土胎与阴干羊刃异法分别保留"
+    },
+    {
+      "module": "daliuren.year_life",
+      "test": "tests/test_year_life.py",
+      "status": "IMPLEMENTED",
+      "implemented": "本命、行年及课传位置",
+      "rule_family": "C2 R027–031",
+      "candidate_limit": "年界及岁序须显式，标准与分旬候选独立"
+    },
+    {
+      "module": "daliuren.shensha",
+      "test": "tests/test_shensha.py",
+      "status": "IMPLEMENTED",
+      "implemented": "日德、日马、旬丁、旬首、旬尾",
+      "rule_family": "C2 R012/R014–015/R033",
+      "candidate_limit": "旬首尾不是六仪闭口全部条件"
+    },
+    {
+      "module": "daliuren.calendar_markers",
+      "test": "tests/test_calendar_markers.py",
+      "status": "IMPLEMENTED",
+      "implemented": "太岁、岁破、月建、月将",
+      "rule_family": "C2 R012–013",
+      "candidate_limit": "月破对冲与六破称法并存"
+    },
+    {
+      "module": "daliuren.month_qi",
+      "test": "tests/test_month_qi.py",
+      "status": "IMPLEMENTED",
+      "implemented": "生气、死气及相互五行关系",
+      "rule_family": "C2 R012/R017",
+      "candidate_limit": "八月录文异读不补全"
+    },
+    {
+      "module": "daliuren.horses",
+      "test": "tests/test_horses.py",
+      "status": "IMPLEMENTED",
+      "implemented": "年、月、日支驿马及天马",
+      "rule_family": "C2 R012/R014",
+      "candidate_limit": "同位不合并起算角色"
+    },
+    {
+      "module": "daliuren.du_markers",
+      "test": "tests/test_du_markers.py",
+      "status": "IMPLEMENTED",
+      "implemented": "游都鲁都",
+      "rule_family": "C2 R012",
+      "candidate_limit": "完整表及翠雨歌部分表独立"
+    },
+    {
+      "module": "daliuren.seasonal_markers",
+      "test": "tests/test_seasonal_markers.py",
+      "status": "IMPLEMENTED",
+      "implemented": "月德、天喜、游神",
+      "rule_family": "C2 R012/R016",
+      "candidate_limit": "月德疑字与两套游神表"
+    },
+    {
+      "module": "daliuren.pardon_markers",
+      "test": "tests/test_pardon_markers.py",
+      "status": "IMPLEMENTED",
+      "implemented": "天赦季支、旬遁限定、天赦日、皇恩月表",
+      "rule_family": "C2 R012",
+      "candidate_limit": "皇恩两来源名称分开，末月疑文"
+    },
+    {
+      "module": "daliuren.binding_markers",
+      "test": "tests/test_binding_markers.py",
+      "status": "IMPLEMENTED",
+      "implemented": "悬索长绳丝麻绞神勾神",
+      "rule_family": "C2 R012–013",
+      "candidate_limit": "古表片段与本书规则隔离"
+    },
+    {
+      "module": "daliuren.annual_markers",
+      "test": "tests/test_annual_markers.py",
+      "status": "IMPLEMENTED",
+      "implemented": "丧门吊客病符、太岁岁破复用",
+      "rule_family": "C2 R012–013",
+      "candidate_limit": "反向仅敏感性假设"
+    },
+    {
+      "module": "daliuren.strength",
+      "test": "tests/test_strength.py",
+      "status": "IMPLEMENTED",
+      "implemented": "五态旺衰与天地盘双向参照",
+      "rule_family": "C1 R051–052",
+      "candidate_limit": "整月土旺仅敏感性假设，长短期权重待裁"
+    },
+    {
+      "module": "daliuren.course_features",
+      "test": "tests/test_course_features.py",
+      "status": "IMPLEMENTED",
+      "implemented": "有序三传、来源限定课名、顺逆链、回环与三合基础条件",
+      "rule_family": "C1 R016/R041–042/R062–064,C2 R024,C3 R028",
+      "candidate_limit": "门法未定保留条件分支，古典名称完整条件待裁"
+    },
+    {
+      "module": "daliuren.compound_features",
+      "test": "tests/test_compound_features.py",
+      "status": "IMPLEMENTED",
+      "implemented": "各生互生、各克互克、各脱互脱、互临、夹克攒眉与旬首尾范围",
+      "rule_family": "C1 R030/R035/R044–046/R065,C2 R034",
+      "candidate_limit": "p63疑文、六仪闭口宽窄及古格命名未裁"
+    }
+  ],
+  "unresolved": [
+    {
+      "topic": "九宗门七组初传未裁及其他涉害法",
+      "issues": [
+        "DLR-OPEN-0035"
+      ]
+    },
+    {
+      "topic": "季末土旺精确边界、阴干羊刃、土胎异法",
+      "issues": [
+        "DLR-OPEN-0007",
+        "DLR-OPEN-0032",
+        "DLR-OPEN-0033",
+        "DLR-OPEN-0043"
+      ]
+    },
+    {
+      "topic": "透关、前引后从、进退茹及间传、铸印斫轮、解离芜淫、六仪闭口完整古典门槛、课体名目全集",
+      "issues": [
+        "DLR-OPEN-0017",
+        "DLR-OPEN-0018",
+        "DLR-OPEN-0038",
+        "DLR-OPEN-0054",
+        "DLR-OPEN-0075"
+      ]
+    },
+    {
+      "topic": "神煞古籍异文、历法年界及未来历表覆盖",
+      "issues": [
+        "DLR-OPEN-0050",
+        "DLR-OPEN-0056",
+        "DLR-OPEN-0097"
+      ]
+    }
+  ],
+  "interpretation": [
+    "占类角色、象义、冲突优先级、预测权重、应期、实际效验"
+  ],
+  "shared_identity": [
+    [
+      "shensha.day_horse",
+      "horses.day_horse"
+    ],
+    [
+      "calendar_markers.year",
+      "annual_markers.year"
+    ],
+    [
+      "calendar_markers.year_break",
+      "annual_markers.year_break"
+    ],
+    [
+      "calendar_markers.month_break_jinzhen_p246",
+      "binding_markers.twist"
+    ],
+    [
+      "structure.day_lu",
+      "lifecycle.day_lu"
+    ],
+    [
+      "course_features.selected",
+      "compound_features.selected.ordered"
+    ]
+  ],
+  "integration_requirements": [
+    "显式年/月/将/时与版本；缺值保留；同一宫位映射统一",
+    "不同来源候选不可混合或自动提升为已裁",
+    "保持四课和三传重复槽位、旬空落空及来源",
+    "先建立统一课盘数据记录，再研究导出与差异比较；不引入断课评分"
+  ]
+}
