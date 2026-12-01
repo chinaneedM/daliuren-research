@@ -1,18 +1,35 @@
 {
   "schema": "DLR_R1_ACCEPTANCE_MATRIX_R1",
   "baseline": {
-    "commit": "1ab152f990c03008bf12f6fe0c6e7910e41e4035",
-    "run_id": 46601968416,
-    "ubuntu_tests": 216,
+    "commit": "9ae9a5adf0e2e9b7d9a9d989b373dd4dcd78be86",
+    "tree": "bc0566b580907ab7fe9a0121facf8720fb797482",
+    "run_id": 46605489997,
+    "ci_jobs_passed": 5,
+    "ubuntu_tests": 226,
+    "windows_314_tests": 226,
     "windows_adapter_tests": 9,
+    "windows_atomic_tests": 7,
     "linux_tk": true,
     "windows_tk": true,
     "frozen_exe": true,
-    "package_artifact_id": 15463484014,
-    "package_sha256": "48e756ebb7b9e2f8b5bc35ce6e20bcfe98b3439693687ca0fa8343991e34050b",
-    "native_files_verified": 14,
-    "notice_files_verified": 15,
-    "removed_microsoft_runtime_verified": 44
+    "package_artifact_id": 15464729556,
+    "package_sha256": "8aec95c847840887fde2a8f721c8e3fce8ece619ec4205760ce9103f60d8606c",
+    "package_bytes": 13193671,
+    "package_files": 679,
+    "native_files_verified": 19,
+    "notice_files_verified": 20,
+    "removed_microsoft_runtime_paths_absent": 45,
+    "tcltk_official_binary_identities": 4,
+    "unreviewed_native_files": 0,
+    "python": "3.14.10",
+    "tcl": "9.0.4",
+    "openssl": "3.5.9",
+    "pyinstaller": "6.22.3",
+    "tzdata": "2025.2",
+    "parity_artifact_id": 15464934699,
+    "parity_manifest_sha256": "81e14972360b6de9fee667f9b2e25575bc61c45fe6572a297bbefc44fcbe88fd",
+    "fingerprints": 731,
+    "strict_replays_per_runtime": 12
   },
   "scope": "金针来源限定确定性排盘、研究复算、自用Windows桌面；非全流派/自动断课/预测效验",
   "modules": [
@@ -21,7 +38,7 @@
       "evidence": [
         "tests/test_foundation.py"
       ],
-      "status": "BASELINE_PASS",
+      "status": "SCOPED_ACCEPTED",
       "limit": "日干寄宫、天地盘、四课；非法输入拒绝"
     },
     {
@@ -30,7 +47,7 @@
         "tests/test_transmissions.py",
         "tests/test_m06_closure.py"
       ],
-      "status": "BASELINE_PASS",
+      "status": "SCOPED_ACCEPTED",
       "limit": "严格孟仲季口径；未裁初传及条件分支，不冒称其他涉害法"
     },
     {
@@ -39,7 +56,7 @@
         "tests/test_generals.py",
         "tests/test_dungan.py"
       ],
-      "status": "BASELINE_PASS",
+      "status": "SCOPED_ACCEPTED",
       "limit": "金针版天将、六亲、旬遁/五子元遁、旬空/落空"
     },
     {
@@ -49,7 +66,7 @@
         "tests/test_solar_months.py",
         "tests/test_civil_record.py"
       ],
-      "status": "BASELINE_PASS",
+      "status": "SCOPED_ACCEPTED",
       "limit": "内置节气96条，有前后边界才支持；年界、岁序不暗定；自定义历表"
     },
     {
@@ -58,7 +75,7 @@
         "docs/SOFTWARE-M05-SCOPE-R1.json",
         "tests/test_m05_closure.py"
       ],
-      "status": "BASELINE_PASS",
+      "status": "SCOPED_ACCEPTED",
       "limit": "15模块限定范围，候选/未裁及解释边界"
     },
     {
@@ -71,7 +88,7 @@
         "tests/test_case_file.py",
         "tests/test_atomic_file.py"
       ],
-      "status": "BASELINE_PASS",
+      "status": "SCOPED_ACCEPTED",
       "limit": "同版本严格复算、课例来源记录；非完整预测验证数据库"
     },
     {
@@ -84,43 +101,46 @@
         "scripts/windows_314_research_audit.py",
         "scripts/verify_windows_zip.py"
       ],
-      "status": "BASELINE_PASS",
-      "limit": "新包不复制Microsoft DLL，需核实际ZIP及冻结自测；用户物理机与DPI未核"
+      "status": "SCOPED_ACCEPTED",
+      "limit": "3.14自用Windows研究包实际CI及下载验收通过；物理机与不同DPI未验，未签名，非公开发行"
     }
   ],
   "gates": [
     {
       "id": "G01",
       "requirement": "当前候选提交精确HEAD五项CI成功，实际测试日志、ZIP摘要/清单及自测一致，候选跨运行时指纹一致",
-      "status": "PENDING"
+      "status": "SCOPED_ACCEPTED",
+      "note": "0038精确HEAD五项CI通过，实际ZIP及指纹清单下载独立验证，冻结EXE标记和CI一致；验收绑定代码提交，不将后续文档提交冒充已验二进制。"
     },
     {
       "id": "G02",
       "requirement": "第三方实际许可与数据来源随包，Microsoft DLL不随包，原生未知依赖不得通过",
-      "status": "BASELINE_PASS",
-      "note": "旧基线已验；0037新版候选19原生、20许可/来源、4官方身份、0未知DLL、45微软DLL移除；0038新ZIP内部逐哈希验证与实际下载复核待核；非完整SBOM或法律认证"
+      "status": "SCOPED_ACCEPTED",
+      "note": "实际包19原生及20许可/来源逐SHA256匹配，45移除路径不存在，4官方Tcl/Tk身份匹配，0未知原生项；非完整SBOM或法律认证。"
     },
     {
       "id": "G03",
       "requirement": "课盘、课例、历表保存崩溃安全及不覆盖；损坏/并发等反例验收",
-      "status": "BASELINE_PASS",
-      "note": "0034 223全量、Windows7原子存储专项、实际冻结EXE通过；不承诺任意断电/网络盘持久性"
+      "status": "SCOPED_ACCEPTED",
+      "note": "226全量及Windows7项存储专项通过，冻结EXE亦覆盖保存；不承诺网络盘或任意断电持久性，不替代备份。"
     },
     {
       "id": "G04",
       "requirement": "Windows 10/11 x64依赖前提、维护版本风险、干净目标机运行边界明确",
-      "status": "PENDING",
-      "note": "0037候选全量226、731指纹、24严格复算、19原生/20许可/45移除/4官方身份/冻结EXE均通过；0038切换正式自用3.14基准，实际新ZIP与目标物理机未核"
+      "status": "SCOPED_ACCEPTED",
+      "note": "3.14.10维护分支自用基准，固定构建依赖，旧3.11.9仅历史兼容；731指纹及双向24文件复算通过。Windows10/11 x64及官方VC运行库为环境前提，真实用户机未验。"
     },
     {
       "id": "G05",
       "requirement": "原始证据、未裁候选、来源与规则版本不混淆；复核端到端回归",
-      "status": "BASELINE_PASS"
+      "status": "SCOPED_ACCEPTED",
+      "note": "冻结当前规则与输出，不强裁候选、不增预测权重；104 OPEN/1 CLOSED原样保留。"
     },
     {
       "id": "G06",
       "requirement": "最终范围签收及研究阶段续接；用户物理机测试单独标注，非强求阻断研究",
-      "status": "PENDING"
+      "status": "SCOPED_ENGINEERING_HANDOFF_READY",
+      "note": "按用户已确认的先软件后指南路线，助手完成限定范围工程签收及交接准备；用户实际安装体验与独立确认仍未发生，不代用户签收。"
     }
   ],
   "not_in_scope": [
@@ -148,5 +168,26 @@
     "parity": "PASS",
     "bundle": "PASS",
     "promotion": "SELF_USE_RESEARCH_BASELINE_ONLY"
-  }
+  },
+  "previous_baseline": {
+    "commit": "1ab152f990c03008bf12f6fe0c6e7910e41e4035",
+    "run_id": 46601968416,
+    "ubuntu_tests": 216,
+    "windows_adapter_tests": 9,
+    "linux_tk": true,
+    "windows_tk": true,
+    "frozen_exe": true,
+    "package_artifact_id": 15463484014,
+    "package_sha256": "48e756ebb7b9e2f8b5bc35ce6e20bcfe98b3439693687ca0fa8343991e34050b",
+    "native_files_verified": 14,
+    "notice_files_verified": 15,
+    "removed_microsoft_runtime_verified": 44
+  },
+  "acceptance_status": "SCOPED_ENGINEERING_ACCEPTED_SELF_USE_RESEARCH",
+  "remaining_external": [
+    "用户Windows物理机及不同DPI测试",
+    "独立私人备份核验",
+    "P0合法版本与具体版次核实",
+    "项目公开再分发许可、完整SBOM及代码签名（不在自用R1范围）"
+  ]
 }

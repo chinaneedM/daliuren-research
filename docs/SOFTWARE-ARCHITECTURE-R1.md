@@ -167,3 +167,7 @@ Tcl/Tk9真实Windows DLL名和额外依赖由CPython构建及官方二进制标�
 ## 2026-12-01 SOFTWARE-0038
 
 3.14维护运行时通过候选验证并切换自用构建；保留3.11兼容回归和五项CI，实际ZIP逐哈希、资源和冻结自测门槛不降级，不改变规则层。[范围](SOFTWARE-IMPLEMENTATION-0038-RUNTIME-PROMOTION-R1.md)
+
+## 2026-12-01 SOFTWARE-0039
+
+冻结限定范围R1自用工程基线（0038精确HEAD），未来新典籍规则采用证据与版本候选、严格回归，不破坏既有复算。见[最终验收](SOFTWARE-R1-FINAL-ACCEPTANCE-20261201.md)。
