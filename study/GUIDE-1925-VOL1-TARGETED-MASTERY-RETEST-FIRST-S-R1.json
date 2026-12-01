@@ -1,0 +1,597 @@
+{
+  "schema": "DLR-GUIDE-1925-VOL1-TARGETED-MASTERY-RETEST-FIRST-S-R1",
+  "date": "2026-12-01",
+  "exam_head": "30ee34f9d93194c9ebba1a0162744caea673d978",
+  "frozen_exam": "study/GUIDE-1925-VOL1-TARGETED-MASTERY-RETEST-R1.json",
+  "scope": "S13题52分上限，首次人工符号推演；只读取冻结题面及状态和0592冻结报告，不主动查旧答案、规则或执行求解器。既有上下文及选样聚合信息，不是严格盲测。",
+  "notation": "四课逻辑序干阳、干阴、支阳、支阴；三传初中末；未裁null且保留条件传。优先候选字段在遥克分支可列遥克优先；空表示无直接候选或未入遥克。",
+  "answers": [
+    {
+      "id": "S01",
+      "D": 6,
+      "plate": "H(x)=x+6 mod12; E(x)=x-6 mod12; 子=0",
+      "lessons": [
+        {
+          "number": 1,
+          "lower": "己",
+          "upper": "丑",
+          "earth": "未"
+        },
+        {
+          "number": 2,
+          "lower": "丑",
+          "upper": "未",
+          "earth": "丑"
+        },
+        {
+          "number": 3,
+          "lower": "丑",
+          "upper": "未",
+          "earth": "丑"
+        },
+        {
+          "number": 4,
+          "lower": "未",
+          "upper": "丑",
+          "earth": "未"
+        }
+      ],
+      "clashes": [],
+      "priority_initials": [],
+      "route": "D6返吟，四课下上皆土无直接克，地盘课源未丑两处（非同寄宫日：己寄未、日支丑）。无克返吟优先特殊分流；丑属巳酉丑，日支驿马亥，与井栏取亥一致；中支阳未，末干阳丑。不按普通相因。两空间课源本身不充分证明干支寄宫同位。",
+      "transmissions": [
+        "亥",
+        "未",
+        "丑"
+      ],
+      "conditional_projections": [],
+      "status": "FIRST_ANSWER_UNGRADED"
+    },
+    {
+      "id": "S02",
+      "D": 1,
+      "plate": "H(x)=x+1 mod12; E(x)=x-1 mod12; 子=0",
+      "lessons": [
+        {
+          "number": 1,
+          "lower": "戊",
+          "upper": "午",
+          "earth": "巳"
+        },
+        {
+          "number": 2,
+          "lower": "午",
+          "upper": "未",
+          "earth": "午"
+        },
+        {
+          "number": 3,
+          "lower": "辰",
+          "upper": "巳",
+          "earth": "辰"
+        },
+        {
+          "number": 4,
+          "lower": "巳",
+          "upper": "午",
+          "earth": "巳"
+        }
+      ],
+      "clashes": [],
+      "priority_initials": [],
+      "route": "四课无直接克，土日遥克：上神无木克土，也无水被土克；三空间课源巳午辰。阳别责，戊合癸，癸寄丑，H丑=寅，中末干阳午；非相因。",
+      "transmissions": [
+        "寅",
+        "午",
+        "午"
+      ],
+      "conditional_projections": [],
+      "status": "FIRST_ANSWER_UNGRADED"
+    },
+    {
+      "id": "S03",
+      "D": 9,
+      "plate": "H(x)=x+9 mod12; E(x)=x-9 mod12; 子=0",
+      "lessons": [
+        {
+          "number": 1,
+          "lower": "甲",
+          "upper": "亥",
+          "earth": "寅"
+        },
+        {
+          "number": 2,
+          "lower": "亥",
+          "upper": "申",
+          "earth": "亥"
+        },
+        {
+          "number": 3,
+          "lower": "寅",
+          "upper": "亥",
+          "earth": "寅"
+        },
+        {
+          "number": 4,
+          "lower": "亥",
+          "upper": "申",
+          "earth": "亥"
+        }
+      ],
+      "clashes": [],
+      "priority_initials": [],
+      "route": "干寄寅同日支，两空间源。无直接克，虽申金遥克甲木为局部候选，八专无克不入遥克。阳从干阳亥含本位顺数三：亥子丑，初丑，中末亥。非相因。",
+      "transmissions": [
+        "丑",
+        "亥",
+        "亥"
+      ],
+      "conditional_projections": [],
+      "status": "FIRST_ANSWER_UNGRADED"
+    },
+    {
+      "id": "S04",
+      "D": 3,
+      "plate": "H(x)=x+3 mod12; E(x)=x-3 mod12; 子=0",
+      "lessons": [
+        {
+          "number": 1,
+          "lower": "戊",
+          "upper": "申",
+          "earth": "巳"
+        },
+        {
+          "number": 2,
+          "lower": "申",
+          "upper": "亥",
+          "earth": "申"
+        },
+        {
+          "number": 3,
+          "lower": "辰",
+          "upper": "未",
+          "earth": "辰"
+        },
+        {
+          "number": 4,
+          "lower": "未",
+          "upper": "戌",
+          "earth": "未"
+        }
+      ],
+      "clashes": [],
+      "priority_initials": [
+        "亥"
+      ],
+      "route": "四源无直接克，日干戊无上神木遥克；戊土遥克亥水唯一，弹射，初亥；普通相因H亥寅、H寅巳。",
+      "transmissions": [
+        "亥",
+        "寅",
+        "巳"
+      ],
+      "conditional_projections": [],
+      "status": "FIRST_ANSWER_UNGRADED"
+    },
+    {
+      "id": "S05",
+      "D": 1,
+      "plate": "H(x)=x+1 mod12; E(x)=x-1 mod12; 子=0",
+      "lessons": [
+        {
+          "number": 1,
+          "lower": "庚",
+          "upper": "酉",
+          "earth": "申"
+        },
+        {
+          "number": 2,
+          "lower": "酉",
+          "upper": "戌",
+          "earth": "酉"
+        },
+        {
+          "number": 3,
+          "lower": "午",
+          "upper": "未",
+          "earth": "午"
+        },
+        {
+          "number": 4,
+          "lower": "未",
+          "upper": "申",
+          "earth": "未"
+        }
+      ],
+      "clashes": [],
+      "priority_initials": [],
+      "route": "四空间源，无直接克，亦无火克庚金或庚金克木的遥克候选，阳日昴星取地酉上天戌，中支阳未、末干阳酉；不相因。",
+      "transmissions": [
+        "戌",
+        "未",
+        "酉"
+      ],
+      "conditional_projections": [],
+      "status": "FIRST_ANSWER_UNGRADED"
+    },
+    {
+      "id": "S06",
+      "D": 2,
+      "plate": "H(x)=x+2 mod12; E(x)=x-2 mod12; 子=0",
+      "lessons": [
+        {
+          "number": 1,
+          "lower": "己",
+          "upper": "酉",
+          "earth": "未"
+        },
+        {
+          "number": 2,
+          "lower": "酉",
+          "upper": "亥",
+          "earth": "酉"
+        },
+        {
+          "number": 3,
+          "lower": "未",
+          "upper": "酉",
+          "earth": "未"
+        },
+        {
+          "number": 4,
+          "lower": "酉",
+          "upper": "亥",
+          "earth": "酉"
+        }
+      ],
+      "clashes": [],
+      "priority_initials": [],
+      "route": "己寄未与日支同宫，两空间源，四课无直接克；己土遥克亥水仅是局部候选，不进入遥克。阴日八专从支阴亥含本位逆数三（亥戌酉），中末干阳酉，三传同酉；不能由三支相同反填占时月将或认定独足格全部断语成立。",
+      "transmissions": [
+        "酉",
+        "酉",
+        "酉"
+      ],
+      "conditional_projections": [],
+      "status": "FIRST_ANSWER_UNGRADED"
+    },
+    {
+      "id": "S07",
+      "D": 6,
+      "plate": "H(x)=x+6 mod12; E(x)=x-6 mod12; 子=0",
+      "lessons": [
+        {
+          "number": 1,
+          "lower": "戊",
+          "upper": "亥",
+          "earth": "巳"
+        },
+        {
+          "number": 2,
+          "lower": "亥",
+          "upper": "巳",
+          "earth": "亥"
+        },
+        {
+          "number": 3,
+          "lower": "辰",
+          "upper": "戌",
+          "earth": "辰"
+        },
+        {
+          "number": 4,
+          "lower": "戌",
+          "upper": "辰",
+          "earth": "戌"
+        }
+      ],
+      "clashes": [
+        "1下贼上：戊克亥",
+        "2下贼上：亥克巳"
+      ],
+      "priority_initials": [
+        "亥",
+        "巳"
+      ],
+      "route": "D6返吟有克，两个下贼上神亥巳均阴，戊阳，无同比；冻结口径不擅自回退涉害或井栏。未裁；分别普通相因投影。",
+      "transmissions": null,
+      "conditional_projections": [
+        [
+          "亥",
+          "巳",
+          "亥"
+        ],
+        [
+          "巳",
+          "亥",
+          "巳"
+        ]
+      ],
+      "status": "FIRST_ANSWER_UNGRADED"
+    },
+    {
+      "id": "S08",
+      "D": 7,
+      "plate": "H(x)=x+7 mod12; E(x)=x-7 mod12; 子=0",
+      "lessons": [
+        {
+          "number": 1,
+          "lower": "戊",
+          "upper": "子",
+          "earth": "巳"
+        },
+        {
+          "number": 2,
+          "lower": "子",
+          "upper": "未",
+          "earth": "子"
+        },
+        {
+          "number": 3,
+          "lower": "辰",
+          "upper": "亥",
+          "earth": "辰"
+        },
+        {
+          "number": 4,
+          "lower": "亥",
+          "upper": "午",
+          "earth": "亥"
+        }
+      ],
+      "clashes": [
+        "1下贼上：戊克子",
+        "2上克下：未克子",
+        "3下贼上：辰克亥",
+        "4下贼上：亥克午"
+      ],
+      "priority_initials": [
+        "子",
+        "亥",
+        "午"
+      ],
+      "route": "下贼候选子亥午，戊阳同比子午，子临地巳、午临地亥，均孟；二同比且二同孟下贼，按冻结金针p43限例课序取第一课子，不推广其他同级或历史通法。相因子未寅。",
+      "transmissions": [
+        "子",
+        "未",
+        "寅"
+      ],
+      "conditional_projections": [],
+      "status": "FIRST_ANSWER_UNGRADED"
+    },
+    {
+      "id": "S09",
+      "D": 3,
+      "plate": "H(x)=x+3 mod12; E(x)=x-3 mod12; 子=0",
+      "lessons": [
+        {
+          "number": 1,
+          "lower": "辛",
+          "upper": "丑",
+          "earth": "戌"
+        },
+        {
+          "number": 2,
+          "lower": "丑",
+          "upper": "辰",
+          "earth": "丑"
+        },
+        {
+          "number": 3,
+          "lower": "未",
+          "upper": "戌",
+          "earth": "未"
+        },
+        {
+          "number": 4,
+          "lower": "戌",
+          "upper": "丑",
+          "earth": "戌"
+        }
+      ],
+      "clashes": [],
+      "priority_initials": [],
+      "route": "三空间源戌丑未，四课无直接克；上神皆土，无火克辛金或辛金克木，故无遥克。阴别责日支未取三合顺行下一支亥（+4），不再取H亥；中末干阳丑。",
+      "transmissions": [
+        "亥",
+        "丑",
+        "丑"
+      ],
+      "conditional_projections": [],
+      "status": "FIRST_ANSWER_UNGRADED"
+    },
+    {
+      "id": "S10",
+      "D": 0,
+      "plate": "H(x)=x+0 mod12; E(x)=x-0 mod12; 子=0",
+      "lessons": [
+        {
+          "number": 1,
+          "lower": "癸",
+          "upper": "丑",
+          "earth": "丑"
+        },
+        {
+          "number": 2,
+          "lower": "丑",
+          "upper": "丑",
+          "earth": "丑"
+        },
+        {
+          "number": 3,
+          "lower": "酉",
+          "upper": "酉",
+          "earth": "酉"
+        },
+        {
+          "number": 4,
+          "lower": "酉",
+          "upper": "酉",
+          "earth": "酉"
+        }
+      ],
+      "clashes": [
+        "1上克下：丑克癸"
+      ],
+      "priority_initials": [
+        "丑"
+      ],
+      "route": "伏吟有克，癸水上丑土克日干，取丑，丑刑戌、戌刑未，均非自刑。特殊刑传不相因。",
+      "transmissions": [
+        "丑",
+        "戌",
+        "未"
+      ],
+      "conditional_projections": [],
+      "status": "FIRST_ANSWER_UNGRADED"
+    },
+    {
+      "id": "S11",
+      "D": 0,
+      "plate": "H(x)=x+0 mod12; E(x)=x-0 mod12; 子=0",
+      "lessons": [
+        {
+          "number": 1,
+          "lower": "乙",
+          "upper": "辰",
+          "earth": "辰"
+        },
+        {
+          "number": 2,
+          "lower": "辰",
+          "upper": "辰",
+          "earth": "辰"
+        },
+        {
+          "number": 3,
+          "lower": "亥",
+          "upper": "亥",
+          "earth": "亥"
+        },
+        {
+          "number": 4,
+          "lower": "亥",
+          "upper": "亥",
+          "earth": "亥"
+        }
+      ],
+      "clashes": [
+        "1下贼上：乙克辰"
+      ],
+      "priority_initials": [
+        "辰"
+      ],
+      "route": "伏吟有克乙木克辰土，初辰自刑；原从干阳取初则换另一侧支阳亥为中，不因阴日无条件再取干阳辰。中亥自刑取冲巳为末；特殊刑冲不相因。",
+      "transmissions": [
+        "辰",
+        "亥",
+        "巳"
+      ],
+      "conditional_projections": [],
+      "status": "FIRST_ANSWER_UNGRADED"
+    },
+    {
+      "id": "S12",
+      "D": 9,
+      "plate": "H(x)=x+9 mod12; E(x)=x-9 mod12; 子=0",
+      "lessons": [
+        {
+          "number": 1,
+          "lower": "癸",
+          "upper": "戌",
+          "earth": "丑"
+        },
+        {
+          "number": 2,
+          "lower": "戌",
+          "upper": "未",
+          "earth": "戌"
+        },
+        {
+          "number": 3,
+          "lower": "酉",
+          "upper": "午",
+          "earth": "酉"
+        },
+        {
+          "number": 4,
+          "lower": "午",
+          "upper": "卯",
+          "earth": "午"
+        }
+      ],
+      "clashes": [
+        "1上克下：戌克癸",
+        "3上克下：午克酉"
+      ],
+      "priority_initials": [
+        "戌",
+        "午"
+      ],
+      "route": "无下贼，两上克戌午均阳，癸阴，无同比；按冻结口径保留全部优先候选，不用任意先到或回退涉害。普通相因分别投影。",
+      "transmissions": null,
+      "conditional_projections": [
+        [
+          "戌",
+          "未",
+          "辰"
+        ],
+        [
+          "午",
+          "卯",
+          "子"
+        ]
+      ],
+      "status": "FIRST_ANSWER_UNGRADED"
+    },
+    {
+      "id": "S13",
+      "D": 0,
+      "plate": "H(x)=x+0 mod12; E(x)=x-0 mod12; 子=0",
+      "lessons": [
+        {
+          "number": 1,
+          "lower": "壬",
+          "upper": "亥",
+          "earth": "亥"
+        },
+        {
+          "number": 2,
+          "lower": "亥",
+          "upper": "亥",
+          "earth": "亥"
+        },
+        {
+          "number": 3,
+          "lower": "午",
+          "upper": "午",
+          "earth": "午"
+        },
+        {
+          "number": 4,
+          "lower": "午",
+          "upper": "午",
+          "earth": "午"
+        }
+      ],
+      "clashes": [],
+      "priority_initials": [],
+      "route": "伏吟无克，刚日干阳亥发用；亥自刑换另一侧支阳午为中，午自刑末取冲子；刑冲特殊传，不按H同位相因。",
+      "transmissions": [
+        "亥",
+        "午",
+        "子"
+      ],
+      "conditional_projections": [],
+      "status": "FIRST_ANSWER_UNGRADED"
+    }
+  ],
+  "uncertainty": "全部结果待另轮复算评分，S07/S12首答保留未裁；S01课源重合但非同寄宫，实际分流解释待核。",
+  "validation": {
+    "ids_match": true,
+    "count": 13,
+    "possible_points": 52,
+    "solver_executed": false,
+    "graded": false,
+    "original_98_unchanged": true
+  }
+}
