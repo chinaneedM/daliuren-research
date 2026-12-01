@@ -8053,6 +8053,46 @@
       "accessed_date": "2026-12-01",
       "limits": "下载入口已定位。尚未读取 CSV 全部记录、核定覆盖年份或入库。",
       "rights": "LINK_AND_ORIGINAL_SUMMARY_ONLY"
+    },
+    {
+      "id": "DLR-WIT-0558",
+      "related_source": "DLR-SRC-0001",
+      "url": "https://eco.mtk.nao.ac.jp/koyomi/yoko/",
+      "provider": "日本国立天文台历计算室《历要项》2024–2027",
+      "facts_checked": [
+        "直接读四个年度的二十四节气表，96 条 JST 公布分钟转存 UTC，数据表仅保留黄经与时刻。年度定位见 SOFTWARE-IMPLEMENTATION-0006-SOLAR-MONTHS-R1。"
+      ],
+      "evidence_grade": "ONLINE_OFFICIAL_ALMANAC_TARGETED_READ",
+      "accessed_date": "2026-12-01",
+      "limits": "公布粒度为分钟，可用日期须具备前后节气。站点使用规定 https://eco.mtk.nao.ac.jp/koyomi/site/ 已核读。四年时刻与台北馆公布值交叉核对。",
+      "rights": "NUMERIC_DATA_REUSED_WITH_NAOJ_ATTRIBUTION"
+    },
+    {
+      "id": "DLR-WIT-0559",
+      "related_source": "DLR-SRC-0001",
+      "url": "https://tam.gov.taipei/News_Content.aspx?n=89DC897EDC5F95FF&s=459FA45D3346BEE4&sms=B7D30D34581B9714",
+      "provider": "台北市立天文科学教育馆历象表及简易历象表",
+      "facts_checked": [
+        "2024–2027 年共 96 条公布分钟值在 UTC 与 DLR-WIT-0558 全部相合，各年文件定位见 SOFTWARE-IMPLEMENTATION-0006-SOLAR-MONTHS-R1。",
+        "2024 年简易表网页提取行显示寒露黄经 196°，按节气名称该分钟与日方相合；日方 195° 同 DLR-WIT-0560。"
+      ],
+      "evidence_grade": "ONLINE_OFFICIAL_ALMANAC_TARGETED_READ",
+      "accessed_date": "2026-12-01",
+      "limits": "比较公布值到分钟。196°的网页提取差异未据此归责纸本或转录。",
+      "rights": "LINK_AND_VERIFICATION_VALUES_ONLY"
+    },
+    {
+      "id": "DLR-WIT-0560",
+      "related_source": "DLR-SRC-0001",
+      "url": "https://www.hko.gov.hk/en/gts/time/24solarterms.htm",
+      "provider": "香港天文台《二十四节气》",
+      "facts_checked": [
+        "逐 15° 划分黄经节点，节和中气交替。寒露为 195°，雨水为 330°。"
+      ],
+      "evidence_grade": "ONLINE_TEXT_DIRECT_READ",
+      "accessed_date": "2026-12-01",
+      "limits": "核天文节点定义。大六壬月建、月将表及切换口径由术式来源提供。",
+      "rights": "LINK_AND_ORIGINAL_SUMMARY_ONLY"
     }
   ]
 }

@@ -35,3 +35,7 @@
 ## 2026-12-01 SOFTWARE-0005
 
 `daliuren.chart_time.resolve_chart_time` 解析起课地民用时间，输出可核对的 UTC 时刻、日柱日期、日柱、钟表时支和选定占时支。历法层可用真实时刻计算节与中气，排盘层使用选定占时支。已知日柱、月将和占时的课例可直接输入既有排盘接口。[时间规则和基准](SOFTWARE-IMPLEMENTATION-0005-CIVIL-TIME-R1.md)
+
+## 2026-12-01 SOFTWARE-0006
+
+`daliuren.solar_months.resolve_solar_months` 从同一真实时刻解析月建与月将。输出保留规则、时区、历表来源和生效节气。交接有疑时返回两支及相应节气，下游可逐一代入课盘。默认历表为日本国立天文台 2024–2027 年分钟值，程序可另接有出处的连续节气序列。[月建、月将和数据覆盖](SOFTWARE-IMPLEMENTATION-0006-SOLAR-MONTHS-R1.md)
