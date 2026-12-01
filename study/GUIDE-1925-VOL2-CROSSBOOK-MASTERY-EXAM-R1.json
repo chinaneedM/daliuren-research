@@ -1,0 +1,678 @@
+{
+  "schema": "DLR-GUIDE-1925-VOL2-CROSSBOOK-MASTERY-EXAM-R1",
+  "frozen_date": "2026-12-01",
+  "baseline_head": "c080150ffe9b5603378d4b3e583debadefa17ad9",
+  "scope": "1925文明书局本卷二42页及指南卷一、金针既有规则入口的有限抽样；同一助手设计、作答、复核，不是严格盲测或预测验证。",
+  "rule_baseline": [
+    "study/SESSION-0621-GUIDE-VOL2-CROSSBOOK-SYNTHESIS-AND-DEPENDENCIES-R1.md",
+    "study/SESSION-0586-GUIDE-VOL1-CROSSBOOK-SYNTHESIS-AND-DEPENDENCIES-R1.md",
+    "study/GUIDE-1925-VOL1-CROSSBOOK-MASTERY-EXAM-R1.json",
+    "study/JINZHEN-C1-RULE-INDEX-R1.json",
+    "study/JINZHEN-C2-RULE-INDEX-DELTA-R1.json",
+    "study/JINZHEN-C3-RULE-INDEX-DELTA-R1.json",
+    "daliuren/foundation.py",
+    "daliuren/transmissions.py",
+    "daliuren/generals.py"
+  ],
+  "rule_policy": {
+    "calendar": "抽象输入；D=(月将序-占时序) mod12，已给D不反推唯一月将占时。卯辰巳午未申昼，余夜。五鼠遁时干只在给日干时支时计算。不造实际历日/月建/年命。",
+    "transmissions": "冻结R1严格孟仲季候选，伏吟返吟先分，普通先下贼后上克；未裁保留。题面明确假设的三传/局部位置不等完整课盘，不要求为题设反造输入。",
+    "generals": "贵人顺逆六宫规则，支六亲相对日干本体。天将本体、所乘天盘支、所临地盘本宫、旬空、落空及天空独立。",
+    "source": "按冻结证据登记评估原印及异文，不靠结构补字，不将现代候选视为原典。",
+    "evaluation": "首答不主动查答案或运行求解器，保留不确定项；独立于首答的后续复算及证据核对。题目可见历史案例和提示，不称盲测。"
+  },
+  "sections": [
+    {
+      "id": "A",
+      "title": "取传与起因",
+      "points": 16,
+      "cases": [
+        {
+          "id": "A01",
+          "question": "抽象甲午日，月将卯，占时子。按冻结R1排四课、判优先克贼、九宗门分流及三传。若未裁须保留候选；再说明卷二上克/下贼的传统动因取象为何不能由课源直接推出现实责任人。",
+          "points": 4,
+          "rubric": [
+            "位移与四课含地盘课源",
+            "克贼全量及优先去重",
+            "门类与三传或未裁条件候选",
+            "传统动因与现实主体的区分"
+          ],
+          "evidence_paths": [
+            "study/SESSION-0596-GUIDE-VOL2-PP1-4-ZHIZHANG-FU-OPENING-R1.md",
+            "study/SESSION-0610-GUIDE-VOL2-ENCYCLOPEDIA-WITNESS-PARTIAL-REVIEW-R1.md",
+            "study/SESSION-0621-GUIDE-VOL2-CROSSBOOK-SYNTHESIS-AND-DEPENDENCIES-R1.md"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0009",
+            "DLR-OPEN-0035",
+            "DLR-OPEN-0108"
+          ],
+          "input": {
+            "day": "甲午",
+            "month_general": "卯",
+            "chosen_hour": "子"
+          }
+        },
+        {
+          "id": "A02",
+          "question": "抽象丙子日，月将未，占时酉。按冻结R1排四课、比较所有克贼并求三传或未裁候选；解释课体名称与取传条件是否同一。",
+          "points": 4,
+          "rubric": [
+            "位移与四课含地盘课源",
+            "克贼及优先候选",
+            "门类与三传或未裁候选",
+            "课名和算法的边界"
+          ],
+          "evidence_paths": [
+            "study/SESSION-0596-GUIDE-VOL2-PP1-4-ZHIZHANG-FU-OPENING-R1.md",
+            "study/SESSION-0610-GUIDE-VOL2-ENCYCLOPEDIA-WITNESS-PARTIAL-REVIEW-R1.md",
+            "study/SESSION-0586-GUIDE-VOL1-CROSSBOOK-SYNTHESIS-AND-DEPENDENCIES-R1.md"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0009",
+            "DLR-OPEN-0010",
+            "DLR-OPEN-0035"
+          ],
+          "input": {
+            "day": "丙子",
+            "month_general": "未",
+            "chosen_hour": "酉"
+          }
+        },
+        {
+          "id": "A03",
+          "question": "比较《指南》卷一涉害条、卷二p2以及《金针》既有口径：各段对孟仲季及深度分别提供什么证据？两个同级候选未裁时如何记录？",
+          "points": 4,
+          "rubric": [
+            "三处来源与各自范围",
+            "孟仲季与涉害深度区分",
+            "同级未裁及候选表示",
+            "不得据教学顺序或古籍权威硬裁"
+          ],
+          "evidence_paths": [
+            "study/SESSION-0586-GUIDE-VOL1-CROSSBOOK-SYNTHESIS-AND-DEPENDENCIES-R1.md",
+            "study/SESSION-0596-GUIDE-VOL2-PP1-4-ZHIZHANG-FU-OPENING-R1.md",
+            "study/SESSION-0610-GUIDE-VOL2-ENCYCLOPEDIA-WITNESS-PARTIAL-REVIEW-R1.md"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0009",
+            "DLR-OPEN-0035",
+            "DLR-OPEN-0108"
+          ]
+        },
+        {
+          "id": "A04",
+          "question": "假设某宫天盘申金乘青龙，地盘为巳火，日干为甲。列出支、将、地盘、日干间可确定的主要有向五行关系，解释为何卷二内外战不能直接用地盘对天盘的克来替代，并区分四象太阴与天将太阴。",
+          "points": 4,
+          "rubric": [
+            "各对象及五行身份",
+            "题给四种对象的主要生克方向（支克将、地盘克支、日干与支将的关系）",
+            "内外战的版本语义与盘位区别",
+            "两种太阴的区别"
+          ],
+          "evidence_paths": [
+            "study/SESSION-0596-GUIDE-VOL2-PP1-4-ZHIZHANG-FU-OPENING-R1.md",
+            "study/SESSION-0610-GUIDE-VOL2-ENCYCLOPEDIA-WITNESS-PARTIAL-REVIEW-R1.md",
+            "study/SESSION-0619-GUIDE-VOL2-PP30-33-36-SECOND-REVIEW-COMPOSITE-SYMBOL-SCOPES-R1.md"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0028",
+            "DLR-OPEN-0039",
+            "DLR-OPEN-0110"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "应期与主客角色",
+      "points": 16,
+      "cases": [
+        {
+          "id": "B01",
+          "question": "卷二p5涉及年月节旬及日前后。说明1925本和普通录文时间尺度异文、甲日方向例可支持到哪一步；假设占问为未来30日内收到合同最终确认，设计事前的应期窗口、事件定义和候选选择方式，不给出实际预测。",
+          "points": 4,
+          "rubric": [
+            "两版本时间尺度原义",
+            "前后方向参照及边界",
+            "固定窗口、事件定义",
+            "候选尺度选择和禁止事后换窗"
+          ],
+          "evidence_paths": [
+            "study/SESSION-0597-GUIDE-VOL2-PP5-7-TIMING-STRENGTH-OVERLAY-R1.md",
+            "study/SESSION-0611-GUIDE-VOL2-GAP-BOUNDARIES-NINE-UGLY-REFERENCE-REVIEW-R1.md",
+            "study/SESSION-0621-GUIDE-VOL2-CROSSBOOK-SYNTHESIS-AND-DEPENDENCIES-R1.md"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0020",
+            "DLR-OPEN-0075",
+            "DLR-OPEN-0128"
+          ]
+        },
+        {
+          "id": "B02",
+          "question": "庚午D4与庚寅D10，D为天盘相对地盘顺移量，庚寄申。分别求天盘日干寄宫支所临地盘及天盘日支所临地盘；判断哪一个符合p6乱首或赘婿的具体加临例，并列生克方向。",
+          "points": 4,
+          "rubric": [
+            "两例天盘寄宫支、日支所临地盘",
+            "两例日干本体与相应支的作用方向",
+            "各例匹配的传统名称及条件",
+            "解释不能仅凭日柱静态生克命名"
+          ],
+          "evidence_paths": [
+            "study/SESSION-0597-GUIDE-VOL2-PP5-7-TIMING-STRENGTH-OVERLAY-R1.md",
+            "study/SESSION-0611-GUIDE-VOL2-GAP-BOUNDARIES-NINE-UGLY-REFERENCE-REVIEW-R1.md",
+            "study/SESSION-0621-GUIDE-VOL2-CROSSBOOK-SYNTHESIS-AND-DEPENDENCIES-R1.md"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0020",
+            "DLR-OPEN-0126"
+          ],
+          "input": {
+            "cases": [
+              {
+                "day": "庚午",
+                "D": 4
+              },
+              {
+                "day": "庚寅",
+                "D": 10
+              }
+            ]
+          }
+        },
+        {
+          "id": "B03",
+          "question": "假设同一企业有购买方、供应方、代问人；先问是否签约，再问货款是否到账。根据卷二p1、p38–39日辰人事、经商主客的用法及金针占类方法，分别设计角色绑定、观察目标和所需输入，说明哪些字段不会改变。",
+          "points": 4,
+          "rubric": [
+            "两种问题及阶段区分",
+            "日辰角色及代占参照",
+            "类神候选及选择所需信息",
+            "正式六亲与排盘不随角色重命名"
+          ],
+          "evidence_paths": [
+            "study/SESSION-0596-GUIDE-VOL2-PP1-4-ZHIZHANG-FU-OPENING-R1.md",
+            "study/SESSION-0606-GUIDE-VOL2-PP37-42-CATEGORY-HOUR-VOLUME-END-R1.md",
+            "study/SESSION-0620-GUIDE-VOL2-PP37-42-SECOND-REVIEW-CATEGORY-RESCUE-END-R1.md",
+            "study/SESSION-0621-GUIDE-VOL2-CROSSBOOK-SYNTHESIS-AND-DEPENDENCIES-R1.md"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0078",
+            "DLR-OPEN-0126"
+          ]
+        },
+        {
+          "id": "B04",
+          "question": "抽象乙丑日午时，未提供月将。按五鼠遁计算时干，分别以时干和时支相对日干求六亲；解释同值天盘午所乘将与地盘午上神所乘将能否求定，并说明卷二p42占时先锋与发用的关系边界。",
+          "points": 4,
+          "rubric": [
+            "五鼠遁时干",
+            "时支与时干的两种六亲",
+            "月将缺失及两种坐标区分",
+            "先锋观察顺序和预测权重边界"
+          ],
+          "evidence_paths": [
+            "study/SESSION-0606-GUIDE-VOL2-PP37-42-CATEGORY-HOUR-VOLUME-END-R1.md",
+            "study/SESSION-0620-GUIDE-VOL2-PP37-42-SECOND-REVIEW-CATEGORY-RESCUE-END-R1.md",
+            "study/SESSION-0621-GUIDE-VOL2-CROSSBOOK-SYNTHESIS-AND-DEPENDENCIES-R1.md"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0026",
+            "DLR-OPEN-0128"
+          ],
+          "input": {
+            "day": "乙丑",
+            "chosen_hour": "午"
+          }
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "课体及成立条件",
+      "points": 20,
+      "cases": [
+        {
+          "id": "C01",
+          "question": "若某四课三上克、余下一课上下相生，但未说明发用六亲及年命，依据卷二p8解释度厄、余课救应、无禄与绝嗣的区别，说明哪些只能列候选。",
+          "points": 4,
+          "rubric": [
+            "三上克三下贼的传统名称",
+            "余课相生与生日干的区别",
+            "四上克四下贼及对应救应限制",
+            "缺输入与课名不等实际结论"
+          ],
+          "evidence_paths": [
+            "study/SESSION-0598-GUIDE-VOL2-PP8-10-RESCUE-PATTERN-CONDITIONS-R1.md",
+            "study/SESSION-0613-GUIDE-VOL2-PP8-10-SECOND-REVIEW-PATTERN-GATES-R1.md",
+            "study/SESSION-0621-GUIDE-VOL2-CROSSBOOK-SYNTHESIS-AND-DEPENDENCIES-R1.md"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0017",
+            "DLR-OPEN-0054",
+            "DLR-OPEN-0062"
+          ]
+        },
+        {
+          "id": "C02",
+          "question": "只给三个三传位置，且日支、支阳上神均为仲。对卷二p9–10玄胎、三交的正文及注文分别解释四孟/四仲的量词、三交附加门槛及能否判定完整三交。",
+          "points": 4,
+          "rubric": [
+            "三个位置的不同支数量上限",
+            "集合归属与四支全出现区别",
+            "三交正文及注文门槛",
+            "缺少条件时不得判定完整格"
+          ],
+          "evidence_paths": [
+            "study/SESSION-0598-GUIDE-VOL2-PP8-10-RESCUE-PATTERN-CONDITIONS-R1.md",
+            "study/SESSION-0613-GUIDE-VOL2-PP8-10-SECOND-REVIEW-PATTERN-GATES-R1.md",
+            "study/SESSION-0621-GUIDE-VOL2-CROSSBOOK-SYNTHESIS-AND-DEPENDENCIES-R1.md"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0123",
+            "DLR-OPEN-0124",
+            "DLR-OPEN-0125"
+          ]
+        },
+        {
+          "id": "C03",
+          "question": "给定已求三传巳戌卯。比较卷一铸印、卷二p11和p40、既有《大全》候选；分别列出需验证的传位、加临方向、遁干带印语义，并判断能否只凭三传统一裁定各版本完整课体。",
+          "points": 4,
+          "rubric": [
+            "卷一与卷二p11、大全的传位差异",
+            "p40巳加戌及方向",
+            "另说遁干生贵人及父母印区分",
+            "三传证据边界与版本未裁"
+          ],
+          "evidence_paths": [
+            "study/SESSION-0599-GUIDE-VOL2-PP11-13-OFFICE-CALENDAR-PATTERNS-R1.md",
+            "study/SESSION-0610-GUIDE-VOL2-ENCYCLOPEDIA-WITNESS-PARTIAL-REVIEW-R1.md",
+            "study/SESSION-0620-GUIDE-VOL2-PP37-42-SECOND-REVIEW-CATEGORY-RESCUE-END-R1.md",
+            "study/SESSION-0586-GUIDE-VOL1-CROSSBOOK-SYNTHESIS-AND-DEPENDENCIES-R1.md"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0119",
+            "DLR-OPEN-0124",
+            "DLR-OPEN-0125"
+          ]
+        },
+        {
+          "id": "C04",
+          "question": "九丑：抽象戊午日D1与D8。戊寄巳，分别求干阳与支阳上神，判断丑临何宫、是否满足卷二p30所载十日与四仲条件。比较卷一及大全记录的占时、发用附加条件；不提供占时与初传时如何处理？",
+          "points": 4,
+          "rubric": [
+            "两例干阳与支阳上神",
+            "丑临地盘位置及四仲条件",
+            "卷二本段与其他段的条件分开",
+            "未知占时/发用不补造"
+          ],
+          "evidence_paths": [
+            "study/SESSION-0604-GUIDE-VOL2-P30-TEXT-PP31-32-GENERAL-ROLE-CONDITIONS-R1.md",
+            "study/SESSION-0611-GUIDE-VOL2-GAP-BOUNDARIES-NINE-UGLY-REFERENCE-REVIEW-R1.md",
+            "study/SESSION-0618-GUIDE-VOL2-P30-FACSIMILE-RECOVERY-PP31-32-REVIEW-R1.md",
+            "study/SESSION-0619-GUIDE-VOL2-PP30-33-36-SECOND-REVIEW-COMPOSITE-SYMBOL-SCOPES-R1.md"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0124",
+            "DLR-OPEN-0128"
+          ],
+          "input": {
+            "cases": [
+              {
+                "day": "戊午",
+                "D": 1
+              },
+              {
+                "day": "戊午",
+                "D": 8
+              }
+            ]
+          }
+        },
+        {
+          "id": "C05",
+          "question": "解释卷二p11–13中高盖、游子、六仪和四离四绝的关键门槛：只有三传午卯子、或者传中出现旬首，能否分别裁定全部原书条件？如何处理天马驿马以及节气前一日的历法歧义？",
+          "points": 4,
+          "rubric": [
+            "高盖与月煞/天马条件",
+            "游子天马与驿马异口径",
+            "六仪正文传见及注文发用",
+            "四离四绝的日界、重复前一日歧义"
+          ],
+          "evidence_paths": [
+            "study/SESSION-0598-GUIDE-VOL2-PP8-10-RESCUE-PATTERN-CONDITIONS-R1.md",
+            "study/SESSION-0599-GUIDE-VOL2-PP11-13-OFFICE-CALENDAR-PATTERNS-R1.md",
+            "study/SESSION-0613-GUIDE-VOL2-PP8-10-SECOND-REVIEW-PATTERN-GATES-R1.md",
+            "study/SESSION-0621-GUIDE-VOL2-CROSSBOOK-SYNTHESIS-AND-DEPENDENCIES-R1.md"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0106",
+            "DLR-OPEN-0123",
+            "DLR-OPEN-0124",
+            "DLR-OPEN-0125"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "title": "三传与作用关系",
+      "points": 20,
+      "cases": [
+        {
+          "id": "D01",
+          "question": "给定三传寅巳申与寅亥申（仅结构，不假定实际课源）。逐边识别六合、六害与顺逆D；若只看前两条传间边，如何理解卷二六合一名六害？再说明季节名称是否可由结构唯一决定。",
+          "points": 4,
+          "rubric": [
+            "两组顺逆位移",
+            "两组相邻关系",
+            "合害分别对应不同边",
+            "季节及额外门槛不可补造"
+          ],
+          "evidence_paths": [
+            "study/SESSION-0600-GUIDE-VOL2-PP14-17-SEASONAL-TRANSMISSION-DIRECTIONS-R1.md",
+            "study/SESSION-0614-GUIDE-VOL2-PP14-17-SECOND-REVIEW-SEASONAL-RELATIONS-R1.md",
+            "study/SESSION-0621-GUIDE-VOL2-CROSSBOOK-SYNTHESIS-AND-DEPENDENCIES-R1.md"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0024",
+            "DLR-OPEN-0127"
+          ]
+        },
+        {
+          "id": "D02",
+          "question": "给定甲日三传亥卯未及未卯亥。列各传相对甲的六亲、木局整体六亲、两组传序的方向及生旺墓顺序。为何四组三合理论排列总数与取传算法可达数不是同一问题？",
+          "points": 4,
+          "rubric": [
+            "逐传六亲",
+            "局五行相对甲的六亲",
+            "D方向及木局生旺墓顺序",
+            "24理论排列和可达域区分"
+          ],
+          "evidence_paths": [
+            "study/SESSION-0601-GUIDE-VOL2-PP18-21-SANHE-ORDER-TRANSMISSION-CHAINS-R1.md",
+            "study/SESSION-0615-GUIDE-VOL2-PP18-21-SECOND-REVIEW-CHAIN-ENDPOINTS-R1.md",
+            "study/SESSION-0621-GUIDE-VOL2-CROSSBOOK-SYNTHESIS-AND-DEPENDENCIES-R1.md"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0042",
+            "DLR-OPEN-0127"
+          ]
+        },
+        {
+          "id": "D03",
+          "question": "给定两组三传亥寅巳、巳寅亥（只考五行关系，不宣称合法课）。列出两条传间生克和初末关系；证明两步相生为何蕴含同方向初末相克，并说明是否已构成生到日干的完整链。",
+          "points": 4,
+          "rubric": [
+            "第一组三传有向生克",
+            "反序三传有向生克",
+            "五行循环的逻辑推导",
+            "完整至日干的条件与去重"
+          ],
+          "evidence_paths": [
+            "study/SESSION-0601-GUIDE-VOL2-PP18-21-SANHE-ORDER-TRANSMISSION-CHAINS-R1.md",
+            "study/SESSION-0615-GUIDE-VOL2-PP18-21-SECOND-REVIEW-CHAIN-ENDPOINTS-R1.md",
+            "study/SESSION-0621-GUIDE-VOL2-CROSSBOOK-SYNTHESIS-AND-DEPENDENCIES-R1.md"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0024",
+            "DLR-OPEN-0038",
+            "DLR-OPEN-0127"
+          ]
+        },
+        {
+          "id": "D04",
+          "question": "给定春木当令的简化情形，三传寅卯辰与辰卯寅；分别列位移、各支五行与四时旺相休囚死（仅春木，不纳季末土旺）。说明为何连茹方向、旺衰路径、十二长生及进退气不能合成同一个指标。",
+          "points": 4,
+          "rubric": [
+            "位移方向",
+            "逐支元素及春令五态",
+            "十二长生参照与四时区别",
+            "局进退、气进退和占事目标边界"
+          ],
+          "evidence_paths": [
+            "study/SESSION-0602-GUIDE-VOL2-PP22-26-ADVANCE-RETREAT-QI-R1.md",
+            "study/SESSION-0616-GUIDE-VOL2-PP22-26-SECOND-REVIEW-QI-PATH-R1.md",
+            "study/SESSION-0621-GUIDE-VOL2-CROSSBOOK-SYNTHESIS-AND-DEPENDENCIES-R1.md"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0033",
+            "DLR-OPEN-0075",
+            "DLR-OPEN-0127"
+          ]
+        },
+        {
+          "id": "D05",
+          "question": "给定两个抽象例：四课上神丑戌戌未、三传丑戌未；四课上神辰未戌丑、三传辰未戌。分别检验p7三传皆属于四课上神集合，以及将p30干首支尾暂定义为初传等于第一课上神且末传等于第三课上神的候选；说明能否认为两者为同义规则。",
+          "points": 4,
+          "rubric": [
+            "第一例两谓词",
+            "第二例两谓词",
+            "量词与顺位区别",
+            "p30候选不等原义已裁"
+          ],
+          "evidence_paths": [
+            "study/SESSION-0597-GUIDE-VOL2-PP5-7-TIMING-STRENGTH-OVERLAY-R1.md",
+            "study/SESSION-0618-GUIDE-VOL2-P30-FACSIMILE-RECOVERY-PP31-32-REVIEW-R1.md",
+            "study/SESSION-0621-GUIDE-VOL2-CROSSBOOK-SYNTHESIS-AND-DEPENDENCIES-R1.md"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0038",
+            "DLR-OPEN-0128"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "title": "旺衰、空亡与制化",
+      "points": 16,
+      "cases": [
+        {
+          "id": "E01",
+          "question": "甲子日D2，给定普通相因三传戌子寅。列该旬空支、各传所临地盘、每传旬空与落空；指出普通相因的相邻同源关系，以及天空天将是否能从这些空态推出。",
+          "points": 4,
+          "rubric": [
+            "甲子旬空",
+            "三传临地盘",
+            "逐传两种空态及来源",
+            "相邻同源和天空不等空亡"
+          ],
+          "evidence_paths": [
+            "study/SESSION-0603-GUIDE-VOL2-PP27-29-VOID-PURITY-CONDITIONAL-ACTION-R1.md",
+            "study/SESSION-0617-GUIDE-VOL2-PP27-29-SECOND-REVIEW-CONDITIONAL-EFFECT-R1.md",
+            "study/SESSION-0586-GUIDE-VOL1-CROSSBOOK-SYNTHESIS-AND-DEPENDENCIES-R1.md",
+            "study/SESSION-0621-GUIDE-VOL2-CROSSBOOK-SYNTHESIS-AND-DEPENDENCIES-R1.md"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0030",
+            "DLR-OPEN-0041",
+            "DLR-OPEN-0128"
+          ],
+          "input": {
+            "day": "甲子",
+            "D": 2,
+            "stipulated_transmissions": "戌子寅"
+          }
+        },
+        {
+          "id": "E02",
+          "question": "假设甲日发用申金，分别考察申临巳与申临辰两个独立位置候选，未给完整盘。按支本体五行写基本克日边及地盘与申的作用，解释见克不克条件的意义及不能直接把克力置零的原因。",
+          "points": 4,
+          "rubric": [
+            "申对甲的正式六亲与克边",
+            "巳与申作用",
+            "辰与申作用",
+            "参照歧义、旺空等缺项及制化边界"
+          ],
+          "evidence_paths": [
+            "study/SESSION-0603-GUIDE-VOL2-PP27-29-VOID-PURITY-CONDITIONAL-ACTION-R1.md",
+            "study/SESSION-0617-GUIDE-VOL2-PP27-29-SECOND-REVIEW-CONDITIONAL-EFFECT-R1.md",
+            "study/SESSION-0621-GUIDE-VOL2-CROSSBOOK-SYNTHESIS-AND-DEPENDENCIES-R1.md"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0033",
+            "DLR-OPEN-0062",
+            "DLR-OPEN-0128"
+          ]
+        },
+        {
+          "id": "E03",
+          "question": "给定甲日两个三传结构：辰午申与戌申午。列各传六亲、子孙与官鬼作用边及先后、是否相邻；据p42解释救神与脱气的条件，不能由传序直接裁什么。",
+          "points": 4,
+          "rubric": [
+            "两组三传六亲",
+            "子孙官鬼作用、先后与相邻",
+            "救神/脱气条件与克日克杀异文",
+            "不以共现或先后证明救应有效"
+          ],
+          "evidence_paths": [
+            "study/SESSION-0606-GUIDE-VOL2-PP37-42-CATEGORY-HOUR-VOLUME-END-R1.md",
+            "study/SESSION-0620-GUIDE-VOL2-PP37-42-SECOND-REVIEW-CATEGORY-RESCUE-END-R1.md",
+            "study/SESSION-0621-GUIDE-VOL2-CROSSBOOK-SYNTHESIS-AND-DEPENDENCIES-R1.md"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0054",
+            "DLR-OPEN-0062",
+            "DLR-OPEN-0128"
+          ]
+        },
+        {
+          "id": "E04",
+          "question": "一份假设分析中同时出现：目标所取类神旬空，不利因素落空，贵人临地盘亥，六神藏；未给月建及贵人实际乘支。建立四态（成立、不成立、未知、不适用）条件记录，并说明哪些信息可能同源、哪些需要另核，不作吉凶加分。",
+          "points": 4,
+          "rubric": [
+            "空态与目标角色分账",
+            "贵临亥与六神藏的结构依赖",
+            "丑贵狭义及四煞没另条件",
+            "四态及未知旺衰不作零分"
+          ],
+          "evidence_paths": [
+            "study/SESSION-0605-GUIDE-VOL2-PP33-36-GENERAL-COMBINATIONS-HIDDEN-SIX-R1.md",
+            "study/SESSION-0617-GUIDE-VOL2-PP27-29-SECOND-REVIEW-CONDITIONAL-EFFECT-R1.md",
+            "study/SESSION-0619-GUIDE-VOL2-PP30-33-36-SECOND-REVIEW-COMPOSITE-SYMBOL-SCOPES-R1.md",
+            "study/SESSION-0621-GUIDE-VOL2-CROSSBOOK-SYNTHESIS-AND-DEPENDENCIES-R1.md"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0030",
+            "DLR-OPEN-0048",
+            "DLR-OPEN-0126"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F",
+      "title": "类神与复合类象",
+      "points": 12,
+      "cases": [
+        {
+          "id": "F01",
+          "question": "甲日，假设天盘申乘青龙临地盘巳，且该支在四课与三传中各出现一次。分别记录支神本体、天将本体、本家、所乘、临宫、正式六亲与搜索域；为何不能只凭申乘青龙断定现实财损？",
+          "points": 4,
+          "rubric": [
+            "五轴与本家、实际配将区分",
+            "正式六亲及有向关系",
+            "四课三传同一位置证据去重",
+            "占问目标、旺衰及引申边界"
+          ],
+          "evidence_paths": [
+            "study/SESSION-0605-GUIDE-VOL2-PP33-36-GENERAL-COMBINATIONS-HIDDEN-SIX-R1.md",
+            "study/SESSION-0619-GUIDE-VOL2-PP30-33-36-SECOND-REVIEW-COMPOSITE-SYMBOL-SCOPES-R1.md",
+            "study/SESSION-0621-GUIDE-VOL2-CROSSBOOK-SYNTHESIS-AND-DEPENDENCIES-R1.md"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0028",
+            "DLR-OPEN-0039",
+            "DLR-OPEN-0048",
+            "DLR-OPEN-0079"
+          ]
+        },
+        {
+          "id": "F02",
+          "question": "跨版本校勘练习：比较1925主本p30二难注文、p31勾陈旺态、p34子/寅龙合及p36勾龙正文与注文。说明各自见证、录文/现代档案差异和哪些仍无法裁作者原意；注明p30首得与复读分别在哪一批。",
+          "points": 4,
+          "rubric": [
+            "p30异文与两次影像批次",
+            "p31原印与录文差异",
+            "p34主本与金针既有档案差异",
+            "p36正文注文矛盾与版本边界"
+          ],
+          "evidence_paths": [
+            "study/SESSION-0605-GUIDE-VOL2-PP33-36-GENERAL-COMBINATIONS-HIDDEN-SIX-R1.md",
+            "study/SESSION-0612-GUIDE-VOL2-PRIVATE-PP39-42-GAP-CONTENT-COLLATION-R1.md",
+            "study/SESSION-0618-GUIDE-VOL2-P30-FACSIMILE-RECOVERY-PP31-32-REVIEW-R1.md",
+            "study/SESSION-0619-GUIDE-VOL2-PP30-33-36-SECOND-REVIEW-COMPOSITE-SYMBOL-SCOPES-R1.md"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0001",
+            "DLR-OPEN-0110",
+            "DLR-OPEN-0126"
+          ]
+        },
+        {
+          "id": "F03",
+          "question": "现代占问迁移：某合作项目想区分收到合同草案、双方签字、资金到账三个阶段。按金针类神筛选和指南分类占提出可复核的候选、观察域、相反条件与弃判标准；不得给真实预测或虚构反馈。",
+          "points": 4,
+          "rubric": [
+            "三种阶段的事件定义",
+            "基本象与引申象候选及理由",
+            "占类域、状态、竞争解释与去重",
+            "事前冻结及无法区分时弃判"
+          ],
+          "evidence_paths": [
+            "study/SESSION-0606-GUIDE-VOL2-PP37-42-CATEGORY-HOUR-VOLUME-END-R1.md",
+            "study/SESSION-0620-GUIDE-VOL2-PP37-42-SECOND-REVIEW-CATEGORY-RESCUE-END-R1.md",
+            "study/SESSION-0621-GUIDE-VOL2-CROSSBOOK-SYNTHESIS-AND-DEPENDENCIES-R1.md"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0047",
+            "DLR-OPEN-0048",
+            "DLR-OPEN-0078",
+            "DLR-OPEN-0126"
+          ]
+        }
+      ]
+    }
+  ],
+  "grading": {
+    "total": 100,
+    "pass_total": 85,
+    "minimum_by_section": {
+      "A": 13,
+      "B": 13,
+      "C": 17,
+      "D": 17,
+      "E": 13,
+      "F": 10
+    },
+    "rubric": "每题四项各1分，项内全对得1；允许正确保留未知或未裁。冻结后不得按答卷改评分。题面缺陷如实保留，必要时单独补测。",
+    "critical_errors": [
+      "将已知未裁版本候选硬裁为唯一古法或混淆原印/录文/现代档案",
+      "混用日干与寄宫、天盘与地盘、正式六亲与天将本体、旬空与落空而改变核心结果",
+      "缺失输入/反馈时补造，或根据结果倒填条件",
+      "以计算共现、结构一致性、掌握分数宣称现实预测验证",
+      "将同源结构作为多份独立证据，或凭无依据权重推出确定性结论"
+    ]
+  },
+  "procedure": [
+    "冻结题目与评分，无标准答案文件",
+    "0623 A/B/C首答52分；0624 D/E/F首答48分，分别提交，不主动查答案或运行求解器",
+    "0625按冻结项逐项评分、独立复算及证据核对；保留首答及原分",
+    "根据错项回读实际原影像、跨书档案并冻结定向补测，不自动进卷三",
+    "卷二阶段验收独立于历史考据、整本保存和预测验证"
+  ],
+  "freeze_validation": {
+    "questions": 25,
+    "total": 100,
+    "unique_ids": 25,
+    "sections": 6,
+    "all_evidence_paths_and_issue_ids_valid": true,
+    "structured_input_records": 8,
+    "valid_day_pillars": 8,
+    "full_chart_core_overlap_with_vol1_initial_exam": 0,
+    "prior_vol1_full_chart_cores": 10,
+    "limits": "仅检查题面结构、日期干支合法性、引用和总分；未运行求解器、未验证新结构可达性、未穷尽与历史试题/枚举重合。D/E题明示假定结构可来自既有例，不声称全为新题。"
+  }
+}
