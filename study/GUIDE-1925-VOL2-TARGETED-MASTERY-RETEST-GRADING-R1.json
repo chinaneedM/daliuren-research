@@ -1,0 +1,309 @@
+{
+  "schema": "DLR-GUIDE-1925-VOL2-TARGETED-MASTERY-RETEST-GRADING-R1",
+  "date": "2026-12-02",
+  "graded_head": "2b4649f5e0ae02ad7f0a312cc067a7aa256633fd",
+  "exam_path": "study/GUIDE-1925-VOL2-TARGETED-MASTERY-RETEST-R1.json",
+  "answers_path": "study/GUIDE-1925-VOL2-TARGETED-MASTERY-RETEST-FIRST-ANSWERS-R1.json",
+  "method": "首答冻结后独立JS按精确HEAD foundation/generals/transmissions重算8个P配置、G候选域与模12证明；核冻结证据档，不重开原影像，不运行生产Python。为同一助手分时复核，非严格盲测。",
+  "scores": [
+    {
+      "id": "G01",
+      "items": [
+        {
+          "item": 1,
+          "criterion": "时柱与两种正式六亲正确",
+          "score": 1,
+          "verification": "丙日戊子起时，午甲；甲父母、午兄弟。"
+        },
+        {
+          "item": 2,
+          "criterion": "两个固定天盘支各完整候选集合及唯一性",
+          "score": 1,
+          "verification": "丙昼贵亥；巳恒天空，卯勾陈/太常。"
+        },
+        {
+          "item": 3,
+          "criterion": "固定地盘巳上神所乘将完整集合及数量",
+          "score": 1,
+          "verification": "D0..11逐一核：天空、青龙、勾陈、六合、朱雀、腾蛇、贵人、腾蛇、朱雀、六合、勾陈、青龙；7值。"
+        },
+        {
+          "item": 4,
+          "criterion": "推导方向、坐标及缺输入边界",
+          "score": 1,
+          "verification": "贵人临地宫决定方向，固定天盘支与地盘上神投影不同；缺月将不造完整盘。"
+        }
+      ],
+      "score": 4
+    },
+    {
+      "id": "G02",
+      "items": [
+        {
+          "item": 1,
+          "criterion": "昼夜贵人支与两固定天盘支的昼候选",
+          "score": 1,
+          "verification": "昼贵亥；巳天空，卯勾陈/太常。"
+        },
+        {
+          "item": 2,
+          "criterion": "两固定天盘支的夜候选及各自并集",
+          "score": 1,
+          "verification": "夜贵酉；巳勾陈/太常，卯天空，各并集3值。"
+        },
+        {
+          "item": 3,
+          "criterion": "固定地盘卯完整并集及数量",
+          "score": 1,
+          "verification": "地盘卯两昼夜均为贵人腾蛇朱雀六合勾陈青龙天空白虎天后9值。"
+        },
+        {
+          "item": 4,
+          "criterion": "同一联合输入、去重投影与禁止拼盘",
+          "score": 1,
+          "verification": "一盘十二将一一对应；昼夜、D联合，边际不可拼盘。"
+        }
+      ],
+      "score": 4
+    },
+    {
+      "id": "G03",
+      "items": [
+        {
+          "item": 1,
+          "criterion": "两D对应月将、贵人天盘支和地盘宫",
+          "score": 1,
+          "verification": "D3酉将、丑贵临戌；D9卯将、丑贵临辰。"
+        },
+        {
+          "item": 2,
+          "criterion": "两D布将方向及固定天盘巳配将",
+          "score": 1,
+          "verification": "D3逆天盘巳太常；D9顺巳勾陈。"
+        },
+        {
+          "item": 3,
+          "criterion": "两D地盘巳上神和所乘将",
+          "score": 1,
+          "verification": "D3地盘巳上申青龙；D9上寅腾蛇。"
+        },
+        {
+          "item": 4,
+          "criterion": "联合配对、边际投影及不可任意组合的判断",
+          "score": 1,
+          "verification": "仅(太常,青龙)/(勾陈,腾蛇)两联合对，交叉不可达。"
+        }
+      ],
+      "score": 4
+    },
+    {
+      "id": "G04",
+      "items": [
+        {
+          "item": 1,
+          "criterion": "模12必要充分证明及两不变量身份",
+          "score": 1,
+          "verification": "2(x−N)=0 mod12充要；差0/6即贵人/天空。"
+        },
+        {
+          "item": 2,
+          "criterion": "D全集/受限D及未知昼夜的范围与唯一性",
+          "score": 1,
+          "verification": "D全集和受限方向分别论证；未知昼夜120组2/3/4候选26/28/66，地盘不能套固定天盘证明。"
+        },
+        {
+          "item": 3,
+          "criterion": "原书顺逆环及先锋参照、冻结表来源不倒填",
+          "score": 1,
+          "verification": "0557/0578/0606/0620/0626原页档支持环、先锋参照和冻结表的证据界线。"
+        },
+        {
+          "item": 4,
+          "criterion": "0557既有结论/0625重发现/0626扩域及非效验",
+          "score": 1,
+          "verification": "0557原证明、0625缺输入重发现、0626扩域；不重复称新定理或效验。"
+        }
+      ],
+      "score": 4
+    },
+    {
+      "id": "P01",
+      "items": [
+        {
+          "item": 1,
+          "criterion": "两例干阳支阳及两支所临地盘",
+          "score": 1,
+          "verification": "戊寄巳，D3干阳申支阳巳、巳临寅寅临亥；D9干阳寅支阳亥、巳临申寅临巳。"
+        },
+        {
+          "item": 2,
+          "criterion": "日干本体生克与乱首结构条件正反判定",
+          "score": 1,
+          "verification": "D3寅木克戊土且巳临寅，局部真；D9反向假，寄宫巳火不能替代戊。"
+        },
+        {
+          "item": 3,
+          "criterion": "两例四课、全克边及优先去重",
+          "score": 1,
+          "verification": "D3四课申戊/亥申/巳寅/申巳，仅第4下贼；D9寅戊/亥寅/亥寅/申亥，仅第1上克。"
+        },
+        {
+          "item": 4,
+          "criterion": "两例实际分流、三传或未裁候选及边界",
+          "score": 1,
+          "verification": "两例DIRECT_UNIQUE，申亥寅/寅亥申；无比用涉害，不造时将。"
+        }
+      ],
+      "score": 4
+    },
+    {
+      "id": "P02",
+      "items": [
+        {
+          "item": 1,
+          "criterion": "两例干阳支阳及所临地盘",
+          "score": 1,
+          "verification": "丁寄未，D2酉亥、未临巳酉临未；D10巳未、未临酉酉临亥。"
+        },
+        {
+          "item": 2,
+          "criterion": "丁本体/未寄宫参照及赘婿结构正反判定",
+          "score": 1,
+          "verification": "D2丁火克酉金且酉临未，局部真；D10方向相反假；未土生酉金。"
+        },
+        {
+          "item": 3,
+          "criterion": "四课、全克边及优先去重",
+          "score": 1,
+          "verification": "D2酉丁/亥酉/亥酉/丑亥，第1下贼第4上克，优先酉；D10巳丁/卯巳/未酉/巳未，直接遥克皆无。"
+        },
+        {
+          "item": 4,
+          "criterion": "两例实际分流与三传或未裁候选，课体名不代算法",
+          "score": 1,
+          "verification": "D2 DIRECT_UNIQUE酉亥丑，研究标签重审候选；D10三空间课源BIEZE_YIN丑巳巳。"
+        }
+      ],
+      "score": 4
+    },
+    {
+      "id": "P03",
+      "items": [
+        {
+          "item": 1,
+          "criterion": "两占时对应月将、D一致及四课",
+          "score": 1,
+          "verification": "午时辰将、寅时子将，同D10；巳己/卯巳/丑卯/亥丑。"
+        },
+        {
+          "item": 2,
+          "criterion": "全直接克、优先候选、实际分流与三传",
+          "score": 1,
+          "verification": "第3/4下贼丑亥，同阴，丑临卯仲先于亥临丑季，SHEHAI丑亥酉。"
+        },
+        {
+          "item": 3,
+          "criterion": "p30局部条件和丑发用附加条件",
+          "score": 1,
+          "verification": "己卯在十日，支阳丑临卯，且复算初丑；局部与附加条件分开。"
+        },
+        {
+          "item": 4,
+          "criterion": "两占时四仲门槛差异及版本证据边界",
+          "score": 1,
+          "verification": "午四仲真、寅四仲假，其他三谓词同；并未把缺写条件当排除，大小时、救神未裁。两题给时支均昼，首答说类别亦可能变化仅是一般可能性，不作为本对照发生的变化。"
+        }
+      ],
+      "score": 4
+    },
+    {
+      "id": "P04",
+      "items": [
+        {
+          "item": 1,
+          "criterion": "月将与两例干阳支阳、丑临位置",
+          "score": 1,
+          "verification": "辛酉D4酉时丑将，干阳寅支阳丑且丑临酉；丁卯D10子时戌将，干阳巳支阳丑且丑临卯。"
+        },
+        {
+          "item": 2,
+          "criterion": "全克边、优先候选、分流和三传或未裁",
+          "score": 1,
+          "verification": "辛酉第1下贼寅，DIRECT_UNIQUE寅午戌；丁卯第3/4下贼丑亥，同阴涉害取丑，丑亥酉。"
+        },
+        {
+          "item": 3,
+          "criterion": "四条件逐例真值及负例解释",
+          "score": 1,
+          "verification": "辛酉真真假真、丁卯假真真真；分别否发用、否十日。"
+        },
+        {
+          "item": 4,
+          "criterion": "三个文献范围与未裁附加门槛",
+          "score": 1,
+          "verification": "卷一五干四仲相并丑加仲、卷二十日丑临日辰四仲、大全录文另时与发用；保留未裁。"
+        }
+      ],
+      "score": 4
+    }
+  ],
+  "summary": {
+    "total": 32,
+    "possible": 32,
+    "G": 16,
+    "P": 16,
+    "mandatory_passed": [
+      "G01:2",
+      "G01:3",
+      "G02:2",
+      "G02:3",
+      "G03:4",
+      "G04:1",
+      "P01:2",
+      "P02:2",
+      "P03:3",
+      "P03:4",
+      "P04:3",
+      "P04:4"
+    ],
+    "critical_errors": [],
+    "original_exam_score_unchanged": 99,
+    "decision": "VOLUME_2_STAGE_ACCEPTED_RESEARCH_SCOPE_ONLY"
+  },
+  "enumeration": {
+    "known_day_night_heaven": {
+      "1": 40,
+      "2": 200
+    },
+    "known_day_night_earth": {
+      "7": 80,
+      "9": 80,
+      "11": 80
+    },
+    "unknown_day_night_heaven": {
+      "2": 26,
+      "3": 28,
+      "4": 66
+    },
+    "unknown_day_night_earth": {
+      "7": 40,
+      "9": 40,
+      "11": 40
+    },
+    "abstract_configurations": 2880
+  },
+  "coverage": {
+    "vol2_first_original": 42,
+    "vol2_second_original": 42,
+    "targeted_reread_pages": 8,
+    "targeted_vol2_pages": 4,
+    "new_original_pages": 0
+  },
+  "limits": [
+    "127 OPEN/1 CLOSED不变",
+    "无独立预测效验、原刻终裁或生产改动",
+    "整本固定副本/SHA256、早刻、集成高清、私人原图备份未核",
+    "本次评分没有新增原页，不能算第三轮全卷。",
+    "下一轮核新提交CI及卷三会纂首叶，不预报页内容。"
+  ]
+}
