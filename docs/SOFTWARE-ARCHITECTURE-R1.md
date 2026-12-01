@@ -27,3 +27,7 @@
 
 ## 2026-12-01 SOFTWARE-0003
 新增版本化天将与支六亲单映射，见 docs/SOFTWARE-IMPLEMENTATION-0003-GENERALS-RELATIVES-R1.md；CI待精确HEAD核验，非完整课盘。
+
+## 2026-12-01 SOFTWARE-0004
+
+已选日柱、月将、占时可通过 `daliuren.dungan.build_dungan_plate` 计算旬首、旬尾、旬遁、五子元遁和两空。天盘支、地盘本宫及两种空源均有独立字段，四课上神和三传可按天盘支查询同一宫位。断法适用条件与原书异文仍见对应研究档案。实现范围和测试见 [SOFTWARE-0004](SOFTWARE-IMPLEMENTATION-0004-DUNGAN-VOID-R1.md)。

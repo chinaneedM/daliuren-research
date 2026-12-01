@@ -21,22 +21,32 @@ DAY_NOBLE = dict(zip(STEMS, "丑子亥亥丑子丑午巳巳"))
 NIGHT_NOBLE = dict(zip(STEMS, "未申酉酉未申未寅卯卯"))
 DAY_HOURS = frozenset("卯辰巳午未申")
 FORWARD_PALACES = frozenset("亥子丑寅卯辰")
+GENERATES = {"wood": "fire", "fire": "earth", "earth": "metal",
+             "metal": "water", "water": "wood"}
 
 
 def relative_to_day_stem(day_stem: str, heaven_branch: str) -> str:
     """Five relation classes, always relative to day stem, not general."""
     if day_stem not in STEMS or heaven_branch not in BRANCHES:
         raise ValueError("Expected a heavenly stem and an earthly branch")
-    me, other = ELEMENT[day_stem], ELEMENT[heaven_branch]
+    return _relative_for_elements(ELEMENT[day_stem], ELEMENT[heaven_branch])
+
+
+def stem_relative_to_day_stem(day_stem: str, target_stem: str) -> str:
+    """Use the same five relations for a derived heavenly stem."""
+    if day_stem not in STEMS or target_stem not in STEMS:
+        raise ValueError("Expected two heavenly stems")
+    return _relative_for_elements(ELEMENT[day_stem], ELEMENT[target_stem])
+
+
+def _relative_for_elements(me: str, other: str) -> str:
     if me == other:
         return "兄弟"
     if OVERCOMES[me] == other:
         return "妻财"
     if OVERCOMES[other] == me:
         return "官鬼"
-    generates = dict(zip(("wood", "fire", "earth", "metal", "water"),
-                         ("fire", "earth", "metal", "water", "wood")))
-    return "子孙" if generates[me] == other else "父母"
+    return "子孙" if GENERATES[me] == other else "父母"
 
 
 @dataclass(frozen=True)
