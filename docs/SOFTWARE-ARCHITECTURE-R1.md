@@ -79,3 +79,7 @@
 ## 2026-12-01 SOFTWARE-0016
 
 `daliuren.pardon_markers` 区分季煞天赦、指定旬遁匹配、实际干支日与两张皇恩月表；同用月季输入校验，缺值未知、末月录文隔离。见 [SOFTWARE-0016](SOFTWARE-IMPLEMENTATION-0016-PARDON-MARKERS-R1.md)。
+
+## 2026-12-01 SOFTWARE-0017
+
+`daliuren.binding_markers` 计算悬索、长绳、丝麻、绞神、勾神，记录对冲父项、同宫命中与未知种类；绞神复用既有六破，不将古籍片段当完整异法。见 [SOFTWARE-0017](SOFTWARE-IMPLEMENTATION-0017-BINDING-MARKERS-R1.md)。
