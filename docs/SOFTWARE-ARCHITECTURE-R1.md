@@ -91,3 +91,7 @@
 ## 2026-12-01 SOFTWARE-0019
 
 `daliuren.strength` 计算五态与明示参照的盘位双向观察，整月土旺仅研究敏感性方案，p105列项不裁断课权重。见 [SOFTWARE-0019](SOFTWARE-IMPLEMENTATION-0019-STRENGTH-R1.md)。
+
+## 2026-12-01 SOFTWARE-0020
+
+`daliuren.course_features` 区分门法、来源限定名称、有序结构及条件投影；无预测权重，古名定义不全者保留。见 [SOFTWARE-0020](SOFTWARE-IMPLEMENTATION-0020-COURSE-FEATURES-R1.md)。
