@@ -1,0 +1,125 @@
+{
+  "schema": "DLR_R1_ACCEPTANCE_MATRIX_R1",
+  "baseline": {
+    "commit": "9b0bd6ec760bfaaa0f54e9fd569c4f78f71e0467",
+    "run_id": 46600893477,
+    "ubuntu_tests": 214,
+    "windows_adapter_tests": 9,
+    "linux_tk": true,
+    "windows_tk": true,
+    "frozen_exe": true,
+    "package_artifact_id": 15463931739,
+    "package_sha256": "a99c03c23b801d3ffe66e1e9ad92ba64e78cd79803526e4c914d7a4011caf29d"
+  },
+  "scope": "金针来源限定确定性排盘、研究复算、自用Windows桌面；非全流派/自动断课/预测效验",
+  "modules": [
+    {
+      "id": "M01",
+      "evidence": [
+        "tests/test_foundation.py"
+      ],
+      "status": "BASELINE_PASS",
+      "limit": "日干寄宫、天地盘、四课；非法输入拒绝"
+    },
+    {
+      "id": "M02",
+      "evidence": [
+        "tests/test_transmissions.py",
+        "tests/test_m06_closure.py"
+      ],
+      "status": "BASELINE_PASS",
+      "limit": "严格孟仲季口径；未裁初传及条件分支，不冒称其他涉害法"
+    },
+    {
+      "id": "M03",
+      "evidence": [
+        "tests/test_generals.py",
+        "tests/test_dungan.py"
+      ],
+      "status": "BASELINE_PASS",
+      "limit": "金针版天将、六亲、旬遁/五子元遁、旬空/落空"
+    },
+    {
+      "id": "M04",
+      "evidence": [
+        "tests/test_chart_time.py",
+        "tests/test_solar_months.py",
+        "tests/test_civil_record.py"
+      ],
+      "status": "BASELINE_PASS",
+      "limit": "内置节气96条，有前后边界才支持；年界、岁序不暗定；自定义历表"
+    },
+    {
+      "id": "M05",
+      "evidence": [
+        "docs/SOFTWARE-M05-SCOPE-R1.json",
+        "tests/test_m05_closure.py"
+      ],
+      "status": "BASELINE_PASS",
+      "limit": "15模块限定范围，候选/未裁及解释边界"
+    },
+    {
+      "id": "M06",
+      "evidence": [
+        "tests/test_m06_closure.py",
+        "tests/test_chart_record.py",
+        "tests/test_chart_file.py",
+        "tests/test_case_replay.py",
+        "tests/test_case_file.py"
+      ],
+      "status": "BASELINE_PASS",
+      "limit": "同版本严格复算、课例来源记录；非完整预测验证数据库"
+    },
+    {
+      "id": "M07",
+      "evidence": [
+        "tests/test_desktop_model.py",
+        "scripts/smoke_desktop.py",
+        "scripts/build_windows.ps1",
+        "scripts/windows_bundle_audit.py"
+      ],
+      "status": "RECHECK_REQUIRED",
+      "limit": "新包不复制Microsoft DLL，需核实际ZIP及冻结自测；用户物理机与DPI未核"
+    }
+  ],
+  "gates": [
+    {
+      "id": "G01",
+      "requirement": "当前候选提交精确HEAD四项CI成功，实际测试日志、ZIP摘要/清单及自测一致",
+      "status": "PENDING"
+    },
+    {
+      "id": "G02",
+      "requirement": "第三方实际许可与数据来源随包，Microsoft DLL不随包，原生未知依赖不得通过",
+      "status": "PENDING"
+    },
+    {
+      "id": "G03",
+      "requirement": "课盘、课例、历表保存崩溃安全及不覆盖；损坏/并发等反例验收",
+      "status": "PENDING"
+    },
+    {
+      "id": "G04",
+      "requirement": "Windows 10/11 x64依赖前提、维护版本风险、干净目标机运行边界明确",
+      "status": "PENDING"
+    },
+    {
+      "id": "G05",
+      "requirement": "原始证据、未裁候选、来源与规则版本不混淆；复核端到端回归",
+      "status": "BASELINE_PASS"
+    },
+    {
+      "id": "G06",
+      "requirement": "最终范围签收及研究阶段续接；用户物理机测试单独标注，非强求阻断研究",
+      "status": "PENDING"
+    }
+  ],
+  "not_in_scope": [
+    "自动断课及预测验证",
+    "全部古法异文和课体穷尽",
+    "内置历表无限年份",
+    "视觉美化",
+    "对外发布/项目许可选择"
+  ],
+  "research_open": "104 OPEN/1 CLOSED；独立私人备份未核；不以软件验收关闭史料问题"
+}

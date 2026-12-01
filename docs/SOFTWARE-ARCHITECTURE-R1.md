@@ -143,3 +143,7 @@ Windows打包入口复用原Tk程序及烟测，携带节气与IANA时区数据�
 ## 2026-12-01 SOFTWARE-0032
 
 独立研究课例数据文件与桌面编辑入口分离，复用核心复算，原始观察不由计算结果自动填写。见[范围](SOFTWARE-IMPLEMENTATION-0032-CASE-FILE-R1.md)。
+
+## 2026-12-01 SOFTWARE-0033
+
+发布包审计与核心独立：固定实际构建版本、原生依赖清单、明确数据来源、拒绝未审DLL、不随包分发微软运行库；新包仍待CI及最终许可检查。见[范围](SOFTWARE-IMPLEMENTATION-0033-PACKAGE-AUDIT-R1.md)。

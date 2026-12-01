@@ -1,0 +1,29 @@
+Daliuren R1 Windows x64 research build - third-party notices and source attribution
+
+This package does not confer a license to redistribute the Daliuren project itself.
+The accompanying upstream texts apply to their respective components.
+CPython 3.11.9, Tcl/Tk 8.6.12, OpenSSL 3.0.13 and CPython-linked libraries:
+see SOURCES.json and the included source and installed notices. Native file
+inventory lists the actual binaries and their SHA256 hashes, not a complete
+software bill of materials for code embedded inside those binaries.
+tzdata 2025.2: original distribution license texts retained.
+PyInstaller 6.16.0: generated bundles are subject to the bootloader exception
+and dependency license terms: https://pyinstaller.org/en/v6.16.0/license.html
+
+Solar terms: (C) NAOJ / 国立天文台, Ephemeris Computation Office.
+2024-2027 published JST minute values, transformed into UTC timestamps and
+solar longitudes; this is our own CSV representation, not an official NAOJ app.
+https://eco.mtk.nao.ac.jp/koyomi/yoko/2024/rekiyou242.html
+https://eco.mtk.nao.ac.jp/koyomi/yoko/2025/rekiyou252.html
+https://eco.mtk.nao.ac.jp/koyomi/yoko/2026/rekiyou262.html
+https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html
+Site terms: https://eco.mtk.nao.ac.jp/koyomi/site/
+Do not infer a general license to redistribute other NAOJ publications.
+
+Microsoft system/runtime binaries are excluded from the package.
+Requires Windows 10/11 x64 with appropriate system updates and Microsoft
+Visual C++ v14 x64 runtime installed separately from the official source:
+https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist
+https://learn.microsoft.com/en-us/cpp/windows/universal-crt-deployment
+No Windows system DLL redistribution authorization is assumed.
+This remains a research candidate, not a legally certified public release.
