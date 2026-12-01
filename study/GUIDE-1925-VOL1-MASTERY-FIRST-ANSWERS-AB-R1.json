@@ -1,0 +1,468 @@
+{
+  "schema": "DLR-GUIDE-1925-VOL1-MASTERY-FIRST-ANSWERS-AB-R1",
+  "frozen_exam": "study/GUIDE-1925-VOL1-CROSSBOOK-MASTERY-EXAM-R1.json",
+  "exam_head": "b0cd76b69b623580fba6284a6a35086b87bba2e1",
+  "date": "2026-12-01",
+  "scope": "A/B共14题56分上限。首次人工符号推演，不执行求解器，不主动查既有规则答案；当前对话有先前知识与考题设计上下文，非盲测。没有评分、标准答案或预测验证。",
+  "notation": "四课按干阳/干阴/支阳/支阴，三传按初中末。H天盘上神、E反查地盘本宫；空态分别记录。",
+  "answers": [
+    {
+      "id": "A01",
+      "D": 4,
+      "plate": "H(x)=x+4 mod12；子=0，E(x)=x-4 mod12",
+      "lessons": [
+        {
+          "number": 1,
+          "lower": "甲",
+          "upper": "午",
+          "earth": "寅"
+        },
+        {
+          "number": 2,
+          "lower": "午",
+          "upper": "戌",
+          "earth": "午"
+        },
+        {
+          "number": 3,
+          "lower": "辰",
+          "upper": "申",
+          "earth": "辰"
+        },
+        {
+          "number": 4,
+          "lower": "申",
+          "upper": "子",
+          "earth": "申"
+        }
+      ],
+      "clashes": [],
+      "priority_initials": [],
+      "route": "四课无贼克，四源。上神克日干为申；日干克上神为戌；先蒿矢取申，不需比用。",
+      "transmissions": [
+        "申",
+        "子",
+        "辰"
+      ],
+      "status": "FIRST_ANSWER_UNGRADED"
+    },
+    {
+      "id": "A02",
+      "D": 10,
+      "plate": "H(x)=x+10 mod12；子=0，E(x)=x-10 mod12",
+      "lessons": [
+        {
+          "number": 1,
+          "lower": "乙",
+          "upper": "寅",
+          "earth": "辰"
+        },
+        {
+          "number": 2,
+          "lower": "寅",
+          "upper": "子",
+          "earth": "寅"
+        },
+        {
+          "number": 3,
+          "lower": "未",
+          "upper": "巳",
+          "earth": "未"
+        },
+        {
+          "number": 4,
+          "lower": "巳",
+          "upper": "卯",
+          "earth": "巳"
+        }
+      ],
+      "clashes": [],
+      "priority_initials": [],
+      "route": "四源、无直接克，亦无上神克日干或日干克上神；阴日昴星，E(酉)=亥，中第一课上神寅，末第三课上神巳。",
+      "transmissions": [
+        "亥",
+        "寅",
+        "巳"
+      ],
+      "status": "FIRST_ANSWER_UNGRADED"
+    },
+    {
+      "id": "A03",
+      "D": 3,
+      "plate": "H(x)=x+3 mod12；子=0，E(x)=x-3 mod12",
+      "lessons": [
+        {
+          "number": 1,
+          "lower": "丙",
+          "upper": "申",
+          "earth": "巳"
+        },
+        {
+          "number": 2,
+          "lower": "申",
+          "upper": "亥",
+          "earth": "申"
+        },
+        {
+          "number": 3,
+          "lower": "申",
+          "upper": "亥",
+          "earth": "申"
+        },
+        {
+          "number": 4,
+          "lower": "亥",
+          "upper": "寅",
+          "earth": "亥"
+        }
+      ],
+      "clashes": [
+        "1下贼上：丙克申"
+      ],
+      "priority_initials": [
+        "申"
+      ],
+      "route": "三空间源但有唯一直接下贼，不入别责；相因取传。",
+      "transmissions": [
+        "申",
+        "亥",
+        "寅"
+      ],
+      "status": "FIRST_ANSWER_UNGRADED"
+    },
+    {
+      "id": "A04",
+      "D": 6,
+      "plate": "H(x)=x+6 mod12；子=0，E(x)=x-6 mod12",
+      "lessons": [
+        {
+          "number": 1,
+          "lower": "丁",
+          "upper": "丑",
+          "earth": "未"
+        },
+        {
+          "number": 2,
+          "lower": "丑",
+          "upper": "未",
+          "earth": "丑"
+        },
+        {
+          "number": 3,
+          "lower": "酉",
+          "upper": "卯",
+          "earth": "酉"
+        },
+        {
+          "number": 4,
+          "lower": "卯",
+          "upper": "酉",
+          "earth": "卯"
+        }
+      ],
+      "clashes": [
+        "3下贼上：酉克卯",
+        "4上克下：酉克卯"
+      ],
+      "priority_initials": [
+        "卯"
+      ],
+      "route": "返吟有克，优先下贼唯一卯，普通相因。",
+      "transmissions": [
+        "卯",
+        "酉",
+        "卯"
+      ],
+      "status": "FIRST_ANSWER_UNGRADED"
+    },
+    {
+      "id": "A05",
+      "D": 3,
+      "plate": "H(x)=x+3 mod12；子=0，E(x)=x-3 mod12",
+      "lessons": [
+        {
+          "number": 1,
+          "lower": "戊",
+          "upper": "申",
+          "earth": "巳"
+        },
+        {
+          "number": 2,
+          "lower": "申",
+          "upper": "亥",
+          "earth": "申"
+        },
+        {
+          "number": 3,
+          "lower": "子",
+          "upper": "卯",
+          "earth": "子"
+        },
+        {
+          "number": 4,
+          "lower": "卯",
+          "upper": "午",
+          "earth": "卯"
+        }
+      ],
+      "clashes": [],
+      "priority_initials": [],
+      "route": "四源无直接克；上神卯克日干戊，戊克上神亥；先蒿矢取卯，相因。",
+      "transmissions": [
+        "卯",
+        "午",
+        "酉"
+      ],
+      "status": "FIRST_ANSWER_UNGRADED"
+    },
+    {
+      "id": "A06",
+      "D": 5,
+      "plate": "H(x)=x+5 mod12；子=0，E(x)=x-5 mod12",
+      "lessons": [
+        {
+          "number": 1,
+          "lower": "己",
+          "upper": "子",
+          "earth": "未"
+        },
+        {
+          "number": 2,
+          "lower": "子",
+          "upper": "巳",
+          "earth": "子"
+        },
+        {
+          "number": 3,
+          "lower": "未",
+          "upper": "子",
+          "earth": "未"
+        },
+        {
+          "number": 4,
+          "lower": "子",
+          "upper": "巳",
+          "earth": "子"
+        }
+      ],
+      "clashes": [
+        "1下贼上：己克子",
+        "2下贼上：子克巳",
+        "3下贼上：未克子",
+        "4下贼上：子克巳"
+      ],
+      "priority_initials": [
+        "子",
+        "巳"
+      ],
+      "route": "两空间源但有克，先下贼去重，再比用；己阴，子阳巳阴，唯一同比巳；普通相因，不入无克八专。",
+      "transmissions": [
+        "巳",
+        "戌",
+        "卯"
+      ],
+      "status": "FIRST_ANSWER_UNGRADED"
+    },
+    {
+      "id": "A07",
+      "D": 0,
+      "plate": "H(x)=x+0 mod12；子=0，E(x)=x-0 mod12",
+      "lessons": [
+        {
+          "number": 1,
+          "lower": "庚",
+          "upper": "申",
+          "earth": "申"
+        },
+        {
+          "number": 2,
+          "lower": "申",
+          "upper": "申",
+          "earth": "申"
+        },
+        {
+          "number": 3,
+          "lower": "戌",
+          "upper": "戌",
+          "earth": "戌"
+        },
+        {
+          "number": 4,
+          "lower": "戌",
+          "upper": "戌",
+          "earth": "戌"
+        }
+      ],
+      "clashes": [],
+      "priority_initials": [],
+      "route": "伏吟无克，刚日干上申为初；申刑寅，寅刑巳，非自刑，不改冲。",
+      "transmissions": [
+        "申",
+        "寅",
+        "巳"
+      ],
+      "status": "FIRST_ANSWER_UNGRADED"
+    },
+    {
+      "id": "A08",
+      "D": 0,
+      "plate": "H(x)=x+0 mod12；子=0，E(x)=x-0 mod12",
+      "lessons": [
+        {
+          "number": 1,
+          "lower": "辛",
+          "upper": "戌",
+          "earth": "戌"
+        },
+        {
+          "number": 2,
+          "lower": "戌",
+          "upper": "戌",
+          "earth": "戌"
+        },
+        {
+          "number": 3,
+          "lower": "卯",
+          "upper": "卯",
+          "earth": "卯"
+        },
+        {
+          "number": 4,
+          "lower": "卯",
+          "upper": "卯",
+          "earth": "卯"
+        }
+      ],
+      "clashes": [],
+      "priority_initials": [],
+      "route": "伏吟无克，柔日支上卯为初，卯刑子、子刑卯；按题定冻结金针版本，不采用大全三卯日子冲午异传。",
+      "transmissions": [
+        "卯",
+        "子",
+        "卯"
+      ],
+      "status": "FIRST_ANSWER_UNGRADED"
+    },
+    {
+      "id": "A09",
+      "D": 6,
+      "plate": "H(x)=x+6 mod12；子=0，E(x)=x-6 mod12",
+      "lessons": [
+        {
+          "number": 1,
+          "lower": "壬",
+          "upper": "巳",
+          "earth": "亥"
+        },
+        {
+          "number": 2,
+          "lower": "巳",
+          "upper": "亥",
+          "earth": "巳"
+        },
+        {
+          "number": 3,
+          "lower": "寅",
+          "upper": "申",
+          "earth": "寅"
+        },
+        {
+          "number": 4,
+          "lower": "申",
+          "upper": "寅",
+          "earth": "申"
+        }
+      ],
+      "clashes": [
+        "1下贼上：壬克巳",
+        "2上克下：亥克巳",
+        "3上克下：申克寅",
+        "4下贼上：申克寅"
+      ],
+      "priority_initials": [
+        "巳",
+        "寅"
+      ],
+      "route": "返吟有克；先下贼，壬阳，比用寅阳、巳阴，唯一寅。相因返吟。",
+      "transmissions": [
+        "寅",
+        "申",
+        "寅"
+      ],
+      "status": "FIRST_ANSWER_UNGRADED"
+    },
+    {
+      "id": "A10",
+      "D": 7,
+      "plate": "H(x)=x+7 mod12；子=0，E(x)=x-7 mod12",
+      "lessons": [
+        {
+          "number": 1,
+          "lower": "癸",
+          "upper": "申",
+          "earth": "丑"
+        },
+        {
+          "number": 2,
+          "lower": "申",
+          "upper": "卯",
+          "earth": "申"
+        },
+        {
+          "number": 3,
+          "lower": "丑",
+          "upper": "申",
+          "earth": "丑"
+        },
+        {
+          "number": 4,
+          "lower": "申",
+          "upper": "卯",
+          "earth": "申"
+        }
+      ],
+      "clashes": [
+        "2下贼上：申克卯",
+        "4下贼上：申克卯"
+      ],
+      "priority_initials": [
+        "卯"
+      ],
+      "route": "两源有克，两克边同上神，去重唯一卯；不入无克八专，普通相因。",
+      "transmissions": [
+        "卯",
+        "戌",
+        "巳"
+      ],
+      "status": "FIRST_ANSWER_UNGRADED"
+    },
+    {
+      "id": "B01",
+      "status": "FIRST_ANSWER_UNGRADED",
+      "answer": "甲日巳时为昼，贵人天盘丑；D4，E(丑)=酉，地盘酉逆布。天盘十二支子腾蛇、丑贵人、寅天后、卯太阴、辰玄武、巳太常、午白虎、未天空、申青龙、酉勾陈、戌六合、亥朱雀。四课天盘午戌申子，配白虎、六合、青龙、腾蛇。若直接按天盘丑判顺，会将逆布误作顺布；方向依贵人所临地盘宫。"
+    },
+    {
+      "id": "B02",
+      "status": "FIRST_ANSWER_UNGRADED",
+      "answer": "辛卯D0伏吟无克柔日，冻结三传卯子卯（大全异传另记）。子时夜，辛夜贵寅，E(寅)=寅，顺行；卯乘腾蛇，子乘太阴，末卯仍腾蛇。辛金克卯木为妻财，辛金生子水为子孙，故妻财/子孙/妻财。辛卯在甲申旬，旬空午未；三传卯子卯皆不旬空，D0所临地盘与天盘同支，来源卯子卯也皆不落空。皆非天空（天空乘申）。旬空查天盘支所属旬空集合，落空查其所临地盘支是否属同一空集合，天空是配将。普通连续H的空源恒等不能自动用于伏吟刑传，本题D0而三传非同一支，标签偶同不证明恒等。"
+    },
+    {
+      "id": "B03",
+      "status": "FIRST_ANSWER_UNGRADED",
+      "answer": "乙未辰将午时D10，午时昼，乙昼贵子，E(子)=寅，顺。地盘午宫H(午)=辰，天盘辰乘勾陈，辰土被乙木克为妻财。天盘午支E(午)=申，乘天空；午火为乙木所生的子孙。宫名借本家象不等实际天将身份或配将；地盘午的本家火象不能把实际辰勾陈改成朱雀。未知月建不能确定四时旺衰及月建类神煞；本命行年不详不补造个人参照。"
+    },
+    {
+      "id": "B04",
+      "status": "FIRST_ANSWER_UNGRADED",
+      "answer": "固定环从贵人正向前五腾蛇朱雀六合勾陈青龙，再依次天空白虎太常玄武太阴天后；从贵人向反向近及远，后六是天后太阴玄武太常白虎天空，两写法复原同一环。以贵人所临地盘判顺逆。前五后六为固定邻接，非所有天将在冻结六宫方向规则下必可临任意十二地宫；例如朱雀在顺向六个贵人宫亥子丑寅卯辰各前二地宫为丑寅卯辰巳午，逆向六个贵人宫巳午未申酉戌各后二地宫为卯辰巳午未申，均不含水支子亥。B01朱雀实际乘亥水，E(亥)=未土，故乘水非临水。旧文本十二宫可以有不同参照或版本，不直接判古文错误。全盘十二将均配齐，四课只查上神对应将，三传只查实际传支对应将；不可用全盘必有的将证明其入课入传。"
+    }
+  ],
+  "uncertainty": "所有计算和跨书引用均待评分复算；尤其特殊取传、贵人映射及旧书版本边界。无额外未裁候选在本次首答中提出，不表示已经核验无误。",
+  "validation": {
+    "answer_ids_match_frozen_AB": true,
+    "count": 14,
+    "possible_points": 56,
+    "solver_executed": false,
+    "graded": false
+  }
+}
