@@ -103,3 +103,7 @@
 ## 2026-12-01 SOFTWARE-0022
 
 [M05范围清单](SOFTWARE-M05-SCOPE-R1.json) 记录15模块及候选、未裁、解释边界；跨模块一致性自动验收通过后进入M06，统一课盘仍待实现。
+
+## 2026-12-01 SOFTWARE-0023
+
+`daliuren.chart_record` 提供统一已选课盘记录及公开入口，固定宫位键、同源标记索引、未选候选组和原模块证据。[实现及边界](SOFTWARE-IMPLEMENTATION-0023-CHART-RECORD-R1.md)。
