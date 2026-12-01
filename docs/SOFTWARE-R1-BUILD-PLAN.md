@@ -70,3 +70,5 @@
 2026-12-01 SOFTWARE-0030 0029三项CI通过（Ubuntu205、Windows6、双平台实际窗口），截图发现宫位裁切；修复并加入实际尺寸断言。Windows冻结EXE及ZIP解压自测流程提交，新HEAD待核。[范围](SOFTWARE-IMPLEMENTATION-0030-WINDOWS-PACKAGE-R1.md)
 
 2026-12-01 SOFTWARE-0031 0030四项CI通过且实际读取截图和ZIP核验。用户确认工程核心优先；新增自定义历表交换、课盘差异及冻结课例复算入口，待精确HEAD CI。[范围](SOFTWARE-IMPLEMENTATION-0031-RESEARCH-TOOLS-R1.md)
+
+2026-12-01 SOFTWARE-0032 0031四项CI通过（Ubuntu208、Windows9），新增本地自建课例格式、编辑、保存、复算与报告，待新HEAD CI。[范围](SOFTWARE-IMPLEMENTATION-0032-CASE-FILE-R1.md)

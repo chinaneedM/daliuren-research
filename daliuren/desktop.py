@@ -11,6 +11,7 @@ from .chart_file import save_chart, load_chart, dumps_chart
 from .desktop_model import (manual_record, civil_record, scenario_views, palace_text,
                             palace_cell_text, compare_text, case_report_text, frozen_case_report)
 from .case_fixtures import frozen_cases
+from .case_editor import CaseEditor
 from .solar_months import bundled_solar_terms
 from .solar_table_file import load_table, save_table
 from .civil_record import term_table_fingerprint
@@ -58,6 +59,7 @@ class Desktop:
         ttk.Button(research_bar, text="导出当前历表", command=self.export_table).pack(side="left")
         ttk.Button(research_bar, text="比较课盘文件", command=self.compare_file).pack(side="left", padx=4)
         ttk.Button(research_bar, text="原书课例复算", command=self.open_case_dialog).pack(side="left")
+        ttk.Button(research_bar, text="自建课例", command=self.edit_case).pack(side="left", padx=4)
         self.table_status = tk.StringVar()
         ttk.Label(root, textvariable=self.table_status, wraplength=1000).pack(fill="x", padx=10)
         self.refresh_table()
@@ -244,6 +246,11 @@ class Desktop:
         path = filedialog.askopenfilename(parent=self.root, filetypes=[("课盘 JSON","*.json")])
         if path:
             self.guarded(lambda: self.set_details(compare_text(self.record, load_chart(path))))
+
+    def edit_case(self):
+        idx = self.scenario.current()
+        inputs = self.views[idx][1].record.inputs if idx >= 0 else None
+        return CaseEditor(self, inputs)
 
     def open_case_dialog(self):
         dialog = tk.Toplevel(self.root)

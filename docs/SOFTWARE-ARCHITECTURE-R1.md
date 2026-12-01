@@ -139,3 +139,7 @@ Windows打包入口复用原Tk程序及烟测，携带节气与IANA时区数据�
 ## 2026-12-01 SOFTWARE-0031
 
 用户确认工程底板优先，不提前美化。独立历表交换模块、桌面复算比较入口使用现有核心，不重复排盘规则；[范围](SOFTWARE-IMPLEMENTATION-0031-RESEARCH-TOOLS-R1.md)。
+
+## 2026-12-01 SOFTWARE-0032
+
+独立研究课例数据文件与桌面编辑入口分离，复用核心复算，原始观察不由计算结果自动填写。见[范围](SOFTWARE-IMPLEMENTATION-0032-CASE-FILE-R1.md)。

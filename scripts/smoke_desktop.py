@@ -76,6 +76,32 @@ def run(screenshot=None):
         assert "diagram_offset" in app.details.get("1.0","end")
         app.reset_table()
         assert app.active_table == original
+        from daliuren.case_file import dumps_case, load_case, save_case
+        from daliuren.case_fixtures import frozen_cases
+        from daliuren.case_editor import CaseEditor
+        case = frozen_cases()[2]
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "研究课例.json"
+            save_case(path, case)
+            assert load_case(path) == case
+        editor = CaseEditor(app)
+        root.update()
+        editor.set_text(dumps_case(case))
+        report = editor.replay()
+        assert len(report.charts) == 2 and editor.options.get() == ""
+        editor.text.insert("end", " ")
+        try:
+            editor.current_report()
+        except ValueError:
+            pass
+        else:
+            raise AssertionError("Changed case must be replayed again")
+        editor.replay()
+        editor.options.current(1)
+        editor.open_replay()
+        root.update()
+        assert app.record.inputs == case.replays[1].inputs
+        assert app.record.inputs != case.original_header
         app.open_record(manual_record("丁","亥","戌","巳", current_year="丙午",
                                       birth_year="甲子", elapsed_years="42"))
         root.geometry("1120x800+20+20")
