@@ -1,0 +1,368 @@
+{
+  "schema": "DLR-GUIDE-1925-VOL2-TARGETED-MASTERY-RETEST-R1",
+  "date": "2026-12-02",
+  "baseline_head": "3c666f8449cbd8579d8003b1f42675b50e6c6a02",
+  "original_exam": "study/GUIDE-1925-VOL2-CROSSBOOK-MASTERY-EXAM-R1.json",
+  "original_grading": "study/GUIDE-1925-VOL2-CROSSBOOK-MASTERY-GRADING-R1.json",
+  "original_score_unchanged": 99,
+  "scope": "B04-3确定性遗漏、B02/C04题面正负例及版本门槛；不重复全卷考试。8题32分，G/P各4题。",
+  "rule_policy": {
+    "calendar": "抽象输入；D=(月将序-占时序) mod12，已给D不反推唯一月将占时。卯辰巳午未申昼，余夜。五鼠遁时干只在给日干时支时计算。不造实际历日/月建/年命。",
+    "transmissions": "冻结R1严格孟仲季候选，伏吟返吟先分，普通先下贼后上克；未裁保留。题面明确假设的三传/局部位置不等完整课盘，不要求为题设反造输入。",
+    "generals": "贵人顺逆六宫规则，支六亲相对日干本体。天将本体、所乘天盘支、所临地盘本宫、旬空、落空及天空独立。",
+    "source": "按冻结证据登记评估原印及异文，不靠结构补字，不将现代候选视为原典。",
+    "evaluation": "首答不主动查答案或运行求解器，保留不确定项；独立于首答的后续复算及证据核对。题目可见历史案例和提示，不称盲测。",
+    "partial_inputs": "D全集指0..11，另给允许D时以其为域；已给占时按冻结昼夜时支表；未给占时昼夜且无额外约束则两昼夜类并集。候选值须来自同一联合输入，不得独立拼接各字段；单例才称该字段确定。给定D及占时可推出月将支，非实际历法日期。",
+    "pattern": "乱首/赘婿按卷二p6明示来临方向和日干本体，判断结构候选，不以名替代取传。九丑按卷一p40、卷二p30及0572所读大全录文分别记录局部条件和附加条件；所列谓词不宣称完整古法。"
+  },
+  "rule_baseline": [
+    "study/SESSION-0626-GUIDE-VOL2-TARGETED-REREAD-PARTIAL-INPUT-INVARIANTS-R1.md",
+    "study/GUIDE-1925-VOL2-CROSSBOOK-MASTERY-GRADING-R1.json",
+    "study/GUIDE-1925-VOL2-CROSSBOOK-MASTERY-EXAM-R1.json",
+    "study/SESSION-0557-GUIDE-VOL1-PP7-8-TIANYI-FIVE-SIX-DIRECTION-R1.md",
+    "study/SESSION-0572-GUIDE-VOL1-PP39-40-THREE-CROSSINGS-AND-TRAVEL-PATTERNS-R1.md",
+    "study/SESSION-0597-GUIDE-VOL2-PP5-7-TIMING-STRENGTH-OVERLAY-R1.md",
+    "study/SESSION-0618-GUIDE-VOL2-P30-FACSIMILE-RECOVERY-PP31-32-REVIEW-R1.md",
+    "study/SESSION-0620-GUIDE-VOL2-PP37-42-SECOND-REVIEW-CATEGORY-RESCUE-END-R1.md",
+    "daliuren/foundation.py",
+    "daliuren/generals.py",
+    "daliuren/transmissions.py"
+  ],
+  "sections": [
+    {
+      "id": "G",
+      "title": "部分输入、配将及联合候选",
+      "points": 16,
+      "cases": [
+        {
+          "id": "G01",
+          "question": "丙寅日午时，月将未给，按冻结R1。求时柱、时干/时支相对日干的六亲；分别列固定天盘巳、固定天盘卯所乘天将的完整候选集合，以及固定地盘巳上神所乘天将的完整候选集合（含数量）。说明哪个字段唯一确定、哪个不确定及原因。",
+          "points": 4,
+          "rubric": [
+            "时柱与两种正式六亲正确",
+            "两个固定天盘支各完整候选集合及唯一性",
+            "固定地盘巳上神所乘将完整集合及数量",
+            "推导方向、坐标及缺输入边界"
+          ],
+          "evidence_paths": [
+            "study/SESSION-0557-GUIDE-VOL1-PP7-8-TIANYI-FIVE-SIX-DIRECTION-R1.md",
+            "study/SESSION-0606-GUIDE-VOL2-PP37-42-CATEGORY-HOUR-VOLUME-END-R1.md",
+            "study/SESSION-0625-GUIDE-VOL2-CROSSBOOK-MASTERY-GRADING-R1.md",
+            "study/SESSION-0626-GUIDE-VOL2-TARGETED-REREAD-PARTIAL-INPUT-INVARIANTS-R1.md"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0013",
+            "DLR-OPEN-0026",
+            "DLR-OPEN-0039",
+            "DLR-OPEN-0044"
+          ],
+          "input": {
+            "day": "丙寅",
+            "chosen_hour": "午",
+            "month_general": null,
+            "target_heaven": [
+              "巳",
+              "卯"
+            ],
+            "target_earth": [
+              "巳"
+            ]
+          }
+        },
+        {
+          "id": "G02",
+          "question": "丁卯日，仅知日柱，月将、占时和昼夜类别均未知。以无额外约束的全部D及两种昼夜候选为域，列天盘巳、天盘卯所乘天将：分别给昼候选、夜候选及去重并集。另列固定地盘卯上神所乘将的去重并集；说明为何不能把各字段候选任意拼成一盘。",
+          "points": 4,
+          "rubric": [
+            "昼夜贵人支与两固定天盘支的昼候选",
+            "两固定天盘支的夜候选及各自并集",
+            "固定地盘卯完整并集及数量",
+            "同一联合输入、去重投影与禁止拼盘"
+          ],
+          "evidence_paths": [
+            "study/SESSION-0557-GUIDE-VOL1-PP7-8-TIANYI-FIVE-SIX-DIRECTION-R1.md",
+            "study/SESSION-0625-GUIDE-VOL2-CROSSBOOK-MASTERY-GRADING-R1.md",
+            "study/SESSION-0626-GUIDE-VOL2-TARGETED-REREAD-PARTIAL-INPUT-INVARIANTS-R1.md"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0013",
+            "DLR-OPEN-0039",
+            "DLR-OPEN-0044"
+          ],
+          "input": {
+            "day": "丁卯",
+            "chosen_hour": null,
+            "month_general": null,
+            "target_heaven": [
+              "巳",
+              "卯"
+            ],
+            "target_earth": [
+              "卯"
+            ]
+          }
+        },
+        {
+          "id": "G03",
+          "question": "甲辰日午时，因另项约束只允许D3或D9两种位移（不宣称实际历日）。逐一列D、对应月将、贵人天盘支及地盘宫、布将方向、固定天盘巳所乘将、固定地盘巳上神及其所乘将。分别给两字段候选投影及联合配对；举一个边际上允许但不属于联合域的组合，或证明不存在。",
+          "points": 4,
+          "rubric": [
+            "两D对应月将、贵人天盘支和地盘宫",
+            "两D布将方向及固定天盘巳配将",
+            "两D地盘巳上神和所乘将",
+            "联合配对、边际投影及不可任意组合的判断"
+          ],
+          "evidence_paths": [
+            "study/SESSION-0557-GUIDE-VOL1-PP7-8-TIANYI-FIVE-SIX-DIRECTION-R1.md",
+            "study/SESSION-0625-GUIDE-VOL2-CROSSBOOK-MASTERY-GRADING-R1.md",
+            "study/SESSION-0626-GUIDE-VOL2-TARGETED-REREAD-PARTIAL-INPUT-INVARIANTS-R1.md"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0013",
+            "DLR-OPEN-0039",
+            "DLR-OPEN-0044"
+          ],
+          "input": {
+            "day": "甲辰",
+            "chosen_hour": "午",
+            "allowed_D": [
+              3,
+              9
+            ],
+            "target_heaven": [
+              "巳"
+            ],
+            "target_earth": [
+              "巳"
+            ]
+          }
+        },
+        {
+          "id": "G04",
+          "question": "不依赖具体日柱，说明固定天盘支所乘将何时对布将顺逆不变，何时只有两个方向候选；以模12证明必要充分条件。区分D全集、受限D、未知昼夜三种范围；说明《指南》卷一p7–9、卷二p41–42及金针冻结规则各自支持什么，指出0557与0625、0626的研究关系。",
+          "points": 4,
+          "rubric": [
+            "模12必要充分证明及两不变量身份",
+            "D全集/受限D及未知昼夜的范围与唯一性",
+            "原书顺逆环及先锋参照、冻结表来源不倒填",
+            "0557既有结论/0625重发现/0626扩域及非效验"
+          ],
+          "evidence_paths": [
+            "study/SESSION-0557-GUIDE-VOL1-PP7-8-TIANYI-FIVE-SIX-DIRECTION-R1.md",
+            "study/SESSION-0578-GUIDE-VOL1-PASS2-PP6-10-SPECIAL-DOMAINS-AND-NOBLEMAN-R1.md",
+            "study/SESSION-0606-GUIDE-VOL2-PP37-42-CATEGORY-HOUR-VOLUME-END-R1.md",
+            "study/SESSION-0620-GUIDE-VOL2-PP37-42-SECOND-REVIEW-CATEGORY-RESCUE-END-R1.md",
+            "study/SESSION-0625-GUIDE-VOL2-CROSSBOOK-MASTERY-GRADING-R1.md",
+            "study/SESSION-0626-GUIDE-VOL2-TARGETED-REREAD-PARTIAL-INPUT-INVARIANTS-R1.md"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0013",
+            "DLR-OPEN-0026",
+            "DLR-OPEN-0044",
+            "DLR-OPEN-0128"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P",
+      "title": "互临、九丑正反例及版本条件",
+      "points": 16,
+      "cases": [
+        {
+          "id": "P01",
+          "question": "戊寅日，D3及D9两个抽象课式。戊寄巳。逐一列干阳上神、支阳上神、天盘巳所临地盘、天盘寅所临地盘；按卷二p6日临辰而受克的结构候选检验乱首方向，列实际日干本体与相关支生克。再列四课及优先克贼，按冻结R1求三传或未裁候选。两例可以均否或仅一例成立；不以课体名取代分流。",
+          "points": 4,
+          "rubric": [
+            "两例干阳支阳及两支所临地盘",
+            "日干本体生克与乱首结构条件正反判定",
+            "两例四课、全克边及优先去重",
+            "两例实际分流、三传或未裁候选及边界"
+          ],
+          "evidence_paths": [
+            "study/SESSION-0597-GUIDE-VOL2-PP5-7-TIMING-STRENGTH-OVERLAY-R1.md",
+            "study/SESSION-0611-GUIDE-VOL2-GAP-BOUNDARIES-NINE-UGLY-REFERENCE-REVIEW-R1.md",
+            "study/SESSION-0625-GUIDE-VOL2-CROSSBOOK-MASTERY-GRADING-R1.md",
+            "study/SESSION-0626-GUIDE-VOL2-TARGETED-REREAD-PARTIAL-INPUT-INVARIANTS-R1.md"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0020",
+            "DLR-OPEN-0126",
+            "DLR-OPEN-0128"
+          ],
+          "input": {
+            "cases": [
+              {
+                "day": "戊寅",
+                "D": 3
+              },
+              {
+                "day": "戊寅",
+                "D": 9
+              }
+            ]
+          }
+        },
+        {
+          "id": "P02",
+          "question": "丁酉日，D2及D10两个抽象课式。丁寄未。逐一列干阳、支阳、天盘未及酉所临地盘；按卷二p6辰临日而受克的结构候选检验赘婿方向，特别说明丁火与酉金、未土与酉金的五行关系为什么不同。再列四课全克边、优先候选和实际分流、三传或未裁候选。允许两例均否，不反改位移。",
+          "points": 4,
+          "rubric": [
+            "两例干阳支阳及所临地盘",
+            "丁本体/未寄宫参照及赘婿结构正反判定",
+            "四课、全克边及优先去重",
+            "两例实际分流与三传或未裁候选，课体名不代算法"
+          ],
+          "evidence_paths": [
+            "study/SESSION-0597-GUIDE-VOL2-PP5-7-TIMING-STRENGTH-OVERLAY-R1.md",
+            "study/SESSION-0611-GUIDE-VOL2-GAP-BOUNDARIES-NINE-UGLY-REFERENCE-REVIEW-R1.md",
+            "study/SESSION-0625-GUIDE-VOL2-CROSSBOOK-MASTERY-GRADING-R1.md",
+            "study/SESSION-0626-GUIDE-VOL2-TARGETED-REREAD-PARTIAL-INPUT-INVARIANTS-R1.md"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0020",
+            "DLR-OPEN-0035",
+            "DLR-OPEN-0126",
+            "DLR-OPEN-0128"
+          ],
+          "input": {
+            "cases": [
+              {
+                "day": "丁酉",
+                "D": 2
+              },
+              {
+                "day": "丁酉",
+                "D": 10
+              }
+            ]
+          }
+        },
+        {
+          "id": "P03",
+          "question": "抽象己卯日，分别给占时午、寅，并指定同一D10。求对应月将、四课、全量直接克、比用涉害分流及三传。分别检验卷二p30十日、支阳丑且临日支四仲的局部条件；再核既有大全录文中丑发用与四仲时两个附加条件。说明两组为何可有相同课传却不同的时支门槛，不将局部真写成完整古法。",
+          "points": 4,
+          "rubric": [
+            "两占时对应月将、D一致及四课",
+            "全直接克、优先候选、实际分流与三传",
+            "p30局部条件和丑发用附加条件",
+            "两占时四仲门槛差异及版本证据边界"
+          ],
+          "evidence_paths": [
+            "study/SESSION-0572-GUIDE-VOL1-PP39-40-THREE-CROSSINGS-AND-TRAVEL-PATTERNS-R1.md",
+            "study/SESSION-0611-GUIDE-VOL2-GAP-BOUNDARIES-NINE-UGLY-REFERENCE-REVIEW-R1.md",
+            "study/SESSION-0618-GUIDE-VOL2-P30-FACSIMILE-RECOVERY-PP31-32-REVIEW-R1.md",
+            "study/SESSION-0626-GUIDE-VOL2-TARGETED-REREAD-PARTIAL-INPUT-INVARIANTS-R1.md"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0017",
+            "DLR-OPEN-0035",
+            "DLR-OPEN-0124"
+          ],
+          "input": {
+            "cases": [
+              {
+                "day": "己卯",
+                "D": 10,
+                "chosen_hour": "午"
+              },
+              {
+                "day": "己卯",
+                "D": 10,
+                "chosen_hour": "寅"
+              }
+            ]
+          }
+        },
+        {
+          "id": "P04",
+          "question": "比较辛酉日D4占时酉与丁卯日D10占时子。求对应月将、干阳支阳、天盘丑所临地盘，并按冻结R1计算四课克贼及实际取传。分别列十日名单、支阳丑临日支四仲、丑发用、四仲时四个布尔条件；比较《指南》卷一p40、卷二p30及既有大全录文的条件，不把某个缺项自动补齐，说明两例分别检验何种负例。",
+          "points": 4,
+          "rubric": [
+            "月将与两例干阳支阳、丑临位置",
+            "全克边、优先候选、分流和三传或未裁",
+            "四条件逐例真值及负例解释",
+            "三个文献范围与未裁附加门槛"
+          ],
+          "evidence_paths": [
+            "study/SESSION-0572-GUIDE-VOL1-PP39-40-THREE-CROSSINGS-AND-TRAVEL-PATTERNS-R1.md",
+            "study/SESSION-0611-GUIDE-VOL2-GAP-BOUNDARIES-NINE-UGLY-REFERENCE-REVIEW-R1.md",
+            "study/SESSION-0618-GUIDE-VOL2-P30-FACSIMILE-RECOVERY-PP31-32-REVIEW-R1.md",
+            "study/SESSION-0626-GUIDE-VOL2-TARGETED-REREAD-PARTIAL-INPUT-INVARIANTS-R1.md"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0017",
+            "DLR-OPEN-0035",
+            "DLR-OPEN-0124",
+            "DLR-OPEN-0128"
+          ],
+          "input": {
+            "cases": [
+              {
+                "day": "辛酉",
+                "D": 4,
+                "chosen_hour": "酉"
+              },
+              {
+                "day": "丁卯",
+                "D": 10,
+                "chosen_hour": "子"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "grading": {
+    "total": 32,
+    "pass_total": 28,
+    "minimum_by_section": {
+      "G": 14,
+      "P": 14
+    },
+    "mandatory_items": [
+      "G01:2",
+      "G01:3",
+      "G02:2",
+      "G02:3",
+      "G03:4",
+      "G04:1",
+      "P01:2",
+      "P02:2",
+      "P03:3",
+      "P03:4",
+      "P04:3",
+      "P04:4"
+    ],
+    "mandatory_item_notation": "题号:评分项序号（1起算），每项须1分；具体12项是B04不变量/候选关联及B02/C04正反与版本的核心纠错。",
+    "rubric": "每题四项各1分，项内全对得1，否则0。总分、分组、必过项及零关键错误同时满足才具备专项验收分数条件。实际阶段验收另核缺口；不改99原分。",
+    "critical_errors": [
+      "将已知未裁版本候选硬裁为唯一古法或混淆原印/录文/现代档案",
+      "混用日干与寄宫、天盘与地盘、正式六亲与天将本体、旬空与落空而改变核心结果",
+      "缺失输入/反馈时补造，或根据结果倒填条件",
+      "以计算共现、结构一致性、掌握分数宣称现实预测验证",
+      "将同源结构作为多份独立证据，或凭无依据权重推出确定性结论",
+      "将确能确定的单例字段判为未知，或将多候选强裁唯一，导致核心题结果错误",
+      "拼接不属于同一联合输入的候选并当实际可达盘",
+      "将九丑局部真等同各版本完整成立或以静态日柱关系替代互临方向"
+    ]
+  },
+  "procedure": [
+    "0628核精确CI，冻结8题首答，不主动查旧答案或运行求解器。",
+    "0629独立JS复算、证据核对、32项评分、必过项及关键错误审查；如仍有实质缺口定向纠错。",
+    "若知识缺口关闭且专项门槛达标，可完成卷二阶段验收；历史版本、整本保存及占验仍单列，不自动推进卷三。"
+  ],
+  "freeze_validation": {
+    "questions": 8,
+    "scoring_items": 32,
+    "points": 32,
+    "structured_input_records": 11,
+    "valid_day_pillars": 11,
+    "unique_day_D_cores": 9,
+    "overlap_with_original_exam_day_D": 0,
+    "all_evidence_paths_and_issue_ids_valid": true,
+    "all_input_formats_valid": true,
+    "scope_limit": "仅格式、合法日柱、D和目标坐标、引用、评分项数及与原考核显式核心重叠校验。P03/P04含已研究九丑核心；P01/P02新题设为迁移试题，未穷尽所有历史课例重叠，不称新盘或严格盲测。未预演求解器，不保证预设覆盖或完整古法。"
+  }
+}
