@@ -39,3 +39,7 @@
 ## 2026-12-01 SOFTWARE-0006
 
 `daliuren.solar_months.resolve_solar_months` 从同一真实时刻解析月建与月将。输出保留规则、时区、历表来源和生效节气。交接有疑时返回两支及相应节气，下游可逐一代入课盘。默认历表为日本国立天文台 2024–2027 年分钟值，程序可另接有出处的连续节气序列。[月建、月将和数据覆盖](SOFTWARE-IMPLEMENTATION-0006-SOLAR-MONTHS-R1.md)
+
+## 2026-12-01 SOFTWARE-0007
+
+`daliuren.structure.build_chart_structure` 从已定日柱和天地盘提供四课关系比较、日禄的天盘地支与所临地宫。单对地支及指定范围内的三支集合各有计算入口，初中末及未裁条件传可沿原顺序定位。配对、集合与作用条件的依据见 [地支关系、盘位与日禄](SOFTWARE-IMPLEMENTATION-0007-STRUCTURE-R1.md)。
