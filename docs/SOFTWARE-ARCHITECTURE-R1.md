@@ -63,3 +63,7 @@
 ## 2026-12-01 SOFTWARE-0012
 
 `daliuren.month_qi` 计算指定月建的生气、死气及两支五行关系，数字表异文隔离记录，绝不与十二长生、普通生扶或疾病判断混用。见 [SOFTWARE-0012](SOFTWARE-IMPLEMENTATION-0012-MONTH-QI-R1.md)。
+
+## 2026-12-01 SOFTWARE-0013
+
+`daliuren.horses` 计算年、月、日支驿马和独立天马规则，记录各自来源、三合组和同宫标记；天马与月支马不合并，旬丁保持独立。见 [SOFTWARE-0013](SOFTWARE-IMPLEMENTATION-0013-HORSES-R1.md)。

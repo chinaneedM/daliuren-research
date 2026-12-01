@@ -32,3 +32,5 @@
 2026-12-01 SOFTWARE-0011 实现太岁岁破、月建及两种月破口径候选、实际月将定位；节气候选逐组重建，缺年支不推定。[岁月历法标记](SOFTWARE-IMPLEMENTATION-0011-CALENDAR-MARKERS-R1.md)
 
 2026-12-01 SOFTWARE-0012 实现月煞生气死气、三种五行关系及八月数字录文异读隔离；支持逐节气候选投影。[月煞生死气](SOFTWARE-IMPLEMENTATION-0012-MONTH-QI-R1.md)
+
+2026-12-01 SOFTWARE-0013 实现年/月/日支驿马及独立天马月表、三合成员与同宫分组，保留缺失输入及月界候选。[驿马与天马](SOFTWARE-IMPLEMENTATION-0013-HORSES-R1.md)
