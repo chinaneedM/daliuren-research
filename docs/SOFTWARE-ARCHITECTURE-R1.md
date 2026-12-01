@@ -59,3 +59,7 @@
 ## 2026-12-01 SOFTWARE-0011
 
 `daliuren.calendar_markers` 对已选课盘或节气候选逐组计算岁月标记，显式保留年支未知、月破对冲与p246六破称法候选及同源空态。见 [SOFTWARE-0011](SOFTWARE-IMPLEMENTATION-0011-CALENDAR-MARKERS-R1.md)。
+
+## 2026-12-01 SOFTWARE-0012
+
+`daliuren.month_qi` 计算指定月建的生气、死气及两支五行关系，数字表异文隔离记录，绝不与十二长生、普通生扶或疾病判断混用。见 [SOFTWARE-0012](SOFTWARE-IMPLEMENTATION-0012-MONTH-QI-R1.md)。

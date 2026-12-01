@@ -30,3 +30,5 @@
 2026-12-01 SOFTWARE-0010 实现日德、日支驿马、旬丁、旬首和旬尾位置，保留起算依据、异名及同位空态。[日德、日支驿马与旬遁神煞](SOFTWARE-IMPLEMENTATION-0010-DAY-XUN-SHENSHA-R1.md)
 
 2026-12-01 SOFTWARE-0011 实现太岁岁破、月建及两种月破口径候选、实际月将定位；节气候选逐组重建，缺年支不推定。[岁月历法标记](SOFTWARE-IMPLEMENTATION-0011-CALENDAR-MARKERS-R1.md)
+
+2026-12-01 SOFTWARE-0012 实现月煞生气死气、三种五行关系及八月数字录文异读隔离；支持逐节气候选投影。[月煞生死气](SOFTWARE-IMPLEMENTATION-0012-MONTH-QI-R1.md)
