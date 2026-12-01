@@ -119,3 +119,7 @@
 ## 2026-12-01 SOFTWARE-0026
 
 `daliuren.case_replay` 按原题及独立假设逐字段复算，保留候选，`compare_records` 对同类快照输出路径差异。[实现](SOFTWARE-IMPLEMENTATION-0026-CASE-REPLAY-R1.md)。
+
+## 2026-12-01 SOFTWARE-0027
+
+`daliuren.chart_view` 为既有统一记录提供无GUI依赖的固定方盘及有序角色投影；M06限定范围验收门槛及性能脚本见 [收口](SOFTWARE-IMPLEMENTATION-0027-M06-CLOSURE-R1.md)。

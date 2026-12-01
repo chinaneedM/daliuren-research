@@ -19,3 +19,7 @@ __all__ += ["ChartFileError", "dumps_chart", "loads_chart", "save_chart", "load_
 from .case_replay import CaseRecord, Observation, ReplayInput, replay_case, compare_records
 
 __all__ += ["CaseRecord", "Observation", "ReplayInput", "replay_case", "compare_records"]
+
+from .chart_view import ChartView, CivilChartView, build_chart_view, build_civil_view
+
+__all__ += ["ChartView", "CivilChartView", "build_chart_view", "build_civil_view"]
