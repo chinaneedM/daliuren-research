@@ -1,5 +1,6 @@
 """Pre-promotion candidate inventory, not a final license/SBOM certification."""
 import argparse
+import hashlib
 import json
 import shutil
 import ssl
@@ -9,8 +10,30 @@ from pathlib import Path
 from scripts.windows_bundle_audit import is_microsoft_runtime, digest
 
 SOURCE = Path(__file__).resolve().parents[1] / "docs" / "third-party" / "windows-314-candidate"
-KNOWN = {"python314.dll","tcl90.dll","tk90.dll","libcrypto-3.dll","libssl-3.dll"}
-REQUIRED = {"python314.dll","tcl90.dll","tk90.dll","daliuren-r1.exe"}
+TCLTK_DLLS = {"tcl90.dll","tcl9tk90.dll","libtommath.dll","zlib1.dll"}
+KNOWN = TCLTK_DLLS | {"python314.dll","libcrypto-3.dll","libssl-3.dll"}
+REQUIRED = TCLTK_DLLS | {"python314.dll","daliuren-r1.exe"}
+
+
+def git_blob_id(path):
+    data = path.read_bytes()
+    return hashlib.sha1(b"blob " + str(len(data)).encode("ascii") + b"\0" + data,
+                        usedforsecurity=False).hexdigest()
+
+
+def tcltk_binary_check(bundle, origin):
+    rows = []
+    for name, expected in sorted(origin.items()):
+        matches = [p for p in bundle.rglob("*") if p.is_file() and p.name.lower() == name]
+        if len(matches) != 1:
+            raise ValueError("Expected exactly one Tcl/Tk binary: " + name)
+        path = matches[0]
+        actual = git_blob_id(path)
+        rows.append({"path":path.relative_to(bundle).as_posix(),"actual_git_blob":actual,
+                     "expected_git_blob":expected["git_blob"],
+                     "matches_upstream":actual == expected["git_blob"] and
+                         path.stat().st_size == expected["bytes"]})
+    return rows
 
 
 def prepare(bundle):
@@ -33,8 +56,12 @@ def prepare(bundle):
                 p.suffix.lower() == ".exe" and p.name.lower() != "daliuren-r1.exe"):
             unknown.append(row)
     names = {Path(r["path"]).name.lower() for r in native}
+    print("DLR_CANDIDATE_NATIVE_NAMES", json.dumps(sorted(names)))
     if REQUIRED - names:
         raise ValueError("Missing candidate runtime: " + repr(sorted(REQUIRED - names)))
+    origin = json.loads((SOURCE / "SOURCES.json").read_text(encoding="utf-8"))
+    tcltk_identity = tcltk_binary_check(bundle, origin["tcltk_binary_origin"]["files"])
+    print("DLR_CANDIDATE_TCLTK_IDENTITY", json.dumps(tcltk_identity))
     target = bundle / "THIRD-PARTY"
     shutil.copytree(SOURCE,target)
     installed = next((p for p in (Path(sys.base_prefix)/"LICENSE.txt",
@@ -55,6 +82,7 @@ def prepare(bundle):
             "promotion_allowed":False,"python":sys.version.split()[0],"tcl":tcl,
             "openssl":ssl.OPENSSL_VERSION,"removed_microsoft_runtime":removed,
             "native_files":native,"unreviewed_native_files":unknown,
+            "tcltk_binary_identity":tcltk_identity,
             "notices":[{"path":p.relative_to(bundle).as_posix(),"sha256":digest(p)}
                        for p in sorted(target.rglob("*")) if p.is_file()]}
     (bundle/"NATIVE-INVENTORY.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",

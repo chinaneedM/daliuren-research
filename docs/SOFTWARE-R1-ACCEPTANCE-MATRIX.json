@@ -108,7 +108,7 @@
       "id": "G04",
       "requirement": "Windows 10/11 x64依赖前提、维护版本风险、干净目标机运行边界明确",
       "status": "PENDING",
-      "note": "0035并行候选3.14.10/PyInstaller6.22.3，旧基准保留，731项序列化指纹双向文件复算及冻结EXE待实际CI；仅上传候选证据，不发布候选二进制"
+      "note": "0035 3.14全量223/223、731指纹一致、两边各12份文件严格复算成功；候选包审计失败：错误预设tk90.dll，0036据官方CPython Tcl/Tk构建修复为tcl9tk90.dll并补libtommath/zlib1来源、许可、上游二进制身份比对；实际冻结EXE仍待验收"
     },
     {
       "id": "G05",
@@ -128,5 +128,16 @@
     "视觉美化",
     "对外发布/项目许可选择"
   ],
-  "research_open": "104 OPEN/1 CLOSED；独立私人备份未核；不以软件验收关闭史料问题"
+  "research_open": "104 OPEN/1 CLOSED；独立私人备份未核；不以软件验收关闭史料问题",
+  "runtime_candidate_evidence": {
+    "commit": "3e7815811ea3773880b509e4a7a79a7f6ae8d29c",
+    "run_id": 46603661001,
+    "job_id": 142490875314,
+    "tests": 223,
+    "fingerprints": 731,
+    "strict_file_replays_per_runtime": 12,
+    "parity": "PASS",
+    "bundle": "FAIL_WRONG_TK_DLL_NAME",
+    "promotion": false
+  }
 }

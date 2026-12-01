@@ -155,3 +155,7 @@ Windows打包入口复用原Tk程序及烟测，携带节气与IANA时区数据�
 ## 2026-12-01 SOFTWARE-0035
 
 运行时升级采用并行候选，逐字节排盘文件与候选报告指纹验证，不改变算法或历法。候选证据与正式构建分离。[范围](SOFTWARE-IMPLEMENTATION-0035-RUNTIME-PARITY-R1.md)
+
+## 2026-12-01 SOFTWARE-0036
+
+Tcl/Tk9真实Windows DLL名和额外依赖由CPython构建及官方二进制标签核实，候选审计修复与来源身份检查独立于排盘核心。[范围](SOFTWARE-IMPLEMENTATION-0036-TK9-CANDIDATE-FIX-R1.md)

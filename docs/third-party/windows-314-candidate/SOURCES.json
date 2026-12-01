@@ -56,6 +56,40 @@
       "file": "PyInstaller-COPYING.txt",
       "source": "https://github.com/pyinstaller/pyinstaller/blob/v6.22.3/COPYING.txt",
       "git_blob": "d6caec5ab5778c36bd7e26d8d7a48eba1ac23dee"
+    },
+    {
+      "file": "Tcl-bundled-libtommath-LICENSE.txt",
+      "source": "https://github.com/python/cpython-source-deps/blob/tcl-9.0.4.0/libtommath/LICENSE",
+      "git_blob": "b23b3c8672b1937923c7f800b5f1d0ddd1c6cc28"
+    },
+    {
+      "file": "Tcl-bundled-zlib-LICENSE.txt",
+      "source": "https://github.com/python/cpython-source-deps/blob/tcl-9.0.4.0/compat/zlib/LICENSE",
+      "git_blob": "b7a69d058e616651eae27b3f90c0b7fd36c099b2"
     }
-  ]
+  ],
+  "tcltk_binary_origin": {
+    "source": "https://github.com/python/cpython-bin-deps/tree/tcltk-9.0.4.0/amd64/bin",
+    "commit": "907f3f4de820cb74fc8fb4431a39beae4c690915",
+    "files": {
+      "libtommath.dll": {
+        "git_blob": "856af88d7e51af58d705d9b187a0b151880bafee",
+        "bytes": 81408
+      },
+      "tcl90.dll": {
+        "git_blob": "27d9612b296a13ecd37d252f7869ba96fb630e06",
+        "bytes": 3369299
+      },
+      "tcl9tk90.dll": {
+        "git_blob": "5f592f703534d1a22a698ffc6a8f154699c58576",
+        "bytes": 2138360
+      },
+      "zlib1.dll": {
+        "git_blob": "d628bdb8ba2025d41cb7406206af39d82346bb89",
+        "bytes": 102912
+      }
+    },
+    "configuration": "https://github.com/python/cpython/blob/v3.14.10/PCbuild/tcltk.props",
+    "installer": "https://github.com/python/cpython/blob/v3.14.10/Tools/msi/tcltk/tcltk_files.wxs"
+  }
 }

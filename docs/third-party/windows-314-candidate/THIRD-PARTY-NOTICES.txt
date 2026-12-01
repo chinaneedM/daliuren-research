@@ -13,3 +13,9 @@ https://eco.mtk.nao.ac.jp/koyomi/yoko/2025/rekiyou252.html
 https://eco.mtk.nao.ac.jp/koyomi/yoko/2026/rekiyou262.html
 https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou272.html
 https://eco.mtk.nao.ac.jp/koyomi/site/
+
+Tcl 9.0.4 Windows x64 binaries include tcl90.dll, tcl9tk90.dll,
+libtommath.dll and zlib1.dll from CPython's tcltk-9.0.4.0 binary dependency.
+The Tcl source dependency includes separate libtommath and zlib license texts.
+SOURCES.json records upstream binary Git blob IDs and sizes; actual candidate
+binary identity is checked before promotion.

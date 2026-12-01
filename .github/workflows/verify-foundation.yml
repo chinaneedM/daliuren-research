@@ -123,6 +123,7 @@ jobs:
         shell: pwsh
         run: ./scripts/build_windows.ps1 -AuditModule scripts.windows_314_candidate_audit
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: windows-314-candidate-evidence
           path: |
