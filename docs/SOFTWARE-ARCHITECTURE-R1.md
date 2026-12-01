@@ -111,3 +111,7 @@
 ## 2026-12-01 SOFTWARE-0024
 
 `daliuren.civil_record` 接显式民用时间规则及原始节气表，生成独立候选统一课盘、保留历表指纹和原始未过滤候选；不推年界。[实现](SOFTWARE-IMPLEMENTATION-0024-CIVIL-RECORD-R1.md)。
+
+## 2026-12-01 SOFTWARE-0025
+
+`daliuren.chart_file` 标准JSON完整快照，固定输入解码、摘要及全字段重算，拒绝未支持版本及覆盖既有文件。[实现](SOFTWARE-IMPLEMENTATION-0025-CHART-FILE-R1.md)。
