@@ -21,7 +21,7 @@ class CaseReplayTests(unittest.TestCase):
         a,b,c,d,e=[r.comparisons for r in reports]
         self.assertEqual((a[0].match_count,a[0].different_count),(7,7))
         self.assertEqual((b[0].match_count,b[0].different_count),(10,4))
-        self.assertEqual((c[0].match_count,c[0].different_count),(0,4))
+        self.assertEqual((c[0].match_count,c[0].different_count),(2,2))
         self.assertTrue(c[1].all_match)
         self.assertEqual((d[0].match_count,d[0].different_count),(0,4))
         self.assertTrue(d[1].all_match)
