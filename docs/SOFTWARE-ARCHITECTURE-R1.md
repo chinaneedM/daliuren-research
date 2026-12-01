@@ -43,3 +43,7 @@
 ## 2026-12-01 SOFTWARE-0007
 
 `daliuren.structure.build_chart_structure` 从已定日柱和天地盘提供四课关系比较、日禄的天盘地支与所临地宫。单对地支及指定范围内的三支集合各有计算入口，初中末及未裁条件传可沿原顺序定位。配对、集合与作用条件的依据见 [地支关系、盘位与日禄](SOFTWARE-IMPLEMENTATION-0007-STRUCTURE-R1.md)。
+
+## 2026-12-01 SOFTWARE-0008
+
+`daliuren.lifecycle.build_lifecycle` 在已定课盘结构上计算十二长生、日干旺位及两种来源明确的羊刃标记。十二长生随每个天盘支保留日干、日支和自临地宫的参照，土子胎另附候选。[规则来源与范围](SOFTWARE-IMPLEMENTATION-0008-LIFECYCLE-R1.md)
