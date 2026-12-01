@@ -115,3 +115,7 @@
 ## 2026-12-01 SOFTWARE-0025
 
 `daliuren.chart_file` 标准JSON完整快照，固定输入解码、摘要及全字段重算，拒绝未支持版本及覆盖既有文件。[实现](SOFTWARE-IMPLEMENTATION-0025-CHART-FILE-R1.md)。
+
+## 2026-12-01 SOFTWARE-0026
+
+`daliuren.case_replay` 按原题及独立假设逐字段复算，保留候选，`compare_records` 对同类快照输出路径差异。[实现](SOFTWARE-IMPLEMENTATION-0026-CASE-REPLAY-R1.md)。

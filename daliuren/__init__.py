@@ -15,3 +15,7 @@ __all__ += ["CivilChartInput", "CivilChartBatch", "build_civil_charts"]
 from .chart_file import ChartFileError, dumps_chart, loads_chart, save_chart, load_chart
 
 __all__ += ["ChartFileError", "dumps_chart", "loads_chart", "save_chart", "load_chart"]
+
+from .case_replay import CaseRecord, Observation, ReplayInput, replay_case, compare_records
+
+__all__ += ["CaseRecord", "Observation", "ReplayInput", "replay_case", "compare_records"]
