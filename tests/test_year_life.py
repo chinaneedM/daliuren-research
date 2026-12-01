@@ -94,6 +94,11 @@ class YearLifeTests(unittest.TestCase):
         self.assertEqual(exact.distance.nominal_age, 86)
         self.assertEqual(four_values(cycle_only), four_values(exact))
 
+        same_branch = resolve_year_life(chart, birth_year=YearPillar("甲", "子"),
+                                        current_year=YearPillar("丙", "子"), elapsed_years=12)
+        self.assertEqual(same_branch.distance.nominal_age, 13)
+        self.assertEqual(four_values(same_branch)[MALE, STANDARD], ("戊", "寅"))
+
     def test_only_mod_12_or_missing_birth_xun_keeps_independent_unknown_fields(self):
         chart = build_chart_structure("庚", "辰", make_plate("午", "未"))
         shortcut = resolve_year_life(chart, natal_branch="亥", elapsed_mod_12=1, direction=FEMALE)
@@ -170,7 +175,7 @@ class YearLifeTests(unittest.TestCase):
             {"elapsed_years": -1}, {"elapsed_years": True}, {"elapsed_mod_12": 12},
             {"elapsed_years": 25, "elapsed_mod_12": 2},
             {"natal_branch": "子", "current_year_branch": "丑", "elapsed_years": 12},
-            {"birth_year": YearPillar("甲", "子"), "current_year": YearPillar("丙", "子"),
+            {"birth_year": YearPillar("甲", "子"), "current_year": YearPillar("戊", "子"),
              "elapsed_years": 12},
         ):
             with self.subTest(params=params), self.assertRaises(ValueError):
