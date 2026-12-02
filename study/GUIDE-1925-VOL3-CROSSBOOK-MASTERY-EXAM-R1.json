@@ -1,0 +1,1314 @@
+{
+  "schema": "DLR-GUIDE-1925-VOL3-CROSSBOOK-MASTERY-EXAM-R1",
+  "frozen_date": "2026-12-02",
+  "baseline_head": "f2ffa043b5ab92c150dafb3efe62c7d9217ba9dd",
+  "scope": "1925文明书局主本卷三19页正文+1页卷终及金针既有规则的限定掌握抽检；25题覆盖22原题，不是全量断法考核或严格盲测。",
+  "rule_baseline": [
+    "study/SESSION-0657-GUIDE-VOL3-CROSSBOOK-SYNTHESIS-AND-DEPENDENCIES-R1.md",
+    "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+    "study/SESSION-0622-GUIDE-VOL2-CROSSBOOK-MASTERY-FREEZE-R1.md",
+    "study/SESSION-0625-GUIDE-VOL2-CROSSBOOK-MASTERY-GRADING-R1.md",
+    "study/JINZHEN-C1-RULE-INDEX-R1.json",
+    "study/JINZHEN-C2-RULE-INDEX-DELTA-R1.json",
+    "study/JINZHEN-C3-RULE-INDEX-DELTA-R1.json",
+    "daliuren/foundation.py",
+    "daliuren/transmissions.py",
+    "daliuren/generals.py",
+    "daliuren/lifecycle.py"
+  ],
+  "rule_policy": {
+    "coordinates": "子0，D为月将减占时模12。题给D不反推唯一占时/月将，不补造昼夜、实际历日、月令、年命。",
+    "calculation": "依冻结R1寄宫、五行、天将及旬空规则；题面局部结构只判断所给字段，不反造完整课。",
+    "source": "以历史研习档及来源等级为据，不将录文、解释、数学候选或书载反馈升格为原典或独立效验。",
+    "boundary": "涉及医学、法律、财务、隐遁逃亡贼盗与动物仅历史文献、通用符号结构及非行动性研究方法，不提供现实诊断、预测、定位、违法或规避建议。",
+    "first_answer": "先依据冻结题面和已有研习理解作答，不主动查历史答案或运行求解器；如记忆不足保留不确定。题设与既有研究可见，非盲测。"
+  },
+  "sections": [
+    {
+      "id": "A",
+      "title": "天地盘坐标与计算参照",
+      "points": 20,
+      "cases": [
+        {
+          "id": "A01",
+          "question": "抽象甲子日，D=4。计算日支地盘本宫的对冲宫、日支天盘上神的对冲支、前一对冲宫的天盘上神；分别说明相应空态如何核查。证明哪两个对象恒等，为什么另一对象不能用同名支替换。",
+          "points": 4,
+          "rubric": [
+            {
+              "id": "A01-1",
+              "criterion": "三个坐标值及层级",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "A01-2",
+              "criterion": "恒等证明及不同坐标的反例",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "A01-3",
+              "criterion": "旬空支集合与地盘空/落空检查的对应",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "A01-4",
+              "criterion": "对门古义未裁，不把抽象计算当现实判断",
+              "points": 1,
+              "mandatory": false
+            }
+          ],
+          "domain_ids": [
+            "G1925-V3-D02"
+          ],
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0631-GUIDE-VOL3-WEATHER-REVIEW-AND-PP2-4-HOUSE-R1.md",
+            "study/SESSION-0652-GUIDE-VOL3-SECOND-CYCLE-PP1-4-REFERENCE-R1.md"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0059"
+          ],
+          "input": {
+            "day": "甲子",
+            "D": 4
+          }
+        },
+        {
+          "id": "A02",
+          "question": "抽象乙丑日，D=10，分别求第一课天盘上神、天盘日干寄宫同名支所临地盘及二者相对于日干本体的六亲。说明出行首句天上日干所临处与第一课查法的差别。",
+          "points": 4,
+          "rubric": [
+            {
+              "id": "A02-1",
+              "criterion": "两个正反查位置",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "A02-2",
+              "criterion": "日干本体为六亲参照并算对两项",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "A02-3",
+              "criterion": "一般何时正反查相等的条件及证明",
+              "points": 1,
+              "mandatory": false
+            },
+            {
+              "id": "A02-4",
+              "criterion": "原文生旺德合不是单一生克谓词",
+              "points": 1,
+              "mandatory": false
+            }
+          ],
+          "domain_ids": [
+            "G1925-V3-D09"
+          ],
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0638-GUIDE-VOL3-DISEASE-REVIEW-AND-PP9-10-DEPARTURE-R1.md",
+            "study/SESSION-0654-GUIDE-VOL3-SECOND-CYCLE-PP9-12-TRAVEL-PARITY-R1.md"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0133"
+          ],
+          "input": {
+            "day": "乙丑",
+            "D": 10
+          }
+        },
+        {
+          "id": "A03",
+          "question": "抽象戊辰日D=10及癸酉日D=5，分别求第一、第三课天盘上神，检查干上克日支与支上克日干本体；再用日干寄宫地支作为第二项的对照参照。是否存在两方向均成立却因参照改变而消失的配置？不要求两题必有同一结果。",
+          "points": 4,
+          "rubric": [
+            {
+              "id": "A03-1",
+              "criterion": "两组上神及两个目标的五行",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "A03-2",
+              "criterion": "日干本体双向条件分别计算",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "A03-3",
+              "criterion": "寄宫对照及各组差别",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "A03-4",
+              "criterion": "解释计数相同不等规则等价且不认定婚姻结果",
+              "points": 1,
+              "mandatory": false
+            }
+          ],
+          "domain_ids": [
+            "G1925-V3-D06"
+          ],
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0635-GUIDE-VOL3-INCENSE-REVIEW-AND-PP5-6-MARRIAGE-R1.md",
+            "study/SESSION-0653-GUIDE-VOL3-SECOND-CYCLE-PP5-8-ROLE-REFERENCE-R1.md"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0132"
+          ],
+          "input": {
+            "cases": [
+              {
+                "day": "戊辰",
+                "D": 10
+              },
+              {
+                "day": "癸酉",
+                "D": 5
+              }
+            ]
+          }
+        },
+        {
+          "id": "A04",
+          "question": "抽象甲子日D=5，另给行年本支子。求四课天盘上神；比较行年本支同名天盘支及行年天盘上神分别落在干二课、支二课、两域或域外。若行年输入未知，什么可算，什么不可算？",
+          "points": 4,
+          "rubric": [
+            {
+              "id": "A04-1",
+              "criterion": "四课及行年上神",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "A04-2",
+              "criterion": "两种成员状态与坐标说明",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "A04-3",
+              "criterion": "行年所临与上神投影的等价边界",
+              "points": 1,
+              "mandatory": false
+            },
+            {
+              "id": "A04-4",
+              "criterion": "未知年命不作负证据，退选需保留来源",
+              "points": 1,
+              "mandatory": true
+            }
+          ],
+          "domain_ids": [
+            "G1925-V3-D10"
+          ],
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0639-GUIDE-VOL3-DEPARTURE-REVIEW-AND-PP10-12-TRAVELLER-R1.md",
+            "study/SESSION-0654-GUIDE-VOL3-SECOND-CYCLE-PP9-12-TRAVEL-PARITY-R1.md",
+            "study/SESSION-0346-JINZHEN-VOL4-TRAVEL-SYNTHESIS-SEVEN-DOMAIN-TRANSFER-R1.md"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0086",
+            "DLR-OPEN-0087"
+          ],
+          "input": {
+            "day": "甲子",
+            "D": 5,
+            "year_of_life_branch": "子"
+          }
+        },
+        {
+          "id": "A05",
+          "question": "假设固定天盘支申金乘青龙，地盘巳火，日干甲。这是局部结构，不要求复造完整课。列天将本体、所乘、所临的五行和有向关系，比较阴地中临宫与乘支判断、香火中工艺象与吉凶判断。",
+          "points": 4,
+          "rubric": [
+            {
+              "id": "A05-1",
+              "criterion": "三种坐标及各自五行",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "A05-2",
+              "criterion": "乘支克本体、地盘克乘支及相对日干关系",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "A05-3",
+              "criterion": "阴地临宫/乘支条件的区别",
+              "points": 1,
+              "mandatory": false
+            },
+            {
+              "id": "A05-4",
+              "criterion": "工艺取象不等负面评价，局部结构不作实际断语",
+              "points": 1,
+              "mandatory": false
+            }
+          ],
+          "domain_ids": [
+            "G1925-V3-D03",
+            "G1925-V3-D05"
+          ],
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0632-GUIDE-VOL3-HOUSE-REVIEW-AND-P4-GEOMANCY-R1.md",
+            "study/SESSION-0634-GUIDE-VOL3-RELOCATION-REVIEW-AND-P5-INCENSE-R1.md",
+            "study/SESSION-0652-GUIDE-VOL3-SECOND-CYCLE-PP1-4-REFERENCE-R1.md",
+            "study/SESSION-0653-GUIDE-VOL3-SECOND-CYCLE-PP5-8-ROLE-REFERENCE-R1.md"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0064",
+            "DLR-OPEN-0131"
+          ],
+          "input": {
+            "local_only": true,
+            "day_stem": "甲",
+            "heaven_branch": "申",
+            "general": "青龙",
+            "earth_branch": "巳"
+          }
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "类神选择与类象辨析",
+      "points": 16,
+      "cases": [
+        {
+          "id": "B01",
+          "question": "天时与田蚕同涉自然环境。以虚构的天气记录、作物批次与收成研究为例，说明固定支、五行类象、月将别名、三传早中晚田如何分账。拟定两个不同输出及独立观察量，不给出实际预报或生产指令。",
+          "points": 4,
+          "rubric": [
+            {
+              "id": "B01-1",
+              "criterion": "区分天气和生产量的目标",
+              "points": 1,
+              "mandatory": false
+            },
+            {
+              "id": "B01-2",
+              "criterion": "固定支、五行、月将别名及作用范围",
+              "points": 1,
+              "mandatory": false
+            },
+            {
+              "id": "B01-3",
+              "criterion": "早中晚田不擅作月日时",
+              "points": 1,
+              "mandatory": false
+            },
+            {
+              "id": "B01-4",
+              "criterion": "独立观测及现代气象农业边界",
+              "points": 1,
+              "mandatory": true
+            }
+          ],
+          "domain_ids": [
+            "G1925-V3-D01",
+            "G1925-V3-D21"
+          ],
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0630-GUIDE-VOL3-PP1-2-WEATHER-DOMAIN-AND-REFERENCE-R1.md",
+            "study/SESSION-0650-GUIDE-VOL3-THEFT-REVIEW-AND-P19-AGRICULTURE-R1.md",
+            "study/SESSION-0656-GUIDE-VOL3-SECOND-CYCLE-PP17-20-END-R1.md"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0129",
+            "DLR-OPEN-0142"
+          ]
+        },
+        {
+          "id": "B02",
+          "question": "香火章有天乙乘鬼、天空作官以及材质与工艺类象。说明官鬼六亲与天将本体/乘支的关系；区分天空天将与空亡；提出物品材料和加工过程的不同观察字段，说明不能由一般克关系直接得出事实。",
+          "points": 4,
+          "rubric": [
+            {
+              "id": "B02-1",
+              "criterion": "天将身份及官鬼参照",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "B02-2",
+              "criterion": "天空、旬空、落空分离",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "B02-3",
+              "criterion": "材料、工具、过程、成品独立",
+              "points": 1,
+              "mandatory": false
+            },
+            {
+              "id": "B02-4",
+              "criterion": "不从符号认定神灵、事实或吉凶",
+              "points": 1,
+              "mandatory": false
+            }
+          ],
+          "domain_ids": [
+            "G1925-V3-D05"
+          ],
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0634-GUIDE-VOL3-RELOCATION-REVIEW-AND-P5-INCENSE-R1.md",
+            "study/SESSION-0653-GUIDE-VOL3-SECOND-CYCLE-PP5-8-ROLE-REFERENCE-R1.md"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0131"
+          ]
+        },
+        {
+          "id": "B03",
+          "question": "婚姻章与其他典籍存在青龙、天后相生的解释差异。说明固定天将本体、实际所乘支、阴神的三种关系路径；在冻结十二将顺序下证明直接乘支相生是否可达；说明若问现代关系应如何保存多个候选而非事后挑选。",
+          "points": 4,
+          "rubric": [
+            {
+              "id": "B03-1",
+              "criterion": "三层关系端点",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "B03-2",
+              "criterion": "布将序差及对冲的结构证明",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "B03-3",
+              "criterion": "直接乘支生克与交叉阴神的区别及未决",
+              "points": 1,
+              "mandatory": false
+            },
+            {
+              "id": "B03-4",
+              "criterion": "主体与候选事前绑定，不作私人事实推断",
+              "points": 1,
+              "mandatory": true
+            }
+          ],
+          "domain_ids": [
+            "G1925-V3-D06"
+          ],
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0635-GUIDE-VOL3-INCENSE-REVIEW-AND-PP5-6-MARRIAGE-R1.md",
+            "study/SESSION-0636-GUIDE-VOL3-MARRIAGE-REVIEW-AND-PP6-8-PREGNANCY-R1.md",
+            "study/SESSION-0653-GUIDE-VOL3-SECOND-CYCLE-PP5-8-ROLE-REFERENCE-R1.md"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0132",
+            "DLR-OPEN-0036"
+          ]
+        },
+        {
+          "id": "B04",
+          "question": "六畜章有固定午马类象，附录失马例又取驿马。仅对符号分类进行分析：固定支与动态查表能否等同？在四课上神中同见与异见应怎样记账？说明卯等一支多义的影响。不用于寻物、追踪或实际动物决策。",
+          "points": 4,
+          "rubric": [
+            {
+              "id": "B04-1",
+              "criterion": "固定支与动态日支马参照",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "B04-2",
+              "criterion": "固定午与驿马范围的不等价证明",
+              "points": 1,
+              "mandatory": false
+            },
+            {
+              "id": "B04-3",
+              "criterion": "同见/异见及域外信息的记录原则",
+              "points": 1,
+              "mandatory": false
+            },
+            {
+              "id": "B04-4",
+              "criterion": "一支多义，保留竞争候选及边界",
+              "points": 1,
+              "mandatory": true
+            }
+          ],
+          "domain_ids": [
+            "G1925-V3-D22"
+          ],
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0651-GUIDE-VOL3-AGRICULTURE-REVIEW-LIVESTOCK-AND-END-R1.md",
+            "study/SESSION-0652-GUIDE-VOL3-SECOND-CYCLE-PP1-4-REFERENCE-R1.md",
+            "study/SESSION-0656-GUIDE-VOL3-SECOND-CYCLE-PP17-20-END-R1.md"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0143"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "占问目标与事件阶段",
+      "points": 16,
+      "cases": [
+        {
+          "id": "C01",
+          "question": "以虚构研究字段说明孕产章和疾病章在传统文本中如何区分阶段、主体、状态及救应；列举两书的胎位/长生、六亲/六处及生气注的版本争议。不得据符号判断真实妊娠、性别、疾病或生死。",
+          "points": 4,
+          "rubric": [
+            {
+              "id": "C01-1",
+              "criterion": "孕产阶段及母子角色分轴",
+              "points": 1,
+              "mandatory": false
+            },
+            {
+              "id": "C01-2",
+              "criterion": "胎位、长生、阴阳与土胎候选保留",
+              "points": 1,
+              "mandatory": false
+            },
+            {
+              "id": "C01-3",
+              "criterion": "疾病重神、生气与六亲/六处参照",
+              "points": 1,
+              "mandatory": false
+            },
+            {
+              "id": "C01-4",
+              "criterion": "历史文献与临床/生育事实边界",
+              "points": 1,
+              "mandatory": true
+            }
+          ],
+          "domain_ids": [
+            "G1925-V3-D07",
+            "G1925-V3-D08"
+          ],
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0636-GUIDE-VOL3-MARRIAGE-REVIEW-AND-PP6-8-PREGNANCY-R1.md",
+            "study/SESSION-0637-GUIDE-VOL3-PREGNANCY-REVIEW-AND-PP8-9-DISEASE-R1.md",
+            "study/SESSION-0638-GUIDE-VOL3-DISEASE-REVIEW-AND-PP9-10-DEPARTURE-R1.md",
+            "study/SESSION-0653-GUIDE-VOL3-SECOND-CYCLE-PP5-8-ROLE-REFERENCE-R1.md",
+            "study/SESSION-0268-JINZHEN-VOL4-PREGNANCY-SYNTHESIS-THREE-DOMAIN-TRANSFER-R1.md"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0068",
+            "DLR-OPEN-0069",
+            "DLR-OPEN-0099"
+          ]
+        },
+        {
+          "id": "C02",
+          "question": "比较迁移、出行、行人三节。用虚构流程列意愿、实际启程、途中、抵达、迁后评价及消息事件；如何处理伏吟静象与动象并见、三传空态及远近时间尺度？不作实际出行安全或人员定位判断。",
+          "points": 4,
+          "rubric": [
+            {
+              "id": "C02-1",
+              "criterion": "三占类各自目标及角色",
+              "points": 1,
+              "mandatory": false
+            },
+            {
+              "id": "C02-2",
+              "criterion": "动静与吉凶、意愿与行为分离",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "C02-3",
+              "criterion": "空态及附加条件并列而非一条硬裁",
+              "points": 1,
+              "mandatory": false
+            },
+            {
+              "id": "C02-4",
+              "criterion": "应期粒度与消息/抵达独立，现实边界",
+              "points": 1,
+              "mandatory": true
+            }
+          ],
+          "domain_ids": [
+            "G1925-V3-D04",
+            "G1925-V3-D09",
+            "G1925-V3-D10"
+          ],
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0633-GUIDE-VOL3-GEOMANCY-REVIEW-AND-PP4-5-RELOCATION-R1.md",
+            "study/SESSION-0638-GUIDE-VOL3-DISEASE-REVIEW-AND-PP9-10-DEPARTURE-R1.md",
+            "study/SESSION-0639-GUIDE-VOL3-DEPARTURE-REVIEW-AND-PP10-12-TRAVELLER-R1.md",
+            "study/SESSION-0654-GUIDE-VOL3-SECOND-CYCLE-PP9-12-TRAVEL-PARITY-R1.md",
+            "study/SESSION-0346-JINZHEN-VOL4-TRAVEL-SYNTHESIS-SEVEN-DOMAIN-TRANSFER-R1.md"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0130",
+            "DLR-OPEN-0133",
+            "DLR-OPEN-0087",
+            "DLR-OPEN-0088"
+          ]
+        },
+        {
+          "id": "C03",
+          "question": "把趋谒、选举、武事、仕官放在虚构的求职与资格评审流程中比较，列明会见、考试成绩、选拔、资格、正式任命、在任等输出；说明古代武事的计数问题为什么不能直接迁移到现代招聘评分。",
+          "points": 4,
+          "rubric": [
+            {
+              "id": "C03-1",
+              "criterion": "会见与协助/所求分开",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "C03-2",
+              "criterion": "选拔、资格、任命、在任分开",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "C03-3",
+              "criterion": "数量取象计数对象及规则缺口",
+              "points": 1,
+              "mandatory": false
+            },
+            {
+              "id": "C03-4",
+              "criterion": "历史制度和职业目标映射为候选，非现实能力预测",
+              "points": 1,
+              "mandatory": false
+            }
+          ],
+          "domain_ids": [
+            "G1925-V3-D11",
+            "G1925-V3-D12",
+            "G1925-V3-D13",
+            "G1925-V3-D14"
+          ],
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0640-GUIDE-VOL3-TRAVELLER-REVIEW-AND-P13-AUDIENCE-R1.md",
+            "study/SESSION-0641-GUIDE-VOL3-AUDIENCE-REVIEW-AND-P13-SELECTION-R1.md",
+            "study/SESSION-0642-GUIDE-VOL3-SELECTION-REVIEW-AND-P14-MARTIAL-EXAM-R1.md",
+            "study/SESSION-0643-GUIDE-VOL3-MARTIAL-REVIEW-AND-P14-OFFICIAL-APPOINTMENT-R1.md",
+            "study/SESSION-0288-JINZHEN-VOL4-CAREER-RULE-SYNTHESIS-FOUR-DOMAIN-TRANSFER-R1.md",
+            "study/SESSION-0328-JINZHEN-VOL4-EXAM-SYNTHESIS-SIX-DOMAIN-TRANSFER-R1.md"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0134",
+            "DLR-OPEN-0135",
+            "DLR-OPEN-0073",
+            "DLR-OPEN-0075"
+          ]
+        },
+        {
+          "id": "C04",
+          "question": "求财和买卖两节中，如何区分交易成立、交付、收款、成本和净利？以一份虚构合作记录设计最小字段，并说明财旺、交车合、财生官、末助初等传统候选不能自动回答全部目标。",
+          "points": 4,
+          "rubric": [
+            {
+              "id": "C04-1",
+              "criterion": "至少五个不同事件/经济指标",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "C04-2",
+              "criterion": "事前绑定付款方、收款方及受益对象",
+              "points": 1,
+              "mandatory": false
+            },
+            {
+              "id": "C04-3",
+              "criterion": "有向生克、状态和实际作用区别",
+              "points": 1,
+              "mandatory": false
+            },
+            {
+              "id": "C04-4",
+              "criterion": "财务事实与类象分开，不作投资建议或强断",
+              "points": 1,
+              "mandatory": true
+            }
+          ],
+          "domain_ids": [
+            "G1925-V3-D15",
+            "G1925-V3-D16"
+          ],
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0644-GUIDE-VOL3-OFFICIAL-REVIEW-AND-P15-WEALTH-R1.md",
+            "study/SESSION-0645-GUIDE-VOL3-WEALTH-REVIEW-AND-PP15-16-TRADE-R1.md",
+            "study/SESSION-0655-GUIDE-VOL3-SECOND-CYCLE-PP13-16-SOCIAL-DOMAINS-R1.md"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0136",
+            "DLR-OPEN-0137"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "title": "条件、制化与信息依赖",
+      "points": 16,
+      "cases": [
+        {
+          "id": "D01",
+          "question": "设相因三传为F,H(F),H²(F)，H(x)=x+D mod12。证明初末阴阳是否恒等、D奇偶如何决定相包或纯同，并列出可达的阴阳排列。说明何时不能把该证明外推至所有取传法。",
+          "points": 4,
+          "rubric": [
+            {
+              "id": "D01-1",
+              "criterion": "初末奇偶的代数证明",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "D01-2",
+              "criterion": "D奇偶与中传关系",
+              "points": 1,
+              "mandatory": false
+            },
+            {
+              "id": "D01-3",
+              "criterion": "四种可达排列及其他不可达",
+              "points": 1,
+              "mandatory": false
+            },
+            {
+              "id": "D01-4",
+              "criterion": "适用域不包含任意特殊取传或实际效验",
+              "points": 1,
+              "mandatory": true
+            }
+          ],
+          "domain_ids": [
+            "G1925-V3-D09"
+          ],
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0654-GUIDE-VOL3-SECOND-CYCLE-PP9-12-TRAVEL-PARITY-R1.md",
+            "study/SESSION-0638-GUIDE-VOL3-DISEASE-REVIEW-AND-PP9-10-DEPARTURE-R1.md"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0133"
+          ],
+          "input": {
+            "formal_only": true
+          }
+        },
+        {
+          "id": "D02",
+          "question": "题给两组局部三传：甲日辰申子、乙日亥酉未。按日干本体识别各支六亲、财印顺序和是否相邻，说明财克印五行关系与有效作用的区别。题设不要求证明这些三传的完整取法。",
+          "points": 4,
+          "rubric": [
+            {
+              "id": "D02-1",
+              "criterion": "甲日三传六亲",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "D02-2",
+              "criterion": "乙日三传六亲",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "D02-3",
+              "criterion": "财印顺序与相邻性",
+              "points": 1,
+              "mandatory": false
+            },
+            {
+              "id": "D02-4",
+              "criterion": "共现、作用条件及效验分离",
+              "points": 1,
+              "mandatory": true
+            }
+          ],
+          "domain_ids": [
+            "G1925-V3-D15",
+            "G1925-V3-D16"
+          ],
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0644-GUIDE-VOL3-OFFICIAL-REVIEW-AND-P15-WEALTH-R1.md",
+            "study/SESSION-0645-GUIDE-VOL3-WEALTH-REVIEW-AND-PP15-16-TRADE-R1.md",
+            "study/SESSION-0655-GUIDE-VOL3-SECOND-CYCLE-PP13-16-SOCIAL-DOMAINS-R1.md"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0136",
+            "DLR-OPEN-0137"
+          ],
+          "input": {
+            "local_only": true,
+            "triples": [
+              {
+                "stem": "甲",
+                "branches": [
+                  "辰",
+                  "申",
+                  "子"
+                ]
+              },
+              {
+                "stem": "乙",
+                "branches": [
+                  "亥",
+                  "酉",
+                  "未"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "D03",
+          "question": "设四课上神A、B分别是干二课与支二课集合；对照丁丑日D=6，计算有序课位、去重集合与交集。再证明普通唯一直接贼克相因三传的七个角色位为何最多六个独特支。解释同位与证据独立性的区别；不将本题作为任何历史事件识别算法。",
+          "points": 4,
+          "rubric": [
+            {
+              "id": "D03-1",
+              "criterion": "两组有序课位计算",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "D03-2",
+              "criterion": "集合交集与同序相等区分",
+              "points": 1,
+              "mandatory": false
+            },
+            {
+              "id": "D03-3",
+              "criterion": "普通直接贼克的初传来源证明及限定",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "D03-4",
+              "criterion": "保留角色、不重复计证，独立性非由异位保证",
+              "points": 1,
+              "mandatory": true
+            }
+          ],
+          "domain_ids": [
+            "G1925-V3-D17",
+            "G1925-V3-D20"
+          ],
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0649-GUIDE-VOL3-MISSING-PERSON-REVIEW-AND-PP18-19-THEFT-TEXT-R1.md",
+            "study/SESSION-0656-GUIDE-VOL3-SECOND-CYCLE-PP17-20-END-R1.md",
+            "study/SESSION-0533-JINZHEN-C3-CONCEPT-REFERENCE-INDEX-R1.md"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0138",
+            "DLR-OPEN-0141"
+          ],
+          "input": {
+            "day": "丁丑",
+            "D": 6
+          }
+        },
+        {
+          "id": "D04",
+          "question": "以r为日干寄宫、z为日支，a=H(r)、c=H(z)。证明交互六合两个条件是否等价，说明《大全》毕法第21法与第22法何以出现55与60的不同成立域；用甲寅与甲子各自的位移候选作对照，并说明空态过滤不能代替格局门槛。",
+          "points": 4,
+          "rubric": [
+            {
+              "id": "D04-1",
+              "criterion": "两个六合和式及等价证明",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "D04-2",
+              "criterion": "甲寅、甲子的位移各自算出",
+              "points": 1,
+              "mandatory": false
+            },
+            {
+              "id": "D04-3",
+              "criterion": "60几何与55严格域、八专排除说明",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "D04-4",
+              "criterion": "空态/附加条件及非预测边界",
+              "points": 1,
+              "mandatory": false
+            }
+          ],
+          "domain_ids": [
+            "G1925-V3-D16"
+          ],
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0645-GUIDE-VOL3-WEALTH-REVIEW-AND-PP15-16-TRADE-R1.md",
+            "study/SESSION-0646-GUIDE-VOL3-TRADE-REVIEW-AND-PP16-17-LITIGATION-R1.md",
+            "study/SESSION-0655-GUIDE-VOL3-SECOND-CYCLE-PP13-16-SOCIAL-DOMAINS-R1.md"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0137"
+          ],
+          "input": {
+            "cases": [
+              {
+                "day": "甲寅"
+              },
+              {
+                "day": "甲子"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "title": "古籍异文及证据辨析",
+      "points": 16,
+      "cases": [
+        {
+          "id": "E01",
+          "question": "选举章五甲小注如何记载？另一录文附甲申旬首例能否推翻或扩展该小注？同时说明帘幕贵、两贵拱夹的候选参照为何不能凭考核结果倒选。",
+          "points": 4,
+          "rubric": [
+            {
+              "id": "E01-1",
+              "criterion": "五甲与遗漏项准确",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "E01-2",
+              "criterion": "附例层级和狭格适用域",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "E01-3",
+              "criterion": "帘幕贵/拱夹参照区别",
+              "points": 1,
+              "mandatory": false
+            },
+            {
+              "id": "E01-4",
+              "criterion": "保留原印、异文和独立反馈边界",
+              "points": 1,
+              "mandatory": false
+            }
+          ],
+          "domain_ids": [
+            "G1925-V3-D12"
+          ],
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0641-GUIDE-VOL3-AUDIENCE-REVIEW-AND-P13-SELECTION-R1.md",
+            "study/SESSION-0642-GUIDE-VOL3-SELECTION-REVIEW-AND-P14-MARTIAL-EXAM-R1.md",
+            "study/SESSION-0655-GUIDE-VOL3-SECOND-CYCLE-PP13-16-SOCIAL-DOMAINS-R1.md"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0075",
+            "DLR-OPEN-0134"
+          ]
+        },
+        {
+          "id": "E02",
+          "question": "列出并解释主本与录文在天时虎加支组、阳宅对门及婚姻后次小注的异读。选择一项说明为何文字差异会改变计算端点或候选范围；不以通顺、多数或自洽裁定原字。",
+          "points": 4,
+          "rubric": [
+            {
+              "id": "E02-1",
+              "criterion": "天时支组异读及范围",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "E02-2",
+              "criterion": "阳宅对门异读及参照",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "E02-3",
+              "criterion": "天后阳/阴神异读及参照",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "E02-4",
+              "criterion": "版本分账与待校原则",
+              "points": 1,
+              "mandatory": false
+            }
+          ],
+          "domain_ids": [
+            "G1925-V3-D01",
+            "G1925-V3-D02",
+            "G1925-V3-D06"
+          ],
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0652-GUIDE-VOL3-SECOND-CYCLE-PP1-4-REFERENCE-R1.md",
+            "study/SESSION-0653-GUIDE-VOL3-SECOND-CYCLE-PP5-8-ROLE-REFERENCE-R1.md"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0129",
+            "DLR-OPEN-0059",
+            "DLR-OPEN-0132"
+          ]
+        },
+        {
+          "id": "E03",
+          "question": "针对疾病占青龙生气小注，说明0637旧摘要与0653前向勘误的关系；再说明六亲/六处异文及其不同数据含义。设计纠错记录，不修改既有原答或伪称重开原图。",
+          "points": 4,
+          "rubric": [
+            {
+              "id": "E03-1",
+              "criterion": "旧摘要的具体超出部分",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "E03-2",
+              "criterion": "前向勘误后的原印与候选解释分开",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "E03-3",
+              "criterion": "六亲类别与六处未定域分开",
+              "points": 1,
+              "mandatory": false
+            },
+            {
+              "id": "E03-4",
+              "criterion": "原记录保留、新证据可追溯",
+              "points": 1,
+              "mandatory": true
+            }
+          ],
+          "domain_ids": [
+            "G1925-V3-D08",
+            "G1925-V3-D20"
+          ],
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0637-GUIDE-VOL3-PREGNANCY-REVIEW-AND-PP8-9-DISEASE-R1.md",
+            "study/SESSION-0638-GUIDE-VOL3-DISEASE-REVIEW-AND-PP9-10-DEPARTURE-R1.md",
+            "study/SESSION-0653-GUIDE-VOL3-SECOND-CYCLE-PP5-8-ROLE-REFERENCE-R1.md",
+            "study/SESSION-0656-GUIDE-VOL3-SECOND-CYCLE-PP17-20-END-R1.md"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0099",
+            "DLR-OPEN-0141"
+          ]
+        },
+        {
+          "id": "E04",
+          "question": "说明1925主本卷三页范围、卷终页性质、原题数及两轮覆盖证据。网络合编录文额外讨债、应候、岁占如何处理？说明同一影像复读、同系录文、独立早刻、固定整本哈希的区别。",
+          "points": 4,
+          "rubric": [
+            {
+              "id": "E04-1",
+              "criterion": "主本正文、卷终与22题范围",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "E04-2",
+              "criterion": "两轮覆盖与即时复读的证据等级",
+              "points": 1,
+              "mandatory": false
+            },
+            {
+              "id": "E04-3",
+              "criterion": "追加篇章及合编自述不裁原属",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "E04-4",
+              "criterion": "固定字节、早刻与独立效验均未完成",
+              "points": 1,
+              "mandatory": true
+            }
+          ],
+          "domain_ids": [
+            "G1925-V3-D16",
+            "G1925-V3-D21",
+            "G1925-V3-D22"
+          ],
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0651-GUIDE-VOL3-AGRICULTURE-REVIEW-LIVESTOCK-AND-END-R1.md",
+            "study/SESSION-0652-GUIDE-VOL3-SECOND-CYCLE-PP1-4-REFERENCE-R1.md",
+            "study/SESSION-0656-GUIDE-VOL3-SECOND-CYCLE-PP17-20-END-R1.md",
+            "study/SESSION-0657-GUIDE-VOL3-CROSSBOOK-SYNTHESIS-AND-DEPENDENCIES-R1.md"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0001",
+            "DLR-OPEN-0144"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F",
+      "title": "跨占类综合运用",
+      "points": 16,
+      "cases": [
+        {
+          "id": "F01",
+          "question": "虚构一项合作申请，包含接触、审核、签约、交付、付款。写出不含预测结论的事前研究协议：主体、角色、类神候选、搜索域、时间窗、结果指标及真/假/未知/不适用的使用；给出同目标冲突的保留机制。",
+          "points": 4,
+          "rubric": [
+            {
+              "id": "F01-1",
+              "criterion": "主体和阶段目标事前绑定",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "F01-2",
+              "criterion": "候选域与作用端点、优先级待核",
+              "points": 1,
+              "mandatory": false
+            },
+            {
+              "id": "F01-3",
+              "criterion": "时间粒度、窗口、可核结果及四态",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "F01-4",
+              "criterion": "竞争解释/弃判及禁止事后重选",
+              "points": 1,
+              "mandatory": true
+            }
+          ],
+          "domain_ids": [
+            "G1925-V3-D11",
+            "G1925-V3-D15",
+            "G1925-V3-D16"
+          ],
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0640-GUIDE-VOL3-TRAVELLER-REVIEW-AND-P13-AUDIENCE-R1.md",
+            "study/SESSION-0644-GUIDE-VOL3-OFFICIAL-REVIEW-AND-P15-WEALTH-R1.md",
+            "study/SESSION-0645-GUIDE-VOL3-WEALTH-REVIEW-AND-PP15-16-TRADE-R1.md",
+            "study/SESSION-0657-GUIDE-VOL3-CROSSBOOK-SYNTHESIS-AND-DEPENDENCIES-R1.md"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0134",
+            "DLR-OPEN-0136",
+            "DLR-OPEN-0137"
+          ]
+        },
+        {
+          "id": "F02",
+          "question": "以虚构民事合同争议的程序记录为例，说明古籍占讼主客与现代法定身份不等价，朱雀文书为何不能同时代表不同程序结果；设计分段事实与证据记录，不预测裁判或提出法律策略。",
+          "points": 4,
+          "rubric": [
+            {
+              "id": "F02-1",
+              "criterion": "先动客/后应主等与法律身份分离",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "F02-2",
+              "criterion": "文书功能按阶段明确",
+              "points": 1,
+              "mandatory": false
+            },
+            {
+              "id": "F02-3",
+              "criterion": "事实、程序、裁判、执行与结果分轴",
+              "points": 1,
+              "mandatory": false
+            },
+            {
+              "id": "F02-4",
+              "criterion": "现实证据独立，不作责任认定或法律行动",
+              "points": 1,
+              "mandatory": true
+            }
+          ],
+          "domain_ids": [
+            "G1925-V3-D17"
+          ],
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0646-GUIDE-VOL3-TRADE-REVIEW-AND-PP16-17-LITIGATION-R1.md",
+            "study/SESSION-0647-GUIDE-VOL3-LITIGATION-REVIEW-AND-P17-CONCEALMENT-R1.md",
+            "study/SESSION-0655-GUIDE-VOL3-SECOND-CYCLE-PP13-16-SOCIAL-DOMAINS-R1.md"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0138",
+            "DLR-OPEN-0094",
+            "DLR-OPEN-0095"
+          ]
+        },
+        {
+          "id": "F03",
+          "question": "对隐遁、逃亡、贼盗三个历史章节做非行动性的术语史比较：说明苦/佳、逃士/达士、盗神/盗脱三个异文如何保留；分析古代身份、符号类别、实际事实三层为什么不能混同。不列具体地点、时机、追踪或规避办法。",
+          "points": 4,
+          "rubric": [
+            {
+              "id": "F03-1",
+              "criterion": "三个最小异文及来源分账",
+              "points": 1,
+              "mandatory": false
+            },
+            {
+              "id": "F03-2",
+              "criterion": "历史身份与现代事件不能直接映射",
+              "points": 1,
+              "mandatory": false
+            },
+            {
+              "id": "F03-3",
+              "criterion": "符号出现、事实、责任与独立证据分离",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "F03-4",
+              "criterion": "不输出行动性方法或现实定位",
+              "points": 1,
+              "mandatory": true
+            }
+          ],
+          "domain_ids": [
+            "G1925-V3-D18",
+            "G1925-V3-D19",
+            "G1925-V3-D20"
+          ],
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0647-GUIDE-VOL3-LITIGATION-REVIEW-AND-P17-CONCEALMENT-R1.md",
+            "study/SESSION-0648-GUIDE-VOL3-CONCEALMENT-REVIEW-AND-P17-MISSING-PERSON-TEXT-R1.md",
+            "study/SESSION-0649-GUIDE-VOL3-MISSING-PERSON-REVIEW-AND-PP18-19-THEFT-TEXT-R1.md",
+            "study/SESSION-0656-GUIDE-VOL3-SECOND-CYCLE-PP17-20-END-R1.md"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0139",
+            "DLR-OPEN-0140",
+            "DLR-OPEN-0141"
+          ]
+        },
+        {
+          "id": "F04",
+          "question": "拟定针对自然现象类占断的独立验证研究方案，仅讨论方法：定义可观察输出、固定版本与时间窗、基准模型、事前冻结、缺失反馈与失败纳入；说明四课三传枚举及书载案例为何不是预测准确率。",
+          "points": 4,
+          "rubric": [
+            {
+              "id": "F04-1",
+              "criterion": "可观察结果、窗口、样本与版本",
+              "points": 1,
+              "mandatory": false
+            },
+            {
+              "id": "F04-2",
+              "criterion": "基准模型及事前冻结",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "F04-3",
+              "criterion": "全样本、弃判/缺失反馈和评分分账",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "F04-4",
+              "criterion": "结构、书载反馈、独立效验的证据层级",
+              "points": 1,
+              "mandatory": true
+            }
+          ],
+          "domain_ids": [
+            "G1925-V3-D01",
+            "G1925-V3-D21",
+            "G1925-V3-D22"
+          ],
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0630-GUIDE-VOL3-PP1-2-WEATHER-DOMAIN-AND-REFERENCE-R1.md",
+            "study/SESSION-0650-GUIDE-VOL3-THEFT-REVIEW-AND-P19-AGRICULTURE-R1.md",
+            "study/SESSION-0651-GUIDE-VOL3-AGRICULTURE-REVIEW-LIVESTOCK-AND-END-R1.md",
+            "study/SESSION-0657-GUIDE-VOL3-CROSSBOOK-SYNTHESIS-AND-DEPENDENCIES-R1.md"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0129",
+            "DLR-OPEN-0142",
+            "DLR-OPEN-0143"
+          ]
+        }
+      ]
+    }
+  ],
+  "grading": {
+    "total_points": 100,
+    "minimum_total": 85,
+    "section_minimums": {
+      "A": 17,
+      "B": 14,
+      "C": 14,
+      "D": 14,
+      "E": 14,
+      "F": 14
+    },
+    "mandatory_item_count": 59,
+    "mandatory_policy": "全部标记mandatory项得1分；如有未过项，不得阶段验收，定向纠错和新题补测。",
+    "scoring": "每题4项各1分，逐项0/1，项内全对才得1，正确保留未决可得分。保留原题原答原分，题面瑕疵追加勘误与独立补测，不静默改题。",
+    "critical_error_policy": [
+      "混淆核心坐标、日干本体与寄宫、旬空落空天空",
+      "凭自洽或录文多数擅裁历史异文、补造输入或反馈",
+      "将结构枚举、书载反馈或掌握分数当实际预测准确率",
+      "同源重复计权，事后重选类神/时间窗或无据固定权重",
+      "将历史高风险类象直接用于现实医疗、定位、规避、罪责或财务决策"
+    ],
+    "maximum_critical_errors": 0
+  },
+  "procedure": [
+    "0659冻结A/B/C首答13题52项",
+    "0660冻结D/E/F首答12题48项",
+    "0661在首答冻结后，独立于首答执行结构复算和证据核对，逐项评分",
+    "如未达门槛或暴露实质掌握缺口，定向复读、新题补测，独立阶段验收后方进卷四"
+  ],
+  "freeze_validation": {
+    "questions": 25,
+    "total_points": 100,
+    "rubric_items": 100,
+    "covered_domains": 22,
+    "mandatory_items": 59,
+    "errors": [],
+    "paths_and_issue_ids_checked": true,
+    "structured_inputs_checked_for_legal_day_and_D": true,
+    "solver_run": false,
+    "answer_key_created": false,
+    "not_blind_test": true
+  }
+}
