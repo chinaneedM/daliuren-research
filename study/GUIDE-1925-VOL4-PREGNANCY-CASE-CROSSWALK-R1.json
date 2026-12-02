@@ -1,0 +1,213 @@
+{
+  "schema_version": "1.0.0",
+  "source": "DLR-SRC-0002",
+  "edition": "1925文明书局国图主本",
+  "session": "SESSION-0679-GUIDE-VOL4-PREGNANCY-FIVE-CASE-SYNTHESIS-R1",
+  "source_image_zero_based": [
+    132,
+    133,
+    134,
+    135,
+    136
+  ],
+  "source_witnesses": [
+    "DLR-WIT-0893",
+    "DLR-WIT-0894"
+  ],
+  "case_count": 5,
+  "overlap_with_jinzhen_0268": 3,
+  "distinct_across_two_five_case_sets": 7,
+  "independent_prospective_validations": 0,
+  "transmission_position_counts": {
+    "real": 14,
+    "xun_only": 0,
+    "landing_only": 1,
+    "both": 0
+  },
+  "calendar_candidate_counts": {
+    "compatible": 3,
+    "month_general_conflict": 2,
+    "hour_stem_conflict": 1
+  },
+  "limitations": "原图位移复算，非实际古历起盘；日期候选及证据级别沿0674–0678，非本轮重新核历。仅文献和结构研究，不为医疗或预测证据。",
+  "cases": [
+    {
+      "n": 1,
+      "name": "田妃",
+      "session": "0674",
+      "day": "癸丑",
+      "hour_print": "辛酉",
+      "hour_calculated": "辛酉",
+      "offset": 6,
+      "month_general_inferred": "卯",
+      "four": "未丑未丑",
+      "three": "未丑未",
+      "generals": [
+        "太常",
+        "朱雀",
+        "太常"
+      ],
+      "xun": "寅卯",
+      "landing": "申酉",
+      "states": [
+        "real",
+        "real",
+        "real"
+      ],
+      "sources": 2,
+      "pure_yin_four_three": true,
+      "date_candidate": "1637-12-04",
+      "modern_general": "寅",
+      "calendar_status": "MONTH_GENERAL_CONFLICT",
+      "jinzhen_overlap": null,
+      "feedback": "AUTHOR_NARRATIVE_WITH_LIMITED_HISTORICAL_CORROBORATION",
+      "issues": [
+        "DLR-OPEN-0070",
+        "DLR-OPEN-0072"
+      ]
+    },
+    {
+      "n": 2,
+      "name": "傅姓",
+      "session": "0675",
+      "day": "辛卯",
+      "hour_print": "丙戌",
+      "hour_calculated": "戊戌",
+      "offset": 0,
+      "month_general_inferred": "戌",
+      "four": "戌戌卯卯",
+      "three": "卯子卯",
+      "generals": [
+        "腾蛇",
+        "太阴",
+        "腾蛇"
+      ],
+      "xun": "午未",
+      "landing": "午未",
+      "states": [
+        "real",
+        "real",
+        "real"
+      ],
+      "sources": 2,
+      "pure_yin_four_three": false,
+      "date_candidate": "1640-04-30",
+      "modern_general": "酉",
+      "calendar_status": "HOUR_STEM_AND_MONTH_GENERAL_CONFLICT",
+      "jinzhen_overlap": "SESSION-0254 / pp170–171",
+      "feedback": "NO_EXPLICIT_OUTCOME",
+      "issues": [
+        "DLR-OPEN-0070",
+        "DLR-OPEN-0072",
+        "DLR-OPEN-0041"
+      ]
+    },
+    {
+      "n": 3,
+      "name": "冯尔忠",
+      "session": "0676",
+      "day": "乙酉",
+      "hour_print": "乙酉",
+      "hour_calculated": "乙酉",
+      "offset": 0,
+      "month_general_inferred": "酉",
+      "four": "辰辰酉酉",
+      "three": "辰酉卯",
+      "generals": [
+        "勾陈",
+        "天后",
+        "青龙"
+      ],
+      "xun": "午未",
+      "landing": "午未",
+      "states": [
+        "real",
+        "real",
+        "real"
+      ],
+      "sources": 2,
+      "pure_yin_four_three": false,
+      "date_candidate": "1637-05-10",
+      "modern_general": "酉",
+      "calendar_status": "COMPATIBLE_WITH_MODERN_CANDIDATE",
+      "jinzhen_overlap": "SESSION-0255 / p171",
+      "feedback": "NO_EXPLICIT_OUTCOME",
+      "issues": [
+        "DLR-OPEN-0070",
+        "DLR-OPEN-0071",
+        "DLR-OPEN-0072"
+      ]
+    },
+    {
+      "n": 4,
+      "name": "孙石渠",
+      "session": "0677",
+      "day": "辛丑",
+      "hour_print": "己亥",
+      "hour_calculated": "己亥",
+      "offset": 11,
+      "month_general_inferred": "戌",
+      "four": "酉申子亥",
+      "three": "子亥戌",
+      "generals": [
+        "太阴",
+        "玄武",
+        "太常"
+      ],
+      "xun": "辰巳",
+      "landing": "卯辰",
+      "states": [
+        "real",
+        "real",
+        "real"
+      ],
+      "sources": 4,
+      "pure_yin_four_three": false,
+      "date_candidate": "1649-03-24",
+      "modern_general": "戌",
+      "calendar_status": "COMPATIBLE_WITH_MODERN_CANDIDATE_SEARCH_ONLY_CALENDAR",
+      "jinzhen_overlap": "SESSION-0257 / p173",
+      "feedback": "PARTIAL_AUTHOR_NARRATIVE",
+      "issues": [
+        "DLR-OPEN-0071",
+        "DLR-OPEN-0072",
+        "DLR-OPEN-0041"
+      ]
+    },
+    {
+      "n": 5,
+      "name": "戴羲宇",
+      "session": "0678",
+      "day": "癸卯",
+      "hour_print": "戊午",
+      "hour_calculated": "戊午",
+      "offset": 2,
+      "month_general_inferred": "申",
+      "four": "卯巳巳未",
+      "three": "未酉亥",
+      "generals": [
+        "朱雀",
+        "勾陈",
+        "天空"
+      ],
+      "xun": "辰巳",
+      "landing": "午未",
+      "states": [
+        "landing",
+        "real",
+        "real"
+      ],
+      "sources": 3,
+      "pure_yin_four_three": true,
+      "date_candidate": "1624-06-05",
+      "modern_general": "申",
+      "calendar_status": "COMPATIBLE_WITH_MODERN_CANDIDATE",
+      "jinzhen_overlap": null,
+      "feedback": "GENERAL_AUTHOR_NARRATIVE_BEFORE_FINE_TIMING",
+      "issues": [
+        "DLR-OPEN-0070",
+        "DLR-OPEN-0072"
+      ]
+    }
+  ]
+}
