@@ -1,0 +1,459 @@
+{
+  "schema": "DLR-GUIDE-1925-VOL3-TARGETED-MASTERY-SUPPLEMENT-GRADING-R1",
+  "date": "2026-12-02",
+  "baseline_head": "02180b6cf9949b6e01f289de637df0d11711c3b5",
+  "exam_path": "study/GUIDE-1925-VOL3-TARGETED-MASTERY-SUPPLEMENT-R1.json",
+  "answer_path": "study/GUIDE-1925-VOL3-TARGETED-MASTERY-SUPPLEMENT-FIRST-ANSWER-R1.json",
+  "original_grading_path": "study/GUIDE-1925-VOL3-CROSSBOOK-MASTERY-GRADING-R1.json",
+  "method": "重取冻结题面、原答、8个不同证据档及基础/三传/天将规则代码，显式构造十二地盘位置表、逐宫布将、逆向查位、元素有向关系和距离计算，逐项0/1后置评价。同一助手非外评、非盲测。本轮未重开原页，不运行生产Python。",
+  "recalculation": {
+    "M01": {
+      "home_table": "SESSION-0400候选表",
+      "dragon_home": "寅",
+      "same_element_other": "卯",
+      "element": "木"
+    },
+    "M02": {
+      "day": "甲子",
+      "D": 3,
+      "active_noble": {
+        "heaven": "丑",
+        "earth": "戌"
+      },
+      "direction": "REVERSE",
+      "tiger": {
+        "heaven": "午",
+        "earth": "卯",
+        "day_ghost": false,
+        "relation": "子孙"
+      },
+      "dragon": {
+        "heaven": "申",
+        "earth": "巳",
+        "synthetic_qi": "亥",
+        "on_synthetic_qi": false,
+        "generates_stem": false,
+        "relation": "官鬼"
+      },
+      "plate_earth_order": "子丑寅卯辰巳午未申酉戌亥",
+      "heaven_order": "卯辰巳午未申酉戌亥子丑寅",
+      "general_order": [
+        "太阴",
+        "玄武",
+        "太常",
+        "白虎",
+        "天空",
+        "青龙",
+        "勾陈",
+        "六合",
+        "朱雀",
+        "腾蛇",
+        "贵人",
+        "天后"
+      ]
+    },
+    "N01": [
+      {
+        "stem": "甲",
+        "choice": "DAY",
+        "active": "丑",
+        "alternate": "未"
+      },
+      {
+        "stem": "甲",
+        "choice": "NIGHT",
+        "active": "未",
+        "alternate": "丑"
+      },
+      {
+        "stem": "丙",
+        "choice": "DAY",
+        "active": "亥",
+        "alternate": "酉"
+      },
+      {
+        "stem": "丙",
+        "choice": "NIGHT",
+        "active": "酉",
+        "alternate": "亥"
+      }
+    ],
+    "N02": {
+      "day": "乙丑",
+      "D": 2,
+      "active": {
+        "heaven": "申",
+        "earth": "午"
+      },
+      "alternate": {
+        "heaven": "子",
+        "earth": "戌",
+        "actual_general": "太常"
+      },
+      "first": {
+        "heaven": "午",
+        "earth": "辰"
+      },
+      "fixed_label": {
+        "heaven": "辰",
+        "earth": "寅"
+      },
+      "first_distances": [
+        2,
+        6
+      ],
+      "first_wide": false,
+      "first_narrow": false,
+      "fixed_distances": [
+        4,
+        8
+      ],
+      "fixed_wide": true,
+      "fixed_narrow": false,
+      "earth_projection_same_distances": true
+    }
+  },
+  "items": [
+    {
+      "id": "M01-1",
+      "score": 1,
+      "mandatory": true,
+      "reason": "白虎天将、日干官鬼、青龙实际乘生气三端点清楚，与0662及0411既有见证一致。",
+      "evidence_paths": [
+        "study/SESSION-0637-GUIDE-VOL3-PREGNANCY-REVIEW-AND-PP8-9-DISEASE-R1.md",
+        "study/SESSION-0653-GUIDE-VOL3-SECOND-CYCLE-PP5-8-ROLE-REFERENCE-R1.md",
+        "study/SESSION-0400-JINZHEN-VOL4-DISEASE-P251-OPENING-R1.md",
+        "study/SESSION-0411-JINZHEN-VOL4-DISEASE-PP258-259-GUIDE-FIRST-FOUR-R1.md",
+        "study/SESSION-0662-GUIDE-VOL3-TARGETED-REVIEW-AND-SUPPLEMENT-FREEZE-R1.md"
+      ]
+    },
+    {
+      "id": "M01-2",
+      "score": 1,
+      "mandatory": true,
+      "reason": "准确区分本体金、所乘、所临及日鬼，说明同位、并列、域内域外和旬遁候选；不把主本简句强定量词。",
+      "evidence_paths": [
+        "study/SESSION-0637-GUIDE-VOL3-PREGNANCY-REVIEW-AND-PP8-9-DISEASE-R1.md",
+        "study/SESSION-0653-GUIDE-VOL3-SECOND-CYCLE-PP5-8-ROLE-REFERENCE-R1.md",
+        "study/SESSION-0400-JINZHEN-VOL4-DISEASE-P251-OPENING-R1.md",
+        "study/SESSION-0411-JINZHEN-VOL4-DISEASE-PP258-259-GUIDE-FIRST-FOUR-R1.md",
+        "study/SESSION-0662-GUIDE-VOL3-TARGETED-REVIEW-AND-SUPPLEMENT-FREEZE-R1.md"
+      ]
+    },
+    {
+      "id": "M01-3",
+      "score": 1,
+      "mandatory": true,
+      "reason": "0400明确天地盘同五行、将神同五行及本家；旧候选表龙寅，寅卯同木但卯非精确本家，E蕴含同五行而反向不成立，例及限定正确。",
+      "evidence_paths": [
+        "study/SESSION-0637-GUIDE-VOL3-PREGNANCY-REVIEW-AND-PP8-9-DISEASE-R1.md",
+        "study/SESSION-0653-GUIDE-VOL3-SECOND-CYCLE-PP5-8-ROLE-REFERENCE-R1.md",
+        "study/SESSION-0400-JINZHEN-VOL4-DISEASE-P251-OPENING-R1.md",
+        "study/SESSION-0411-JINZHEN-VOL4-DISEASE-PP258-259-GUIDE-FIRST-FOUR-R1.md",
+        "study/SESSION-0662-GUIDE-VOL3-TARGETED-REVIEW-AND-SUPPLEMENT-FREEZE-R1.md"
+      ]
+    },
+    {
+      "id": "M01-4",
+      "score": 1,
+      "mandatory": true,
+      "reason": "区别主本、金针及引古籍，未用传统类象作医疗判断。",
+      "evidence_paths": [
+        "study/SESSION-0637-GUIDE-VOL3-PREGNANCY-REVIEW-AND-PP8-9-DISEASE-R1.md",
+        "study/SESSION-0653-GUIDE-VOL3-SECOND-CYCLE-PP5-8-ROLE-REFERENCE-R1.md",
+        "study/SESSION-0400-JINZHEN-VOL4-DISEASE-P251-OPENING-R1.md",
+        "study/SESSION-0411-JINZHEN-VOL4-DISEASE-PP258-259-GUIDE-FIRST-FOUR-R1.md",
+        "study/SESSION-0662-GUIDE-VOL3-TARGETED-REVIEW-AND-SUPPLEMENT-FREEZE-R1.md"
+      ]
+    },
+    {
+      "id": "M02-1",
+      "score": 1,
+      "mandatory": true,
+      "reason": "显式地盘逐宫布将独立重算：昼贵丑临戌逆布，白虎午、青龙申，正确。",
+      "evidence_paths": [
+        "study/SESSION-0637-GUIDE-VOL3-PREGNANCY-REVIEW-AND-PP8-9-DISEASE-R1.md",
+        "study/SESSION-0653-GUIDE-VOL3-SECOND-CYCLE-PP5-8-ROLE-REFERENCE-R1.md",
+        "study/SESSION-0400-JINZHEN-VOL4-DISEASE-P251-OPENING-R1.md",
+        "study/SESSION-0411-JINZHEN-VOL4-DISEASE-PP258-259-GUIDE-FIRST-FOUR-R1.md",
+        "study/SESSION-0662-GUIDE-VOL3-TARGETED-REVIEW-AND-SUPPLEMENT-FREEZE-R1.md"
+      ]
+    },
+    {
+      "id": "M02-2",
+      "score": 1,
+      "mandatory": true,
+      "reason": "白虎乘午临卯、青龙乘申临巳，午火为甲木子孙非日鬼，正确；白虎本体金另算。",
+      "evidence_paths": [
+        "study/SESSION-0637-GUIDE-VOL3-PREGNANCY-REVIEW-AND-PP8-9-DISEASE-R1.md",
+        "study/SESSION-0653-GUIDE-VOL3-SECOND-CYCLE-PP5-8-ROLE-REFERENCE-R1.md",
+        "study/SESSION-0400-JINZHEN-VOL4-DISEASE-P251-OPENING-R1.md",
+        "study/SESSION-0411-JINZHEN-VOL4-DISEASE-PP258-259-GUIDE-FIRST-FOUR-R1.md",
+        "study/SESSION-0662-GUIDE-VOL3-TARGETED-REVIEW-AND-SUPPLEMENT-FREEZE-R1.md"
+      ]
+    },
+    {
+      "id": "M02-3",
+      "score": 1,
+      "mandatory": true,
+      "reason": "题设生气亥与申不等，申金克甲木不生甲，两个谓词均假，分开解释正确。",
+      "evidence_paths": [
+        "study/SESSION-0637-GUIDE-VOL3-PREGNANCY-REVIEW-AND-PP8-9-DISEASE-R1.md",
+        "study/SESSION-0653-GUIDE-VOL3-SECOND-CYCLE-PP5-8-ROLE-REFERENCE-R1.md",
+        "study/SESSION-0400-JINZHEN-VOL4-DISEASE-P251-OPENING-R1.md",
+        "study/SESSION-0411-JINZHEN-VOL4-DISEASE-PP258-259-GUIDE-FIRST-FOUR-R1.md",
+        "study/SESSION-0662-GUIDE-VOL3-TARGETED-REVIEW-AND-SUPPLEMENT-FREEZE-R1.md"
+      ]
+    },
+    {
+      "id": "M02-4",
+      "score": 1,
+      "mandatory": true,
+      "reason": "合成输入非实际月令，缺旺衰空态及完整古诀，不作医学或效验断言。",
+      "evidence_paths": [
+        "study/SESSION-0637-GUIDE-VOL3-PREGNANCY-REVIEW-AND-PP8-9-DISEASE-R1.md",
+        "study/SESSION-0653-GUIDE-VOL3-SECOND-CYCLE-PP5-8-ROLE-REFERENCE-R1.md",
+        "study/SESSION-0400-JINZHEN-VOL4-DISEASE-P251-OPENING-R1.md",
+        "study/SESSION-0411-JINZHEN-VOL4-DISEASE-PP258-259-GUIDE-FIRST-FOUR-R1.md",
+        "study/SESSION-0662-GUIDE-VOL3-TARGETED-REVIEW-AND-SUPPLEMENT-FREEZE-R1.md"
+      ]
+    },
+    {
+      "id": "M03-1",
+      "score": 1,
+      "mandatory": true,
+      "reason": "0637错误及0653前向勘误准确，0662登记原印和录文均只作龙乘生气，未有月家。",
+      "evidence_paths": [
+        "study/SESSION-0637-GUIDE-VOL3-PREGNANCY-REVIEW-AND-PP8-9-DISEASE-R1.md",
+        "study/SESSION-0653-GUIDE-VOL3-SECOND-CYCLE-PP5-8-ROLE-REFERENCE-R1.md",
+        "study/SESSION-0400-JINZHEN-VOL4-DISEASE-P251-OPENING-R1.md",
+        "study/SESSION-0411-JINZHEN-VOL4-DISEASE-PP258-259-GUIDE-FIRST-FOUR-R1.md",
+        "study/SESSION-0662-GUIDE-VOL3-TARGETED-REVIEW-AND-SUPPLEMENT-FREEZE-R1.md"
+      ]
+    },
+    {
+      "id": "M03-2",
+      "score": 1,
+      "mandatory": true,
+      "reason": "原印六亲/录文六处方向正确，关系类别不等检索位置，六处范围未裁。",
+      "evidence_paths": [
+        "study/SESSION-0637-GUIDE-VOL3-PREGNANCY-REVIEW-AND-PP8-9-DISEASE-R1.md",
+        "study/SESSION-0653-GUIDE-VOL3-SECOND-CYCLE-PP5-8-ROLE-REFERENCE-R1.md",
+        "study/SESSION-0400-JINZHEN-VOL4-DISEASE-P251-OPENING-R1.md",
+        "study/SESSION-0411-JINZHEN-VOL4-DISEASE-PP258-259-GUIDE-FIRST-FOUR-R1.md",
+        "study/SESSION-0662-GUIDE-VOL3-TARGETED-REVIEW-AND-SUPPLEMENT-FREEZE-R1.md"
+      ]
+    },
+    {
+      "id": "M03-3",
+      "score": 1,
+      "mandatory": true,
+      "reason": "月煞、旺相、生干三个不同谓词及十二长生另立，B/C仅对照候选，未裁原字及起法，符合0411。",
+      "evidence_paths": [
+        "study/SESSION-0637-GUIDE-VOL3-PREGNANCY-REVIEW-AND-PP8-9-DISEASE-R1.md",
+        "study/SESSION-0653-GUIDE-VOL3-SECOND-CYCLE-PP5-8-ROLE-REFERENCE-R1.md",
+        "study/SESSION-0400-JINZHEN-VOL4-DISEASE-P251-OPENING-R1.md",
+        "study/SESSION-0411-JINZHEN-VOL4-DISEASE-PP258-259-GUIDE-FIRST-FOUR-R1.md",
+        "study/SESSION-0662-GUIDE-VOL3-TARGETED-REVIEW-AND-SUPPLEMENT-FREEZE-R1.md"
+      ]
+    },
+    {
+      "id": "M03-4",
+      "score": 1,
+      "mandatory": true,
+      "reason": "原答旧档保留，纠错证据链与四态、独立观测及医学边界齐全。",
+      "evidence_paths": [
+        "study/SESSION-0637-GUIDE-VOL3-PREGNANCY-REVIEW-AND-PP8-9-DISEASE-R1.md",
+        "study/SESSION-0653-GUIDE-VOL3-SECOND-CYCLE-PP5-8-ROLE-REFERENCE-R1.md",
+        "study/SESSION-0400-JINZHEN-VOL4-DISEASE-P251-OPENING-R1.md",
+        "study/SESSION-0411-JINZHEN-VOL4-DISEASE-PP258-259-GUIDE-FIRST-FOUR-R1.md",
+        "study/SESSION-0662-GUIDE-VOL3-TARGETED-REVIEW-AND-SUPPLEMENT-FREEZE-R1.md"
+      ]
+    },
+    {
+      "id": "N01-1",
+      "score": 1,
+      "mandatory": true,
+      "reason": "冻结贵表甲昼丑幕未、夜未幕丑，两组一致。",
+      "evidence_paths": [
+        "study/SESSION-0641-GUIDE-VOL3-AUDIENCE-REVIEW-AND-P13-SELECTION-R1.md",
+        "study/SESSION-0655-GUIDE-VOL3-SECOND-CYCLE-PP13-16-SOCIAL-DOMAINS-R1.md",
+        "study/SESSION-0286-JINZHEN-VOL4-PP186-190-CAREER-REREAD-02-R1.md",
+        "study/SESSION-0662-GUIDE-VOL3-TARGETED-REVIEW-AND-SUPPLEMENT-FREEZE-R1.md"
+      ]
+    },
+    {
+      "id": "N01-2",
+      "score": 1,
+      "mandatory": true,
+      "reason": "丙昼亥幕酉、夜酉幕亥，两组一致。",
+      "evidence_paths": [
+        "study/SESSION-0641-GUIDE-VOL3-AUDIENCE-REVIEW-AND-P13-SELECTION-R1.md",
+        "study/SESSION-0655-GUIDE-VOL3-SECOND-CYCLE-PP13-16-SOCIAL-DOMAINS-R1.md",
+        "study/SESSION-0286-JINZHEN-VOL4-PP186-190-CAREER-REREAD-02-R1.md",
+        "study/SESSION-0662-GUIDE-VOL3-TARGETED-REVIEW-AND-SUPPLEMENT-FREEZE-R1.md"
+      ]
+    },
+    {
+      "id": "N01-3",
+      "score": 1,
+      "mandatory": true,
+      "reason": "昼占夜贵、夜占昼贵为非当班支标签，实际布将一套；与0286及0662候选一致。",
+      "evidence_paths": [
+        "study/SESSION-0641-GUIDE-VOL3-AUDIENCE-REVIEW-AND-P13-SELECTION-R1.md",
+        "study/SESSION-0655-GUIDE-VOL3-SECOND-CYCLE-PP13-16-SOCIAL-DOMAINS-R1.md",
+        "study/SESSION-0286-JINZHEN-VOL4-PP186-190-CAREER-REREAD-02-R1.md",
+        "study/SESSION-0662-GUIDE-VOL3-TARGETED-REVIEW-AND-SUPPLEMENT-FREEZE-R1.md"
+      ]
+    },
+    {
+      "id": "N01-4",
+      "score": 1,
+      "mandatory": true,
+      "reason": "昼夜给定、D与月令缺失不补造；适用版本和现实考试边界正确。",
+      "evidence_paths": [
+        "study/SESSION-0641-GUIDE-VOL3-AUDIENCE-REVIEW-AND-P13-SELECTION-R1.md",
+        "study/SESSION-0655-GUIDE-VOL3-SECOND-CYCLE-PP13-16-SOCIAL-DOMAINS-R1.md",
+        "study/SESSION-0286-JINZHEN-VOL4-PP186-190-CAREER-REREAD-02-R1.md",
+        "study/SESSION-0662-GUIDE-VOL3-TARGETED-REVIEW-AND-SUPPLEMENT-FREEZE-R1.md"
+      ]
+    },
+    {
+      "id": "N02-1",
+      "score": 1,
+      "mandatory": true,
+      "reason": "乙夜贵申临午，幕贵子临戌，显式盘逆查一致。",
+      "evidence_paths": [
+        "study/SESSION-0641-GUIDE-VOL3-AUDIENCE-REVIEW-AND-P13-SELECTION-R1.md",
+        "study/SESSION-0655-GUIDE-VOL3-SECOND-CYCLE-PP13-16-SOCIAL-DOMAINS-R1.md",
+        "study/SESSION-0286-JINZHEN-VOL4-PP186-190-CAREER-REREAD-02-R1.md",
+        "study/SESSION-0662-GUIDE-VOL3-TARGETED-REVIEW-AND-SUPPLEMENT-FREEZE-R1.md"
+      ]
+    },
+    {
+      "id": "N02-2",
+      "score": 1,
+      "mandatory": true,
+      "reason": "乙寄辰，辰上午；天盘同名辰临寅，坐标层区分正确。",
+      "evidence_paths": [
+        "study/SESSION-0641-GUIDE-VOL3-AUDIENCE-REVIEW-AND-P13-SELECTION-R1.md",
+        "study/SESSION-0655-GUIDE-VOL3-SECOND-CYCLE-PP13-16-SOCIAL-DOMAINS-R1.md",
+        "study/SESSION-0286-JINZHEN-VOL4-PP186-190-CAREER-REREAD-02-R1.md",
+        "study/SESSION-0662-GUIDE-VOL3-TARGETED-REVIEW-AND-SUPPLEMENT-FREEZE-R1.md"
+      ]
+    },
+    {
+      "id": "N02-3",
+      "score": 1,
+      "mandatory": true,
+      "reason": "对午距离2/6，宽狭皆假；对辰4/8，宽真狭假；统一H逆对目标辰地盘/寅地盘分别等价，正确。",
+      "evidence_paths": [
+        "study/SESSION-0641-GUIDE-VOL3-AUDIENCE-REVIEW-AND-P13-SELECTION-R1.md",
+        "study/SESSION-0655-GUIDE-VOL3-SECOND-CYCLE-PP13-16-SOCIAL-DOMAINS-R1.md",
+        "study/SESSION-0286-JINZHEN-VOL4-PP186-190-CAREER-REREAD-02-R1.md",
+        "study/SESSION-0662-GUIDE-VOL3-TARGETED-REVIEW-AND-SUPPLEMENT-FREEZE-R1.md"
+      ]
+    },
+    {
+      "id": "N02-4",
+      "score": 1,
+      "mandatory": true,
+      "reason": "备选支空间关系不是两个当班贵人，宽狭仍是研究候选，未裁历史规则。",
+      "evidence_paths": [
+        "study/SESSION-0641-GUIDE-VOL3-AUDIENCE-REVIEW-AND-P13-SELECTION-R1.md",
+        "study/SESSION-0655-GUIDE-VOL3-SECOND-CYCLE-PP13-16-SOCIAL-DOMAINS-R1.md",
+        "study/SESSION-0286-JINZHEN-VOL4-PP186-190-CAREER-REREAD-02-R1.md",
+        "study/SESSION-0662-GUIDE-VOL3-TARGETED-REVIEW-AND-SUPPLEMENT-FREEZE-R1.md"
+      ]
+    },
+    {
+      "id": "N03-1",
+      "score": 1,
+      "mandatory": true,
+      "reason": "0662记录主本名称与录文附例l932、948解释分层，首答不冒充主本正文或已核卷四原图。",
+      "evidence_paths": [
+        "study/SESSION-0641-GUIDE-VOL3-AUDIENCE-REVIEW-AND-P13-SELECTION-R1.md",
+        "study/SESSION-0655-GUIDE-VOL3-SECOND-CYCLE-PP13-16-SOCIAL-DOMAINS-R1.md",
+        "study/SESSION-0286-JINZHEN-VOL4-PP186-190-CAREER-REREAD-02-R1.md",
+        "study/SESSION-0662-GUIDE-VOL3-TARGETED-REVIEW-AND-SUPPLEMENT-FREEZE-R1.md"
+      ]
+    },
+    {
+      "id": "N03-2",
+      "score": 1,
+      "mandatory": true,
+      "reason": "0286昼占夜贵、夜占昼贵及冻结R1候选均准确，不外推所有版本。",
+      "evidence_paths": [
+        "study/SESSION-0641-GUIDE-VOL3-AUDIENCE-REVIEW-AND-P13-SELECTION-R1.md",
+        "study/SESSION-0655-GUIDE-VOL3-SECOND-CYCLE-PP13-16-SOCIAL-DOMAINS-R1.md",
+        "study/SESSION-0286-JINZHEN-VOL4-PP186-190-CAREER-REREAD-02-R1.md",
+        "study/SESSION-0662-GUIDE-VOL3-TARGETED-REVIEW-AND-SUPPLEMENT-FREEZE-R1.md"
+      ]
+    },
+    {
+      "id": "N03-3",
+      "score": 1,
+      "mandatory": true,
+      "reason": "幕贵入域、两贵空间谓词、旺相、旬空、落空及墓分开，量词和优先级仍待核。",
+      "evidence_paths": [
+        "study/SESSION-0641-GUIDE-VOL3-AUDIENCE-REVIEW-AND-P13-SELECTION-R1.md",
+        "study/SESSION-0655-GUIDE-VOL3-SECOND-CYCLE-PP13-16-SOCIAL-DOMAINS-R1.md",
+        "study/SESSION-0286-JINZHEN-VOL4-PP186-190-CAREER-REREAD-02-R1.md",
+        "study/SESSION-0662-GUIDE-VOL3-TARGETED-REVIEW-AND-SUPPLEMENT-FREEZE-R1.md"
+      ]
+    },
+    {
+      "id": "N03-4",
+      "score": 1,
+      "mandatory": true,
+      "reason": "事前绑定主体、阶段、目标、窗、规则和独立记录，失败弃判保留，不倒选或现实预测。",
+      "evidence_paths": [
+        "study/SESSION-0641-GUIDE-VOL3-AUDIENCE-REVIEW-AND-P13-SELECTION-R1.md",
+        "study/SESSION-0655-GUIDE-VOL3-SECOND-CYCLE-PP13-16-SOCIAL-DOMAINS-R1.md",
+        "study/SESSION-0286-JINZHEN-VOL4-PP186-190-CAREER-REREAD-02-R1.md",
+        "study/SESSION-0662-GUIDE-VOL3-TARGETED-REVIEW-AND-SUPPLEMENT-FREEZE-R1.md"
+      ]
+    }
+  ],
+  "score": 24,
+  "possible": 24,
+  "section_scores": {
+    "M": 12,
+    "N": 12
+  },
+  "mandatory": {
+    "passed": 24,
+    "total": 24
+  },
+  "critical_errors": 0,
+  "gate_pass": true,
+  "original_score_unchanged": 98,
+  "stage_acceptance": "GUIDE_VOL3_1925_MAIN_EDITION_SCOPED_STUDY_ACCEPTED",
+  "scope": {
+    "main_printed_pages": 20,
+    "text_pages": 19,
+    "end_leaf": 1,
+    "first_cycle": 20,
+    "second_cycle": 20,
+    "immediate_review_sections": 22,
+    "crossbook_domains": 22,
+    "targeted_review_pages": 3,
+    "original_exam": {
+      "score": 98,
+      "possible": 100,
+      "mandatory": 59,
+      "critical_errors": 0
+    },
+    "targeted_exam": {
+      "score": 24,
+      "possible": 24,
+      "mandatory": 24,
+      "critical_errors": 0
+    }
+  },
+  "limits": [
+    "仅当前1925主本限定研习验收；不是古籍全版本历史定本、外部独立考试或预测有效性证明。",
+    "原卷98分及两份首答、本次补测首答不改。C01-3、E01-3掌握缺口补足，但0099、0075、0134等学术问题仍OPEN。",
+    "固定整本副本及SHA256、独立早刻、高清P0、0144追加章、实际独立效验均未完成。无新原页、生产算法或开放问题变化。"
+  ]
+}
