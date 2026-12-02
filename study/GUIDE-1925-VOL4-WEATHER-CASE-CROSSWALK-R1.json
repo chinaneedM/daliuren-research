@@ -1,0 +1,739 @@
+{
+  "schema": "DLR-GUIDE-VOL4-WEATHER-CASE-CROSSWALK-R1",
+  "source": "DLR-SRC-0002",
+  "main_witness": "DLR-WIT-0869",
+  "date": "2026-12-02",
+  "source_pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "scope": "天时正文至地理标题前；p5其余未研",
+  "entries": [
+    {
+      "case": 1,
+      "day": "己巳",
+      "hour": "乙丑",
+      "month_general": "戌",
+      "expected": "寅亥申",
+      "expectedG": [
+        "天空",
+        "六合",
+        "贵人"
+      ],
+      "pages": [
+        1,
+        2
+      ],
+      "session": 665,
+      "review": 666,
+      "orig": "戊寅三月己巳日",
+      "date": null,
+      "date_status": "1638候选，具体历日待核",
+      "domain": "weather",
+      "target": "风起、出旬小雨/大雨",
+      "reported": "有验概括语，无逐日观测",
+      "feedback_class": "GENERAL_ASSERTION",
+      "variant": "无新增实质输入异文；出旬空态及休气未裁",
+      "offset": 9,
+      "day_night": "NIGHT",
+      "noble": "申",
+      "noble_earth": "亥",
+      "dir": 1,
+      "gate": "YAOKE_HAO_SHI",
+      "normalized_sources": 4,
+      "lower_candidates": [],
+      "upper_candidates": [],
+      "lessons": [
+        {
+          "upper": "辰",
+          "lower": "己",
+          "general": "太常"
+        },
+        {
+          "upper": "丑",
+          "lower": "辰",
+          "general": "青龙"
+        },
+        {
+          "upper": "寅",
+          "lower": "巳",
+          "general": "天空"
+        },
+        {
+          "upper": "亥",
+          "lower": "寅",
+          "general": "六合"
+        }
+      ],
+      "void": [
+        "戌",
+        "亥"
+      ],
+      "fallen": [
+        "未",
+        "申"
+      ],
+      "transmissions": [
+        {
+          "branch": "寅",
+          "general": "天空",
+          "xun_stem": "丙",
+          "xun_void": false,
+          "fallen_void": false
+        },
+        {
+          "branch": "亥",
+          "general": "六合",
+          "xun_stem": null,
+          "xun_void": true,
+          "fallen_void": false
+        },
+        {
+          "branch": "申",
+          "general": "贵人",
+          "xun_stem": "壬",
+          "xun_void": false,
+          "fallen_void": true
+        }
+      ],
+      "chen_earth": "未",
+      "water_in_transmissions": true,
+      "independent_prediction_validation": false
+    },
+    {
+      "case": 2,
+      "day": "丁酉",
+      "hour": "癸卯",
+      "month_general": "丑",
+      "expected": "丑巳巳",
+      "expectedG": [
+        "朱雀",
+        "天空",
+        "天空"
+      ],
+      "pages": [
+        2
+      ],
+      "session": 666,
+      "review": 667,
+      "orig": "丁丑十二月丁酉日",
+      "date": null,
+      "date_status": "1637候选年，具体历日待核",
+      "domain": "weather",
+      "target": "次日无雪有日色，庚日未时暴风",
+      "reported": "故有此应，未独列观测",
+      "feedback_class": "GENERAL_ASSERTION",
+      "variant": "禽数/会数；日出/日所",
+      "offset": 10,
+      "day_night": "DAY",
+      "noble": "亥",
+      "noble_earth": "丑",
+      "dir": 1,
+      "gate": "BIEZE",
+      "normalized_sources": 3,
+      "lower_candidates": [],
+      "upper_candidates": [],
+      "lessons": [
+        {
+          "upper": "巳",
+          "lower": "丁",
+          "general": "天空"
+        },
+        {
+          "upper": "卯",
+          "lower": "巳",
+          "general": "勾陈"
+        },
+        {
+          "upper": "未",
+          "lower": "酉",
+          "general": "太常"
+        },
+        {
+          "upper": "巳",
+          "lower": "未",
+          "general": "天空"
+        }
+      ],
+      "void": [
+        "辰",
+        "巳"
+      ],
+      "fallen": [
+        "寅",
+        "卯"
+      ],
+      "transmissions": [
+        {
+          "branch": "丑",
+          "general": "朱雀",
+          "xun_stem": "辛",
+          "xun_void": false,
+          "fallen_void": false
+        },
+        {
+          "branch": "巳",
+          "general": "天空",
+          "xun_stem": null,
+          "xun_void": true,
+          "fallen_void": false
+        },
+        {
+          "branch": "巳",
+          "general": "天空",
+          "xun_stem": null,
+          "xun_void": true,
+          "fallen_void": false
+        }
+      ],
+      "chen_earth": "午",
+      "water_in_transmissions": false,
+      "independent_prediction_validation": false
+    },
+    {
+      "case": 3,
+      "day": "甲申",
+      "hour": "癸酉",
+      "month_general": "子",
+      "expected": "申亥寅",
+      "expectedG": [
+        "腾蛇",
+        "勾陈",
+        "白虎"
+      ],
+      "pages": [
+        2,
+        3
+      ],
+      "session": 667,
+      "review": 668,
+      "orig": "甲申十二月甲申日",
+      "date": "1645-01-27",
+      "date_status": "既有朔日及公历对照支持，精确交将未核",
+      "domain": "weather",
+      "target": "当晚、元旦有雪",
+      "reported": null,
+      "feedback_class": "NO_SEPARATE_REPORT",
+      "variant": "双雪头词义及冲破定义待核",
+      "offset": 3,
+      "day_night": "NIGHT",
+      "noble": "未",
+      "noble_earth": "辰",
+      "dir": 1,
+      "gate": "DIRECT_UNIQUE",
+      "normalized_sources": 4,
+      "lower_candidates": [
+        "申"
+      ],
+      "upper_candidates": [],
+      "lessons": [
+        {
+          "upper": "巳",
+          "lower": "甲",
+          "general": "太阴"
+        },
+        {
+          "upper": "申",
+          "lower": "巳",
+          "general": "腾蛇"
+        },
+        {
+          "upper": "亥",
+          "lower": "申",
+          "general": "勾陈"
+        },
+        {
+          "upper": "寅",
+          "lower": "亥",
+          "general": "白虎"
+        }
+      ],
+      "void": [
+        "午",
+        "未"
+      ],
+      "fallen": [
+        "酉",
+        "戌"
+      ],
+      "transmissions": [
+        {
+          "branch": "申",
+          "general": "腾蛇",
+          "xun_stem": "甲",
+          "xun_void": false,
+          "fallen_void": false
+        },
+        {
+          "branch": "亥",
+          "general": "勾陈",
+          "xun_stem": "丁",
+          "xun_void": false,
+          "fallen_void": false
+        },
+        {
+          "branch": "寅",
+          "general": "白虎",
+          "xun_stem": "庚",
+          "xun_void": false,
+          "fallen_void": false
+        }
+      ],
+      "chen_earth": "丑",
+      "water_in_transmissions": true,
+      "independent_prediction_validation": false
+    },
+    {
+      "case": 4,
+      "day": "甲戌",
+      "hour": "辛未",
+      "month_general": "申",
+      "expected": "辰巳午",
+      "expectedG": [
+        "六合",
+        "勾陈",
+        "青龙"
+      ],
+      "pages": [
+        3,
+        4
+      ],
+      "session": 668,
+      "review": 669,
+      "orig": "庚寅五月甲戌日",
+      "date": "1650-06-20",
+      "date_status": "既有朔闰表及现代黄经候选支持五月",
+      "domain": "weather",
+      "target": "次日必雨、六日后连雨",
+      "reported": "果六日后连雨；无次日独列反馈",
+      "feedback_class": "EXPLICIT_BOOK_REPORT",
+      "variant": "原印五月/赵氏正月，原盘申将支持五月",
+      "offset": 1,
+      "day_night": "DAY",
+      "noble": "丑",
+      "noble_earth": "子",
+      "dir": 1,
+      "gate": "BIYONG",
+      "normalized_sources": 4,
+      "lower_candidates": [
+        "辰",
+        "亥"
+      ],
+      "upper_candidates": [],
+      "lessons": [
+        {
+          "upper": "卯",
+          "lower": "甲",
+          "general": "朱雀"
+        },
+        {
+          "upper": "辰",
+          "lower": "卯",
+          "general": "六合"
+        },
+        {
+          "upper": "亥",
+          "lower": "戌",
+          "general": "太阴"
+        },
+        {
+          "upper": "子",
+          "lower": "亥",
+          "general": "天后"
+        }
+      ],
+      "void": [
+        "申",
+        "酉"
+      ],
+      "fallen": [
+        "酉",
+        "戌"
+      ],
+      "transmissions": [
+        {
+          "branch": "辰",
+          "general": "六合",
+          "xun_stem": "庚",
+          "xun_void": false,
+          "fallen_void": false
+        },
+        {
+          "branch": "巳",
+          "general": "勾陈",
+          "xun_stem": "辛",
+          "xun_void": false,
+          "fallen_void": false
+        },
+        {
+          "branch": "午",
+          "general": "青龙",
+          "xun_stem": "壬",
+          "xun_void": false,
+          "fallen_void": false
+        }
+      ],
+      "chen_earth": "卯",
+      "water_in_transmissions": false,
+      "independent_prediction_validation": false
+    },
+    {
+      "case": 5,
+      "day": "甲寅",
+      "hour": "丁卯",
+      "month_general": "申",
+      "expected": "子巳戌",
+      "expectedG": [
+        "腾蛇",
+        "太常",
+        "六合"
+      ],
+      "pages": [
+        4
+      ],
+      "session": 669,
+      "review": 670,
+      "orig": "庚寅五月甲寅日",
+      "date": "1650-05-31",
+      "date_status": "既有朔闰表及现代黄经候选支持",
+      "domain": "weather",
+      "target": "当日风，夜子时微雨",
+      "reported": null,
+      "feedback_class": "NO_SEPARATE_REPORT",
+      "variant": "原印中传太常/赵氏断语白虎，盘均太常",
+      "offset": 5,
+      "day_night": "DAY",
+      "noble": "丑",
+      "noble_earth": "申",
+      "dir": -1,
+      "gate": "BIYONG",
+      "normalized_sources": 2,
+      "lower_candidates": [
+        "未",
+        "子"
+      ],
+      "upper_candidates": [],
+      "lessons": [
+        {
+          "upper": "未",
+          "lower": "甲",
+          "general": "天空"
+        },
+        {
+          "upper": "子",
+          "lower": "未",
+          "general": "腾蛇"
+        },
+        {
+          "upper": "未",
+          "lower": "寅",
+          "general": "天空"
+        },
+        {
+          "upper": "子",
+          "lower": "未",
+          "general": "腾蛇"
+        }
+      ],
+      "void": [
+        "子",
+        "丑"
+      ],
+      "fallen": [
+        "巳",
+        "午"
+      ],
+      "transmissions": [
+        {
+          "branch": "子",
+          "general": "腾蛇",
+          "xun_stem": null,
+          "xun_void": true,
+          "fallen_void": false
+        },
+        {
+          "branch": "巳",
+          "general": "太常",
+          "xun_stem": "丁",
+          "xun_void": false,
+          "fallen_void": true
+        },
+        {
+          "branch": "戌",
+          "general": "六合",
+          "xun_stem": "壬",
+          "xun_void": false,
+          "fallen_void": false
+        }
+      ],
+      "chen_earth": "亥",
+      "water_in_transmissions": true,
+      "independent_prediction_validation": false
+    },
+    {
+      "case": 6,
+      "day": "己丑",
+      "hour": "庚午",
+      "month_general": "申",
+      "expected": "卯巳未",
+      "expectedG": [
+        "玄武",
+        "白虎",
+        "青龙"
+      ],
+      "pages": [
+        4,
+        5
+      ],
+      "session": 670,
+      "review": 671,
+      "orig": "甲申五月乙丑日",
+      "date": "1644-06-06",
+      "date_status": "己丑校勘候选；历日、时干、原盘支持",
+      "domain": "historical_political_omen",
+      "target": "传统日晕征兆解释：福王政权兴衰",
+      "reported": "福藩登位一载而失国；独立史实旁证非事前断语证据",
+      "feedback_class": "EXPLICIT_BOOK_REPORT_WITH_HISTORICAL_CORROBORATION_ONLY",
+      "variant": "题面乙丑/盘己，网络己丑；末遁及分野待核",
+      "offset": 2,
+      "day_night": "DAY",
+      "noble": "子",
+      "noble_earth": "戌",
+      "dir": -1,
+      "gate": "DIRECT_UNIQUE",
+      "normalized_sources": 4,
+      "lower_candidates": [],
+      "upper_candidates": [
+        "卯"
+      ],
+      "lessons": [
+        {
+          "upper": "酉",
+          "lower": "己",
+          "general": "六合"
+        },
+        {
+          "upper": "亥",
+          "lower": "酉",
+          "general": "腾蛇"
+        },
+        {
+          "upper": "卯",
+          "lower": "丑",
+          "general": "玄武"
+        },
+        {
+          "upper": "巳",
+          "lower": "卯",
+          "general": "白虎"
+        }
+      ],
+      "void": [
+        "午",
+        "未"
+      ],
+      "fallen": [
+        "申",
+        "酉"
+      ],
+      "transmissions": [
+        {
+          "branch": "卯",
+          "general": "玄武",
+          "xun_stem": "辛",
+          "xun_void": false,
+          "fallen_void": false
+        },
+        {
+          "branch": "巳",
+          "general": "白虎",
+          "xun_stem": "癸",
+          "xun_void": false,
+          "fallen_void": false
+        },
+        {
+          "branch": "未",
+          "general": "青龙",
+          "xun_stem": null,
+          "xun_void": true,
+          "fallen_void": false
+        }
+      ],
+      "chen_earth": "寅",
+      "water_in_transmissions": false,
+      "independent_prediction_validation": false
+    }
+  ],
+  "comparison": {
+    "counts_transmission_occurrences": {
+      "real": 11,
+      "xun": 5,
+      "fallen": 2,
+      "both": 0
+    },
+    "ordinary_adjacent_edges": [
+      {
+        "case": 1,
+        "previous": "寅",
+        "next": "亥",
+        "previous_xun": false,
+        "next_fallen": false
+      },
+      {
+        "case": 1,
+        "previous": "亥",
+        "next": "申",
+        "previous_xun": true,
+        "next_fallen": true
+      },
+      {
+        "case": 3,
+        "previous": "申",
+        "next": "亥",
+        "previous_xun": false,
+        "next_fallen": false
+      },
+      {
+        "case": 3,
+        "previous": "亥",
+        "next": "寅",
+        "previous_xun": false,
+        "next_fallen": false
+      },
+      {
+        "case": 4,
+        "previous": "辰",
+        "next": "巳",
+        "previous_xun": false,
+        "next_fallen": false
+      },
+      {
+        "case": 4,
+        "previous": "巳",
+        "next": "午",
+        "previous_xun": false,
+        "next_fallen": false
+      },
+      {
+        "case": 5,
+        "previous": "子",
+        "next": "巳",
+        "previous_xun": true,
+        "next_fallen": true
+      },
+      {
+        "case": 5,
+        "previous": "巳",
+        "next": "戌",
+        "previous_xun": false,
+        "next_fallen": false
+      },
+      {
+        "case": 6,
+        "previous": "卯",
+        "next": "巳",
+        "previous_xun": false,
+        "next_fallen": false
+      },
+      {
+        "case": 6,
+        "previous": "巳",
+        "next": "未",
+        "previous_xun": false,
+        "next_fallen": false
+      }
+    ],
+    "weather_cases_with_water": [
+      1,
+      3,
+      5
+    ],
+    "weather_cases_with_void": [
+      1,
+      2,
+      5
+    ],
+    "feedback_classes": {
+      "GENERAL_ASSERTION": 2,
+      "NO_SEPARATE_REPORT": 2,
+      "EXPLICIT_BOOK_REPORT": 1,
+      "EXPLICIT_BOOK_REPORT_WITH_HISTORICAL_CORROBORATION_ONLY": 1
+    },
+    "independently_validated_predictions": 0
+  },
+  "conflicts": [
+    {
+      "id": "W01",
+      "cases": [
+        2,
+        3
+      ],
+      "topic": "阴备主雨/阴极阳生",
+      "status": "OPEN_SCOPE_PRIORITY"
+    },
+    {
+      "id": "W02",
+      "cases": [
+        1,
+        3
+      ],
+      "topic": "罡加四季无云与未风伯/丑阴雪",
+      "status": "OPEN_SCOPE_PRIORITY"
+    },
+    {
+      "id": "W03",
+      "cases": [
+        1,
+        4,
+        5
+      ],
+      "topic": "水支、遁干、化气及竞争象",
+      "status": "OPEN_SELECTION"
+    },
+    {
+      "id": "W04",
+      "cases": [
+        1,
+        5
+      ],
+      "topic": "出旬/子时填实的尺度",
+      "status": "OPEN_TIMING"
+    },
+    {
+      "id": "W05",
+      "cases": [
+        2,
+        5
+      ],
+      "topic": "风伯风杀及固定支/神煞",
+      "status": "OPEN_SOURCE"
+    },
+    {
+      "id": "W06",
+      "cases": [
+        6
+      ],
+      "topic": "天象占与气象占的目标分离、干支角色",
+      "status": "OPEN_DOMAIN"
+    }
+  ],
+  "related_rules": [
+    "DLR-C3-R001",
+    "DLR-C3-R002",
+    "DLR-C3-R004",
+    "DLR-C3-R005",
+    "DLR-C3-R006",
+    "DLR-C3-R007",
+    "DLR-C3-R008"
+  ],
+  "limits": [
+    "复算按明确校勘候选及反推月将，非原题均明载",
+    "第1/2历日及所有精确历史交将未核",
+    "六例为同书案例，不是随机样本或独立预测验证",
+    "未重开金针私人原页或运行生产Python",
+    "未获得固定整本字节/SHA256、早刻高清"
+  ]
+}
