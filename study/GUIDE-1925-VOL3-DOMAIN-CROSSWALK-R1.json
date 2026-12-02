@@ -1,0 +1,861 @@
+{
+  "schema": "GUIDE_1925_VOL3_DOMAIN_CROSSWALK_R1",
+  "baseline_head": "d85837e901c4dc5541e8ee5fc474ee2ca494413c",
+  "source_id": "DLR-SRC-0002",
+  "source_scope": "1925文明书局国图主本卷三；印p1–20，PDF零基104–123，正文19页+卷终1页；非全版本",
+  "status": "RESEARCH_CANDIDATE_NOT_PRODUCTION",
+  "base_rule_indexes": [
+    "study/JINZHEN-C1-RULE-INDEX-R1.json",
+    "study/JINZHEN-C2-RULE-INDEX-DELTA-R1.json",
+    "study/JINZHEN-C3-RULE-INDEX-DELTA-R1.json"
+  ],
+  "counts": {
+    "domains": 22,
+    "groups": 6,
+    "first_unique_pages": 20,
+    "second_unique_pages": 20,
+    "immediate_review_sections": 22,
+    "prior_rule_families": 135,
+    "prior_concepts": 188
+  },
+  "first_page_completion": [
+    {
+      "start": 1,
+      "end": 1,
+      "session": "study/SESSION-0630-GUIDE-VOL3-PP1-2-WEATHER-DOMAIN-AND-REFERENCE-R1.md",
+      "witness": "DLR-WIT-0784"
+    },
+    {
+      "start": 2,
+      "end": 3,
+      "session": "study/SESSION-0631-GUIDE-VOL3-WEATHER-REVIEW-AND-PP2-4-HOUSE-R1.md",
+      "witness": "DLR-WIT-0786"
+    },
+    {
+      "start": 4,
+      "end": 4,
+      "session": "study/SESSION-0633-GUIDE-VOL3-GEOMANCY-REVIEW-AND-PP4-5-RELOCATION-R1.md",
+      "witness": "DLR-WIT-0790"
+    },
+    {
+      "start": 5,
+      "end": 5,
+      "session": "study/SESSION-0635-GUIDE-VOL3-INCENSE-REVIEW-AND-PP5-6-MARRIAGE-R1.md",
+      "witness": "DLR-WIT-0796"
+    },
+    {
+      "start": 6,
+      "end": 7,
+      "session": "study/SESSION-0636-GUIDE-VOL3-MARRIAGE-REVIEW-AND-PP6-8-PREGNANCY-R1.md",
+      "witness": "DLR-WIT-0800"
+    },
+    {
+      "start": 8,
+      "end": 8,
+      "session": "study/SESSION-0637-GUIDE-VOL3-PREGNANCY-REVIEW-AND-PP8-9-DISEASE-R1.md",
+      "witness": "DLR-WIT-0803"
+    },
+    {
+      "start": 9,
+      "end": 9,
+      "session": "study/SESSION-0638-GUIDE-VOL3-DISEASE-REVIEW-AND-PP9-10-DEPARTURE-R1.md",
+      "witness": "DLR-WIT-0805"
+    },
+    {
+      "start": 10,
+      "end": 11,
+      "session": "study/SESSION-0639-GUIDE-VOL3-DEPARTURE-REVIEW-AND-PP10-12-TRAVELLER-R1.md",
+      "witness": "DLR-WIT-0807"
+    },
+    {
+      "start": 12,
+      "end": 12,
+      "session": "study/SESSION-0640-GUIDE-VOL3-TRAVELLER-REVIEW-AND-P13-AUDIENCE-R1.md",
+      "witness": "DLR-WIT-0809"
+    },
+    {
+      "start": 13,
+      "end": 13,
+      "session": "study/SESSION-0641-GUIDE-VOL3-AUDIENCE-REVIEW-AND-P13-SELECTION-R1.md",
+      "witness": "DLR-WIT-0811"
+    },
+    {
+      "start": 14,
+      "end": 14,
+      "session": "study/SESSION-0643-GUIDE-VOL3-MARTIAL-REVIEW-AND-P14-OFFICIAL-APPOINTMENT-R1.md",
+      "witness": "DLR-WIT-0815"
+    },
+    {
+      "start": 15,
+      "end": 15,
+      "session": "study/SESSION-0645-GUIDE-VOL3-WEALTH-REVIEW-AND-PP15-16-TRADE-R1.md",
+      "witness": "DLR-WIT-0820"
+    },
+    {
+      "start": 16,
+      "end": 16,
+      "session": "study/SESSION-0646-GUIDE-VOL3-TRADE-REVIEW-AND-PP16-17-LITIGATION-R1.md",
+      "witness": "DLR-WIT-0823"
+    },
+    {
+      "start": 17,
+      "end": 17,
+      "session": "study/SESSION-0648-GUIDE-VOL3-CONCEALMENT-REVIEW-AND-P17-MISSING-PERSON-TEXT-R1.md",
+      "witness": "DLR-WIT-0828"
+    },
+    {
+      "start": 18,
+      "end": 18,
+      "session": "study/SESSION-0649-GUIDE-VOL3-MISSING-PERSON-REVIEW-AND-PP18-19-THEFT-TEXT-R1.md",
+      "witness": "DLR-WIT-0830"
+    },
+    {
+      "start": 19,
+      "end": 20,
+      "session": "study/SESSION-0651-GUIDE-VOL3-AGRICULTURE-REVIEW-LIVESTOCK-AND-END-R1.md",
+      "witness": "DLR-WIT-0834"
+    }
+  ],
+  "second_page_completion": [
+    {
+      "start": 1,
+      "end": 4,
+      "session": "study/SESSION-0652-GUIDE-VOL3-SECOND-CYCLE-PP1-4-REFERENCE-R1.md",
+      "witness": "DLR-WIT-0836"
+    },
+    {
+      "start": 5,
+      "end": 8,
+      "session": "study/SESSION-0653-GUIDE-VOL3-SECOND-CYCLE-PP5-8-ROLE-REFERENCE-R1.md",
+      "witness": "DLR-WIT-0838"
+    },
+    {
+      "start": 9,
+      "end": 12,
+      "session": "study/SESSION-0654-GUIDE-VOL3-SECOND-CYCLE-PP9-12-TRAVEL-PARITY-R1.md",
+      "witness": "DLR-WIT-0840"
+    },
+    {
+      "start": 13,
+      "end": 16,
+      "session": "study/SESSION-0655-GUIDE-VOL3-SECOND-CYCLE-PP13-16-SOCIAL-DOMAINS-R1.md",
+      "witness": "DLR-WIT-0842"
+    },
+    {
+      "start": 17,
+      "end": 20,
+      "session": "study/SESSION-0656-GUIDE-VOL3-SECOND-CYCLE-PP17-20-END-R1.md",
+      "witness": "DLR-WIT-0846"
+    }
+  ],
+  "domains": [
+    {
+      "id": "G1925-V3-D01",
+      "title": "天时",
+      "printed_page_start": 1,
+      "printed_page_end": 2,
+      "pdf_zero_based_start": 104,
+      "pdf_zero_based_end": 105,
+      "first_session": "study/SESSION-0630-GUIDE-VOL3-PP1-2-WEATHER-DOMAIN-AND-REFERENCE-R1.md",
+      "first_witness": "DLR-WIT-0784",
+      "immediate_review_session": "study/SESSION-0631-GUIDE-VOL3-WEATHER-REVIEW-AND-PP2-4-HOUSE-R1.md",
+      "immediate_review_witness": "DLR-WIT-0786",
+      "second_cycle_sessions": [
+        "study/SESSION-0652-GUIDE-VOL3-SECOND-CYCLE-PP1-4-REFERENCE-R1.md"
+      ],
+      "research_group": "自然与生产",
+      "question_axes": "晴雨、风、持续、应期",
+      "reference_or_conflict": "阴阳指向、支将坐标、合处与状态",
+      "crossbook_relation": "新独立专题",
+      "related_issue_ids": [
+        "DLR-OPEN-0129"
+      ],
+      "related_jinzhen_rule_ids": [
+        "DLR-C3-R004",
+        "DLR-C3-R005",
+        "DLR-C3-R007",
+        "DLR-C3-R008"
+      ],
+      "evidence_status": "ARCHIVED_PRIMARY_FACSIMILE_READING_AND_COMPARISON",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "implementation_status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "G1925-V3-D02",
+      "title": "阳宅",
+      "printed_page_start": 2,
+      "printed_page_end": 4,
+      "pdf_zero_based_start": 105,
+      "pdf_zero_based_end": 107,
+      "first_session": "study/SESSION-0631-GUIDE-VOL3-WEATHER-REVIEW-AND-PP2-4-HOUSE-R1.md",
+      "first_witness": "DLR-WIT-0786",
+      "immediate_review_session": "study/SESSION-0632-GUIDE-VOL3-HOUSE-REVIEW-AND-P4-GEOMANCY-R1.md",
+      "immediate_review_witness": "DLR-WIT-0787",
+      "second_cycle_sessions": [
+        "study/SESSION-0652-GUIDE-VOL3-SECOND-CYCLE-PP1-4-REFERENCE-R1.md"
+      ],
+      "research_group": "居住与环境",
+      "question_axes": "宅体、居住者、交易、入住",
+      "reference_or_conflict": "干支角色、邻位、对门及制化",
+      "crossbook_relation": "对应并补充",
+      "related_issue_ids": [
+        "DLR-OPEN-0059",
+        "DLR-OPEN-0060",
+        "DLR-OPEN-0061",
+        "DLR-OPEN-0062"
+      ],
+      "related_jinzhen_rule_ids": [
+        "DLR-C3-R013",
+        "DLR-C3-R014"
+      ],
+      "evidence_status": "ARCHIVED_PRIMARY_FACSIMILE_READING_AND_COMPARISON",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "implementation_status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "G1925-V3-D03",
+      "title": "阴地",
+      "printed_page_start": 4,
+      "printed_page_end": 4,
+      "pdf_zero_based_start": 107,
+      "pdf_zero_based_end": 107,
+      "first_session": "study/SESSION-0632-GUIDE-VOL3-HOUSE-REVIEW-AND-P4-GEOMANCY-R1.md",
+      "first_witness": "DLR-WIT-0787",
+      "immediate_review_session": "study/SESSION-0633-GUIDE-VOL3-GEOMANCY-REVIEW-AND-PP4-5-RELOCATION-R1.md",
+      "immediate_review_witness": "DLR-WIT-0790",
+      "second_cycle_sessions": [
+        "study/SESSION-0652-GUIDE-VOL3-SECOND-CYCLE-PP1-4-REFERENCE-R1.md"
+      ],
+      "research_group": "居住与环境",
+      "question_axes": "历史地形类象、坐向、适人评价",
+      "reference_or_conflict": "辰阴主山、龙虎、明堂、乘临分离",
+      "crossbook_relation": "对应并补充",
+      "related_issue_ids": [
+        "DLR-OPEN-0064",
+        "DLR-OPEN-0066",
+        "DLR-OPEN-0067"
+      ],
+      "related_jinzhen_rule_ids": [
+        "DLR-C3-R015"
+      ],
+      "evidence_status": "ARCHIVED_PRIMARY_FACSIMILE_READING_AND_COMPARISON",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "implementation_status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "G1925-V3-D04",
+      "title": "迁移",
+      "printed_page_start": 4,
+      "printed_page_end": 5,
+      "pdf_zero_based_start": 107,
+      "pdf_zero_based_end": 108,
+      "first_session": "study/SESSION-0633-GUIDE-VOL3-GEOMANCY-REVIEW-AND-PP4-5-RELOCATION-R1.md",
+      "first_witness": "DLR-WIT-0790",
+      "immediate_review_session": "study/SESSION-0634-GUIDE-VOL3-RELOCATION-REVIEW-AND-P5-INCENSE-R1.md",
+      "immediate_review_witness": "DLR-WIT-0793",
+      "second_cycle_sessions": [
+        "study/SESSION-0652-GUIDE-VOL3-SECOND-CYCLE-PP1-4-REFERENCE-R1.md",
+        "study/SESSION-0653-GUIDE-VOL3-SECOND-CYCLE-PP5-8-ROLE-REFERENCE-R1.md"
+      ],
+      "research_group": "居住与环境",
+      "question_axes": "迁动、目的、迁后利弊",
+      "reference_or_conflict": "旧新宅、动静及夹墓版本",
+      "crossbook_relation": "拆分既有家宅专题",
+      "related_issue_ids": [
+        "DLR-OPEN-0130"
+      ],
+      "related_jinzhen_rule_ids": [
+        "DLR-C3-R013",
+        "DLR-C3-R014",
+        "DLR-C3-R023"
+      ],
+      "evidence_status": "ARCHIVED_PRIMARY_FACSIMILE_READING_AND_COMPARISON",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "implementation_status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "G1925-V3-D05",
+      "title": "香火",
+      "printed_page_start": 5,
+      "printed_page_end": 5,
+      "pdf_zero_based_start": 108,
+      "pdf_zero_based_end": 108,
+      "first_session": "study/SESSION-0634-GUIDE-VOL3-RELOCATION-REVIEW-AND-P5-INCENSE-R1.md",
+      "first_witness": "DLR-WIT-0793",
+      "immediate_review_session": "study/SESSION-0635-GUIDE-VOL3-INCENSE-REVIEW-AND-PP5-6-MARRIAGE-R1.md",
+      "immediate_review_witness": "DLR-WIT-0796",
+      "second_cycle_sessions": [
+        "study/SESSION-0653-GUIDE-VOL3-SECOND-CYCLE-PP5-8-ROLE-REFERENCE-R1.md"
+      ],
+      "research_group": "人体与物象",
+      "question_axes": "历史供奉物品、材料、工艺",
+      "reference_or_conflict": "本体与乘支、克关系功能",
+      "crossbook_relation": "新独立专题",
+      "related_issue_ids": [
+        "DLR-OPEN-0131"
+      ],
+      "related_jinzhen_rule_ids": [
+        "DLR-C3-R003",
+        "DLR-C3-R004",
+        "DLR-C3-R005",
+        "DLR-C3-R007"
+      ],
+      "evidence_status": "ARCHIVED_PRIMARY_FACSIMILE_READING_AND_COMPARISON",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "implementation_status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "G1925-V3-D06",
+      "title": "婚姻",
+      "printed_page_start": 5,
+      "printed_page_end": 6,
+      "pdf_zero_based_start": 108,
+      "pdf_zero_based_end": 109,
+      "first_session": "study/SESSION-0635-GUIDE-VOL3-INCENSE-REVIEW-AND-PP5-6-MARRIAGE-R1.md",
+      "first_witness": "DLR-WIT-0796",
+      "immediate_review_session": "study/SESSION-0636-GUIDE-VOL3-MARRIAGE-REVIEW-AND-PP6-8-PREGNANCY-R1.md",
+      "immediate_review_witness": "DLR-WIT-0800",
+      "second_cycle_sessions": [
+        "study/SESSION-0653-GUIDE-VOL3-SECOND-CYCLE-PP5-8-ROLE-REFERENCE-R1.md"
+      ],
+      "research_group": "人际与家庭",
+      "question_axes": "认识、关系、承诺、成婚、后续",
+      "reference_or_conflict": "财官、年命、阴阳神、解离",
+      "crossbook_relation": "新增独立专题，金针仍有婚例",
+      "related_issue_ids": [
+        "DLR-OPEN-0036",
+        "DLR-OPEN-0045",
+        "DLR-OPEN-0132"
+      ],
+      "related_jinzhen_rule_ids": [
+        "DLR-C3-R001",
+        "DLR-C3-R002",
+        "DLR-C3-R007",
+        "DLR-C3-R008"
+      ],
+      "evidence_status": "ARCHIVED_PRIMARY_FACSIMILE_READING_AND_COMPARISON",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "implementation_status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "G1925-V3-D07",
+      "title": "孕产",
+      "printed_page_start": 6,
+      "printed_page_end": 8,
+      "pdf_zero_based_start": 109,
+      "pdf_zero_based_end": 111,
+      "first_session": "study/SESSION-0636-GUIDE-VOL3-MARRIAGE-REVIEW-AND-PP6-8-PREGNANCY-R1.md",
+      "first_witness": "DLR-WIT-0800",
+      "immediate_review_session": "study/SESSION-0637-GUIDE-VOL3-PREGNANCY-REVIEW-AND-PP8-9-DISEASE-R1.md",
+      "immediate_review_witness": "DLR-WIT-0803",
+      "second_cycle_sessions": [
+        "study/SESSION-0653-GUIDE-VOL3-SECOND-CYCLE-PP5-8-ROLE-REFERENCE-R1.md"
+      ],
+      "research_group": "人际与家庭",
+      "question_axes": "传统孕产阶段与母子角色",
+      "reference_or_conflict": "土胎、长生、阴阳备、各参照",
+      "crossbook_relation": "对应并补充",
+      "related_issue_ids": [
+        "DLR-OPEN-0068",
+        "DLR-OPEN-0069",
+        "DLR-OPEN-0070",
+        "DLR-OPEN-0071",
+        "DLR-OPEN-0072"
+      ],
+      "related_jinzhen_rule_ids": [
+        "DLR-C3-R016",
+        "DLR-C3-R017"
+      ],
+      "evidence_status": "ARCHIVED_PRIMARY_FACSIMILE_READING_AND_COMPARISON",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "implementation_status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "G1925-V3-D08",
+      "title": "疾病",
+      "printed_page_start": 8,
+      "printed_page_end": 9,
+      "pdf_zero_based_start": 111,
+      "pdf_zero_based_end": 112,
+      "first_session": "study/SESSION-0637-GUIDE-VOL3-PREGNANCY-REVIEW-AND-PP8-9-DISEASE-R1.md",
+      "first_witness": "DLR-WIT-0803",
+      "immediate_review_session": "study/SESSION-0638-GUIDE-VOL3-DISEASE-REVIEW-AND-PP9-10-DEPARTURE-R1.md",
+      "immediate_review_witness": "DLR-WIT-0805",
+      "second_cycle_sessions": [
+        "study/SESSION-0653-GUIDE-VOL3-SECOND-CYCLE-PP5-8-ROLE-REFERENCE-R1.md",
+        "study/SESSION-0654-GUIDE-VOL3-SECOND-CYCLE-PP9-12-TRAVEL-PARITY-R1.md"
+      ],
+      "research_group": "人体与物象",
+      "question_axes": "历史病类、重神、制化术语",
+      "reference_or_conflict": "六亲/六处、月家生气前向勘误、状态",
+      "crossbook_relation": "对应并补充",
+      "related_issue_ids": [
+        "DLR-OPEN-0099",
+        "DLR-OPEN-0100",
+        "DLR-OPEN-0101",
+        "DLR-OPEN-0102"
+      ],
+      "related_jinzhen_rule_ids": [
+        "DLR-C3-R026"
+      ],
+      "evidence_status": "ARCHIVED_PRIMARY_FACSIMILE_READING_AND_COMPARISON",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "implementation_status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "G1925-V3-D09",
+      "title": "出行",
+      "printed_page_start": 9,
+      "printed_page_end": 10,
+      "pdf_zero_based_start": 112,
+      "pdf_zero_based_end": 113,
+      "first_session": "study/SESSION-0638-GUIDE-VOL3-DISEASE-REVIEW-AND-PP9-10-DEPARTURE-R1.md",
+      "first_witness": "DLR-WIT-0805",
+      "immediate_review_session": "study/SESSION-0639-GUIDE-VOL3-DEPARTURE-REVIEW-AND-PP10-12-TRAVELLER-R1.md",
+      "immediate_review_witness": "DLR-WIT-0807",
+      "second_cycle_sessions": [
+        "study/SESSION-0654-GUIDE-VOL3-SECOND-CYCLE-PP9-12-TRAVEL-PARITY-R1.md"
+      ],
+      "research_group": "出行与历史事件",
+      "question_axes": "计划、启程、过程、到达",
+      "reference_or_conflict": "H(r)/逆查、空态、动静",
+      "crossbook_relation": "拆分行人相关主题",
+      "related_issue_ids": [
+        "DLR-OPEN-0133",
+        "DLR-OPEN-0087",
+        "DLR-OPEN-0088"
+      ],
+      "related_jinzhen_rule_ids": [
+        "DLR-C3-R023"
+      ],
+      "evidence_status": "ARCHIVED_PRIMARY_FACSIMILE_READING_AND_COMPARISON",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "implementation_status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "G1925-V3-D10",
+      "title": "行人",
+      "printed_page_start": 10,
+      "printed_page_end": 12,
+      "pdf_zero_based_start": 113,
+      "pdf_zero_based_end": 115,
+      "first_session": "study/SESSION-0639-GUIDE-VOL3-DEPARTURE-REVIEW-AND-PP10-12-TRAVELLER-R1.md",
+      "first_witness": "DLR-WIT-0807",
+      "immediate_review_session": "study/SESSION-0640-GUIDE-VOL3-TRAVELLER-REVIEW-AND-P13-AUDIENCE-R1.md",
+      "immediate_review_witness": "DLR-WIT-0809",
+      "second_cycle_sessions": [
+        "study/SESSION-0654-GUIDE-VOL3-SECOND-CYCLE-PP9-12-TRAVEL-PARITY-R1.md"
+      ],
+      "research_group": "出行与历史事件",
+      "question_axes": "联系、归意、行动、到达、会面",
+      "reference_or_conflict": "年命坐标、距离和时间粒度",
+      "crossbook_relation": "对应并补充",
+      "related_issue_ids": [
+        "DLR-OPEN-0086",
+        "DLR-OPEN-0087",
+        "DLR-OPEN-0088",
+        "DLR-OPEN-0089"
+      ],
+      "related_jinzhen_rule_ids": [
+        "DLR-C3-R023"
+      ],
+      "evidence_status": "ARCHIVED_PRIMARY_FACSIMILE_READING_AND_COMPARISON",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "implementation_status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "G1925-V3-D11",
+      "title": "趋谒",
+      "printed_page_start": 12,
+      "printed_page_end": 13,
+      "pdf_zero_based_start": 115,
+      "pdf_zero_based_end": 116,
+      "first_session": "study/SESSION-0640-GUIDE-VOL3-TRAVELLER-REVIEW-AND-P13-AUDIENCE-R1.md",
+      "first_witness": "DLR-WIT-0809",
+      "immediate_review_session": "study/SESSION-0641-GUIDE-VOL3-AUDIENCE-REVIEW-AND-P13-SELECTION-R1.md",
+      "immediate_review_witness": "DLR-WIT-0811",
+      "second_cycle_sessions": [
+        "study/SESSION-0654-GUIDE-VOL3-SECOND-CYCLE-PP9-12-TRAVEL-PARITY-R1.md",
+        "study/SESSION-0655-GUIDE-VOL3-SECOND-CYCLE-PP13-16-SOCIAL-DOMAINS-R1.md"
+      ],
+      "research_group": "社会与经济事务",
+      "question_axes": "接触、会见、承诺、协助、结果",
+      "reference_or_conflict": "二贵端点、旬首尾、条件",
+      "crossbook_relation": "拆分功名职业相关主题",
+      "related_issue_ids": [
+        "DLR-OPEN-0134"
+      ],
+      "related_jinzhen_rule_ids": [
+        "DLR-C3-R001",
+        "DLR-C3-R002",
+        "DLR-C3-R018",
+        "DLR-C3-R020"
+      ],
+      "evidence_status": "ARCHIVED_PRIMARY_FACSIMILE_READING_AND_COMPARISON",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "implementation_status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "G1925-V3-D12",
+      "title": "选举",
+      "printed_page_start": 13,
+      "printed_page_end": 13,
+      "pdf_zero_based_start": 116,
+      "pdf_zero_based_end": 116,
+      "first_session": "study/SESSION-0641-GUIDE-VOL3-AUDIENCE-REVIEW-AND-P13-SELECTION-R1.md",
+      "first_witness": "DLR-WIT-0811",
+      "immediate_review_session": "study/SESSION-0642-GUIDE-VOL3-SELECTION-REVIEW-AND-P14-MARTIAL-EXAM-R1.md",
+      "immediate_review_witness": "DLR-WIT-0813",
+      "second_cycle_sessions": [
+        "study/SESSION-0655-GUIDE-VOL3-SECOND-CYCLE-PP13-16-SOCIAL-DOMAINS-R1.md"
+      ],
+      "research_group": "社会与经济事务",
+      "question_axes": "选拔、资格、排名、录取",
+      "reference_or_conflict": "五甲、帘幕贵、拱夹、天心",
+      "crossbook_relation": "对应功名考试",
+      "related_issue_ids": [
+        "DLR-OPEN-0073",
+        "DLR-OPEN-0074",
+        "DLR-OPEN-0075"
+      ],
+      "related_jinzhen_rule_ids": [
+        "DLR-C3-R018",
+        "DLR-C3-R019",
+        "DLR-C3-R022"
+      ],
+      "evidence_status": "ARCHIVED_PRIMARY_FACSIMILE_READING_AND_COMPARISON",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "implementation_status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "G1925-V3-D13",
+      "title": "武事",
+      "printed_page_start": 14,
+      "printed_page_end": 14,
+      "pdf_zero_based_start": 117,
+      "pdf_zero_based_end": 117,
+      "first_session": "study/SESSION-0642-GUIDE-VOL3-SELECTION-REVIEW-AND-P14-MARTIAL-EXAM-R1.md",
+      "first_witness": "DLR-WIT-0813",
+      "immediate_review_session": "study/SESSION-0643-GUIDE-VOL3-MARTIAL-REVIEW-AND-P14-OFFICIAL-APPOINTMENT-R1.md",
+      "immediate_review_witness": "DLR-WIT-0815",
+      "second_cycle_sessions": [
+        "study/SESSION-0655-GUIDE-VOL3-SECOND-CYCLE-PP13-16-SOCIAL-DOMAINS-R1.md"
+      ],
+      "research_group": "社会与经济事务",
+      "question_axes": "历史技能考核与符号取数",
+      "reference_or_conflict": "计数对象、课位与唯一标签、例外",
+      "crossbook_relation": "独立数量专题",
+      "related_issue_ids": [
+        "DLR-OPEN-0135"
+      ],
+      "related_jinzhen_rule_ids": [
+        "DLR-C3-R012",
+        "DLR-C3-R022",
+        "DLR-C3-R029"
+      ],
+      "evidence_status": "ARCHIVED_PRIMARY_FACSIMILE_READING_AND_COMPARISON",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "implementation_status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "G1925-V3-D14",
+      "title": "仕官",
+      "printed_page_start": 14,
+      "printed_page_end": 14,
+      "pdf_zero_based_start": 117,
+      "pdf_zero_based_end": 117,
+      "first_session": "study/SESSION-0643-GUIDE-VOL3-MARTIAL-REVIEW-AND-P14-OFFICIAL-APPOINTMENT-R1.md",
+      "first_witness": "DLR-WIT-0815",
+      "immediate_review_session": "study/SESSION-0644-GUIDE-VOL3-OFFICIAL-REVIEW-AND-P15-WEALTH-R1.md",
+      "immediate_review_witness": "DLR-WIT-0817",
+      "second_cycle_sessions": [
+        "study/SESSION-0655-GUIDE-VOL3-SECOND-CYCLE-PP13-16-SOCIAL-DOMAINS-R1.md"
+      ],
+      "research_group": "社会与经济事务",
+      "question_axes": "任命、职级、调任、任期",
+      "reference_or_conflict": "青龙太常、内外、六处",
+      "crossbook_relation": "对应功名职业",
+      "related_issue_ids": [
+        "DLR-OPEN-0073",
+        "DLR-OPEN-0075",
+        "DLR-OPEN-0078",
+        "DLR-OPEN-0082"
+      ],
+      "related_jinzhen_rule_ids": [
+        "DLR-C3-R018",
+        "DLR-C3-R019",
+        "DLR-C3-R020"
+      ],
+      "evidence_status": "ARCHIVED_PRIMARY_FACSIMILE_READING_AND_COMPARISON",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "implementation_status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "G1925-V3-D15",
+      "title": "求财",
+      "printed_page_start": 15,
+      "printed_page_end": 15,
+      "pdf_zero_based_start": 118,
+      "pdf_zero_based_end": 118,
+      "first_session": "study/SESSION-0644-GUIDE-VOL3-OFFICIAL-REVIEW-AND-P15-WEALTH-R1.md",
+      "first_witness": "DLR-WIT-0817",
+      "immediate_review_session": "study/SESSION-0645-GUIDE-VOL3-WEALTH-REVIEW-AND-PP15-16-TRADE-R1.md",
+      "immediate_review_witness": "DLR-WIT-0820",
+      "second_cycle_sessions": [
+        "study/SESSION-0655-GUIDE-VOL3-SECOND-CYCLE-PP13-16-SOCIAL-DOMAINS-R1.md"
+      ],
+      "research_group": "社会与经济事务",
+      "question_axes": "款项、回款、成本、净利",
+      "reference_or_conflict": "财官作用、财坐空、还魂",
+      "crossbook_relation": "独立专题，金针已有经营相关内容",
+      "related_issue_ids": [
+        "DLR-OPEN-0136"
+      ],
+      "related_jinzhen_rule_ids": [
+        "DLR-C3-R021",
+        "DLR-C3-R024"
+      ],
+      "evidence_status": "ARCHIVED_PRIMARY_FACSIMILE_READING_AND_COMPARISON",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "implementation_status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "G1925-V3-D16",
+      "title": "买卖",
+      "printed_page_start": 15,
+      "printed_page_end": 16,
+      "pdf_zero_based_start": 118,
+      "pdf_zero_based_end": 119,
+      "first_session": "study/SESSION-0645-GUIDE-VOL3-WEALTH-REVIEW-AND-PP15-16-TRADE-R1.md",
+      "first_witness": "DLR-WIT-0820",
+      "immediate_review_session": "study/SESSION-0646-GUIDE-VOL3-TRADE-REVIEW-AND-PP16-17-LITIGATION-R1.md",
+      "immediate_review_witness": "DLR-WIT-0823",
+      "second_cycle_sessions": [
+        "study/SESSION-0655-GUIDE-VOL3-SECOND-CYCLE-PP13-16-SOCIAL-DOMAINS-R1.md"
+      ],
+      "research_group": "社会与经济事务",
+      "question_axes": "交易、交付、收款、成本、净利",
+      "reference_or_conflict": "交车严格域、财印、讨债版本",
+      "crossbook_relation": "独立专题与经营对应",
+      "related_issue_ids": [
+        "DLR-OPEN-0137",
+        "DLR-OPEN-0144"
+      ],
+      "related_jinzhen_rule_ids": [
+        "DLR-C3-R021",
+        "DLR-C3-R027"
+      ],
+      "evidence_status": "ARCHIVED_PRIMARY_FACSIMILE_READING_AND_COMPARISON",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "implementation_status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "G1925-V3-D17",
+      "title": "占讼",
+      "printed_page_start": 16,
+      "printed_page_end": 17,
+      "pdf_zero_based_start": 119,
+      "pdf_zero_based_end": 120,
+      "first_session": "study/SESSION-0646-GUIDE-VOL3-TRADE-REVIEW-AND-PP16-17-LITIGATION-R1.md",
+      "first_witness": "DLR-WIT-0823",
+      "immediate_review_session": "study/SESSION-0647-GUIDE-VOL3-LITIGATION-REVIEW-AND-P17-CONCEALMENT-R1.md",
+      "immediate_review_witness": "DLR-WIT-0826",
+      "second_cycle_sessions": [
+        "study/SESSION-0655-GUIDE-VOL3-SECOND-CYCLE-PP13-16-SOCIAL-DOMAINS-R1.md",
+        "study/SESSION-0656-GUIDE-VOL3-SECOND-CYCLE-PP17-20-END-R1.md"
+      ],
+      "research_group": "社会与经济事务",
+      "question_axes": "争议、程序、文书、执行等目标",
+      "reference_or_conflict": "主客角色、端点、程序分离",
+      "crossbook_relation": "对应词讼",
+      "related_issue_ids": [
+        "DLR-OPEN-0138",
+        "DLR-OPEN-0094",
+        "DLR-OPEN-0095",
+        "DLR-OPEN-0096",
+        "DLR-OPEN-0097"
+      ],
+      "related_jinzhen_rule_ids": [
+        "DLR-C3-R009",
+        "DLR-C3-R025"
+      ],
+      "evidence_status": "ARCHIVED_PRIMARY_FACSIMILE_READING_AND_COMPARISON",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "implementation_status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "G1925-V3-D18",
+      "title": "隐遁",
+      "printed_page_start": 17,
+      "printed_page_end": 17,
+      "pdf_zero_based_start": 120,
+      "pdf_zero_based_end": 120,
+      "first_session": "study/SESSION-0647-GUIDE-VOL3-LITIGATION-REVIEW-AND-P17-CONCEALMENT-R1.md",
+      "first_witness": "DLR-WIT-0826",
+      "immediate_review_session": "study/SESSION-0648-GUIDE-VOL3-CONCEALMENT-REVIEW-AND-P17-MISSING-PERSON-TEXT-R1.md",
+      "immediate_review_witness": "DLR-WIT-0828",
+      "second_cycle_sessions": [
+        "study/SESSION-0656-GUIDE-VOL3-SECOND-CYCLE-PP17-20-END-R1.md"
+      ],
+      "research_group": "出行与历史事件",
+      "question_axes": "历史术语、文本含义、非行动性研究",
+      "reference_or_conflict": "苦佳异文、明暗六亲参照",
+      "crossbook_relation": "独立历史专题，不等同隐显",
+      "related_issue_ids": [
+        "DLR-OPEN-0139"
+      ],
+      "related_jinzhen_rule_ids": [
+        "DLR-C3-R002",
+        "DLR-C3-R004",
+        "DLR-C3-R006",
+        "DLR-C3-R011"
+      ],
+      "evidence_status": "ARCHIVED_PRIMARY_FACSIMILE_READING_AND_COMPARISON",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "implementation_status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "G1925-V3-D19",
+      "title": "逃亡",
+      "printed_page_start": 17,
+      "printed_page_end": 17,
+      "pdf_zero_based_start": 120,
+      "pdf_zero_based_end": 120,
+      "first_session": "study/SESSION-0648-GUIDE-VOL3-CONCEALMENT-REVIEW-AND-P17-MISSING-PERSON-TEXT-R1.md",
+      "first_witness": "DLR-WIT-0828",
+      "immediate_review_session": "study/SESSION-0649-GUIDE-VOL3-MISSING-PERSON-REVIEW-AND-PP18-19-THEFT-TEXT-R1.md",
+      "immediate_review_witness": "DLR-WIT-0830",
+      "second_cycle_sessions": [
+        "study/SESSION-0656-GUIDE-VOL3-SECOND-CYCLE-PP17-20-END-R1.md"
+      ],
+      "research_group": "出行与历史事件",
+      "question_axes": "历史身份与事件类型",
+      "reference_or_conflict": "逃士达士、角色绑定",
+      "crossbook_relation": "独立历史专题，不等同现代失联",
+      "related_issue_ids": [
+        "DLR-OPEN-0140"
+      ],
+      "related_jinzhen_rule_ids": [
+        "DLR-C3-R001",
+        "DLR-C3-R002",
+        "DLR-C3-R004",
+        "DLR-C3-R011"
+      ],
+      "evidence_status": "ARCHIVED_PRIMARY_FACSIMILE_READING_AND_COMPARISON",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "implementation_status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "G1925-V3-D20",
+      "title": "贼盗",
+      "printed_page_start": 18,
+      "printed_page_end": 19,
+      "pdf_zero_based_start": 121,
+      "pdf_zero_based_end": 122,
+      "first_session": "study/SESSION-0649-GUIDE-VOL3-MISSING-PERSON-REVIEW-AND-PP18-19-THEFT-TEXT-R1.md",
+      "first_witness": "DLR-WIT-0830",
+      "immediate_review_session": "study/SESSION-0650-GUIDE-VOL3-THEFT-REVIEW-AND-P19-AGRICULTURE-R1.md",
+      "immediate_review_witness": "DLR-WIT-0832",
+      "second_cycle_sessions": [
+        "study/SESSION-0656-GUIDE-VOL3-SECOND-CYCLE-PP17-20-END-R1.md"
+      ],
+      "research_group": "出行与历史事件",
+      "question_axes": "历史文本和证据边界",
+      "reference_or_conflict": "六处、角色集合、异文",
+      "crossbook_relation": "独立历史专题",
+      "related_issue_ids": [
+        "DLR-OPEN-0141"
+      ],
+      "related_jinzhen_rule_ids": [
+        "DLR-C3-R002",
+        "DLR-C3-R004",
+        "DLR-C3-R006",
+        "DLR-C3-R011"
+      ],
+      "evidence_status": "ARCHIVED_PRIMARY_FACSIMILE_READING_AND_COMPARISON",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "implementation_status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "G1925-V3-D21",
+      "title": "田蚕",
+      "printed_page_start": 19,
+      "printed_page_end": 19,
+      "pdf_zero_based_start": 122,
+      "pdf_zero_based_end": 122,
+      "first_session": "study/SESSION-0650-GUIDE-VOL3-THEFT-REVIEW-AND-P19-AGRICULTURE-R1.md",
+      "first_witness": "DLR-WIT-0832",
+      "immediate_review_session": "study/SESSION-0651-GUIDE-VOL3-AGRICULTURE-REVIEW-LIVESTOCK-AND-END-R1.md",
+      "immediate_review_witness": "DLR-WIT-0834",
+      "second_cycle_sessions": [
+        "study/SESSION-0656-GUIDE-VOL3-SECOND-CYCLE-PP17-20-END-R1.md"
+      ],
+      "research_group": "自然与生产",
+      "question_axes": "传统作物分类、生产批次",
+      "reference_or_conflict": "固定支与五行、早中晚田",
+      "crossbook_relation": "新独立专题",
+      "related_issue_ids": [
+        "DLR-OPEN-0142"
+      ],
+      "related_jinzhen_rule_ids": [
+        "DLR-C3-R001",
+        "DLR-C3-R003",
+        "DLR-C3-R004",
+        "DLR-C3-R008"
+      ],
+      "evidence_status": "ARCHIVED_PRIMARY_FACSIMILE_READING_AND_COMPARISON",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "implementation_status": "RESEARCH_ONLY"
+    },
+    {
+      "id": "G1925-V3-D22",
+      "title": "六畜",
+      "printed_page_start": 19,
+      "printed_page_end": 19,
+      "pdf_zero_based_start": 122,
+      "pdf_zero_based_end": 122,
+      "first_session": "study/SESSION-0651-GUIDE-VOL3-AGRICULTURE-REVIEW-LIVESTOCK-AND-END-R1.md",
+      "first_witness": "DLR-WIT-0834",
+      "immediate_review_session": "study/SESSION-0652-GUIDE-VOL3-SECOND-CYCLE-PP1-4-REFERENCE-R1.md",
+      "immediate_review_witness": "DLR-WIT-0836",
+      "second_cycle_sessions": [
+        "study/SESSION-0656-GUIDE-VOL3-SECOND-CYCLE-PP17-20-END-R1.md"
+      ],
+      "research_group": "自然与生产",
+      "question_axes": "历史动物类象、符号多义",
+      "reference_or_conflict": "固定支与驿马、绝墓异文",
+      "crossbook_relation": "新独立专题",
+      "related_issue_ids": [
+        "DLR-OPEN-0143"
+      ],
+      "related_jinzhen_rule_ids": [
+        "DLR-C3-R003",
+        "DLR-C3-R004",
+        "DLR-C3-R007",
+        "DLR-C3-R011"
+      ],
+      "evidence_status": "ARCHIVED_PRIMARY_FACSIMILE_READING_AND_COMPARISON",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "implementation_status": "RESEARCH_ONLY"
+    }
+  ],
+  "version_scope_open": "DLR-OPEN-0144",
+  "excluded_additional_chapters": [
+    "讨债",
+    "应候",
+    "岁占"
+  ],
+  "validation": {
+    "errors": [],
+    "session_witness_issue_refs_checked": true,
+    "rule_ids_checked_against_read_index_id_range": true,
+    "not_new_facsimile_read": true,
+    "not_independent_prediction_validation": true
+  },
+  "limitations": [
+    "同一主本重复浏览非独立版本",
+    "类别分组为研究者提出的候选，不是原目录或定稿教材",
+    "主本已读不等于早刻、独立固定副本及异版已完成",
+    "涉及医学、法律、失联等仅历史文献与非行动性结构研究"
+  ]
+}
