@@ -1,0 +1,308 @@
+{
+  "schema": "DLR-GUIDE-1925-VOL3-TARGETED-MASTERY-SUPPLEMENT-R1",
+  "frozen_date": "2026-12-02",
+  "baseline_head": "406c466b7765c0f9b9d101f2790cafb6a602f38f",
+  "original_grading_path": "study/GUIDE-1925-VOL3-CROSSBOOK-MASTERY-GRADING-R1.json",
+  "original_score": 98,
+  "targeted_deficits": [
+    "C01-3",
+    "E01-3"
+  ],
+  "scope": "两处实质缺口定向补测，6新题24项；固定R1规则，历史解释和抽象输入分账。非盲测或外部评审。",
+  "cases": [
+    {
+      "id": "M01",
+      "question": "将1925主本疾病开头与金针疾病开篇相对照，准确复述虎鬼与生龙的具体符号端点；分辨两类重神的含义、精确本家及仅五行相同的关系，不把主本简诀扩写成现代教材完整规则。",
+      "points": 4,
+      "rubric": [
+        {
+          "id": "M01-1",
+          "criterion": "明确虎鬼两类符号及青龙所乘生气",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "M01-2",
+          "criterion": "区分白虎与日鬼、同位与并列、搜索域",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "M01-3",
+          "criterion": "重神的天地盘同五行、将神同五行及精确本家分开",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "M01-4",
+          "criterion": "版本范围与非医学边界",
+          "points": 1,
+          "mandatory": true
+        }
+      ],
+      "evidence_paths": [
+        "study/SESSION-0637-GUIDE-VOL3-PREGNANCY-REVIEW-AND-PP8-9-DISEASE-R1.md",
+        "study/SESSION-0653-GUIDE-VOL3-SECOND-CYCLE-PP5-8-ROLE-REFERENCE-R1.md",
+        "study/SESSION-0400-JINZHEN-VOL4-DISEASE-P251-OPENING-R1.md",
+        "study/SESSION-0411-JINZHEN-VOL4-DISEASE-PP258-259-GUIDE-FIRST-FOUR-R1.md",
+        "study/SESSION-0662-GUIDE-VOL3-TARGETED-REVIEW-AND-SUPPLEMENT-FREEZE-R1.md"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0099"
+      ]
+    },
+    {
+      "id": "M02",
+      "question": "题给抽象甲子日D=3、选定昼贵，另给仅供试验的生气支为亥（非实际月煞推算）。按R1求白虎和青龙的所乘天盘支、所临地盘宫，检验白虎乘支是否日鬼、青龙是否乘题设生气支，以及青龙所乘是否生日干；说明结果不能反造完整古诀。",
+      "points": 4,
+      "rubric": [
+        {
+          "id": "M02-1",
+          "criterion": "正确布将方向及白虎、青龙乘支",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "M02-2",
+          "criterion": "两个天将所临宫及日鬼判定",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "M02-3",
+          "criterion": "题设生气与一般生干分离且结果正确",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "M02-4",
+          "criterion": "缺月令与完整古诀条件，不作医疗判断",
+          "points": 1,
+          "mandatory": true
+        }
+      ],
+      "evidence_paths": [
+        "study/SESSION-0637-GUIDE-VOL3-PREGNANCY-REVIEW-AND-PP8-9-DISEASE-R1.md",
+        "study/SESSION-0653-GUIDE-VOL3-SECOND-CYCLE-PP5-8-ROLE-REFERENCE-R1.md",
+        "study/SESSION-0400-JINZHEN-VOL4-DISEASE-P251-OPENING-R1.md",
+        "study/SESSION-0411-JINZHEN-VOL4-DISEASE-PP258-259-GUIDE-FIRST-FOUR-R1.md",
+        "study/SESSION-0662-GUIDE-VOL3-TARGETED-REVIEW-AND-SUPPLEMENT-FREEZE-R1.md"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0099"
+      ],
+      "input": {
+        "day": "甲子",
+        "D": 3,
+        "noble_choice": "DAY",
+        "synthetic_shengqi": "亥"
+      }
+    },
+    {
+      "id": "M03",
+      "question": "复核疾病p8、p9及注解录文的生龙小注、六亲/六处异文；以三种不同候选解释生气，并说明何以不以生旺、长生、生干互代；设计前向勘误和结果记录。",
+      "points": 4,
+      "rubric": [
+        {
+          "id": "M03-1",
+          "criterion": "原印龙乘生气及未注明月家",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "M03-2",
+          "criterion": "六亲/六处的见证方向和范围差别",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "M03-3",
+          "criterion": "三种参照明确区分及未决来源",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "M03-4",
+          "criterion": "保留原答、独立证据及医疗边界",
+          "points": 1,
+          "mandatory": true
+        }
+      ],
+      "evidence_paths": [
+        "study/SESSION-0637-GUIDE-VOL3-PREGNANCY-REVIEW-AND-PP8-9-DISEASE-R1.md",
+        "study/SESSION-0653-GUIDE-VOL3-SECOND-CYCLE-PP5-8-ROLE-REFERENCE-R1.md",
+        "study/SESSION-0400-JINZHEN-VOL4-DISEASE-P251-OPENING-R1.md",
+        "study/SESSION-0411-JINZHEN-VOL4-DISEASE-PP258-259-GUIDE-FIRST-FOUR-R1.md",
+        "study/SESSION-0662-GUIDE-VOL3-TARGETED-REVIEW-AND-SUPPLEMENT-FREEZE-R1.md"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0099"
+      ]
+    },
+    {
+      "id": "N01",
+      "question": "抽象甲日与丙日，各给昼占、夜占，按冻结R1贵人表列当班贵支与帘幕贵候选支；为何帘幕贵不是第二个当班天将？区分支标签、临宫、占时判定和旺相。",
+      "points": 4,
+      "rubric": [
+        {
+          "id": "N01-1",
+          "criterion": "甲日昼夜两组均正确",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "N01-2",
+          "criterion": "丙日昼夜两组均正确",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "N01-3",
+          "criterion": "明确非当班贵支与仅一套实际天将",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "N01-4",
+          "criterion": "固定版本且不补造历日月令或现实考核结论",
+          "points": 1,
+          "mandatory": true
+        }
+      ],
+      "evidence_paths": [
+        "study/SESSION-0641-GUIDE-VOL3-AUDIENCE-REVIEW-AND-P13-SELECTION-R1.md",
+        "study/SESSION-0655-GUIDE-VOL3-SECOND-CYCLE-PP13-16-SOCIAL-DOMAINS-R1.md",
+        "study/SESSION-0286-JINZHEN-VOL4-PP186-190-CAREER-REREAD-02-R1.md",
+        "study/SESSION-0662-GUIDE-VOL3-TARGETED-REVIEW-AND-SUPPLEMENT-FREEZE-R1.md"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0075",
+        "DLR-OPEN-0134"
+      ],
+      "input": {
+        "cases": [
+          {
+            "stem": "甲",
+            "noble_choices": [
+              "DAY",
+              "NIGHT"
+            ]
+          },
+          {
+            "stem": "丙",
+            "noble_choices": [
+              "DAY",
+              "NIGHT"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "N02",
+      "question": "抽象乙丑日D=2、夜贵。先求当班贵、帘幕贵候选及所临地盘；再以两候选贵支分别对第一课天盘上神和干寄宫同名天盘支检查非零对称及邻位狭夹，说明统一投影的等价边界。",
+      "points": 4,
+      "rubric": [
+        {
+          "id": "N02-1",
+          "criterion": "两贵候选及各自所临地盘正确",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "N02-2",
+          "criterion": "第一课与寄宫同名标签正确且区分层级",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "N02-3",
+          "criterion": "两种目标的宽义、狭义判定正确",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "N02-4",
+          "criterion": "两贵拱夹非两位当班贵人，古义未裁",
+          "points": 1,
+          "mandatory": true
+        }
+      ],
+      "evidence_paths": [
+        "study/SESSION-0641-GUIDE-VOL3-AUDIENCE-REVIEW-AND-P13-SELECTION-R1.md",
+        "study/SESSION-0655-GUIDE-VOL3-SECOND-CYCLE-PP13-16-SOCIAL-DOMAINS-R1.md",
+        "study/SESSION-0286-JINZHEN-VOL4-PP186-190-CAREER-REREAD-02-R1.md",
+        "study/SESSION-0662-GUIDE-VOL3-TARGETED-REVIEW-AND-SUPPLEMENT-FREEZE-R1.md"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0075",
+        "DLR-OPEN-0134"
+      ],
+      "input": {
+        "day": "乙丑",
+        "D": 2,
+        "noble_choice": "NIGHT"
+      }
+    },
+    {
+      "id": "N03",
+      "question": "1925卷三选举歌诀与网络录文乡试附例所提供的帘幕贵证据层级有何差异？比较非当班贵候选与两贵拱夹、旺相及空墓的适用门槛；拟一个虚构考试研究的事前记录，不预测现实成绩。",
+      "points": 4,
+      "rubric": [
+        {
+          "id": "N03-1",
+          "criterion": "原印歌诀与录文附例解释分账",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "N03-2",
+          "criterion": "非当班贵取法且说明适用版本",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "N03-3",
+          "criterion": "两贵拱夹、旺相、空墓不同谓词",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "N03-4",
+          "criterion": "冻结主体、目标、证据及阶段，不倒选",
+          "points": 1,
+          "mandatory": true
+        }
+      ],
+      "evidence_paths": [
+        "study/SESSION-0641-GUIDE-VOL3-AUDIENCE-REVIEW-AND-P13-SELECTION-R1.md",
+        "study/SESSION-0655-GUIDE-VOL3-SECOND-CYCLE-PP13-16-SOCIAL-DOMAINS-R1.md",
+        "study/SESSION-0286-JINZHEN-VOL4-PP186-190-CAREER-REREAD-02-R1.md",
+        "study/SESSION-0662-GUIDE-VOL3-TARGETED-REVIEW-AND-SUPPLEMENT-FREEZE-R1.md"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0075",
+        "DLR-OPEN-0134"
+      ]
+    }
+  ],
+  "grading": {
+    "total_points": 24,
+    "minimum_total": 24,
+    "mandatory_item_count": 24,
+    "maximum_critical_errors": 0,
+    "scoring": "逐项0/1；全24项正确且零关键错误方关闭本轮掌握缺口。未达标保留原答原分再复读新题；不修改原卷98分。"
+  },
+  "procedure": [
+    "0663先手推冻结全部首答，不查旧答案、不运行求解器、不评分。",
+    "0664独立复算及证据核查，逐项评分，达标后判阶段验收。"
+  ],
+  "freeze_validation": {
+    "questions": 6,
+    "items": 24,
+    "mandatory": 24,
+    "evidence_paths_and_issue_ids_checked": true,
+    "solver_run": false,
+    "answer_key_created": false
+  }
+}
