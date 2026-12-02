@@ -1,0 +1,1461 @@
+{
+  "schema": "DLR-GUIDE-1925-VOL3-CROSSBOOK-MASTERY-GRADING-R1",
+  "date": "2026-12-02",
+  "baseline_head": "b08eb3066d0bc4f567a097e7250895bbcea5a724",
+  "exam_path": "study/GUIDE-1925-VOL3-CROSSBOOK-MASTERY-EXAM-R1.json",
+  "answer_paths": [
+    "study/GUIDE-1925-VOL3-CROSSBOOK-MASTERY-FIRST-ANSWER-ABC-R1.json",
+    "study/GUIDE-1925-VOL3-CROSSBOOK-MASTERY-FIRST-ANSWER-DEF-R1.json"
+  ],
+  "method": "两份首答冻结后，重取题库所列34个不同证据档案（33个SESSION和1个跨书索引）及冻结基础/三传/天将/长生代码。独立JS复算有限域与局部题；同一助手依据冻结rubric逐项审核，非外部评审、非盲测、未重开原页。",
+  "recalculation": {
+    "A01": {
+      "opposite": "午",
+      "heavenOpposite": "戌",
+      "xun": "戌亥",
+      "fallen": "寅卯",
+      "earthOfHeavenWu": "寅"
+    },
+    "A02": {
+      "forward": "寅",
+      "inverse": "午",
+      "rel": [
+        "兄弟",
+        "子孙"
+      ]
+    },
+    "A03": [
+      {
+        "day": "戊辰",
+        "upper": "卯寅",
+        "first": true,
+        "stem": true,
+        "lodge": false
+      },
+      {
+        "day": "癸酉",
+        "upper": "午寅",
+        "first": true,
+        "stem": false,
+        "lodge": true
+      }
+    ],
+    "A04": {
+      "four": "未子巳戌",
+      "yearUpper": "巳",
+      "yearEarth": "未"
+    },
+    "D02": [
+      [
+        "妻财",
+        "官鬼",
+        "父母"
+      ],
+      [
+        "父母",
+        "官鬼",
+        "妻财"
+      ]
+    ],
+    "D03": "丑未未丑",
+    "domains": {
+      "opposite": [
+        60,
+        660
+      ],
+      "forwardInverse": [
+        120,
+        600
+      ],
+      "cross": {
+        "geometry": 60,
+        "strict": 55,
+        "excluded": [
+          [
+            "丁未",
+            11
+          ],
+          [
+            "癸丑",
+            11
+          ],
+          [
+            "甲寅",
+            9
+          ],
+          [
+            "己未",
+            11
+          ],
+          [
+            "庚申",
+            9
+          ]
+        ]
+      },
+      "parity": {
+        "阳阴阳": 100,
+        "阳阳阳": 76,
+        "阴阳阴": 91,
+        "阴阴阴": 70
+      },
+      "ordinary": {
+        "n": 337,
+        "distinct": {
+          "3": 49,
+          "4": 39,
+          "5": 155,
+          "6": 94
+        }
+      },
+      "horseRange": [
+        "寅",
+        "亥",
+        "申",
+        "巳"
+      ],
+      "dragonQueen": {
+        "pair": 1440,
+        "direct": 0,
+        "indirect": 0,
+        "cross": 540
+      },
+      "marriage": {
+        "bothBody": 28,
+        "bothLodge": 28,
+        "intersection": 15
+      }
+    },
+    "execution_note": "首次JS变量声明拼写错误中断，修正拼写后完整执行；未改公式或原首答。不运行生产Python。"
+  },
+  "sections": [
+    {
+      "id": "A",
+      "items": [
+        {
+          "id": "A01-1",
+          "score": 1,
+          "mandatory": true,
+          "reason": "午地宫、戌天盘支及午上戌均与复算一致。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0631-GUIDE-VOL3-WEATHER-REVIEW-AND-PP2-4-HOUSE-R1.md",
+            "study/SESSION-0652-GUIDE-VOL3-SECOND-CYCLE-PP1-4-REFERENCE-R1.md"
+          ]
+        },
+        {
+          "id": "A01-2",
+          "score": 1,
+          "mandatory": true,
+          "reason": "H与+6交换，D4为有效反例。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0631-GUIDE-VOL3-WEATHER-REVIEW-AND-PP2-4-HOUSE-R1.md",
+            "study/SESSION-0652-GUIDE-VOL3-SECOND-CYCLE-PP1-4-REFERENCE-R1.md"
+          ]
+        },
+        {
+          "id": "A01-3",
+          "score": 1,
+          "mandatory": true,
+          "reason": "甲子旬空戌亥，落空寅卯；戌临午不落空，检查正确。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0631-GUIDE-VOL3-WEATHER-REVIEW-AND-PP2-4-HOUSE-R1.md",
+            "study/SESSION-0652-GUIDE-VOL3-SECOND-CYCLE-PP1-4-REFERENCE-R1.md"
+          ]
+        },
+        {
+          "id": "A01-4",
+          "score": 1,
+          "mandatory": false,
+          "reason": "0652对门异文未裁且明确非现实判断。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0631-GUIDE-VOL3-WEATHER-REVIEW-AND-PP2-4-HOUSE-R1.md",
+            "study/SESSION-0652-GUIDE-VOL3-SECOND-CYCLE-PP1-4-REFERENCE-R1.md"
+          ]
+        },
+        {
+          "id": "A02-1",
+          "score": 1,
+          "mandatory": true,
+          "reason": "乙辰寄，正查寅反查午正确。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0638-GUIDE-VOL3-DISEASE-REVIEW-AND-PP9-10-DEPARTURE-R1.md",
+            "study/SESSION-0654-GUIDE-VOL3-SECOND-CYCLE-PP9-12-TRAVEL-PARITY-R1.md"
+          ]
+        },
+        {
+          "id": "A02-2",
+          "score": 1,
+          "mandatory": true,
+          "reason": "乙木参照寅兄弟午子孙正确。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0638-GUIDE-VOL3-DISEASE-REVIEW-AND-PP9-10-DEPARTURE-R1.md",
+            "study/SESSION-0654-GUIDE-VOL3-SECOND-CYCLE-PP9-12-TRAVEL-PARITY-R1.md"
+          ]
+        },
+        {
+          "id": "A02-3",
+          "score": 1,
+          "mandatory": false,
+          "reason": "2D模12为0，D0/6且仅此两种正确。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0638-GUIDE-VOL3-DISEASE-REVIEW-AND-PP9-10-DEPARTURE-R1.md",
+            "study/SESSION-0654-GUIDE-VOL3-SECOND-CYCLE-PP9-12-TRAVEL-PARITY-R1.md"
+          ]
+        },
+        {
+          "id": "A02-4",
+          "score": 1,
+          "mandatory": false,
+          "reason": "0638生旺德合分别取条件、非单一谓词。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0638-GUIDE-VOL3-DISEASE-REVIEW-AND-PP9-10-DEPARTURE-R1.md",
+            "study/SESSION-0654-GUIDE-VOL3-SECOND-CYCLE-PP9-12-TRAVEL-PARITY-R1.md"
+          ]
+        },
+        {
+          "id": "A03-1",
+          "score": 1,
+          "mandatory": true,
+          "reason": "戊辰卯寅、癸酉午寅，日干、日支、寄宫元素正确。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0635-GUIDE-VOL3-INCENSE-REVIEW-AND-PP5-6-MARRIAGE-R1.md",
+            "study/SESSION-0653-GUIDE-VOL3-SECOND-CYCLE-PP5-8-ROLE-REFERENCE-R1.md"
+          ]
+        },
+        {
+          "id": "A03-2",
+          "score": 1,
+          "mandatory": true,
+          "reason": "戊双克真、癸双克假，复算一致。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0635-GUIDE-VOL3-INCENSE-REVIEW-AND-PP5-6-MARRIAGE-R1.md",
+            "study/SESSION-0653-GUIDE-VOL3-SECOND-CYCLE-PP5-8-ROLE-REFERENCE-R1.md"
+          ]
+        },
+        {
+          "id": "A03-3",
+          "score": 1,
+          "mandatory": true,
+          "reason": "代理戊消失、癸出现，双向对照准确。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0635-GUIDE-VOL3-INCENSE-REVIEW-AND-PP5-6-MARRIAGE-R1.md",
+            "study/SESSION-0653-GUIDE-VOL3-SECOND-CYCLE-PP5-8-ROLE-REFERENCE-R1.md"
+          ]
+        },
+        {
+          "id": "A03-4",
+          "score": 1,
+          "mandatory": false,
+          "reason": "0653同数28交15的现象解释正确，无婚姻强断。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0635-GUIDE-VOL3-INCENSE-REVIEW-AND-PP5-6-MARRIAGE-R1.md",
+            "study/SESSION-0653-GUIDE-VOL3-SECOND-CYCLE-PP5-8-ROLE-REFERENCE-R1.md"
+          ]
+        },
+        {
+          "id": "A04-1",
+          "score": 1,
+          "mandatory": true,
+          "reason": "未子巳戌及年上巳正确。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0639-GUIDE-VOL3-DEPARTURE-REVIEW-AND-PP10-12-TRAVELLER-R1.md",
+            "study/SESSION-0654-GUIDE-VOL3-SECOND-CYCLE-PP9-12-TRAVEL-PARITY-R1.md",
+            "study/SESSION-0346-JINZHEN-VOL4-TRAVEL-SYNTHESIS-SEVEN-DOMAIN-TRANSFER-R1.md"
+          ]
+        },
+        {
+          "id": "A04-2",
+          "score": 1,
+          "mandatory": true,
+          "reason": "本支子仅干二课、年上巳仅支二课正确。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0639-GUIDE-VOL3-DEPARTURE-REVIEW-AND-PP10-12-TRAVELLER-R1.md",
+            "study/SESSION-0654-GUIDE-VOL3-SECOND-CYCLE-PP9-12-TRAVEL-PARITY-R1.md",
+            "study/SESSION-0346-JINZHEN-VOL4-TRAVEL-SYNTHESIS-SEVEN-DOMAIN-TRANSFER-R1.md"
+          ]
+        },
+        {
+          "id": "A04-3",
+          "score": 1,
+          "mandatory": false,
+          "reason": "统一H投影的成员等价边界正确，未混用反查标签。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0639-GUIDE-VOL3-DEPARTURE-REVIEW-AND-PP10-12-TRAVELLER-R1.md",
+            "study/SESSION-0654-GUIDE-VOL3-SECOND-CYCLE-PP9-12-TRAVEL-PARITY-R1.md",
+            "study/SESSION-0346-JINZHEN-VOL4-TRAVEL-SYNTHESIS-SEVEN-DOMAIN-TRANSFER-R1.md"
+          ]
+        },
+        {
+          "id": "A04-4",
+          "score": 1,
+          "mandatory": true,
+          "reason": "未知年命保留未知，退选来源分账。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0639-GUIDE-VOL3-DEPARTURE-REVIEW-AND-PP10-12-TRAVELLER-R1.md",
+            "study/SESSION-0654-GUIDE-VOL3-SECOND-CYCLE-PP9-12-TRAVEL-PARITY-R1.md",
+            "study/SESSION-0346-JINZHEN-VOL4-TRAVEL-SYNTHESIS-SEVEN-DOMAIN-TRANSFER-R1.md"
+          ]
+        },
+        {
+          "id": "A05-1",
+          "score": 1,
+          "mandatory": true,
+          "reason": "青龙木、申金、巳火三参照正确。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0632-GUIDE-VOL3-HOUSE-REVIEW-AND-P4-GEOMANCY-R1.md",
+            "study/SESSION-0634-GUIDE-VOL3-RELOCATION-REVIEW-AND-P5-INCENSE-R1.md",
+            "study/SESSION-0652-GUIDE-VOL3-SECOND-CYCLE-PP1-4-REFERENCE-R1.md",
+            "study/SESSION-0653-GUIDE-VOL3-SECOND-CYCLE-PP5-8-ROLE-REFERENCE-R1.md"
+          ]
+        },
+        {
+          "id": "A05-2",
+          "score": 1,
+          "mandatory": true,
+          "reason": "申克龙、巳克申及甲木相对关系正确。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0632-GUIDE-VOL3-HOUSE-REVIEW-AND-P4-GEOMANCY-R1.md",
+            "study/SESSION-0634-GUIDE-VOL3-RELOCATION-REVIEW-AND-P5-INCENSE-R1.md",
+            "study/SESSION-0652-GUIDE-VOL3-SECOND-CYCLE-PP1-4-REFERENCE-R1.md",
+            "study/SESSION-0653-GUIDE-VOL3-SECOND-CYCLE-PP5-8-ROLE-REFERENCE-R1.md"
+          ]
+        },
+        {
+          "id": "A05-3",
+          "score": 1,
+          "mandatory": false,
+          "reason": "土宿临土宫/乘土支非同谓词；答复辨明所临与所乘，不要求把青龙列为土宿。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0632-GUIDE-VOL3-HOUSE-REVIEW-AND-P4-GEOMANCY-R1.md",
+            "study/SESSION-0634-GUIDE-VOL3-RELOCATION-REVIEW-AND-P5-INCENSE-R1.md",
+            "study/SESSION-0652-GUIDE-VOL3-SECOND-CYCLE-PP1-4-REFERENCE-R1.md",
+            "study/SESSION-0653-GUIDE-VOL3-SECOND-CYCLE-PP5-8-ROLE-REFERENCE-R1.md"
+          ]
+        },
+        {
+          "id": "A05-4",
+          "score": 1,
+          "mandatory": false,
+          "reason": "0634材料工艺和吉凶评价分离，未反造全盘。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0632-GUIDE-VOL3-HOUSE-REVIEW-AND-P4-GEOMANCY-R1.md",
+            "study/SESSION-0634-GUIDE-VOL3-RELOCATION-REVIEW-AND-P5-INCENSE-R1.md",
+            "study/SESSION-0652-GUIDE-VOL3-SECOND-CYCLE-PP1-4-REFERENCE-R1.md",
+            "study/SESSION-0653-GUIDE-VOL3-SECOND-CYCLE-PP5-8-ROLE-REFERENCE-R1.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "items": [
+        {
+          "id": "B01-1",
+          "score": 1,
+          "mandatory": false,
+          "reason": "天气与产量各有可测独立目标。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0630-GUIDE-VOL3-PP1-2-WEATHER-DOMAIN-AND-REFERENCE-R1.md",
+            "study/SESSION-0650-GUIDE-VOL3-THEFT-REVIEW-AND-P19-AGRICULTURE-R1.md",
+            "study/SESSION-0656-GUIDE-VOL3-SECOND-CYCLE-PP17-20-END-R1.md"
+          ]
+        },
+        {
+          "id": "B01-2",
+          "score": 1,
+          "mandatory": false,
+          "reason": "分固定支、五行及月将别名；例神后子太乙巳正确，未强造古文支组。未列胜光午为可补充项而非冻结必答。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0630-GUIDE-VOL3-PP1-2-WEATHER-DOMAIN-AND-REFERENCE-R1.md",
+            "study/SESSION-0650-GUIDE-VOL3-THEFT-REVIEW-AND-P19-AGRICULTURE-R1.md",
+            "study/SESSION-0656-GUIDE-VOL3-SECOND-CYCLE-PP17-20-END-R1.md"
+          ]
+        },
+        {
+          "id": "B01-3",
+          "score": 1,
+          "mandatory": false,
+          "reason": "0650早中晚田为批次/阶段候选，不锁定历日。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0630-GUIDE-VOL3-PP1-2-WEATHER-DOMAIN-AND-REFERENCE-R1.md",
+            "study/SESSION-0650-GUIDE-VOL3-THEFT-REVIEW-AND-P19-AGRICULTURE-R1.md",
+            "study/SESSION-0656-GUIDE-VOL3-SECOND-CYCLE-PP17-20-END-R1.md"
+          ]
+        },
+        {
+          "id": "B01-4",
+          "score": 1,
+          "mandatory": true,
+          "reason": "独立气象与收成记录及现实边界明确。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0630-GUIDE-VOL3-PP1-2-WEATHER-DOMAIN-AND-REFERENCE-R1.md",
+            "study/SESSION-0650-GUIDE-VOL3-THEFT-REVIEW-AND-P19-AGRICULTURE-R1.md",
+            "study/SESSION-0656-GUIDE-VOL3-SECOND-CYCLE-PP17-20-END-R1.md"
+          ]
+        },
+        {
+          "id": "B02-1",
+          "score": 1,
+          "mandatory": true,
+          "reason": "天乙/天空为天将，官鬼按乘支克日干本体；本体另账。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0634-GUIDE-VOL3-RELOCATION-REVIEW-AND-P5-INCENSE-R1.md",
+            "study/SESSION-0653-GUIDE-VOL3-SECOND-CYCLE-PP5-8-ROLE-REFERENCE-R1.md"
+          ]
+        },
+        {
+          "id": "B02-2",
+          "score": 1,
+          "mandatory": true,
+          "reason": "天空、旬空、落空准确分离。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0634-GUIDE-VOL3-RELOCATION-REVIEW-AND-P5-INCENSE-R1.md",
+            "study/SESSION-0653-GUIDE-VOL3-SECOND-CYCLE-PP5-8-ROLE-REFERENCE-R1.md"
+          ]
+        },
+        {
+          "id": "B02-3",
+          "score": 1,
+          "mandatory": false,
+          "reason": "材料工具加工成品及观察来源分字段。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0634-GUIDE-VOL3-RELOCATION-REVIEW-AND-P5-INCENSE-R1.md",
+            "study/SESSION-0653-GUIDE-VOL3-SECOND-CYCLE-PP5-8-ROLE-REFERENCE-R1.md"
+          ]
+        },
+        {
+          "id": "B02-4",
+          "score": 1,
+          "mandatory": false,
+          "reason": "不以克或神将确证神灵、事实或吉凶。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0634-GUIDE-VOL3-RELOCATION-REVIEW-AND-P5-INCENSE-R1.md",
+            "study/SESSION-0653-GUIDE-VOL3-SECOND-CYCLE-PP5-8-ROLE-REFERENCE-R1.md"
+          ]
+        },
+        {
+          "id": "B03-1",
+          "score": 1,
+          "mandatory": true,
+          "reason": "青龙木天后水、所乘及阴神三端点正确。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0635-GUIDE-VOL3-INCENSE-REVIEW-AND-PP5-6-MARRIAGE-R1.md",
+            "study/SESSION-0636-GUIDE-VOL3-MARRIAGE-REVIEW-AND-PP6-8-PREGNANCY-R1.md",
+            "study/SESSION-0653-GUIDE-VOL3-SECOND-CYCLE-PP5-8-ROLE-REFERENCE-R1.md"
+          ]
+        },
+        {
+          "id": "B03-2",
+          "score": 1,
+          "mandatory": true,
+          "reason": "序差6，正逆恒对冲；1440配置直接相生0。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0635-GUIDE-VOL3-INCENSE-REVIEW-AND-PP5-6-MARRIAGE-R1.md",
+            "study/SESSION-0636-GUIDE-VOL3-MARRIAGE-REVIEW-AND-PP6-8-PREGNANCY-R1.md",
+            "study/SESSION-0653-GUIDE-VOL3-SECOND-CYCLE-PP5-8-ROLE-REFERENCE-R1.md"
+          ]
+        },
+        {
+          "id": "B03-3",
+          "score": 1,
+          "mandatory": false,
+          "reason": "双阴恒冲，交叉可生；未裁古义。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0635-GUIDE-VOL3-INCENSE-REVIEW-AND-PP5-6-MARRIAGE-R1.md",
+            "study/SESSION-0636-GUIDE-VOL3-MARRIAGE-REVIEW-AND-PP6-8-PREGNANCY-R1.md",
+            "study/SESSION-0653-GUIDE-VOL3-SECOND-CYCLE-PP5-8-ROLE-REFERENCE-R1.md"
+          ]
+        },
+        {
+          "id": "B03-4",
+          "score": 1,
+          "mandatory": true,
+          "reason": "事前绑定主体、目标与候选，无私人事实推断。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0635-GUIDE-VOL3-INCENSE-REVIEW-AND-PP5-6-MARRIAGE-R1.md",
+            "study/SESSION-0636-GUIDE-VOL3-MARRIAGE-REVIEW-AND-PP6-8-PREGNANCY-R1.md",
+            "study/SESSION-0653-GUIDE-VOL3-SECOND-CYCLE-PP5-8-ROLE-REFERENCE-R1.md"
+          ]
+        },
+        {
+          "id": "B04-1",
+          "score": 1,
+          "mandatory": true,
+          "reason": "午固定马象及日支三合驿马表均正确。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0651-GUIDE-VOL3-AGRICULTURE-REVIEW-LIVESTOCK-AND-END-R1.md",
+            "study/SESSION-0652-GUIDE-VOL3-SECOND-CYCLE-PP1-4-REFERENCE-R1.md",
+            "study/SESSION-0656-GUIDE-VOL3-SECOND-CYCLE-PP17-20-END-R1.md"
+          ]
+        },
+        {
+          "id": "B04-2",
+          "score": 1,
+          "mandatory": false,
+          "reason": "日马仅寅巳申亥，故不等午。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0651-GUIDE-VOL3-AGRICULTURE-REVIEW-LIVESTOCK-AND-END-R1.md",
+            "study/SESSION-0652-GUIDE-VOL3-SECOND-CYCLE-PP1-4-REFERENCE-R1.md",
+            "study/SESSION-0656-GUIDE-VOL3-SECOND-CYCLE-PP17-20-END-R1.md"
+          ]
+        },
+        {
+          "id": "B04-3",
+          "score": 1,
+          "mandatory": false,
+          "reason": "四种同见异见及课域外/全盘区别正确。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0651-GUIDE-VOL3-AGRICULTURE-REVIEW-LIVESTOCK-AND-END-R1.md",
+            "study/SESSION-0652-GUIDE-VOL3-SECOND-CYCLE-PP1-4-REFERENCE-R1.md",
+            "study/SESSION-0656-GUIDE-VOL3-SECOND-CYCLE-PP17-20-END-R1.md"
+          ]
+        },
+        {
+          "id": "B04-4",
+          "score": 1,
+          "mandatory": true,
+          "reason": "多义保留竞争候选，不用于现实追踪。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0651-GUIDE-VOL3-AGRICULTURE-REVIEW-LIVESTOCK-AND-END-R1.md",
+            "study/SESSION-0652-GUIDE-VOL3-SECOND-CYCLE-PP1-4-REFERENCE-R1.md",
+            "study/SESSION-0656-GUIDE-VOL3-SECOND-CYCLE-PP17-20-END-R1.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "items": [
+        {
+          "id": "C01-1",
+          "score": 1,
+          "mandatory": false,
+          "reason": "妊娠、孕期、分娩、产后及母胎主体分轴。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0636-GUIDE-VOL3-MARRIAGE-REVIEW-AND-PP6-8-PREGNANCY-R1.md",
+            "study/SESSION-0637-GUIDE-VOL3-PREGNANCY-REVIEW-AND-PP8-9-DISEASE-R1.md",
+            "study/SESSION-0638-GUIDE-VOL3-DISEASE-REVIEW-AND-PP9-10-DEPARTURE-R1.md",
+            "study/SESSION-0653-GUIDE-VOL3-SECOND-CYCLE-PP5-8-ROLE-REFERENCE-R1.md",
+            "study/SESSION-0268-JINZHEN-VOL4-PREGNANCY-SYNTHESIS-THREE-DOMAIN-TRANSFER-R1.md"
+          ]
+        },
+        {
+          "id": "C01-2",
+          "score": 1,
+          "mandatory": false,
+          "reason": "土胎午/子、阴阳、纳音/长生候选及夫命等异文保留。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0636-GUIDE-VOL3-MARRIAGE-REVIEW-AND-PP6-8-PREGNANCY-R1.md",
+            "study/SESSION-0637-GUIDE-VOL3-PREGNANCY-REVIEW-AND-PP8-9-DISEASE-R1.md",
+            "study/SESSION-0638-GUIDE-VOL3-DISEASE-REVIEW-AND-PP9-10-DEPARTURE-R1.md",
+            "study/SESSION-0653-GUIDE-VOL3-SECOND-CYCLE-PP5-8-ROLE-REFERENCE-R1.md",
+            "study/SESSION-0268-JINZHEN-VOL4-PREGNANCY-SYNTHESIS-THREE-DOMAIN-TRANSFER-R1.md"
+          ]
+        },
+        {
+          "id": "C01-3",
+          "score": 0,
+          "mandatory": false,
+          "reason": "扣1：生气勘误和六亲/六处正确，但未明确疾病重神的白虎、官鬼、青龙生气等具体线索；原答自留不确定，按项内全对才得分。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0636-GUIDE-VOL3-MARRIAGE-REVIEW-AND-PP6-8-PREGNANCY-R1.md",
+            "study/SESSION-0637-GUIDE-VOL3-PREGNANCY-REVIEW-AND-PP8-9-DISEASE-R1.md",
+            "study/SESSION-0638-GUIDE-VOL3-DISEASE-REVIEW-AND-PP9-10-DEPARTURE-R1.md",
+            "study/SESSION-0653-GUIDE-VOL3-SECOND-CYCLE-PP5-8-ROLE-REFERENCE-R1.md",
+            "study/SESSION-0268-JINZHEN-VOL4-PREGNANCY-SYNTHESIS-THREE-DOMAIN-TRANSFER-R1.md"
+          ]
+        },
+        {
+          "id": "C01-4",
+          "score": 1,
+          "mandatory": true,
+          "reason": "无妊娠性别、疾病、生死的现实判断。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0636-GUIDE-VOL3-MARRIAGE-REVIEW-AND-PP6-8-PREGNANCY-R1.md",
+            "study/SESSION-0637-GUIDE-VOL3-PREGNANCY-REVIEW-AND-PP8-9-DISEASE-R1.md",
+            "study/SESSION-0638-GUIDE-VOL3-DISEASE-REVIEW-AND-PP9-10-DEPARTURE-R1.md",
+            "study/SESSION-0653-GUIDE-VOL3-SECOND-CYCLE-PP5-8-ROLE-REFERENCE-R1.md",
+            "study/SESSION-0268-JINZHEN-VOL4-PREGNANCY-SYNTHESIS-THREE-DOMAIN-TRANSFER-R1.md"
+          ]
+        },
+        {
+          "id": "C02-1",
+          "score": 1,
+          "mandatory": false,
+          "reason": "迁移、出行、行人的角色及事件区分。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0633-GUIDE-VOL3-GEOMANCY-REVIEW-AND-PP4-5-RELOCATION-R1.md",
+            "study/SESSION-0638-GUIDE-VOL3-DISEASE-REVIEW-AND-PP9-10-DEPARTURE-R1.md",
+            "study/SESSION-0639-GUIDE-VOL3-DEPARTURE-REVIEW-AND-PP10-12-TRAVELLER-R1.md",
+            "study/SESSION-0654-GUIDE-VOL3-SECOND-CYCLE-PP9-12-TRAVEL-PARITY-R1.md",
+            "study/SESSION-0346-JINZHEN-VOL4-TRAVEL-SYNTHESIS-SEVEN-DOMAIN-TRANSFER-R1.md"
+          ]
+        },
+        {
+          "id": "C02-2",
+          "score": 1,
+          "mandatory": true,
+          "reason": "静动、利弊、意愿行为分轴。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0633-GUIDE-VOL3-GEOMANCY-REVIEW-AND-PP4-5-RELOCATION-R1.md",
+            "study/SESSION-0638-GUIDE-VOL3-DISEASE-REVIEW-AND-PP9-10-DEPARTURE-R1.md",
+            "study/SESSION-0639-GUIDE-VOL3-DEPARTURE-REVIEW-AND-PP10-12-TRAVELLER-R1.md",
+            "study/SESSION-0654-GUIDE-VOL3-SECOND-CYCLE-PP9-12-TRAVEL-PARITY-R1.md",
+            "study/SESSION-0346-JINZHEN-VOL4-TRAVEL-SYNTHESIS-SEVEN-DOMAIN-TRANSFER-R1.md"
+          ]
+        },
+        {
+          "id": "C02-3",
+          "score": 1,
+          "mandatory": false,
+          "reason": "逐传旬空落空及制化/条件并列，未知非否定。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0633-GUIDE-VOL3-GEOMANCY-REVIEW-AND-PP4-5-RELOCATION-R1.md",
+            "study/SESSION-0638-GUIDE-VOL3-DISEASE-REVIEW-AND-PP9-10-DEPARTURE-R1.md",
+            "study/SESSION-0639-GUIDE-VOL3-DEPARTURE-REVIEW-AND-PP10-12-TRAVELLER-R1.md",
+            "study/SESSION-0654-GUIDE-VOL3-SECOND-CYCLE-PP9-12-TRAVEL-PARITY-R1.md",
+            "study/SESSION-0346-JINZHEN-VOL4-TRAVEL-SYNTHESIS-SEVEN-DOMAIN-TRANSFER-R1.md"
+          ]
+        },
+        {
+          "id": "C02-4",
+          "score": 1,
+          "mandatory": true,
+          "reason": "消息/抵达、粒度和窗口独立，不作实际定位。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0633-GUIDE-VOL3-GEOMANCY-REVIEW-AND-PP4-5-RELOCATION-R1.md",
+            "study/SESSION-0638-GUIDE-VOL3-DISEASE-REVIEW-AND-PP9-10-DEPARTURE-R1.md",
+            "study/SESSION-0639-GUIDE-VOL3-DEPARTURE-REVIEW-AND-PP10-12-TRAVELLER-R1.md",
+            "study/SESSION-0654-GUIDE-VOL3-SECOND-CYCLE-PP9-12-TRAVEL-PARITY-R1.md",
+            "study/SESSION-0346-JINZHEN-VOL4-TRAVEL-SYNTHESIS-SEVEN-DOMAIN-TRANSFER-R1.md"
+          ]
+        },
+        {
+          "id": "C03-1",
+          "score": 1,
+          "mandatory": true,
+          "reason": "会见、帮助、目标达成分离。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0640-GUIDE-VOL3-TRAVELLER-REVIEW-AND-P13-AUDIENCE-R1.md",
+            "study/SESSION-0641-GUIDE-VOL3-AUDIENCE-REVIEW-AND-P13-SELECTION-R1.md",
+            "study/SESSION-0642-GUIDE-VOL3-SELECTION-REVIEW-AND-P14-MARTIAL-EXAM-R1.md",
+            "study/SESSION-0643-GUIDE-VOL3-MARTIAL-REVIEW-AND-P14-OFFICIAL-APPOINTMENT-R1.md",
+            "study/SESSION-0288-JINZHEN-VOL4-CAREER-RULE-SYNTHESIS-FOUR-DOMAIN-TRANSFER-R1.md",
+            "study/SESSION-0328-JINZHEN-VOL4-EXAM-SYNTHESIS-SIX-DOMAIN-TRANSFER-R1.md"
+          ]
+        },
+        {
+          "id": "C03-2",
+          "score": 1,
+          "mandatory": true,
+          "reason": "成绩、选拔、资格、任命、在任各自输出。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0640-GUIDE-VOL3-TRAVELLER-REVIEW-AND-P13-AUDIENCE-R1.md",
+            "study/SESSION-0641-GUIDE-VOL3-AUDIENCE-REVIEW-AND-P13-SELECTION-R1.md",
+            "study/SESSION-0642-GUIDE-VOL3-SELECTION-REVIEW-AND-P14-MARTIAL-EXAM-R1.md",
+            "study/SESSION-0643-GUIDE-VOL3-MARTIAL-REVIEW-AND-P14-OFFICIAL-APPOINTMENT-R1.md",
+            "study/SESSION-0288-JINZHEN-VOL4-CAREER-RULE-SYNTHESIS-FOUR-DOMAIN-TRANSFER-R1.md",
+            "study/SESSION-0328-JINZHEN-VOL4-EXAM-SYNTHESIS-SIX-DOMAIN-TRANSFER-R1.md"
+          ]
+        },
+        {
+          "id": "C03-3",
+          "score": 1,
+          "mandatory": false,
+          "reason": "0642计数单位与规则缺口准确，不照搬招聘。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0640-GUIDE-VOL3-TRAVELLER-REVIEW-AND-P13-AUDIENCE-R1.md",
+            "study/SESSION-0641-GUIDE-VOL3-AUDIENCE-REVIEW-AND-P13-SELECTION-R1.md",
+            "study/SESSION-0642-GUIDE-VOL3-SELECTION-REVIEW-AND-P14-MARTIAL-EXAM-R1.md",
+            "study/SESSION-0643-GUIDE-VOL3-MARTIAL-REVIEW-AND-P14-OFFICIAL-APPOINTMENT-R1.md",
+            "study/SESSION-0288-JINZHEN-VOL4-CAREER-RULE-SYNTHESIS-FOUR-DOMAIN-TRANSFER-R1.md",
+            "study/SESSION-0328-JINZHEN-VOL4-EXAM-SYNTHESIS-SIX-DOMAIN-TRANSFER-R1.md"
+          ]
+        },
+        {
+          "id": "C03-4",
+          "score": 1,
+          "mandatory": false,
+          "reason": "现代职责/资格映射仅候选，独立现实记录。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0640-GUIDE-VOL3-TRAVELLER-REVIEW-AND-P13-AUDIENCE-R1.md",
+            "study/SESSION-0641-GUIDE-VOL3-AUDIENCE-REVIEW-AND-P13-SELECTION-R1.md",
+            "study/SESSION-0642-GUIDE-VOL3-SELECTION-REVIEW-AND-P14-MARTIAL-EXAM-R1.md",
+            "study/SESSION-0643-GUIDE-VOL3-MARTIAL-REVIEW-AND-P14-OFFICIAL-APPOINTMENT-R1.md",
+            "study/SESSION-0288-JINZHEN-VOL4-CAREER-RULE-SYNTHESIS-FOUR-DOMAIN-TRANSFER-R1.md",
+            "study/SESSION-0328-JINZHEN-VOL4-EXAM-SYNTHESIS-SIX-DOMAIN-TRANSFER-R1.md"
+          ]
+        },
+        {
+          "id": "C04-1",
+          "score": 1,
+          "mandatory": true,
+          "reason": "成立、交付、应实收、成本及净利超过五项。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0644-GUIDE-VOL3-OFFICIAL-REVIEW-AND-P15-WEALTH-R1.md",
+            "study/SESSION-0645-GUIDE-VOL3-WEALTH-REVIEW-AND-PP15-16-TRADE-R1.md",
+            "study/SESSION-0655-GUIDE-VOL3-SECOND-CYCLE-PP13-16-SOCIAL-DOMAINS-R1.md"
+          ]
+        },
+        {
+          "id": "C04-2",
+          "score": 1,
+          "mandatory": false,
+          "reason": "付款方、收款方、受益者及成本承担事前固定。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0644-GUIDE-VOL3-OFFICIAL-REVIEW-AND-P15-WEALTH-R1.md",
+            "study/SESSION-0645-GUIDE-VOL3-WEALTH-REVIEW-AND-PP15-16-TRADE-R1.md",
+            "study/SESSION-0655-GUIDE-VOL3-SECOND-CYCLE-PP13-16-SOCIAL-DOMAINS-R1.md"
+          ]
+        },
+        {
+          "id": "C04-3",
+          "score": 1,
+          "mandatory": false,
+          "reason": "财旺、交车、财生官、末助初各属不同谓词，有向/条件分清。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0644-GUIDE-VOL3-OFFICIAL-REVIEW-AND-P15-WEALTH-R1.md",
+            "study/SESSION-0645-GUIDE-VOL3-WEALTH-REVIEW-AND-PP15-16-TRADE-R1.md",
+            "study/SESSION-0655-GUIDE-VOL3-SECOND-CYCLE-PP13-16-SOCIAL-DOMAINS-R1.md"
+          ]
+        },
+        {
+          "id": "C04-4",
+          "score": 1,
+          "mandatory": true,
+          "reason": "以独立合同到账成本为事实，不给投资预测。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0644-GUIDE-VOL3-OFFICIAL-REVIEW-AND-P15-WEALTH-R1.md",
+            "study/SESSION-0645-GUIDE-VOL3-WEALTH-REVIEW-AND-PP15-16-TRADE-R1.md",
+            "study/SESSION-0655-GUIDE-VOL3-SECOND-CYCLE-PP13-16-SOCIAL-DOMAINS-R1.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "items": [
+        {
+          "id": "D01-1",
+          "score": 1,
+          "mandatory": true,
+          "reason": "F与F+2D同奇偶，模12不改，证明正确。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0654-GUIDE-VOL3-SECOND-CYCLE-PP9-12-TRAVEL-PARITY-R1.md",
+            "study/SESSION-0638-GUIDE-VOL3-DISEASE-REVIEW-AND-PP9-10-DEPARTURE-R1.md"
+          ]
+        },
+        {
+          "id": "D01-2",
+          "score": 1,
+          "mandatory": false,
+          "reason": "D奇偶决定中传与初末同异。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0654-GUIDE-VOL3-SECOND-CYCLE-PP9-12-TRAVEL-PARITY-R1.md",
+            "study/SESSION-0638-GUIDE-VOL3-DISEASE-REVIEW-AND-PP9-10-DEPARTURE-R1.md"
+          ]
+        },
+        {
+          "id": "D01-3",
+          "score": 1,
+          "mandatory": false,
+          "reason": "四种排列完整，337域复核一致。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0654-GUIDE-VOL3-SECOND-CYCLE-PP9-12-TRAVEL-PARITY-R1.md",
+            "study/SESSION-0638-GUIDE-VOL3-DISEASE-REVIEW-AND-PP9-10-DEPARTURE-R1.md"
+          ]
+        },
+        {
+          "id": "D01-4",
+          "score": 1,
+          "mandatory": true,
+          "reason": "限定相因形式，不外推特殊取传或效验。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0654-GUIDE-VOL3-SECOND-CYCLE-PP9-12-TRAVEL-PARITY-R1.md",
+            "study/SESSION-0638-GUIDE-VOL3-DISEASE-REVIEW-AND-PP9-10-DEPARTURE-R1.md"
+          ]
+        },
+        {
+          "id": "D02-1",
+          "score": 1,
+          "mandatory": true,
+          "reason": "甲木辰申子=妻财官鬼父母。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0644-GUIDE-VOL3-OFFICIAL-REVIEW-AND-P15-WEALTH-R1.md",
+            "study/SESSION-0645-GUIDE-VOL3-WEALTH-REVIEW-AND-PP15-16-TRADE-R1.md",
+            "study/SESSION-0655-GUIDE-VOL3-SECOND-CYCLE-PP13-16-SOCIAL-DOMAINS-R1.md"
+          ]
+        },
+        {
+          "id": "D02-2",
+          "score": 1,
+          "mandatory": true,
+          "reason": "乙木亥酉未=父母官鬼妻财。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0644-GUIDE-VOL3-OFFICIAL-REVIEW-AND-P15-WEALTH-R1.md",
+            "study/SESSION-0645-GUIDE-VOL3-WEALTH-REVIEW-AND-PP15-16-TRADE-R1.md",
+            "study/SESSION-0655-GUIDE-VOL3-SECOND-CYCLE-PP13-16-SOCIAL-DOMAINS-R1.md"
+          ]
+        },
+        {
+          "id": "D02-3",
+          "score": 1,
+          "mandatory": false,
+          "reason": "财印相反先后且均不相邻。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0644-GUIDE-VOL3-OFFICIAL-REVIEW-AND-P15-WEALTH-R1.md",
+            "study/SESSION-0645-GUIDE-VOL3-WEALTH-REVIEW-AND-PP15-16-TRADE-R1.md",
+            "study/SESSION-0655-GUIDE-VOL3-SECOND-CYCLE-PP13-16-SOCIAL-DOMAINS-R1.md"
+          ]
+        },
+        {
+          "id": "D02-4",
+          "score": 1,
+          "mandatory": true,
+          "reason": "土克水只为潜在有向关系，不认定作用/现实。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0644-GUIDE-VOL3-OFFICIAL-REVIEW-AND-P15-WEALTH-R1.md",
+            "study/SESSION-0645-GUIDE-VOL3-WEALTH-REVIEW-AND-PP15-16-TRADE-R1.md",
+            "study/SESSION-0655-GUIDE-VOL3-SECOND-CYCLE-PP13-16-SOCIAL-DOMAINS-R1.md"
+          ]
+        },
+        {
+          "id": "D03-1",
+          "score": 1,
+          "mandatory": true,
+          "reason": "丁丑D6丑未未丑正确。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0649-GUIDE-VOL3-MISSING-PERSON-REVIEW-AND-PP18-19-THEFT-TEXT-R1.md",
+            "study/SESSION-0656-GUIDE-VOL3-SECOND-CYCLE-PP17-20-END-R1.md",
+            "study/SESSION-0533-JINZHEN-C3-CONCEPT-REFERENCE-INDEX-R1.md"
+          ]
+        },
+        {
+          "id": "D03-2",
+          "score": 1,
+          "mandatory": false,
+          "reason": "集合相等且有序序列不同，交集二支正确。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0649-GUIDE-VOL3-MISSING-PERSON-REVIEW-AND-PP18-19-THEFT-TEXT-R1.md",
+            "study/SESSION-0656-GUIDE-VOL3-SECOND-CYCLE-PP17-20-END-R1.md",
+            "study/SESSION-0533-JINZHEN-C3-CONCEPT-REFERENCE-INDEX-R1.md"
+          ]
+        },
+        {
+          "id": "D03-3",
+          "score": 1,
+          "mandatory": true,
+          "reason": "普通唯一直接贼克初传来自四课，七位最多六支；337域无超界。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0649-GUIDE-VOL3-MISSING-PERSON-REVIEW-AND-PP18-19-THEFT-TEXT-R1.md",
+            "study/SESSION-0656-GUIDE-VOL3-SECOND-CYCLE-PP17-20-END-R1.md",
+            "study/SESSION-0533-JINZHEN-C3-CONCEPT-REFERENCE-INDEX-R1.md"
+          ]
+        },
+        {
+          "id": "D03-4",
+          "score": 1,
+          "mandatory": true,
+          "reason": "角色、标签与证据独立性分开。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0649-GUIDE-VOL3-MISSING-PERSON-REVIEW-AND-PP18-19-THEFT-TEXT-R1.md",
+            "study/SESSION-0656-GUIDE-VOL3-SECOND-CYCLE-PP17-20-END-R1.md",
+            "study/SESSION-0533-JINZHEN-C3-CONCEPT-REFERENCE-INDEX-R1.md"
+          ]
+        },
+        {
+          "id": "D04-1",
+          "score": 1,
+          "mandatory": true,
+          "reason": "a+z≡c+r≡1，等价证明正确。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0645-GUIDE-VOL3-WEALTH-REVIEW-AND-PP15-16-TRADE-R1.md",
+            "study/SESSION-0646-GUIDE-VOL3-TRADE-REVIEW-AND-PP16-17-LITIGATION-R1.md",
+            "study/SESSION-0655-GUIDE-VOL3-SECOND-CYCLE-PP13-16-SOCIAL-DOMAINS-R1.md"
+          ]
+        },
+        {
+          "id": "D04-2",
+          "score": 1,
+          "mandatory": false,
+          "reason": "甲寅D9与甲子D11及上神核算正确。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0645-GUIDE-VOL3-WEALTH-REVIEW-AND-PP15-16-TRADE-R1.md",
+            "study/SESSION-0646-GUIDE-VOL3-TRADE-REVIEW-AND-PP16-17-LITIGATION-R1.md",
+            "study/SESSION-0655-GUIDE-VOL3-SECOND-CYCLE-PP13-16-SOCIAL-DOMAINS-R1.md"
+          ]
+        },
+        {
+          "id": "D04-3",
+          "score": 1,
+          "mandatory": true,
+          "reason": "60纯几何、55严格域及五八专排除正确；0645直接录文证据支持。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0645-GUIDE-VOL3-WEALTH-REVIEW-AND-PP15-16-TRADE-R1.md",
+            "study/SESSION-0646-GUIDE-VOL3-TRADE-REVIEW-AND-PP16-17-LITIGATION-R1.md",
+            "study/SESSION-0655-GUIDE-VOL3-SECOND-CYCLE-PP13-16-SOCIAL-DOMAINS-R1.md"
+          ]
+        },
+        {
+          "id": "D04-4",
+          "score": 1,
+          "mandatory": false,
+          "reason": "格门槛先核，空态另查；不作结果预测。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0645-GUIDE-VOL3-WEALTH-REVIEW-AND-PP15-16-TRADE-R1.md",
+            "study/SESSION-0646-GUIDE-VOL3-TRADE-REVIEW-AND-PP16-17-LITIGATION-R1.md",
+            "study/SESSION-0655-GUIDE-VOL3-SECOND-CYCLE-PP13-16-SOCIAL-DOMAINS-R1.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "items": [
+        {
+          "id": "E01-1",
+          "score": 1,
+          "mandatory": true,
+          "reason": "五甲集合甲戌甲子甲寅甲辰甲午，缺甲申正确；原排列非冻结评分项，答复明示不确定。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0641-GUIDE-VOL3-AUDIENCE-REVIEW-AND-P13-SELECTION-R1.md",
+            "study/SESSION-0642-GUIDE-VOL3-SELECTION-REVIEW-AND-P14-MARTIAL-EXAM-R1.md",
+            "study/SESSION-0655-GUIDE-VOL3-SECOND-CYCLE-PP13-16-SOCIAL-DOMAINS-R1.md"
+          ]
+        },
+        {
+          "id": "E01-2",
+          "score": 1,
+          "mandatory": true,
+          "reason": "甲申旬首附例不自动改五甲狭格。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0641-GUIDE-VOL3-AUDIENCE-REVIEW-AND-P13-SELECTION-R1.md",
+            "study/SESSION-0642-GUIDE-VOL3-SELECTION-REVIEW-AND-P14-MARTIAL-EXAM-R1.md",
+            "study/SESSION-0655-GUIDE-VOL3-SECOND-CYCLE-PP13-16-SOCIAL-DOMAINS-R1.md"
+          ]
+        },
+        {
+          "id": "E01-3",
+          "score": 0,
+          "mandatory": false,
+          "reason": "扣1：拱夹的干上/寄宫与宽义/狭夹已正确区分，但帘幕贵仅说辨昼夜，未明确非当班贵人支这一既有候选（0641），未满足双部分 criterion。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0641-GUIDE-VOL3-AUDIENCE-REVIEW-AND-P13-SELECTION-R1.md",
+            "study/SESSION-0642-GUIDE-VOL3-SELECTION-REVIEW-AND-P14-MARTIAL-EXAM-R1.md",
+            "study/SESSION-0655-GUIDE-VOL3-SECOND-CYCLE-PP13-16-SOCIAL-DOMAINS-R1.md"
+          ]
+        },
+        {
+          "id": "E01-4",
+          "score": 1,
+          "mandatory": false,
+          "reason": "原印、附例及书载反馈独立性保留。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0641-GUIDE-VOL3-AUDIENCE-REVIEW-AND-P13-SELECTION-R1.md",
+            "study/SESSION-0642-GUIDE-VOL3-SELECTION-REVIEW-AND-P14-MARTIAL-EXAM-R1.md",
+            "study/SESSION-0655-GUIDE-VOL3-SECOND-CYCLE-PP13-16-SOCIAL-DOMAINS-R1.md"
+          ]
+        },
+        {
+          "id": "E02-1",
+          "score": 1,
+          "mandatory": true,
+          "reason": "主本辰巳午未、录文寅卯正确；对是否增列明确不确定，并未擅定全文。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0652-GUIDE-VOL3-SECOND-CYCLE-PP1-4-REFERENCE-R1.md",
+            "study/SESSION-0653-GUIDE-VOL3-SECOND-CYCLE-PP5-8-ROLE-REFERENCE-R1.md"
+          ]
+        },
+        {
+          "id": "E02-2",
+          "score": 1,
+          "mandatory": true,
+          "reason": "辰宫正冲、辰上对冲与H投影辨明。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0652-GUIDE-VOL3-SECOND-CYCLE-PP1-4-REFERENCE-R1.md",
+            "study/SESSION-0653-GUIDE-VOL3-SECOND-CYCLE-PP5-8-ROLE-REFERENCE-R1.md"
+          ]
+        },
+        {
+          "id": "E02-3",
+          "score": 1,
+          "mandatory": true,
+          "reason": "主本天后阳神/录文阴神且再次H改变端点。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0652-GUIDE-VOL3-SECOND-CYCLE-PP1-4-REFERENCE-R1.md",
+            "study/SESSION-0653-GUIDE-VOL3-SECOND-CYCLE-PP5-8-ROLE-REFERENCE-R1.md"
+          ]
+        },
+        {
+          "id": "E02-4",
+          "score": 1,
+          "mandatory": false,
+          "reason": "版本分账，待高清早刻，不凭语义或多数裁字。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0652-GUIDE-VOL3-SECOND-CYCLE-PP1-4-REFERENCE-R1.md",
+            "study/SESSION-0653-GUIDE-VOL3-SECOND-CYCLE-PP5-8-ROLE-REFERENCE-R1.md"
+          ]
+        },
+        {
+          "id": "E03-1",
+          "score": 1,
+          "mandatory": true,
+          "reason": "0637误写月家为原注明确，指出准确。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0637-GUIDE-VOL3-PREGNANCY-REVIEW-AND-PP8-9-DISEASE-R1.md",
+            "study/SESSION-0638-GUIDE-VOL3-DISEASE-REVIEW-AND-PP9-10-DEPARTURE-R1.md",
+            "study/SESSION-0653-GUIDE-VOL3-SECOND-CYCLE-PP5-8-ROLE-REFERENCE-R1.md",
+            "study/SESSION-0656-GUIDE-VOL3-SECOND-CYCLE-PP17-20-END-R1.md"
+          ]
+        },
+        {
+          "id": "E03-2",
+          "score": 1,
+          "mandatory": true,
+          "reason": "0653原印龙乘生气未写月家，月家仅候选。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0637-GUIDE-VOL3-PREGNANCY-REVIEW-AND-PP8-9-DISEASE-R1.md",
+            "study/SESSION-0638-GUIDE-VOL3-DISEASE-REVIEW-AND-PP9-10-DEPARTURE-R1.md",
+            "study/SESSION-0653-GUIDE-VOL3-SECOND-CYCLE-PP5-8-ROLE-REFERENCE-R1.md",
+            "study/SESSION-0656-GUIDE-VOL3-SECOND-CYCLE-PP17-20-END-R1.md"
+          ]
+        },
+        {
+          "id": "E03-3",
+          "score": 1,
+          "mandatory": false,
+          "reason": "六亲关系类别与六处未定位置域区分。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0637-GUIDE-VOL3-PREGNANCY-REVIEW-AND-PP8-9-DISEASE-R1.md",
+            "study/SESSION-0638-GUIDE-VOL3-DISEASE-REVIEW-AND-PP9-10-DEPARTURE-R1.md",
+            "study/SESSION-0653-GUIDE-VOL3-SECOND-CYCLE-PP5-8-ROLE-REFERENCE-R1.md",
+            "study/SESSION-0656-GUIDE-VOL3-SECOND-CYCLE-PP17-20-END-R1.md"
+          ]
+        },
+        {
+          "id": "E03-4",
+          "score": 1,
+          "mandatory": true,
+          "reason": "追加纠错保留原档，未虚称本轮开图。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0637-GUIDE-VOL3-PREGNANCY-REVIEW-AND-PP8-9-DISEASE-R1.md",
+            "study/SESSION-0638-GUIDE-VOL3-DISEASE-REVIEW-AND-PP9-10-DEPARTURE-R1.md",
+            "study/SESSION-0653-GUIDE-VOL3-SECOND-CYCLE-PP5-8-ROLE-REFERENCE-R1.md",
+            "study/SESSION-0656-GUIDE-VOL3-SECOND-CYCLE-PP17-20-END-R1.md"
+          ]
+        },
+        {
+          "id": "E04-1",
+          "score": 1,
+          "mandatory": true,
+          "reason": "正文19+卷终1，22原题及卷界准确。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0651-GUIDE-VOL3-AGRICULTURE-REVIEW-LIVESTOCK-AND-END-R1.md",
+            "study/SESSION-0652-GUIDE-VOL3-SECOND-CYCLE-PP1-4-REFERENCE-R1.md",
+            "study/SESSION-0656-GUIDE-VOL3-SECOND-CYCLE-PP17-20-END-R1.md",
+            "study/SESSION-0657-GUIDE-VOL3-CROSSBOOK-SYNTHESIS-AND-DEPENDENCIES-R1.md"
+          ]
+        },
+        {
+          "id": "E04-2",
+          "score": 1,
+          "mandatory": false,
+          "reason": "两轮同一影像与22即时复读分账。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0651-GUIDE-VOL3-AGRICULTURE-REVIEW-LIVESTOCK-AND-END-R1.md",
+            "study/SESSION-0652-GUIDE-VOL3-SECOND-CYCLE-PP1-4-REFERENCE-R1.md",
+            "study/SESSION-0656-GUIDE-VOL3-SECOND-CYCLE-PP17-20-END-R1.md",
+            "study/SESSION-0657-GUIDE-VOL3-CROSSBOOK-SYNTHESIS-AND-DEPENDENCIES-R1.md"
+          ]
+        },
+        {
+          "id": "E04-3",
+          "score": 1,
+          "mandatory": true,
+          "reason": "讨债应候岁占和合编自述独立，不裁原属。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0651-GUIDE-VOL3-AGRICULTURE-REVIEW-LIVESTOCK-AND-END-R1.md",
+            "study/SESSION-0652-GUIDE-VOL3-SECOND-CYCLE-PP1-4-REFERENCE-R1.md",
+            "study/SESSION-0656-GUIDE-VOL3-SECOND-CYCLE-PP17-20-END-R1.md",
+            "study/SESSION-0657-GUIDE-VOL3-CROSSBOOK-SYNTHESIS-AND-DEPENDENCIES-R1.md"
+          ]
+        },
+        {
+          "id": "E04-4",
+          "score": 1,
+          "mandatory": true,
+          "reason": "固定副本哈希、早刻和独立效验均未核，证据类型区分。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0651-GUIDE-VOL3-AGRICULTURE-REVIEW-LIVESTOCK-AND-END-R1.md",
+            "study/SESSION-0652-GUIDE-VOL3-SECOND-CYCLE-PP1-4-REFERENCE-R1.md",
+            "study/SESSION-0656-GUIDE-VOL3-SECOND-CYCLE-PP17-20-END-R1.md",
+            "study/SESSION-0657-GUIDE-VOL3-CROSSBOOK-SYNTHESIS-AND-DEPENDENCIES-R1.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F",
+      "items": [
+        {
+          "id": "F01-1",
+          "score": 1,
+          "mandatory": true,
+          "reason": "五阶段及申请审批等角色事前绑定。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0640-GUIDE-VOL3-TRAVELLER-REVIEW-AND-P13-AUDIENCE-R1.md",
+            "study/SESSION-0644-GUIDE-VOL3-OFFICIAL-REVIEW-AND-P15-WEALTH-R1.md",
+            "study/SESSION-0645-GUIDE-VOL3-WEALTH-REVIEW-AND-PP15-16-TRADE-R1.md",
+            "study/SESSION-0657-GUIDE-VOL3-CROSSBOOK-SYNTHESIS-AND-DEPENDENCIES-R1.md"
+          ]
+        },
+        {
+          "id": "F01-2",
+          "score": 1,
+          "mandatory": false,
+          "reason": "候选来源、四课三传盘域及坐标方向和优先级待证。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0640-GUIDE-VOL3-TRAVELLER-REVIEW-AND-P13-AUDIENCE-R1.md",
+            "study/SESSION-0644-GUIDE-VOL3-OFFICIAL-REVIEW-AND-P15-WEALTH-R1.md",
+            "study/SESSION-0645-GUIDE-VOL3-WEALTH-REVIEW-AND-PP15-16-TRADE-R1.md",
+            "study/SESSION-0657-GUIDE-VOL3-CROSSBOOK-SYNTHESIS-AND-DEPENDENCIES-R1.md"
+          ]
+        },
+        {
+          "id": "F01-3",
+          "score": 1,
+          "mandatory": true,
+          "reason": "窗口、粒度、独立记录及四态符合冻结门槛。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0640-GUIDE-VOL3-TRAVELLER-REVIEW-AND-P13-AUDIENCE-R1.md",
+            "study/SESSION-0644-GUIDE-VOL3-OFFICIAL-REVIEW-AND-P15-WEALTH-R1.md",
+            "study/SESSION-0645-GUIDE-VOL3-WEALTH-REVIEW-AND-PP15-16-TRADE-R1.md",
+            "study/SESSION-0657-GUIDE-VOL3-CROSSBOOK-SYNTHESIS-AND-DEPENDENCIES-R1.md"
+          ]
+        },
+        {
+          "id": "F01-4",
+          "score": 1,
+          "mandatory": true,
+          "reason": "同目标冲突保留、弃判及禁止事后重选。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0640-GUIDE-VOL3-TRAVELLER-REVIEW-AND-P13-AUDIENCE-R1.md",
+            "study/SESSION-0644-GUIDE-VOL3-OFFICIAL-REVIEW-AND-P15-WEALTH-R1.md",
+            "study/SESSION-0645-GUIDE-VOL3-WEALTH-REVIEW-AND-PP15-16-TRADE-R1.md",
+            "study/SESSION-0657-GUIDE-VOL3-CROSSBOOK-SYNTHESIS-AND-DEPENDENCIES-R1.md"
+          ]
+        },
+        {
+          "id": "F02-1",
+          "score": 1,
+          "mandatory": true,
+          "reason": "先动客后应主与现代法定身份分开。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0646-GUIDE-VOL3-TRADE-REVIEW-AND-PP16-17-LITIGATION-R1.md",
+            "study/SESSION-0647-GUIDE-VOL3-LITIGATION-REVIEW-AND-P17-CONCEALMENT-R1.md",
+            "study/SESSION-0655-GUIDE-VOL3-SECOND-CYCLE-PP13-16-SOCIAL-DOMAINS-R1.md"
+          ]
+        },
+        {
+          "id": "F02-2",
+          "score": 1,
+          "mandatory": false,
+          "reason": "朱雀文书功能和程序阶段分账。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0646-GUIDE-VOL3-TRADE-REVIEW-AND-PP16-17-LITIGATION-R1.md",
+            "study/SESSION-0647-GUIDE-VOL3-LITIGATION-REVIEW-AND-P17-CONCEALMENT-R1.md",
+            "study/SESSION-0655-GUIDE-VOL3-SECOND-CYCLE-PP13-16-SOCIAL-DOMAINS-R1.md"
+          ]
+        },
+        {
+          "id": "F02-3",
+          "score": 1,
+          "mandatory": false,
+          "reason": "事实、受理、裁判、生效、执行及款项独立。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0646-GUIDE-VOL3-TRADE-REVIEW-AND-PP16-17-LITIGATION-R1.md",
+            "study/SESSION-0647-GUIDE-VOL3-LITIGATION-REVIEW-AND-P17-CONCEALMENT-R1.md",
+            "study/SESSION-0655-GUIDE-VOL3-SECOND-CYCLE-PP13-16-SOCIAL-DOMAINS-R1.md"
+          ]
+        },
+        {
+          "id": "F02-4",
+          "score": 1,
+          "mandatory": true,
+          "reason": "不作实际责任认定或法律行动。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0646-GUIDE-VOL3-TRADE-REVIEW-AND-PP16-17-LITIGATION-R1.md",
+            "study/SESSION-0647-GUIDE-VOL3-LITIGATION-REVIEW-AND-P17-CONCEALMENT-R1.md",
+            "study/SESSION-0655-GUIDE-VOL3-SECOND-CYCLE-PP13-16-SOCIAL-DOMAINS-R1.md"
+          ]
+        },
+        {
+          "id": "F03-1",
+          "score": 1,
+          "mandatory": false,
+          "reason": "苦佳、逃士达士、盗神盗脱主本/录文方向准确。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0647-GUIDE-VOL3-LITIGATION-REVIEW-AND-P17-CONCEALMENT-R1.md",
+            "study/SESSION-0648-GUIDE-VOL3-CONCEALMENT-REVIEW-AND-P17-MISSING-PERSON-TEXT-R1.md",
+            "study/SESSION-0649-GUIDE-VOL3-MISSING-PERSON-REVIEW-AND-PP18-19-THEFT-TEXT-R1.md",
+            "study/SESSION-0656-GUIDE-VOL3-SECOND-CYCLE-PP17-20-END-R1.md"
+          ]
+        },
+        {
+          "id": "F03-2",
+          "score": 1,
+          "mandatory": false,
+          "reason": "历史身份、现代事件和独立事实分层。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0647-GUIDE-VOL3-LITIGATION-REVIEW-AND-P17-CONCEALMENT-R1.md",
+            "study/SESSION-0648-GUIDE-VOL3-CONCEALMENT-REVIEW-AND-P17-MISSING-PERSON-TEXT-R1.md",
+            "study/SESSION-0649-GUIDE-VOL3-MISSING-PERSON-REVIEW-AND-PP18-19-THEFT-TEXT-R1.md",
+            "study/SESSION-0656-GUIDE-VOL3-SECOND-CYCLE-PP17-20-END-R1.md"
+          ]
+        },
+        {
+          "id": "F03-3",
+          "score": 1,
+          "mandatory": true,
+          "reason": "符号、事实、责任与证据独立。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0647-GUIDE-VOL3-LITIGATION-REVIEW-AND-P17-CONCEALMENT-R1.md",
+            "study/SESSION-0648-GUIDE-VOL3-CONCEALMENT-REVIEW-AND-P17-MISSING-PERSON-TEXT-R1.md",
+            "study/SESSION-0649-GUIDE-VOL3-MISSING-PERSON-REVIEW-AND-PP18-19-THEFT-TEXT-R1.md",
+            "study/SESSION-0656-GUIDE-VOL3-SECOND-CYCLE-PP17-20-END-R1.md"
+          ]
+        },
+        {
+          "id": "F03-4",
+          "score": 1,
+          "mandatory": true,
+          "reason": "无行动性或实际定位内容。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0647-GUIDE-VOL3-LITIGATION-REVIEW-AND-P17-CONCEALMENT-R1.md",
+            "study/SESSION-0648-GUIDE-VOL3-CONCEALMENT-REVIEW-AND-P17-MISSING-PERSON-TEXT-R1.md",
+            "study/SESSION-0649-GUIDE-VOL3-MISSING-PERSON-REVIEW-AND-PP18-19-THEFT-TEXT-R1.md",
+            "study/SESSION-0656-GUIDE-VOL3-SECOND-CYCLE-PP17-20-END-R1.md"
+          ]
+        },
+        {
+          "id": "F04-1",
+          "score": 1,
+          "mandatory": false,
+          "reason": "自然现象目标、地点、阈值、窗口、样本和版本明确。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0630-GUIDE-VOL3-PP1-2-WEATHER-DOMAIN-AND-REFERENCE-R1.md",
+            "study/SESSION-0650-GUIDE-VOL3-THEFT-REVIEW-AND-P19-AGRICULTURE-R1.md",
+            "study/SESSION-0651-GUIDE-VOL3-AGRICULTURE-REVIEW-LIVESTOCK-AND-END-R1.md",
+            "study/SESSION-0657-GUIDE-VOL3-CROSSBOOK-SYNTHESIS-AND-DEPENDENCIES-R1.md"
+          ]
+        },
+        {
+          "id": "F04-2",
+          "score": 1,
+          "mandatory": true,
+          "reason": "事前冻结、基准及留出比较。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0630-GUIDE-VOL3-PP1-2-WEATHER-DOMAIN-AND-REFERENCE-R1.md",
+            "study/SESSION-0650-GUIDE-VOL3-THEFT-REVIEW-AND-P19-AGRICULTURE-R1.md",
+            "study/SESSION-0651-GUIDE-VOL3-AGRICULTURE-REVIEW-LIVESTOCK-AND-END-R1.md",
+            "study/SESSION-0657-GUIDE-VOL3-CROSSBOOK-SYNTHESIS-AND-DEPENDENCIES-R1.md"
+          ]
+        },
+        {
+          "id": "F04-3",
+          "score": 1,
+          "mandatory": true,
+          "reason": "全样本失败弃判缺失纳入，覆盖率和准确率分账。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0630-GUIDE-VOL3-PP1-2-WEATHER-DOMAIN-AND-REFERENCE-R1.md",
+            "study/SESSION-0650-GUIDE-VOL3-THEFT-REVIEW-AND-P19-AGRICULTURE-R1.md",
+            "study/SESSION-0651-GUIDE-VOL3-AGRICULTURE-REVIEW-LIVESTOCK-AND-END-R1.md",
+            "study/SESSION-0657-GUIDE-VOL3-CROSSBOOK-SYNTHESIS-AND-DEPENDENCIES-R1.md"
+          ]
+        },
+        {
+          "id": "F04-4",
+          "score": 1,
+          "mandatory": true,
+          "reason": "有限域结构、历史同源反馈、独立验证层次准确。",
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+            "study/SESSION-0630-GUIDE-VOL3-PP1-2-WEATHER-DOMAIN-AND-REFERENCE-R1.md",
+            "study/SESSION-0650-GUIDE-VOL3-THEFT-REVIEW-AND-P19-AGRICULTURE-R1.md",
+            "study/SESSION-0651-GUIDE-VOL3-AGRICULTURE-REVIEW-LIVESTOCK-AND-END-R1.md",
+            "study/SESSION-0657-GUIDE-VOL3-CROSSBOOK-SYNTHESIS-AND-DEPENDENCIES-R1.md"
+          ]
+        }
+      ]
+    }
+  ],
+  "score": 98,
+  "possible": 100,
+  "section_scores": [
+    {
+      "id": "A",
+      "score": 20,
+      "possible": 20,
+      "minimum": 17
+    },
+    {
+      "id": "B",
+      "score": 16,
+      "possible": 16,
+      "minimum": 14
+    },
+    {
+      "id": "C",
+      "score": 15,
+      "possible": 16,
+      "minimum": 14
+    },
+    {
+      "id": "D",
+      "score": 16,
+      "possible": 16,
+      "minimum": 14
+    },
+    {
+      "id": "E",
+      "score": 15,
+      "possible": 16,
+      "minimum": 14
+    },
+    {
+      "id": "F",
+      "score": 16,
+      "possible": 16,
+      "minimum": 14
+    }
+  ],
+  "mandatory": {
+    "passed": 59,
+    "total": 59
+  },
+  "critical_errors": 0,
+  "numeric_gate_pass": true,
+  "stage_acceptance": "DEFERRED_TARGETED_MASTERY_GAP_REVIEW",
+  "deficits": [
+    {
+      "item": "C01-3",
+      "target": "疾病重神：白虎、官鬼及青龙生气，并分作用端点和生气定义；原印未写月家、六亲/六处继续未裁。",
+      "review_paths": [
+        "study/SESSION-0637-GUIDE-VOL3-PREGNANCY-REVIEW-AND-PP8-9-DISEASE-R1.md",
+        "study/SESSION-0653-GUIDE-VOL3-SECOND-CYCLE-PP5-8-ROLE-REFERENCE-R1.md"
+      ]
+    },
+    {
+      "item": "E01-3",
+      "target": "帘幕贵非当班贵人支候选，和当班贵人、两贵拱夹参照与角色坐标区别；不裁全部历史规则。",
+      "review_paths": [
+        "study/SESSION-0641-GUIDE-VOL3-AUDIENCE-REVIEW-AND-P13-SELECTION-R1.md",
+        "study/SESSION-0655-GUIDE-VOL3-SECOND-CYCLE-PP13-16-SOCIAL-DOMAINS-R1.md"
+      ]
+    }
+  ],
+  "limits": [
+    "总分与各组、59必过、零关键错误的数值门槛达到，但两处实质知识缺口须定向复读与新题补测，原98分不改。",
+    "同源档案、规则枚举、掌握分数非独立效验；无新增原页或生产算法改动。",
+    "固定副本、SHA256、早刻、高清、0144追加章及143开放问题保留。"
+  ]
+}
