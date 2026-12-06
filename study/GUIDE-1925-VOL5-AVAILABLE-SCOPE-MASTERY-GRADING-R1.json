@@ -1,0 +1,1209 @@
+{
+  "schema": "DLR-GUIDE-1925-VOL5-AVAILABLE-SCOPE-MASTERY-GRADING-R1",
+  "date": "2026-12-06",
+  "baseline_head": "e859a6e53ee7989f10c91db7b0080716f9de465b",
+  "exam_path": "study/GUIDE-1925-VOL5-AVAILABLE-SCOPE-MASTERY-EXAM-R1.json",
+  "exam_blob": "3991fd968517ebe66e5feb2d85d62732a0194145",
+  "abc_path": "study/GUIDE-1925-VOL5-AVAILABLE-SCOPE-MASTERY-FIRST-ANSWER-ABC-R1.json",
+  "abc_blob": "6332bb5eef04782ed67d48e968c67184b6eb5d24",
+  "def_path": "study/GUIDE-1925-VOL5-AVAILABLE-SCOPE-MASTERY-FIRST-ANSWER-DEF-R1.json",
+  "def_blob": "afb67f7cb63e4c6f6b783b290744d54f5016c9ff",
+  "scope": "限定19页研习抽检首答后置评分；非全卷、严格盲测、独立外评或预测验证。",
+  "sections": [
+    {
+      "id": "A",
+      "score": 18,
+      "max": 20,
+      "cases": [
+        {
+          "id": "A01",
+          "score": 4,
+          "max": 4,
+          "rubric": [
+            {
+              "id": "A01-1",
+              "criterion": "八类参照齐全",
+              "mandatory": true,
+              "points": 1,
+              "reason": "岁干、岁支、季、月、旬、干、支、混合八域齐"
+            },
+            {
+              "id": "A01-2",
+              "criterion": "实例与参照匹配",
+              "mandatory": true,
+              "points": 1,
+              "reason": "天庭死符/岁刑岁驿等实例与域对应"
+            },
+            {
+              "id": "A01-3",
+              "criterion": "月界及月建/月将分别记录",
+              "mandatory": true,
+              "points": 1,
+              "reason": "朔望、节月、月建、月将分开"
+            },
+            {
+              "id": "A01-4",
+              "criterion": "不将分类当作全神煞目录",
+              "mandatory": true,
+              "points": 1,
+              "reason": "明示非全名录"
+            }
+          ],
+          "evidence_paths": [
+            "study/SESSION-0885-GUIDE-VOL5-AVAILABLE-SCOPE-KNOWLEDGE-RECONSTRUCTION-R1.md",
+            "study/SESSION-0880-GUIDE-VOL5-GAP-QUEUE-AND-REREAD-PP5-7-R1.md",
+            "study/SESSION-0882-GUIDE-VOL5-REREAD-PP12-15-PARDON-XUN-R1.md"
+          ]
+        },
+        {
+          "id": "A02",
+          "score": 4,
+          "max": 4,
+          "rubric": [
+            {
+              "id": "A02-1",
+              "criterion": "天德干/卦及合的类型",
+              "mandatory": true,
+              "points": 1,
+              "reason": "正丁、二坤；卦不取干五合，符合p1"
+            },
+            {
+              "id": "A02-2",
+              "criterion": "月德与合输出",
+              "mandatory": true,
+              "points": 1,
+              "reason": "正丙辛、二甲己，干类型正确"
+            },
+            {
+              "id": "A02-3",
+              "criterion": "二月正月及引用/空栏处理",
+              "mandatory": true,
+              "points": 1,
+              "reason": "p1天解引用、天赦整栏空及季日柱区别正确"
+            },
+            {
+              "id": "A02-4",
+              "criterion": "空栏、旬空、未知不混",
+              "mandatory": true,
+              "points": 1,
+              "reason": "物理空白、旬空、未知各自保留"
+            }
+          ],
+          "evidence_paths": [
+            "study/SESSION-0876-GUIDE-VOL5-PP1-2-MONTH-TABLE-RECOVERY-R1.md",
+            "study/SESSION-0884-GUIDE-VOL5-REREAD-PP20-22-P1-ROTATION-R1.md",
+            "study/SESSION-0886-GUIDE-VOL5-CROSS-CLASSIC-LIFECYCLE-MARKER-COMPARISON-R1.md"
+          ]
+        },
+        {
+          "id": "A03",
+          "score": 4,
+          "max": 4,
+          "rubric": [
+            {
+              "id": "A03-1",
+              "criterion": "上位四起",
+              "mandatory": true,
+              "points": 1,
+              "reason": "p20上位子寅子丑相符"
+            },
+            {
+              "id": "A03-2",
+              "criterion": "下位七起",
+              "mandatory": true,
+              "points": 1,
+              "reason": "p20下位戌寅亥申巳午亥相符"
+            },
+            {
+              "id": "A03-3",
+              "criterion": "圆方图分工",
+              "mandatory": true,
+              "points": 1,
+              "reason": "p1、p20–21圆方图职责正确"
+            },
+            {
+              "id": "A03-4",
+              "criterion": "单锚点限制及未得移动层",
+              "mandatory": true,
+              "points": 1,
+              "reason": "单锚约束不足，明确未得移动层"
+            }
+          ],
+          "evidence_paths": [
+            "study/SESSION-0865-GUIDE-VOL5-PP1-2-ROTATION-ANCHOR-AND-TABLE-CELLS-R1.md",
+            "study/SESSION-0884-GUIDE-VOL5-REREAD-PP20-22-P1-ROTATION-R1.md"
+          ]
+        },
+        {
+          "id": "A04",
+          "score": 2,
+          "max": 4,
+          "rubric": [
+            {
+              "id": "A04-1",
+              "criterion": "阳干两月位置",
+              "mandatory": true,
+              "points": 0,
+              "reason": "缺正月阳巳、七月阳亥，p14和录文l617核定"
+            },
+            {
+              "id": "A04-2",
+              "criterion": "阴干两月位置",
+              "mandatory": true,
+              "points": 0,
+              "reason": "缺正月阴亥、七月阴巳，按冲位复算"
+            },
+            {
+              "id": "A04-3",
+              "criterion": "双输入及对冲计算",
+              "mandatory": true,
+              "points": 1,
+              "reason": "月份+日干阴阳，阴日取阳表冲正确"
+            },
+            {
+              "id": "A04-4",
+              "criterion": "缺日干不得伪造唯一值",
+              "mandatory": true,
+              "points": 1,
+              "reason": "缺阴阳时保留二候选不猜填"
+            }
+          ],
+          "evidence_paths": [
+            "study/SESSION-0882-GUIDE-VOL5-REREAD-PP12-15-PARDON-XUN-R1.md"
+          ]
+        },
+        {
+          "id": "A05",
+          "score": 4,
+          "max": 4,
+          "rubric": [
+            {
+              "id": "A05-1",
+              "criterion": "三合保留本支外两支及原序",
+              "mandatory": true,
+              "points": 1,
+              "reason": "另两支及原序/集合分开，按0879既有候选"
+            },
+            {
+              "id": "A05-2",
+              "criterion": "官鬼复值不压标量",
+              "mandatory": true,
+              "points": 1,
+              "reason": "宽格复值不压单支，未擅裁细字"
+            },
+            {
+              "id": "A05-3",
+              "criterion": "季赦完整日柱",
+              "mandatory": true,
+              "points": 1,
+              "reason": "p13四季天赦完整日柱"
+            },
+            {
+              "id": "A05-4",
+              "criterion": "不确定与真实空白分别保存",
+              "mandatory": true,
+              "points": 1,
+              "reason": "未知与原印空栏及原序分账"
+            }
+          ],
+          "evidence_paths": [
+            "study/SESSION-0879-GUIDE-VOL5-PP2-4-FACSIMILE-GAP-AUDIT-R1.md",
+            "study/SESSION-0882-GUIDE-VOL5-REREAD-PP12-15-PARDON-XUN-R1.md",
+            "study/SESSION-0885-GUIDE-VOL5-AVAILABLE-SCOPE-KNOWLEDGE-RECONSTRUCTION-R1.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "score": 16,
+      "max": 16,
+      "cases": [
+        {
+          "id": "B01",
+          "score": 4,
+          "max": 4,
+          "rubric": [
+            {
+              "id": "B01-1",
+              "criterion": "月驿与天猴全序",
+              "mandatory": true,
+              "points": 1,
+              "reason": "复算两序申巳寅亥三轮及申起逆十二正确"
+            },
+            {
+              "id": "B01-2",
+              "criterion": "成神与天马全序",
+              "mandatory": true,
+              "points": 1,
+              "reason": "巳申亥寅三轮、午申戌子寅辰两轮正确"
+            },
+            {
+              "id": "B01-3",
+              "criterion": "周期及同位月",
+              "mandatory": true,
+              "points": 1,
+              "reason": "周期4/12/4/6，正七同位"
+            },
+            {
+              "id": "B01-4",
+              "criterion": "起点和方向说明",
+              "mandatory": true,
+              "points": 1,
+              "reason": "起点步长明确"
+            }
+          ],
+          "evidence_paths": [
+            "study/SESSION-0881-GUIDE-VOL5-REREAD-PP8-11-MONTH-CYCLES-R1.md",
+            "study/SESSION-0882-GUIDE-VOL5-REREAD-PP12-15-PARDON-XUN-R1.md",
+            "study/SESSION-0884-GUIDE-VOL5-REREAD-PP20-22-P1-ROTATION-R1.md"
+          ]
+        },
+        {
+          "id": "B02",
+          "score": 4,
+          "max": 4,
+          "rubric": [
+            {
+              "id": "B02-1",
+              "criterion": "单顺双冲公式",
+              "mandatory": true,
+              "points": 1,
+              "reason": "公式a+floor(m/2)+6*(m mod2)正确"
+            },
+            {
+              "id": "B02-2",
+              "criterion": "三组前六值",
+              "mandatory": true,
+              "points": 1,
+              "reason": "p12–13/录文l571–577三组前六月正确"
+            },
+            {
+              "id": "B02-3",
+              "criterion": "末两值",
+              "mandatory": true,
+              "points": 1,
+              "reason": "三组末月辰戌、酉卯、卯酉正确"
+            },
+            {
+              "id": "B02-4",
+              "criterion": "金堂受死关系",
+              "mandatory": true,
+              "points": 1,
+              "reason": "金堂受死恒冲"
+            }
+          ],
+          "evidence_paths": [
+            "study/SESSION-0882-GUIDE-VOL5-REREAD-PP12-15-PARDON-XUN-R1.md"
+          ]
+        },
+        {
+          "id": "B03",
+          "score": 4,
+          "max": 4,
+          "rubric": [
+            {
+              "id": "B03-1",
+              "criterion": "天喜天耳四季",
+              "mandatory": true,
+              "points": 1,
+              "reason": "p6戌丑辰未，天喜天耳同序正确"
+            },
+            {
+              "id": "B03-2",
+              "criterion": "天转四干支",
+              "mandatory": true,
+              "points": 1,
+              "reason": "p6及录文l274四季天转乙卯丙午辛酉壬子正确"
+            },
+            {
+              "id": "B03-3",
+              "criterion": "地转四干支",
+              "mandatory": true,
+              "points": 1,
+              "reason": "p6及录文l274地转辛卯戊午癸酉丙子正确"
+            },
+            {
+              "id": "B03-4",
+              "criterion": "大将军完整十二支映射",
+              "mandatory": true,
+              "points": 1,
+              "reason": "p5大将军三年分组与酉酉子子子卯卯卯午午午酉正确"
+            }
+          ],
+          "evidence_paths": [
+            "study/SESSION-0880-GUIDE-VOL5-GAP-QUEUE-AND-REREAD-PP5-7-R1.md",
+            "study/SESSION-0868-GUIDE-VOL5-DAY-OFFICIAL-GHOST-AND-SEASONAL-MARKERS-R1.md"
+          ]
+        },
+        {
+          "id": "B04",
+          "score": 4,
+          "max": 4,
+          "rubric": [
+            {
+              "id": "B04-1",
+              "criterion": "四类基本步长及其周期",
+              "mandatory": true,
+              "points": 1,
+              "reason": "±1、±3公式及周期12/12/4/4正确"
+            },
+            {
+              "id": "B04-2",
+              "criterion": "顺两位与单顺双冲周期",
+              "mandatory": true,
+              "points": 1,
+              "reason": "步长2周期6，单顺双冲周期12"
+            },
+            {
+              "id": "B04-3",
+              "criterion": "同位检验方法",
+              "mandatory": true,
+              "points": 1,
+              "reason": "穷举全值、最小周期与同位方法正确"
+            },
+            {
+              "id": "B04-4",
+              "criterion": "有限函数样本不等全卷名录",
+              "mandatory": false,
+              "points": 1,
+              "reason": "非全名录或预测统计"
+            }
+          ],
+          "evidence_paths": [
+            "study/SESSION-0885-GUIDE-VOL5-AVAILABLE-SCOPE-KNOWLEDGE-RECONSTRUCTION-R1.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "score": 16,
+      "max": 16,
+      "cases": [
+        {
+          "id": "C01",
+          "score": 4,
+          "max": 4,
+          "rubric": [
+            {
+              "id": "C01-1",
+              "criterion": "两旬奇仪",
+              "mandatory": true,
+              "points": 1,
+              "reason": "p15甲申奇子仪申、甲寅奇亥仪寅正确"
+            },
+            {
+              "id": "C01-2",
+              "criterion": "两旬空支",
+              "mandatory": true,
+              "points": 1,
+              "reason": "午未及子丑空正确"
+            },
+            {
+              "id": "C01-3",
+              "criterion": "丁癸遁支",
+              "mandatory": true,
+              "points": 1,
+              "reason": "丁亥癸巳、丁巳癸亥复算相符"
+            },
+            {
+              "id": "C01-4",
+              "criterion": "旬奇、遁奇与闭口条件分开",
+              "mandatory": true,
+              "points": 1,
+              "reason": "发用入传/遁干三奇/闭口区别正确"
+            }
+          ],
+          "evidence_paths": [
+            "study/SESSION-0873-GUIDE-VOL5-PP15-16-XUN-STEM-LIFECYCLE-R1.md",
+            "study/SESSION-0882-GUIDE-VOL5-REREAD-PP12-15-PARDON-XUN-R1.md"
+          ]
+        },
+        {
+          "id": "C02",
+          "score": 4,
+          "max": 4,
+          "rubric": [
+            {
+              "id": "C02-1",
+              "criterion": "日德10值",
+              "mandatory": true,
+              "points": 1,
+              "reason": "录文l113及p15阳自阴合，十德值正确"
+            },
+            {
+              "id": "C02-2",
+              "criterion": "日禄10值",
+              "mandatory": true,
+              "points": 1,
+              "reason": "录文l119十禄正确"
+            },
+            {
+              "id": "C02-3",
+              "criterion": "相同日干",
+              "mandatory": true,
+              "points": 1,
+              "reason": "甲丙戊庚壬五干相同"
+            },
+            {
+              "id": "C02-4",
+              "criterion": "同位不代表独立信息",
+              "mandatory": true,
+              "points": 1,
+              "reason": "保留语义，不能重复计独立盘面"
+            }
+          ],
+          "evidence_paths": [
+            "study/SESSION-0603-GUIDE-VOL2-PP27-29-VOID-PURITY-CONDITIONAL-ACTION-R1.md",
+            "study/SESSION-0873-GUIDE-VOL5-PP15-16-XUN-STEM-LIFECYCLE-R1.md"
+          ]
+        },
+        {
+          "id": "C03",
+          "score": 4,
+          "max": 4,
+          "rubric": [
+            {
+              "id": "C03-1",
+              "criterion": "四支六合",
+              "mandatory": true,
+              "points": 1,
+              "reason": "四支六合正确"
+            },
+            {
+              "id": "C03-2",
+              "criterion": "有向三刑",
+              "mandatory": true,
+              "points": 1,
+              "reason": "p18有向刑子卯、丑戌、寅巳、巳申正确"
+            },
+            {
+              "id": "C03-3",
+              "criterion": "四支支冲",
+              "mandatory": true,
+              "points": 1,
+              "reason": "四支冲正确"
+            },
+            {
+              "id": "C03-4",
+              "criterion": "关系对称与方向象分离",
+              "mandatory": true,
+              "points": 1,
+              "reason": "p17子合丑实丑合子空，方向性正确"
+            }
+          ],
+          "evidence_paths": [
+            "study/SESSION-0874-GUIDE-VOL5-PP17-18-BRANCH-MARKERS-R1.md",
+            "study/SESSION-0883-GUIDE-VOL5-REREAD-PP16-19-STEM-BRANCH-CRITIQUE-R1.md"
+          ]
+        },
+        {
+          "id": "C04",
+          "score": 4,
+          "max": 4,
+          "rubric": [
+            {
+              "id": "C04-1",
+              "criterion": "子支鬼候选集合",
+              "mandatory": true,
+              "points": 1,
+              "reason": "子阳水受阳土辰戌克正确"
+            },
+            {
+              "id": "C04-2",
+              "criterion": "亥支鬼候选集合",
+              "mandatory": true,
+              "points": 1,
+              "reason": "亥阴水受阴土丑未克正确"
+            },
+            {
+              "id": "C04-3",
+              "criterion": "原字疑读不被理论覆盖",
+              "mandatory": true,
+              "points": 1,
+              "reason": "0879亥原字疑候选保留，不以计算改字"
+            },
+            {
+              "id": "C04-4",
+              "criterion": "日官鬼与支鬼参照区分",
+              "mandatory": false,
+              "points": 1,
+              "reason": "日干与日支两参照区分"
+            }
+          ],
+          "evidence_paths": [
+            "study/SESSION-0868-GUIDE-VOL5-DAY-OFFICIAL-GHOST-AND-SEASONAL-MARKERS-R1.md",
+            "study/SESSION-0879-GUIDE-VOL5-PP2-4-FACSIMILE-GAP-AUDIT-R1.md",
+            "study/SESSION-0883-GUIDE-VOL5-REREAD-PP16-19-STEM-BRANCH-CRITIQUE-R1.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "score": 16,
+      "max": 16,
+      "cases": [
+        {
+          "id": "D01",
+          "score": 4,
+          "max": 4,
+          "rubric": [
+            {
+              "id": "D01-1",
+              "criterion": "五行起点和方向",
+              "mandatory": true,
+              "points": 1,
+              "reason": "0014/0058五行起点及顺行正确"
+            },
+            {
+              "id": "D01-2",
+              "criterion": "十干起点和方向",
+              "mandatory": true,
+              "points": 1,
+              "reason": "p16十干起点及阴阳方向正确"
+            },
+            {
+              "id": "D01-3",
+              "criterion": "四干两支阶段完整",
+              "mandatory": true,
+              "points": 1,
+              "reason": "实际JS复算四干午申共16阶段全相符"
+            },
+            {
+              "id": "D01-4",
+              "criterion": "方表候选及版本区别",
+              "mandatory": true,
+              "points": 1,
+              "reason": "p3起点及统一顺行作为未定候选"
+            }
+          ],
+          "evidence_paths": [
+            "study/SESSION-0014-JINZHEN-PP8-9-FIVE-PHASE-LIFECYCLE-LU-YANGREN-R1.md",
+            "study/SESSION-0058-JINZHEN-PP101-103-TWELVE-LIFECYCLE-INITIAL-REVIEW-R1.md",
+            "study/SESSION-0873-GUIDE-VOL5-PP15-16-XUN-STEM-LIFECYCLE-R1.md",
+            "study/SESSION-0886-GUIDE-VOL5-CROSS-CLASSIC-LIFECYCLE-MARKER-COMPARISON-R1.md"
+          ]
+        },
+        {
+          "id": "D02",
+          "score": 4,
+          "max": 4,
+          "rubric": [
+            {
+              "id": "D02-1",
+              "criterion": "戊两法位置与禄",
+              "mandatory": true,
+              "points": 1,
+              "reason": "戊两法临官帝旺墓胎及禄全相符"
+            },
+            {
+              "id": "D02-2",
+              "criterion": "己两法位置与禄",
+              "mandatory": true,
+              "points": 1,
+              "reason": "己两法四阶段及禄全相符"
+            },
+            {
+              "id": "D02-3",
+              "criterion": "土胎候选保留",
+              "mandatory": true,
+              "points": 1,
+              "reason": "土胎子附加候选未合并"
+            },
+            {
+              "id": "D02-4",
+              "criterion": "参照区分",
+              "mandatory": true,
+              "points": 1,
+              "reason": "干土支土五行土区别正确"
+            }
+          ],
+          "evidence_paths": [
+            "study/SESSION-0014-JINZHEN-PP8-9-FIVE-PHASE-LIFECYCLE-LU-YANGREN-R1.md",
+            "study/SESSION-0058-JINZHEN-PP101-103-TWELVE-LIFECYCLE-INITIAL-REVIEW-R1.md",
+            "study/SESSION-0886-GUIDE-VOL5-CROSS-CLASSIC-LIFECYCLE-MARKER-COMPARISON-R1.md"
+          ]
+        },
+        {
+          "id": "D03",
+          "score": 4,
+          "max": 4,
+          "rubric": [
+            {
+              "id": "D03-1",
+              "criterion": "两书方表差异及来源",
+              "mandatory": true,
+              "points": 1,
+              "reason": "0383金针十申冬巳，p1/13指南十巳冬申"
+            },
+            {
+              "id": "D03-2",
+              "criterion": "六阴位独立起法",
+              "mandatory": true,
+              "points": 1,
+              "reason": "p12六阴位未起+2，十丑冬卯正确"
+            },
+            {
+              "id": "D03-3",
+              "criterion": "录文歌表异文",
+              "mandatory": true,
+              "points": 1,
+              "reason": "录文l48表/l588歌异文正确"
+            },
+            {
+              "id": "D03-4",
+              "criterion": "天赦三个谓词",
+              "mandatory": true,
+              "points": 1,
+              "reason": "天赦完整日柱、季支、旬遁组合分开"
+            }
+          ],
+          "evidence_paths": [
+            "study/SESSION-0383-JINZHEN-VOL4-PP246-247-SHENSHA-DEPENDENCY-PARDON-R1.md",
+            "study/SESSION-0882-GUIDE-VOL5-REREAD-PP12-15-PARDON-XUN-R1.md",
+            "study/SESSION-0886-GUIDE-VOL5-CROSS-CLASSIC-LIFECYCLE-MARKER-COMPARISON-R1.md"
+          ]
+        },
+        {
+          "id": "D04",
+          "score": 4,
+          "max": 4,
+          "rubric": [
+            {
+              "id": "D04-1",
+              "criterion": "金针三阶段",
+              "mandatory": true,
+              "points": 1,
+              "reason": "JS日干火死冠带绝正确"
+            },
+            {
+              "id": "D04-2",
+              "criterion": "庄按三阶段",
+              "mandatory": true,
+              "points": 1,
+              "reason": "JS丁干长生衰胎正确"
+            },
+            {
+              "id": "D04-3",
+              "criterion": "混参照形式候选的性质",
+              "mandatory": true,
+              "points": 1,
+              "reason": "0782混参照候选未强称原断唯一法"
+            },
+            {
+              "id": "D04-4",
+              "criterion": "不因书载断语选法或当效验",
+              "mandatory": false,
+              "points": 1,
+              "reason": "不靠反馈择法，不作医疗或效验断语"
+            }
+          ],
+          "evidence_paths": [
+            "study/SESSION-0782-GUIDE-VOL4-DISEASE-DONG-BAZHUAN-MIXED-LIFECYCLE-R1.md",
+            "study/SESSION-0886-GUIDE-VOL5-CROSS-CLASSIC-LIFECYCLE-MARKER-COMPARISON-R1.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "score": 16,
+      "max": 16,
+      "cases": [
+        {
+          "id": "E01",
+          "score": 4,
+          "max": 4,
+          "rubric": [
+            {
+              "id": "E01-1",
+              "criterion": "全同实例及参照",
+              "mandatory": true,
+              "points": 1,
+              "reason": "p20女灾天狱同函数12/12"
+            },
+            {
+              "id": "E01-2",
+              "criterion": "确定性派生",
+              "mandatory": true,
+              "points": 1,
+              "reason": "月驿成神六合12/12"
+            },
+            {
+              "id": "E01-3",
+              "criterion": "部分同位月数",
+              "mandatory": true,
+              "points": 1,
+              "reason": "女灾儿煞正四七十、两雨正七同位正确"
+            },
+            {
+              "id": "E01-4",
+              "criterion": "非独立权重与不同象义",
+              "mandatory": true,
+              "points": 1,
+              "reason": "独立信息与象义分开"
+            }
+          ],
+          "evidence_paths": [
+            "study/SESSION-0881-GUIDE-VOL5-REREAD-PP8-11-MONTH-CYCLES-R1.md",
+            "study/SESSION-0884-GUIDE-VOL5-REREAD-PP20-22-P1-ROTATION-R1.md",
+            "study/SESSION-0885-GUIDE-VOL5-AVAILABLE-SCOPE-KNOWLEDGE-RECONSTRUCTION-R1.md"
+          ]
+        },
+        {
+          "id": "E02",
+          "score": 4,
+          "max": 4,
+          "rubric": [
+            {
+              "id": "E02-1",
+              "criterion": "两D所临位置",
+              "mandatory": true,
+              "points": 1,
+              "reason": "D4丑、D5子，逆求地盘正确"
+            },
+            {
+              "id": "E02-2",
+              "criterion": "干寄及岁位变化",
+              "mandatory": true,
+              "points": 1,
+              "reason": "癸寄丑及岁丑条件仅D4成立"
+            },
+            {
+              "id": "E02-3",
+              "criterion": "同位标签与地盘作用区分",
+              "mandatory": true,
+              "points": 1,
+              "reason": "四标签同巳与作用坐标分开"
+            },
+            {
+              "id": "E02-4",
+              "criterion": "历法候选不靠反馈选择",
+              "mandatory": true,
+              "points": 1,
+              "reason": "0688历将/反馈不相互倒推"
+            }
+          ],
+          "evidence_paths": [
+            "study/SESSION-0688-GUIDE-VOL4-METROPOLITAN-SUN-COLOCATED-MARKERS-R1.md",
+            "study/SESSION-0886-GUIDE-VOL5-CROSS-CLASSIC-LIFECYCLE-MARKER-COMPARISON-R1.md"
+          ]
+        },
+        {
+          "id": "E03",
+          "score": 4,
+          "max": 4,
+          "rubric": [
+            {
+              "id": "E03-1",
+              "criterion": "三传形态与历月分开",
+              "mandatory": true,
+              "points": 1,
+              "reason": "传序和月门槛分开"
+            },
+            {
+              "id": "E03-2",
+              "criterion": "两月天马值",
+              "mandatory": true,
+              "points": 1,
+              "reason": "p12天马正午二申"
+            },
+            {
+              "id": "E03-3",
+              "criterion": "初传条件",
+              "mandatory": true,
+              "points": 1,
+              "reason": "正月满足狭义条件、二月不满足"
+            },
+            {
+              "id": "E03-4",
+              "criterion": "目标及条件效验边界",
+              "mandatory": true,
+              "points": 1,
+              "reason": "不凭局部条件断现实职位"
+            }
+          ],
+          "evidence_paths": [
+            "study/SESSION-0571-GUIDE-VOL1-PP38-39-OFFICE-PATTERNS-AND-CASTING-SEAL-R1.md",
+            "study/SESSION-0599-GUIDE-VOL2-PP11-13-OFFICE-CALENDAR-PATTERNS-R1.md",
+            "study/SESSION-0886-GUIDE-VOL5-CROSS-CLASSIC-LIFECYCLE-MARKER-COMPARISON-R1.md"
+          ]
+        },
+        {
+          "id": "E04",
+          "score": 4,
+          "max": 4,
+          "rubric": [
+            {
+              "id": "E04-1",
+              "criterion": "月破及合的占类例外",
+              "mandatory": true,
+              "points": 1,
+              "reason": "p7月破解忧例外及p17病讼不宜合"
+            },
+            {
+              "id": "E04-2",
+              "criterion": "火鬼复合谓词",
+              "mandatory": true,
+              "points": 1,
+              "reason": "p6火鬼并蛇雀克支复合条件"
+            },
+            {
+              "id": "E04-3",
+              "criterion": "破碎按所乘/对象变化",
+              "mandatory": true,
+              "points": 1,
+              "reason": "0150财与太常逢破碎分别解释"
+            },
+            {
+              "id": "E04-4",
+              "criterion": "条件性传统解释非现实断言",
+              "mandatory": false,
+              "points": 1,
+              "reason": "只作传统条件整理，不下现实断语"
+            }
+          ],
+          "evidence_paths": [
+            "study/SESSION-0880-GUIDE-VOL5-GAP-QUEUE-AND-REREAD-PP5-7-R1.md",
+            "study/SESSION-0883-GUIDE-VOL5-REREAD-PP16-19-STEM-BRANCH-CRITIQUE-R1.md",
+            "study/SESSION-0150-JINZHEN-VOL3-PP123-126-SHENSHA-FIRST-READ-R1.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F",
+      "score": 15,
+      "max": 16,
+      "cases": [
+        {
+          "id": "F01",
+          "score": 4,
+          "max": 4,
+          "rubric": [
+            {
+              "id": "F01-1",
+              "criterion": "p2问题",
+              "mandatory": true,
+              "points": 1,
+              "reason": "0879 p2忧冲/风煞/日表/跨行至少二项"
+            },
+            {
+              "id": "F01-2",
+              "criterion": "p3问题",
+              "mandatory": true,
+              "points": 1,
+              "reason": "p3宽格、原序、土行至少二项"
+            },
+            {
+              "id": "F01-3",
+              "criterion": "p4问题",
+              "mandatory": true,
+              "points": 1,
+              "reason": "p4亥鬼疑字、三合原序二项"
+            },
+            {
+              "id": "F01-4",
+              "criterion": "可核新见证及不补造",
+              "mandatory": true,
+              "points": 1,
+              "reason": "实质新见证、移动层缺失、不反填原字"
+            }
+          ],
+          "evidence_paths": [
+            "study/SESSION-0879-GUIDE-VOL5-PP2-4-FACSIMILE-GAP-AUDIT-R1.md",
+            "study/SESSION-0880-GUIDE-VOL5-GAP-QUEUE-AND-REREAD-PP5-7-R1.md",
+            "study/SESSION-0885-GUIDE-VOL5-AVAILABLE-SCOPE-KNOWLEDGE-RECONSTRUCTION-R1.md"
+          ]
+        },
+        {
+          "id": "F02",
+          "score": 4,
+          "max": 4,
+          "rubric": [
+            {
+              "id": "F02-1",
+              "criterion": "阴刃两候选",
+              "mandatory": true,
+              "points": 1,
+              "reason": "0014/0058阴刃无与寄宫两口径"
+            },
+            {
+              "id": "F02-2",
+              "criterion": "指南三种证据",
+              "mandatory": true,
+              "points": 1,
+              "reason": "p16按语、p3候选、录文l121分别保存"
+            },
+            {
+              "id": "F02-3",
+              "criterion": "版本与计算分账",
+              "mandatory": true,
+              "points": 1,
+              "reason": "来源和结构分账"
+            },
+            {
+              "id": "F02-4",
+              "criterion": "保留异文及复核办法",
+              "mandatory": true,
+              "points": 1,
+              "reason": "不以新注或先学书裁定"
+            }
+          ],
+          "evidence_paths": [
+            "study/SESSION-0014-JINZHEN-PP8-9-FIVE-PHASE-LIFECYCLE-LU-YANGREN-R1.md",
+            "study/SESSION-0058-JINZHEN-PP101-103-TWELVE-LIFECYCLE-INITIAL-REVIEW-R1.md",
+            "study/SESSION-0873-GUIDE-VOL5-PP15-16-XUN-STEM-LIFECYCLE-R1.md"
+          ]
+        },
+        {
+          "id": "F03",
+          "score": 3,
+          "max": 4,
+          "rubric": [
+            {
+              "id": "F03-1",
+              "criterion": "两组作者取舍",
+              "mandatory": true,
+              "points": 0,
+              "reason": "不充分：只泛称阴阳物性，未说明p19先天坎/离及干支对举，且将鼠猴牛羊物性论与驿马/天猴之辨笼统相连；未答清两组作者具体取舍"
+            },
+            {
+              "id": "F03-2",
+              "criterion": "可复算规则与参照",
+              "mandatory": true,
+              "points": 1,
+              "reason": "天耳季支/天目季干参照及驿马天猴具体可算序列正确，题项未硬性要求全部天耳天目值"
+            },
+            {
+              "id": "F03-3",
+              "criterion": "历史解释的证据层",
+              "mandatory": true,
+              "points": 1,
+              "reason": "版本历史与象数解释分层"
+            },
+            {
+              "id": "F03-4",
+              "criterion": "不据作者自陈判实证",
+              "mandatory": true,
+              "points": 1,
+              "reason": "自陈不当独立事前效验"
+            }
+          ],
+          "evidence_paths": [
+            "study/SESSION-0883-GUIDE-VOL5-REREAD-PP16-19-STEM-BRANCH-CRITIQUE-R1.md",
+            "study/SESSION-0884-GUIDE-VOL5-REREAD-PP20-22-P1-ROTATION-R1.md"
+          ]
+        },
+        {
+          "id": "F04",
+          "score": 4,
+          "max": 4,
+          "rubric": [
+            {
+              "id": "F04-1",
+              "criterion": "历史覆盖与当前实际见证分开",
+              "mandatory": true,
+              "points": 1,
+              "reason": "历史页数与当前可核访问分开"
+            },
+            {
+              "id": "F04-2",
+              "criterion": "缺页及移动层保留",
+              "mandatory": true,
+              "points": 1,
+              "reason": "缺页密格移动层明确保留"
+            },
+            {
+              "id": "F04-3",
+              "criterion": "前向勘误不倒记或伪造",
+              "mandatory": true,
+              "points": 1,
+              "reason": "纠错仅计真实访问轮次，不伪造来源"
+            },
+            {
+              "id": "F04-4",
+              "criterion": "阶段掌握非独立预测效验",
+              "mandatory": false,
+              "points": 1,
+              "reason": "抽检非盲测、全卷验收、预测验证"
+            }
+          ],
+          "evidence_paths": [
+            "study/SESSION-0879-GUIDE-VOL5-PP2-4-FACSIMILE-GAP-AUDIT-R1.md",
+            "study/SESSION-0885-GUIDE-VOL5-AVAILABLE-SCOPE-KNOWLEDGE-RECONSTRUCTION-R1.md",
+            "study/SESSION-0886-GUIDE-VOL5-CROSS-CLASSIC-LIFECYCLE-MARKER-COMPARISON-R1.md"
+          ]
+        }
+      ]
+    }
+  ],
+  "total_points": 97,
+  "maximum_points": 100,
+  "mandatory_passed": 92,
+  "mandatory_total": 95,
+  "critical_errors": 0,
+  "decision": "NOT_ACCEPTED_TARGETED_REVIEW_AND_RETEST_REQUIRED",
+  "lost_ids": [
+    "A04-1",
+    "A04-2",
+    "F03-1"
+  ],
+  "checks": {
+    "question_count": 25,
+    "rubric_count": 100,
+    "total_threshold_pass": true,
+    "section_thresholds_pass": true,
+    "mandatory_gate_pass": false,
+    "critical_gate_pass": true,
+    "answer_blobs_unchanged": true
+  },
+  "independent_recomputation": {
+    "method": "实际JS对冻结首答相关月序、旬、长生、盘位及同位规则后置有限枚举；不运行生产程序",
+    "wa_sha_months_1_7_yang_yin": [
+      "巳",
+      "亥",
+      "亥",
+      "巳"
+    ],
+    "month_horse": "申巳寅亥申巳寅亥申巳寅亥",
+    "monkey": "申未午巳辰卯寅丑子亥戌酉",
+    "cheng": "巳申亥寅巳申亥寅巳申亥寅",
+    "tianma": "午申戌子寅辰午申戌子寅辰",
+    "periods": [
+      4,
+      12,
+      4,
+      6
+    ],
+    "horse_monkey_same": [
+      1,
+      7
+    ],
+    "horse_cheng_harmony": true,
+    "pairs": [
+      "亥巳子午丑未寅申卯酉辰戌",
+      "辰戌巳亥午子未丑申寅酉卯",
+      "戌辰亥巳子午丑未寅申卯酉"
+    ],
+    "xun": [
+      {
+        "head": "甲申",
+        "voids": "午未",
+        "ding": "亥",
+        "gui": "巳"
+      },
+      {
+        "head": "甲寅",
+        "voids": "子丑",
+        "ding": "巳",
+        "gui": "亥"
+      }
+    ],
+    "stage_ji_etc": [
+      [
+        "乙",
+        "死绝",
+        "长生胎"
+      ],
+      [
+        "丁",
+        "帝旺病",
+        "临官沐浴"
+      ],
+      [
+        "戊",
+        "胎长生",
+        "帝旺病"
+      ],
+      [
+        "己",
+        "胎长生",
+        "临官沐浴"
+      ]
+    ],
+    "earth_J": "亥子辰午",
+    "earth_T_wu": "巳午戌子",
+    "earth_T_ji": "午巳丑亥",
+    "ding_J": [
+      "死",
+      "冠带",
+      "绝"
+    ],
+    "ding_T": [
+      "长生",
+      "衰",
+      "胎"
+    ],
+    "female_child_same": [
+      1,
+      4,
+      7,
+      10
+    ],
+    "rain_same": [
+      1,
+      7
+    ],
+    "huang_en_six": "未酉亥丑卯巳未酉亥丑卯巳",
+    "si_earth_D4_D5": [
+      "丑",
+      "子"
+    ]
+  },
+  "source_review": {
+    "new_witness_ids": [
+      "DLR-WIT-2038",
+      "DLR-WIT-2039"
+    ],
+    "actual_pdf_zero_based_pages": [
+      224,
+      228,
+      229,
+      230,
+      235,
+      236,
+      237,
+      238,
+      239,
+      240,
+      241,
+      242,
+      243,
+      244
+    ],
+    "printed_pages": [
+      1,
+      5,
+      6,
+      7,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "actual_text_ranges": [
+      "28–265",
+      "260–337",
+      "392–479",
+      "480–581",
+      "582–645",
+      "647–703"
+    ],
+    "limits": "未重开金针私人书影及旧课例原图，相关评分基于旧摘要；未重开p2–4密格、未获移动层、固定PDF字节或独立早刻。0884–0887访问声称未有本会话可核工具记录，不倒记；本轮真实影像与录文仅归0890。旧来源记录保留，添加前向证据边界。天目p6季支辰未戌丑与p19季干乙丁辛癸为同名异参照/待解释，不能用p19覆盖p6。"
+  },
+  "critical_error_note": "仅针对被冻结的两批首答；先前来源登记不实风险单独纠错，不作为首答新增关键错误，也不宣称项目已无证据风险。",
+  "limitations": [
+    "其余25题的得分为基于冻结标准、当前目标原页、旧研究摘要及实际有限计算的内部评估；并非100项全部原页独立重验。",
+    "F03-1按两组具体作者取舍严格评分；F03-2只要求计算规则和参照，首答达到该项最低标准但仍须补核天目双参照。",
+    "分数为首答成绩，不回填；未达到必过门槛，保持原题原分。"
+  ]
+}
