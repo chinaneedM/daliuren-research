@@ -1,0 +1,239 @@
+{
+  "schema": "DLR-GUIDE-1925-VOL4-HISTORICAL-CASE-TARGETED-REVIEW2-R1",
+  "date": "2026-12-06",
+  "baseline_head": "fc29e3eb6fc7ae3ab987b594bfd06fee6320215f",
+  "previous_grading": "study/GUIDE-1925-VOL4-MASTERY-RETEST-GRADING-R1.json",
+  "targets": [
+    "R03-1",
+    "R03-2",
+    "R03-3"
+  ],
+  "source_access": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/NLC416-12jh005348-45347_%E5%85%AD%E5%A3%AC%E6%8C%87%E5%8D%97.pdf",
+      "type": "1925文明书局本248页，实际四页截图复读",
+      "printed_pages": [
+        66,
+        67,
+        69,
+        70
+      ],
+      "zero_based_pages": [
+        191,
+        192,
+        194,
+        195
+      ],
+      "coverage": "熊案及田案完整题图、原断、反馈；相邻案不计新增研习"
+    },
+    {
+      "url": "https://zh.wikisource.org/zh-hans/明史/卷23",
+      "type": "实际直读219、240，三年下狱、四年五月庚辰戍"
+    },
+    {
+      "url": "https://www.shidianguji.com/book/TCP001/chapter/1mdcick6cwt9l",
+      "type": "实际直读6–10，弘光四月廿五扬州城陷"
+    },
+    {
+      "url": "https://ytliu0.github.io/ChineseCalendar/QingSouthernMingZheng_calendars_simp.html",
+      "type": "实际直读5–19，1645四月癸丑朔4/26"
+    },
+    {
+      "url": "https://zh.wikipedia.org/wiki/崇祯",
+      "type": "实际直读178–179，1631四月甲辰朔5/1、五月甲戌朔5/31，二手历表"
+    }
+  ],
+  "cases": [
+    {
+      "id": "G1925-V4-D11-C13",
+      "pages": [
+        66,
+        67
+      ],
+      "year": "辛未",
+      "candidate_year": 1631,
+      "printed_month": 4,
+      "day": "癸亥",
+      "hour": "戊午",
+      "candidate_date": "1631-05-20",
+      "derived_lunar_day": 20,
+      "month_general": "酉",
+      "offset": 3,
+      "roles": {
+        "questioner": "原题熊奋渭，商城人、兵长垣；姓名字形此前与录文比对",
+        "subject": "戊寅命人，后文才称云间钱相公；钱龙锡为强候选",
+        "diviner": "原断及对话叙事用余曰，按作者自述登记，不独证身份或占前记录",
+        "rescue_actor": "书载刑长垣李觉斯上疏，非问者熊；其他援救原因未排除"
+      },
+      "prior_information": [
+        "代占他人",
+        "题面戊寅命",
+        "占讼及救解语境",
+        "比较张蓬玄课之对话；不将书载后知姓名倒填为最初输入"
+      ],
+      "claim_components": [
+        "课凶但有救解的传统判断",
+        "太岁克日、三土鬼、关墓覆干为凶；支上寅制鬼等为解释候选",
+        "原断所需救援姓氏字形近本/木，保留疑问，李姓反馈不能反校原字"
+      ],
+      "reported_feedback": [
+        {
+          "kind": "behavior",
+          "text": "书载李觉斯上疏救解"
+        },
+        {
+          "kind": "legal_outcome",
+          "text": "减死谪戍，非无罪或正式平反"
+        },
+        {
+          "kind": "identity_disclosed",
+          "text": "后来知道为云间钱相公"
+        }
+      ],
+      "external": {
+        "document": "明史卷23",
+        "event": "崇祯三年九月下狱；四年五月庚辰戍钱龙锡",
+        "candidate_date": "1631-06-06",
+        "elapsed_days": 17,
+        "lunar_date": "五月初七",
+        "limits": "史书所记戍不能独证李疏为唯一原因、实际发遣日期/执行、匿名被占者事前身份、精确预断或原占时间。"
+      },
+      "calendar": {
+        "month_start": "1631-05-01",
+        "next_month_start": "1631-05-31",
+        "solar_longitude_at_04UT": 58.697197566500044,
+        "modern_general": "酉"
+      }
+    },
+    {
+      "id": "G1925-V4-D14-C02",
+      "pages": [
+        69,
+        70
+      ],
+      "year": "乙酉",
+      "candidate_year": 1645,
+      "printed_month": 4,
+      "day": "癸亥",
+      "hour": "戊午",
+      "candidate_date": "1645-05-06",
+      "derived_lunar_day": 11,
+      "month_general": "酉",
+      "offset": 3,
+      "roles": {
+        "questioner": "原叙事第一人称余（按陈氏自述登记）",
+        "subject": "问者自身及家眷",
+        "diviner": "百原恩师；田百原为旧档识别，田仰身份及师承仍属候选，不能把百原当陈公献"
+      },
+      "prior_information": [
+        "居淮阴",
+        "拟回扬州搬家眷",
+        "问城居还是乡居；此案题面无与熊案相同的戊寅命输入"
+      ],
+      "claim_components": [
+        "原断主张归隐乡居安稳",
+        "城居虽遭侵扰但判断不足畏",
+        "以游子斩关、阳将传入阴位、支上寅木等解释；参照与条件尚待核",
+        "若乡居又指西北水乡，属另一未验证目标"
+      ],
+      "reported_feedback": [
+        {
+          "kind": "behavior",
+          "text": "船被兵据，实际入城"
+        },
+        {
+          "kind": "behavior",
+          "text": "书载史阁部命守西城"
+        },
+        {
+          "kind": "adverse_event",
+          "text": "城破，书载一家投水未死"
+        },
+        {
+          "kind": "outcome",
+          "text": "书载困厄后存活；不是按乡居建议行事，也不等于安稳"
+        }
+      ],
+      "external": {
+        "document": "戴名世《弘光乙酉扬州城守纪略》",
+        "event": "弘光元年四月二十五扬州城陷",
+        "candidate_date": "1645-05-20",
+        "elapsed_days": 14,
+        "lunar_date": "四月廿五",
+        "limits": "城陷史事不证陈氏船只、守城任务、全家个人遭遇、百原身份/师承或独立事前占断；不能将城陷距占日期认作精确应期。"
+      },
+      "calendar": {
+        "month_start": "1645-04-26",
+        "next_month_start": "1645-05-25",
+        "solar_longitude_at_04UT": 45.81819109363853,
+        "modern_general": "酉"
+      }
+    }
+  ],
+  "common_structure": {
+    "day": "癸亥",
+    "hour": "午",
+    "offset": 3,
+    "day_stem_lodging": "丑",
+    "four_upper": "辰未寅巳",
+    "four_lower": "癸辰亥寅",
+    "direct_edges": [
+      "上克",
+      "无",
+      "无",
+      "无"
+    ],
+    "gate": "元首（唯一首上克）",
+    "transmissions": "辰未戌",
+    "strict_xun_stems": "丙己壬",
+    "xun": "甲寅",
+    "xun_void": "子丑",
+    "landing_void": "卯辰",
+    "void_states": "200",
+    "day_generals": {
+      "noble": "巳",
+      "earth": "寅",
+      "direction": 1,
+      "lessons": [
+        "天后",
+        "朱雀",
+        "玄武",
+        "贵人"
+      ],
+      "transmissions": [
+        "天后",
+        "朱雀",
+        "青龙"
+      ]
+    },
+    "night_counterfactual": {
+      "noble": "卯",
+      "earth": "子",
+      "direction": 1,
+      "lessons": [
+        "螣蛇",
+        "勾陈",
+        "天后",
+        "朱雀"
+      ],
+      "transmissions": [
+        "螣蛇",
+        "勾陈",
+        "白虎"
+      ]
+    },
+    "relationships": "日干癸水，辰未戌为官鬼，支上寅为子孙，第四课巳为妻财；熊未岁与中传同位，寅命与支上同支、命上巳与第四课同源；田岁酉、命未知，不能照搬。",
+    "recalculation": "容器Python实际重新执行2000-01-07甲子锚日序7日期，公历差熊17田14、农历20/11；Swiss Ephemeris 2.10.03以04UT计算两占日太阳黄经；独立H映射及昼/夜贵将实际重算，直克取传按上一轮已核克边。04UT只作现代时间代理，非历史地方时精确证据。"
+  },
+  "method_improvement": [
+    "按案例主键绑定主体—输入—时间—预断—行为—后果—独立史证，禁止以列表位置匹配日期差。",
+    "把可机械推导的天将从记忆字段中剥离，先求贵人天地位置与方向，再按十二将序逐支投影；历史角色和实际行为从题面与反馈分别提取。",
+    "行为与后果分离：田案实际行为偏离建议；生存不能证明乡居假设，也不证明城居无侵扰；熊案减刑与实际执行、无罪分开。",
+    "史事与原书记载交叉相容并不构成独立事前效验。两案课式同构不等于同一历史时刻或全部输入相同。"
+  ],
+  "limits": [
+    "四页重复核读，历史唯一页98/98不增加；同来源访问复用既有见证，登记本轮访问但不新增独立见证。",
+    "未获得早刻高清、古颁历、固定整本哈希、独立事前占记、李觉斯原疏或田案个人经历独证。",
+    "不改软件、原98/100及93/95必过、第一次补测13/16，未新增效验或问题。"
+  ]
+}
