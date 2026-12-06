@@ -1390,6 +1390,29 @@
         "Commons既有1925本检索摘要",
         "国学大师五卷3册摘要可见、直开失败，版本未确认"
       ]
+    },
+    "source_access_checkpoint_0906": {
+      "status": "ALTERNATE_IMAGE_AND_PREVIEW_ONLY",
+      "actual_target_image_count": 0,
+      "witness_ids": [
+        "DLR-WIT-2098",
+        "DLR-WIT-2099",
+        "DLR-WIT-2100",
+        "DLR-WIT-2101",
+        "DLR-WIT-2102",
+        "DLR-WIT-2103"
+      ],
+      "alternate_visible_images": {
+        "work": "古今图书集成艺术典",
+        "pages": [
+          16
+        ],
+        "limits": "实际16面整图、17面图像失败；1925标称预览书名页、目录p1、卷一p1三图不等于完整主本文件"
+      },
+      "catalog_leads": [
+        "guji520公开三张预览，付费文件未取",
+        "杂书馆目录第三方1936黄企乔同题书，未认定同作"
+      ]
     }
   },
   "limits": [
@@ -1964,6 +1987,125 @@
         "strict_xuan_gai": 84,
         "strict_xuan_gai_and_tri_candidate": 36,
         "abstract_month_one_seven_intersection": 72
+      }
+    },
+    "preliminary_transcription_review_0906": {
+      "status": "ALTERNATE_IMAGE_AND_PREVIEW_PREPARATION_NOT_PRIMARY_REVIEW",
+      "session": "study/SESSION-0906-GUIDE-NET-FOUR-LESSON-AND-FULL-PATTERN-AUDIT-R1.md",
+      "source_witness_ids": [
+        "DLR-WIT-2098",
+        "DLR-WIT-2099",
+        "DLR-WIT-2100",
+        "DLR-WIT-2101",
+        "DLR-WIT-2102",
+        "DLR-WIT-2103"
+      ],
+      "new_complete_original_pages": 0,
+      "structural_audit": {
+        "domain": 720,
+        "resolved": 713,
+        "unresolved": [
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            9,
+            9
+          ],
+          [
+            34,
+            6
+          ],
+          [
+            48,
+            8
+          ],
+          [
+            51,
+            7
+          ],
+          [
+            58,
+            8
+          ]
+        ],
+        "expanded_hour_domain": 8556,
+        "net_hour_initial_vs_hour_day_branch": [
+          7772,
+          404,
+          282,
+          98
+        ],
+        "net_three_references_mask": [
+          7630,
+          366,
+          176,
+          48,
+          142,
+          38,
+          106,
+          50
+        ],
+        "net_initial_candidate_rescue_vs_same_hour_initial": [
+          215,
+          95,
+          131,
+          61
+        ],
+        "noble_earth_vs_heaven_mao_you": [
+          5712,
+          1140,
+          1416,
+          288
+        ],
+        "noble_earth_mao_you_vs_noble_in_transmissions": [
+          5640,
+          1170,
+          1488,
+          258
+        ],
+        "upper_overcomes_by_distinct_sources": {
+          "2": 1,
+          "3": 2,
+          "4": 2
+        },
+        "lower_overcomes_by_distinct_sources": {
+          "2": 4,
+          "4": 3
+        },
+        "all_meng_by_distinct_transmissions": [
+          0,
+          34,
+          88
+        ],
+        "all_earth_by_distinct_transmissions": [
+          0,
+          4,
+          35
+        ],
+        "three_harmony_by_branch_residue": [
+          24,
+          34,
+          22,
+          36
+        ],
+        "zhuixu_initial_candidates": [
+          698,
+          10,
+          5,
+          0
+        ],
+        "luanshou_initial_candidates": [
+          701,
+          6,
+          5,
+          1
+        ]
       }
     }
   }
