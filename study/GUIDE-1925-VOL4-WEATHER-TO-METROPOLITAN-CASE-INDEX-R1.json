@@ -1,0 +1,895 @@
+{
+  "schema": "GUIDE-1925-VOL4-WEATHER-TO-METROPOLITAN-CASE-INDEX-R1",
+  "source_id": "DLR-SRC-0002",
+  "baseline_head": "ebc5956f53495a85c718f393799184e1076c013f",
+  "session": "study/SESSION-0849-GUIDE-VOL4-WEATHER-TO-METROPOLITAN-CASE-INDEX-R1.md",
+  "status": "PARTIAL_VOLUME_CASE_INDEX_25_ADDITIONAL_MAIN_NARRATIVE_ENTRIES",
+  "count": 25,
+  "counts": {
+    "G1925-V4-D01": 6,
+    "G1925-V4-D02": 1,
+    "G1925-V4-D03": 1,
+    "G1925-V4-D04": 5,
+    "G1925-V4-D05": 2,
+    "G1925-V4-D06": 3,
+    "G1925-V4-D07": 7
+  },
+  "case_count_definition": "主叙事编号，不拆多对象、多问、附例或复占；孙案附第二报时盘，非第二主案",
+  "primary_configurations": 25,
+  "secondary_archived_reported_hour_configurations": 1,
+  "cumulative_main_rows": 74,
+  "primary_geometry_clusters_across_74_rows": [
+    {
+      "day_and_offset": "甲申/3",
+      "case_ids": [
+        "G1925-V4-OFF-01",
+        "G1925-V4-D01-C03",
+        "G1925-V4-D05-C01"
+      ],
+      "scope": "PRIMARY_MAIN_ROW_GEOMETRY_ONLY_NOT_COMPLETE_INPUT_OR_INDEPENDENT_EVIDENCE"
+    },
+    {
+      "day_and_offset": "丙申/0",
+      "case_ids": [
+        "G1925-V4-OFF-06",
+        "G1925-V4-OFF-14"
+      ],
+      "scope": "PRIMARY_MAIN_ROW_GEOMETRY_ONLY_NOT_COMPLETE_INPUT_OR_INDEPENDENT_EVIDENCE"
+    },
+    {
+      "day_and_offset": "甲戌/1",
+      "case_ids": [
+        "G1925-V4-OFF-13",
+        "G1925-V4-D01-C04"
+      ],
+      "scope": "PRIMARY_MAIN_ROW_GEOMETRY_ONLY_NOT_COMPLETE_INPUT_OR_INDEPENDENT_EVIDENCE"
+    },
+    {
+      "day_and_offset": "丙寅/7",
+      "case_ids": [
+        "G1925-V4-OFF-17",
+        "G1925-V4-OFF-28"
+      ],
+      "scope": "PRIMARY_MAIN_ROW_GEOMETRY_ONLY_NOT_COMPLETE_INPUT_OR_INDEPENDENT_EVIDENCE"
+    },
+    {
+      "day_and_offset": "己未/5",
+      "case_ids": [
+        "G1925-V4-OFF-26",
+        "G1925-V4-OFF-27"
+      ],
+      "scope": "PRIMARY_MAIN_ROW_GEOMETRY_ONLY_NOT_COMPLETE_INPUT_OR_INDEPENDENT_EVIDENCE"
+    }
+  ],
+  "case_rows": [
+    {
+      "id": "G1925-V4-D01-C01",
+      "domain_id": "G1925-V4-D01",
+      "name": "天时第1案",
+      "first_read_session": "study/SESSION-0665-GUIDE-VOL4-OPENING-FIRST-WEATHER-CASE-R1.md",
+      "review_sessions": [
+        "study/SESSION-0797-GUIDE-VOL4-SYSTEMATIC-REREAD-WEATHER-R1.md"
+      ],
+      "day": "己巳",
+      "offset": 9,
+      "four_upper": "辰丑寅亥",
+      "direct_edges": [
+        "无",
+        "无",
+        "无",
+        "无"
+      ],
+      "three_transmissions": "寅亥申",
+      "void_states": "012",
+      "strict_xun_stems": [
+        "丙",
+        null,
+        "壬"
+      ],
+      "question_axes": "风起、出旬小雨/大雨",
+      "archived_feedback_and_limits": "有验概括语，无逐日观测",
+      "variants": "无新增实质输入异文；出旬空态及休气未裁",
+      "case_unit": "MAIN_NARRATIVE_ENTRY",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "calculation_scope": "ARCHIVED_TRANSMISSION_INPUT_RECOMPUTED_PROJECTION_NOT_FULL_NINE_GATE_SOLVER"
+    },
+    {
+      "id": "G1925-V4-D01-C02",
+      "domain_id": "G1925-V4-D01",
+      "name": "天时第2案",
+      "first_read_session": "study/SESSION-0666-GUIDE-VOL4-FIRST-REVIEW-SECOND-SNOW-CASE-R1.md",
+      "review_sessions": [
+        "study/SESSION-0797-GUIDE-VOL4-SYSTEMATIC-REREAD-WEATHER-R1.md"
+      ],
+      "day": "丁酉",
+      "offset": 10,
+      "four_upper": "巳卯未巳",
+      "direct_edges": [
+        "无",
+        "无",
+        "无",
+        "无"
+      ],
+      "three_transmissions": "丑巳巳",
+      "void_states": "011",
+      "strict_xun_stems": [
+        "辛",
+        null,
+        null
+      ],
+      "question_axes": "次日无雪有日色，庚日未时暴风",
+      "archived_feedback_and_limits": "故有此应，未独列观测",
+      "variants": "禽数/会数；日出/日所",
+      "case_unit": "MAIN_NARRATIVE_ENTRY",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "calculation_scope": "ARCHIVED_TRANSMISSION_INPUT_RECOMPUTED_PROJECTION_NOT_FULL_NINE_GATE_SOLVER"
+    },
+    {
+      "id": "G1925-V4-D01-C03",
+      "domain_id": "G1925-V4-D01",
+      "name": "天时第3案",
+      "first_read_session": "study/SESSION-0667-GUIDE-VOL4-SECOND-REVIEW-THIRD-SNOW-CASE-R1.md",
+      "review_sessions": [
+        "study/SESSION-0797-GUIDE-VOL4-SYSTEMATIC-REREAD-WEATHER-R1.md"
+      ],
+      "day": "甲申",
+      "offset": 3,
+      "four_upper": "巳申亥寅",
+      "direct_edges": [
+        "无",
+        "下贼",
+        "无",
+        "无"
+      ],
+      "three_transmissions": "申亥寅",
+      "void_states": "000",
+      "strict_xun_stems": [
+        "甲",
+        "丁",
+        "庚"
+      ],
+      "question_axes": "当晚、元旦有雪",
+      "archived_feedback_and_limits": "未单列反馈",
+      "variants": "双雪头词义及冲破定义待核",
+      "case_unit": "MAIN_NARRATIVE_ENTRY",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "calculation_scope": "ARCHIVED_TRANSMISSION_INPUT_RECOMPUTED_PROJECTION_NOT_FULL_NINE_GATE_SOLVER"
+    },
+    {
+      "id": "G1925-V4-D01-C04",
+      "domain_id": "G1925-V4-D01",
+      "name": "天时第4案",
+      "first_read_session": "study/SESSION-0668-GUIDE-VOL4-THIRD-REVIEW-FOURTH-RAIN-CALENDAR-COLLATION-R1.md",
+      "review_sessions": [
+        "study/SESSION-0797-GUIDE-VOL4-SYSTEMATIC-REREAD-WEATHER-R1.md"
+      ],
+      "day": "甲戌",
+      "offset": 1,
+      "four_upper": "卯辰亥子",
+      "direct_edges": [
+        "无",
+        "下贼",
+        "下贼",
+        "无"
+      ],
+      "three_transmissions": "辰巳午",
+      "void_states": "000",
+      "strict_xun_stems": [
+        "庚",
+        "辛",
+        "壬"
+      ],
+      "question_axes": "次日必雨、六日后连雨",
+      "archived_feedback_and_limits": "果六日后连雨；无次日独列反馈",
+      "variants": "原印五月/赵氏正月，原盘申将支持五月",
+      "case_unit": "MAIN_NARRATIVE_ENTRY",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "calculation_scope": "ARCHIVED_TRANSMISSION_INPUT_RECOMPUTED_PROJECTION_NOT_FULL_NINE_GATE_SOLVER"
+    },
+    {
+      "id": "G1925-V4-D01-C05",
+      "domain_id": "G1925-V4-D01",
+      "name": "天时第5案",
+      "first_read_session": "study/SESSION-0669-GUIDE-VOL4-FOURTH-REVIEW-FIFTH-BIRD-RAIN-CASE-R1.md",
+      "review_sessions": [
+        "study/SESSION-0797-GUIDE-VOL4-SYSTEMATIC-REREAD-WEATHER-R1.md"
+      ],
+      "day": "甲寅",
+      "offset": 5,
+      "four_upper": "未子未子",
+      "direct_edges": [
+        "下贼",
+        "下贼",
+        "下贼",
+        "下贼"
+      ],
+      "three_transmissions": "子巳戌",
+      "void_states": "120",
+      "strict_xun_stems": [
+        null,
+        "丁",
+        "壬"
+      ],
+      "question_axes": "当日风，夜子时微雨",
+      "archived_feedback_and_limits": "未单列反馈",
+      "variants": "原印中传太常/赵氏断语白虎，盘均太常",
+      "case_unit": "MAIN_NARRATIVE_ENTRY",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "calculation_scope": "ARCHIVED_TRANSMISSION_INPUT_RECOMPUTED_PROJECTION_NOT_FULL_NINE_GATE_SOLVER"
+    },
+    {
+      "id": "G1925-V4-D01-C06",
+      "domain_id": "G1925-V4-D01",
+      "name": "天时第6案",
+      "first_read_session": "study/SESSION-0670-GUIDE-VOL4-FIFTH-REVIEW-SIXTH-HALO-DAY-COLLATION-R1.md",
+      "review_sessions": [
+        "study/SESSION-0797-GUIDE-VOL4-SYSTEMATIC-REREAD-WEATHER-R1.md"
+      ],
+      "day": "己丑",
+      "offset": 2,
+      "four_upper": "酉亥卯巳",
+      "direct_edges": [
+        "无",
+        "无",
+        "上克",
+        "无"
+      ],
+      "three_transmissions": "卯巳未",
+      "void_states": "001",
+      "strict_xun_stems": [
+        "辛",
+        "癸",
+        null
+      ],
+      "question_axes": "传统日晕征兆解释：福王政权兴衰",
+      "archived_feedback_and_limits": "福藩登位一载而失国；独立史实旁证非事前断语证据",
+      "variants": "题面乙丑/盘己，网络己丑；末遁及分野待核",
+      "case_unit": "MAIN_NARRATIVE_ENTRY",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "calculation_scope": "ARCHIVED_TRANSMISSION_INPUT_RECOMPUTED_PROJECTION_NOT_FULL_NINE_GATE_SOLVER"
+    },
+    {
+      "id": "G1925-V4-D02-C01",
+      "domain_id": "G1925-V4-D02",
+      "name": "刘二兄风水",
+      "first_read_session": "study/SESSION-0672-GUIDE-VOL4-GEOMANCY-CASE-CROSSBOOK-CALENDAR-NOBLE-R1.md",
+      "review_sessions": [
+        "study/SESSION-0798-GUIDE-VOL4-SYSTEMATIC-REREAD-GEOMANCY-MARRIAGE-R1.md"
+      ],
+      "day": "乙酉",
+      "offset": 5,
+      "four_upper": "酉寅寅未",
+      "direct_edges": [
+        "上克",
+        "下贼",
+        "下贼",
+        "下贼"
+      ],
+      "three_transmissions": "未子巳",
+      "void_states": "120",
+      "strict_xun_stems": [
+        null,
+        "戊",
+        "癸"
+      ],
+      "question_axes": "地形、坐向、房份与代际人事",
+      "archived_feedback_and_limits": "无明确事后反馈；与《金针》同源",
+      "variants": "原称涉害；比用亦得未；原昼/冻结夜贵；题五月无乙酉，六月候选",
+      "case_unit": "MAIN_NARRATIVE_ENTRY",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "calculation_scope": "ARCHIVED_TRANSMISSION_INPUT_RECOMPUTED_PROJECTION_NOT_FULL_NINE_GATE_SOLVER"
+    },
+    {
+      "id": "G1925-V4-D03-C01",
+      "domain_id": "G1925-V4-D03",
+      "name": "李庚续弦",
+      "first_read_session": "study/SESSION-0673-GUIDE-VOL4-GEOMANCY-REVIEW-MARRIAGE-REMARRIAGE-R1.md",
+      "review_sessions": [
+        "study/SESSION-0798-GUIDE-VOL4-SYSTEMATIC-REREAD-GEOMANCY-MARRIAGE-R1.md"
+      ],
+      "day": "癸酉",
+      "offset": 11,
+      "four_upper": "子亥申未",
+      "direct_edges": [
+        "无",
+        "无",
+        "无",
+        "无"
+      ],
+      "three_transmissions": "未午巳",
+      "void_states": "000",
+      "strict_xun_stems": [
+        "辛",
+        "庚",
+        "己"
+      ],
+      "question_axes": "再婚、婚后讼、子女、偕老",
+      "archived_feedback_and_limits": "书载娶后讼损财、庚寅生子；偕老未核",
+      "variants": "原昼/冻结夜贵；现代D10未巳卯",
+      "case_unit": "MAIN_NARRATIVE_ENTRY",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "calculation_scope": "ARCHIVED_TRANSMISSION_INPUT_RECOMPUTED_PROJECTION_NOT_FULL_NINE_GATE_SOLVER"
+    },
+    {
+      "id": "G1925-V4-D04-C01",
+      "domain_id": "G1925-V4-D04",
+      "name": "田妃",
+      "first_read_session": "study/SESSION-0674-GUIDE-VOL4-MARRIAGE-REVIEW-FIRST-PREGNANCY-CASE-R1.md",
+      "review_sessions": [
+        "study/SESSION-0799-GUIDE-VOL4-SYSTEMATIC-REREAD-PREGNANCY-FIRST-THREE-R1.md"
+      ],
+      "day": "癸丑",
+      "offset": 6,
+      "four_upper": "未丑未丑",
+      "direct_edges": [
+        "上克",
+        "无",
+        "无",
+        "无"
+      ],
+      "three_transmissions": "未丑未",
+      "void_states": "000",
+      "strict_xun_stems": [
+        "丁",
+        "癸",
+        "丁"
+      ],
+      "question_axes": "胎产、传统性别判断、后续子女存殁",
+      "archived_feedback_and_limits": "书载及皇六子幼殇史实部分旁证",
+      "variants": "原D6/现代月将异",
+      "case_unit": "MAIN_NARRATIVE_ENTRY",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "calculation_scope": "ARCHIVED_TRANSMISSION_INPUT_RECOMPUTED_PROJECTION_NOT_FULL_NINE_GATE_SOLVER"
+    },
+    {
+      "id": "G1925-V4-D04-C02",
+      "domain_id": "G1925-V4-D04",
+      "name": "傅姓",
+      "first_read_session": "study/SESSION-0675-GUIDE-VOL4-PREGNANCY-REVIEW-FU-FUYIN-CALENDAR-R1.md",
+      "review_sessions": [
+        "study/SESSION-0799-GUIDE-VOL4-SYSTEMATIC-REREAD-PREGNANCY-FIRST-THREE-R1.md"
+      ],
+      "day": "辛卯",
+      "offset": 0,
+      "four_upper": "戌戌卯卯",
+      "direct_edges": [
+        "无",
+        "无",
+        "无",
+        "无"
+      ],
+      "three_transmissions": "卯子卯",
+      "void_states": "000",
+      "strict_xun_stems": [
+        "辛",
+        "戊",
+        "辛"
+      ],
+      "question_axes": "双胎与胎产",
+      "archived_feedback_and_limits": "无明确单列反馈；与金针同源",
+      "variants": "时干丙/戊及现代月将异",
+      "case_unit": "MAIN_NARRATIVE_ENTRY",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "calculation_scope": "ARCHIVED_TRANSMISSION_INPUT_RECOMPUTED_PROJECTION_NOT_FULL_NINE_GATE_SOLVER"
+    },
+    {
+      "id": "G1925-V4-D04-C03",
+      "domain_id": "G1925-V4-D04",
+      "name": "冯尔忠",
+      "first_read_session": "study/SESSION-0676-GUIDE-VOL4-FU-REVIEW-FENG-FUYIN-REFERENCE-CALENDAR-R1.md",
+      "review_sessions": [
+        "study/SESSION-0799-GUIDE-VOL4-SYSTEMATIC-REREAD-PREGNANCY-FIRST-THREE-R1.md"
+      ],
+      "day": "乙酉",
+      "offset": 0,
+      "four_upper": "辰辰酉酉",
+      "direct_edges": [
+        "下贼",
+        "无",
+        "无",
+        "无"
+      ],
+      "three_transmissions": "辰酉卯",
+      "void_states": "000",
+      "strict_xun_stems": [
+        "壬",
+        "乙",
+        "辛"
+      ],
+      "question_axes": "双胎与胎产",
+      "archived_feedback_and_limits": "无明确单列反馈；与金针同源",
+      "variants": "伏吟有克；现代月将相容",
+      "case_unit": "MAIN_NARRATIVE_ENTRY",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "calculation_scope": "ARCHIVED_TRANSMISSION_INPUT_RECOMPUTED_PROJECTION_NOT_FULL_NINE_GATE_SOLVER"
+    },
+    {
+      "id": "G1925-V4-D04-C04",
+      "domain_id": "G1925-V4-D04",
+      "name": "孙石渠",
+      "first_read_session": "study/SESSION-0677-GUIDE-VOL4-FENG-REVIEW-SUN-PRISON-ROLE-REFERENCE-R1.md",
+      "review_sessions": [
+        "study/SESSION-0800-GUIDE-VOL4-SYSTEMATIC-REREAD-PREGNANCY-SECTION-CLOSURE-R1.md"
+      ],
+      "day": "辛丑",
+      "offset": 11,
+      "four_upper": "酉申子亥",
+      "direct_edges": [
+        "无",
+        "无",
+        "下贼",
+        "无"
+      ],
+      "three_transmissions": "子亥戌",
+      "void_states": "000",
+      "strict_xun_stems": [
+        "庚",
+        "己",
+        "戊"
+      ],
+      "question_axes": "产程、母子结局",
+      "archived_feedback_and_limits": "书载母亡且尚未产出；不扩作两者均亡；与金针同源",
+      "variants": "天狱标签与严格墓神条件分开",
+      "case_unit": "MAIN_NARRATIVE_ENTRY",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "calculation_scope": "ARCHIVED_TRANSMISSION_INPUT_RECOMPUTED_PROJECTION_NOT_FULL_NINE_GATE_SOLVER"
+    },
+    {
+      "id": "G1925-V4-D04-C05",
+      "domain_id": "G1925-V4-D04",
+      "name": "戴羲宇",
+      "first_read_session": "study/SESSION-0678-GUIDE-VOL4-SUN-REVIEW-DAI-PREGNANCY-INCOMPLETE-R1.md",
+      "review_sessions": [
+        "study/SESSION-0800-GUIDE-VOL4-SYSTEMATIC-REREAD-PREGNANCY-SECTION-CLOSURE-R1.md"
+      ],
+      "day": "癸卯",
+      "offset": 2,
+      "four_upper": "卯巳巳未",
+      "direct_edges": [
+        "无",
+        "无",
+        "无",
+        "无"
+      ],
+      "three_transmissions": "未酉亥",
+      "void_states": "200",
+      "strict_xun_stems": [
+        "乙",
+        "丁",
+        "己"
+      ],
+      "question_axes": "来意、传统胎产性别、月份及日时",
+      "archived_feedback_and_limits": "概括反馈之后另补日时，不能算事前同粒度反馈",
+      "variants": "纯阴域不含时支；幕贵非当班",
+      "case_unit": "MAIN_NARRATIVE_ENTRY",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "calculation_scope": "ARCHIVED_TRANSMISSION_INPUT_RECOMPUTED_PROJECTION_NOT_FULL_NINE_GATE_SOLVER"
+    },
+    {
+      "id": "G1925-V4-D05-C01",
+      "domain_id": "G1925-V4-D05",
+      "name": "景兄府院试",
+      "first_read_session": "study/SESSION-0680-GUIDE-VOL4-EXAM-FIRST-CASE-CALENDAR-NOBLE-R1.md",
+      "review_sessions": [
+        "study/SESSION-0801-GUIDE-VOL4-SYSTEMATIC-REREAD-EXAM-MULTIQUESTION-R1.md"
+      ],
+      "day": "甲申",
+      "offset": 3,
+      "four_upper": "巳申亥寅",
+      "direct_edges": [
+        "无",
+        "下贼",
+        "无",
+        "无"
+      ],
+      "three_transmissions": "申亥寅",
+      "void_states": "000",
+      "strict_xun_stems": [
+        "甲",
+        "丁",
+        "庚"
+      ],
+      "question_axes": "府试、院试、送考渠道",
+      "archived_feedback_and_limits": "书载首进；具体名次及渠道未证",
+      "variants": "原昼/冻结夜；题月无甲申；与雪案及闵案同几何",
+      "case_unit": "MAIN_NARRATIVE_ENTRY",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "calculation_scope": "ARCHIVED_TRANSMISSION_INPUT_RECOMPUTED_PROJECTION_NOT_FULL_NINE_GATE_SOLVER"
+    },
+    {
+      "id": "G1925-V4-D05-C02",
+      "domain_id": "G1925-V4-D05",
+      "name": "宿迁陆姓",
+      "first_read_session": "study/SESSION-0681-GUIDE-VOL4-EXAM-REVIEW-LU-MULTI-QUESTION-R1.md",
+      "review_sessions": [
+        "study/SESSION-0801-GUIDE-VOL4-SYSTEMATIC-REREAD-EXAM-MULTIQUESTION-R1.md"
+      ],
+      "day": "丙戌",
+      "offset": 7,
+      "four_upper": "子未巳子",
+      "direct_edges": [
+        "上克",
+        "上克",
+        "无",
+        "上克"
+      ],
+      "three_transmissions": "子未寅",
+      "void_states": "012",
+      "strict_xun_stems": [
+        "戊",
+        null,
+        "庚"
+      ],
+      "question_axes": "考试两阶段、史抚台迁任、疾病、城防",
+      "archived_feedback_and_limits": "各事皆验概括语，不拆为四份独立效验",
+      "variants": "壬午/壬子；中传六亲及附干异，原昼/冻结夜",
+      "case_unit": "MAIN_NARRATIVE_ENTRY",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "calculation_scope": "ARCHIVED_TRANSMISSION_INPUT_RECOMPUTED_PROJECTION_NOT_FULL_NINE_GATE_SOLVER"
+    },
+    {
+      "id": "G1925-V4-D06-C01",
+      "domain_id": "G1925-V4-D06",
+      "name": "宗开先与张向之",
+      "first_read_session": "study/SESSION-0682-GUIDE-VOL4-EXAM-SYNTHESIS-PROVINCIAL-FIRST-R1.md",
+      "review_sessions": [
+        "study/SESSION-0803-GUIDE-VOL4-SYSTEMATIC-REREAD-PROVINCIAL-CLOSURE-METROPOLITAN-R1.md"
+      ],
+      "day": "辛卯",
+      "offset": 4,
+      "four_upper": "寅午未亥",
+      "direct_edges": [
+        "下贼",
+        "无",
+        "下贼",
+        "下贼"
+      ],
+      "three_transmissions": "未亥卯",
+      "void_states": "120",
+      "strict_xun_stems": [
+        null,
+        "丁",
+        "辛"
+      ],
+      "question_axes": "乡试与未来甲榜",
+      "archived_feedback_and_limits": "无明确反馈",
+      "variants": "寅报时、昼夜幕贵不同；涉害深浅未裁",
+      "case_unit": "MAIN_NARRATIVE_ENTRY",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "calculation_scope": "ARCHIVED_TRANSMISSION_INPUT_RECOMPUTED_PROJECTION_NOT_FULL_NINE_GATE_SOLVER"
+    },
+    {
+      "id": "G1925-V4-D06-C02",
+      "domain_id": "G1925-V4-D06",
+      "name": "孙兴功两报时",
+      "first_read_session": "study/SESSION-0683-GUIDE-VOL4-PROVINCIAL-REVIEW-SUN-TWO-HOURS-R1.md",
+      "review_sessions": [
+        "study/SESSION-0803-GUIDE-VOL4-SYSTEMATIC-REREAD-PROVINCIAL-CLOSURE-METROPOLITAN-R1.md"
+      ],
+      "day": "丙辰",
+      "offset": 0,
+      "four_upper": "巳巳辰辰",
+      "direct_edges": [
+        "无",
+        "无",
+        "无",
+        "无"
+      ],
+      "three_transmissions": "巳申寅",
+      "void_states": "000",
+      "strict_xun_stems": [
+        "丁",
+        "庚",
+        "甲"
+      ],
+      "question_axes": "陆可球辰时、赵姓酉时分别乡试",
+      "archived_feedback_and_limits": "书载陆第二十二名、赵副卷；正式名次与类别分开",
+      "variants": "主行取先叙辰时；原初勾/复算天空，酉时原传与冻结候选冲突",
+      "case_unit": "MAIN_NARRATIVE_ENTRY",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "calculation_scope": "ARCHIVED_TRANSMISSION_INPUT_RECOMPUTED_PROJECTION_NOT_FULL_NINE_GATE_SOLVER",
+      "secondary_configurations": [
+        {
+          "role": "SECOND_REPORTED_HOUR_SAME_NARRATIVE_ORIGINAL",
+          "day": "丙辰",
+          "offset": 7,
+          "four_upper": "子未亥午",
+          "direct_edges": [
+            "上克",
+            "上克",
+            "下贼",
+            "下贼"
+          ],
+          "three_transmissions": "子未寅",
+          "void_states": "120",
+          "strict_xun_stems": [
+            null,
+            "己",
+            "甲"
+          ],
+          "candidate": {
+            "day": "丙辰",
+            "offset": 7,
+            "four_upper": "子未亥午",
+            "direct_edges": [
+              "上克",
+              "上克",
+              "下贼",
+              "下贼"
+            ],
+            "three_transmissions": "午丑申",
+            "void_states": "012",
+            "strict_xun_stems": [
+              "戊",
+              null,
+              "庚"
+            ]
+          },
+          "question_subject": "赵姓",
+          "limits": "下贼优先取午；原传不可静默替换；两盘不是同一完整输入"
+        }
+      ]
+    },
+    {
+      "id": "G1925-V4-D06-C03",
+      "domain_id": "G1925-V4-D06",
+      "name": "何伴鹤兄弟",
+      "first_read_session": "study/SESSION-0684-GUIDE-VOL4-PROVINCIAL-HE-ARROW-NATAL-R1.md",
+      "review_sessions": [
+        "study/SESSION-0803-GUIDE-VOL4-SYSTEMATIC-REREAD-PROVINCIAL-CLOSURE-METROPOLITAN-R1.md"
+      ],
+      "day": "乙巳",
+      "offset": 8,
+      "four_upper": "子申丑酉",
+      "direct_edges": [
+        "无",
+        "无",
+        "无",
+        "无"
+      ],
+      "three_transmissions": "酉巳丑",
+      "void_states": "000",
+      "strict_xun_stems": [
+        "己",
+        "乙",
+        "癸"
+      ],
+      "question_axes": "同盘两人、名次与箭数象",
+      "archived_feedback_and_limits": "书载反馈，未核独立成绩或四箭命中",
+      "variants": "D9现代候选丑戌未；命上寅空非严格甲寅；第三课勾/蛇异",
+      "case_unit": "MAIN_NARRATIVE_ENTRY",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "calculation_scope": "ARCHIVED_TRANSMISSION_INPUT_RECOMPUTED_PROJECTION_NOT_FULL_NINE_GATE_SOLVER"
+    },
+    {
+      "id": "G1925-V4-D07-C01",
+      "domain_id": "G1925-V4-D07",
+      "name": "张公祖八门生／蒋畹仙",
+      "first_read_session": "study/SESSION-0685-GUIDE-VOL4-PROVINCIAL-SYNTHESIS-METROPOLITAN-JIANG-R1.md",
+      "review_sessions": [
+        "study/SESSION-0803-GUIDE-VOL4-SYSTEMATIC-REREAD-PROVINCIAL-CLOSURE-METROPOLITAN-R1.md",
+        "study/SESSION-0807-GUIDE-VOL4-SYSTEMATIC-REREAD-METROPOLITAN-MATRIX-OFFICIAL-MIN-YANG-R1.md"
+      ],
+      "day": "己巳",
+      "offset": 7,
+      "four_upper": "寅酉子未",
+      "direct_edges": [
+        "上克",
+        "上克",
+        "上克",
+        "上克"
+      ],
+      "three_transmissions": "酉辰亥",
+      "void_states": "001",
+      "strict_xun_stems": [
+        "癸",
+        "戊",
+        null
+      ],
+      "question_axes": "八门生筛选、会试",
+      "archived_feedback_and_limits": "蒋中式旁证；其余七人完整结果未知",
+      "variants": "原戊戌/履历庚戌；D6现代巳亥巳",
+      "case_unit": "MAIN_NARRATIVE_ENTRY",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "calculation_scope": "ARCHIVED_TRANSMISSION_INPUT_RECOMPUTED_PROJECTION_NOT_FULL_NINE_GATE_SOLVER"
+    },
+    {
+      "id": "G1925-V4-D07-C02",
+      "domain_id": "G1925-V4-D07",
+      "name": "周仲琏",
+      "first_read_session": "study/SESSION-0686-GUIDE-VOL4-METROPOLITAN-ZHOU-FANYIN-VARIANT-R1.md",
+      "review_sessions": [
+        "study/SESSION-0804-GUIDE-VOL4-SYSTEMATIC-REREAD-METROPOLITAN-ZHOU-GONG-R1.md",
+        "study/SESSION-0807-GUIDE-VOL4-SYSTEMATIC-REREAD-METROPOLITAN-MATRIX-OFFICIAL-MIN-YANG-R1.md"
+      ],
+      "day": "戊辰",
+      "offset": 6,
+      "four_upper": "亥巳戌辰",
+      "direct_edges": [
+        "下贼",
+        "下贼",
+        "无",
+        "无"
+      ],
+      "three_transmissions": "巳亥巳",
+      "void_states": "212",
+      "strict_xun_stems": [
+        "己",
+        null,
+        "己"
+      ],
+      "question_axes": "会试中式与名次",
+      "archived_feedback_and_limits": "史料会31二甲24；高魁不等预测具体名次",
+      "variants": "俱不比未裁，亥巳亥另候选；现代D7子未寅",
+      "case_unit": "MAIN_NARRATIVE_ENTRY",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "calculation_scope": "ARCHIVED_TRANSMISSION_INPUT_RECOMPUTED_PROJECTION_NOT_FULL_NINE_GATE_SOLVER"
+    },
+    {
+      "id": "G1925-V4-D07-C03",
+      "domain_id": "G1925-V4-D07",
+      "name": "宫子玄",
+      "first_read_session": "study/SESSION-0687-GUIDE-VOL4-METROPOLITAN-GONG-CROSS-COMBINATION-R1.md",
+      "review_sessions": [
+        "study/SESSION-0804-GUIDE-VOL4-SYSTEMATIC-REREAD-METROPOLITAN-ZHOU-GONG-R1.md",
+        "study/SESSION-0807-GUIDE-VOL4-SYSTEMATIC-REREAD-METROPOLITAN-MATRIX-OFFICIAL-MIN-YANG-R1.md"
+      ],
+      "day": "乙丑",
+      "offset": 8,
+      "four_upper": "子申酉巳",
+      "direct_edges": [
+        "无",
+        "无",
+        "无",
+        "上克"
+      ],
+      "three_transmissions": "巳丑酉",
+      "void_states": "000",
+      "strict_xun_stems": [
+        "己",
+        "乙",
+        "癸"
+      ],
+      "question_axes": "会试、主试推荐",
+      "archived_feedback_and_limits": "原书无明确反馈，身份及中式有旁证",
+      "variants": "现代月将相容；名次与身份原件未核",
+      "case_unit": "MAIN_NARRATIVE_ENTRY",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "calculation_scope": "ARCHIVED_TRANSMISSION_INPUT_RECOMPUTED_PROJECTION_NOT_FULL_NINE_GATE_SOLVER"
+    },
+    {
+      "id": "G1925-V4-D07-C04",
+      "domain_id": "G1925-V4-D07",
+      "name": "孙大宜",
+      "first_read_session": "study/SESSION-0688-GUIDE-VOL4-METROPOLITAN-SUN-COLOCATED-MARKERS-R1.md",
+      "review_sessions": [
+        "study/SESSION-0805-GUIDE-VOL4-SYSTEMATIC-REREAD-METROPOLITAN-SUN-GONGMING-R1.md",
+        "study/SESSION-0807-GUIDE-VOL4-SYSTEMATIC-REREAD-METROPOLITAN-MATRIX-OFFICIAL-MIN-YANG-R1.md"
+      ],
+      "day": "癸未",
+      "offset": 4,
+      "four_upper": "巳酉亥卯",
+      "direct_edges": [
+        "下贼",
+        "下贼",
+        "下贼",
+        "无"
+      ],
+      "three_transmissions": "酉丑巳",
+      "void_states": "120",
+      "strict_xun_stems": [
+        null,
+        "丁",
+        "辛"
+      ],
+      "question_axes": "会试中式",
+      "archived_feedback_and_limits": "书载中式，榜录未核",
+      "variants": "贵德财马同支；行年午非独立输入；现代D5巳戌卯",
+      "case_unit": "MAIN_NARRATIVE_ENTRY",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "calculation_scope": "ARCHIVED_TRANSMISSION_INPUT_RECOMPUTED_PROJECTION_NOT_FULL_NINE_GATE_SOLVER"
+    },
+    {
+      "id": "G1925-V4-D07-C05",
+      "domain_id": "G1925-V4-D07",
+      "name": "长兄公明",
+      "first_read_session": "study/SESSION-0689-GUIDE-VOL4-METROPOLITAN-GONGMING-DAY-NIGHT-DISCREPANCY-R1.md",
+      "review_sessions": [
+        "study/SESSION-0805-GUIDE-VOL4-SYSTEMATIC-REREAD-METROPOLITAN-SUN-GONGMING-R1.md",
+        "study/SESSION-0807-GUIDE-VOL4-SYSTEMATIC-REREAD-METROPOLITAN-MATRIX-OFFICIAL-MIN-YANG-R1.md"
+      ],
+      "day": "甲戌",
+      "offset": 8,
+      "four_upper": "戌午午寅",
+      "direct_edges": [
+        "下贼",
+        "无",
+        "无",
+        "无"
+      ],
+      "three_transmissions": "戌午寅",
+      "void_states": "000",
+      "strict_xun_stems": [
+        "甲",
+        "壬",
+        "戊"
+      ],
+      "question_axes": "会试、名次、后官爵",
+      "archived_feedback_and_limits": "书载联捷39名及后爵，独立榜录未核",
+      "variants": "题月无甲戌；原夜图与断语昼贵矛盾",
+      "case_unit": "MAIN_NARRATIVE_ENTRY",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "calculation_scope": "ARCHIVED_TRANSMISSION_INPUT_RECOMPUTED_PROJECTION_NOT_FULL_NINE_GATE_SOLVER"
+    },
+    {
+      "id": "G1925-V4-D07-C06",
+      "domain_id": "G1925-V4-D07",
+      "name": "刘若宜",
+      "first_read_session": "study/SESSION-0690-GUIDE-VOL4-METROPOLITAN-LIU-MUTUAL-EXTINCTION-R1.md",
+      "review_sessions": [
+        "study/SESSION-0806-GUIDE-VOL4-SYSTEMATIC-REREAD-METROPOLITAN-LIU-WU-R1.md",
+        "study/SESSION-0807-GUIDE-VOL4-SYSTEMATIC-REREAD-METROPOLITAN-MATRIX-OFFICIAL-MIN-YANG-R1.md"
+      ],
+      "day": "乙未",
+      "offset": 1,
+      "four_upper": "巳午申酉",
+      "direct_edges": [
+        "无",
+        "无",
+        "无",
+        "无"
+      ],
+      "three_transmissions": "酉戌亥",
+      "void_states": "000",
+      "strict_xun_stems": [
+        "丁",
+        "戊",
+        "己"
+      ],
+      "question_axes": "会试、任官退隐",
+      "archived_feedback_and_limits": "中式任官退隐有旁证，甲次冲突",
+      "variants": "现代D0辰未丑；互绝参照异",
+      "case_unit": "MAIN_NARRATIVE_ENTRY",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "calculation_scope": "ARCHIVED_TRANSMISSION_INPUT_RECOMPUTED_PROJECTION_NOT_FULL_NINE_GATE_SOLVER"
+    },
+    {
+      "id": "G1925-V4-D07-C07",
+      "domain_id": "G1925-V4-D07",
+      "name": "吴克孝",
+      "first_read_session": "study/SESSION-0691-GUIDE-VOL4-METROPOLITAN-WU-VOID-NATAL-ROLL-R1.md",
+      "review_sessions": [
+        "study/SESSION-0806-GUIDE-VOL4-SYSTEMATIC-REREAD-METROPOLITAN-LIU-WU-R1.md",
+        "study/SESSION-0807-GUIDE-VOL4-SYSTEMATIC-REREAD-METROPOLITAN-MATRIX-OFFICIAL-MIN-YANG-R1.md"
+      ],
+      "day": "乙未",
+      "offset": 6,
+      "four_upper": "戌辰丑未",
+      "direct_edges": [
+        "下贼",
+        "无",
+        "无",
+        "无"
+      ],
+      "three_transmissions": "戌辰戌",
+      "void_states": "212",
+      "strict_xun_stems": [
+        "戊",
+        null,
+        "戊"
+      ],
+      "question_axes": "中式、任官、丁艰",
+      "archived_feedback_and_limits": "榜录会252二甲38，丁艰未核；原无本人放榜明确反馈",
+      "variants": "现代D5巳戌卯；年命空态反证；闫和阳附例不另计",
+      "case_unit": "MAIN_NARRATIVE_ENTRY",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "calculation_scope": "ARCHIVED_TRANSMISSION_INPUT_RECOMPUTED_PROJECTION_NOT_FULL_NINE_GATE_SOLVER"
+    }
+  ],
+  "limitations": [
+    "本轮使用已有初读、系统复读与专题矩阵档案，不新增原页见证或外部史证",
+    "仅重新计算四课克边、严格旬遁、旬落空；原传作为输入，非完整九宗门求解",
+    "不计算效验率；同源及同日D簇不是独立占验",
+    "全卷总数尚未冻结，未完成掌握度审查"
+  ]
+}
