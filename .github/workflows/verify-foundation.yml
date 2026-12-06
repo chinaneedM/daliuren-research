@@ -16,6 +16,8 @@ jobs:
           python-version: '3.11'
       - name: Validate foundation
         run: python scripts/verify_project_state.py
+      - name: Emit exact-head bounded recovery receipt
+        run: python scripts/verify_project_state.py --resume-head "$GITHUB_SHA"
       - name: Verify deterministic chart unit tests
         run: python -m unittest discover -s tests -v
 

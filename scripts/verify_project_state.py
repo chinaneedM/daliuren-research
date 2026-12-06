@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Check state consistency. Deterministic chart tests run as a separate CI step."""
 import argparse
+import hashlib
 import json
 import re
 import subprocess
@@ -53,6 +54,27 @@ def verify():
     print("PASS: foundational records and semantic handoff are internally consistent.")
     print("NOTE: Deterministic chart tests run separately; no full chart or divination validation.")
 
+def project_next_action(value):
+    """Bound only the display projection; never modify authoritative state."""
+    if not isinstance(value, str):
+        raise ValueError("Next action must be text")
+    if len(value) <= 800:
+        return value, None
+    return (value[:320] + "\n[... PREVIEW ONLY: read the exact canonical field ...]\n" + value[-480:],
+            {"mode": "HEAD_TAIL_PREVIEW", "canonical_path": STATE,
+             "field": "highest_priority_next_action", "full_codepoints": len(value),
+             "full_utf8_bytes": len(value.encode("utf-8")),
+             "full_sha256": hashlib.sha256(value.encode("utf-8")).hexdigest(),
+             "head_codepoints": 320, "tail_codepoints": 480,
+             "omitted_codepoints": len(value) - 800})
+
+
+def current_session_paths(work_unit, work):
+    session = re.match(r"(?:STUDY|SESSION)-(\d+)(?:[-_]|$)", work_unit)
+    return [path for path in work
+            if session and path.startswith(f"study/SESSION-{session[1]}-")]
+
+
 def resume(head):
     assert re.fullmatch(r"[0-9a-f]{40}", head), "Use the full commit SHA identified on GitHub"
 
@@ -64,33 +86,44 @@ def resume(head):
     state = json.loads(git("cat-file", "blob", f"{head}:{STATE}"))
     opened = check_issues(state, json.loads(git("cat-file", "blob", f"{head}:{ISSUES}")))
     tracked = set(git("ls-tree", "-rz", "--name-only", tree).decode().split("\0"))
-    required = set(REQUIRED) | {STUDY_METHOD, "docs/LONG-TERM-RESEARCH-VISION-R1.md"}
+    required = set(REQUIRED) | {STUDY_METHOD, "docs/LONG-TERM-RESEARCH-VISION-R1.md",
+                                "docs/PROJECT-CONTINUITY-PROTOCOL-R2.md"}
     work = state["current_work_files"]
     missing = sorted((required | set(work)) - tracked)
     assert not missing, "Missing pinned paths: " + ", ".join(missing[:10])
 
     work_unit = state["last_completed_work_unit"]
-    session = re.match(r"STUDY-(\d+)(?:_|$)", work_unit)
-    session_paths = [
-        path for path in work
-        if session and path.startswith(f"study/SESSION-{session[1]}-")
-    ]
+    session_paths = current_session_paths(work_unit, work)
+    if re.match(r"(?:STUDY|SESSION)-\d+(?:[-_]|$)", work_unit):
+        assert session_paths, "Current numbered session has no matching path"
+    next_action, next_projection = project_next_action(state["highest_priority_next_action"])
     progress = state["statuses"]["joint_study"].split("; ")
     sequential = next((tag for tag in reversed(progress) if tag.startswith("BOOK_SEQUENTIAL_")), None)
     review = next((tag for tag in reversed(progress) if tag.startswith("C3_CUMULATIVE_")), None)
     location = state["current_study_location"]
+    binding_paths = sorted(required | {STATE, ISSUES} | set(session_paths))
+    bindings = {path: git("rev-parse", f"{head}:{path}").decode().strip()
+                for path in binding_paths}
     plan = {
+        "schema": "DALIUREN-CONTEXT-RECOVERY-R2",
+        "authority": "DERIVED_ONLY",
         "head": head, "tree": tree, "ci": "VERIFY_EXACT_HEAD_ON_GITHUB",
+        "bindings": bindings,
         "state_version": state["state_version"], "phase": state["phase"],
-        "last_completed_work_unit": work_unit, "next_action": state["highest_priority_next_action"],
-        "joint_reading": {"source": STUDY_METHOD, "sequential_marker": sequential},
-        "assistant_review": {"source": STATE, "cumulative_original_reread_marker": review},
+        "last_completed_work_unit": work_unit, "next_action": next_action,
+        "current_progress_marker": progress[-1] if progress else None,
+        "joint_reading": {"source": STUDY_METHOD, "historical_book_sequential_marker": sequential,
+                          "scope": "HISTORICAL_MARKER_NOT_CURRENT_BOOK_CURSOR"},
+        "assistant_review": {"source": STATE, "historical_cumulative_original_reread_marker": review,
+                             "scope": "HISTORICAL_MARKER_NOT_CURRENT_BOOK_CURSOR"},
         "legacy_location_placeholder": isinstance(location, str) and location.startswith("[object Object]"),
         "work_files_checked": len(work), "current_session_paths": session_paths,
         "open_issue_count": len(opened),
         "p0": [{"id": item["id"], "title": item["title"]} for item in opened if item["priority"] == "P0"],
     }
-    raw = (json.dumps(plan, ensure_ascii=False, separators=(",", ":")) + "\n").encode()
+    if next_projection is not None:
+        plan["next_action_projection"] = next_projection
+    raw = (json.dumps(plan, ensure_ascii=False, separators=(",", ":")) + "\n").encode("utf-8")
     assert len(raw) <= 12000, "Resume output exceeds budget; read the same blobs in bounded pages"
     print(raw.decode(), end="")
 
