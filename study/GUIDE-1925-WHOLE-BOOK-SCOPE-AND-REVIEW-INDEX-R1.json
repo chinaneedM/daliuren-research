@@ -34,7 +34,7 @@
     "total_numbered_volume_pages": 234,
     "remaining_volume_pages": 3,
     "vol5_full_read_pages": 19,
-    "new_whole_book_review_pages": 8,
+    "new_whole_book_review_pages": 12,
     "non_volume_pdf_indices": [
       0,
       1,
@@ -91,7 +91,7 @@
       ],
       "historical_recorded_first_pass_complete_pages": 52,
       "historical_recorded_second_pass_complete_pages": 52,
-      "current_round_full_reread_pages": 8,
+      "current_round_full_reread_pages": 12,
       "acceptance_scope": "HISTORICAL_LIMITED_STAGE_ACCEPTANCE_RECORDED",
       "joint_vs_independent": "Historical sequential-study/assistant-review records; exact reader-confirmed coverage not inferred from counts."
     },
@@ -2307,6 +2307,57 @@
         "4": 16
       },
       "maoxing_swapped_query_diff": 16
+    }
+  },
+  "stage_update_0917": {
+    "session": "study/SESSION-0917-GUIDE-WHOLE-BOOK-ORIGINAL-REVIEW-VOL1-PP9-12-R1.md",
+    "witness": "DLR-WIT-2146",
+    "volume": 1,
+    "printed_pages_complete": [
+      9,
+      10,
+      11,
+      12
+    ],
+    "complete_pdf_zero_based": [
+      18,
+      19,
+      20,
+      21
+    ],
+    "carryover_only_pdf_zero_based": [
+      22
+    ],
+    "new_whole_book_complete_pages": 12,
+    "historical_complete_numbered_pages": 231,
+    "joint_confirmation": "只记助手实际复读进度",
+    "next_printed_page": 13,
+    "access_limit": "实际网络截图，未重新下载整本或核SHA256",
+    "structural_audit": {
+      "domain": 8640,
+      "noble_hai": 720,
+      "earth_restraints": 3,
+      "heaven_restraint_count": [
+        288,
+        288,
+        72,
+        72,
+        0,
+        0,
+        0
+      ],
+      "snake_zi_earth_heaven_mask_00_10_01_11": [
+        6912,
+        648,
+        1008,
+        72
+      ],
+      "in_four_lessons": [
+        2178,
+        144,
+        360,
+        6
+      ]
     }
   }
 }
