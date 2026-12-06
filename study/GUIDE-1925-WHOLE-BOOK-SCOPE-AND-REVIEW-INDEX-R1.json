@@ -1125,7 +1125,7 @@
       "辨讹"
     ],
     "attribution": "庄广之公远著、陈良谟公献校正、程起鸾翔云鉴定",
-    "next": "SESSION-0897 延续0896未完成的目标原图取源与盘层核查；优先独立馆藏、可合法访问的异版影像或公开逐页图像，确认实际获得卷首图1–4与卷五p2–4、20–21再辨字和配层；0896两录文仅提供4上7下文字锚点，不等原图。避免重复无收益链接尝试，不请求读者拍照、不付费、不绕限制；有实质新证据则核对11幅圆图候选和完整移动层，未得可并行启动无依赖原页的全书综合复读。历史231/234、全书新复读0/234，188 OPEN/1 CLOSED，软件冻结，无独立效验。",
+    "next": "SESSION-0898 以0897录文准备为线索，优先实际取得1925主本卷首及卷一印p1–4（零基10–13），核日辰、寄宫、月将与四课取传段；如主本不可达，寻找明确版本且实际可读的公版影像，录文分账继续不计主本原页。并行追查1912江东书局、1712/1790及文德堂/经艺堂的目标图页；不再反复尝试相同失败链接、不请求读者拍照、不付费、不绕限制。历史231/234、全书新完整原页复读0/234、附图另账，188 OPEN/1 CLOSED、软件冻结，无独立效验。",
     "front_diagram_lead": {
       "pdf_indices": [
         6,
@@ -1200,6 +1200,26 @@
         "亥"
       ],
       "limits": "文本锚点非实图配层；0895图数为历史候选，本轮未重见。"
+    },
+    "source_access_checkpoint_0897": {
+      "status": "TARGET_IMAGES_NOT_OBTAINED",
+      "actual_target_image_count": 0,
+      "witness_ids": [
+        "DLR-WIT-2049",
+        "DLR-WIT-2050",
+        "DLR-WIT-2051",
+        "DLR-WIT-2052",
+        "DLR-WIT-2053",
+        "DLR-WIT-2054",
+        "DLR-WIT-2055",
+        "DLR-WIT-2056"
+      ],
+      "alternative_edition_leads": [
+        "1912江东书局石印本：东方书店收录书目，未取得影像",
+        "清文德堂与经艺堂：既有馆目摘要，直开失败",
+        "1790三得堂：既有出版说明，未取原页"
+      ],
+      "limits": "主本web及普通HTTPS失败；不重复低收益尝试，不追认旧访问，不用录文填表。"
     }
   },
   "limits": [
@@ -1402,6 +1422,20 @@
     "related_issues": [
       "DLR-OPEN-0001",
       "DLR-OPEN-0050"
-    ]
+    ],
+    "preliminary_transcription_review": {
+      "status": "TEXT_ONLY_PREPARATION_NOT_ORIGINAL_REVIEW",
+      "session": "study/SESSION-0897-GUIDE-SOURCE-QUEUE-AND-PRELIMINARY-TEXTUAL-REVIEW-R1.md",
+      "source_witness_ids": [
+        "DLR-WIT-2054",
+        "DLR-WIT-2055"
+      ],
+      "topics": [
+        "序文署名与日期分层",
+        "卷一日辰、寄宫、月将、四课取传",
+        "0550阴日三四同比反例再证"
+      ],
+      "new_complete_original_pages": 0
+    }
   }
 }
