@@ -1125,7 +1125,7 @@
       "辨讹"
     ],
     "attribution": "庄广之公远著、陈良谟公献校正、程起鸾翔云鉴定",
-    "next": "SESSION-0899：沿《重刊术藏》第43卷p337起的江东本线索、Google Play 1925文明书局免费书目（254页，未绑定主本）及既有1712/1790馆藏寻找合法可直接读取的影像；若仍不可达，继续卷一录文后续天乙、天将顺逆及旬空的条件复审，明确录文与原页分账。主本卷首及印p1–4待实际取得，卷五p2–4及移动层保留，历史231/234、新完整复读0/234、188 OPEN/1 CLOSED、软件冻结，无独立效验。",
+    "next": "SESSION-0900：继续优先合法主本及独立公版影像取源；2013华龄郑同编校预览已核封面版权页及印p1–5，不寻受限全本。卷一贵人临宫类象、六神藏及天空与旬空条件继续复审；文本与异版影像分账，主本完整复读仍0/234，历史231/234，卷五p2–4密格及移动层未闭，188 OPEN/1 CLOSED，软件冻结，无独立效验。",
     "front_diagram_lead": {
       "pdf_indices": [
         6,
@@ -1235,6 +1235,40 @@
         "重刊术藏第43卷p337起1912江东书局五卷一册，目录未获原图"
       ],
       "limits": "未重试主本失败链接；未获固定副本、目标页或独立古刻。"
+    },
+    "source_access_checkpoint_0899": {
+      "status": "MODERN_PREVIEW_ONLY_NOT_PRIMARY",
+      "actual_target_image_count": 0,
+      "witness_ids": [
+        "DLR-WIT-2061",
+        "DLR-WIT-2062",
+        "DLR-WIT-2063",
+        "DLR-WIT-2064",
+        "DLR-WIT-2065"
+      ],
+      "alternative_preview": {
+        "publisher": "华龄出版社",
+        "year": 2013,
+        "editor": "郑同",
+        "isbn": "978-7-5169-0227-1",
+        "pdf_indices": [
+          0,
+          2,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "printed_pages": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "limits": "公开预览不等完整副本或授权，非1925主本。"
     }
   },
   "limits": [
@@ -1465,6 +1499,29 @@
         "relation_vector_changed": 228,
         "priority_changed": 108,
         "priority_or_candidate_set_changed": 174
+      }
+    },
+    "preliminary_transcription_review_0899": {
+      "status": "ALTERNATE_PREVIEW_AND_TEXT_PREPARATION_NOT_PRIMARY_REVIEW",
+      "session": "study/SESSION-0899-GUIDE-MODERN-PREVIEW-AND-NOBLEMAN-VOID-COORDINATES-R1.md",
+      "source_witness_ids": [
+        "DLR-WIT-2061",
+        "DLR-WIT-2062",
+        "DLR-WIT-2063",
+        "DLR-WIT-2064",
+        "DLR-WIT-2065"
+      ],
+      "new_complete_original_pages": 0,
+      "structural_audit": {
+        "domain": 8640,
+        "noble_and_sky_each": {
+          "neither": 6000,
+          "xun_only": 1200,
+          "fallen_only": 1200,
+          "both": 240
+        },
+        "simultaneous_noble_sky_xun": 0,
+        "simultaneous_noble_sky_fallen": 0
       }
     }
   }
