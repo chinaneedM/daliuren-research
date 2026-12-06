@@ -3,7 +3,7 @@
   "date": "2026-12-06",
   "baseline_head": "b8a6fb722e2a21178a318b4617d9e8d35dedc12b",
   "source_id": "DLR-SRC-0002",
-  "scope_status": "FOUR_OF_FIVE_VOLUMES_ARCHIVED_LIMITED_ACCEPTANCE_VOL5_UNREAD_FULL_REVIEW_NOT_STARTED",
+  "scope_status": "FIVE_VOLUMES_LIMITED_STAGE_RECORDS_VOL5_THREE_NUMBERED_PAGE_GAPS_FULL_REVIEW_NOT_STARTED",
   "source": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/NLC416-12jh005348-45347_%E5%85%AD%E5%A3%AC%E6%8C%87%E5%8D%97.pdf",
     "pdf_pages": 248,
@@ -12,21 +12,28 @@
       "DLR-WIT-0567",
       "DLR-WIT-0572"
     ],
-    "current_witness": "DLR-WIT-1982",
+    "current_witness": "DLR-WIT-2044",
     "current_screenshots": [
       4,
       5,
-      223,
-      224,
+      6,
+      7,
+      8,
+      9,
       225,
-      245
-    ]
+      229,
+      237,
+      242,
+      243,
+      244
+    ],
+    "current_access_purpose": "目录、附图和卷五抽样核实，不计本轮完整复读页"
   },
   "coverage": {
-    "historical_accepted_volume_pages": 212,
+    "historical_accepted_volume_pages": 231,
     "total_numbered_volume_pages": 234,
-    "remaining_volume_pages": 22,
-    "vol5_full_read_pages": 0,
+    "remaining_volume_pages": 3,
+    "vol5_full_read_pages": 19,
     "new_whole_book_review_pages": 0,
     "non_volume_pdf_indices": [
       0,
@@ -49,7 +56,19 @@
       7,
       8,
       9
-    ]
+    ],
+    "historical_complete_numbered_pages": 231,
+    "vol5_incomplete_printed_pages": [
+      2,
+      3,
+      4
+    ],
+    "vol5_incomplete_pdf_indices": [
+      225,
+      226,
+      227
+    ],
+    "historical_count_not_current_access": true
   },
   "volumes": [
     {
@@ -62,7 +81,19 @@
       "numbered_pages": 52,
       "historical_complete_pages": 52,
       "acceptance": "study/SESSION-0595-GUIDE-VOL1-TARGETED-RETEST-GRADING-AND-STAGE-ACCEPTANCE-R1.md",
-      "index": "study/SESSION-0586-GUIDE-VOL1-CROSSBOOK-SYNTHESIS-AND-DEPENDENCIES-R1.md"
+      "index": "study/SESSION-0586-GUIDE-VOL1-CROSSBOOK-SYNTHESIS-AND-DEPENDENCIES-R1.md",
+      "historical_recorded_first_score": 98,
+      "historical_recorded_retests": [
+        [
+          72,
+          72
+        ]
+      ],
+      "historical_recorded_first_pass_complete_pages": 52,
+      "historical_recorded_second_pass_complete_pages": 52,
+      "current_round_full_reread_pages": 0,
+      "acceptance_scope": "HISTORICAL_LIMITED_STAGE_ACCEPTANCE_RECORDED",
+      "joint_vs_independent": "Historical sequential-study/assistant-review records; exact reader-confirmed coverage not inferred from counts."
     },
     {
       "volume": 2,
@@ -74,7 +105,19 @@
       "numbered_pages": 42,
       "historical_complete_pages": 42,
       "acceptance": "study/SESSION-0629-GUIDE-VOL2-TARGETED-MASTERY-RETEST-GRADING-AND-ACCEPTANCE-R1.md",
-      "index": "study/SESSION-0621-GUIDE-VOL2-CROSSBOOK-SYNTHESIS-AND-DEPENDENCIES-R1.md"
+      "index": "study/SESSION-0621-GUIDE-VOL2-CROSSBOOK-SYNTHESIS-AND-DEPENDENCIES-R1.md",
+      "historical_recorded_first_score": 99,
+      "historical_recorded_retests": [
+        [
+          32,
+          32
+        ]
+      ],
+      "historical_recorded_first_pass_complete_pages": 42,
+      "historical_recorded_second_pass_complete_pages": 42,
+      "current_round_full_reread_pages": 0,
+      "acceptance_scope": "HISTORICAL_LIMITED_STAGE_ACCEPTANCE_RECORDED",
+      "joint_vs_independent": "Historical sequential-study/assistant-review records; exact reader-confirmed coverage not inferred from counts."
     },
     {
       "volume": 3,
@@ -86,7 +129,19 @@
       "numbered_pages": 20,
       "historical_complete_pages": 20,
       "acceptance": "study/SESSION-0664-GUIDE-VOL3-TARGETED-MASTERY-SUPPLEMENT-GRADING-AND-ACCEPTANCE-R1.md",
-      "index": "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json"
+      "index": "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json",
+      "historical_recorded_first_score": 98,
+      "historical_recorded_retests": [
+        [
+          24,
+          24
+        ]
+      ],
+      "historical_recorded_first_pass_complete_pages": 20,
+      "historical_recorded_second_pass_complete_pages": 20,
+      "current_round_full_reread_pages": 0,
+      "acceptance_scope": "HISTORICAL_LIMITED_STAGE_ACCEPTANCE_RECORDED",
+      "joint_vs_independent": "Historical sequential-study/assistant-review records; exact reader-confirmed coverage not inferred from counts."
     },
     {
       "volume": 4,
@@ -98,7 +153,23 @@
       "numbered_pages": 98,
       "historical_complete_pages": 98,
       "acceptance": "study/SESSION-0862-GUIDE-VOL4-MASTERY-RETEST2-GRADING-AND-ACCEPTANCE-R1.md",
-      "index": "study/GUIDE-1925-VOL4-DOMAIN-CROSSWALK-R1.json"
+      "index": "study/GUIDE-1925-VOL4-DOMAIN-CROSSWALK-R1.json",
+      "historical_recorded_first_score": 98,
+      "historical_recorded_retests": [
+        [
+          13,
+          16
+        ],
+        [
+          16,
+          16
+        ]
+      ],
+      "historical_recorded_first_pass_complete_pages": 98,
+      "historical_recorded_second_pass_complete_pages": 98,
+      "current_round_full_reread_pages": 0,
+      "acceptance_scope": "HISTORICAL_LIMITED_STAGE_ACCEPTANCE_RECORDED",
+      "joint_vs_independent": "Historical sequential-study/assistant-review records; exact reader-confirmed coverage not inferred from counts."
     },
     {
       "volume": 5,
@@ -108,9 +179,21 @@
         245
       ],
       "numbered_pages": 22,
-      "historical_complete_pages": 0,
-      "acceptance": null,
-      "index": null
+      "historical_complete_pages": 19,
+      "acceptance": "study/SESSION-0894-GUIDE-VOL5-MASTERY-RETEST-GRADING-R1.md",
+      "index": "study/SESSION-0885-GUIDE-VOL5-AVAILABLE-SCOPE-KNOWLEDGE-RECONSTRUCTION-R1.md",
+      "historical_recorded_first_score": 97,
+      "historical_recorded_retests": [
+        [
+          24,
+          24
+        ]
+      ],
+      "historical_recorded_first_pass_complete_pages": 19,
+      "historical_recorded_second_pass_complete_pages": 19,
+      "current_round_full_reread_pages": 0,
+      "acceptance_scope": "LIMITED_19_PAGES_RETEST_PASS_RECORDED_ORIGINAL_NOT_ACCEPTED_RETAINED",
+      "joint_vs_independent": "Historical sequential-study/assistant-review records; exact reader-confirmed coverage not inferred from counts."
     }
   ],
   "audit": {
@@ -1042,12 +1125,241 @@
       "辨讹"
     ],
     "attribution": "庄广之公远著、陈良谟公献校正、程起鸾翔云鉴定",
-    "next": "从印p1–2及必要跨页逐表完整研习，分输入、坐标、起例及异文；完成22页顺读、复读、跨书综合及掌握检验后进行五卷全书复审"
+    "next": "优先卷首图一至四与卷五p2、20–21旋图起例的层级映射专项；仍保留p2–4密表高清及1712/1790异版队列；按真实证据推进综合复审。",
+    "front_diagram_lead": {
+      "pdf_indices": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "printed_figures": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "circle_counts": [
+        3,
+        2,
+        2,
+        4
+      ],
+      "total_circles": 11,
+      "base_diagram_pdf_index": 225,
+      "base_diagram_count": 2,
+      "rotation_instruction_pdf_indices": [
+        243,
+        244
+      ],
+      "anchor_groups": {
+        "upper": 4,
+        "lower": 7
+      },
+      "status": "COUNT_MATCH_CANDIDATE_NOT_LAYER_IDENTITY_OR_ASSEMBLY",
+      "limits": "图版原已于0544/0863定位；0895实际重见并计数，11与4+7相合是候选线索，不证明11幅都是独立移动层（含未标字圆图），未完成逐格读字、盘层配对、尺寸和旋转验证。"
+    }
   },
   "limits": [
     "此次实际截图仅定位、抽样，未逐项核完卷五；不计新顺读页。",
     "历史前四卷档案验收及成绩保留；非本轮逐页重读、重跑考试或预测效验。",
     "前置图页另核；未重下载固定字节。",
-    "0862具体执行声明本轮仅据档案，未重演其史例截图或天文。"
-  ]
+    "0862具体执行声明本轮仅据档案，未重演其史例截图或天文。",
+    "0895范围与图版核查不计全书新复读页；前四卷与卷五历史覆盖和成绩为档案事实，不称本轮重读。",
+    "卷五p2–4密格、移动层映射与1712/1790独立古刻仍开放；附图4页另计。",
+    "0894原页声明当前可见工具轨迹缺证，0895本轮实际截图不倒记、不追认旧录文访问。"
+  ],
+  "stage_update_0895": {
+    "baseline_head": "e8c2d2d4c680d78351b9cf9c7003e2dde27fa9cf",
+    "previous_scope_index_blob": "25c92584b2417e657db18dec79b3dd018a0bc223",
+    "previous_scope_snapshot": {
+      "scope_status": "FOUR_OF_FIVE_VOLUMES_ARCHIVED_LIMITED_ACCEPTANCE_VOL5_UNREAD_FULL_REVIEW_NOT_STARTED",
+      "coverage": {
+        "historical_accepted_volume_pages": 212,
+        "total_numbered_volume_pages": 234,
+        "remaining_volume_pages": 22,
+        "vol5_full_read_pages": 0,
+        "new_whole_book_review_pages": 0,
+        "non_volume_pdf_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          124,
+          125,
+          246,
+          247
+        ],
+        "front_diagram_pdf_indices": [
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "source": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/NLC416-12jh005348-45347_%E5%85%AD%E5%A3%AC%E6%8C%87%E5%8D%97.pdf",
+        "pdf_pages": 248,
+        "previous_boundary": "study/SESSION-0544-GUIDE-1925-VOLUME-BOUNDARIES-R1.md",
+        "previous_witnesses": [
+          "DLR-WIT-0567",
+          "DLR-WIT-0572"
+        ],
+        "current_witness": "DLR-WIT-1982",
+        "current_screenshots": [
+          4,
+          5,
+          223,
+          224,
+          225,
+          245
+        ]
+      },
+      "vol5": {
+        "toc": [
+          "神煞全图",
+          "岁煞",
+          "月煞",
+          "旬煞",
+          "干煞",
+          "支煞",
+          "辨讹"
+        ],
+        "attribution": "庄广之公远著、陈良谟公献校正、程起鸾翔云鉴定",
+        "next": "从印p1–2及必要跨页逐表完整研习，分输入、坐标、起例及异文；完成22页顺读、复读、跨书综合及掌握检验后进行五卷全书复审"
+      }
+    },
+    "partition_check": {
+      "numbered": 234,
+      "non_numbered": 14,
+      "total": 248,
+      "overlap": 0,
+      "missing": []
+    },
+    "historical_first_scores": [
+      98,
+      99,
+      98,
+      98,
+      97
+    ],
+    "historical_retests": [
+      [
+        [
+          72,
+          72
+        ]
+      ],
+      [
+        [
+          32,
+          32
+        ]
+      ],
+      [
+        [
+          24,
+          24
+        ]
+      ],
+      [
+        [
+          13,
+          16
+        ],
+        [
+          16,
+          16
+        ]
+      ],
+      [
+        [
+          24,
+          24
+        ]
+      ]
+    ],
+    "actual_screenshots": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      225,
+      229,
+      237,
+      242,
+      243,
+      244
+    ],
+    "actual_access_only_this_round": true,
+    "new_complete_review_pages": 0,
+    "previous_access_claims": "0894登记2042–2043的具体web访问在当前可见记录缺工具调用，不可独立追认；0895实际四图确认相应关键文献事实，不倒记，不重评24项。历史首检及补测成绩保留。",
+    "joint_reading_boundary": "当前读者以继续授权推进，并非每页明确讨论或个人掌握确认；历史共同研习与独立复读按既有各卷档案恢复，不由231页数字推定双方逐页讨论。"
+  },
+  "review_route": {
+    "status": "PREPARATION_NOT_STARTED",
+    "entry_conditions": [
+      "明确五卷234编号页和14非卷编号页的独立索引；原页实读按批登记，目录封面不计正文。",
+      "优先图版11圆、地盘2底图、卷末起例联动，区分旋图可见、逐格辨字、物理装配和数学复现。",
+      "缺页密格与早刻并行追查，未获可用证据不改覆盖、不阻塞无依赖正文。"
+    ],
+    "sequence": [
+      {
+        "batch": "SOURCE_AND_DIAGRAM",
+        "pdf_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          124,
+          125,
+          246,
+          247
+        ],
+        "note": "先实际核附图及版次；14页另计，不计234正文；已抽样仍需对应完整核查。"
+      },
+      {
+        "batch": "CUMULATIVE_ORIGINAL_REVIEW",
+        "volumes": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "note": "逐卷按编号页真实逐段复读，跨页补齐后才计完整；每批记录实际截图/可复开来源、可读程度、条件、反例及跨卷关系，不能用旧摘要计数。卷五未闭合三页保留部分，不虚增。"
+      },
+      {
+        "batch": "CROSS_BOOK_RECONSTRUCTION",
+        "note": "利用既有44占类映射、125主叙事、135规则索引，逐项分参照、版本、证据及候选；不合并不同流派，不将旧统计当新验证。"
+      },
+      {
+        "batch": "FROZEN_WHOLE_BOOK_MASTERY",
+        "note": "完成可核综合原页复读和知识重建后再冻结新题、首答、后置评审；未闭合范围明示，不能称全书完成。"
+      }
+    ],
+    "gates": [
+      "不提前进入第三书",
+      "不修改冻结生产排盘软件",
+      "不将同源影像或内部成绩当独立效验"
+    ],
+    "related_issues": [
+      "DLR-OPEN-0001",
+      "DLR-OPEN-0050"
+    ]
+  }
 }
