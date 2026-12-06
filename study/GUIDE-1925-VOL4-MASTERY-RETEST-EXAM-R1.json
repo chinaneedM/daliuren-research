@@ -1,0 +1,154 @@
+{
+  "schema": "DLR-GUIDE-1925-VOL4-MASTERY-RETEST-EXAM-R1",
+  "date": "2026-12-06",
+  "baseline_head": "ce1727ac74f58ad7c45221aa5079f4e63b252610",
+  "review_path": "study/GUIDE-1925-VOL4-TARGETED-REVIEW-R1.json",
+  "original_grade_path": "study/GUIDE-1925-VOL4-CROSSBOOK-MASTERY-GRADING-R1.json",
+  "targets": [
+    "D02-3",
+    "D03-3"
+  ],
+  "questions": [
+    {
+      "id": "R01",
+      "question": "以丙寅日D=7及D=8为两配置，自行求干上、支上、旬首尾并判周遍两向。D7再求四课、克边、发用和三传；分别完整列昼夜贵人临地、顺逆、四课及三传天将。已知原印四课依次蛇、常、贵、虎，三传蛇、常、六，判断来源与为何不可强合。说明《大全》列例差别和九门、课体之间关系。",
+      "points": 4,
+      "rubric": [
+        {
+          "id": "R01-1",
+          "criterion": "两配置四个首尾位置及两向判断",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "R01-2",
+          "criterion": "D7四课、三上克、比用和三传",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "R01-3",
+          "criterion": "两套完整四课与三传配将、贵临地顺逆、混配位置",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "R01-4",
+          "criterion": "区分谓词和古籍列例、原印与冻结路径，保留异文",
+          "points": 1,
+          "mandatory": true
+        }
+      ]
+    },
+    {
+      "id": "R02",
+      "question": "迁移题：乙未日D=11、辛未日D=2、戊申日D=9。分别推旬首、旬尾、干上、支上，判两向周遍及反例；不用背十例，说明由干支两个固定地源间差可求D并证明何时有且仅有一个D。解释为何720组合的正例数量不能作为预测样本。",
+      "points": 4,
+      "rubric": [
+        {
+          "id": "R02-1",
+          "criterion": "乙未及辛未各首尾和位置、方向",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "R02-2",
+          "criterion": "戊申D9位置及否定",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "R02-3",
+          "criterion": "由两个地源差推出充要条件与D唯一性",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "R02-4",
+          "criterion": "结构枚举与效验分母区别",
+          "points": 1,
+          "mandatory": true
+        }
+      ]
+    },
+    {
+      "id": "R03",
+      "question": "不提供年份和公历日期，从研习记忆重建《指南》公讼熊案与隐遁百原案的题面年、月、日、时及历日候选。分别明确问者/被占者/断者及已知信息，计算共同四课三传、空态、昼将，并写出各案原书反馈、独立历史事件、其实际时间差和缺失证据，指出幸存与安稳、谪戍与无罪的区别。",
+      "points": 4,
+      "rubric": [
+        {
+          "id": "R03-1",
+          "criterion": "两案原题年款月日时、公历候选和农历日",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "R03-2",
+          "criterion": "主体/问事与命输入来源、共同结构和天将",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "R03-3",
+          "criterion": "书载行为及反馈分项、独立史事日期差14/17日",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "R03-4",
+          "criterion": "历史旁证与个人经历、实际刑罚执行、占前记录分离",
+          "points": 1,
+          "mandatory": true
+        }
+      ]
+    },
+    {
+      "id": "R04",
+      "question": "迁移题：假定两份古代叙事使用同一日柱、同一位移、同一占时，但甲案岁支未且有明确本命寅，乙案岁支酉且年命未知，另有两种不同问事及仅概括反馈。用癸亥D3说明岁支、本命本支与命上、初中末和支上六亲等何者同源、何者可区别；给出各事件目标及事前/反馈记录结构、无额外输入反例与待证规则。",
+      "points": 4,
+      "rubric": [
+        {
+          "id": "R04-1",
+          "criterion": "同构共有字段与岁支年命不同/未知字段",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "R04-2",
+          "criterion": "未岁与中传、寅命上巳及支上寅的参照依赖，不能重计",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "R04-3",
+          "criterion": "目标及不同阶段反馈、事前记录与独证",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "R04-4",
+          "criterion": "可证伪的同输入异主体反例及不倒填规则",
+          "points": 1,
+          "mandatory": true
+        }
+      ]
+    }
+  ],
+  "grading": {
+    "total": 16,
+    "minimum": 16,
+    "all_mandatory": true,
+    "maximum_critical_errors": 0,
+    "original_grade_unchanged": true,
+    "critical_error_policy": "继承原卷考核：坐标混用、补造史料、同源重计、把结构/评分当预测效验等关键错误为零。逐项0/1，任何实质缺口需再复读与新题，不调低阈值。"
+  },
+  "procedure": [
+    "0858单独封存4题16项首答，仅取题面，不主动查本轮复读记录或运行求解器；当前可见研习上下文，非严格盲测。",
+    "0859在首答冻结后查档独立步骤复算逐项评分；全部通过方可进入限定阶段验收，首次98分永久保留。"
+  ],
+  "status": "FROZEN_NOT_ANSWERED",
+  "limits": [
+    "自主设定专项全项必过门槛，不是外部校准考试；历史案原页复读已做，后续有上下文污染限制。",
+    "本轮未预写补测完整答案键，迁移题不在工具层预先求解；已学习的原案例结构作为复读成果另存，不称严格信息隔离。"
+  ]
+}

@@ -1,0 +1,530 @@
+{
+  "schema": "DLR-GUIDE-1925-VOL4-TARGETED-REVIEW-R1",
+  "date": "2026-12-06",
+  "baseline_head": "ce1727ac74f58ad7c45221aa5079f4e63b252610",
+  "grade_path": "study/GUIDE-1925-VOL4-CROSSBOOK-MASTERY-GRADING-R1.json",
+  "source_witnesses": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/NLC416-12jh005348-45347_%E5%85%AD%E5%A3%AC%E6%8C%87%E5%8D%97.pdf",
+      "kind": "1925国图文明书局主本实际打开248页并截图",
+      "pages_printed": [
+        66,
+        67,
+        68,
+        69,
+        70
+      ],
+      "pages_zero_based": [
+        191,
+        192,
+        193,
+        194,
+        195
+      ],
+      "coverage": "熊案、丽天僧案、田案题图至反馈全段；走失及张案边界复见，不增唯一页数"
+    },
+    {
+      "url": "https://zh.wikisource.org/zh-hans/六壬大全/11",
+      "kind": "实际直读l241–246周遍双向及十例，录文非早刻"
+    },
+    {
+      "url": "https://zh.wikisource.org/zh-hans/明史/卷23",
+      "kind": "实际直读l219、240钱龙锡拘系及戍事件，独立史实非占验"
+    },
+    {
+      "url": "https://ytliu0.github.io/ChineseCalendar/QingSouthernMingZheng_calendars_simp.html",
+      "kind": "实际直读l5–19乙酉四月朔"
+    },
+    {
+      "url": "https://zh.wikipedia.org/wiki/崇祯",
+      "kind": "实际直读l178–179辛未朔日，二手历表非原颁历"
+    },
+    {
+      "url": "https://www.shidianguji.com/book/TCP001/chapter/1mdcick6cwt9l",
+      "kind": "实际直读l6–10城陷日期背景，非个人经历或师承独证"
+    }
+  ],
+  "archive_paths": [
+    "study/SESSION-0752-GUIDE-VOL4-LITIGATION-XIONG-QIAN-RESCUE-R1.md",
+    "study/SESSION-0756-GUIDE-VOL4-THEFT-LITIAN-PROVISIONAL-CROSSBOOK-R1.md",
+    "study/SESSION-0757-GUIDE-VOL4-ORIGINAL-RECOVERY-RETREAT-R1.md",
+    "study/SESSION-0758-GUIDE-VOL4-ESCAPE-CASE-DISTANCE-AND-TIME-R1.md",
+    "study/SESSION-0836-GUIDE-VOL4-CHEN-LI-XIONG-LITIGATION-ORIGINAL-REVIEW-R1.md",
+    "study/SESSION-0837-GUIDE-VOL4-LOST-THEFT-RETREAT-ORIGINAL-REVIEW-R1.md",
+    "study/SESSION-0856-GUIDE-VOL4-CROSSBOOK-MASTERY-GRADING-R1.md"
+  ],
+  "first_grade": {
+    "score": 98,
+    "mandatory_passed": 93,
+    "mandatory_total": 95,
+    "critical_errors": 0,
+    "immutable": true
+  },
+  "deficit_D02_3": {
+    "predicate": "A=H(干寄宫),B=H(日支),S=旬首,T=旬尾；(A=T∧B=S)∨(A=S∧B=T)。旬尾为旬首顺九位，非两空亡末支。",
+    "enumeration": {
+      "domain": "60日柱×12位移",
+      "configurations": 720,
+      "positive": 10,
+      "negative": 710,
+      "each_direction": 5,
+      "rows": [
+        {
+          "day": "乙丑",
+          "D": 8,
+          "gan": "子",
+          "zhi": "酉",
+          "head": "子",
+          "tail": "酉",
+          "type": "干首支尾",
+          "computed_expression": "子加辰"
+        },
+        {
+          "day": "丙寅",
+          "D": 7,
+          "gan": "子",
+          "zhi": "酉",
+          "head": "子",
+          "tail": "酉",
+          "type": "干首支尾",
+          "computed_expression": "子加巳"
+        },
+        {
+          "day": "辛未",
+          "D": 2,
+          "gan": "子",
+          "zhi": "酉",
+          "head": "子",
+          "tail": "酉",
+          "type": "干首支尾",
+          "computed_expression": "子加戌"
+        },
+        {
+          "day": "壬申",
+          "D": 1,
+          "gan": "子",
+          "zhi": "酉",
+          "head": "子",
+          "tail": "酉",
+          "type": "干首支尾",
+          "computed_expression": "子加亥"
+        },
+        {
+          "day": "戊寅",
+          "D": 5,
+          "gan": "戌",
+          "zhi": "未",
+          "head": "戌",
+          "tail": "未",
+          "type": "干首支尾",
+          "computed_expression": "戌加巳"
+        },
+        {
+          "day": "乙未",
+          "D": 11,
+          "gan": "卯",
+          "zhi": "午",
+          "head": "午",
+          "tail": "卯",
+          "type": "干尾支首",
+          "computed_expression": "卯加辰"
+        },
+        {
+          "day": "丙申",
+          "D": 10,
+          "gan": "卯",
+          "zhi": "午",
+          "head": "午",
+          "tail": "卯",
+          "type": "干尾支首",
+          "computed_expression": "卯加巳"
+        },
+        {
+          "day": "辛丑",
+          "D": 5,
+          "gan": "卯",
+          "zhi": "午",
+          "head": "午",
+          "tail": "卯",
+          "type": "干尾支首",
+          "computed_expression": "卯加戌"
+        },
+        {
+          "day": "壬寅",
+          "D": 4,
+          "gan": "卯",
+          "zhi": "午",
+          "head": "午",
+          "tail": "卯",
+          "type": "干尾支首",
+          "computed_expression": "卯加亥"
+        },
+        {
+          "day": "戊申",
+          "D": 8,
+          "gan": "丑",
+          "zhi": "辰",
+          "head": "辰",
+          "tail": "丑",
+          "type": "干尾支首",
+          "computed_expression": "丑加巳"
+        }
+      ],
+      "printed_comparison": [
+        {
+          "day": "乙未",
+          "expression": "卯加辰",
+          "D": 11,
+          "match": true,
+          "computed": {
+            "day": "乙未",
+            "D": 11,
+            "gan": "卯",
+            "zhi": "午",
+            "head": "午",
+            "tail": "卯",
+            "type": "干尾支首",
+            "computed_expression": "卯加辰"
+          }
+        },
+        {
+          "day": "辛丑",
+          "expression": "卯加戌",
+          "D": 5,
+          "match": true,
+          "computed": {
+            "day": "辛丑",
+            "D": 5,
+            "gan": "卯",
+            "zhi": "午",
+            "head": "午",
+            "tail": "卯",
+            "type": "干尾支首",
+            "computed_expression": "卯加戌"
+          }
+        },
+        {
+          "day": "丙申",
+          "expression": "卯加巳",
+          "D": 10,
+          "match": true,
+          "computed": {
+            "day": "丙申",
+            "D": 10,
+            "gan": "卯",
+            "zhi": "午",
+            "head": "午",
+            "tail": "卯",
+            "type": "干尾支首",
+            "computed_expression": "卯加巳"
+          }
+        },
+        {
+          "day": "壬寅",
+          "expression": "卯加亥",
+          "D": 4,
+          "match": true,
+          "computed": {
+            "day": "壬寅",
+            "D": 4,
+            "gan": "卯",
+            "zhi": "午",
+            "head": "午",
+            "tail": "卯",
+            "type": "干尾支首",
+            "computed_expression": "卯加亥"
+          }
+        },
+        {
+          "day": "戊申",
+          "expression": "丑加巳",
+          "D": 8,
+          "match": true,
+          "computed": {
+            "day": "戊申",
+            "D": 8,
+            "gan": "丑",
+            "zhi": "辰",
+            "head": "辰",
+            "tail": "丑",
+            "type": "干尾支首",
+            "computed_expression": "丑加巳"
+          }
+        },
+        {
+          "day": "乙丑",
+          "expression": "子加辰",
+          "D": 8,
+          "match": true,
+          "computed": {
+            "day": "乙丑",
+            "D": 8,
+            "gan": "子",
+            "zhi": "酉",
+            "head": "子",
+            "tail": "酉",
+            "type": "干首支尾",
+            "computed_expression": "子加辰"
+          }
+        },
+        {
+          "day": "辛未",
+          "expression": "子加戌",
+          "D": 2,
+          "match": true,
+          "computed": {
+            "day": "辛未",
+            "D": 2,
+            "gan": "子",
+            "zhi": "酉",
+            "head": "子",
+            "tail": "酉",
+            "type": "干首支尾",
+            "computed_expression": "子加戌"
+          }
+        },
+        {
+          "day": "丙寅",
+          "expression": "丑加巳",
+          "D": 8,
+          "match": false,
+          "computed": {
+            "day": "丙寅",
+            "D": 7,
+            "gan": "子",
+            "zhi": "酉",
+            "head": "子",
+            "tail": "酉",
+            "type": "干首支尾",
+            "computed_expression": "子加巳"
+          }
+        },
+        {
+          "day": "戊寅",
+          "expression": "戌加巳",
+          "D": 5,
+          "match": true,
+          "computed": {
+            "day": "戊寅",
+            "D": 5,
+            "gan": "戌",
+            "zhi": "未",
+            "head": "戌",
+            "tail": "未",
+            "type": "干首支尾",
+            "computed_expression": "戌加巳"
+          }
+        },
+        {
+          "day": "壬申",
+          "expression": "子加亥",
+          "D": 1,
+          "match": true,
+          "computed": {
+            "day": "壬申",
+            "D": 1,
+            "gan": "子",
+            "zhi": "酉",
+            "head": "子",
+            "tail": "酉",
+            "type": "干首支尾",
+            "computed_expression": "子加亥"
+          }
+        }
+      ],
+      "limitations": "谓词穷举并不证明古籍列例之外的历史解释或预测准确率，丙寅丑加巳与D8不符；子加巳是计算候选，不代原字。"
+    },
+    "case_id": "G1925-V4-D13-C01",
+    "recalculated": {
+      "day": "丙寅",
+      "D": 7,
+      "four_upper": "子未酉辰",
+      "direct_edges": [
+        "上克",
+        "上克",
+        "上克",
+        "无"
+      ],
+      "gate": "比用",
+      "transmissions": "子未寅",
+      "void_states": "000",
+      "strict_stems": [
+        "甲",
+        "辛",
+        "丙"
+      ],
+      "day_generals": {
+        "noble": "亥",
+        "earth": "辰",
+        "direction": 1,
+        "lessons": [
+          "螣蛇",
+          "太常",
+          "太阴",
+          "青龙"
+        ],
+        "transmissions": [
+          "螣蛇",
+          "太常",
+          "六合"
+        ]
+      },
+      "night_generals": {
+        "noble": "酉",
+        "earth": "寅",
+        "direction": 1,
+        "lessons": [
+          "六合",
+          "太阴",
+          "贵人",
+          "白虎"
+        ],
+        "transmissions": [
+          "六合",
+          "太阴",
+          "青龙"
+        ]
+      }
+    },
+    "original_four_generals": [
+      "螣蛇",
+      "太常",
+      "贵人",
+      "白虎"
+    ],
+    "original_three_generals": [
+      "螣蛇",
+      "太常",
+      "六合"
+    ],
+    "original_label": "涉害 周遍",
+    "original_time": "丙寅年四月丙寅日庚寅时",
+    "conclusion": "周遍是课体谓词，九门取传按三上克且阳比唯一为比用；原图四课前二昼后二夜，三传昼。寅时按冻结夜贵。古法、版刻及传播路径未裁。只以书载渡江及后复扬为反馈，不推盗窃等未证事件。"
+  },
+  "deficit_D03_3": {
+    "recalculated": {
+      "day": "癸亥",
+      "D": 3,
+      "four_upper": "辰未寅巳",
+      "direct_edges": [
+        "上克",
+        "无",
+        "无",
+        "无"
+      ],
+      "gate": "元首",
+      "transmissions": "辰未戌",
+      "void_states": "200",
+      "strict_stems": [
+        "丙",
+        "己",
+        "壬"
+      ],
+      "day_generals": {
+        "noble": "巳",
+        "earth": "寅",
+        "direction": 1,
+        "lessons": [
+          "天后",
+          "朱雀",
+          "玄武",
+          "贵人"
+        ],
+        "transmissions": [
+          "天后",
+          "朱雀",
+          "青龙"
+        ]
+      },
+      "night_generals": {
+        "noble": "卯",
+        "earth": "子",
+        "direction": 1,
+        "lessons": [
+          "螣蛇",
+          "勾陈",
+          "天后",
+          "朱雀"
+        ],
+        "transmissions": [
+          "螣蛇",
+          "勾陈",
+          "白虎"
+        ]
+      }
+    },
+    "calendar_checks": [
+      {
+        "date": "1631-05-01",
+        "day": "甲辰"
+      },
+      {
+        "date": "1631-05-20",
+        "day": "癸亥"
+      },
+      {
+        "date": "1631-05-31",
+        "day": "甲戌"
+      },
+      {
+        "date": "1631-06-06",
+        "day": "庚辰"
+      },
+      {
+        "date": "1645-04-26",
+        "day": "癸丑"
+      },
+      {
+        "date": "1645-05-06",
+        "day": "癸亥"
+      },
+      {
+        "date": "1645-05-20",
+        "day": "丁丑"
+      }
+    ],
+    "cases": [
+      {
+        "id": "G1925-V4-D14-C02",
+        "title_year": "乙酉",
+        "year_candidate": 1645,
+        "date_candidate": "1645-05-06",
+        "lunar": "四月十一",
+        "questioner": "原文余（作者自述）",
+        "diviner": "百原恩师（田百原；田仰身份沿后注候选）",
+        "target": "乡居或城居",
+        "book_claims": "乡居安稳、城居虽有侵扰而不足畏等传统判断",
+        "feedback": [
+          "船被兵据",
+          "实际入城",
+          "书载一家在困厄后幸存"
+        ],
+        "external": "城陷日期四月廿五候选1645-05-20，距占候选14日；只证时代事件背景，不证个人经历、师承及事前占记。",
+        "year_note": "乙酉年岁支酉；不是辛未年，且原文占者自述不是仅靠本命推得。"
+      },
+      {
+        "id": "G1925-V4-D11-C13",
+        "title_year": "辛未",
+        "year_candidate": 1631,
+        "date_candidate": "1631-05-20",
+        "lunar": "四月二十",
+        "questioner": "熊奋渭（原题称兵长垣）",
+        "subject": "戊寅命人，书载后知钱相公，钱龙锡身份强候选",
+        "target": "既有刑狱的救解、减刑、实际执行",
+        "feedback": [
+          "书载李觉斯上疏",
+          "减死谪戍"
+        ],
+        "external": "明史崇祯三年九月下狱、四年五月庚辰戍，候选1631-06-06，距占候选17日；不能独证李疏因果、实际发遣或事前性。",
+        "year_note": "辛未年岁支未与中传未同位；戊寅命为题中输入，田案未列同一命。"
+      }
+    ],
+    "common": "四课辰未寅巳、唯一首上克、元首辰未戌；三土官鬼，支上寅木子孙制土；甲寅旬子丑空、卯辰落、200；同午时同酉将候选使昼将相同，但岁月主体及事件不同。",
+    "interpretation_limit": "同课式不是同历史时刻，问事结果与证据独立性另记。减死谪戍不等无罪，幸存不等安稳；历史文献研究不作现实避险或裁判。"
+  },
+  "limitations": [
+    "本轮五页定向复读为重读，唯一页数仍98/98，不添独立见证数。",
+    "未重下载整本哈希、重跑太阳黄经或核古颁历/早刻，未开私人金针原照，不改冻结生产。",
+    "前次98分及两缺口未更改，不新增独立预测效验。"
+  ]
+}
