@@ -1,0 +1,762 @@
+{
+  "schema": "GUIDE-1925-VOL4-DISEASE-TO-SHEFU-CASE-INDEX-R1",
+  "source_id": "DLR-SRC-0002",
+  "baseline_head": "1c8d31f4aeabafcfc27f6a811c2c8f017f975b43",
+  "session": "study/SESSION-0852-GUIDE-VOL4-DISEASE-TO-SHEFU-COMPLETE-CASE-INDEX-R1.md",
+  "status": "FINAL_BATCH_15_MAIN_NARRATIVES_INDEXED",
+  "count": 15,
+  "counts": {
+    "G1925-V4-D19": 8,
+    "G1925-V4-D20": 1,
+    "G1925-V4-D21": 4,
+    "G1925-V4-D22": 2
+  },
+  "case_count_definition": "主叙事编号；复占、异盘、专占另传及附问不另计",
+  "cumulative_main_rows": 125,
+  "case_rows": [
+    {
+      "id": "G1925-V4-D19-C01",
+      "domain_id": "G1925-V4-D19",
+      "name": "张奉初代弟观初",
+      "first_read_session": "study/SESSION-0779-GUIDE-VOL4-DISEASE-ZHANG-DOUBLE-CHART-CALENDAR-R1.md",
+      "review_sessions": [
+        "study/SESSION-0787-GUIDE-VOL4-DISEASE-EIGHT-CASE-SECTION-REVIEW-R1.md",
+        "study/SESSION-0843-GUIDE-VOL4-DISEASE-FIRST-FIVE-ORIGINAL-REVIEW-R1.md"
+      ],
+      "day": "丁亥",
+      "offset": 5,
+      "four_upper": "子巳辰酉",
+      "direct_edges": [
+        "上克",
+        "下贼",
+        "上克",
+        "无"
+      ],
+      "three_transmissions": "巳戌卯",
+      "void_states": "000",
+      "strict_xun_stems": [
+        "癸",
+        "丙",
+        "辛"
+      ],
+      "question_axes": "同一患者首占、另人复占及书内反馈",
+      "archived_feedback_and_limits": "多次占问、降判转述属同一事件簇；无独立同期病例或事前断记",
+      "variants": "题丑时原配昼贵、冻结夜贵异；现代辰将D3；复占未亥卯缺完整输入",
+      "case_unit": "MAIN_NARRATIVE_ENTRY",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "calculation_scope": "ARCHIVED_TRANSMISSION_INPUT_RECOMPUTED_PROJECTION_NOT_FULL_NINE_GATE_SOLVER",
+      "secondary_configurations": [
+        {
+          "role": "MODERN_GENERAL_NIGHT_COUNTERFACTUAL",
+          "day": "丁亥",
+          "offset": 3,
+          "four_upper": "戌丑寅巳",
+          "direct_edges": [
+            "无",
+            "无",
+            "无",
+            "无"
+          ],
+          "three_transmissions": "午戌寅",
+          "void_states": "120",
+          "strict_xun_stems": [
+            null,
+            "丙",
+            "庚"
+          ]
+        },
+        {
+          "role": "REPEAT_OCCUPATION_INCOMPLETE_INPUT",
+          "three_transmissions": "未亥卯",
+          "conditional_offset": 4,
+          "day": null,
+          "four_upper": null,
+          "limits": "仅普通相因假设反推D4，不确定日期/月将/时刻"
+        }
+      ],
+      "general_variants": {
+        "original_day": [
+          "天空",
+          "螣蛇",
+          "太常"
+        ],
+        "frozen_night": [
+          "太常",
+          "螣蛇",
+          "天空"
+        ]
+      }
+    },
+    {
+      "id": "G1925-V4-D19-C02",
+      "domain_id": "G1925-V4-D19",
+      "name": "张澹宁",
+      "first_read_session": "study/SESSION-0780-GUIDE-VOL4-DISEASE-ZHANG-MULTI-SUBJECT-ANNUAL-AGE-R1.md",
+      "review_sessions": [
+        "study/SESSION-0787-GUIDE-VOL4-DISEASE-EIGHT-CASE-SECTION-REVIEW-R1.md",
+        "study/SESSION-0843-GUIDE-VOL4-DISEASE-FIRST-FIVE-ORIGINAL-REVIEW-R1.md"
+      ],
+      "day": "己酉",
+      "offset": 3,
+      "four_upper": "戌丑子卯",
+      "direct_edges": [
+        "无",
+        "无",
+        "无",
+        "无"
+      ],
+      "three_transmissions": "卯午酉",
+      "void_states": "120",
+      "strict_xun_stems": [
+        null,
+        "丙",
+        "己"
+      ],
+      "question_axes": "初问疾病、追加胎产问题、三位本命",
+      "archived_feedback_and_limits": "三孕为问答已知，三位本命随后提供，书内反馈非独立",
+      "variants": "原印常丑蛇卯与复算后丑玄卯异；胎神参照不同；不据盘推现代胎产或疾病",
+      "case_unit": "MAIN_NARRATIVE_ENTRY",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "calculation_scope": "ARCHIVED_TRANSMISSION_INPUT_RECOMPUTED_PROJECTION_NOT_FULL_NINE_GATE_SOLVER"
+    },
+    {
+      "id": "G1925-V4-D19-C03",
+      "domain_id": "G1925-V4-D19",
+      "name": "卢承山",
+      "first_read_session": "study/SESSION-0781-GUIDE-VOL4-DISEASE-LU-JIAOCHE-FOUR-EXTINCTIONS-R1.md",
+      "review_sessions": [
+        "study/SESSION-0787-GUIDE-VOL4-DISEASE-EIGHT-CASE-SECTION-REVIEW-R1.md",
+        "study/SESSION-0843-GUIDE-VOL4-DISEASE-FIRST-FIVE-ORIGINAL-REVIEW-R1.md"
+      ],
+      "day": "己亥",
+      "offset": 7,
+      "four_upper": "寅酉午丑",
+      "direct_edges": [
+        "上克",
+        "上克",
+        "下贼",
+        "无"
+      ],
+      "three_transmissions": "午丑申",
+      "void_states": "000",
+      "strict_xun_stems": [
+        "甲",
+        "辛",
+        "丙"
+      ],
+      "question_axes": "历史病类、四绝条件、反馈",
+      "archived_feedback_and_limits": "书载果然但无独立日期或病历",
+      "variants": "四绝宽狭、直指死败/原印二死；同D7与董案共享部分几何",
+      "case_unit": "MAIN_NARRATIVE_ENTRY",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "calculation_scope": "ARCHIVED_TRANSMISSION_INPUT_RECOMPUTED_PROJECTION_NOT_FULL_NINE_GATE_SOLVER"
+    },
+    {
+      "id": "G1925-V4-D19-C04",
+      "domain_id": "G1925-V4-D19",
+      "name": "董晋侯",
+      "first_read_session": "study/SESSION-0782-GUIDE-VOL4-DISEASE-DONG-BAZHUAN-MIXED-LIFECYCLE-R1.md",
+      "review_sessions": [
+        "study/SESSION-0787-GUIDE-VOL4-DISEASE-EIGHT-CASE-SECTION-REVIEW-R1.md",
+        "study/SESSION-0843-GUIDE-VOL4-DISEASE-FIRST-FIVE-ORIGINAL-REVIEW-R1.md"
+      ],
+      "day": "丁未",
+      "offset": 7,
+      "four_upper": "寅酉寅酉",
+      "direct_edges": [
+        "无",
+        "上克",
+        "上克",
+        "上克"
+      ],
+      "three_transmissions": "酉辰亥",
+      "void_states": "200",
+      "strict_xun_stems": [
+        "己",
+        "甲",
+        "辛"
+      ],
+      "question_axes": "八专结构、贼克优先、历史断语",
+      "archived_feedback_and_limits": "原末无明示验辞，不挪用下案反馈",
+      "variants": "清历二月有丁未、南明无；现代亥将D8非无克八专",
+      "case_unit": "MAIN_NARRATIVE_ENTRY",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "calculation_scope": "ARCHIVED_TRANSMISSION_INPUT_RECOMPUTED_PROJECTION_NOT_FULL_NINE_GATE_SOLVER",
+      "secondary_configurations": [
+        {
+          "role": "MODERN_GENERAL_COUNTERFACTUAL",
+          "day": "丁未",
+          "offset": 8,
+          "four_upper": "卯亥卯亥",
+          "direct_edges": [
+            "无",
+            "无",
+            "上克",
+            "无"
+          ],
+          "three_transmissions": "卯亥未",
+          "void_states": "120",
+          "strict_xun_stems": [
+            null,
+            "辛",
+            "丁"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G1925-V4-D19-C05",
+      "domain_id": "G1925-V4-D19",
+      "name": "王养吾",
+      "first_read_session": "study/SESSION-0783-GUIDE-VOL4-DISEASE-WANG-ROLE-CLOSED-MOUTH-CALENDAR-R1.md",
+      "review_sessions": [
+        "study/SESSION-0787-GUIDE-VOL4-DISEASE-EIGHT-CASE-SECTION-REVIEW-R1.md",
+        "study/SESSION-0843-GUIDE-VOL4-DISEASE-FIRST-FIVE-ORIGINAL-REVIEW-R1.md"
+      ],
+      "day": "辛亥",
+      "offset": 9,
+      "four_upper": "未辰申巳",
+      "direct_edges": [
+        "无",
+        "无",
+        "无",
+        "上克"
+      ],
+      "three_transmissions": "巳寅亥",
+      "void_states": "012",
+      "strict_xun_stems": [
+        "乙",
+        null,
+        "辛"
+      ],
+      "question_axes": "问者与被占者角色、当场确认及后续结果",
+      "archived_feedback_and_limits": "妇病为当场确认，不是未来预后验证",
+      "variants": "原十月无辛亥；邻月现代D10/D8；禄临死/绝异文",
+      "case_unit": "MAIN_NARRATIVE_ENTRY",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "calculation_scope": "ARCHIVED_TRANSMISSION_INPUT_RECOMPUTED_PROJECTION_NOT_FULL_NINE_GATE_SOLVER",
+      "secondary_configurations": [
+        {
+          "role": "PRECEDING_MONTH_MODERN_COUNTERFACTUAL",
+          "day": "辛亥",
+          "offset": 10,
+          "four_upper": "申午酉未",
+          "direct_edges": [
+            "无",
+            "上克",
+            "无",
+            "无"
+          ],
+          "three_transmissions": "午辰寅",
+          "void_states": "001",
+          "strict_xun_stems": [
+            "丙",
+            "甲",
+            null
+          ]
+        },
+        {
+          "role": "FOLLOWING_MONTH_MODERN_COUNTERFACTUAL",
+          "day": "辛亥",
+          "offset": 8,
+          "four_upper": "午寅未卯",
+          "direct_edges": [
+            "上克",
+            "无",
+            "上克",
+            "上克"
+          ],
+          "three_transmissions": "未卯亥",
+          "void_states": "012",
+          "strict_xun_stems": [
+            "丁",
+            null,
+            "辛"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G1925-V4-D19-C06",
+      "domain_id": "G1925-V4-D19",
+      "name": "刘一纯",
+      "first_read_session": "study/SESSION-0784-GUIDE-VOL4-DISEASE-LIU-RUNXIA-MULTI-QUESTION-EVIDENCE-R1.md",
+      "review_sessions": [
+        "study/SESSION-0787-GUIDE-VOL4-DISEASE-EIGHT-CASE-SECTION-REVIEW-R1.md",
+        "study/SESSION-0844-GUIDE-VOL4-DISEASE-END-ANNUAL-OUTLOOK-ORIGINAL-REVIEW-R1.md"
+      ],
+      "day": "戊申",
+      "offset": 4,
+      "four_upper": "酉丑子辰",
+      "direct_edges": [
+        "无",
+        "无",
+        "无",
+        "上克"
+      ],
+      "three_transmissions": "辰申子",
+      "void_states": "000",
+      "strict_xun_stems": [
+        "甲",
+        "戊",
+        "壬"
+      ],
+      "question_axes": "原病问、附问、事后复问、触发时点",
+      "archived_feedback_and_limits": "书载另事后续反馈，原疾病转归未载；已发生后再问非事前盲态",
+      "variants": "正月无戊申；前邻D6、后邻D4；财局/败局异文；不用于现实归责",
+      "case_unit": "MAIN_NARRATIVE_ENTRY",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "calculation_scope": "ARCHIVED_TRANSMISSION_INPUT_RECOMPUTED_PROJECTION_NOT_FULL_NINE_GATE_SOLVER",
+      "secondary_configurations": [
+        {
+          "role": "PRECEDING_MONTH_MODERN_COUNTERFACTUAL",
+          "day": "戊申",
+          "offset": 6,
+          "four_upper": "亥巳寅申",
+          "direct_edges": [
+            "下贼",
+            "下贼",
+            "下贼",
+            "上克"
+          ],
+          "three_transmissions": "寅申寅",
+          "void_states": "121",
+          "strict_xun_stems": [
+            null,
+            "戊",
+            null
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G1925-V4-D19-C07",
+      "domain_id": "G1925-V4-D19",
+      "name": "陈惟一代陈公祖",
+      "first_read_session": "study/SESSION-0785-GUIDE-VOL4-DISEASE-CHEN-FUYIN-GENERAL-AND-CALENDAR-R1.md",
+      "review_sessions": [
+        "study/SESSION-0787-GUIDE-VOL4-DISEASE-EIGHT-CASE-SECTION-REVIEW-R1.md",
+        "study/SESSION-0844-GUIDE-VOL4-DISEASE-END-ANNUAL-OUTLOOK-ORIGINAL-REVIEW-R1.md"
+      ],
+      "day": "庚戌",
+      "offset": 0,
+      "four_upper": "申申戌戌",
+      "direct_edges": [
+        "无",
+        "无",
+        "无",
+        "无"
+      ],
+      "three_transmissions": "申寅巳",
+      "void_states": "030",
+      "strict_xun_stems": [
+        "戊",
+        null,
+        "乙"
+      ],
+      "question_axes": "伏吟、严格旬遁及历史断语",
+      "archived_feedback_and_limits": "原末无独立反馈；不归下案",
+      "variants": "原印干两申蛇与初申虎冲突；现代辰将D10；中寅无旬干",
+      "case_unit": "MAIN_NARRATIVE_ENTRY",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "calculation_scope": "ARCHIVED_TRANSMISSION_INPUT_RECOMPUTED_PROJECTION_NOT_FULL_NINE_GATE_SOLVER",
+      "secondary_configurations": [
+        {
+          "role": "MODERN_GENERAL_COUNTERFACTUAL",
+          "day": "庚戌",
+          "offset": 10,
+          "four_upper": "午辰申午",
+          "direct_edges": [
+            "上克",
+            "无",
+            "无",
+            "上克"
+          ],
+          "three_transmissions": "午辰寅",
+          "void_states": "001",
+          "strict_xun_stems": [
+            "丙",
+            "甲",
+            null
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G1925-V4-D19-C08",
+      "domain_id": "G1925-V4-D19",
+      "name": "程孝延代郑姓",
+      "first_read_session": "study/SESSION-0786-GUIDE-VOL4-DISEASE-ZHENG-CROSS-EXTINCTION-TWO-HORSES-R1.md",
+      "review_sessions": [
+        "study/SESSION-0787-GUIDE-VOL4-DISEASE-EIGHT-CASE-SECTION-REVIEW-R1.md",
+        "study/SESSION-0844-GUIDE-VOL4-DISEASE-END-ANNUAL-OUTLOOK-ORIGINAL-REVIEW-R1.md"
+      ],
+      "day": "乙未",
+      "offset": 1,
+      "four_upper": "巳午申酉",
+      "direct_edges": [
+        "无",
+        "无",
+        "无",
+        "无"
+      ],
+      "three_transmissions": "酉戌亥",
+      "void_states": "000",
+      "strict_xun_stems": [
+        "丁",
+        "戊",
+        "己"
+      ],
+      "question_axes": "长生参照、朔与交节、历史反馈",
+      "archived_feedback_and_limits": "书载九月交节结果，无独立日期或同期病历",
+      "variants": "水土同行与火土同行异；现代巳将D0；朔与节分开",
+      "case_unit": "MAIN_NARRATIVE_ENTRY",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "calculation_scope": "ARCHIVED_TRANSMISSION_INPUT_RECOMPUTED_PROJECTION_NOT_FULL_NINE_GATE_SOLVER",
+      "secondary_configurations": [
+        {
+          "role": "MODERN_GENERAL_COUNTERFACTUAL",
+          "day": "乙未",
+          "offset": 0,
+          "four_upper": "辰辰未未",
+          "direct_edges": [
+            "下贼",
+            "无",
+            "无",
+            "无"
+          ],
+          "three_transmissions": "辰未丑",
+          "void_states": "300",
+          "strict_xun_stems": [
+            null,
+            "乙",
+            "辛"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G1925-V4-D20-C01",
+      "domain_id": "G1925-V4-D20",
+      "name": "程翔云新安岁占",
+      "first_read_session": "study/SESSION-0788-GUIDE-VOL4-ANNUAL-OUTLOOK-RAINWATER-BOUNDARY-R1.md",
+      "review_sessions": [
+        "study/SESSION-0789-GUIDE-VOL4-RESPONSE-TIMING-KNOCK-EXTERNAL-CUE-R1.md",
+        "study/SESSION-0844-GUIDE-VOL4-DISEASE-END-ANNUAL-OUTLOOK-ORIGINAL-REVIEW-R1.md"
+      ],
+      "day": "乙酉",
+      "offset": 5,
+      "four_upper": "酉寅寅未",
+      "direct_edges": [
+        "上克",
+        "下贼",
+        "下贼",
+        "下贼"
+      ],
+      "three_transmissions": "未子巳",
+      "void_states": "120",
+      "strict_xun_stems": [
+        null,
+        "戊",
+        "癸"
+      ],
+      "question_axes": "天时、民生、地域及交将",
+      "archived_feedback_and_limits": "书载果如占；占前已知冻馁，宏观灾情史证非逐项反馈",
+      "variants": "现代未时跨雨水330°；交前子将D5、交后亥将D4；古时制未核",
+      "case_unit": "MAIN_NARRATIVE_ENTRY",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "calculation_scope": "ARCHIVED_TRANSMISSION_INPUT_RECOMPUTED_PROJECTION_NOT_FULL_NINE_GATE_SOLVER",
+      "secondary_configurations": [
+        {
+          "role": "RAINWATER_POST_BOUNDARY_CANDIDATE",
+          "day": "乙酉",
+          "offset": 4,
+          "four_upper": "申子丑巳",
+          "direct_edges": [
+            "上克",
+            "无",
+            "无",
+            "无"
+          ],
+          "three_transmissions": "申子辰",
+          "void_states": "000",
+          "strict_xun_stems": [
+            "甲",
+            "戊",
+            "壬"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G1925-V4-D21-C01",
+      "domain_id": "G1925-V4-D21",
+      "name": "闻扣门案",
+      "first_read_session": "study/SESSION-0789-GUIDE-VOL4-RESPONSE-TIMING-KNOCK-EXTERNAL-CUE-R1.md",
+      "review_sessions": [
+        "study/SESSION-0793-GUIDE-VOL4-RESPONSE-TIMING-FOUR-CASE-SECTION-REVIEW-R1.md",
+        "study/SESSION-0845-GUIDE-VOL4-RESPONSE-TIMING-ORIGINAL-REVIEW-R1.md"
+      ],
+      "day": "丁酉",
+      "offset": 3,
+      "four_upper": "戌丑子卯",
+      "direct_edges": [
+        "无",
+        "无",
+        "无",
+        "无"
+      ],
+      "three_transmissions": "子卯午",
+      "void_states": "000",
+      "strict_xun_stems": [
+        "庚",
+        "癸",
+        "甲"
+      ],
+      "question_axes": "声音触发、来意、事后追加信息与家宅问",
+      "archived_feedback_and_limits": "书载十二月及家宅反馈，指日非确定日号，身份与事前独证缺",
+      "variants": "0793/0845前向纠正：先占一课后袖传一课，后段是否同盘未知",
+      "case_unit": "MAIN_NARRATIVE_ENTRY",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "calculation_scope": "ARCHIVED_TRANSMISSION_INPUT_RECOMPUTED_PROJECTION_NOT_FULL_NINE_GATE_SOLVER",
+      "secondary_configurations": [
+        {
+          "role": "LATER_SLEEVE_TRANSMISSION_UNKNOWN_INPUT_AND_IDENTITY",
+          "day": null,
+          "offset": null,
+          "three_transmissions": null,
+          "limits": "后段可能沿用、另起或未载输入，不裁同盘或另盘"
+        }
+      ]
+    },
+    {
+      "id": "G1925-V4-D21-C02",
+      "domain_id": "G1925-V4-D21",
+      "name": "僧敏若鸦鸣",
+      "first_read_session": "study/SESSION-0790-GUIDE-VOL4-RESPONSE-TIMING-CROW-CUE-FEEDBACK-R1.md",
+      "review_sessions": [
+        "study/SESSION-0793-GUIDE-VOL4-RESPONSE-TIMING-FOUR-CASE-SECTION-REVIEW-R1.md",
+        "study/SESSION-0845-GUIDE-VOL4-RESPONSE-TIMING-ORIGINAL-REVIEW-R1.md"
+      ],
+      "day": "乙丑",
+      "offset": 11,
+      "four_upper": "卯寅子亥",
+      "direct_edges": [
+        "无",
+        "无",
+        "下贼",
+        "无"
+      ],
+      "three_transmissions": "子亥戌",
+      "void_states": "013",
+      "strict_xun_stems": [
+        "甲",
+        null,
+        null
+      ],
+      "question_axes": "声象触机、开放问事、反馈时窗",
+      "archived_feedback_and_limits": "原断五日与书载次日局部反馈不同；当夜问答说话者及相对时序未定",
+      "variants": "声音属性映射无记载；不把已有报告当事前命中",
+      "case_unit": "MAIN_NARRATIVE_ENTRY",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "calculation_scope": "ARCHIVED_TRANSMISSION_INPUT_RECOMPUTED_PROJECTION_NOT_FULL_NINE_GATE_SOLVER"
+    },
+    {
+      "id": "G1925-V4-D21-C03",
+      "domain_id": "G1925-V4-D21",
+      "name": "吴一三天宁寺",
+      "first_read_session": "study/SESSION-0791-GUIDE-VOL4-RESPONSE-TIMING-WU-REPEAT-CHART-YEAR-VARIANT-R1.md",
+      "review_sessions": [
+        "study/SESSION-0793-GUIDE-VOL4-RESPONSE-TIMING-FOUR-CASE-SECTION-REVIEW-R1.md",
+        "study/SESSION-0845-GUIDE-VOL4-RESPONSE-TIMING-ORIGINAL-REVIEW-R1.md"
+      ],
+      "day": "乙未",
+      "offset": 8,
+      "four_upper": "子申卯亥",
+      "direct_edges": [
+        "无",
+        "无",
+        "上克",
+        "无"
+      ],
+      "three_transmissions": "卯亥未",
+      "void_states": "000",
+      "strict_xun_stems": [
+        "癸",
+        "己",
+        "乙"
+      ],
+      "question_axes": "触机、后报及复占",
+      "archived_feedback_and_limits": "后占在已有事件报告之后，同事件簇，非独立样本",
+      "variants": "原乙丑/合编己丑；初卯原标鬼与乙木比和不合；后盘输入不全",
+      "case_unit": "MAIN_NARRATIVE_ENTRY",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "calculation_scope": "ARCHIVED_TRANSMISSION_INPUT_RECOMPUTED_PROJECTION_NOT_FULL_NINE_GATE_SOLVER",
+      "secondary_configurations": [
+        {
+          "role": "REPEAT_OCCUPATION_CONDITIONAL_RECONSTRUCTION",
+          "day": "己亥",
+          "offset": 11,
+          "four_upper": "午巳戌酉",
+          "direct_edges": [
+            "无",
+            "无",
+            "上克",
+            "无"
+          ],
+          "three_transmissions": "戌酉申",
+          "void_states": "000",
+          "strict_xun_stems": [
+            "戊",
+            "丁",
+            "丙"
+          ],
+          "limits": "原只给日时三传；后出图课名与克边不合"
+        },
+        {
+          "role": "REPEAT_MODERN_COUNTERFACTUAL_1625",
+          "day": "己亥",
+          "offset": 10,
+          "four_upper": "巳卯酉未",
+          "direct_edges": [
+            "无",
+            "无",
+            "无",
+            "无"
+          ],
+          "three_transmissions": "卯丑亥",
+          "void_states": "200",
+          "strict_xun_stems": [
+            "癸",
+            "辛",
+            "己"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G1925-V4-D21-C04",
+      "domain_id": "G1925-V4-D21",
+      "name": "庄公远日食案",
+      "first_read_session": "study/SESSION-0792-GUIDE-VOL4-RESPONSE-TIMING-ECLIPSE-ASTRONOMY-R1.md",
+      "review_sessions": [
+        "study/SESSION-0793-GUIDE-VOL4-RESPONSE-TIMING-FOUR-CASE-SECTION-REVIEW-R1.md",
+        "study/SESSION-0845-GUIDE-VOL4-RESPONSE-TIMING-ORIGINAL-REVIEW-R1.md"
+      ],
+      "day": "辛巳",
+      "offset": 9,
+      "four_upper": "未辰寅亥",
+      "direct_edges": [
+        "无",
+        "无",
+        "无",
+        "无"
+      ],
+      "three_transmissions": "寅亥申",
+      "void_states": "001",
+      "strict_xun_stems": [
+        "戊",
+        "乙",
+        null
+      ],
+      "question_axes": "天象输入、后续不同目标与时间",
+      "archived_feedback_and_limits": "独立天文支持日食日期；次日/次年书载反馈未独立核定，不等未来效验",
+      "variants": "弹射有丸观察域待核；断者庄公远，代理地点非确定观测点",
+      "case_unit": "MAIN_NARRATIVE_ENTRY",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "calculation_scope": "ARCHIVED_TRANSMISSION_INPUT_RECOMPUTED_PROJECTION_NOT_FULL_NINE_GATE_SOLVER"
+    },
+    {
+      "id": "G1925-V4-D22-C01",
+      "domain_id": "G1925-V4-D22",
+      "name": "范玄同射覆",
+      "first_read_session": "study/SESSION-0794-GUIDE-VOL4-SHEFU-FAN-BULL-BEZOAR-BAZHUAN-R1.md",
+      "review_sessions": [
+        "study/SESSION-0796-GUIDE-VOL4-SHEFU-SECTION-REVIEW-RENHEAD-R1.md",
+        "study/SESSION-0846-GUIDE-VOL4-SHEFU-ORIGINAL-REVIEW-CLOSURE-R1.md"
+      ],
+      "day": "甲寅",
+      "offset": 9,
+      "four_upper": "亥申亥申",
+      "direct_edges": [
+        "无",
+        "无",
+        "无",
+        "无"
+      ],
+      "three_transmissions": "丑亥亥",
+      "void_states": "100",
+      "strict_xun_stems": [
+        null,
+        "癸",
+        "癸"
+      ],
+      "question_axes": "物类、颜色、件数、重量及揭示",
+      "archived_feedback_and_limits": "两件与书载数量相容，原断未明物名和重量单位；无独立称量",
+      "variants": "无克八专优先；原牛黄/录文石黄；中末重复同源",
+      "case_unit": "MAIN_NARRATIVE_ENTRY",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "calculation_scope": "ARCHIVED_TRANSMISSION_INPUT_RECOMPUTED_PROJECTION_NOT_FULL_NINE_GATE_SOLVER"
+    },
+    {
+      "id": "G1925-V4-D22-C02",
+      "domain_id": "G1925-V4-D22",
+      "name": "陈开子、司化南射覆",
+      "first_read_session": "study/SESSION-0795-GUIDE-VOL4-SHEFU-CHEN-ALTERNATE-TRANSMISSIONS-R1.md",
+      "review_sessions": [
+        "study/SESSION-0796-GUIDE-VOL4-SHEFU-SECTION-REVIEW-RENHEAD-R1.md",
+        "study/SESSION-0846-GUIDE-VOL4-SHEFU-ORIGINAL-REVIEW-CLOSURE-R1.md"
+      ],
+      "day": "甲申",
+      "offset": 10,
+      "four_upper": "子戌午辰",
+      "direct_edges": [
+        "无",
+        "上克",
+        "上克",
+        "无"
+      ],
+      "three_transmissions": "午辰寅",
+      "void_states": "120",
+      "strict_xun_stems": [
+        null,
+        "壬",
+        "庚"
+      ],
+      "question_axes": "普通盘、特殊另传、物类及叶数",
+      "archived_feedback_and_limits": "先断文书，见书后再断84叶；非同等盲态，单位及独立实物记录缺",
+      "variants": "题庚寅五月/丙寅丑月；昼配与冻结酉时夜贵异；另传不覆盖普通盘",
+      "case_unit": "MAIN_NARRATIVE_ENTRY",
+      "prediction_validation": "NOT_ESTABLISHED",
+      "calculation_scope": "ARCHIVED_TRANSMISSION_INPUT_RECOMPUTED_PROJECTION_NOT_FULL_NINE_GATE_SOLVER",
+      "secondary_configurations": [
+        {
+          "role": "SPECIAL_SHEFU_TRANSMISSIONS_NOT_STANDARD_SOLVER",
+          "day": "甲申",
+          "offset": 10,
+          "four_upper": "子戌午辰",
+          "direct_edges": [
+            "无",
+            "上克",
+            "上克",
+            "无"
+          ],
+          "three_transmissions": "亥酉未",
+          "void_states": "001",
+          "strict_xun_stems": [
+            "丁",
+            "乙",
+            null
+          ],
+          "limits": "元遁丁卯，仰视H²，另传门槛未裁；非普通九宗门输出"
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "本轮据既有原页初读和复读档案，无新增原页或史证、未重算天文",
+    "三传取档案输入，四课、克边、严格旬遁和空态复算非全九门求解",
+    "历史病类及灾害文字不作现实医疗、生死或风险判断",
+    "无新增独立预测效验"
+  ]
+}

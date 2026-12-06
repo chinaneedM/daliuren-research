@@ -2,7 +2,7 @@
   "schema": "GUIDE-1925-VOL4-DOMAIN-CROSSWALK-R1",
   "baseline_head": "4272c82f89c503d8538c3ace5d1c07ddc4eeeeb1",
   "source_id": "DLR-SRC-0002",
-  "status": "DOMAIN_INDEX_WITNESS_GAP_RECONCILED_110_CASES_INDEXED_REMAINING_CASE_LEVEL_SYNTHESIS_PENDING",
+  "status": "DOMAIN_INDEX_WITNESS_GAP_RECONCILED_125_MAIN_NARRATIVES_COMPLETE_MASTERY_PENDING",
   "counts": {
     "historical_first_read_pages": 98,
     "archived_systematic_reread_pages": 98,
@@ -12,15 +12,15 @@
     "credited_page_completion_units": 41,
     "uncredited_or_superseded_units": 9,
     "domain_groups": 22,
-    "case_count_total": null,
+    "case_count_total": 125,
     "jinzhen_rule_index_count": 135,
     "supplemental_witness_reconciled_pages": 4,
     "total_pages_with_matched_or_later_recheck_witness": 98,
     "remaining_completion_page_witness_gap": 0,
     "case_count_indexed_in_current_batch": 49,
     "supplemental_letter_suffix_work_units_reviewed": 1,
-    "case_count_indexed_cumulative": 110,
-    "case_count_indexed_latest_batch": 18
+    "case_count_indexed_cumulative": 125,
+    "case_count_indexed_latest_batch": 15
   },
   "completion": [
     {
@@ -936,7 +936,9 @@
       ],
       "evidence_limitation": "不作现代诊疗、生死预测；疾病反馈与他事分账",
       "prediction_validation": "NOT_ESTABLISHED",
-      "implementation_status": "RESEARCH_ONLY"
+      "implementation_status": "RESEARCH_ONLY",
+      "case_index": "study/GUIDE-1925-VOL4-DISEASE-TO-SHEFU-CASE-INDEX-R1.json",
+      "case_count_status": "ARCHIVED_MAIN_NARRATIVE_ROWS_INDEXED"
     },
     {
       "id": "G1925-V4-D20",
@@ -961,7 +963,9 @@
       ],
       "evidence_limitation": "雨水未时交界的两个候选；概括反馈非逐项验证",
       "prediction_validation": "NOT_ESTABLISHED",
-      "implementation_status": "RESEARCH_ONLY"
+      "implementation_status": "RESEARCH_ONLY",
+      "case_index": "study/GUIDE-1925-VOL4-DISEASE-TO-SHEFU-CASE-INDEX-R1.json",
+      "case_count_status": "ARCHIVED_MAIN_NARRATIVE_ROWS_INDEXED"
     },
     {
       "id": "G1925-V4-D21",
@@ -989,7 +993,9 @@
       ],
       "evidence_limitation": "独立日食证据不证明后续占验",
       "prediction_validation": "NOT_ESTABLISHED",
-      "implementation_status": "RESEARCH_ONLY"
+      "implementation_status": "RESEARCH_ONLY",
+      "case_index": "study/GUIDE-1925-VOL4-DISEASE-TO-SHEFU-CASE-INDEX-R1.json",
+      "case_count_status": "ARCHIVED_MAIN_NARRATIVE_ROWS_INDEXED"
     },
     {
       "id": "G1925-V4-D22",
@@ -1016,7 +1022,9 @@
       ],
       "evidence_limitation": "普通盘/专占另传独立；事前单位与评分",
       "prediction_validation": "NOT_ESTABLISHED",
-      "implementation_status": "RESEARCH_ONLY"
+      "implementation_status": "RESEARCH_ONLY",
+      "case_index": "study/GUIDE-1925-VOL4-DISEASE-TO-SHEFU-CASE-INDEX-R1.json",
+      "case_count_status": "ARCHIVED_MAIN_NARRATIVE_ROWS_INDEXED"
     }
   ],
   "finite_domain_structure_check": {
@@ -1047,5 +1055,6 @@
       "new_witness": "DLR-WIT-1981",
       "scope": "new actual page reread, original null witness fields retained"
     }
-  ]
+  ],
+  "complete_case_index": "study/GUIDE-1925-VOL4-COMPLETE-CASE-INDEX-R1.json"
 }
