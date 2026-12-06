@@ -1,0 +1,1053 @@
+{
+  "schema": "GUIDE-1925-WHOLE-BOOK-SCOPE-AND-REVIEW-INDEX-R1",
+  "date": "2026-12-06",
+  "baseline_head": "b8a6fb722e2a21178a318b4617d9e8d35dedc12b",
+  "source_id": "DLR-SRC-0002",
+  "scope_status": "FOUR_OF_FIVE_VOLUMES_ARCHIVED_LIMITED_ACCEPTANCE_VOL5_UNREAD_FULL_REVIEW_NOT_STARTED",
+  "source": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/NLC416-12jh005348-45347_%E5%85%AD%E5%A3%AC%E6%8C%87%E5%8D%97.pdf",
+    "pdf_pages": 248,
+    "previous_boundary": "study/SESSION-0544-GUIDE-1925-VOLUME-BOUNDARIES-R1.md",
+    "previous_witnesses": [
+      "DLR-WIT-0567",
+      "DLR-WIT-0572"
+    ],
+    "current_witness": "DLR-WIT-1982",
+    "current_screenshots": [
+      4,
+      5,
+      223,
+      224,
+      225,
+      245
+    ]
+  },
+  "coverage": {
+    "historical_accepted_volume_pages": 212,
+    "total_numbered_volume_pages": 234,
+    "remaining_volume_pages": 22,
+    "vol5_full_read_pages": 0,
+    "new_whole_book_review_pages": 0,
+    "non_volume_pdf_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      124,
+      125,
+      246,
+      247
+    ],
+    "front_diagram_pdf_indices": [
+      6,
+      7,
+      8,
+      9
+    ]
+  },
+  "volumes": [
+    {
+      "volume": 1,
+      "title": "注释心印赋及罗经车转附",
+      "pdf_zero_based": [
+        10,
+        61
+      ],
+      "numbered_pages": 52,
+      "historical_complete_pages": 52,
+      "acceptance": "study/SESSION-0595-GUIDE-VOL1-TARGETED-RETEST-GRADING-AND-STAGE-ACCEPTANCE-R1.md",
+      "index": "study/SESSION-0586-GUIDE-VOL1-CROSSBOOK-SYNTHESIS-AND-DEPENDENCIES-R1.md"
+    },
+    {
+      "volume": 2,
+      "title": "注释指掌赋",
+      "pdf_zero_based": [
+        62,
+        103
+      ],
+      "numbered_pages": 42,
+      "historical_complete_pages": 42,
+      "acceptance": "study/SESSION-0629-GUIDE-VOL2-TARGETED-MASTERY-RETEST-GRADING-AND-ACCEPTANCE-R1.md",
+      "index": "study/SESSION-0621-GUIDE-VOL2-CROSSBOOK-SYNTHESIS-AND-DEPENDENCIES-R1.md"
+    },
+    {
+      "volume": 3,
+      "title": "六壬会纂",
+      "pdf_zero_based": [
+        104,
+        123
+      ],
+      "numbered_pages": 20,
+      "historical_complete_pages": 20,
+      "acceptance": "study/SESSION-0664-GUIDE-VOL3-TARGETED-MASTERY-SUPPLEMENT-GRADING-AND-ACCEPTANCE-R1.md",
+      "index": "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json"
+    },
+    {
+      "volume": 4,
+      "title": "六壬占验",
+      "pdf_zero_based": [
+        126,
+        223
+      ],
+      "numbered_pages": 98,
+      "historical_complete_pages": 98,
+      "acceptance": "study/SESSION-0862-GUIDE-VOL4-MASTERY-RETEST2-GRADING-AND-ACCEPTANCE-R1.md",
+      "index": "study/GUIDE-1925-VOL4-DOMAIN-CROSSWALK-R1.json"
+    },
+    {
+      "volume": 5,
+      "title": "神煞全图及神煞",
+      "pdf_zero_based": [
+        224,
+        245
+      ],
+      "numbered_pages": 22,
+      "historical_complete_pages": 0,
+      "acceptance": null,
+      "index": null
+    }
+  ],
+  "audit": {
+    "v3_first": {
+      "unique": 20,
+      "total": 20,
+      "overlap": 0,
+      "missing": []
+    },
+    "v3_second": {
+      "unique": 20,
+      "total": 20,
+      "overlap": 0,
+      "missing": []
+    },
+    "v4_second": {
+      "unique": 98,
+      "total": 98,
+      "overlap": 0,
+      "missing": []
+    },
+    "rule_count": 135,
+    "case_count": 125,
+    "unique_case_ids": 125,
+    "domain_count": 44,
+    "invalid_references": []
+  },
+  "vol1_groups": [
+    "起课取传",
+    "天将盘位",
+    "课体格局",
+    "类象占问",
+    "综合作用与竞争解释"
+  ],
+  "vol2_groups": [
+    "取传起因",
+    "应期角色交加",
+    "课体门槛历法",
+    "传序局与多层作用",
+    "状态制化冲突",
+    "神将复合象与分类"
+  ],
+  "domains": [
+    {
+      "id": "G1925-V3-D01",
+      "title": "天时",
+      "pages": [
+        1,
+        2
+      ],
+      "rule_ids": [
+        "DLR-C3-R004",
+        "DLR-C3-R005",
+        "DLR-C3-R007",
+        "DLR-C3-R008"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0129"
+      ],
+      "case_count": null,
+      "index": "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json"
+    },
+    {
+      "id": "G1925-V3-D02",
+      "title": "阳宅",
+      "pages": [
+        2,
+        4
+      ],
+      "rule_ids": [
+        "DLR-C3-R013",
+        "DLR-C3-R014"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0059",
+        "DLR-OPEN-0060",
+        "DLR-OPEN-0061",
+        "DLR-OPEN-0062"
+      ],
+      "case_count": null,
+      "index": "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json"
+    },
+    {
+      "id": "G1925-V3-D03",
+      "title": "阴地",
+      "pages": [
+        4,
+        4
+      ],
+      "rule_ids": [
+        "DLR-C3-R015"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0064",
+        "DLR-OPEN-0066",
+        "DLR-OPEN-0067"
+      ],
+      "case_count": null,
+      "index": "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json"
+    },
+    {
+      "id": "G1925-V3-D04",
+      "title": "迁移",
+      "pages": [
+        4,
+        5
+      ],
+      "rule_ids": [
+        "DLR-C3-R013",
+        "DLR-C3-R014",
+        "DLR-C3-R023"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0130"
+      ],
+      "case_count": null,
+      "index": "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json"
+    },
+    {
+      "id": "G1925-V3-D05",
+      "title": "香火",
+      "pages": [
+        5,
+        5
+      ],
+      "rule_ids": [
+        "DLR-C3-R003",
+        "DLR-C3-R004",
+        "DLR-C3-R005",
+        "DLR-C3-R007"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0131"
+      ],
+      "case_count": null,
+      "index": "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json"
+    },
+    {
+      "id": "G1925-V3-D06",
+      "title": "婚姻",
+      "pages": [
+        5,
+        6
+      ],
+      "rule_ids": [
+        "DLR-C3-R001",
+        "DLR-C3-R002",
+        "DLR-C3-R007",
+        "DLR-C3-R008"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0036",
+        "DLR-OPEN-0045",
+        "DLR-OPEN-0132"
+      ],
+      "case_count": null,
+      "index": "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json"
+    },
+    {
+      "id": "G1925-V3-D07",
+      "title": "孕产",
+      "pages": [
+        6,
+        8
+      ],
+      "rule_ids": [
+        "DLR-C3-R016",
+        "DLR-C3-R017"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0068",
+        "DLR-OPEN-0069",
+        "DLR-OPEN-0070",
+        "DLR-OPEN-0071",
+        "DLR-OPEN-0072"
+      ],
+      "case_count": null,
+      "index": "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json"
+    },
+    {
+      "id": "G1925-V3-D08",
+      "title": "疾病",
+      "pages": [
+        8,
+        9
+      ],
+      "rule_ids": [
+        "DLR-C3-R026"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0099",
+        "DLR-OPEN-0100",
+        "DLR-OPEN-0101",
+        "DLR-OPEN-0102"
+      ],
+      "case_count": null,
+      "index": "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json"
+    },
+    {
+      "id": "G1925-V3-D09",
+      "title": "出行",
+      "pages": [
+        9,
+        10
+      ],
+      "rule_ids": [
+        "DLR-C3-R023"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0133",
+        "DLR-OPEN-0087",
+        "DLR-OPEN-0088"
+      ],
+      "case_count": null,
+      "index": "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json"
+    },
+    {
+      "id": "G1925-V3-D10",
+      "title": "行人",
+      "pages": [
+        10,
+        12
+      ],
+      "rule_ids": [
+        "DLR-C3-R023"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0086",
+        "DLR-OPEN-0087",
+        "DLR-OPEN-0088",
+        "DLR-OPEN-0089"
+      ],
+      "case_count": null,
+      "index": "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json"
+    },
+    {
+      "id": "G1925-V3-D11",
+      "title": "趋谒",
+      "pages": [
+        12,
+        13
+      ],
+      "rule_ids": [
+        "DLR-C3-R001",
+        "DLR-C3-R002",
+        "DLR-C3-R018",
+        "DLR-C3-R020"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0134"
+      ],
+      "case_count": null,
+      "index": "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json"
+    },
+    {
+      "id": "G1925-V3-D12",
+      "title": "选举",
+      "pages": [
+        13,
+        13
+      ],
+      "rule_ids": [
+        "DLR-C3-R018",
+        "DLR-C3-R019",
+        "DLR-C3-R022"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0073",
+        "DLR-OPEN-0074",
+        "DLR-OPEN-0075"
+      ],
+      "case_count": null,
+      "index": "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json"
+    },
+    {
+      "id": "G1925-V3-D13",
+      "title": "武事",
+      "pages": [
+        14,
+        14
+      ],
+      "rule_ids": [
+        "DLR-C3-R012",
+        "DLR-C3-R022",
+        "DLR-C3-R029"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0135"
+      ],
+      "case_count": null,
+      "index": "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json"
+    },
+    {
+      "id": "G1925-V3-D14",
+      "title": "仕官",
+      "pages": [
+        14,
+        14
+      ],
+      "rule_ids": [
+        "DLR-C3-R018",
+        "DLR-C3-R019",
+        "DLR-C3-R020"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0073",
+        "DLR-OPEN-0075",
+        "DLR-OPEN-0078",
+        "DLR-OPEN-0082"
+      ],
+      "case_count": null,
+      "index": "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json"
+    },
+    {
+      "id": "G1925-V3-D15",
+      "title": "求财",
+      "pages": [
+        15,
+        15
+      ],
+      "rule_ids": [
+        "DLR-C3-R021",
+        "DLR-C3-R024"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0136"
+      ],
+      "case_count": null,
+      "index": "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json"
+    },
+    {
+      "id": "G1925-V3-D16",
+      "title": "买卖",
+      "pages": [
+        15,
+        16
+      ],
+      "rule_ids": [
+        "DLR-C3-R021",
+        "DLR-C3-R027"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0137",
+        "DLR-OPEN-0144"
+      ],
+      "case_count": null,
+      "index": "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json"
+    },
+    {
+      "id": "G1925-V3-D17",
+      "title": "占讼",
+      "pages": [
+        16,
+        17
+      ],
+      "rule_ids": [
+        "DLR-C3-R009",
+        "DLR-C3-R025"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0138",
+        "DLR-OPEN-0094",
+        "DLR-OPEN-0095",
+        "DLR-OPEN-0096",
+        "DLR-OPEN-0097"
+      ],
+      "case_count": null,
+      "index": "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json"
+    },
+    {
+      "id": "G1925-V3-D18",
+      "title": "隐遁",
+      "pages": [
+        17,
+        17
+      ],
+      "rule_ids": [
+        "DLR-C3-R002",
+        "DLR-C3-R004",
+        "DLR-C3-R006",
+        "DLR-C3-R011"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0139"
+      ],
+      "case_count": null,
+      "index": "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json"
+    },
+    {
+      "id": "G1925-V3-D19",
+      "title": "逃亡",
+      "pages": [
+        17,
+        17
+      ],
+      "rule_ids": [
+        "DLR-C3-R001",
+        "DLR-C3-R002",
+        "DLR-C3-R004",
+        "DLR-C3-R011"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0140"
+      ],
+      "case_count": null,
+      "index": "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json"
+    },
+    {
+      "id": "G1925-V3-D20",
+      "title": "贼盗",
+      "pages": [
+        18,
+        19
+      ],
+      "rule_ids": [
+        "DLR-C3-R002",
+        "DLR-C3-R004",
+        "DLR-C3-R006",
+        "DLR-C3-R011"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0141"
+      ],
+      "case_count": null,
+      "index": "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json"
+    },
+    {
+      "id": "G1925-V3-D21",
+      "title": "田蚕",
+      "pages": [
+        19,
+        19
+      ],
+      "rule_ids": [
+        "DLR-C3-R001",
+        "DLR-C3-R003",
+        "DLR-C3-R004",
+        "DLR-C3-R008"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0142"
+      ],
+      "case_count": null,
+      "index": "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json"
+    },
+    {
+      "id": "G1925-V3-D22",
+      "title": "六畜",
+      "pages": [
+        19,
+        19
+      ],
+      "rule_ids": [
+        "DLR-C3-R003",
+        "DLR-C3-R004",
+        "DLR-C3-R007",
+        "DLR-C3-R011"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0143"
+      ],
+      "case_count": null,
+      "index": "study/GUIDE-1925-VOL3-DOMAIN-CROSSWALK-R1.json"
+    },
+    {
+      "id": "G1925-V4-D01",
+      "title": "天时",
+      "pages": [
+        1,
+        5
+      ],
+      "rule_ids": [
+        "DLR-C3-R004",
+        "DLR-C3-R005",
+        "DLR-C3-R008"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0129"
+      ],
+      "case_count": 6,
+      "index": "study/GUIDE-1925-VOL4-DOMAIN-CROSSWALK-R1.json"
+    },
+    {
+      "id": "G1925-V4-D02",
+      "title": "地理",
+      "pages": [
+        5,
+        7
+      ],
+      "rule_ids": [
+        "DLR-C1-R012",
+        "DLR-C3-R014",
+        "DLR-C3-R015"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0129",
+        "DLR-OPEN-0045"
+      ],
+      "case_count": 1,
+      "index": "study/GUIDE-1925-VOL4-DOMAIN-CROSSWALK-R1.json"
+    },
+    {
+      "id": "G1925-V4-D03",
+      "title": "婚姻",
+      "pages": [
+        7,
+        7
+      ],
+      "rule_ids": [
+        "DLR-C2-R001",
+        "DLR-C3-R001",
+        "DLR-C3-R002"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0132"
+      ],
+      "case_count": 1,
+      "index": "study/GUIDE-1925-VOL4-DOMAIN-CROSSWALK-R1.json"
+    },
+    {
+      "id": "G1925-V4-D04",
+      "title": "孕产",
+      "pages": [
+        7,
+        11
+      ],
+      "rule_ids": [
+        "DLR-C3-R016",
+        "DLR-C3-R017",
+        "DLR-C2-R022"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0070",
+        "DLR-OPEN-0072"
+      ],
+      "case_count": 5,
+      "index": "study/GUIDE-1925-VOL4-DOMAIN-CROSSWALK-R1.json"
+    },
+    {
+      "id": "G1925-V4-D05",
+      "title": "考试",
+      "pages": [
+        11,
+        13
+      ],
+      "rule_ids": [
+        "DLR-C3-R022",
+        "DLR-C3-R012",
+        "DLR-C3-R001"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0093"
+      ],
+      "case_count": 2,
+      "index": "study/GUIDE-1925-VOL4-DOMAIN-CROSSWALK-R1.json"
+    },
+    {
+      "id": "G1925-V4-D06",
+      "title": "乡试",
+      "pages": [
+        13,
+        16
+      ],
+      "rule_ids": [
+        "DLR-C1-R008",
+        "DLR-C3-R022",
+        "DLR-C3-R002"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0089",
+        "DLR-OPEN-0093"
+      ],
+      "case_count": 3,
+      "index": "study/GUIDE-1925-VOL4-DOMAIN-CROSSWALK-R1.json"
+    },
+    {
+      "id": "G1925-V4-D07",
+      "title": "会试",
+      "pages": [
+        15,
+        20
+      ],
+      "rule_ids": [
+        "DLR-C3-R022",
+        "DLR-C3-R011",
+        "DLR-C2-R030"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0089",
+        "DLR-OPEN-0093"
+      ],
+      "case_count": 7,
+      "index": "study/GUIDE-1925-VOL4-DOMAIN-CROSSWALK-R1.json"
+    },
+    {
+      "id": "G1925-V4-D08",
+      "title": "仕官",
+      "pages": [
+        20,
+        48
+      ],
+      "rule_ids": [
+        "DLR-C3-R018",
+        "DLR-C3-R019",
+        "DLR-C3-R020",
+        "DLR-C3-R009"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0119",
+        "DLR-OPEN-0123",
+        "DLR-OPEN-0126",
+        "DLR-OPEN-0089"
+      ],
+      "case_count": 37,
+      "index": "study/GUIDE-1925-VOL4-DOMAIN-CROSSWALK-R1.json"
+    },
+    {
+      "id": "G1925-V4-D09",
+      "title": "钦差",
+      "pages": [
+        48,
+        50
+      ],
+      "rule_ids": [
+        "DLR-C3-R018",
+        "DLR-C2-R014",
+        "DLR-C3-R001"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0089",
+        "DLR-OPEN-0093"
+      ],
+      "case_count": 2,
+      "index": "study/GUIDE-1925-VOL4-DOMAIN-CROSSWALK-R1.json"
+    },
+    {
+      "id": "G1925-V4-D10",
+      "title": "章奏",
+      "pages": [
+        50,
+        57
+      ],
+      "rule_ids": [
+        "DLR-C3-R009",
+        "DLR-C3-R018",
+        "DLR-C3-R025"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0093",
+        "DLR-OPEN-0089"
+      ],
+      "case_count": 10,
+      "index": "study/GUIDE-1925-VOL4-DOMAIN-CROSSWALK-R1.json"
+    },
+    {
+      "id": "G1925-V4-D11",
+      "title": "公讼",
+      "pages": [
+        57,
+        67
+      ],
+      "rule_ids": [
+        "DLR-C3-R025",
+        "DLR-C3-R009",
+        "DLR-C3-R011"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0138",
+        "DLR-OPEN-0145",
+        "DLR-OPEN-0146",
+        "DLR-OPEN-0147",
+        "DLR-OPEN-0148",
+        "DLR-OPEN-0149",
+        "DLR-OPEN-0150",
+        "DLR-OPEN-0151",
+        "DLR-OPEN-0152",
+        "DLR-OPEN-0189"
+      ],
+      "case_count": 13,
+      "index": "study/GUIDE-1925-VOL4-DOMAIN-CROSSWALK-R1.json"
+    },
+    {
+      "id": "G1925-V4-D12",
+      "title": "走失",
+      "pages": [
+        67,
+        68
+      ],
+      "rule_ids": [
+        "DLR-C3-R008",
+        "DLR-C3-R003",
+        "DLR-C3-R012"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0153"
+      ],
+      "case_count": 1,
+      "index": "study/GUIDE-1925-VOL4-DOMAIN-CROSSWALK-R1.json"
+    },
+    {
+      "id": "G1925-V4-D13",
+      "title": "贼盗",
+      "pages": [
+        68,
+        69
+      ],
+      "rule_ids": [
+        "DLR-C3-R002",
+        "DLR-C2-R024",
+        "DLR-C3-R011"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0141",
+        "DLR-OPEN-0154"
+      ],
+      "case_count": 1,
+      "index": "study/GUIDE-1925-VOL4-DOMAIN-CROSSWALK-R1.json"
+    },
+    {
+      "id": "G1925-V4-D14",
+      "title": "隐遁",
+      "pages": [
+        69,
+        70
+      ],
+      "rule_ids": [
+        "DLR-C2-R024",
+        "DLR-C3-R001",
+        "DLR-C3-R011"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0139",
+        "DLR-OPEN-0154"
+      ],
+      "case_count": 2,
+      "index": "study/GUIDE-1925-VOL4-DOMAIN-CROSSWALK-R1.json"
+    },
+    {
+      "id": "G1925-V4-D15",
+      "title": "逃亡",
+      "pages": [
+        70,
+        71
+      ],
+      "rule_ids": [
+        "DLR-C3-R012",
+        "DLR-C3-R008",
+        "DLR-C3-R011"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0140",
+        "DLR-OPEN-0155"
+      ],
+      "case_count": 1,
+      "index": "study/GUIDE-1925-VOL4-DOMAIN-CROSSWALK-R1.json"
+    },
+    {
+      "id": "G1925-V4-D16",
+      "title": "兵问",
+      "pages": [
+        71,
+        81
+      ],
+      "rule_ids": [
+        "DLR-C3-R001",
+        "DLR-C3-R011",
+        "DLR-C2-R024"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0156",
+        "DLR-OPEN-0157",
+        "DLR-OPEN-0158",
+        "DLR-OPEN-0159",
+        "DLR-OPEN-0160",
+        "DLR-OPEN-0161",
+        "DLR-OPEN-0162",
+        "DLR-OPEN-0163",
+        "DLR-OPEN-0164",
+        "DLR-OPEN-0165",
+        "DLR-OPEN-0166",
+        "DLR-OPEN-0167",
+        "DLR-OPEN-0168"
+      ],
+      "case_count": 13,
+      "index": "study/GUIDE-1925-VOL4-DOMAIN-CROSSWALK-R1.json"
+    },
+    {
+      "id": "G1925-V4-D17",
+      "title": "出行",
+      "pages": [
+        81,
+        82
+      ],
+      "rule_ids": [
+        "DLR-C3-R023",
+        "DLR-C1-R024",
+        "DLR-C1-R028"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0133",
+        "DLR-OPEN-0169"
+      ],
+      "case_count": 1,
+      "index": "study/GUIDE-1925-VOL4-DOMAIN-CROSSWALK-R1.json"
+    },
+    {
+      "id": "G1925-V4-D18",
+      "title": "行人",
+      "pages": [
+        82,
+        85
+      ],
+      "rule_ids": [
+        "DLR-C3-R023",
+        "DLR-C3-R008",
+        "DLR-C3-R002"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0170",
+        "DLR-OPEN-0171",
+        "DLR-OPEN-0172",
+        "DLR-OPEN-0173"
+      ],
+      "case_count": 4,
+      "index": "study/GUIDE-1925-VOL4-DOMAIN-CROSSWALK-R1.json"
+    },
+    {
+      "id": "G1925-V4-D19",
+      "title": "疾病",
+      "pages": [
+        85,
+        91
+      ],
+      "rule_ids": [
+        "DLR-C3-R026",
+        "DLR-C2-R022",
+        "DLR-C3-R002"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0174",
+        "DLR-OPEN-0175",
+        "DLR-OPEN-0176",
+        "DLR-OPEN-0177",
+        "DLR-OPEN-0178",
+        "DLR-OPEN-0179",
+        "DLR-OPEN-0180",
+        "DLR-OPEN-0181"
+      ],
+      "case_count": 8,
+      "index": "study/GUIDE-1925-VOL4-DOMAIN-CROSSWALK-R1.json"
+    },
+    {
+      "id": "G1925-V4-D20",
+      "title": "岁占",
+      "pages": [
+        91,
+        92
+      ],
+      "rule_ids": [
+        "DLR-C1-R009",
+        "DLR-C3-R001",
+        "DLR-C3-R008"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0182",
+        "DLR-OPEN-0144"
+      ],
+      "case_count": 1,
+      "index": "study/GUIDE-1925-VOL4-DOMAIN-CROSSWALK-R1.json"
+    },
+    {
+      "id": "G1925-V4-D21",
+      "title": "应候",
+      "pages": [
+        92,
+        95
+      ],
+      "rule_ids": [
+        "DLR-C3-R001",
+        "DLR-C3-R008",
+        "DLR-C3-R011"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0183",
+        "DLR-OPEN-0184",
+        "DLR-OPEN-0185",
+        "DLR-OPEN-0186",
+        "DLR-OPEN-0089"
+      ],
+      "case_count": 4,
+      "index": "study/GUIDE-1925-VOL4-DOMAIN-CROSSWALK-R1.json"
+    },
+    {
+      "id": "G1925-V4-D22",
+      "title": "射覆",
+      "pages": [
+        96,
+        98
+      ],
+      "rule_ids": [
+        "DLR-C1-R024",
+        "DLR-C1-R032",
+        "DLR-C3-R029",
+        "DLR-C3-R012"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0187",
+        "DLR-OPEN-0188",
+        "DLR-OPEN-0105"
+      ],
+      "case_count": 2,
+      "index": "study/GUIDE-1925-VOL4-DOMAIN-CROSSWALK-R1.json"
+    }
+  ],
+  "case_index": "study/GUIDE-1925-VOL4-COMPLETE-CASE-INDEX-R1.json",
+  "rule_indexes": [
+    "study/JINZHEN-C1-RULE-INDEX-R1.json",
+    "study/JINZHEN-C2-RULE-INDEX-DELTA-R1.json",
+    "study/JINZHEN-C3-RULE-INDEX-DELTA-R1.json"
+  ],
+  "vol5": {
+    "toc": [
+      "神煞全图",
+      "岁煞",
+      "月煞",
+      "旬煞",
+      "干煞",
+      "支煞",
+      "辨讹"
+    ],
+    "attribution": "庄广之公远著、陈良谟公献校正、程起鸾翔云鉴定",
+    "next": "从印p1–2及必要跨页逐表完整研习，分输入、坐标、起例及异文；完成22页顺读、复读、跨书综合及掌握检验后进行五卷全书复审"
+  },
+  "limits": [
+    "此次实际截图仅定位、抽样，未逐项核完卷五；不计新顺读页。",
+    "历史前四卷档案验收及成绩保留；非本轮逐页重读、重跑考试或预测效验。",
+    "前置图页另核；未重下载固定字节。",
+    "0862具体执行声明本轮仅据档案，未重演其史例截图或天文。"
+  ]
+}
