@@ -1329,6 +1329,25 @@
         "清文秀堂刻本上海图书馆",
         "中文古籍联合目录及循证平台入口不可达"
       ]
+    },
+    "source_access_checkpoint_0903": {
+      "status": "ALTERNATE_COLLECTED_TEXT_IMAGE_ONLY",
+      "actual_target_image_count": 0,
+      "witness_ids": [
+        "DLR-WIT-2085",
+        "DLR-WIT-2086",
+        "DLR-WIT-2087"
+      ],
+      "alternate_visible_images": {
+        "work": "古今图书集成艺术典",
+        "pages": [
+          14
+        ],
+        "limits": "实际打开全幅缩图，非逐字校勘"
+      },
+      "catalog_leads": [
+        "Libo明确不收神煞图位，非缺页来源；1925主本搜索仅见已有Commons书目线索"
+      ]
     }
   },
   "limits": [
@@ -1704,6 +1723,40 @@
           204
         ],
         "direct_generation": 0
+      }
+    },
+    "preliminary_transcription_review_0903": {
+      "status": "ALTERNATE_IMAGE_AND_TEXT_PREPARATION_NOT_PRIMARY_REVIEW",
+      "session": "study/SESSION-0903-GUIDE-YIN-XUAN-CONSTANCY-ROLE-COORDINATES-R1.md",
+      "source_witness_ids": [
+        "DLR-WIT-2085",
+        "DLR-WIT-2086",
+        "DLR-WIT-2087"
+      ],
+      "new_complete_original_pages": 0,
+      "structural_audit": {
+        "domain": 8640,
+        "order": [
+          "太阴",
+          "玄武",
+          "太常"
+        ],
+        "four_lesson_mask": [
+          3006,
+          1314,
+          1422,
+          576,
+          1344,
+          420,
+          486,
+          72
+        ],
+        "chang_earth_si_vs_xu_over_si": [
+          7920,
+          0,
+          720,
+          0
+        ]
       }
     }
   }
