@@ -1125,7 +1125,7 @@
       "辨讹"
     ],
     "attribution": "庄广之公远著、陈良谟公献校正、程起鸾翔云鉴定",
-    "next": "SESSION-0902：沿上海图书馆清文秀堂五卷刻本馆目线索、1925主本及早期异版继续自主合法取源，不重复失败链接，不要求读者补拍。若仍无主本新图，继续勾陈、青龙、天后录文及集成可见影像对勘，核本体、乘支、临宫和具体占问的条件。保留腾蛇朱雀六合括注/版本差异、孟月建与孟将区别、卷五p2–4密格与移动层。历史231/234、新主本完整复读0/234，188 OPEN/1 CLOSED，软件冻结，无独立效验。",
+    "next": "SESSION-0903：继续自主合法取源，清顺治九年及文秀堂馆藏仅目录，古籍联合目录入口直开失败；优先主本卷首/印p1–4、卷五p2–4。不反复撞同一失败链接。若仍无主本新图，继续太阴、玄武、太常宫位及隐显/角色条件录文复审，对照0565–0567，尝试集成14面影像。保留龙后相生参照、勾玄制化及版本异文；历史231/234、新主本完整复读0/234，188 OPEN/1 CLOSED，软件冻结，无独立效验。",
     "front_diagram_lead": {
       "pdf_indices": [
         6,
@@ -1304,6 +1304,31 @@
         "limits": "实际图像返回，缩图可见，不称逐字校勘或1925主本"
       },
       "catalog_lead": "清文秀堂五卷刻本、上海图书馆（检索摘要，直开失败）"
+    },
+    "source_access_checkpoint_0902": {
+      "status": "ALTERNATE_COLLECTED_TEXT_IMAGE_ONLY",
+      "actual_target_image_count": 0,
+      "witness_ids": [
+        "DLR-WIT-2078",
+        "DLR-WIT-2079",
+        "DLR-WIT-2080",
+        "DLR-WIT-2081",
+        "DLR-WIT-2082",
+        "DLR-WIT-2083",
+        "DLR-WIT-2084"
+      ],
+      "alternate_visible_images": {
+        "work": "古今图书集成艺术典卷718",
+        "pages": [
+          13
+        ],
+        "limits": "实际打开全幅缩图，关键字结合录文，非逐字校勘"
+      },
+      "catalog_leads": [
+        "清顺治九年刻本上海图书馆",
+        "清文秀堂刻本上海图书馆",
+        "中文古籍联合目录及循证平台入口不可达"
+      ]
     }
   },
   "limits": [
@@ -1626,6 +1651,59 @@
           2772
         ],
         "same_coordinates_each": 720
+      }
+    },
+    "preliminary_transcription_review_0902": {
+      "status": "ALTERNATE_IMAGE_AND_TEXT_PREPARATION_NOT_PRIMARY_REVIEW",
+      "session": "study/SESSION-0902-GUIDE-HOOK-DRAGON-QUEEN-RELATION-COORDINATES-R1.md",
+      "source_witness_ids": [
+        "DLR-WIT-2078",
+        "DLR-WIT-2079",
+        "DLR-WIT-2080",
+        "DLR-WIT-2081",
+        "DLR-WIT-2082",
+        "DLR-WIT-2083",
+        "DLR-WIT-2084"
+      ],
+      "new_complete_original_pages": 0,
+      "structural_audit": {
+        "domain": 8640,
+        "queen_dragon_heaven_relation": [
+          3024,
+          2592,
+          3024
+        ],
+        "order": [
+          "后克龙",
+          "龙克后",
+          "比和"
+        ],
+        "heaven_earth_matrix": [
+          [
+            1260,
+            756,
+            1008
+          ],
+          [
+            1080,
+            648,
+            864
+          ],
+          [
+            1260,
+            756,
+            1008
+          ]
+        ],
+        "same": 2916,
+        "different": 5724,
+        "opposite_overcoming": 1836,
+        "both_seen_in_lessons": [
+          216,
+          264,
+          204
+        ],
+        "direct_generation": 0
       }
     }
   }
