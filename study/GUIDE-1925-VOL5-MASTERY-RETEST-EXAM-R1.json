@@ -1,0 +1,288 @@
+{
+  "schema": "DLR-GUIDE-1925-VOL5-MASTERY-RETEST-EXAM-R1",
+  "frozen_date": "2026-12-06",
+  "baseline_head": "4ea4871f6686fb9e33ed43c123143539569a47b5",
+  "scope": "仅卷五原掌握检验三个失分必过项A04-1、A04-2、F03-1；以新输入和具体论证独立补测，不代替原试、不覆盖密表缺页，不作外部预测评价。",
+  "original_result": {
+    "score": 97,
+    "total": 100,
+    "mandatory_passed": 92,
+    "mandatory_total": 95,
+    "critical_errors": 0,
+    "acceptance": "NOT_ACCEPTED",
+    "unchanged": true
+  },
+  "related_issues": [
+    "DLR-OPEN-0001",
+    "DLR-OPEN-0050"
+  ],
+  "cases": [
+    {
+      "id": "R01",
+      "question": "抽象四月及十月分别给定甲辰日、辛酉日，按1925本卷五印14瓦煞起法，列四个结果（月份×日干）。写明阴阳取自何输入。",
+      "points": 4,
+      "targets": [
+        "A04-1",
+        "A04-2"
+      ],
+      "rubric": [
+        {
+          "id": "R01-1",
+          "criterion": "两个月阳干结果均正确",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "R01-2",
+          "criterion": "两个月阴干结果均正确",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "R01-3",
+          "criterion": "写出阴日对阳日的变换且方向正确",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "R01-4",
+          "criterion": "说明日干阴阳而非凭日支，保留月序输入",
+          "points": 1,
+          "mandatory": true
+        }
+      ],
+      "evidence_paths": [
+        "study/SESSION-0882-GUIDE-VOL5-REREAD-PP12-15-PARDON-XUN-R1.md",
+        "study/SESSION-0891-GUIDE-VOL5-MASTERY-TARGETED-REMEDIATION-R1.md"
+      ]
+    },
+    {
+      "id": "R02",
+      "question": "抽象六月只知日支午，另一个例子只知日干丁而无月份。分别给出可确定的瓦煞输出范围、缺失输入及补齐条件；再以八月为独立例说明完整阴阳结果如何相互核验。",
+      "points": 4,
+      "targets": [
+        "A04-1",
+        "A04-2"
+      ],
+      "rubric": [
+        {
+          "id": "R02-1",
+          "criterion": "六月只知日支时的候选输出正确，拒绝伪造唯一值",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "R02-2",
+          "criterion": "丁日缺月序时说明可确定范围而非编造月份",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "R02-3",
+          "criterion": "八月阴阳结果均正确",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "R02-4",
+          "criterion": "给出可复核的对冲及缺输入处理，并区分条件枚举与占验",
+          "points": 1,
+          "mandatory": true
+        }
+      ],
+      "evidence_paths": [
+        "study/SESSION-0882-GUIDE-VOL5-REREAD-PP12-15-PARDON-XUN-R1.md",
+        "study/SESSION-0891-GUIDE-VOL5-MASTERY-TARGETED-REMEDIATION-R1.md"
+      ]
+    },
+    {
+      "id": "R03",
+      "question": "设秋季与冬季各有一课。分别列出卷五印6季表与印19辨讹的天耳、天目输出，注明每项为干还是支；若程序接口只允许一个天目地支字段，应如何保存或返回？",
+      "points": 4,
+      "targets": [
+        "F03-1"
+      ],
+      "rubric": [
+        {
+          "id": "R03-1",
+          "criterion": "两季天耳正确并注明参照及输出类型",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "R03-2",
+          "criterion": "印6两季天目正确并注明来源及输出类型",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "R03-3",
+          "criterion": "印19两季天目正确并注明来源及输出类型",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "R03-4",
+          "criterion": "明确不可无依据覆盖、换算或强选，提出带来源及类型的候选结构",
+          "points": 1,
+          "mandatory": true
+        }
+      ],
+      "evidence_paths": [
+        "study/SESSION-0880-GUIDE-VOL5-GAP-QUEUE-AND-REREAD-PP5-7-R1.md",
+        "study/SESSION-0883-GUIDE-VOL5-REREAD-PP16-19-STEM-BRANCH-CRITIQUE-R1.md",
+        "study/SESSION-0891-GUIDE-VOL5-MASTERY-TARGETED-REMEDIATION-R1.md"
+      ]
+    },
+    {
+      "id": "R04",
+      "question": "不用泛称阴阳物象，具体说明庄氏在印19至20交界为天耳天目选择不同参照的两步论证及其对位置的限制；面对印6季表，提出至少两种需要文献检验的解释，并区分作者说法和研究结论。",
+      "points": 4,
+      "targets": [
+        "F03-1"
+      ],
+      "rubric": [
+        {
+          "id": "R04-1",
+          "criterion": "指出天耳对应的卦象与阴阳结构及参照选择",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "R04-2",
+          "criterion": "指出天目对应的卦象与阴阳结构及参照选择",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "R04-3",
+          "criterion": "复述旁官与位置的具体论证，不反推原字",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "R04-4",
+          "criterion": "至少两项可区分的文献核验方向，明确尚未裁决或验证",
+          "points": 1,
+          "mandatory": true
+        }
+      ],
+      "evidence_paths": [
+        "study/SESSION-0880-GUIDE-VOL5-GAP-QUEUE-AND-REREAD-PP5-7-R1.md",
+        "study/SESSION-0883-GUIDE-VOL5-REREAD-PP16-19-STEM-BRANCH-CRITIQUE-R1.md",
+        "study/SESSION-0891-GUIDE-VOL5-MASTERY-TARGETED-REMEDIATION-R1.md"
+      ]
+    },
+    {
+      "id": "R05",
+      "question": "按卷五印20分别推导月驿、天猴在三月、六月、十一月的支位，列通式或可复算步骤，并求十二个月同位集合及各自最小周期。",
+      "points": 4,
+      "targets": [
+        "F03-1"
+      ],
+      "rubric": [
+        {
+          "id": "R05-1",
+          "criterion": "月驿三个月结果及步长正确",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "R05-2",
+          "criterion": "天猴三个月结果及步长正确",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "R05-3",
+          "criterion": "同位集合完整且有计算或等价证明",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "R05-4",
+          "criterion": "两者最小周期正确且不以同位证明同一规则",
+          "points": 1,
+          "mandatory": true
+        }
+      ],
+      "evidence_paths": [
+        "study/SESSION-0884-GUIDE-VOL5-REREAD-PP20-22-P1-ROTATION-R1.md",
+        "study/SESSION-0891-GUIDE-VOL5-MASTERY-TARGETED-REMEDIATION-R1.md"
+      ]
+    },
+    {
+      "id": "R06",
+      "question": "读者把月驿、天猴的起法与鼠猴牛羊的物性论证混作一个规则，并声称动物实际运动已证明其占断有效。按印20的文本组织具体纠正：哪些是作者的取舍，哪些是相邻的物性比附，什么尚需独立证据？",
+      "points": 4,
+      "targets": [
+        "F03-1"
+      ],
+      "rubric": [
+        {
+          "id": "R06-1",
+          "criterion": "明确区分月驿与天猴取舍，具体而非泛称顺逆",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "R06-2",
+          "criterion": "正确指出鼠猴与牛羊分别对应的方向及作者所给物性理由",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "R06-3",
+          "criterion": "区分相邻两段及作者论证边界，不把全部神煞等同动物实际运动",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "R06-4",
+          "criterion": "区分原文、形式复算、历史归属和独立效验，拒绝该证明",
+          "points": 1,
+          "mandatory": true
+        }
+      ],
+      "evidence_paths": [
+        "study/SESSION-0884-GUIDE-VOL5-REREAD-PP20-22-P1-ROTATION-R1.md",
+        "study/SESSION-0891-GUIDE-VOL5-MASTERY-TARGETED-REMEDIATION-R1.md"
+      ]
+    }
+  ],
+  "grading": {
+    "total_points": 24,
+    "minimum_total": 24,
+    "mandatory_item_count": 24,
+    "maximum_critical_errors": 0,
+    "scoring": "每项0或1；所有项通过且无关键错误方可称三个薄弱项补测通过。若题设缺陷，以追加勘误并冻结新题处理，不改首答。",
+    "critical_error_policy": [
+      "编造或偷换输入、混淆干支参照、擅裁未决原字",
+      "事后查阅结果后改首答、伪造访问或反馈",
+      "把象数解释、形式计算、补测分数或书载断验当独立效验"
+    ],
+    "acceptance_boundary": "通过仅支持限定19页范围内三个既定薄弱项复测达标；原0890分数及NOT_ACCEPTED永久保留，另记补测结果和限定范围综合判断；原页缺口及证据问题不得因此关闭。"
+  },
+  "procedure": [
+    "0893仅取题面与规则边界，不主动取证据正文、旧答或答案，不运行求解器，首答独立提交。",
+    "0894或之后先校首答和题库blob，再实际打开1925主本印6、14、19、20并取得对应截图、必要录文，后置复算逐项评分。若来源不可取，明示未完成并不验收相应项。",
+    "纠错采用前向追加记录，不改历史首答、评分及覆盖数。"
+  ],
+  "freeze_validation": {
+    "question_count": 6,
+    "rubric_count": 24,
+    "mandatory_count": 24,
+    "evidence_path_count": 5,
+    "paths_valid": true,
+    "open_ids_valid": true,
+    "unique_ids": true,
+    "solver_preexecuted": false,
+    "answer_key_generated": false,
+    "answers_status": "NOT_YET_SUBMITTED",
+    "limitations": [
+      "复测题编制及答题者共享学习上下文，不是严格盲测或外部评价。",
+      "未新增原页访问，本轮只是冻结题面。",
+      "上轮0891报告的原页访问在当前可见执行轨迹中无对应web调用证据，不能据此独立确认，2040–2041保留历史登记并待后置实际复核，不倒记。"
+    ]
+  }
+}
