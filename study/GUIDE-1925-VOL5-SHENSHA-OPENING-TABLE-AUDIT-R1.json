@@ -1,0 +1,140 @@
+{
+  "schema": "GUIDE-1925-VOL5-SHENSHA-OPENING-TABLE-AUDIT-R1",
+  "date": "2026-12-06",
+  "baseline_head": "d35c5d2d47d3450dbcd1d09b59282db78c03d68b",
+  "initial_research_head": "1f23bb77ea5844e3b94ed0860874a7c64b9c965c",
+  "source_id": "DLR-SRC-0002",
+  "witness_ids": [
+    "DLR-WIT-1983",
+    "DLR-WIT-1984",
+    "DLR-WIT-1985"
+  ],
+  "coverage": {
+    "printed_pages_opened": [
+      1,
+      2,
+      3
+    ],
+    "pdf_zero_based": [
+      224,
+      225,
+      226
+    ],
+    "complete_pages": [],
+    "partial_pages": [
+      1,
+      2
+    ],
+    "locator_only": [
+      3
+    ],
+    "total_volume_pages": 22
+  },
+  "opening": {
+    "p1": "庄广之公远著、陈良谟公献校正、程起鸾翔云鉴定；总诀要求干支神将刑克关联，不因查得神煞便直接断事；必要条件及例外须续核。",
+    "upper_circle_groups": [
+      "太岁",
+      "岁驿",
+      "仪神",
+      "奇神"
+    ],
+    "lower_circle_groups": [
+      "天喜",
+      "月建",
+      "第三起月合/令（原字待高清，两录文作月合）",
+      "月驿",
+      "成神",
+      "天马",
+      "圣心"
+    ],
+    "p2": "两圆形地盘框架，各十二支；月表固定查列，完整旋转层和方向不反填。天解见圆图内，起法待后文。",
+    "p3": "年干、年支、日干、日支表定位，未研习。"
+  },
+  "selected_month_rows": {
+    "month_index": "正月至十二月，历法月界尚待后文核。",
+    "heaven_virtue": {
+      "values": "丁坤壬辛乾甲癸艮丙乙巽庚",
+      "output_types": [
+        "stem",
+        "trigram"
+      ],
+      "note": "8干4卦，不自动折成单支。"
+    },
+    "month_virtue": "丙甲壬庚丙甲壬庚丙甲壬庚",
+    "month_virtue_join": "辛己丁乙辛己丁乙辛己丁乙",
+    "earth_relief": "申申酉酉戌戌亥亥午午未未",
+    "relief": "申申戌戌子子寅寅辰辰午午",
+    "table_name_variant": {
+      "print": [
+        "天德合",
+        "月德合"
+      ],
+      "online": [
+        "天合",
+        "月合"
+      ],
+      "note": "干合与圆图月合不可混；天德合空格及卦位处理待核。第三起原字待校。"
+    },
+    "other_rows": "其余月表仅局部识别，尚未逐格核毕。"
+  },
+  "finite_check": {
+    "method": "独立JS枚举12月、10干，非生产运行。",
+    "month_virtue_join_matches": 12,
+    "month_union_candidate": "亥戌酉申未午巳辰卯寅丑子",
+    "month_union_scope": "以正月寅建和六合为条件推导，不判本卷圆图第三起算法。",
+    "month_virtue_join_and_branch_union_distinct": 12,
+    "heaven_virtue_stems": 8,
+    "heaven_virtue_trigrams": 4,
+    "earth_relief_relief_equal_months": [
+      1,
+      2
+    ],
+    "day_virtue_frozen_profile": "寅申巳亥巳寅申巳亥巳",
+    "day_virtue_scope": "按冻结公式复算，p3表未正式校核。",
+    "example": {
+      "year_branch": "子",
+      "day_branch": "午",
+      "D": 3,
+      "year_horse_candidate": "寅",
+      "day_horse": "申",
+      "year_horse_earth": "亥",
+      "day_horse_earth": "巳",
+      "limit": "岁驿假设采用三合驿马映射，尚待原书岁煞条核实。仅展示参照与逆投影。"
+    }
+  },
+  "crossbook": {
+    "paths": [
+      "study/SESSION-0150-JINZHEN-VOL3-PP123-126-SHENSHA-FIRST-READ-R1.md",
+      "daliuren/shensha.py",
+      "study/JINZHEN-C2-RULE-INDEX-DELTA-R1.json"
+    ],
+    "rule_ids": [
+      "DLR-C2-R012",
+      "DLR-C2-R014",
+      "DLR-C2-R015",
+      "DLR-C2-R033"
+    ],
+    "notes": [
+      "金针p124推崇指南卷五，神煞起算参照分类；本卷明确另列旬煞。",
+      "冻结软件仅日德、日支驿马、旬丁、旬首、旬尾5标记，不等全书神煞。",
+      "区分干、支、卦、天盘和地盘；神煞同位及同源不得独立重复计权。"
+    ]
+  },
+  "recovery": {
+    "initial_head_ci": "47633918003 success",
+    "governance_head": "d35c5d2d47d3450dbcd1d09b59282db78c03d68b",
+    "exact_ci_before_write": [
+      [
+        47634391837,
+        "d35c5d2d47d3450dbcd1d09b59282db78c03d68b",
+        "completed",
+        "success"
+      ]
+    ],
+    "method": "R2回执不可用时采用R1权威原件恢复；写前发现治理提交，核5个变更文件，状态与研究游标不变，已读取新R1/R2和各政策，未覆盖治理；新CI未确认成功不得称通过。"
+  },
+  "limits": [
+    "印1–2部分、印3定位，完整0/22；未重跑历次验收或全仓verify。",
+    "无新增实证或生产修改。"
+  ]
+}
