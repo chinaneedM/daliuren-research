@@ -1125,7 +1125,7 @@
       "辨讹"
     ],
     "attribution": "庄广之公远著、陈良谟公献校正、程起鸾翔云鉴定",
-    "next": "SESSION-0901：继续合法主本与早期异版实际影像取源，优先卷一印p1–4及卷五p2–4和卷首附图。若未取原页，沿卷一腾蛇、朱雀、六合宫位类象作录文复审，区分天将本体、乘支、临宫及占类条件；对照原有0559–0561档案，不能计为新原页复读。神藏煞没的孟月/月将切换及癸丑、五墓疑字待核。历史231/234、新主本完整复读0/234，188 OPEN/1 CLOSED，软件冻结，无独立效验。",
+    "next": "SESSION-0902：沿上海图书馆清文秀堂五卷刻本馆目线索、1925主本及早期异版继续自主合法取源，不重复失败链接，不要求读者补拍。若仍无主本新图，继续勾陈、青龙、天后录文及集成可见影像对勘，核本体、乘支、临宫和具体占问的条件。保留腾蛇朱雀六合括注/版本差异、孟月建与孟将区别、卷五p2–4密格与移动层。历史231/234、新主本完整复读0/234，188 OPEN/1 CLOSED，软件冻结，无独立效验。",
     "front_diagram_lead": {
       "pdf_indices": [
         6,
@@ -1281,6 +1281,29 @@
         "DLR-WIT-2070"
       ],
       "limits": "未取主本或异版新图；CTEXT直开失败，日藏/哈佛/国图查询无目标页。"
+    },
+    "source_access_checkpoint_0901": {
+      "status": "ALTERNATE_COLLECTED_TEXT_IMAGES_ONLY",
+      "actual_target_image_count": 0,
+      "witness_ids": [
+        "DLR-WIT-2071",
+        "DLR-WIT-2072",
+        "DLR-WIT-2073",
+        "DLR-WIT-2074",
+        "DLR-WIT-2075",
+        "DLR-WIT-2076",
+        "DLR-WIT-2077"
+      ],
+      "alternate_visible_images": {
+        "work": "古今图书集成艺术典卷718",
+        "pages": [
+          10,
+          11,
+          12
+        ],
+        "limits": "实际图像返回，缩图可见，不称逐字校勘或1925主本"
+      },
+      "catalog_lead": "清文秀堂五卷刻本、上海图书馆（检索摘要，直开失败）"
     }
   },
   "limits": [
@@ -1560,6 +1583,49 @@
         "both_meng_general_chou": 36,
         "both_meng_general_wei": 36,
         "limits": "孟月建条件非孟将；形式域非实际历频或占验"
+      }
+    },
+    "preliminary_transcription_review_0901": {
+      "status": "ALTERNATE_IMAGES_AND_TEXT_PREPARATION_NOT_PRIMARY_REVIEW",
+      "session": "study/SESSION-0901-GUIDE-SNAKE-BIRD-HARMONY-COORDINATE-REVIEW-R1.md",
+      "source_witness_ids": [
+        "DLR-WIT-2071",
+        "DLR-WIT-2072",
+        "DLR-WIT-2073",
+        "DLR-WIT-2074",
+        "DLR-WIT-2075",
+        "DLR-WIT-2076",
+        "DLR-WIT-2077"
+      ],
+      "new_complete_original_pages": 0,
+      "structural_audit": {
+        "domain": 8640,
+        "generals": [
+          "腾蛇",
+          "朱雀",
+          "六合"
+        ],
+        "earth_exclusion_counterexamples": [
+          0,
+          0,
+          0
+        ],
+        "heaven_exclusion_counterexamples": [
+          1296,
+          3240,
+          4320
+        ],
+        "heaven_exclusion_in_lessons": [
+          420,
+          948,
+          1434
+        ],
+        "seen_in_lessons": [
+          2688,
+          2490,
+          2772
+        ],
+        "same_coordinates_each": 720
       }
     }
   }
