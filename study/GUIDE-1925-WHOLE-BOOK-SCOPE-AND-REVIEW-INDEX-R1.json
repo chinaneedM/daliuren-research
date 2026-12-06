@@ -1125,7 +1125,7 @@
       "辨讹"
     ],
     "attribution": "庄广之公远著、陈良谟公献校正、程起鸾翔云鉴定",
-    "next": "SESSION-0898 以0897录文准备为线索，优先实际取得1925主本卷首及卷一印p1–4（零基10–13），核日辰、寄宫、月将与四课取传段；如主本不可达，寻找明确版本且实际可读的公版影像，录文分账继续不计主本原页。并行追查1912江东书局、1712/1790及文德堂/经艺堂的目标图页；不再反复尝试相同失败链接、不请求读者拍照、不付费、不绕限制。历史231/234、全书新完整原页复读0/234、附图另账，188 OPEN/1 CLOSED、软件冻结，无独立效验。",
+    "next": "SESSION-0899：沿《重刊术藏》第43卷p337起的江东本线索、Google Play 1925文明书局免费书目（254页，未绑定主本）及既有1712/1790馆藏寻找合法可直接读取的影像；若仍不可达，继续卷一录文后续天乙、天将顺逆及旬空的条件复审，明确录文与原页分账。主本卷首及印p1–4待实际取得，卷五p2–4及移动层保留，历史231/234、新完整复读0/234、188 OPEN/1 CLOSED、软件冻结，无独立效验。",
     "front_diagram_lead": {
       "pdf_indices": [
         6,
@@ -1220,6 +1220,21 @@
         "1790三得堂：既有出版说明，未取原页"
       ],
       "limits": "主本web及普通HTTPS失败；不重复低收益尝试，不追认旧访问，不用录文填表。"
+    },
+    "source_access_checkpoint_0898": {
+      "status": "TARGET_IMAGES_NOT_OBTAINED",
+      "actual_target_image_count": 0,
+      "witness_ids": [
+        "DLR-WIT-2057",
+        "DLR-WIT-2058",
+        "DLR-WIT-2059",
+        "DLR-WIT-2060"
+      ],
+      "alternative_edition_leads": [
+        "Google Play 1925文明书局254页免费书目，既有0752，未取原图",
+        "重刊术藏第43卷p337起1912江东书局五卷一册，目录未获原图"
+      ],
+      "limits": "未重试主本失败链接；未获固定副本、目标页或独立古刻。"
     }
   },
   "limits": [
@@ -1436,6 +1451,21 @@
         "0550阴日三四同比反例再证"
       ],
       "new_complete_original_pages": 0
+    },
+    "preliminary_transcription_review_0898": {
+      "status": "TEXT_ONLY_PREPARATION_NOT_ORIGINAL_REVIEW",
+      "session": "study/SESSION-0898-GUIDE-ALTERNATE-SOURCE-LOCATORS-AND-STEM-IDENTITY-AUDIT-R1.md",
+      "source_witness_ids": [
+        "DLR-WIT-2059",
+        "DLR-WIT-2060"
+      ],
+      "new_complete_original_pages": 0,
+      "structural_audit": {
+        "domain": 720,
+        "relation_vector_changed": 228,
+        "priority_changed": 108,
+        "priority_or_candidate_set_changed": 174
+      }
     }
   }
 }
