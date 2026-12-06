@@ -1,0 +1,320 @@
+{
+  "schema": "DLR-GUIDE-1925-VOL4-MASTERY-RETEST2-GRADING-R1",
+  "date": "2026-12-06",
+  "baseline_head": "86fdd8c5cc5015ee730df05bfd330283fd668763",
+  "exam_path": "study/GUIDE-1925-VOL4-MASTERY-RETEST2-EXAM-R1.json",
+  "answer_path": "study/GUIDE-1925-VOL4-MASTERY-RETEST2-FIRST-ANSWERS-R1.json",
+  "method": "封存后同一助手独立步骤评分；本轮实际打开1925原页及两史料两历表，实际执行容器Python两配置、7日期及Swiss Ephemeris 2.10.03太阳黄经，读取0752/0757/0860及4冻结代码；非第三方盲测，不是完整生产九宗门测试。",
+  "evidence_paths": [
+    "study/GUIDE-1925-VOL4-HISTORICAL-CASE-TARGETED-REVIEW2-R1.json",
+    "study/SESSION-0752-GUIDE-VOL4-LITIGATION-XIONG-QIAN-RESCUE-R1.md",
+    "study/SESSION-0757-GUIDE-VOL4-ORIGINAL-RECOVERY-RETREAT-R1.md",
+    "study/GUIDE-1925-VOL4-CROSSBOOK-MASTERY-GRADING-R1.json",
+    "study/GUIDE-1925-VOL4-MASTERY-RETEST-GRADING-R1.json",
+    "study/SESSION-0847-GUIDE-VOL4-CROSSBOOK-SYNTHESIS-AND-COVERAGE-AUDIT-R1.md",
+    "study/SESSION-0664-GUIDE-VOL3-TARGETED-MASTERY-SUPPLEMENT-GRADING-AND-ACCEPTANCE-R1.md",
+    "study/SESSION-0595-GUIDE-VOL1-TARGETED-RETEST-GRADING-AND-STAGE-ACCEPTANCE-R1.md"
+  ],
+  "source_access": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/NLC416-12jh005348-45347_%E5%85%AD%E5%A3%AC%E6%8C%87%E5%8D%97.pdf",
+      "printed_pages": [
+        66,
+        67,
+        69,
+        70
+      ],
+      "pdf_zero_based": [
+        191,
+        192,
+        194,
+        195
+      ],
+      "actual_access": "248页PDF四张截图实际取得并逐案核读；重复访问，不增加独立见证或唯一页。"
+    },
+    {
+      "url": "https://zh.wikisource.org/zh-hans/明史/卷23",
+      "actual_access": "l219/240直读下狱及戍"
+    },
+    {
+      "url": "https://www.shidianguji.com/book/TCP001/chapter/1mdcick6cwt9l",
+      "actual_access": "l6–10直读扬州城陷日期"
+    },
+    {
+      "url": "https://ytliu0.github.io/ChineseCalendar/QingSouthernMingZheng_calendars_simp.html",
+      "actual_access": "l5–19 1645四月癸丑朔4/26"
+    },
+    {
+      "url": "https://zh.wikipedia.org/wiki/崇祯",
+      "actual_access": "l178–179 1631四月甲辰朔5/1、五月甲戌朔5/31"
+    }
+  ],
+  "rule_files": [
+    "daliuren/foundation.py",
+    "daliuren/generals.py",
+    "daliuren/dungan.py",
+    "daliuren/transmissions.py"
+  ],
+  "recalculation": {
+    "implementation": "容器Python独立实现H/E、五行相克、旬遁、旬落空、贵人投影；非生产全套",
+    "configurations": [
+      {
+        "day": "癸亥",
+        "general": "酉",
+        "hour": "午",
+        "D": 3,
+        "four_upper": "辰未寅巳",
+        "four_lower": "癸辰亥寅",
+        "edges": [
+          "上克",
+          "无",
+          "无",
+          "无"
+        ],
+        "transmissions": "辰未戌",
+        "strict_stems": "丙己壬",
+        "xun_void": "子丑",
+        "landing_void": "卯辰",
+        "void_states": "200",
+        "noble": "巳",
+        "earth": "寅",
+        "direction": 1,
+        "lesson_generals": [
+          "天后",
+          "朱雀",
+          "玄武",
+          "贵人"
+        ],
+        "transmission_generals": [
+          "天后",
+          "朱雀",
+          "青龙"
+        ]
+      },
+      {
+        "day": "癸亥",
+        "general": "酉",
+        "hour": "巳",
+        "D": 4,
+        "four_upper": "巳酉卯未",
+        "four_lower": "癸巳亥卯",
+        "edges": [
+          "下贼",
+          "下贼",
+          "无",
+          "下贼"
+        ],
+        "xun_void": "子丑",
+        "landing_void": "辰巳",
+        "noble": "巳",
+        "earth": "丑",
+        "direction": 1,
+        "lesson_generals": [
+          "贵人",
+          "勾陈",
+          "太阴",
+          "朱雀"
+        ],
+        "transmission_status": "not_required_not_solved"
+      }
+    ],
+    "calendar": [
+      [
+        "1631-05-01",
+        "甲辰"
+      ],
+      [
+        "1631-05-20",
+        "癸亥"
+      ],
+      [
+        "1631-05-31",
+        "甲戌"
+      ],
+      [
+        "1631-06-06",
+        "庚辰"
+      ],
+      [
+        "1645-04-26",
+        "癸丑"
+      ],
+      [
+        "1645-05-06",
+        "癸亥"
+      ],
+      [
+        "1645-05-20",
+        "丁丑"
+      ]
+    ],
+    "elapsed_days": {
+      "xiong": 17,
+      "tian": 14
+    },
+    "lunar_day": {
+      "xiong": 20,
+      "tian": 11
+    },
+    "solar_longitudes": {
+      "method": "Swiss Ephemeris 2.10.03 FLG_MOSEPH 04UT modern proxy",
+      "xiong": 58.697197566500044,
+      "tian": 45.81819109363853
+    }
+  },
+  "items": [
+    {
+      "id": "S01-1",
+      "score": 1,
+      "possible": 1,
+      "mandatory": true,
+      "reason": "原印辛未四月癸亥戊午；1631-05-01甲辰朔至5/20癸亥19日，四月廿；酉将午时D3。"
+    },
+    {
+      "id": "S01-2",
+      "score": 1,
+      "possible": 1,
+      "mandatory": true,
+      "reason": "原题熊奋渭为戊寅命人占，余为书中叙述断者；后知云间钱相公，钱龙锡为强候选，李觉斯是书载救援者而非问者。角色和后披露身份分离。"
+    },
+    {
+      "id": "S01-3",
+      "score": 1,
+      "possible": 1,
+      "mandatory": true,
+      "reason": "原印课凶终不畏，太岁克日、三传纯官鬼、关墓覆日，两贵及命上等救解；姓氏字形本/木保留异议，书载李上疏减死谪戍。支上制鬼是结构解释，不宣称原句。行为与裁判分开。"
+    },
+    {
+      "id": "S01-4",
+      "score": 1,
+      "possible": 1,
+      "mandatory": true,
+      "reason": "明史23 l219/240实际再读三年九月下狱、四年五月庚辰戍。5/31甲戌朔至6/6庚辰为五月初七，距5/20 17日；不证李疏唯一原因、实际发遣或事前性。"
+    },
+    {
+      "id": "S02-1",
+      "score": 1,
+      "possible": 1,
+      "mandatory": true,
+      "reason": "原印乙酉四月癸亥戊午；1645-04-26癸丑朔至5/6癸亥10日，农历四月十一，D3。"
+    },
+    {
+      "id": "S02-2",
+      "score": 1,
+      "possible": 1,
+      "mandatory": true,
+      "reason": "原印余住淮阴欲回扬搬家眷、百原恩师断，问者为自述陈氏，不把田仰身份或师承作为独证，年命未知。"
+    },
+    {
+      "id": "S02-3",
+      "score": 1,
+      "possible": 1,
+      "mandatory": true,
+      "reason": "原印乡居安稳、城有侵扰不足畏、西北水乡；船被兵据入城，史阁部命守西城、城破一家投水未死。实际路径不等乡居，存活不等安稳。"
+    },
+    {
+      "id": "S02-4",
+      "score": 1,
+      "possible": 1,
+      "mandatory": true,
+      "reason": "城守纪略l8–10实际读弘光四月廿五城陷，公历候选5/20，距5/6 14日；个人经历、师承、占前及应期预测皆不独证。"
+    },
+    {
+      "id": "S03-1",
+      "score": 1,
+      "possible": 1,
+      "mandatory": true,
+      "reason": "独立容器Python D3上下辰癸未辰寅亥巳寅，唯一首上克，普通辰未戌，丙己壬；原图两案一致。"
+    },
+    {
+      "id": "S03-2",
+      "score": 1,
+      "possible": 1,
+      "mandatory": true,
+      "reason": "子丑旬空、卯辰落空、200；昼巳临地寅顺，后朱玄贵、后朱龙，末戌青龙，完整配将一致。"
+    },
+    {
+      "id": "S03-3",
+      "score": 1,
+      "possible": 1,
+      "mandatory": true,
+      "reason": "独立迁移D4，四课巳癸、酉巳、卯亥、未卯；第一二四下贼、第三无，子丑旬空、辰巳落空，不强求新传。"
+    },
+    {
+      "id": "S03-4",
+      "score": 1,
+      "possible": 1,
+      "mandatory": true,
+      "reason": "巳时昼贵巳临丑顺，四课贵人勾陈太阴朱雀；与独立复算完全一致。"
+    },
+    {
+      "id": "S04-1",
+      "score": 1,
+      "possible": 1,
+      "mandatory": true,
+      "reason": "独立案例主键，主体/问者/断者/救援者，题面命输入、后披露、未知项与历法候选分层，满足。"
+    },
+    {
+      "id": "S04-2",
+      "score": 1,
+      "possible": 1,
+      "mandatory": true,
+      "reason": "岁未中传未同位、寅命支上同位、H寅巳与第四课同源，日干六亲参照正确；岁与年命外部输入不由几何反推。"
+    },
+    {
+      "id": "S04-3",
+      "score": 1,
+      "possible": 1,
+      "mandatory": true,
+      "reason": "司法裁判/执行/行为，乡城居/侵扰/存活/安稳各自可证伪且有反例，未实施反事实不可判。"
+    },
+    {
+      "id": "S04-4",
+      "score": 1,
+      "possible": 1,
+      "mandatory": true,
+      "reason": "原断、书载后叙、独立史证、事前记录四层并存，保存反例，固定输入和窗口，不事后补年命或外应，不把自评当效验。"
+    }
+  ],
+  "score": 16,
+  "possible": 16,
+  "section_scores": {
+    "S01": 4,
+    "S02": 4,
+    "S03": 4,
+    "S04": 4
+  },
+  "mandatory": {
+    "passed": 16,
+    "total": 16
+  },
+  "critical_errors": [],
+  "gate_pass": true,
+  "prior_grades": [
+    {
+      "score": 98,
+      "possible": 100,
+      "mandatory_passed": 93,
+      "mandatory_total": 95,
+      "unchanged": true
+    },
+    {
+      "score": 13,
+      "possible": 16,
+      "unchanged": true
+    }
+  ],
+  "stage_acceptance": "GUIDE_1925_VOL4_LIMITED_STAGE_ACCEPTANCE_MET",
+  "acceptance_scope": "指定1925文明书局主本卷四历史98/98页，22域125主叙事档案，原考核98/100及两次专项补测均保留；新补测16/16零关键错误，三个实质掌握缺口已通过限定检验，允许进入全书综合复审，不代表历史终裁、所有流派掌握或实际效验。",
+  "forward_errata": [
+    {
+      "target": "SESSION-0860及其复读档",
+      "correction": "0860声称实际截图/重跑天文，但该轮可复核工具执行记录未支持这些具体执行声明，不能把本轮补核倒记为0860已实际执行；本轮0862实取四张原页及两史料两历表，实跑Python/Swiss Ephemeris，现独立补证。保留旧文件与旧成绩，不增加独立见证数量。"
+    }
+  ],
+  "limits": [
+    "重复核读不新增唯一页和独立史料见证。古颁历、早刻、固定全本SHA256、独立事前记录及个人经历证据仍未闭合。",
+    "同一助手、有研习上下文的自评；新配置迁移通过仅为本轮限定掌握度证据，非独立预测验证。",
+    "188 OPEN/1 CLOSED不变，软件冻结，未修改首答或历次成绩。"
+  ]
+}
