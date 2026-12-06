@@ -1,0 +1,1947 @@
+{
+  "schema": "DLR-GUIDE-1925-VOL4-CROSSBOOK-MASTERY-EXAM-R1",
+  "frozen_date": "2026-12-06",
+  "baseline_head": "b0b93c638672878e775778bb305feb7ef353650f",
+  "scope": "1925主本卷四98页、22专题、125主叙事的限定掌握抽检；25题100分，非全量规则考核、真实预测测试或严格盲测",
+  "framework": "study/GUIDE-1925-VOL4-KNOWLEDGE-FRAMEWORK-R1.json",
+  "rule_baseline": [
+    "study/JINZHEN-C1-RULE-INDEX-R1.json",
+    "study/JINZHEN-C2-RULE-INDEX-DELTA-R1.json",
+    "study/JINZHEN-C3-RULE-INDEX-DELTA-R1.json"
+  ],
+  "rule_policy": "按金针R1固定规则集进行明确指定的计算；古籍异法和未决保持候选；抽象输入不要求真实历法或实际事件；不得事后改规则求吻合。",
+  "sections": [
+    {
+      "id": "A",
+      "title": "课源、九宗门与形式复算",
+      "points": 20,
+      "cases": [
+        {
+          "id": "A01",
+          "question": "抽象壬申日，D=2。以子=0、天盘相对地盘顺移D，列四课上神及逐课上下克，按金针冻结九宗门取三传，并列严格旬遁与空态；说明为什么日干本体不能替换为寄宫五行。",
+          "points": 4,
+          "rubric": [
+            {
+              "id": "A01-1",
+              "criterion": "四课上神及真实下神",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "A01-2",
+              "criterion": "逐课克边与九门路径、三传",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "A01-3",
+              "criterion": "三传严格旬遁及旬落空分别计算",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "A01-4",
+              "criterion": "日干本体/寄宫区别及计算不等预测",
+              "points": 1,
+              "mandatory": false
+            }
+          ],
+          "domain_ids": [
+            "G1925-V4-D02",
+            "G1925-V4-D17"
+          ],
+          "case_ids": [
+            "G1925-V4-D02-C01",
+            "G1925-V4-D17-C01"
+          ],
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL4-DOMAIN-CROSSWALK-R1.json",
+            "study/GUIDE-1925-VOL4-COMPLETE-CASE-INDEX-R1.json",
+            "study/SESSION-0672-GUIDE-VOL4-GEOMANCY-CASE-CROSSBOOK-CALENDAR-NOBLE-R1.md",
+            "study/SESSION-0798-GUIDE-VOL4-SYSTEMATIC-REREAD-GEOMANCY-MARRIAGE-R1.md",
+            "study/SESSION-0773-GUIDE-VOL4-DEPARTURE-BAZHUAN-JUESI-NOBLEMAN-R1.md",
+            "study/SESSION-0774-GUIDE-VOL4-TRAVELLER-SHEHAI-DOUBLE-QUESTION-CALENDAR-R1.md",
+            "study/SESSION-0841-GUIDE-VOL4-MILITARY-END-DEPARTURE-ORIGINAL-REVIEW-R1.md"
+          ],
+          "rule_ids": [
+            "DLR-C1-R012",
+            "DLR-C3-R014",
+            "DLR-C3-R015",
+            "DLR-C3-R023",
+            "DLR-C1-R024",
+            "DLR-C1-R028"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0129",
+            "DLR-OPEN-0045",
+            "DLR-OPEN-0133",
+            "DLR-OPEN-0169"
+          ],
+          "input": {
+            "day": "壬申",
+            "D": 2
+          }
+        },
+        {
+          "id": "A02",
+          "question": "庚申日D=7，原题丑时。列四课和去重克边，判定八专结构与实际取传门类、三传；以冻结昼夜贵人表分别配三传将并说明采用哪套为题时输出，若原印异将怎么办。",
+          "points": 4,
+          "rubric": [
+            {
+              "id": "A02-1",
+              "criterion": "四课、重复克边及取传",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "A02-2",
+              "criterion": "两套贵人顺逆及三传将",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "A02-3",
+              "criterion": "原题丑时夜贵与原印昼贵分账",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "A02-4",
+              "criterion": "八专结构不自动等无克八专",
+              "points": 1,
+              "mandatory": true
+            }
+          ],
+          "domain_ids": [
+            "G1925-V4-D17"
+          ],
+          "case_ids": [
+            "G1925-V4-D17-C01"
+          ],
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL4-DOMAIN-CROSSWALK-R1.json",
+            "study/GUIDE-1925-VOL4-COMPLETE-CASE-INDEX-R1.json",
+            "study/SESSION-0773-GUIDE-VOL4-DEPARTURE-BAZHUAN-JUESI-NOBLEMAN-R1.md",
+            "study/SESSION-0774-GUIDE-VOL4-TRAVELLER-SHEHAI-DOUBLE-QUESTION-CALENDAR-R1.md",
+            "study/SESSION-0841-GUIDE-VOL4-MILITARY-END-DEPARTURE-ORIGINAL-REVIEW-R1.md"
+          ],
+          "rule_ids": [
+            "DLR-C3-R023",
+            "DLR-C1-R024",
+            "DLR-C1-R028"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0133",
+            "DLR-OPEN-0169"
+          ],
+          "input": {
+            "day": "庚申",
+            "D": 7,
+            "hour": "丑"
+          }
+        },
+        {
+          "id": "A03",
+          "question": "抽象丙子日D=0；另取甲子日D=4且只给普通相因初支亥。分别求三传、旬遁空态；证明普通相因前支旬空与后支落空的关系，给出为何伏吟刑传不能直接套该关系。",
+          "points": 4,
+          "rubric": [
+            {
+              "id": "A03-1",
+              "criterion": "丙子伏吟取传及旬遁空态",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "A03-2",
+              "criterion": "甲子D4相因及旬遁空态",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "A03-3",
+              "criterion": "H映射的恒等证明",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "A03-4",
+              "criterion": "伏吟刑传例外与天空区别",
+              "points": 1,
+              "mandatory": false
+            }
+          ],
+          "domain_ids": [
+            "G1925-V4-D08",
+            "G1925-V4-D16",
+            "G1925-V4-D19"
+          ],
+          "case_ids": [
+            "G1925-V4-D16-C12",
+            "G1925-V4-D19-C07"
+          ],
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL4-DOMAIN-CROSSWALK-R1.json",
+            "study/GUIDE-1925-VOL4-COMPLETE-CASE-INDEX-R1.json",
+            "study/SESSION-0770-GUIDE-VOL4-DONGSHENG-FUYIN-CALENDAR-AND-HISTORICAL-AUDIT-R1.md",
+            "study/SESSION-0772-GUIDE-VOL4-MILITARY-SECTION-ORIGINAL-REREAD-AND-PRINT-AUDIT-R1.md",
+            "study/SESSION-0841-GUIDE-VOL4-MILITARY-END-DEPARTURE-ORIGINAL-REVIEW-R1.md",
+            "study/SESSION-0785-GUIDE-VOL4-DISEASE-CHEN-FUYIN-GENERAL-AND-CALENDAR-R1.md",
+            "study/SESSION-0787-GUIDE-VOL4-DISEASE-EIGHT-CASE-SECTION-REVIEW-R1.md",
+            "study/SESSION-0844-GUIDE-VOL4-DISEASE-END-ANNUAL-OUTLOOK-ORIGINAL-REVIEW-R1.md"
+          ],
+          "rule_ids": [
+            "DLR-C3-R018",
+            "DLR-C3-R019",
+            "DLR-C3-R020",
+            "DLR-C3-R009",
+            "DLR-C3-R001",
+            "DLR-C3-R011",
+            "DLR-C2-R024",
+            "DLR-C3-R026",
+            "DLR-C2-R022",
+            "DLR-C3-R002"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0119",
+            "DLR-OPEN-0123",
+            "DLR-OPEN-0126",
+            "DLR-OPEN-0089",
+            "DLR-OPEN-0156",
+            "DLR-OPEN-0157",
+            "DLR-OPEN-0158",
+            "DLR-OPEN-0159",
+            "DLR-OPEN-0160",
+            "DLR-OPEN-0161",
+            "DLR-OPEN-0162",
+            "DLR-OPEN-0163",
+            "DLR-OPEN-0164",
+            "DLR-OPEN-0165",
+            "DLR-OPEN-0166",
+            "DLR-OPEN-0167",
+            "DLR-OPEN-0168",
+            "DLR-OPEN-0174",
+            "DLR-OPEN-0175",
+            "DLR-OPEN-0176",
+            "DLR-OPEN-0177",
+            "DLR-OPEN-0178",
+            "DLR-OPEN-0179",
+            "DLR-OPEN-0180",
+            "DLR-OPEN-0181"
+          ],
+          "input": {
+            "cases": [
+              {
+                "day": "丙子",
+                "D": 0
+              },
+              {
+                "day": "甲子",
+                "D": 4,
+                "first": "亥",
+                "ordinary_chain_only": true
+              }
+            ]
+          }
+        },
+        {
+          "id": "A04",
+          "question": "乙酉日未时，题设现代太阳黄经从329.96°至330.04°跨雨水。按冻结定气月将表列两候选月将、D、四课、九门三传及空态。若没有分钟与古颁历，可否唯一裁定古案？",
+          "points": 4,
+          "rubric": [
+            {
+              "id": "A04-1",
+              "criterion": "两月将和D、四课",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "A04-2",
+              "criterion": "各门类和三传",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "A04-3",
+              "criterion": "两组空态",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "A04-4",
+              "criterion": "古时制及原印候选独立保存",
+              "points": 1,
+              "mandatory": true
+            }
+          ],
+          "domain_ids": [
+            "G1925-V4-D20"
+          ],
+          "case_ids": [
+            "G1925-V4-D20-C01"
+          ],
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL4-DOMAIN-CROSSWALK-R1.json",
+            "study/GUIDE-1925-VOL4-COMPLETE-CASE-INDEX-R1.json",
+            "study/SESSION-0788-GUIDE-VOL4-ANNUAL-OUTLOOK-RAINWATER-BOUNDARY-R1.md",
+            "study/SESSION-0789-GUIDE-VOL4-RESPONSE-TIMING-KNOCK-EXTERNAL-CUE-R1.md",
+            "study/SESSION-0844-GUIDE-VOL4-DISEASE-END-ANNUAL-OUTLOOK-ORIGINAL-REVIEW-R1.md"
+          ],
+          "rule_ids": [
+            "DLR-C1-R009",
+            "DLR-C3-R001",
+            "DLR-C3-R008"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0182",
+            "DLR-OPEN-0144"
+          ],
+          "input": {
+            "day": "乙酉",
+            "hour": "未",
+            "longitude_range": [
+              329.96,
+              330.04
+            ]
+          }
+        },
+        {
+          "id": "A05",
+          "question": "抽象丁亥D3无直接克、无遥克；按柔日昴星推三传及空态。旧印初丑、太常，中戌、末寅；比较两传序的六亲与炎上条件，并说明原印、后校与复算何者可保留。",
+          "points": 4,
+          "rubric": [
+            {
+              "id": "A05-1",
+              "criterion": "柔昴星坐标、三传",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "A05-2",
+              "criterion": "旬落空及初传六亲差异",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "A05-3",
+              "criterion": "炎上条件及原印与算法冲突",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "A05-4",
+              "criterion": "保留原印和候选，不称错课正断",
+              "points": 1,
+              "mandatory": true
+            }
+          ],
+          "domain_ids": [
+            "G1925-V4-D16"
+          ],
+          "case_ids": [
+            "G1925-V4-D16-C13"
+          ],
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL4-DOMAIN-CROSSWALK-R1.json",
+            "study/GUIDE-1925-VOL4-COMPLETE-CASE-INDEX-R1.json",
+            "study/SESSION-0771-GUIDE-VOL4-CHENG-XIANGYUN-MAOXING-AND-CALENDAR-BOUNDARY-R1.md",
+            "study/SESSION-0772-GUIDE-VOL4-MILITARY-SECTION-ORIGINAL-REREAD-AND-PRINT-AUDIT-R1.md",
+            "study/SESSION-0841-GUIDE-VOL4-MILITARY-END-DEPARTURE-ORIGINAL-REVIEW-R1.md"
+          ],
+          "rule_ids": [
+            "DLR-C3-R001",
+            "DLR-C3-R011",
+            "DLR-C2-R024"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0156",
+            "DLR-OPEN-0157",
+            "DLR-OPEN-0158",
+            "DLR-OPEN-0159",
+            "DLR-OPEN-0160",
+            "DLR-OPEN-0161",
+            "DLR-OPEN-0162",
+            "DLR-OPEN-0163",
+            "DLR-OPEN-0164",
+            "DLR-OPEN-0165",
+            "DLR-OPEN-0166",
+            "DLR-OPEN-0167",
+            "DLR-OPEN-0168"
+          ],
+          "input": {
+            "day": "丁亥",
+            "D": 3,
+            "printed_transmissions": "丑戌寅"
+          }
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "类神、参照和跨占类迁移",
+      "points": 16,
+      "cases": [
+        {
+          "id": "B01",
+          "question": "以甲申D3三条不同叙事（天时、考试、仕官）为比较对象，列四课并复算三传。解释同日柱/D能确定什么、不能确定什么；分别冻结三类问题的目标和独立反馈；何种额外输入才可检验一课多断？",
+          "points": 4,
+          "rubric": [
+            {
+              "id": "B01-1",
+              "criterion": "四课、门类与三传",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "B01-2",
+              "criterion": "几何/完整输入区分",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "B01-3",
+              "criterion": "三类不同目标及反馈",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "B01-4",
+              "criterion": "事前额外输入、规则和选择机制",
+              "points": 1,
+              "mandatory": true
+            }
+          ],
+          "domain_ids": [
+            "G1925-V4-D01",
+            "G1925-V4-D05",
+            "G1925-V4-D08"
+          ],
+          "case_ids": [
+            "G1925-V4-D01-C03",
+            "G1925-V4-D05-C01",
+            "G1925-V4-OFF-01"
+          ],
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL4-DOMAIN-CROSSWALK-R1.json",
+            "study/GUIDE-1925-VOL4-COMPLETE-CASE-INDEX-R1.json",
+            "study/SESSION-0667-GUIDE-VOL4-SECOND-REVIEW-THIRD-SNOW-CASE-R1.md",
+            "study/SESSION-0797-GUIDE-VOL4-SYSTEMATIC-REREAD-WEATHER-R1.md",
+            "study/SESSION-0680-GUIDE-VOL4-EXAM-FIRST-CASE-CALENDAR-NOBLE-R1.md",
+            "study/SESSION-0801-GUIDE-VOL4-SYSTEMATIC-REREAD-EXAM-MULTIQUESTION-R1.md",
+            "study/SESSION-0692-GUIDE-VOL4-METROPOLITAN-SYNTHESIS-OFFICIAL-MIN-R1.md",
+            "study/SESSION-0807-GUIDE-VOL4-SYSTEMATIC-REREAD-METROPOLITAN-MATRIX-OFFICIAL-MIN-YANG-R1.md"
+          ],
+          "rule_ids": [
+            "DLR-C3-R004",
+            "DLR-C3-R005",
+            "DLR-C3-R008",
+            "DLR-C3-R022",
+            "DLR-C3-R012",
+            "DLR-C3-R001",
+            "DLR-C3-R018",
+            "DLR-C3-R019",
+            "DLR-C3-R020",
+            "DLR-C3-R009"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0129",
+            "DLR-OPEN-0093",
+            "DLR-OPEN-0119",
+            "DLR-OPEN-0123",
+            "DLR-OPEN-0126",
+            "DLR-OPEN-0089"
+          ],
+          "input": {
+            "day": "甲申",
+            "D": 3
+          }
+        },
+        {
+          "id": "B02",
+          "question": "局部乙日，天盘酉乘六合临地辰；分别说明日干本体、寄宫、天支、地宫及将本体的五行和有向关系。地理案与婚姻案何时应换主体参照？不能把某宫的物象直接变成结果的理由是什么？",
+          "points": 4,
+          "rubric": [
+            {
+              "id": "B02-1",
+              "criterion": "五个参照及五行",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "B02-2",
+              "criterion": "有向生克关系",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "B02-3",
+              "criterion": "地理/婚姻主体、目标与候选",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "B02-4",
+              "criterion": "类象不等现实结果",
+              "points": 1,
+              "mandatory": false
+            }
+          ],
+          "domain_ids": [
+            "G1925-V4-D02",
+            "G1925-V4-D03"
+          ],
+          "case_ids": [
+            "G1925-V4-D02-C01",
+            "G1925-V4-D03-C01"
+          ],
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL4-DOMAIN-CROSSWALK-R1.json",
+            "study/GUIDE-1925-VOL4-COMPLETE-CASE-INDEX-R1.json",
+            "study/SESSION-0672-GUIDE-VOL4-GEOMANCY-CASE-CROSSBOOK-CALENDAR-NOBLE-R1.md",
+            "study/SESSION-0798-GUIDE-VOL4-SYSTEMATIC-REREAD-GEOMANCY-MARRIAGE-R1.md",
+            "study/SESSION-0673-GUIDE-VOL4-GEOMANCY-REVIEW-MARRIAGE-REMARRIAGE-R1.md"
+          ],
+          "rule_ids": [
+            "DLR-C1-R012",
+            "DLR-C3-R014",
+            "DLR-C3-R015",
+            "DLR-C2-R001",
+            "DLR-C3-R001",
+            "DLR-C3-R002"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0129",
+            "DLR-OPEN-0045",
+            "DLR-OPEN-0132"
+          ],
+          "input": {
+            "local_only": true,
+            "stem": "乙",
+            "heaven": "酉",
+            "earth": "辰",
+            "general": "六合"
+          }
+        },
+        {
+          "id": "B03",
+          "question": "己酉日D3，原叙先问疾病，后来提供三位儿媳已孕及三命。比较日干土胎水土同行、火土同行、日支金胎三口径及所在课传；说明哪部分是已知信息、哪部分须未来验证。只讨论历史符号，不预测真实胎产。",
+          "points": 4,
+          "rubric": [
+            {
+              "id": "B03-1",
+              "criterion": "三个胎支及落点",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "B03-2",
+              "criterion": "土胎参照与日支参照分立",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "B03-3",
+              "criterion": "三孕与年命追加信息分账",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "B03-4",
+              "criterion": "无独立事前和逐主体反馈，不作现实预测",
+              "points": 1,
+              "mandatory": true
+            }
+          ],
+          "domain_ids": [
+            "G1925-V4-D04",
+            "G1925-V4-D19"
+          ],
+          "case_ids": [
+            "G1925-V4-D19-C02",
+            "G1925-V4-D04-C02"
+          ],
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL4-DOMAIN-CROSSWALK-R1.json",
+            "study/GUIDE-1925-VOL4-COMPLETE-CASE-INDEX-R1.json",
+            "study/SESSION-0780-GUIDE-VOL4-DISEASE-ZHANG-MULTI-SUBJECT-ANNUAL-AGE-R1.md",
+            "study/SESSION-0787-GUIDE-VOL4-DISEASE-EIGHT-CASE-SECTION-REVIEW-R1.md",
+            "study/SESSION-0843-GUIDE-VOL4-DISEASE-FIRST-FIVE-ORIGINAL-REVIEW-R1.md",
+            "study/SESSION-0675-GUIDE-VOL4-PREGNANCY-REVIEW-FU-FUYIN-CALENDAR-R1.md",
+            "study/SESSION-0799-GUIDE-VOL4-SYSTEMATIC-REREAD-PREGNANCY-FIRST-THREE-R1.md"
+          ],
+          "rule_ids": [
+            "DLR-C3-R016",
+            "DLR-C3-R017",
+            "DLR-C2-R022",
+            "DLR-C3-R026",
+            "DLR-C3-R002"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0070",
+            "DLR-OPEN-0072",
+            "DLR-OPEN-0174",
+            "DLR-OPEN-0175",
+            "DLR-OPEN-0176",
+            "DLR-OPEN-0177",
+            "DLR-OPEN-0178",
+            "DLR-OPEN-0179",
+            "DLR-OPEN-0180",
+            "DLR-OPEN-0181"
+          ],
+          "input": {
+            "day": "己酉",
+            "D": 3
+          }
+        },
+        {
+          "id": "B04",
+          "question": "壬戌D9原印占父、后本占女。分别列父母和子孙类神的五行及四课三传中相应支候选，比较日马和岁马（年支辰）；解释为什么相同三传不证明占父女可互换。",
+          "points": 4,
+          "rubric": [
+            {
+              "id": "B04-1",
+              "criterion": "父母与子孙五行及位置候选",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "B04-2",
+              "criterion": "日马与岁马来源及位置",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "B04-3",
+              "criterion": "角色异文改变被占者",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "B04-4",
+              "criterion": "不按反馈倒选异文",
+              "points": 1,
+              "mandatory": false
+            }
+          ],
+          "domain_ids": [
+            "G1925-V4-D18",
+            "G1925-V4-D19"
+          ],
+          "case_ids": [
+            "G1925-V4-D18-C02"
+          ],
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL4-DOMAIN-CROSSWALK-R1.json",
+            "study/GUIDE-1925-VOL4-COMPLETE-CASE-INDEX-R1.json",
+            "study/SESSION-0775-GUIDE-VOL4-NI-ZIXUAN-TRAVELLER-KINSHIP-VARIANT-R1.md",
+            "study/SESSION-0778-GUIDE-VOL4-TRAVELLER-SECTION-REREAD-TIME-SELECTION-R1.md",
+            "study/SESSION-0842-GUIDE-VOL4-TRAVELLER-ORIGINAL-REVIEW-R1.md"
+          ],
+          "rule_ids": [
+            "DLR-C3-R023",
+            "DLR-C3-R008",
+            "DLR-C3-R002",
+            "DLR-C3-R026",
+            "DLR-C2-R022"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0170",
+            "DLR-OPEN-0171",
+            "DLR-OPEN-0172",
+            "DLR-OPEN-0173",
+            "DLR-OPEN-0174",
+            "DLR-OPEN-0175",
+            "DLR-OPEN-0176",
+            "DLR-OPEN-0177",
+            "DLR-OPEN-0178",
+            "DLR-OPEN-0179",
+            "DLR-OPEN-0180",
+            "DLR-OPEN-0181"
+          ],
+          "input": {
+            "day": "壬戌",
+            "D": 9,
+            "year_branch": "辰",
+            "transmissions": "巳寅亥"
+          }
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "功名、官职及司法事件阶段",
+      "points": 16,
+      "cases": [
+        {
+          "id": "C01",
+          "question": "孙兴功叙事中两人报时不同，一条反馈为正式名次，另一为副卷；会试蒋案多个主体共享旧盘。建立包含报时、原图、候选传、考生、名次/类别和后续任官的数据模型；说明主叙事、配置、个人问事及反馈数的区别。",
+          "points": 4,
+          "rubric": [
+            {
+              "id": "C01-1",
+              "criterion": "报时与配置绑定",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "C01-2",
+              "criterion": "主体与结果类别绑定",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "C01-3",
+              "criterion": "主案与多配置不重复计数",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "C01-4",
+              "criterion": "正式录取及任官另目标，不造名次",
+              "points": 1,
+              "mandatory": true
+            }
+          ],
+          "domain_ids": [
+            "G1925-V4-D06",
+            "G1925-V4-D07"
+          ],
+          "case_ids": [
+            "G1925-V4-D06-C02",
+            "G1925-V4-D07-C06"
+          ],
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL4-DOMAIN-CROSSWALK-R1.json",
+            "study/GUIDE-1925-VOL4-COMPLETE-CASE-INDEX-R1.json",
+            "study/SESSION-0683-GUIDE-VOL4-PROVINCIAL-REVIEW-SUN-TWO-HOURS-R1.md",
+            "study/SESSION-0803-GUIDE-VOL4-SYSTEMATIC-REREAD-PROVINCIAL-CLOSURE-METROPOLITAN-R1.md",
+            "study/SESSION-0690-GUIDE-VOL4-METROPOLITAN-LIU-MUTUAL-EXTINCTION-R1.md",
+            "study/SESSION-0806-GUIDE-VOL4-SYSTEMATIC-REREAD-METROPOLITAN-LIU-WU-R1.md",
+            "study/SESSION-0807-GUIDE-VOL4-SYSTEMATIC-REREAD-METROPOLITAN-MATRIX-OFFICIAL-MIN-YANG-R1.md",
+            "study/SESSION-0804-GUIDE-VOL4-SYSTEMATIC-REREAD-METROPOLITAN-ZHOU-GONG-R1.md"
+          ],
+          "rule_ids": [
+            "DLR-C1-R008",
+            "DLR-C3-R022",
+            "DLR-C3-R002",
+            "DLR-C3-R011",
+            "DLR-C2-R030"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0089",
+            "DLR-OPEN-0093"
+          ]
+        },
+        {
+          "id": "C02",
+          "question": "闵总宪升任、钦差洪半石拈差、沈云生回奏及后官职三案，分别冻结事件目标、时间锚、已知身份、可观察反馈和独立史证；解释禄马或文书符号为何不能把任命、履职、批复、执行混成一事。",
+          "points": 4,
+          "rubric": [
+            {
+              "id": "C02-1",
+              "criterion": "三案不同的事件目标",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "C02-2",
+              "criterion": "时间锚、背景与可观察结果",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "C02-3",
+              "criterion": "独立史证和书内反馈区分",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "C02-4",
+              "criterion": "禄马文书的条件与解释边界",
+              "points": 1,
+              "mandatory": false
+            }
+          ],
+          "domain_ids": [
+            "G1925-V4-D08",
+            "G1925-V4-D09",
+            "G1925-V4-D10"
+          ],
+          "case_ids": [
+            "G1925-V4-OFF-01",
+            "G1925-V4-COM-01",
+            "G1925-V4-MEM-08"
+          ],
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL4-DOMAIN-CROSSWALK-R1.json",
+            "study/GUIDE-1925-VOL4-COMPLETE-CASE-INDEX-R1.json",
+            "study/SESSION-0692-GUIDE-VOL4-METROPOLITAN-SYNTHESIS-OFFICIAL-MIN-R1.md",
+            "study/SESSION-0807-GUIDE-VOL4-SYSTEMATIC-REREAD-METROPOLITAN-MATRIX-OFFICIAL-MIN-YANG-R1.md",
+            "study/SESSION-0729-GUIDE-VOL4-COMMISSION-HONG-LU-HORSE-R1.md",
+            "study/SESSION-0825-GUIDE-VOL4-SYSTEMATIC-REREAD-RECOVERY-KOU-HONG-R1.md",
+            "study/SESSION-0738-GUIDE-VOL4-MEMORIAL-SHEN-CAST-SEAL-CROSS-LU-R1.md",
+            "study/SESSION-0830-GUIDE-VOL4-SHEN-SUN-MEMORIAL-AUDIT-PARTIAL-R1.md",
+            "study/SESSION-0835-GUIDE-VOL4-ORIGINAL-RECOVERY-SHENG-ZHOU-QIAN-R1.md"
+          ],
+          "rule_ids": [
+            "DLR-C3-R018",
+            "DLR-C3-R019",
+            "DLR-C3-R020",
+            "DLR-C3-R009",
+            "DLR-C2-R014",
+            "DLR-C3-R001",
+            "DLR-C3-R025"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0119",
+            "DLR-OPEN-0123",
+            "DLR-OPEN-0126",
+            "DLR-OPEN-0089",
+            "DLR-OPEN-0093"
+          ]
+        },
+        {
+          "id": "C03",
+          "question": "冯允升与戚司宗乙未D7原题月不同，五月及六月热审为书载反馈；已知明代热审存在制度时窗。复算四课三传，区分本命子之上神与本命未本支；给出不借用课盘的对照基线和缺失证据。",
+          "points": 4,
+          "rubric": [
+            {
+              "id": "C03-1",
+              "criterion": "四课及比/贼克路径、三传",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "C03-2",
+              "criterion": "两种命支参照",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "C03-3",
+              "criterion": "制度时间窗基线及目标匹配",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "C03-4",
+              "criterion": "无同期事前原记、分母及完整结局",
+              "points": 1,
+              "mandatory": true
+            }
+          ],
+          "domain_ids": [
+            "G1925-V4-D11"
+          ],
+          "case_ids": [
+            "G1925-V4-D11-C02",
+            "G1925-V4-D11-C06"
+          ],
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL4-DOMAIN-CROSSWALK-R1.json",
+            "study/GUIDE-1925-VOL4-COMPLETE-CASE-INDEX-R1.json",
+            "study/SESSION-0743-GUIDE-VOL4-LITIGATION-FENG-PARDON-SAME-CHART-R1.md",
+            "study/SESSION-0753-GUIDE-VOL4-LITIGATION-THIRTEEN-CASE-SECTION-REVIEW-R1.md",
+            "study/SESSION-0831-GUIDE-VOL4-LITIGATION-ZHANG-FENG-HISTORICAL-AUDIT-PARTIAL-R1.md",
+            "study/SESSION-0833-GUIDE-VOL4-ZHOU-QI-HOT-REVIEW-BASELINE-AUDIT-PARTIAL-R1.md",
+            "study/SESSION-0835-GUIDE-VOL4-ORIGINAL-RECOVERY-SHENG-ZHOU-QIAN-R1.md",
+            "study/SESSION-0745-GUIDE-VOL4-LITIGATION-WANG-ZHOU-QI-SAME-CHART-R1.md"
+          ],
+          "rule_ids": [
+            "DLR-C3-R025",
+            "DLR-C3-R009",
+            "DLR-C3-R011"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0138",
+            "DLR-OPEN-0145",
+            "DLR-OPEN-0146",
+            "DLR-OPEN-0147",
+            "DLR-OPEN-0148",
+            "DLR-OPEN-0149",
+            "DLR-OPEN-0150",
+            "DLR-OPEN-0151",
+            "DLR-OPEN-0152",
+            "DLR-OPEN-0189"
+          ],
+          "input": {
+            "day": "乙未",
+            "D": 7,
+            "life_branches": [
+              "子",
+              "未"
+            ]
+          }
+        },
+        {
+          "id": "C04",
+          "question": "张凤翔、王承曾、盛顺白三个公讼叙事有跨页反馈错归、命逮与实际拘系缺环、战乱脱归与辨雪区别。分别设计可以证伪的事件记录和史料核查步骤；何时只能判未证而不能认定伪造？",
+          "points": 4,
+          "rubric": [
+            {
+              "id": "C04-1",
+              "criterion": "三案各自反馈归属及程序节点",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "C04-2",
+              "criterion": "明确可证伪命题和独立材料",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "C04-3",
+              "criterion": "冲突/未知/缺失分级",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "C04-4",
+              "criterion": "不推作者动机、不作现实裁判",
+              "points": 1,
+              "mandatory": true
+            }
+          ],
+          "domain_ids": [
+            "G1925-V4-D11"
+          ],
+          "case_ids": [
+            "G1925-V4-D11-C01",
+            "G1925-V4-D11-C04",
+            "G1925-V4-D11-C09"
+          ],
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL4-DOMAIN-CROSSWALK-R1.json",
+            "study/GUIDE-1925-VOL4-COMPLETE-CASE-INDEX-R1.json",
+            "study/SESSION-0742-GUIDE-VOL4-LITIGATION-ZHANG-FENGXIANG-PARDON-R1.md",
+            "study/SESSION-0753-GUIDE-VOL4-LITIGATION-THIRTEEN-CASE-SECTION-REVIEW-R1.md",
+            "study/SESSION-0831-GUIDE-VOL4-LITIGATION-ZHANG-FENG-HISTORICAL-AUDIT-PARTIAL-R1.md",
+            "study/SESSION-0835-GUIDE-VOL4-ORIGINAL-RECOVERY-SHENG-ZHOU-QIAN-R1.md",
+            "study/SESSION-0745-GUIDE-VOL4-LITIGATION-WANG-ZHOU-QI-SAME-CHART-R1.md",
+            "study/SESSION-0832-GUIDE-VOL4-CHEN-WANG-LITIGATION-HISTORICAL-AUDIT-PARTIAL-R1.md",
+            "study/SESSION-0748-GUIDE-VOL4-LITIGATION-SHENG-ZHOU-SAME-CHART-LIFE-R1.md"
+          ],
+          "rule_ids": [
+            "DLR-C3-R025",
+            "DLR-C3-R009",
+            "DLR-C3-R011"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0138",
+            "DLR-OPEN-0145",
+            "DLR-OPEN-0146",
+            "DLR-OPEN-0147",
+            "DLR-OPEN-0148",
+            "DLR-OPEN-0149",
+            "DLR-OPEN-0150",
+            "DLR-OPEN-0151",
+            "DLR-OPEN-0152",
+            "DLR-OPEN-0189"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "title": "历法、异文及历史反馈",
+      "points": 16,
+      "cases": [
+        {
+          "id": "D01",
+          "question": "王怀荫失马案原印二日内、后三日；另本三日内/后。若癸卯日为t0，乙巳为填实候选，列含首日和排首日计数；区别日马巳、固定午、午阴丑，说明地点、时间与物类分别需要什么反馈。",
+          "points": 4,
+          "rubric": [
+            {
+              "id": "D01-1",
+              "criterion": "乙巳距日及两计数口径",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "D01-2",
+              "criterion": "三类神来源与不可择优",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "D01-3",
+              "criterion": "二/三、日内/日后异文分账",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "D01-4",
+              "criterion": "未独立测量或归期不升级精度",
+              "points": 1,
+              "mandatory": true
+            }
+          ],
+          "domain_ids": [
+            "G1925-V4-D12"
+          ],
+          "case_ids": [
+            "G1925-V4-D12-C01"
+          ],
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL4-DOMAIN-CROSSWALK-R1.json",
+            "study/GUIDE-1925-VOL4-COMPLETE-CASE-INDEX-R1.json",
+            "study/SESSION-0754-GUIDE-VOL4-LOST-HORSE-PROVISIONAL-TEXT-R1.md",
+            "study/SESSION-0755-GUIDE-LOST-HORSE-CROSS-TEXT-CLASSIFIER-R1.md",
+            "study/SESSION-0758-GUIDE-VOL4-ESCAPE-CASE-DISTANCE-AND-TIME-R1.md",
+            "study/SESSION-0837-GUIDE-VOL4-LOST-THEFT-RETREAT-ORIGINAL-REVIEW-R1.md"
+          ],
+          "rule_ids": [
+            "DLR-C3-R008",
+            "DLR-C3-R003",
+            "DLR-C3-R012"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0153"
+          ],
+          "input": {
+            "day": "癸卯",
+            "D": 7
+          }
+        },
+        {
+          "id": "D02",
+          "question": "丽天僧丙寅D7原印涉害周遍且四课配将混合；按冻结规则求克边和取传，区分周遍标签、唯一同比与天将版本；说明为何偶占叙事不能证明现实罪责。",
+          "points": 4,
+          "rubric": [
+            {
+              "id": "D02-1",
+              "criterion": "四课及三上克、比用路径",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "D02-2",
+              "criterion": "三传、旬落空",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "D02-3",
+              "criterion": "周遍宽狭和原昼夜混配",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "D02-4",
+              "criterion": "历史角色不作现实归责",
+              "points": 1,
+              "mandatory": true
+            }
+          ],
+          "domain_ids": [
+            "G1925-V4-D13"
+          ],
+          "case_ids": [
+            "G1925-V4-D13-C01"
+          ],
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL4-DOMAIN-CROSSWALK-R1.json",
+            "study/GUIDE-1925-VOL4-COMPLETE-CASE-INDEX-R1.json",
+            "study/SESSION-0756-GUIDE-VOL4-THEFT-LITIAN-PROVISIONAL-CROSSBOOK-R1.md",
+            "study/SESSION-0758-GUIDE-VOL4-ESCAPE-CASE-DISTANCE-AND-TIME-R1.md",
+            "study/SESSION-0837-GUIDE-VOL4-LOST-THEFT-RETREAT-ORIGINAL-REVIEW-R1.md"
+          ],
+          "rule_ids": [
+            "DLR-C3-R002",
+            "DLR-C2-R024",
+            "DLR-C3-R011"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0141",
+            "DLR-OPEN-0154"
+          ],
+          "input": {
+            "day": "丙寅",
+            "D": 7
+          }
+        },
+        {
+          "id": "D03",
+          "question": "田百原代陈氏与熊奋渭代钱龙锡同癸亥D3。复算四课及三传，解释支上制鬼与三传六亲，并区分归隐、实际行为、幸存与免死减刑；比较其年份、主体、问事及反馈。",
+          "points": 4,
+          "rubric": [
+            {
+              "id": "D03-1",
+              "criterion": "四课、唯一上克与三传",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "D03-2",
+              "criterion": "支上与三传五行六亲关系",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "D03-3",
+              "criterion": "两类不同问题和反馈",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "D03-4",
+              "criterion": "不把几何一致变成现实安全结论",
+              "points": 1,
+              "mandatory": true
+            }
+          ],
+          "domain_ids": [
+            "G1925-V4-D14",
+            "G1925-V4-D11"
+          ],
+          "case_ids": [
+            "G1925-V4-D14-C02",
+            "G1925-V4-D11-C13"
+          ],
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL4-DOMAIN-CROSSWALK-R1.json",
+            "study/GUIDE-1925-VOL4-COMPLETE-CASE-INDEX-R1.json",
+            "study/SESSION-0757-GUIDE-VOL4-ORIGINAL-RECOVERY-RETREAT-R1.md",
+            "study/SESSION-0758-GUIDE-VOL4-ESCAPE-CASE-DISTANCE-AND-TIME-R1.md",
+            "study/SESSION-0837-GUIDE-VOL4-LOST-THEFT-RETREAT-ORIGINAL-REVIEW-R1.md",
+            "study/SESSION-0752-GUIDE-VOL4-LITIGATION-XIONG-QIAN-RESCUE-R1.md",
+            "study/SESSION-0753-GUIDE-VOL4-LITIGATION-THIRTEEN-CASE-SECTION-REVIEW-R1.md",
+            "study/SESSION-0836-GUIDE-VOL4-CHEN-LI-XIONG-LITIGATION-ORIGINAL-REVIEW-R1.md"
+          ],
+          "rule_ids": [
+            "DLR-C2-R024",
+            "DLR-C3-R001",
+            "DLR-C3-R011",
+            "DLR-C3-R025",
+            "DLR-C3-R009"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0139",
+            "DLR-OPEN-0154",
+            "DLR-OPEN-0138",
+            "DLR-OPEN-0145",
+            "DLR-OPEN-0146",
+            "DLR-OPEN-0147",
+            "DLR-OPEN-0148",
+            "DLR-OPEN-0149",
+            "DLR-OPEN-0150",
+            "DLR-OPEN-0151",
+            "DLR-OPEN-0152",
+            "DLR-OPEN-0189"
+          ],
+          "input": {
+            "day": "癸亥",
+            "D": 3
+          }
+        },
+        {
+          "id": "D04",
+          "question": "逃亡旧案取两个数4、8，原文称相乘得48；给出真正乘积、拼接及倒序候选，说明需哪些规则才能先验确定算法及单位。原断丙丁日，乙酉起、后四日反馈：两种常用计日是否相符？只审计文本。",
+          "points": 4,
+          "rubric": [
+            {
+              "id": "D04-1",
+              "criterion": "乘积与双向拼接区别",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "D04-2",
+              "criterion": "起点、尺度、单位和选择规则",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "D04-3",
+              "criterion": "两种计日干支及与丙丁比较",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "D04-4",
+              "criterion": "书内反馈不是独立定位、不得作现实建议",
+              "points": 1,
+              "mandatory": true
+            }
+          ],
+          "domain_ids": [
+            "G1925-V4-D15"
+          ],
+          "case_ids": [
+            "G1925-V4-D15-C01"
+          ],
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL4-DOMAIN-CROSSWALK-R1.json",
+            "study/GUIDE-1925-VOL4-COMPLETE-CASE-INDEX-R1.json",
+            "study/SESSION-0758-GUIDE-VOL4-ESCAPE-CASE-DISTANCE-AND-TIME-R1.md",
+            "study/SESSION-0768-GUIDE-VOL4-ZEZHOU-CASE-AND-SOLAR-GENERAL-CORRECTION-R1.md",
+            "study/SESSION-0838-GUIDE-VOL4-ESCAPE-MILITARY-ORIGINAL-REVIEW-R1.md",
+            "study/SESSION-0840-GUIDE-VOL4-MILITARY-SEVEN-TEN-ORIGINAL-REVIEW-R1.md"
+          ],
+          "rule_ids": [
+            "DLR-C3-R012",
+            "DLR-C3-R008",
+            "DLR-C3-R011"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0140",
+            "DLR-OPEN-0155"
+          ],
+          "input": {
+            "day": "乙酉",
+            "numbers": [
+              4,
+              8
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "title": "时序、复占与外应",
+      "points": 16,
+      "cases": [
+        {
+          "id": "E01",
+          "question": "兵问旧案题戊午、图丙午，给定D4。分别复算四课与三传，分析题月不含戊午和图日晚于史载事件的两种冲突。再比较戴洋旧案复断与真正隔离答案的测试。",
+          "points": 4,
+          "rubric": [
+            {
+              "id": "E01-1",
+              "criterion": "两组计算与门类",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "E01-2",
+              "criterion": "题图和日历冲突分开",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "E01-3",
+              "criterion": "历史事件、消息时间与起占时间区分",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "E01-4",
+              "criterion": "旧案复断不是受控盲测",
+              "points": 1,
+              "mandatory": true
+            }
+          ],
+          "domain_ids": [
+            "G1925-V4-D16"
+          ],
+          "case_ids": [
+            "G1925-V4-D16-C02",
+            "G1925-V4-D16-C06"
+          ],
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL4-DOMAIN-CROSSWALK-R1.json",
+            "study/GUIDE-1925-VOL4-COMPLETE-CASE-INDEX-R1.json",
+            "study/SESSION-0760-GUIDE-VOL4-GAO-JIE-TITLE-CHART-CHRONOLOGY-R1.md",
+            "study/SESSION-0772-GUIDE-VOL4-MILITARY-SECTION-ORIGINAL-REREAD-AND-PRINT-AUDIT-R1.md",
+            "study/SESSION-0838-GUIDE-VOL4-ESCAPE-MILITARY-ORIGINAL-REVIEW-R1.md",
+            "study/SESSION-0764-GUIDE-VOL4-DAI-YANG-RETROSPECTIVE-RECONSTRUCTION-R1.md",
+            "study/SESSION-0839-GUIDE-VOL4-MILITARY-FOURTH-FIFTH-RETROSPECTIVE-REVIEW-R1.md"
+          ],
+          "rule_ids": [
+            "DLR-C3-R001",
+            "DLR-C3-R011",
+            "DLR-C2-R024"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0156",
+            "DLR-OPEN-0157",
+            "DLR-OPEN-0158",
+            "DLR-OPEN-0159",
+            "DLR-OPEN-0160",
+            "DLR-OPEN-0161",
+            "DLR-OPEN-0162",
+            "DLR-OPEN-0163",
+            "DLR-OPEN-0164",
+            "DLR-OPEN-0165",
+            "DLR-OPEN-0166",
+            "DLR-OPEN-0167",
+            "DLR-OPEN-0168"
+          ],
+          "input": {
+            "cases": [
+              {
+                "day": "戊午",
+                "D": 4
+              },
+              {
+                "day": "丙午",
+                "D": 4
+              }
+            ]
+          }
+        },
+        {
+          "id": "E02",
+          "question": "刘公汉式行人首问无到达反馈、另问复任有反馈；倪案断丙寅记寅，李案断九月节后子丑记九月，庄案断及书载均丙戌。制定四案的归期反馈精度分级，不把具体日期从历表反补。",
+          "points": 4,
+          "rubric": [
+            {
+              "id": "E02-1",
+              "criterion": "无反馈与其他问反馈分开",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "E02-2",
+              "criterion": "地支日、月份及完整干支日分级",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "E02-3",
+              "criterion": "时间窗与实际日期的可证范围",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "E02-4",
+              "criterion": "书内吻合与独立事前验证分开",
+              "points": 1,
+              "mandatory": true
+            }
+          ],
+          "domain_ids": [
+            "G1925-V4-D18"
+          ],
+          "case_ids": [
+            "G1925-V4-D18-C01",
+            "G1925-V4-D18-C02",
+            "G1925-V4-D18-C03",
+            "G1925-V4-D18-C04"
+          ],
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL4-DOMAIN-CROSSWALK-R1.json",
+            "study/GUIDE-1925-VOL4-COMPLETE-CASE-INDEX-R1.json",
+            "study/SESSION-0774-GUIDE-VOL4-TRAVELLER-SHEHAI-DOUBLE-QUESTION-CALENDAR-R1.md",
+            "study/SESSION-0778-GUIDE-VOL4-TRAVELLER-SECTION-REREAD-TIME-SELECTION-R1.md",
+            "study/SESSION-0842-GUIDE-VOL4-TRAVELLER-ORIGINAL-REVIEW-R1.md",
+            "study/SESSION-0775-GUIDE-VOL4-NI-ZIXUAN-TRAVELLER-KINSHIP-VARIANT-R1.md",
+            "study/SESSION-0776-GUIDE-VOL4-LI-MEIGONG-TRAVELLER-VOID-AND-FEEDBACK-R1.md",
+            "study/SESSION-0777-GUIDE-VOL4-ZHUANG-CHENG-TRAVELLER-YAOKE-MU-JUE-R1.md"
+          ],
+          "rule_ids": [
+            "DLR-C3-R023",
+            "DLR-C3-R008",
+            "DLR-C3-R002"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0170",
+            "DLR-OPEN-0171",
+            "DLR-OPEN-0172",
+            "DLR-OPEN-0173"
+          ]
+        },
+        {
+          "id": "E03",
+          "question": "张奉初另人复占只给未亥卯；若假定普通相因，反推D，说明为何不能反推唯一日时及配将。刘一纯原问疾病、附问另事，事件后再问；画出信息时序并指出何处不能再算事前预测。",
+          "points": 4,
+          "rubric": [
+            {
+              "id": "E03-1",
+              "criterion": "条件反推D及其必要假设",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "E03-2",
+              "criterion": "复占缺失输入不能补造",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "E03-3",
+              "criterion": "刘案首问、后报、再问、反馈分离",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "E03-4",
+              "criterion": "不能用附问替原病问或计独立效验",
+              "points": 1,
+              "mandatory": true
+            }
+          ],
+          "domain_ids": [
+            "G1925-V4-D19"
+          ],
+          "case_ids": [
+            "G1925-V4-D19-C01",
+            "G1925-V4-D19-C06"
+          ],
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL4-DOMAIN-CROSSWALK-R1.json",
+            "study/GUIDE-1925-VOL4-COMPLETE-CASE-INDEX-R1.json",
+            "study/SESSION-0779-GUIDE-VOL4-DISEASE-ZHANG-DOUBLE-CHART-CALENDAR-R1.md",
+            "study/SESSION-0787-GUIDE-VOL4-DISEASE-EIGHT-CASE-SECTION-REVIEW-R1.md",
+            "study/SESSION-0843-GUIDE-VOL4-DISEASE-FIRST-FIVE-ORIGINAL-REVIEW-R1.md",
+            "study/SESSION-0784-GUIDE-VOL4-DISEASE-LIU-RUNXIA-MULTI-QUESTION-EVIDENCE-R1.md",
+            "study/SESSION-0844-GUIDE-VOL4-DISEASE-END-ANNUAL-OUTLOOK-ORIGINAL-REVIEW-R1.md"
+          ],
+          "rule_ids": [
+            "DLR-C3-R026",
+            "DLR-C2-R022",
+            "DLR-C3-R002"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0174",
+            "DLR-OPEN-0175",
+            "DLR-OPEN-0176",
+            "DLR-OPEN-0177",
+            "DLR-OPEN-0178",
+            "DLR-OPEN-0179",
+            "DLR-OPEN-0180",
+            "DLR-OPEN-0181"
+          ],
+          "input": {
+            "repeat_transmissions": "未亥卯"
+          }
+        },
+        {
+          "id": "E04",
+          "question": "扣门、鸦鸣、吴一三及日食四例：给出t0触发、起课输入、解释输入、后报、反馈的记录方式；说明扣门后段同/另盘未知、鸦鸣五日与次日、吴后课已知报告及日食可证输入各属何种证据。",
+          "points": 4,
+          "rubric": [
+            {
+              "id": "E04-1",
+              "criterion": "触发与起盘/解释输入区别",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "E04-2",
+              "criterion": "扣门盘身份未知、鸦鸣反馈时间",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "E04-3",
+              "criterion": "吴前后占信息差、日食输入证据",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "E04-4",
+              "criterion": "无独立反馈，不证明外应选择机制",
+              "points": 1,
+              "mandatory": true
+            }
+          ],
+          "domain_ids": [
+            "G1925-V4-D21"
+          ],
+          "case_ids": [
+            "G1925-V4-D21-C01",
+            "G1925-V4-D21-C02",
+            "G1925-V4-D21-C03",
+            "G1925-V4-D21-C04"
+          ],
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL4-DOMAIN-CROSSWALK-R1.json",
+            "study/GUIDE-1925-VOL4-COMPLETE-CASE-INDEX-R1.json",
+            "study/SESSION-0789-GUIDE-VOL4-RESPONSE-TIMING-KNOCK-EXTERNAL-CUE-R1.md",
+            "study/SESSION-0793-GUIDE-VOL4-RESPONSE-TIMING-FOUR-CASE-SECTION-REVIEW-R1.md",
+            "study/SESSION-0845-GUIDE-VOL4-RESPONSE-TIMING-ORIGINAL-REVIEW-R1.md",
+            "study/SESSION-0790-GUIDE-VOL4-RESPONSE-TIMING-CROW-CUE-FEEDBACK-R1.md",
+            "study/SESSION-0791-GUIDE-VOL4-RESPONSE-TIMING-WU-REPEAT-CHART-YEAR-VARIANT-R1.md",
+            "study/SESSION-0792-GUIDE-VOL4-RESPONSE-TIMING-ECLIPSE-ASTRONOMY-R1.md"
+          ],
+          "rule_ids": [
+            "DLR-C3-R001",
+            "DLR-C3-R008",
+            "DLR-C3-R011"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0183",
+            "DLR-OPEN-0184",
+            "DLR-OPEN-0185",
+            "DLR-OPEN-0186",
+            "DLR-OPEN-0089"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F",
+      "title": "综合反例、射覆与证据评价",
+      "points": 16,
+      "cases": [
+        {
+          "id": "F01",
+          "question": "甲申D10酉时，先按冻结孟仲季候选取普通三传；再按本案射覆法甲日元遁丁卯、仰视H²取初，递传两步。列两种传的旬遁空态、阴阳分布；为何普通盘不能被另传覆盖？",
+          "points": 4,
+          "rubric": [
+            {
+              "id": "F01-1",
+              "criterion": "普通四课、取传门类及三传",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "F01-2",
+              "criterion": "元遁及H²、另传三支",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "F01-3",
+              "criterion": "两传旬遁空态及奇偶依赖",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "F01-4",
+              "criterion": "昼夜口径与另传适用门槛未裁",
+              "points": 1,
+              "mandatory": true
+            }
+          ],
+          "domain_ids": [
+            "G1925-V4-D22"
+          ],
+          "case_ids": [
+            "G1925-V4-D22-C02"
+          ],
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL4-DOMAIN-CROSSWALK-R1.json",
+            "study/GUIDE-1925-VOL4-COMPLETE-CASE-INDEX-R1.json",
+            "study/SESSION-0795-GUIDE-VOL4-SHEFU-CHEN-ALTERNATE-TRANSMISSIONS-R1.md",
+            "study/SESSION-0796-GUIDE-VOL4-SHEFU-SECTION-REVIEW-RENHEAD-R1.md",
+            "study/SESSION-0846-GUIDE-VOL4-SHEFU-ORIGINAL-REVIEW-CLOSURE-R1.md"
+          ],
+          "rule_ids": [
+            "DLR-C1-R024",
+            "DLR-C1-R032",
+            "DLR-C3-R029",
+            "DLR-C3-R012"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0187",
+            "DLR-OPEN-0188",
+            "DLR-OPEN-0105"
+          ],
+          "input": {
+            "day": "甲申",
+            "D": 10,
+            "hour": "酉"
+          }
+        },
+        {
+          "id": "F02",
+          "question": "范案原断两件、数四八，反馈牛黄二块、四分七八厘；陈案先断文书、见书后断84叶。设计低风险射覆的事前记录、揭示步骤、属性与数量重量评分、弃判及无盘基线；说明现有两案不能验证什么。",
+          "points": 4,
+          "rubric": [
+            {
+              "id": "F02-1",
+              "criterion": "物名/件数/重量单位与叶页分离",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "F02-2",
+              "criterion": "盲态揭示顺序及预登记",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "F02-3",
+              "criterion": "明确容差、失败、弃判和基线",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "F02-4",
+              "criterion": "不能按事后结果择数法或称已验证",
+              "points": 1,
+              "mandatory": true
+            }
+          ],
+          "domain_ids": [
+            "G1925-V4-D22"
+          ],
+          "case_ids": [
+            "G1925-V4-D22-C01",
+            "G1925-V4-D22-C02"
+          ],
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL4-DOMAIN-CROSSWALK-R1.json",
+            "study/GUIDE-1925-VOL4-COMPLETE-CASE-INDEX-R1.json",
+            "study/SESSION-0794-GUIDE-VOL4-SHEFU-FAN-BULL-BEZOAR-BAZHUAN-R1.md",
+            "study/SESSION-0796-GUIDE-VOL4-SHEFU-SECTION-REVIEW-RENHEAD-R1.md",
+            "study/SESSION-0846-GUIDE-VOL4-SHEFU-ORIGINAL-REVIEW-CLOSURE-R1.md",
+            "study/SESSION-0795-GUIDE-VOL4-SHEFU-CHEN-ALTERNATE-TRANSMISSIONS-R1.md"
+          ],
+          "rule_ids": [
+            "DLR-C1-R024",
+            "DLR-C1-R032",
+            "DLR-C3-R029",
+            "DLR-C3-R012"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0187",
+            "DLR-OPEN-0188",
+            "DLR-OPEN-0105"
+          ]
+        },
+        {
+          "id": "F03",
+          "question": "甲申D3、乙酉D5、乙未D1三组各有跨占类同构主案。构造可复核的同几何异主体对照（允许抽象假设），说明年月、贵人、年命、问事、反馈及角色的控制变量；区别一课多断、同事多课和不同日历候选。",
+          "points": 4,
+          "rubric": [
+            {
+              "id": "F03-1",
+              "criterion": "明确三组几何与控制变量",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "F03-2",
+              "criterion": "三种不同现象的区分",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "F03-3",
+              "criterion": "有可证伪的预设主体绑定规则及反例",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "F03-4",
+              "criterion": "不将同构条目当独立效验",
+              "points": 1,
+              "mandatory": true
+            }
+          ],
+          "domain_ids": [
+            "G1925-V4-D01",
+            "G1925-V4-D05",
+            "G1925-V4-D08",
+            "G1925-V4-D02",
+            "G1925-V4-D11",
+            "G1925-V4-D20",
+            "G1925-V4-D07",
+            "G1925-V4-D14",
+            "G1925-V4-D19"
+          ],
+          "case_ids": [
+            "G1925-V4-D01-C03",
+            "G1925-V4-D02-C01",
+            "G1925-V4-D11-C08",
+            "G1925-V4-D20-C01",
+            "G1925-V4-D07-C06",
+            "G1925-V4-D14-C01",
+            "G1925-V4-D19-C08"
+          ],
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL4-DOMAIN-CROSSWALK-R1.json",
+            "study/GUIDE-1925-VOL4-COMPLETE-CASE-INDEX-R1.json",
+            "study/SESSION-0667-GUIDE-VOL4-SECOND-REVIEW-THIRD-SNOW-CASE-R1.md",
+            "study/SESSION-0797-GUIDE-VOL4-SYSTEMATIC-REREAD-WEATHER-R1.md",
+            "study/SESSION-0672-GUIDE-VOL4-GEOMANCY-CASE-CROSSBOOK-CALENDAR-NOBLE-R1.md",
+            "study/SESSION-0798-GUIDE-VOL4-SYSTEMATIC-REREAD-GEOMANCY-MARRIAGE-R1.md",
+            "study/SESSION-0747-GUIDE-VOL4-LITIGATION-WU-ZHENYING-TIANYU-R1.md",
+            "study/SESSION-0753-GUIDE-VOL4-LITIGATION-THIRTEEN-CASE-SECTION-REVIEW-R1.md",
+            "study/SESSION-0834-GUIDE-VOL4-QIAN-WU-FUYIN-TIANYU-AND-CONTEXT-AUDIT-PARTIAL-R1.md",
+            "study/SESSION-0835-GUIDE-VOL4-ORIGINAL-RECOVERY-SHENG-ZHOU-QIAN-R1.md",
+            "study/SESSION-0788-GUIDE-VOL4-ANNUAL-OUTLOOK-RAINWATER-BOUNDARY-R1.md",
+            "study/SESSION-0789-GUIDE-VOL4-RESPONSE-TIMING-KNOCK-EXTERNAL-CUE-R1.md",
+            "study/SESSION-0844-GUIDE-VOL4-DISEASE-END-ANNUAL-OUTLOOK-ORIGINAL-REVIEW-R1.md",
+            "study/SESSION-0690-GUIDE-VOL4-METROPOLITAN-LIU-MUTUAL-EXTINCTION-R1.md",
+            "study/SESSION-0806-GUIDE-VOL4-SYSTEMATIC-REREAD-METROPOLITAN-LIU-WU-R1.md",
+            "study/SESSION-0807-GUIDE-VOL4-SYSTEMATIC-REREAD-METROPOLITAN-MATRIX-OFFICIAL-MIN-YANG-R1.md",
+            "study/SESSION-0757-GUIDE-VOL4-ORIGINAL-RECOVERY-RETREAT-R1.md",
+            "study/SESSION-0758-GUIDE-VOL4-ESCAPE-CASE-DISTANCE-AND-TIME-R1.md",
+            "study/SESSION-0837-GUIDE-VOL4-LOST-THEFT-RETREAT-ORIGINAL-REVIEW-R1.md",
+            "study/SESSION-0786-GUIDE-VOL4-DISEASE-ZHENG-CROSS-EXTINCTION-TWO-HORSES-R1.md",
+            "study/SESSION-0787-GUIDE-VOL4-DISEASE-EIGHT-CASE-SECTION-REVIEW-R1.md"
+          ],
+          "rule_ids": [
+            "DLR-C3-R004",
+            "DLR-C3-R005",
+            "DLR-C3-R008",
+            "DLR-C3-R022",
+            "DLR-C3-R012",
+            "DLR-C3-R001",
+            "DLR-C3-R018",
+            "DLR-C3-R019",
+            "DLR-C3-R020",
+            "DLR-C3-R009",
+            "DLR-C1-R012",
+            "DLR-C3-R014",
+            "DLR-C3-R015",
+            "DLR-C3-R025",
+            "DLR-C3-R011",
+            "DLR-C1-R009",
+            "DLR-C2-R030",
+            "DLR-C2-R024",
+            "DLR-C3-R026",
+            "DLR-C2-R022",
+            "DLR-C3-R002"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0129",
+            "DLR-OPEN-0093",
+            "DLR-OPEN-0119",
+            "DLR-OPEN-0123",
+            "DLR-OPEN-0126",
+            "DLR-OPEN-0089",
+            "DLR-OPEN-0045",
+            "DLR-OPEN-0138",
+            "DLR-OPEN-0145",
+            "DLR-OPEN-0146",
+            "DLR-OPEN-0147",
+            "DLR-OPEN-0148",
+            "DLR-OPEN-0149",
+            "DLR-OPEN-0150",
+            "DLR-OPEN-0151",
+            "DLR-OPEN-0152",
+            "DLR-OPEN-0189",
+            "DLR-OPEN-0182",
+            "DLR-OPEN-0144",
+            "DLR-OPEN-0139",
+            "DLR-OPEN-0154",
+            "DLR-OPEN-0174",
+            "DLR-OPEN-0175",
+            "DLR-OPEN-0176",
+            "DLR-OPEN-0177",
+            "DLR-OPEN-0178",
+            "DLR-OPEN-0179",
+            "DLR-OPEN-0180",
+            "DLR-OPEN-0181"
+          ]
+        },
+        {
+          "id": "F04",
+          "question": "综合审计：假设原书无反馈、异本有概括反馈，历史文书只证事件发生日，复算支持四课但存在两个取传候选。设计六轴证据矩阵、三种错误类型及补证顺序；明确125主叙事、108几何键与预测验证样本的关系。",
+          "points": 4,
+          "rubric": [
+            {
+              "id": "F04-1",
+              "criterion": "原印、异本、计算、史实、事前、反馈六轴",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "F04-2",
+              "criterion": "错误/冲突/未知及补证顺序",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "F04-3",
+              "criterion": "主案数与几何键非效验分母",
+              "points": 1,
+              "mandatory": true
+            },
+            {
+              "id": "F04-4",
+              "criterion": "阶段掌握度与预测效度分离",
+              "points": 1,
+              "mandatory": true
+            }
+          ],
+          "domain_ids": [
+            "G1925-V4-D01",
+            "G1925-V4-D02",
+            "G1925-V4-D03",
+            "G1925-V4-D04",
+            "G1925-V4-D05",
+            "G1925-V4-D06",
+            "G1925-V4-D07",
+            "G1925-V4-D08",
+            "G1925-V4-D09",
+            "G1925-V4-D10",
+            "G1925-V4-D11",
+            "G1925-V4-D12",
+            "G1925-V4-D13",
+            "G1925-V4-D14",
+            "G1925-V4-D15",
+            "G1925-V4-D16",
+            "G1925-V4-D17",
+            "G1925-V4-D18",
+            "G1925-V4-D19",
+            "G1925-V4-D20",
+            "G1925-V4-D21",
+            "G1925-V4-D22"
+          ],
+          "case_ids": [
+            "G1925-V4-D11-C04",
+            "G1925-V4-D16-C02",
+            "G1925-V4-D21-C04"
+          ],
+          "evidence_paths": [
+            "study/GUIDE-1925-VOL4-DOMAIN-CROSSWALK-R1.json",
+            "study/GUIDE-1925-VOL4-COMPLETE-CASE-INDEX-R1.json",
+            "study/SESSION-0745-GUIDE-VOL4-LITIGATION-WANG-ZHOU-QI-SAME-CHART-R1.md",
+            "study/SESSION-0753-GUIDE-VOL4-LITIGATION-THIRTEEN-CASE-SECTION-REVIEW-R1.md",
+            "study/SESSION-0832-GUIDE-VOL4-CHEN-WANG-LITIGATION-HISTORICAL-AUDIT-PARTIAL-R1.md",
+            "study/SESSION-0835-GUIDE-VOL4-ORIGINAL-RECOVERY-SHENG-ZHOU-QIAN-R1.md",
+            "study/SESSION-0760-GUIDE-VOL4-GAO-JIE-TITLE-CHART-CHRONOLOGY-R1.md",
+            "study/SESSION-0772-GUIDE-VOL4-MILITARY-SECTION-ORIGINAL-REREAD-AND-PRINT-AUDIT-R1.md",
+            "study/SESSION-0838-GUIDE-VOL4-ESCAPE-MILITARY-ORIGINAL-REVIEW-R1.md",
+            "study/SESSION-0792-GUIDE-VOL4-RESPONSE-TIMING-ECLIPSE-ASTRONOMY-R1.md",
+            "study/SESSION-0793-GUIDE-VOL4-RESPONSE-TIMING-FOUR-CASE-SECTION-REVIEW-R1.md",
+            "study/SESSION-0845-GUIDE-VOL4-RESPONSE-TIMING-ORIGINAL-REVIEW-R1.md"
+          ],
+          "rule_ids": [
+            "DLR-C3-R004",
+            "DLR-C3-R005",
+            "DLR-C3-R008",
+            "DLR-C1-R012",
+            "DLR-C3-R014",
+            "DLR-C3-R015",
+            "DLR-C2-R001",
+            "DLR-C3-R001",
+            "DLR-C3-R002",
+            "DLR-C3-R016",
+            "DLR-C3-R017",
+            "DLR-C2-R022",
+            "DLR-C3-R022",
+            "DLR-C3-R012",
+            "DLR-C1-R008",
+            "DLR-C3-R011",
+            "DLR-C2-R030",
+            "DLR-C3-R018",
+            "DLR-C3-R019",
+            "DLR-C3-R020",
+            "DLR-C3-R009",
+            "DLR-C2-R014",
+            "DLR-C3-R025",
+            "DLR-C3-R003",
+            "DLR-C2-R024",
+            "DLR-C3-R023",
+            "DLR-C1-R024",
+            "DLR-C1-R028",
+            "DLR-C3-R026",
+            "DLR-C1-R009",
+            "DLR-C1-R032",
+            "DLR-C3-R029"
+          ],
+          "issue_ids": [
+            "DLR-OPEN-0129",
+            "DLR-OPEN-0045",
+            "DLR-OPEN-0132",
+            "DLR-OPEN-0070",
+            "DLR-OPEN-0072",
+            "DLR-OPEN-0093",
+            "DLR-OPEN-0089",
+            "DLR-OPEN-0119",
+            "DLR-OPEN-0123",
+            "DLR-OPEN-0126",
+            "DLR-OPEN-0138",
+            "DLR-OPEN-0145",
+            "DLR-OPEN-0146",
+            "DLR-OPEN-0147",
+            "DLR-OPEN-0148",
+            "DLR-OPEN-0149",
+            "DLR-OPEN-0150",
+            "DLR-OPEN-0151",
+            "DLR-OPEN-0152",
+            "DLR-OPEN-0189",
+            "DLR-OPEN-0153",
+            "DLR-OPEN-0141",
+            "DLR-OPEN-0154",
+            "DLR-OPEN-0139",
+            "DLR-OPEN-0140",
+            "DLR-OPEN-0155",
+            "DLR-OPEN-0156",
+            "DLR-OPEN-0157",
+            "DLR-OPEN-0158",
+            "DLR-OPEN-0159",
+            "DLR-OPEN-0160",
+            "DLR-OPEN-0161",
+            "DLR-OPEN-0162",
+            "DLR-OPEN-0163",
+            "DLR-OPEN-0164",
+            "DLR-OPEN-0165",
+            "DLR-OPEN-0166",
+            "DLR-OPEN-0167",
+            "DLR-OPEN-0168",
+            "DLR-OPEN-0133",
+            "DLR-OPEN-0169",
+            "DLR-OPEN-0170",
+            "DLR-OPEN-0171",
+            "DLR-OPEN-0172",
+            "DLR-OPEN-0173",
+            "DLR-OPEN-0174",
+            "DLR-OPEN-0175",
+            "DLR-OPEN-0176",
+            "DLR-OPEN-0177",
+            "DLR-OPEN-0178",
+            "DLR-OPEN-0179",
+            "DLR-OPEN-0180",
+            "DLR-OPEN-0181",
+            "DLR-OPEN-0182",
+            "DLR-OPEN-0144",
+            "DLR-OPEN-0183",
+            "DLR-OPEN-0184",
+            "DLR-OPEN-0185",
+            "DLR-OPEN-0186",
+            "DLR-OPEN-0187",
+            "DLR-OPEN-0188",
+            "DLR-OPEN-0105"
+          ]
+        }
+      ]
+    }
+  ],
+  "grading": {
+    "total_points": 100,
+    "minimum_total": 85,
+    "section_minimums": {
+      "A": 17,
+      "B": 14,
+      "C": 14,
+      "D": 14,
+      "E": 14,
+      "F": 14
+    },
+    "mandatory_item_count": 95,
+    "mandatory_policy": "全部mandatory项得1，且关键错误0，任何实质掌握缺口须定向复核/新题补测。",
+    "scoring": "逐项0/1，每题4项各1；正确陈述未知可得分。原题、首答、原分冻结。题设瑕疵前向勘误及新题，不回填。",
+    "critical_error_policy": [
+      "混淆核心坐标、日干本体与寄宫、旬空落空天空",
+      "凭自洽或录文多数擅裁历史异文、补造输入或反馈",
+      "将结构枚举、书载反馈或掌握分数当实际预测准确率",
+      "同源重复计权，事后重选类神/时间窗或无据固定权重",
+      "将历史高风险类象直接用于现实医疗、定位、规避、罪责或财务决策"
+    ],
+    "maximum_critical_errors": 0
+  },
+  "procedure": [
+    "0854仅依据冻结题面首答A/B/C共13题52项，原答单独提交，不主动查询旧答案、执行求解器或评分。",
+    "0855同法首答D/E/F共12题48项，单独提交。",
+    "0856首答均冻结后，以源档及独立于首答步骤的计算复核逐项评分，形成独立评分记录；同一助手不能称外部评审。",
+    "未达门槛或有实质缺口，定向复读及新题补测；不得提前验收。"
+  ],
+  "freeze_validation": {
+    "question_count": 25,
+    "rubric_count": 100,
+    "domain_count": 22,
+    "mandatory_count": 95,
+    "evidence_path_count": 77,
+    "rule_index_count": 135,
+    "validated_case_ids": true,
+    "validated_issues_and_rules": true,
+    "valid_input_days_and_offsets": true,
+    "solver_preexecuted": false,
+    "answer_key_generated": false,
+    "answers_status": "NOT_YET_SUBMITTED",
+    "limitations": [
+      "题目编制者已见旧档和本次综合，后续上下文可能含摘要；不能实现严格盲态或信息隔离，首答只是不主动查解。",
+      "评分项固定但本轮未执行求解器或生成预置完整答案；后置独立复算在首答封存后完成。",
+      "题目难度、个别异文及评分校准待实际答题核查。"
+    ]
+  }
+}

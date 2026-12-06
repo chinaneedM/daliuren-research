@@ -1,0 +1,978 @@
+{
+  "schema": "DLR-GUIDE-1925-VOL4-KNOWLEDGE-FRAMEWORK-R1",
+  "baseline_head": "b0b93c638672878e775778bb305feb7ef353650f",
+  "source_id": "DLR-SRC-0002",
+  "scope": "七层现代研究组织；不称原书章节体系、古法统一或预测模型",
+  "case_index": "study/GUIDE-1925-VOL4-COMPLETE-CASE-INDEX-R1.json",
+  "crosswalk": "study/GUIDE-1925-VOL4-DOMAIN-CROSSWALK-R1.json",
+  "rule_indexes": [
+    "study/JINZHEN-C1-RULE-INDEX-R1.json",
+    "study/JINZHEN-C2-RULE-INDEX-DELTA-R1.json",
+    "study/JINZHEN-C3-RULE-INDEX-DELTA-R1.json"
+  ],
+  "counts": {
+    "layers": 7,
+    "domains": 22,
+    "main_narratives": 125,
+    "geometry_keys": 108,
+    "shared_geometry_clusters": 13,
+    "reference_rule_universe": 135,
+    "distinct_domain_linked_rule_ids": 32
+  },
+  "layers": [
+    {
+      "id": "L1",
+      "title": "输入与课源",
+      "inputs": "原题、版本、历制、占时、月将、正/活时、时干、昼夜贵人、年命信息",
+      "outputs": "可复核输入或并列候选；未知不强填",
+      "examples": "岁占未时跨雨水、射覆甲申月内不存在",
+      "limits": "原盘、历史候选、现代候选分立",
+      "domain_ids": [
+        "G1925-V4-D06",
+        "G1925-V4-D16",
+        "G1925-V4-D17",
+        "G1925-V4-D19",
+        "G1925-V4-D20",
+        "G1925-V4-D22"
+      ],
+      "case_ids": [
+        "G1925-V4-D20-C01",
+        "G1925-V4-D22-C02",
+        "G1925-V4-D16-C02"
+      ]
+    },
+    {
+      "id": "L2",
+      "title": "确定性结构与坐标",
+      "inputs": "日干本体/寄宫、日支、天盘支/地盘宫、H与逆映射、四课、旬遁、旬空落空、配将",
+      "outputs": "固定规则集内计算，明确顺序、坐标、规则版本",
+      "examples": "同几何不同完整输入；天将天空不等空亡",
+      "limits": "同源节点只记一次，保留异将",
+      "domain_ids": [
+        "G1925-V4-D02",
+        "G1925-V4-D06",
+        "G1925-V4-D17",
+        "G1925-V4-D18",
+        "G1925-V4-D19",
+        "G1925-V4-D22"
+      ],
+      "case_ids": [
+        "G1925-V4-D02-C01",
+        "G1925-V4-D17-C01",
+        "G1925-V4-D19-C07"
+      ]
+    },
+    {
+      "id": "L3",
+      "title": "取传、课体与专法",
+      "inputs": "直接克、比用、涉害、遥克、无克八专、伏吟返吟及专占另传",
+      "outputs": "逐级门槛、候选取舍、普通传和专传、课体谓词",
+      "examples": "出行八专有克；吴原标涉害实际比用；程翔云原印丑/午",
+      "limits": "同输出非同算法，课名非因果",
+      "domain_ids": [
+        "G1925-V4-D02",
+        "G1925-V4-D13",
+        "G1925-V4-D16",
+        "G1925-V4-D17",
+        "G1925-V4-D22"
+      ],
+      "case_ids": [
+        "G1925-V4-D13-C01",
+        "G1925-V4-D16-C13",
+        "G1925-V4-D17-C01",
+        "G1925-V4-D22-C02"
+      ]
+    },
+    {
+      "id": "L4",
+      "title": "主体、类神与参照",
+      "inputs": "事前问事、日干支角色、代理与被占者、年命、类神候选及参照",
+      "outputs": "角色绑定、候选及排除依据，不由结果回填",
+      "examples": "倪父/女、盛周异命、张澹宁三命",
+      "limits": "同课异人不等同全输入；未知不是负证",
+      "domain_ids": [
+        "G1925-V4-D03",
+        "G1925-V4-D04",
+        "G1925-V4-D05",
+        "G1925-V4-D06",
+        "G1925-V4-D07",
+        "G1925-V4-D09",
+        "G1925-V4-D11",
+        "G1925-V4-D14",
+        "G1925-V4-D18",
+        "G1925-V4-D19"
+      ],
+      "case_ids": [
+        "G1925-V4-D18-C02",
+        "G1925-V4-D11-C09",
+        "G1925-V4-D19-C02"
+      ]
+    },
+    {
+      "id": "L5",
+      "title": "条件、气势与冲突",
+      "inputs": "旺衰长生、合局与单传六亲、递生克、救神、同位及空态",
+      "outputs": "有向关系、作用域、规则前提、反例和未知",
+      "examples": "吴案初旬中落同源；刘案润下财局非全传财；全实并非必吉",
+      "limits": "不固定无证权重，不因结果选择神煞表",
+      "domain_ids": [
+        "G1925-V4-D01",
+        "G1925-V4-D02",
+        "G1925-V4-D03",
+        "G1925-V4-D04",
+        "G1925-V4-D08",
+        "G1925-V4-D10",
+        "G1925-V4-D11",
+        "G1925-V4-D12",
+        "G1925-V4-D13",
+        "G1925-V4-D14",
+        "G1925-V4-D19",
+        "G1925-V4-D20"
+      ],
+      "case_ids": [
+        "G1925-V4-D11-C08",
+        "G1925-V4-D19-C06",
+        "G1925-V4-D20-C01"
+      ]
+    },
+    {
+      "id": "L6",
+      "title": "目标、应期与信息时序",
+      "inputs": "目标/阶段、起算点、时间窗、单位、触机、追加信息、揭示、复占",
+      "outputs": "可评分预测命题、信息快照、独立反馈字段",
+      "examples": "行人四级精度、扣门盘关系未知、射覆见书后叶数",
+      "limits": "不能移用附问反馈、扩大时窗或补天干",
+      "domain_ids": [
+        "G1925-V4-D01",
+        "G1925-V4-D03",
+        "G1925-V4-D04",
+        "G1925-V4-D05",
+        "G1925-V4-D06",
+        "G1925-V4-D07",
+        "G1925-V4-D08",
+        "G1925-V4-D09",
+        "G1925-V4-D10",
+        "G1925-V4-D11",
+        "G1925-V4-D12",
+        "G1925-V4-D14",
+        "G1925-V4-D15",
+        "G1925-V4-D16",
+        "G1925-V4-D17",
+        "G1925-V4-D18",
+        "G1925-V4-D19",
+        "G1925-V4-D20",
+        "G1925-V4-D21",
+        "G1925-V4-D22"
+      ],
+      "case_ids": [
+        "G1925-V4-D18-C01",
+        "G1925-V4-D21-C01",
+        "G1925-V4-D22-C02"
+      ]
+    },
+    {
+      "id": "L7",
+      "title": "版本、历史与验证",
+      "inputs": "原印、异本、复算、独立历史事件、事前记录、独立反馈",
+      "outputs": "多轴证据标记、冲突/缺失、反例及验证等级",
+      "examples": "张冯跨页、冯戚制度基线、日食输入与结果、戴洋复断",
+      "limits": "结构正确≠预测成立；0独证不等0%准确率",
+      "domain_ids": [
+        "G1925-V4-D01",
+        "G1925-V4-D02",
+        "G1925-V4-D03",
+        "G1925-V4-D04",
+        "G1925-V4-D05",
+        "G1925-V4-D06",
+        "G1925-V4-D07",
+        "G1925-V4-D08",
+        "G1925-V4-D09",
+        "G1925-V4-D10",
+        "G1925-V4-D11",
+        "G1925-V4-D12",
+        "G1925-V4-D13",
+        "G1925-V4-D14",
+        "G1925-V4-D15",
+        "G1925-V4-D16",
+        "G1925-V4-D17",
+        "G1925-V4-D18",
+        "G1925-V4-D19",
+        "G1925-V4-D20",
+        "G1925-V4-D21",
+        "G1925-V4-D22"
+      ],
+      "case_ids": [
+        "G1925-V4-D11-C01",
+        "G1925-V4-D11-C02",
+        "G1925-V4-D16-C06",
+        "G1925-V4-D21-C04"
+      ]
+    }
+  ],
+  "domain_routes": [
+    {
+      "domain_id": "G1925-V4-D01",
+      "title": "天时",
+      "case_count": 6,
+      "goals": "天气现象、范围、持续、起止",
+      "record": "气象类别、原断与逐日观测",
+      "mechanism": "晴雨方向、阴阳坐标",
+      "limit": "不以概括反馈替时间序列",
+      "related_jinzhen_rule_ids": [
+        "DLR-C3-R004",
+        "DLR-C3-R005",
+        "DLR-C3-R008"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0129"
+      ],
+      "case_ids": [
+        "G1925-V4-D01-C01",
+        "G1925-V4-D01-C02",
+        "G1925-V4-D01-C03",
+        "G1925-V4-D01-C04",
+        "G1925-V4-D01-C05",
+        "G1925-V4-D01-C06"
+      ],
+      "knowledge_layers": [
+        "L5",
+        "L6",
+        "L7"
+      ]
+    },
+    {
+      "domain_id": "G1925-V4-D02",
+      "title": "地理",
+      "case_count": 1,
+      "goals": "宅地、坐向、房份、人事",
+      "record": "空间参照和主体分层",
+      "mechanism": "天支/地宫、将本体与乘支",
+      "limit": "原盘与异将分存，不用于现实选址决策",
+      "related_jinzhen_rule_ids": [
+        "DLR-C1-R012",
+        "DLR-C3-R014",
+        "DLR-C3-R015"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0129",
+        "DLR-OPEN-0045"
+      ],
+      "case_ids": [
+        "G1925-V4-D02-C01"
+      ],
+      "knowledge_layers": [
+        "L2",
+        "L3",
+        "L5",
+        "L7"
+      ]
+    },
+    {
+      "domain_id": "G1925-V4-D03",
+      "title": "婚姻",
+      "case_count": 1,
+      "goals": "关系、成婚、婚后、子女",
+      "record": "逐阶段主体及反馈",
+      "mechanism": "干支角色、财官年命",
+      "limit": "不以婚成验证偕老",
+      "related_jinzhen_rule_ids": [
+        "DLR-C2-R001",
+        "DLR-C3-R001",
+        "DLR-C3-R002"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0132"
+      ],
+      "case_ids": [
+        "G1925-V4-D03-C01"
+      ],
+      "knowledge_layers": [
+        "L4",
+        "L5",
+        "L6",
+        "L7"
+      ]
+    },
+    {
+      "domain_id": "G1925-V4-D04",
+      "title": "孕产",
+      "case_count": 5,
+      "goals": "历史胎产、母子主体",
+      "record": "土胎异法、胎产阶段及反馈",
+      "mechanism": "水土/火土、日干/日支",
+      "limit": "不作现实性别、诊疗或生死预测",
+      "related_jinzhen_rule_ids": [
+        "DLR-C3-R016",
+        "DLR-C3-R017",
+        "DLR-C2-R022"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0070",
+        "DLR-OPEN-0072"
+      ],
+      "case_ids": [
+        "G1925-V4-D04-C01",
+        "G1925-V4-D04-C02",
+        "G1925-V4-D04-C03",
+        "G1925-V4-D04-C04",
+        "G1925-V4-D04-C05"
+      ],
+      "knowledge_layers": [
+        "L4",
+        "L5",
+        "L6",
+        "L7"
+      ]
+    },
+    {
+      "domain_id": "G1925-V4-D05",
+      "title": "考试",
+      "case_count": 2,
+      "goals": "资格、成绩、录取、渠道",
+      "record": "成绩与录取分别核实",
+      "mechanism": "类神、文书、应期",
+      "limit": "名次未核不补",
+      "related_jinzhen_rule_ids": [
+        "DLR-C3-R022",
+        "DLR-C3-R012",
+        "DLR-C3-R001"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0093"
+      ],
+      "case_ids": [
+        "G1925-V4-D05-C01",
+        "G1925-V4-D05-C02"
+      ],
+      "knowledge_layers": [
+        "L4",
+        "L6",
+        "L7"
+      ]
+    },
+    {
+      "domain_id": "G1925-V4-D06",
+      "title": "乡试",
+      "case_count": 3,
+      "goals": "多考生、两报时、名次与类别",
+      "record": "每一报时及对应主体",
+      "mechanism": "活时、年命、取传分支",
+      "limit": "副卷不等正式名次",
+      "related_jinzhen_rule_ids": [
+        "DLR-C1-R008",
+        "DLR-C3-R022",
+        "DLR-C3-R002"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0089",
+        "DLR-OPEN-0093"
+      ],
+      "case_ids": [
+        "G1925-V4-D06-C01",
+        "G1925-V4-D06-C02",
+        "G1925-V4-D06-C03"
+      ],
+      "knowledge_layers": [
+        "L1",
+        "L2",
+        "L4",
+        "L6",
+        "L7"
+      ]
+    },
+    {
+      "domain_id": "G1925-V4-D07",
+      "title": "会试",
+      "case_count": 7,
+      "goals": "群体候选、录取、任官",
+      "record": "多主体及后续阶段",
+      "mechanism": "命上、禄马、同几何",
+      "limit": "不以任官代甲次",
+      "related_jinzhen_rule_ids": [
+        "DLR-C3-R022",
+        "DLR-C3-R011",
+        "DLR-C2-R030"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0089",
+        "DLR-OPEN-0093"
+      ],
+      "case_ids": [
+        "G1925-V4-D07-C01",
+        "G1925-V4-D07-C02",
+        "G1925-V4-D07-C03",
+        "G1925-V4-D07-C04",
+        "G1925-V4-D07-C05",
+        "G1925-V4-D07-C06",
+        "G1925-V4-D07-C07"
+      ],
+      "knowledge_layers": [
+        "L4",
+        "L6",
+        "L7"
+      ]
+    },
+    {
+      "domain_id": "G1925-V4-D08",
+      "title": "仕官",
+      "case_count": 37,
+      "goals": "任命、迁转、履职、退任、处分",
+      "record": "逐事件独立史料",
+      "mechanism": "禄马印绶、制化",
+      "limit": "有官职不等事前精确预测",
+      "related_jinzhen_rule_ids": [
+        "DLR-C3-R018",
+        "DLR-C3-R019",
+        "DLR-C3-R020",
+        "DLR-C3-R009"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0119",
+        "DLR-OPEN-0123",
+        "DLR-OPEN-0126",
+        "DLR-OPEN-0089"
+      ],
+      "case_ids": [
+        "G1925-V4-OFF-01",
+        "G1925-V4-OFF-02",
+        "G1925-V4-OFF-03",
+        "G1925-V4-OFF-04",
+        "G1925-V4-OFF-05",
+        "G1925-V4-OFF-06",
+        "G1925-V4-OFF-07",
+        "G1925-V4-OFF-08",
+        "G1925-V4-OFF-09",
+        "G1925-V4-OFF-10",
+        "G1925-V4-OFF-11",
+        "G1925-V4-OFF-12",
+        "G1925-V4-OFF-13",
+        "G1925-V4-OFF-14",
+        "G1925-V4-OFF-15",
+        "G1925-V4-OFF-16",
+        "G1925-V4-OFF-17",
+        "G1925-V4-OFF-18",
+        "G1925-V4-OFF-19",
+        "G1925-V4-OFF-20",
+        "G1925-V4-OFF-21",
+        "G1925-V4-OFF-22",
+        "G1925-V4-OFF-23",
+        "G1925-V4-OFF-24",
+        "G1925-V4-OFF-25",
+        "G1925-V4-OFF-26",
+        "G1925-V4-OFF-27",
+        "G1925-V4-OFF-28",
+        "G1925-V4-OFF-29",
+        "G1925-V4-OFF-30",
+        "G1925-V4-OFF-31",
+        "G1925-V4-OFF-32",
+        "G1925-V4-OFF-33",
+        "G1925-V4-OFF-34",
+        "G1925-V4-OFF-35",
+        "G1925-V4-OFF-36",
+        "G1925-V4-OFF-37"
+      ],
+      "knowledge_layers": [
+        "L5",
+        "L6",
+        "L7"
+      ]
+    },
+    {
+      "domain_id": "G1925-V4-D09",
+      "title": "钦差",
+      "case_count": 2,
+      "goals": "驻任与临时差遣",
+      "record": "抽签、职位、执行分别记",
+      "mechanism": "主体与额外输入",
+      "limit": "抽签叙事非独立原件",
+      "related_jinzhen_rule_ids": [
+        "DLR-C3-R018",
+        "DLR-C2-R014",
+        "DLR-C3-R001"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0089",
+        "DLR-OPEN-0093"
+      ],
+      "case_ids": [
+        "G1925-V4-COM-01",
+        "G1925-V4-COM-02"
+      ],
+      "knowledge_layers": [
+        "L4",
+        "L6",
+        "L7"
+      ]
+    },
+    {
+      "domain_id": "G1925-V4-D10",
+      "title": "章奏",
+      "case_count": 10,
+      "goals": "提交、奏准、批复、执行",
+      "record": "文书和实际行动分账",
+      "mechanism": "文书类神、官鬼救解",
+      "limit": "有批复不等实际执行",
+      "related_jinzhen_rule_ids": [
+        "DLR-C3-R009",
+        "DLR-C3-R018",
+        "DLR-C3-R025"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0093",
+        "DLR-OPEN-0089"
+      ],
+      "case_ids": [
+        "G1925-V4-MEM-01",
+        "G1925-V4-MEM-02",
+        "G1925-V4-MEM-03",
+        "G1925-V4-MEM-04",
+        "G1925-V4-MEM-05",
+        "G1925-V4-MEM-06",
+        "G1925-V4-MEM-07",
+        "G1925-V4-MEM-08",
+        "G1925-V4-MEM-09",
+        "G1925-V4-MEM-10"
+      ],
+      "knowledge_layers": [
+        "L5",
+        "L6",
+        "L7"
+      ]
+    },
+    {
+      "domain_id": "G1925-V4-D11",
+      "title": "公讼",
+      "case_count": 13,
+      "goals": "命逮、拘系、裁决、减刑、释放",
+      "record": "制度、日期与实际程序",
+      "mechanism": "救神、天狱、墓门",
+      "limit": "历史材料不作现实裁判",
+      "related_jinzhen_rule_ids": [
+        "DLR-C3-R025",
+        "DLR-C3-R009",
+        "DLR-C3-R011"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0138",
+        "DLR-OPEN-0145",
+        "DLR-OPEN-0146",
+        "DLR-OPEN-0147",
+        "DLR-OPEN-0148",
+        "DLR-OPEN-0149",
+        "DLR-OPEN-0150",
+        "DLR-OPEN-0151",
+        "DLR-OPEN-0152",
+        "DLR-OPEN-0189"
+      ],
+      "case_ids": [
+        "G1925-V4-D11-C01",
+        "G1925-V4-D11-C02",
+        "G1925-V4-D11-C03",
+        "G1925-V4-D11-C04",
+        "G1925-V4-D11-C05",
+        "G1925-V4-D11-C06",
+        "G1925-V4-D11-C07",
+        "G1925-V4-D11-C08",
+        "G1925-V4-D11-C09",
+        "G1925-V4-D11-C10",
+        "G1925-V4-D11-C11",
+        "G1925-V4-D11-C12",
+        "G1925-V4-D11-C13"
+      ],
+      "knowledge_layers": [
+        "L4",
+        "L5",
+        "L6",
+        "L7"
+      ]
+    },
+    {
+      "domain_id": "G1925-V4-D12",
+      "title": "走失",
+      "case_count": 1,
+      "goals": "物类、寻回、地点、期限",
+      "record": "不同类神与实测反馈",
+      "mechanism": "日马/固定类象、计日",
+      "limit": "不做现实定位",
+      "related_jinzhen_rule_ids": [
+        "DLR-C3-R008",
+        "DLR-C3-R003",
+        "DLR-C3-R012"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0153"
+      ],
+      "case_ids": [
+        "G1925-V4-D12-C01"
+      ],
+      "knowledge_layers": [
+        "L5",
+        "L6",
+        "L7"
+      ]
+    },
+    {
+      "domain_id": "G1925-V4-D13",
+      "title": "贼盗",
+      "case_count": 1,
+      "goals": "历史事件、角色、反馈",
+      "record": "同一叙事中的已知与未知",
+      "mechanism": "比用、周遍、异将",
+      "limit": "不作现实归责",
+      "related_jinzhen_rule_ids": [
+        "DLR-C3-R002",
+        "DLR-C2-R024",
+        "DLR-C3-R011"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0141",
+        "DLR-OPEN-0154"
+      ],
+      "case_ids": [
+        "G1925-V4-D13-C01"
+      ],
+      "knowledge_layers": [
+        "L3",
+        "L5",
+        "L7"
+      ]
+    },
+    {
+      "domain_id": "G1925-V4-D14",
+      "title": "隐遁",
+      "case_count": 2,
+      "goals": "历史居地、不同事件及结果",
+      "record": "行动、安稳与幸存分开",
+      "mechanism": "同几何异问、宽狭课体",
+      "limit": "不作现实规避指引",
+      "related_jinzhen_rule_ids": [
+        "DLR-C2-R024",
+        "DLR-C3-R001",
+        "DLR-C3-R011"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0139",
+        "DLR-OPEN-0154"
+      ],
+      "case_ids": [
+        "G1925-V4-D14-C01",
+        "G1925-V4-D14-C02"
+      ],
+      "knowledge_layers": [
+        "L4",
+        "L5",
+        "L6",
+        "L7"
+      ]
+    },
+    {
+      "domain_id": "G1925-V4-D15",
+      "title": "逃亡",
+      "case_count": 1,
+      "goals": "历史叙述、数法、时间",
+      "record": "拼接/乘积、起点、反馈",
+      "mechanism": "旬落空、距离取数",
+      "limit": "不作实际寻人或规避",
+      "related_jinzhen_rule_ids": [
+        "DLR-C3-R012",
+        "DLR-C3-R008",
+        "DLR-C3-R011"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0140",
+        "DLR-OPEN-0155"
+      ],
+      "case_ids": [
+        "G1925-V4-D15-C01"
+      ],
+      "knowledge_layers": [
+        "L6",
+        "L7"
+      ]
+    },
+    {
+      "domain_id": "G1925-V4-D16",
+      "title": "兵问",
+      "case_count": 13,
+      "goals": "历史时序、消息、复断",
+      "record": "已发/同日/未来与记录分层",
+      "mechanism": "题图异文、回顾复断",
+      "limit": "不作现实军事判断",
+      "related_jinzhen_rule_ids": [
+        "DLR-C3-R001",
+        "DLR-C3-R011",
+        "DLR-C2-R024"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0156",
+        "DLR-OPEN-0157",
+        "DLR-OPEN-0158",
+        "DLR-OPEN-0159",
+        "DLR-OPEN-0160",
+        "DLR-OPEN-0161",
+        "DLR-OPEN-0162",
+        "DLR-OPEN-0163",
+        "DLR-OPEN-0164",
+        "DLR-OPEN-0165",
+        "DLR-OPEN-0166",
+        "DLR-OPEN-0167",
+        "DLR-OPEN-0168"
+      ],
+      "case_ids": [
+        "G1925-V4-D16-C01",
+        "G1925-V4-D16-C02",
+        "G1925-V4-D16-C03",
+        "G1925-V4-D16-C04",
+        "G1925-V4-D16-C05",
+        "G1925-V4-D16-C06",
+        "G1925-V4-D16-C07",
+        "G1925-V4-D16-C08",
+        "G1925-V4-D16-C09",
+        "G1925-V4-D16-C10",
+        "G1925-V4-D16-C11",
+        "G1925-V4-D16-C12",
+        "G1925-V4-D16-C13"
+      ],
+      "knowledge_layers": [
+        "L1",
+        "L3",
+        "L6",
+        "L7"
+      ]
+    },
+    {
+      "domain_id": "G1925-V4-D17",
+      "title": "出行",
+      "case_count": 1,
+      "goals": "启程、同行、途中、到达",
+      "record": "实际行为与反馈粒度",
+      "mechanism": "八专结构、昼夜贵人",
+      "limit": "不作出行安全预测",
+      "related_jinzhen_rule_ids": [
+        "DLR-C3-R023",
+        "DLR-C1-R024",
+        "DLR-C1-R028"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0133",
+        "DLR-OPEN-0169"
+      ],
+      "case_ids": [
+        "G1925-V4-D17-C01"
+      ],
+      "knowledge_layers": [
+        "L1",
+        "L2",
+        "L3",
+        "L6",
+        "L7"
+      ]
+    },
+    {
+      "domain_id": "G1925-V4-D18",
+      "title": "行人",
+      "case_count": 4,
+      "goals": "消息、启程、归期、到达",
+      "record": "主体与应期精度",
+      "mechanism": "日马岁马、墓绝坐标",
+      "limit": "不以第二问替第一问",
+      "related_jinzhen_rule_ids": [
+        "DLR-C3-R023",
+        "DLR-C3-R008",
+        "DLR-C3-R002"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0170",
+        "DLR-OPEN-0171",
+        "DLR-OPEN-0172",
+        "DLR-OPEN-0173"
+      ],
+      "case_ids": [
+        "G1925-V4-D18-C01",
+        "G1925-V4-D18-C02",
+        "G1925-V4-D18-C03",
+        "G1925-V4-D18-C04"
+      ],
+      "knowledge_layers": [
+        "L2",
+        "L4",
+        "L6",
+        "L7"
+      ]
+    },
+    {
+      "domain_id": "G1925-V4-D19",
+      "title": "疾病",
+      "case_count": 8,
+      "goals": "历史病类、主体及复占",
+      "record": "病问与他事分开",
+      "mechanism": "长生参照、配将、信息时序",
+      "limit": "不作诊疗、生死判断",
+      "related_jinzhen_rule_ids": [
+        "DLR-C3-R026",
+        "DLR-C2-R022",
+        "DLR-C3-R002"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0174",
+        "DLR-OPEN-0175",
+        "DLR-OPEN-0176",
+        "DLR-OPEN-0177",
+        "DLR-OPEN-0178",
+        "DLR-OPEN-0179",
+        "DLR-OPEN-0180",
+        "DLR-OPEN-0181"
+      ],
+      "case_ids": [
+        "G1925-V4-D19-C01",
+        "G1925-V4-D19-C02",
+        "G1925-V4-D19-C03",
+        "G1925-V4-D19-C04",
+        "G1925-V4-D19-C05",
+        "G1925-V4-D19-C06",
+        "G1925-V4-D19-C07",
+        "G1925-V4-D19-C08"
+      ],
+      "knowledge_layers": [
+        "L1",
+        "L2",
+        "L4",
+        "L5",
+        "L6",
+        "L7"
+      ]
+    },
+    {
+      "domain_id": "G1925-V4-D20",
+      "title": "岁占",
+      "case_count": 1,
+      "goals": "自然、民生、地域、时间",
+      "record": "交将候选与各可观察目标",
+      "mechanism": "月将边界、共位神煞",
+      "limit": "宏观史实非逐项反馈",
+      "related_jinzhen_rule_ids": [
+        "DLR-C1-R009",
+        "DLR-C3-R001",
+        "DLR-C3-R008"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0182",
+        "DLR-OPEN-0144"
+      ],
+      "case_ids": [
+        "G1925-V4-D20-C01"
+      ],
+      "knowledge_layers": [
+        "L1",
+        "L5",
+        "L6",
+        "L7"
+      ]
+    },
+    {
+      "domain_id": "G1925-V4-D21",
+      "title": "应候",
+      "case_count": 4,
+      "goals": "触机、追加信息、复占",
+      "record": "时点、外象输入、反馈",
+      "mechanism": "日食输入、外应机制未知",
+      "limit": "不证明感应预测能力",
+      "related_jinzhen_rule_ids": [
+        "DLR-C3-R001",
+        "DLR-C3-R008",
+        "DLR-C3-R011"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0183",
+        "DLR-OPEN-0184",
+        "DLR-OPEN-0185",
+        "DLR-OPEN-0186",
+        "DLR-OPEN-0089"
+      ],
+      "case_ids": [
+        "G1925-V4-D21-C01",
+        "G1925-V4-D21-C02",
+        "G1925-V4-D21-C03",
+        "G1925-V4-D21-C04"
+      ],
+      "knowledge_layers": [
+        "L6",
+        "L7"
+      ]
+    },
+    {
+      "domain_id": "G1925-V4-D22",
+      "title": "射覆",
+      "case_count": 2,
+      "goals": "物类、属性、数量、重量、叶数",
+      "record": "揭示前后盲态与尺度",
+      "mechanism": "标准传与专传、元遁/旬遁",
+      "limit": "不据反馈选数或单位",
+      "related_jinzhen_rule_ids": [
+        "DLR-C1-R024",
+        "DLR-C1-R032",
+        "DLR-C3-R029",
+        "DLR-C3-R012"
+      ],
+      "issue_ids": [
+        "DLR-OPEN-0187",
+        "DLR-OPEN-0188",
+        "DLR-OPEN-0105"
+      ],
+      "case_ids": [
+        "G1925-V4-D22-C01",
+        "G1925-V4-D22-C02"
+      ],
+      "knowledge_layers": [
+        "L1",
+        "L2",
+        "L3",
+        "L6",
+        "L7"
+      ]
+    }
+  ],
+  "information_schema": {
+    "units": [
+      "主叙事",
+      "配置",
+      "问事",
+      "主体",
+      "断语",
+      "反馈事件",
+      "证据见证"
+    ],
+    "identity_constraints": [
+      "同一主叙事的复占、另传、异法不自动新增独立案例",
+      "同日柱D不等完整输入同一；年命和额外问事信息必须标记来源",
+      "断前信息冻结，反馈后不得回填。"
+    ],
+    "evidence_axes": [
+      "原印",
+      "异本/录文",
+      "确定性结构",
+      "独立历史事件",
+      "独立事前记录",
+      "独立对应反馈"
+    ],
+    "evidence_states": [
+      "已证",
+      "相容但不足",
+      "冲突",
+      "未知/缺失",
+      "不适用"
+    ],
+    "dependencies": [
+      "H映射的旬落空同源",
+      "普通递传奇偶受D约束",
+      "同支多标签、同宫多次出现不独立计权",
+      "宏观背景与局部反馈分开"
+    ]
+  },
+  "mastery_exam": "study/GUIDE-1925-VOL4-CROSSBOOK-MASTERY-EXAM-R1.json",
+  "limitations": [
+    "135为既有规则全集的索引数量，非135条全部覆盖或同等验证；专题关联不是必用规则。",
+    "本轮重构基于历史档案，不增加原页覆盖、史证、预测效验或生产规则。",
+    "同源转录及回顾复断非独立预测；历史高风险文字仅文献研究。"
+  ]
+}
