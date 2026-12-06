@@ -1413,6 +1413,25 @@
         "guji520公开三张预览，付费文件未取",
         "杂书馆目录第三方1936黄企乔同题书，未认定同作"
       ]
+    },
+    "source_access_checkpoint_0907": {
+      "status": "TEXT_ONLY_AND_CATALOG_RECHECK",
+      "actual_target_image_count": 0,
+      "witness_ids": [
+        "DLR-WIT-2104",
+        "DLR-WIT-2105",
+        "DLR-WIT-2106",
+        "DLR-WIT-2107"
+      ],
+      "alternate_visible_images": {
+        "work": "古今图书集成艺术典",
+        "pages": [],
+        "limits": "17面录文可读，图像22实际访问失败"
+      },
+      "catalog_leads": [
+        "Commons国图1925书目已重读，未重开PDF",
+        "guji520等既有检索线索，无新目标图；0906预览图未本轮独立核验"
+      ]
     }
   },
   "limits": [
@@ -2106,6 +2125,93 @@
           5,
           1
         ]
+      }
+    },
+    "preliminary_transcription_review_0907": {
+      "status": "TEXT_PREPARATION_NOT_PRIMARY_REVIEW",
+      "session": "study/SESSION-0907-GUIDE-BRANCH-GENERAL-CLASSIFICATION-REVIEW-R1.md",
+      "source_witness_ids": [
+        "DLR-WIT-2104",
+        "DLR-WIT-2105",
+        "DLR-WIT-2106",
+        "DLR-WIT-2107"
+      ],
+      "new_complete_original_pages": 0,
+      "structural_audit": {
+        "domain": 8640,
+        "mask_order": "00/10/01/11",
+        "gou_heaven_chou_wei_vs_earth": [
+          5760,
+          1440,
+          1152,
+          288
+        ],
+        "liu_he_heaven_you_xu_vs_earth": [
+          6696,
+          1944,
+          0,
+          0
+        ],
+        "gou_heaven_chou_wei_vs_liu_he_heaven_you_xu": [
+          4968,
+          1728,
+          1944,
+          0
+        ],
+        "queen_heaven_zi_vs_chang_heaven_wei": [
+          6696,
+          1080,
+          864,
+          0
+        ],
+        "zi_in_lessons_vs_zi_in_lessons_with_queen": [
+          6180,
+          2136,
+          0,
+          324
+        ],
+        "tiancheng_shen_vs_mao_in_lessons": [
+          4176,
+          1788,
+          2040,
+          636
+        ],
+        "yin_shen_mao_in_lessons_mask": [
+          2772,
+          1404,
+          1404,
+          384,
+          1500,
+          540,
+          540,
+          96
+        ],
+        "xuan_day_wealth_vs_in_lessons": [
+          6480,
+          1494,
+          0,
+          666
+        ],
+        "tiger_day_lu_vs_in_lessons": [
+          7344,
+          942,
+          0,
+          354
+        ],
+        "lu_ma_domain": 720,
+        "stem_horse_branch_lu_vs_reverse": [
+          714,
+          6,
+          0,
+          0
+        ],
+        "strict_lu_ma_with_visible_tiger_lu": 0
+      },
+      "erratum_0906_net_C": {
+        "old_prose": 236,
+        "corrected": 336,
+        "existing_mask_unchanged": true,
+        "method": "sum mask indices 4–7"
       }
     }
   }
