@@ -1348,6 +1348,25 @@
       "catalog_leads": [
         "Libo明确不收神煞图位，非缺页来源；1925主本搜索仅见已有Commons书目线索"
       ]
+    },
+    "source_access_checkpoint_0904": {
+      "status": "TEXT_ONLY_TARGET_IMAGE_ACCESS_BLOCKED",
+      "actual_target_image_count": 0,
+      "witness_ids": [
+        "DLR-WIT-2088",
+        "DLR-WIT-2089",
+        "DLR-WIT-2090",
+        "DLR-WIT-2091"
+      ],
+      "alternate_visible_images": {
+        "work": "古今图书集成艺术典",
+        "pages": [],
+        "limits": "第15面录文可读，实际点击图像失败"
+      },
+      "catalog_leads": [
+        "乾坤有数简介级741行标称，未获神煞图；台湾华文电子书库检索只见秦慎安六壬寻原等非目标书；Archive检索未获目标",
+        "0903第14面影像声明未在0904重新核验，历史记录不作本轮证据"
+      ]
     }
   },
   "limits": [
@@ -1755,6 +1774,71 @@
           7920,
           0,
           720,
+          0
+        ]
+      }
+    },
+    "preliminary_transcription_review_0904": {
+      "status": "TEXT_PREPARATION_NOT_PRIMARY_REVIEW",
+      "session": "study/SESSION-0904-GUIDE-TIGER-SKY-MAOXING-CONDITION-AUDIT-R1.md",
+      "source_witness_ids": [
+        "DLR-WIT-2088",
+        "DLR-WIT-2089",
+        "DLR-WIT-2090",
+        "DLR-WIT-2091"
+      ],
+      "new_complete_original_pages": 0,
+      "structural_audit": {
+        "domain": 8640,
+        "sky_void_mask": [
+          6000,
+          1200,
+          1200,
+          240
+        ],
+        "sky_in_four_lessons_void_mask": [
+          1728,
+          354,
+          270,
+          48
+        ],
+        "tiger_restraint_mask": [
+          6192,
+          576,
+          1728,
+          144
+        ],
+        "tiger_sky_in_four_lessons_mask": [
+          4272,
+          1968,
+          1800,
+          600
+        ],
+        "maoxing_domain": 192,
+        "maoxing_first_general_counts": [
+          18,
+          6,
+          12,
+          24,
+          6,
+          18,
+          24,
+          0,
+          12,
+          30,
+          36,
+          6
+        ],
+        "yin_day_vs_snake_mask": [
+          48,
+          138,
+          0,
+          6
+        ],
+        "yang_day_vs_tiger_mask": [
+          144,
+          48,
+          0,
           0
         ]
       }
