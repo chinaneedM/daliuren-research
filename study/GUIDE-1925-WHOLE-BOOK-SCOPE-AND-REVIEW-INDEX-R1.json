@@ -12,21 +12,26 @@
       "DLR-WIT-0567",
       "DLR-WIT-0572"
     ],
-    "current_witness": "DLR-WIT-2203",
+    "current_witness": "DLR-WIT-2219",
     "current_screenshots": [
-      120,
-      121,
-      122,
-      123
+      162,
+      163,
+      164,
+      165,
+      166,
+      167,
+      168,
+      169,
+      170
     ],
-    "current_access_purpose": "卷三印p17–20完整复读（含卷终）"
+    "current_access_purpose": "补核卷四p37–40并完整复读p41–44，p45承接"
   },
   "coverage": {
     "historical_accepted_volume_pages": 231,
     "total_numbered_volume_pages": 234,
     "remaining_volume_pages": 3,
     "vol5_full_read_pages": 19,
-    "new_whole_book_review_pages": 154,
+    "new_whole_book_review_pages": 158,
     "non_volume_pdf_indices": [
       0,
       1,
@@ -159,7 +164,7 @@
       ],
       "historical_recorded_first_pass_complete_pages": 98,
       "historical_recorded_second_pass_complete_pages": 98,
-      "current_round_full_reread_pages": 40,
+      "current_round_full_reread_pages": 44,
       "acceptance_scope": "HISTORICAL_LIMITED_STAGE_ACCEPTANCE_RECORDED",
       "joint_vs_independent": "Historical sequential-study/assistant-review records; exact reader-confirmed coverage not inferred from counts."
     },
@@ -5079,6 +5084,57 @@
         "transmissions": "戌午寅",
         "void": "120"
       }
+    }
+  },
+  "stage_update_0957": {
+    "session": "study/SESSION-0957-GUIDE-WHOLE-BOOK-ORIGINAL-REVIEW-VOL4-PP41-44-R1.md",
+    "witness": "DLR-WIT-2219",
+    "volume": 4,
+    "printed_pages_complete": [
+      41,
+      42,
+      43,
+      44
+    ],
+    "complete_pdf_zero_based": [
+      166,
+      167,
+      168,
+      169
+    ],
+    "carryover_only_pdf_zero_based": [
+      170
+    ],
+    "supplemental_prior_pages_pdf_zero_based": [
+      162,
+      163,
+      164,
+      165
+    ],
+    "new_whole_book_complete_pages": 158,
+    "historical_complete_numbered_pages": 231,
+    "joint_confirmation": "只记助手实际复读；补核0956，不倒记不重复计页",
+    "next": "卷四p45–48",
+    "access_limit": "未重取整本字节/SHA256、历史历法、史料、私人金针原图",
+    "structural_audit": {
+      "configurations": 7,
+      "transmission_matches": 7,
+      "hour_stem_matches": 7,
+      "transmissions": [
+        "子未寅",
+        "辰酉寅",
+        "卯亥未",
+        "卯戌巳",
+        "未亥卯",
+        "酉辰亥",
+        "卯戌巳"
+      ],
+      "void_positions": [
+        17,
+        3,
+        1,
+        0
+      ]
     }
   }
 }
