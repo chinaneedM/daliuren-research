@@ -3,7 +3,7 @@
   "date": "2026-12-06",
   "baseline_head": "b8a6fb722e2a21178a318b4617d9e8d35dedc12b",
   "source_id": "DLR-SRC-0002",
-  "scope_status": "FIVE_VOLUMES_HISTORICAL_231_OF_234_ORIGINAL_REVIEW_213_OF_234_VOL5_P1_COMPLETE_PP2_4_PARTIAL",
+  "scope_status": "FIVE_VOLUMES_HISTORICAL_231_OF_234_ORIGINAL_REVIEW_217_OF_234_VOL5_P1_PP5_8_COMPLETE_PP2_4_PARTIAL",
   "source": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/NLC416-12jh005348-45347_%E5%85%AD%E5%A3%AC%E6%8C%87%E5%8D%97.pdf",
     "pdf_pages": 248,
@@ -12,7 +12,7 @@
       "DLR-WIT-0567",
       "DLR-WIT-0572"
     ],
-    "current_witness": "DLR-WIT-2260",
+    "current_witness": "DLR-WIT-2261",
     "current_screenshots": [
       126,
       147,
@@ -23,16 +23,20 @@
       225,
       226,
       227,
-      228
+      228,
+      229,
+      230,
+      231,
+      232
     ],
-    "current_access_purpose": "卷五p1完整、p2–4部分、p5承接，卷四五页补证"
+    "current_access_purpose": "卷五p5–8完整、p9承接、p1–4补证及卷四五页补证"
   },
   "coverage": {
     "historical_accepted_volume_pages": 231,
     "total_numbered_volume_pages": 234,
     "remaining_volume_pages": 3,
     "vol5_full_read_pages": 19,
-    "new_whole_book_review_pages": 213,
+    "new_whole_book_review_pages": 217,
     "non_volume_pdf_indices": [
       0,
       1,
@@ -189,7 +193,7 @@
       ],
       "historical_recorded_first_pass_complete_pages": 19,
       "historical_recorded_second_pass_complete_pages": 19,
-      "current_round_full_reread_pages": 1,
+      "current_round_full_reread_pages": 5,
       "acceptance_scope": "LIMITED_19_PAGES_RETEST_PASS_RECORDED_ORIGINAL_NOT_ACCEPTED_RETAINED",
       "joint_vs_independent": "Historical sequential-study/assistant-review records; exact reader-confirmed coverage not inferred from counts."
     }
@@ -1577,7 +1581,7 @@
     "joint_reading_boundary": "当前读者以继续授权推进，并非每页明确讨论或个人掌握确认；历史共同研习与独立复读按既有各卷档案恢复，不由231页数字推定双方逐页讨论。"
   },
   "review_route": {
-    "status": "VOL5_P1_COMPLETE_PP2_4_PARTIAL_CONTINUE_P5",
+    "status": "VOL5_P1_PP5_8_COMPLETE_PP2_4_PARTIAL_CONTINUE_P9",
     "entry_conditions": [
       "明确五卷234编号页和14非卷编号页的独立索引；原页实读按批登记，目录封面不计正文。",
       "优先图版11圆、地盘2底图、卷末起例联动，区分旋图可见、逐格辨字、物理装配和数学复现。",
@@ -5745,7 +5749,8 @@
     "allSameTransmission": true,
     "allSameVoid": true,
     "next": "卷五p1–4真实辨读；p2–4缺口保留",
-    "access_correction_0973": "0972截图访问声明无当轮工具凭据；0973实际取得相同6图，仅记0973，不倒记、不重复计页；原综合档案与结构统计保留。"
+    "access_correction_0973": "0972截图访问声明无当轮工具凭据；0973实际取得相同6图，仅记0973，不倒记、不重复计页；原综合档案与结构统计保留。",
+    "access_correction_0974": "0974实际取得所述六图（含224），此前0972、0973访问时点均不倒记。"
   },
   "stage_update_0973": {
     "session": "study/SESSION-0973-GUIDE-WHOLE-BOOK-ORIGINAL-REVIEW-VOL5-PP1-4-PARTIAL-R1.md",
@@ -5796,6 +5801,61 @@
       "ghost_hai_visual": "丑戌",
       "ghost_hai_derived": "丑未"
     },
-    "next": "p5–8完整复读，p2–4缺口保留"
+    "next": "p5–8完整复读，p2–4缺口保留",
+    "access_correction_0974": "0973当轮具体截图声明无可核工具凭据，0974实际取得全部所述十图，p1确见、p2–4部分；不倒记、不重复计页。"
+  },
+  "stage_update_0974": {
+    "session": "study/SESSION-0974-GUIDE-WHOLE-BOOK-ORIGINAL-REVIEW-VOL5-PP5-8-R1.md",
+    "witness": "DLR-WIT-2261",
+    "volume": 5,
+    "printed_pages_complete": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "complete_pdf_zero_based": [
+      228,
+      229,
+      230,
+      231
+    ],
+    "carryover_only_pdf_zero_based": [
+      232
+    ],
+    "supplemental_prior_pages_pdf_zero_based": [
+      126,
+      147,
+      202,
+      222,
+      223,
+      224,
+      225,
+      226,
+      227
+    ],
+    "partial_printed_pages_retained": [
+      2,
+      3,
+      4
+    ],
+    "new_whole_book_complete_pages": 217,
+    "historical_complete_numbered_pages": 231,
+    "joint_confirmation": "助手独立复读",
+    "structural_audit": {
+      "year_general_season_joy_domain": 144,
+      "same_branch": 0,
+      "joy_minus_general_mod12": {
+        "1": 36,
+        "4": 36,
+        "7": 36,
+        "10": 36
+      },
+      "forward_reverse_pairs": 36,
+      "zero_matches": 18,
+      "two_matches": 18,
+      "total_coincidences": 36
+    },
+    "next": "p9–12"
   }
 }
