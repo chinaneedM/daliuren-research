@@ -34,7 +34,7 @@
     "total_numbered_volume_pages": 234,
     "remaining_volume_pages": 3,
     "vol5_full_read_pages": 19,
-    "new_whole_book_review_pages": 60,
+    "new_whole_book_review_pages": 64,
     "non_volume_pdf_indices": [
       0,
       1,
@@ -115,7 +115,7 @@
       ],
       "historical_recorded_first_pass_complete_pages": 42,
       "historical_recorded_second_pass_complete_pages": 42,
-      "current_round_full_reread_pages": 8,
+      "current_round_full_reread_pages": 12,
       "acceptance_scope": "HISTORICAL_LIMITED_STAGE_ACCEPTANCE_RECORDED",
       "joint_vs_independent": "Historical sequential-study/assistant-review records; exact reader-confirmed coverage not inferred from counts."
     },
@@ -3516,6 +3516,61 @@
         10,
         0
       ]
+    }
+  },
+  "stage_update_0931": {
+    "session": "study/SESSION-0931-GUIDE-WHOLE-BOOK-ORIGINAL-REVIEW-VOL2-PP9-12-R1.md",
+    "witness": "DLR-WIT-2173",
+    "volume": 2,
+    "printed_pages_complete": [
+      9,
+      10,
+      11,
+      12
+    ],
+    "complete_pdf_zero_based": [
+      70,
+      71,
+      72,
+      73
+    ],
+    "carryover_only_pdf_zero_based": [
+      74
+    ],
+    "new_whole_book_complete_pages": 64,
+    "historical_complete_numbered_pages": 231,
+    "joint_confirmation": "只记助手实际复读进度",
+    "next_printed_page": 13,
+    "access_limit": "实际网络截图，未重新取得整本字节或核SHA256",
+    "structural_audit": {
+      "domain": 385,
+      "three_cross_proxy_structures": 26,
+      "three_cross_time_configurations": 312,
+      "union_mask": [
+        72,
+        66,
+        138,
+        36
+      ],
+      "lesson_mask": [
+        126,
+        48,
+        108,
+        30
+      ],
+      "transmission_mask": [
+        162,
+        60,
+        90,
+        0
+      ],
+      "ordered_chains": {
+        "午卯子": 7,
+        "午卯午": 0,
+        "卯戌巳": 8,
+        "卯申丑": 6,
+        "巳戌卯": 14
+      }
     }
   }
 }
