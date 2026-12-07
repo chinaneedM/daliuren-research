@@ -34,7 +34,7 @@
     "total_numbered_volume_pages": 234,
     "remaining_volume_pages": 3,
     "vol5_full_read_pages": 19,
-    "new_whole_book_review_pages": 48,
+    "new_whole_book_review_pages": 52,
     "non_volume_pdf_indices": [
       0,
       1,
@@ -91,7 +91,7 @@
       ],
       "historical_recorded_first_pass_complete_pages": 52,
       "historical_recorded_second_pass_complete_pages": 52,
-      "current_round_full_reread_pages": 48,
+      "current_round_full_reread_pages": 52,
       "acceptance_scope": "HISTORICAL_LIMITED_STAGE_ACCEPTANCE_RECORDED",
       "joint_vs_independent": "Historical sequential-study/assistant-review records; exact reader-confirmed coverage not inferred from counts."
     },
@@ -3085,6 +3085,59 @@
         4,
         3,
         1
+      ]
+    }
+  },
+  "stage_update_0927": {
+    "session": "study/SESSION-0927-GUIDE-WHOLE-BOOK-ORIGINAL-REVIEW-VOL1-PP49-52-R1.md",
+    "witness": "DLR-WIT-2166",
+    "volume": 1,
+    "printed_pages_complete": [
+      49,
+      50,
+      51,
+      52
+    ],
+    "complete_pdf_zero_based": [
+      58,
+      59,
+      60,
+      61
+    ],
+    "locator_only_pdf_zero_based": [
+      62
+    ],
+    "new_whole_book_complete_pages": 52,
+    "historical_complete_numbered_pages": 231,
+    "joint_confirmation": "只记助手实际复读进度；整卷综合待做",
+    "next_printed_page": "卷二p1，先整卷综合",
+    "access_limit": "实际网络截图，未重新取得整本字节或核SHA256",
+    "structural_audit": {
+      "four_lesson_control_edges": [
+        160,
+        224,
+        186,
+        102,
+        48
+      ],
+      "cross_control_mask": [
+        696,
+        12,
+        12,
+        0
+      ],
+      "hour_opposition_mask": [
+        605,
+        55,
+        55,
+        5
+      ],
+      "restricted_direct_biyong_domain": 385,
+      "initial_penalty_final_vs_final_control_initial": [
+        232,
+        23,
+        130,
+        0
       ]
     }
   }
