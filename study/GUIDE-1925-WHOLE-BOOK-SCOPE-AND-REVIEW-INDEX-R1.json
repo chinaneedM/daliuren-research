@@ -12,13 +12,14 @@
       "DLR-WIT-0567",
       "DLR-WIT-0572"
     ],
-    "current_witness": "DLR-WIT-2189",
+    "current_witness": "DLR-WIT-2191",
     "current_screenshots": [
+      62,
       102,
       103,
       104
     ],
-    "current_access_purpose": "卷二印p41–42完整复读、卷终、卷三首叶定位"
+    "current_access_purpose": "卷二综合复审抽查卷首、末两页及卷三首叶，不重复计页"
   },
   "coverage": {
     "historical_accepted_volume_pages": 231,
@@ -4207,5 +4208,66 @@
       104
     ],
     "next_action": "SESSION-0940 卷二综合复审"
+  },
+  "stage_update_0940": {
+    "session": "study/SESSION-0940-GUIDE-WHOLE-BOOK-REVIEW-VOL2-SYNTHESIS-R1.md",
+    "witness": "DLR-WIT-2191",
+    "status": "VOL2_ARCHIVED_FULL_PAGE_CHAIN_SYNTHESIS_COMPLETE",
+    "volume": 2,
+    "archive_batch_count": 11,
+    "unique_complete_printed_pages": 42,
+    "missing": [],
+    "pdf_mapping_valid": true,
+    "new_whole_book_complete_pages": 94,
+    "additional_complete_pages": 0,
+    "rechecked_pdf_indices": [
+      62,
+      102,
+      103,
+      104
+    ],
+    "rule_index_total": 135,
+    "rule_refs": 109,
+    "unique_rule_refs": 92,
+    "issue_refs": 50,
+    "unique_issue_refs": 34,
+    "invalid_refs": [],
+    "groups": [
+      "取传起因",
+      "应期角色交加",
+      "课体门槛历法",
+      "传序局与多层作用",
+      "状态制化冲突",
+      "神将复合象与分类"
+    ],
+    "structural_audit": {
+      "domain": 385,
+      "child_ghost_cooccurrence": 100,
+      "child_ghost_pairs": 111,
+      "adjacency_and_nonvoid_pair": [
+        28,
+        24,
+        19,
+        29
+      ],
+      "before_and_nonvoid_pair": [
+        32,
+        20,
+        28,
+        20
+      ],
+      "void_link_checks": 770,
+      "void_link_fail": 0,
+      "void_label_count_to_unique_sources": {
+        "0/0": 172,
+        "1/1": 85,
+        "2/1": 107,
+        "3/2": 12,
+        "4/2": 9
+      }
+    },
+    "next_volume": 3,
+    "next_printed_page": 1,
+    "limits": "登记链覆盖及本轮四页抽查，未重开其余38卷二页、未增加完整复读页、读者共同确认或独立效验。未重新核整本PDF SHA256。"
   }
 }
