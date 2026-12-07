@@ -34,7 +34,7 @@
     "total_numbered_volume_pages": 234,
     "remaining_volume_pages": 3,
     "vol5_full_read_pages": 19,
-    "new_whole_book_review_pages": 64,
+    "new_whole_book_review_pages": 68,
     "non_volume_pdf_indices": [
       0,
       1,
@@ -115,7 +115,7 @@
       ],
       "historical_recorded_first_pass_complete_pages": 42,
       "historical_recorded_second_pass_complete_pages": 42,
-      "current_round_full_reread_pages": 12,
+      "current_round_full_reread_pages": 16,
       "acceptance_scope": "HISTORICAL_LIMITED_STAGE_ACCEPTANCE_RECORDED",
       "joint_vs_independent": "Historical sequential-study/assistant-review records; exact reader-confirmed coverage not inferred from counts."
     },
@@ -3571,6 +3571,68 @@
         "卯申丑": 6,
         "巳戌卯": 14
       }
+    }
+  },
+  "stage_update_0932": {
+    "session": "study/SESSION-0932-GUIDE-WHOLE-BOOK-ORIGINAL-REVIEW-VOL2-PP13-16-R1.md",
+    "witness": "DLR-WIT-2175",
+    "volume": 2,
+    "printed_pages_complete": [
+      13,
+      14,
+      15,
+      16
+    ],
+    "complete_pdf_zero_based": [
+      74,
+      75,
+      76,
+      77
+    ],
+    "carryover_only_pdf_zero_based": [
+      78
+    ],
+    "new_whole_book_complete_pages": 68,
+    "historical_complete_numbered_pages": 231,
+    "joint_confirmation": "只记助手实际复读进度",
+    "next_printed_page": 17,
+    "access_limit": "实际网络截图，未重新取得整本字节或核SHA256",
+    "structural_audit": {
+      "domain": 385,
+      "liuyi_initial_any": [
+        268,
+        0,
+        76,
+        41
+      ],
+      "sanqi_initial_any": [
+        275,
+        0,
+        70,
+        40
+      ],
+      "newness_parity_nonseasonal": [
+        39,
+        90,
+        82,
+        174
+      ],
+      "D3_zhong_ji_meng": [
+        7,
+        8,
+        18
+      ],
+      "D9_zhong_ji_meng": [
+        7,
+        9,
+        20
+      ],
+      "initial_final_control_day": [
+        225,
+        95,
+        59,
+        6
+      ]
     }
   }
 }
