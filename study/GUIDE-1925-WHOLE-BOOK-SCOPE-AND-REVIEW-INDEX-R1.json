@@ -12,21 +12,22 @@
       "DLR-WIT-0567",
       "DLR-WIT-0572"
     ],
-    "current_witness": "DLR-WIT-2191",
+    "current_witness": "DLR-WIT-2193",
     "current_screenshots": [
-      62,
-      102,
-      103,
-      104
+      104,
+      105,
+      106,
+      107,
+      108
     ],
-    "current_access_purpose": "卷二综合复审抽查卷首、末两页及卷三首叶，不重复计页"
+    "current_access_purpose": "卷三印p1–4完整复读，p5跨页承接"
   },
   "coverage": {
     "historical_accepted_volume_pages": 231,
     "total_numbered_volume_pages": 234,
     "remaining_volume_pages": 3,
     "vol5_full_read_pages": 19,
-    "new_whole_book_review_pages": 94,
+    "new_whole_book_review_pages": 98,
     "non_volume_pdf_indices": [
       0,
       1,
@@ -131,7 +132,7 @@
       ],
       "historical_recorded_first_pass_complete_pages": 20,
       "historical_recorded_second_pass_complete_pages": 20,
-      "current_round_full_reread_pages": 0,
+      "current_round_full_reread_pages": 4,
       "acceptance_scope": "HISTORICAL_LIMITED_STAGE_ACCEPTANCE_RECORDED",
       "joint_vs_independent": "Historical sequential-study/assistant-review records; exact reader-confirmed coverage not inferred from counts."
     },
@@ -4269,5 +4270,57 @@
     "next_volume": 3,
     "next_printed_page": 1,
     "limits": "登记链覆盖及本轮四页抽查，未重开其余38卷二页、未增加完整复读页、读者共同确认或独立效验。未重新核整本PDF SHA256。"
+  },
+  "stage_update_0941": {
+    "session": "study/SESSION-0941-GUIDE-WHOLE-BOOK-ORIGINAL-REVIEW-VOL3-PP1-4-R1.md",
+    "witness": "DLR-WIT-2193",
+    "volume": 3,
+    "printed_pages_complete": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "complete_pdf_zero_based": [
+      104,
+      105,
+      106,
+      107
+    ],
+    "carryover_only_pdf_zero_based": [
+      108
+    ],
+    "new_whole_book_complete_pages": 98,
+    "historical_complete_numbered_pages": 231,
+    "joint_confirmation": "只记助手实际复读进度",
+    "next_printed_page": 5,
+    "access_limit": "未重新取整本字节或核SHA256；维基及CTEXT不可访问，另读合编录文",
+    "structural_audit": {
+      "domain": 720,
+      "cross_lodge_proxy": [
+        610,
+        50,
+        50,
+        10
+      ],
+      "cross_distinct_lodges": [
+        555,
+        50,
+        50,
+        5
+      ],
+      "chen_season_dual_coordinates": [
+        480,
+        0,
+        0,
+        240
+      ],
+      "chen_disjoint_palace_example": [
+        360,
+        240,
+        120,
+        0
+      ]
+    }
   }
 }
