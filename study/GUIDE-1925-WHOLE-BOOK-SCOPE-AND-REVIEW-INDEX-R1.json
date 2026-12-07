@@ -34,7 +34,7 @@
     "total_numbered_volume_pages": 234,
     "remaining_volume_pages": 3,
     "vol5_full_read_pages": 19,
-    "new_whole_book_review_pages": 32,
+    "new_whole_book_review_pages": 36,
     "non_volume_pdf_indices": [
       0,
       1,
@@ -91,7 +91,7 @@
       ],
       "historical_recorded_first_pass_complete_pages": 52,
       "historical_recorded_second_pass_complete_pages": 52,
-      "current_round_full_reread_pages": 32,
+      "current_round_full_reread_pages": 36,
       "acceptance_scope": "HISTORICAL_LIMITED_STAGE_ACCEPTANCE_RECORDED",
       "joint_vs_independent": "Historical sequential-study/assistant-review records; exact reader-confirmed coverage not inferred from counts."
     },
@@ -2775,6 +2775,90 @@
       "taichang_riding_xu": 432,
       "taichang_same_seen": 108,
       "taichang_distinct_both_seen": 648
+    }
+  },
+  "stage_update_0923": {
+    "session": "study/SESSION-0923-GUIDE-WHOLE-BOOK-ORIGINAL-REVIEW-VOL1-PP33-36-R1.md",
+    "witness": "DLR-WIT-2158",
+    "volume": 1,
+    "printed_pages_complete": [
+      33,
+      34,
+      35,
+      36
+    ],
+    "complete_pdf_zero_based": [
+      42,
+      43,
+      44,
+      45
+    ],
+    "locator_only_pdf_zero_based": [
+      46
+    ],
+    "new_whole_book_complete_pages": 36,
+    "historical_complete_numbered_pages": 231,
+    "joint_confirmation": "只记助手实际复读进度",
+    "next_printed_page": 37,
+    "access_limit": "实际网络截图，未重新取得整本字节或核SHA256",
+    "structural_audit": {
+      "domain": 8640,
+      "tiger_earth_control_body_vs_riding": [
+        6192,
+        576,
+        1728,
+        144
+      ],
+      "tiger_seen_control": [
+        1866,
+        108,
+        552,
+        42
+      ],
+      "tiger_riding_vs_body_control_day": [
+        5400,
+        1512,
+        1512,
+        216
+      ],
+      "sky_xun_landing_mask": [
+        6000,
+        1200,
+        1200,
+        240
+      ],
+      "sky_seen_mask": [
+        1728,
+        354,
+        270,
+        48
+      ],
+      "all_pairs": [
+        66000,
+        13200,
+        13200,
+        2640,
+        6000,
+        1200,
+        1200,
+        240
+      ],
+      "four_lesson_pairs": [
+        20052,
+        4326,
+        3210,
+        432,
+        1728,
+        354,
+        270,
+        48
+      ],
+      "seal_earth_vs_D5": [
+        7920,
+        0,
+        720,
+        0
+      ]
     }
   }
 }
