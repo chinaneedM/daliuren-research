@@ -12,22 +12,20 @@
       "DLR-WIT-0567",
       "DLR-WIT-0572"
     ],
-    "current_witness": "DLR-WIT-2187",
+    "current_witness": "DLR-WIT-2189",
     "current_screenshots": [
-      98,
-      99,
-      100,
-      101,
-      102
+      102,
+      103,
+      104
     ],
-    "current_access_purpose": "卷二印p37–40完整复读、p41收句"
+    "current_access_purpose": "卷二印p41–42完整复读、卷终、卷三首叶定位"
   },
   "coverage": {
     "historical_accepted_volume_pages": 231,
     "total_numbered_volume_pages": 234,
     "remaining_volume_pages": 3,
     "vol5_full_read_pages": 19,
-    "new_whole_book_review_pages": 92,
+    "new_whole_book_review_pages": 94,
     "non_volume_pdf_indices": [
       0,
       1,
@@ -108,7 +106,7 @@
       ],
       "historical_recorded_first_pass_complete_pages": 42,
       "historical_recorded_second_pass_complete_pages": 42,
-      "current_round_full_reread_pages": 40,
+      "current_round_full_reread_pages": 42,
       "acceptance_scope": "HISTORICAL_LIMITED_STAGE_ACCEPTANCE_RECORDED",
       "joint_vs_independent": "Historical sequential-study/assistant-review records; exact reader-confirmed coverage not inferred from counts."
     },
@@ -4108,5 +4106,106 @@
         0
       ]
     }
+  },
+  "stage_update_0939": {
+    "session": "study/SESSION-0939-GUIDE-WHOLE-BOOK-ORIGINAL-REVIEW-VOL2-PP41-42-R1.md",
+    "witness": "DLR-WIT-2189",
+    "volume": 2,
+    "printed_pages_complete": [
+      41,
+      42
+    ],
+    "complete_pdf_zero_based": [
+      102,
+      103
+    ],
+    "carryover_only_pdf_zero_based": [],
+    "new_whole_book_complete_pages": 94,
+    "historical_complete_numbered_pages": 231,
+    "joint_confirmation": "只记助手实际复读进度",
+    "next_printed_page": null,
+    "access_limit": "实际网络截图，未重新取得整本字节或核SHA256",
+    "structural_audit": {
+      "domain": 385,
+      "time_stem_vs_branch": [
+        [
+          30,
+          18,
+          36,
+          30,
+          30
+        ],
+        [
+          18,
+          36,
+          30,
+          30,
+          30
+        ],
+        [
+          36,
+          30,
+          30,
+          30,
+          18
+        ],
+        [
+          30,
+          30,
+          30,
+          18,
+          36
+        ],
+        [
+          30,
+          30,
+          18,
+          36,
+          30
+        ]
+      ],
+      "time_stem_harmony_vs_branch_harmony": [
+        600,
+        60,
+        48,
+        12
+      ],
+      "time_branch_void_vs_general_branch_void": [
+        6000,
+        1200,
+        1200,
+        240
+      ],
+      "time_branch_horse_vs_general_horse": [
+        7260,
+        660,
+        660,
+        60
+      ],
+      "snake_same_value_vs_earth_hour": [
+        7470,
+        450,
+        702,
+        18
+      ],
+      "rescue_child_ghost": [
+        53,
+        113,
+        119,
+        100
+      ],
+      "rescue_child_before_ghost": 40,
+      "rescue_child_after_ghost": 60,
+      "ghost_void_child_joint": [
+        47,
+        20,
+        21,
+        12
+      ]
+    },
+    "locator_only_pdf_zero_based": [
+      104
+    ],
+    "next_action": "SESSION-0940 卷二综合复审"
   }
 }
