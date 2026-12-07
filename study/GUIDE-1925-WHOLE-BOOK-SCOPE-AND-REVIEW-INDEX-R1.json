@@ -34,7 +34,7 @@
     "total_numbered_volume_pages": 234,
     "remaining_volume_pages": 3,
     "vol5_full_read_pages": 19,
-    "new_whole_book_review_pages": 28,
+    "new_whole_book_review_pages": 32,
     "non_volume_pdf_indices": [
       0,
       1,
@@ -91,7 +91,7 @@
       ],
       "historical_recorded_first_pass_complete_pages": 52,
       "historical_recorded_second_pass_complete_pages": 52,
-      "current_round_full_reread_pages": 28,
+      "current_round_full_reread_pages": 32,
       "acceptance_scope": "HISTORICAL_LIMITED_STAGE_ACCEPTANCE_RECORDED",
       "joint_vs_independent": "Historical sequential-study/assistant-review records; exact reader-confirmed coverage not inferred from counts."
     },
@@ -2714,6 +2714,67 @@
         864,
         1080
       ]
+    }
+  },
+  "stage_update_0922": {
+    "session": "study/SESSION-0922-GUIDE-WHOLE-BOOK-ORIGINAL-REVIEW-VOL1-PP29-32-R1.md",
+    "witness": "DLR-WIT-2156",
+    "volume": 1,
+    "printed_pages_complete": [
+      29,
+      30,
+      31,
+      32
+    ],
+    "complete_pdf_zero_based": [
+      38,
+      39,
+      40,
+      41
+    ],
+    "carryover_only_pdf_zero_based": [
+      42
+    ],
+    "new_whole_book_complete_pages": 32,
+    "historical_complete_numbered_pages": 231,
+    "joint_confirmation": "只记助手实际复读进度",
+    "next_printed_page": 33,
+    "access_limit": "实际网络截图，未重新取得整本字节或核SHA256",
+    "structural_audit": {
+      "domain": 8640,
+      "xuanwu_earth_control_body_vs_riding_mask": [
+        4752,
+        2376,
+        1008,
+        504
+      ],
+      "xuanwu_seen_control_mask": [
+        1464,
+        666,
+        264,
+        162
+      ],
+      "xuanwu_kun_proxy_mask": [
+        4320,
+        0,
+        1440,
+        2880
+      ],
+      "taichang_si_earth_heaven_mask": [
+        7560,
+        0,
+        1080,
+        0
+      ],
+      "taichang_xu_four_lessons_mask": [
+        4686,
+        1566,
+        1632,
+        756
+      ],
+      "taichang_riding_xu": 432,
+      "taichang_same_seen": 108,
+      "taichang_distinct_both_seen": 648
     }
   }
 }
