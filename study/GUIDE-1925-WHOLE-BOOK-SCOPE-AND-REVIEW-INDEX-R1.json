@@ -26,7 +26,7 @@
     "total_numbered_volume_pages": 234,
     "remaining_volume_pages": 3,
     "vol5_full_read_pages": 19,
-    "new_whole_book_review_pages": 150,
+    "new_whole_book_review_pages": 154,
     "non_volume_pdf_indices": [
       0,
       1,
@@ -159,7 +159,7 @@
       ],
       "historical_recorded_first_pass_complete_pages": 98,
       "historical_recorded_second_pass_complete_pages": 98,
-      "current_round_full_reread_pages": 36,
+      "current_round_full_reread_pages": 40,
       "acceptance_scope": "HISTORICAL_LIMITED_STAGE_ACCEPTANCE_RECORDED",
       "joint_vs_independent": "Historical sequential-study/assistant-review records; exact reader-confirmed coverage not inferred from counts."
     },
@@ -5030,6 +5030,55 @@
         1,
         0
       ]
+    }
+  },
+  "stage_update_0956": {
+    "session": "study/SESSION-0956-GUIDE-WHOLE-BOOK-ORIGINAL-REVIEW-VOL4-PP37-40-R1.md",
+    "witness": "DLR-WIT-2218",
+    "volume": 4,
+    "printed_pages_complete": [
+      37,
+      38,
+      39,
+      40
+    ],
+    "complete_pdf_zero_based": [
+      162,
+      163,
+      164,
+      165
+    ],
+    "carryover_only_pdf_zero_based": [
+      166
+    ],
+    "new_whole_book_complete_pages": 154,
+    "historical_complete_numbered_pages": 231,
+    "joint_confirmation": "只记助手实际复读，跨页不重复计算",
+    "next": "卷四p41–44",
+    "access_limit": "未重取整本字节/SHA256，未重核历史历法、史料、私人金针原图",
+    "structural_audit": {
+      "configurations": 6,
+      "transmission_matches": 6,
+      "hour_stem_matches": 6,
+      "transmissions": [
+        "亥申巳",
+        "巳丑酉",
+        "丑亥酉",
+        "巳戌卯",
+        "巳戌卯",
+        "子未寅"
+      ],
+      "void_positions": [
+        14,
+        1,
+        3,
+        0
+      ],
+      "counterfactual": {
+        "input": "晚11笔戊戌时、午将",
+        "transmissions": "戌午寅",
+        "void": "120"
+      }
     }
   }
 }
