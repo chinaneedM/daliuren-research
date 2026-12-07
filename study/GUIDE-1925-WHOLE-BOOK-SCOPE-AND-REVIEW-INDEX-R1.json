@@ -12,26 +12,26 @@
       "DLR-WIT-0567",
       "DLR-WIT-0572"
     ],
-    "current_witness": "DLR-WIT-2223",
+    "current_witness": "DLR-WIT-2226",
     "current_screenshots": [
-      178,
-      179,
-      180,
-      181,
       182,
       183,
       184,
       185,
-      186
+      186,
+      187,
+      188,
+      189,
+      190
     ],
-    "current_access_purpose": "卷四p57–60完整复读，p61跨页对照，补核p53–56"
+    "current_access_purpose": "卷四p61–64完整复读、p65定位，补核p57–60"
   },
   "coverage": {
     "historical_accepted_volume_pages": 231,
     "total_numbered_volume_pages": 234,
     "remaining_volume_pages": 3,
     "vol5_full_read_pages": 19,
-    "new_whole_book_review_pages": 174,
+    "new_whole_book_review_pages": 178,
     "non_volume_pdf_indices": [
       0,
       1,
@@ -164,7 +164,7 @@
       ],
       "historical_recorded_first_pass_complete_pages": 98,
       "historical_recorded_second_pass_complete_pages": 98,
-      "current_round_full_reread_pages": 60,
+      "current_round_full_reread_pages": 64,
       "acceptance_scope": "HISTORICAL_LIMITED_STAGE_ACCEPTANCE_RECORDED",
       "joint_vs_independent": "Historical sequential-study/assistant-review records; exact reader-confirmed coverage not inferred from counts."
     },
@@ -5396,6 +5396,97 @@
           "offset": 5,
           "transmissions": "巳戌卯",
           "void": "120"
+        }
+      ]
+    }
+  },
+  "stage_update_0962": {
+    "session": "study/SESSION-0962-GUIDE-WHOLE-BOOK-ORIGINAL-REVIEW-VOL4-PP61-64-R1.md",
+    "witness": "DLR-WIT-2226",
+    "historical_witnesses": [
+      "DLR-WIT-2227"
+    ],
+    "volume": 4,
+    "printed_pages_complete": [
+      61,
+      62,
+      63,
+      64
+    ],
+    "complete_pdf_zero_based": [
+      186,
+      187,
+      188,
+      189
+    ],
+    "carryover_only_pdf_zero_based": [
+      190
+    ],
+    "supplemental_prior_pages_pdf_zero_based": [
+      182,
+      183,
+      184,
+      185
+    ],
+    "new_whole_book_complete_pages": 178,
+    "historical_complete_numbered_pages": 231,
+    "joint_confirmation": "只记助手实际复读；补核0961当轮原图证据，不倒记或重复计页",
+    "next": "卷四p65–68",
+    "access_limit": "未重取整本字节/SHA256、古颁历及私人金针原图；明通鉴直开失败",
+    "errata": [
+      "0961当轮截图声明缺可见工具凭据，0962实际补核p57–60",
+      "酌中志第6册当前工具33页与0745旧记31页不同，同零基30确见戚案，未核字节一致性"
+    ],
+    "structural_audit": {
+      "configurations": 6,
+      "transmission_matches": 6,
+      "hour_stem_matches": 5,
+      "hour_stem_not_printed": 1,
+      "transmissions": [
+        "午亥辰",
+        "午丑申",
+        "巳申寅",
+        "未子巳",
+        "亥辰辰",
+        "申亥寅"
+      ],
+      "void_positions": [
+        12,
+        2,
+        4,
+        0
+      ],
+      "feng_qi": "乙未D7，午丑申；冯子命上未，戚本命未",
+      "sheng": {
+        "32_mod_12": 8,
+        "uniform_integer_1_to_32_counts": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          2,
+          2,
+          2,
+          2
+        ],
+        "assumption_only": true
+      },
+      "counterfactuals": [
+        {
+          "day": "乙酉",
+          "offset": 6,
+          "transmissions": "卯酉卯",
+          "void": "000"
+        },
+        {
+          "day": "丁未",
+          "offset": 10,
+          "transmissions": "丑巳巳",
+          "void": "200"
         }
       ]
     }
