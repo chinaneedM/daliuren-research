@@ -12,21 +12,22 @@
       "DLR-WIT-0567",
       "DLR-WIT-0572"
     ],
-    "current_witness": "DLR-WIT-2197",
+    "current_witness": "DLR-WIT-2199",
     "current_screenshots": [
-      112,
-      113,
-      114,
-      115
+      116,
+      117,
+      118,
+      119,
+      120
     ],
-    "current_access_purpose": "卷三印p9–12完整复读，p12趋谒仅标题"
+    "current_access_purpose": "卷三印p13–16完整复读，p17占讼收尾"
   },
   "coverage": {
     "historical_accepted_volume_pages": 231,
     "total_numbered_volume_pages": 234,
     "remaining_volume_pages": 3,
     "vol5_full_read_pages": 19,
-    "new_whole_book_review_pages": 106,
+    "new_whole_book_review_pages": 110,
     "non_volume_pdf_indices": [
       0,
       1,
@@ -131,7 +132,7 @@
       ],
       "historical_recorded_first_pass_complete_pages": 20,
       "historical_recorded_second_pass_complete_pages": 20,
-      "current_round_full_reread_pages": 12,
+      "current_round_full_reread_pages": 16,
       "acceptance_scope": "HISTORICAL_LIMITED_STAGE_ACCEPTANCE_RECORDED",
       "joint_vs_independent": "Historical sequential-study/assistant-review records; exact reader-confirmed coverage not inferred from counts."
     },
@@ -4425,6 +4426,65 @@
         0,
         68,
         24
+      ]
+    }
+  },
+  "stage_update_0944": {
+    "session": "study/SESSION-0944-GUIDE-WHOLE-BOOK-ORIGINAL-REVIEW-VOL3-PP13-16-R1.md",
+    "witness": "DLR-WIT-2199",
+    "volume": 3,
+    "printed_pages_complete": [
+      13,
+      14,
+      15,
+      16
+    ],
+    "complete_pdf_zero_based": [
+      116,
+      117,
+      118,
+      119
+    ],
+    "carryover_only_pdf_zero_based": [
+      120
+    ],
+    "new_whole_book_complete_pages": 110,
+    "historical_complete_numbered_pages": 231,
+    "joint_confirmation": "只记助手实际复读进度",
+    "next_printed_page": 17,
+    "access_limit": "未重新取整本字节或核SHA256；未重开私人金针原图",
+    "structural_audit": {
+      "four_lessons_domain": 720,
+      "all_up_vs_down": [
+        694,
+        17,
+        9,
+        0
+      ],
+      "five_vs_six_jia_in_lessons": [
+        694,
+        0,
+        4,
+        22
+      ],
+      "ordinary_domain": 385,
+      "five_vs_six_jia_initial": [
+        380,
+        0,
+        1,
+        4
+      ],
+      "wealth_parent_lessons_vs_transmissions": [
+        216,
+        81,
+        51,
+        37
+      ],
+      "initial_wealth_vs_last_generates_initial": [
+        239,
+        88,
+        37,
+        21
       ]
     }
   }
