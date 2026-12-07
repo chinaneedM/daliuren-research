@@ -34,7 +34,7 @@
     "total_numbered_volume_pages": 234,
     "remaining_volume_pages": 3,
     "vol5_full_read_pages": 19,
-    "new_whole_book_review_pages": 16,
+    "new_whole_book_review_pages": 20,
     "non_volume_pdf_indices": [
       0,
       1,
@@ -91,7 +91,7 @@
       ],
       "historical_recorded_first_pass_complete_pages": 52,
       "historical_recorded_second_pass_complete_pages": 52,
-      "current_round_full_reread_pages": 16,
+      "current_round_full_reread_pages": 20,
       "acceptance_scope": "HISTORICAL_LIMITED_STAGE_ACCEPTANCE_RECORDED",
       "joint_vs_independent": "Historical sequential-study/assistant-review records; exact reader-confirmed coverage not inferred from counts."
     },
@@ -2446,6 +2446,128 @@
       "bird_heaven_you_day_night": [
         432,
         648
+      ]
+    }
+  },
+  "stage_update_0919": {
+    "session": "study/SESSION-0919-GUIDE-WHOLE-BOOK-ORIGINAL-REVIEW-VOL1-PP17-20-R1.md",
+    "witness": "DLR-WIT-2150",
+    "volume": 1,
+    "printed_pages_complete": [
+      17,
+      18,
+      19,
+      20
+    ],
+    "complete_pdf_zero_based": [
+      26,
+      27,
+      28,
+      29
+    ],
+    "carryover_only_pdf_zero_based": [
+      30
+    ],
+    "new_whole_book_complete_pages": 20,
+    "historical_complete_numbered_pages": 231,
+    "joint_confirmation": "只记助手实际复读进度",
+    "next_printed_page": 21,
+    "access_limit": "实际网络截图，未重新取得整本字节或核SHA256",
+    "structural_audit": {
+      "domain": 8640,
+      "harmony_in_four_lessons": 2772,
+      "phase_proxy_matrix": [
+        [
+          1584,
+          216,
+          576,
+          504
+        ],
+        [
+          792,
+          108,
+          288,
+          252
+        ],
+        [
+          792,
+          108,
+          288,
+          252
+        ],
+        [
+          1584,
+          216,
+          576,
+          504
+        ]
+      ],
+      "phase_in_four_lessons_matrix": [
+        [
+          528,
+          84,
+          156,
+          186
+        ],
+        [
+          246,
+          60,
+          108,
+          114
+        ],
+        [
+          330,
+          18,
+          36,
+          42
+        ],
+        [
+          618,
+          78,
+          96,
+          72
+        ]
+      ],
+      "phase_diff": 6156,
+      "phase_seen_diff": 2076,
+      "harmony_home_relation_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          144,
+          216,
+          216,
+          864
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          720,
+          1080,
+          1080,
+          4320
+        ]
+      ],
+      "hook_in_four_lessons": 2430,
+      "hook_stem_restraint_mask": [
+        5832,
+        1080,
+        864,
+        864
+      ],
+      "hook_seen_mask": [
+        1560,
+        324,
+        288,
+        258
       ]
     }
   }
