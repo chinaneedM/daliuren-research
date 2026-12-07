@@ -12,30 +12,22 @@
       "DLR-WIT-0567",
       "DLR-WIT-0572"
     ],
-    "current_witness": "DLR-WIT-2220",
+    "current_witness": "DLR-WIT-2221",
     "current_screenshots": [
-      162,
-      163,
-      164,
-      165,
-      166,
-      167,
-      168,
-      169,
-      170,
-      171,
-      172,
-      173,
-      174
+      174,
+      175,
+      176,
+      177,
+      178
     ],
-    "current_access_purpose": "补核卷四p37–44并完整复读p45–48，p49洪例承接"
+    "current_access_purpose": "卷四p49–52完整复读，p53孙例承接"
   },
   "coverage": {
     "historical_accepted_volume_pages": 231,
     "total_numbered_volume_pages": 234,
     "remaining_volume_pages": 3,
     "vol5_full_read_pages": 19,
-    "new_whole_book_review_pages": 162,
+    "new_whole_book_review_pages": 166,
     "non_volume_pdf_indices": [
       0,
       1,
@@ -168,7 +160,7 @@
       ],
       "historical_recorded_first_pass_complete_pages": 98,
       "historical_recorded_second_pass_complete_pages": 98,
-      "current_round_full_reread_pages": 48,
+      "current_round_full_reread_pages": 52,
       "acceptance_scope": "HISTORICAL_LIMITED_STAGE_ACCEPTANCE_RECORDED",
       "joint_vs_independent": "Historical sequential-study/assistant-review records; exact reader-confirmed coverage not inferred from counts."
     },
@@ -5205,6 +5197,64 @@
           "offset": 6,
           "transmissions": "巳亥巳",
           "void": "000"
+        }
+      ]
+    }
+  },
+  "stage_update_0959": {
+    "session": "study/SESSION-0959-GUIDE-WHOLE-BOOK-ORIGINAL-REVIEW-VOL4-PP49-52-R1.md",
+    "witness": "DLR-WIT-2221",
+    "volume": 4,
+    "printed_pages_complete": [
+      49,
+      50,
+      51,
+      52
+    ],
+    "complete_pdf_zero_based": [
+      174,
+      175,
+      176,
+      177
+    ],
+    "carryover_only_pdf_zero_based": [
+      178
+    ],
+    "new_whole_book_complete_pages": 166,
+    "historical_complete_numbered_pages": 231,
+    "joint_confirmation": "只记助手实际复读，跨页不重复计页",
+    "next": "卷四p53–56",
+    "access_limit": "未重取整本字节/SHA256、历史历法、史料、私人金针原图",
+    "structural_audit": {
+      "configurations": 6,
+      "transmission_matches": 6,
+      "hour_stem_matches": 6,
+      "transmissions": [
+        "寅未子",
+        "巳戌卯",
+        "酉辰亥",
+        "子申辰",
+        "辰午申",
+        "辰午申"
+      ],
+      "void_positions": [
+        12,
+        3,
+        3,
+        0
+      ],
+      "counterfactuals": [
+        {
+          "day": "己未",
+          "offset": 6,
+          "transmissions": "巳丑丑",
+          "void": "011"
+        },
+        {
+          "day": "壬寅",
+          "offset": 1,
+          "transmissions": "辰巳午",
+          "void": "132"
         }
       ]
     }
