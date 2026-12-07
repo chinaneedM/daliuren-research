@@ -34,7 +34,7 @@
     "total_numbered_volume_pages": 234,
     "remaining_volume_pages": 3,
     "vol5_full_read_pages": 19,
-    "new_whole_book_review_pages": 12,
+    "new_whole_book_review_pages": 16,
     "non_volume_pdf_indices": [
       0,
       1,
@@ -91,7 +91,7 @@
       ],
       "historical_recorded_first_pass_complete_pages": 52,
       "historical_recorded_second_pass_complete_pages": 52,
-      "current_round_full_reread_pages": 12,
+      "current_round_full_reread_pages": 16,
       "acceptance_scope": "HISTORICAL_LIMITED_STAGE_ACCEPTANCE_RECORDED",
       "joint_vs_independent": "Historical sequential-study/assistant-review records; exact reader-confirmed coverage not inferred from counts."
     },
@@ -2357,6 +2357,95 @@
         144,
         360,
         6
+      ]
+    }
+  },
+  "stage_update_0918": {
+    "session": "study/SESSION-0918-GUIDE-WHOLE-BOOK-ORIGINAL-REVIEW-VOL1-PP13-16-R1.md",
+    "witness": "DLR-WIT-2148",
+    "volume": 1,
+    "printed_pages_complete": [
+      13,
+      14,
+      15,
+      16
+    ],
+    "complete_pdf_zero_based": [
+      22,
+      23,
+      24,
+      25
+    ],
+    "carryover_only_pdf_zero_based": [
+      26
+    ],
+    "new_whole_book_complete_pages": 16,
+    "historical_complete_numbered_pages": 231,
+    "joint_confirmation": "只记助手实际复读进度",
+    "next_printed_page": 17,
+    "access_limit": "实际网络截图，未重新下载整本或核SHA256",
+    "structural_audit": {
+      "domain": 8640,
+      "bird_in_four_lessons": 2490,
+      "classification_proxy": {
+        "A": [
+          0,
+          1,
+          11
+        ],
+        "B": [
+          5,
+          8
+        ],
+        "C": "other"
+      },
+      "earth_heaven_matrix": [
+        [
+          144,
+          108,
+          468
+        ],
+        [
+          576,
+          324,
+          1260
+        ],
+        [
+          1440,
+          864,
+          3456
+        ]
+      ],
+      "in_four_lessons_matrix": [
+        [
+          18,
+          42,
+          162
+        ],
+        [
+          270,
+          96,
+          378
+        ],
+        [
+          366,
+          174,
+          984
+        ]
+      ],
+      "different": 4716,
+      "different_in_four_lessons": 1392,
+      "bird_earth_si_day_night": [
+        720,
+        720
+      ],
+      "bird_heaven_si_day_night": [
+        0,
+        1080
+      ],
+      "bird_heaven_you_day_night": [
+        432,
+        648
       ]
     }
   }
