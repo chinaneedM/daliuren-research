@@ -26,7 +26,7 @@
     "total_numbered_volume_pages": 234,
     "remaining_volume_pages": 3,
     "vol5_full_read_pages": 19,
-    "new_whole_book_review_pages": 142,
+    "new_whole_book_review_pages": 146,
     "non_volume_pdf_indices": [
       0,
       1,
@@ -159,7 +159,7 @@
       ],
       "historical_recorded_first_pass_complete_pages": 98,
       "historical_recorded_second_pass_complete_pages": 98,
-      "current_round_full_reread_pages": 28,
+      "current_round_full_reread_pages": 32,
       "acceptance_scope": "HISTORICAL_LIMITED_STAGE_ACCEPTANCE_RECORDED",
       "joint_vs_independent": "Historical sequential-study/assistant-review records; exact reader-confirmed coverage not inferred from counts."
     },
@@ -4922,6 +4922,69 @@
         1,
         0
       ]
+    }
+  },
+  "stage_update_0954": {
+    "session": "study/SESSION-0954-GUIDE-WHOLE-BOOK-ORIGINAL-REVIEW-VOL4-PP29-32-R1.md",
+    "witness": "DLR-WIT-2215",
+    "calendar_witness": "DLR-WIT-2216",
+    "volume": 4,
+    "printed_pages_complete": [
+      29,
+      30,
+      31,
+      32
+    ],
+    "complete_pdf_zero_based": [
+      154,
+      155,
+      156,
+      157
+    ],
+    "carryover_only_pdf_zero_based": [
+      158
+    ],
+    "rechecked_pdf_indices": [
+      147
+    ],
+    "new_whole_book_complete_pages": 146,
+    "historical_complete_numbered_pages": 231,
+    "joint_confirmation": "只记助手实际复读进度；专项旧页不重复计数",
+    "next": "卷四p33–36",
+    "access_limit": "未重取整本字节或SHA256；未重核史书、私人金针原图或历史实际颁历",
+    "errata": [
+      "杨方壶丁卯原印确认，撤回丁丑历日反证",
+      "黄虎山辛亥日丁亥时原印与复算己亥冲突，撤回0706相符说"
+    ],
+    "structural_audit": {
+      "configurations": 6,
+      "transmission_matches": 6,
+      "hour_stem_matches": 5,
+      "transmissions": [
+        "午子午",
+        "辰巳午",
+        "巳申寅",
+        "未亥卯",
+        "亥午丑",
+        "子未寅"
+      ],
+      "void_positions": [
+        14,
+        1,
+        2,
+        1
+      ],
+      "yang_calendar": {
+        "date": "1627-12-08",
+        "day": "甲子",
+        "hour": "己巳",
+        "solar_longitude": [
+          255.77192303307518,
+          255.8143314657749,
+          255.85674026893224
+        ],
+        "modern_general": "寅"
+      }
     }
   }
 }
