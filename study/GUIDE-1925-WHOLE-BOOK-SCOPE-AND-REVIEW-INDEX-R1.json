@@ -3,7 +3,7 @@
   "date": "2026-12-06",
   "baseline_head": "b8a6fb722e2a21178a318b4617d9e8d35dedc12b",
   "source_id": "DLR-SRC-0002",
-  "scope_status": "FIVE_VOLUMES_HISTORICAL_231_OF_234_ORIGINAL_REVIEW_221_OF_234_VOL5_P1_PP5_12_COMPLETE_PP2_4_PARTIAL",
+  "scope_status": "FIVE_VOLUMES_HISTORICAL_231_OF_234_ORIGINAL_REVIEW_225_OF_234_VOL5_P1_PP5_16_COMPLETE_PP2_4_PARTIAL",
   "source": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/NLC416-12jh005348-45347_%E5%85%AD%E5%A3%AC%E6%8C%87%E5%8D%97.pdf",
     "pdf_pages": 248,
@@ -12,35 +12,24 @@
       "DLR-WIT-0567",
       "DLR-WIT-0572"
     ],
-    "current_witness": "DLR-WIT-2263",
+    "current_witness": "DLR-WIT-2265",
     "current_screenshots": [
-      126,
-      147,
-      202,
-      222,
-      223,
       224,
-      225,
       226,
-      227,
-      228,
-      229,
-      230,
-      231,
-      232,
-      233,
-      234,
-      235,
-      236
+      236,
+      237,
+      238,
+      239,
+      240
     ],
-    "current_access_purpose": "卷五p9–12完整、p13承接、p1–8及卷四五页补证"
+    "current_access_purpose": "卷五p13–16完整、p17承接、p1/3定向对照"
   },
   "coverage": {
     "historical_accepted_volume_pages": 231,
     "total_numbered_volume_pages": 234,
     "remaining_volume_pages": 3,
     "vol5_full_read_pages": 19,
-    "new_whole_book_review_pages": 221,
+    "new_whole_book_review_pages": 225,
     "non_volume_pdf_indices": [
       0,
       1,
@@ -197,7 +186,7 @@
       ],
       "historical_recorded_first_pass_complete_pages": 19,
       "historical_recorded_second_pass_complete_pages": 19,
-      "current_round_full_reread_pages": 9,
+      "current_round_full_reread_pages": 13,
       "acceptance_scope": "LIMITED_19_PAGES_RETEST_PASS_RECORDED_ORIGINAL_NOT_ACCEPTED_RETAINED",
       "joint_vs_independent": "Historical sequential-study/assistant-review records; exact reader-confirmed coverage not inferred from counts."
     }
@@ -1585,7 +1574,7 @@
     "joint_reading_boundary": "当前读者以继续授权推进，并非每页明确讨论或个人掌握确认；历史共同研习与独立复读按既有各卷档案恢复，不由231页数字推定双方逐页讨论。"
   },
   "review_route": {
-    "status": "VOL5_P1_PP5_12_COMPLETE_PP2_4_PARTIAL_CONTINUE_P13",
+    "status": "VOL5_P1_PP5_16_COMPLETE_PP2_4_PARTIAL_CONTINUE_P17",
     "entry_conditions": [
       "明确五卷234编号页和14非卷编号页的独立索引；原页实读按批登记，目录封面不计正文。",
       "优先图版11圆、地盘2底图、卷末起例联动，区分旋图可见、逐格辨字、物理装配和数学复现。",
@@ -5965,5 +5954,56 @@
       }
     },
     "next": "p13–16"
+  },
+  "stage_update_0976": {
+    "session": "study/SESSION-0976-GUIDE-WHOLE-BOOK-ORIGINAL-REVIEW-VOL5-PP13-16-R1.md",
+    "witness": "DLR-WIT-2265",
+    "volume": 5,
+    "printed_pages_complete": [
+      13,
+      14,
+      15,
+      16
+    ],
+    "complete_pdf_zero_based": [
+      236,
+      237,
+      238,
+      239
+    ],
+    "carryover_only_pdf_zero_based": [
+      240
+    ],
+    "targeted_prior_pages_pdf_zero_based": [
+      224,
+      226
+    ],
+    "partial_printed_pages_retained": [
+      2,
+      3,
+      4
+    ],
+    "new_whole_book_complete_pages": 225,
+    "historical_complete_numbered_pages": 231,
+    "joint_confirmation": "助手独立复读",
+    "structural_audit": {
+      "lifecycle_domain": 120,
+      "five_vs_table": 96,
+      "five_vs_ten": 48,
+      "table_vs_ten": 60,
+      "lin_guan_lu_matches": {
+        "five": 4,
+        "table": 5,
+        "ten": 10
+      },
+      "table_forward": "研究候选",
+      "xun_qi_dun": "乙丁戊庚辛癸",
+      "xun_qi_nonvoid": 6,
+      "xun_yi_nonvoid": 6,
+      "paired_rows": 36,
+      "pardon_exact": 4,
+      "pardon_branch_only": 20
+    },
+    "next": "p17–20"
   }
 }
