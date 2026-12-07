@@ -3,7 +3,7 @@
   "date": "2026-12-06",
   "baseline_head": "b8a6fb722e2a21178a318b4617d9e8d35dedc12b",
   "source_id": "DLR-SRC-0002",
-  "scope_status": "FIVE_VOLUMES_HISTORICAL_231_OF_234_ORIGINAL_REVIEW_IN_PROGRESS",
+  "scope_status": "FIVE_VOLUMES_HISTORICAL_231_OF_234_ORIGINAL_REVIEW_212_OF_234_VOL4_SYNTHESIS_PENDING",
   "source": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/NLC416-12jh005348-45347_%E5%85%AD%E5%A3%AC%E6%8C%87%E5%8D%97.pdf",
     "pdf_pages": 248,
@@ -12,26 +12,32 @@
       "DLR-WIT-0567",
       "DLR-WIT-0572"
     ],
-    "current_witness": "DLR-WIT-2226",
+    "current_witness": "DLR-WIT-2254",
     "current_screenshots": [
-      182,
-      183,
-      184,
-      185,
-      186,
-      187,
-      188,
-      189,
-      190
+      210,
+      211,
+      212,
+      213,
+      214,
+      215,
+      216,
+      217,
+      218,
+      219,
+      220,
+      221,
+      222,
+      223,
+      224
     ],
-    "current_access_purpose": "卷四p61–64完整复读、p65定位，补核p57–60"
+    "current_access_purpose": "卷四p85–96实际补证、p97–98新完成，卷五p1定位"
   },
   "coverage": {
     "historical_accepted_volume_pages": 231,
     "total_numbered_volume_pages": 234,
     "remaining_volume_pages": 3,
     "vol5_full_read_pages": 19,
-    "new_whole_book_review_pages": 178,
+    "new_whole_book_review_pages": 212,
     "non_volume_pdf_indices": [
       0,
       1,
@@ -164,7 +170,7 @@
       ],
       "historical_recorded_first_pass_complete_pages": 98,
       "historical_recorded_second_pass_complete_pages": 98,
-      "current_round_full_reread_pages": 64,
+      "current_round_full_reread_pages": 98,
       "acceptance_scope": "HISTORICAL_LIMITED_STAGE_ACCEPTANCE_RECORDED",
       "joint_vs_independent": "Historical sequential-study/assistant-review records; exact reader-confirmed coverage not inferred from counts."
     },
@@ -1576,7 +1582,7 @@
     "joint_reading_boundary": "当前读者以继续授权推进，并非每页明确讨论或个人掌握确认；历史共同研习与独立复读按既有各卷档案恢复，不由231页数字推定双方逐页讨论。"
   },
   "review_route": {
-    "status": "CUMULATIVE_ORIGINAL_REVIEW_IN_PROGRESS",
+    "status": "VOL4_CUMULATIVE_REVIEW_COMPLETE_SYNTHESIS_PENDING_VOL5_NOT_STARTED",
     "entry_conditions": [
       "明确五卷234编号页和14非卷编号页的独立索引；原页实读按批登记，目录封面不计正文。",
       "优先图版11圆、地盘2底图、卷末起例联动，区分旋图可见、逐格辨字、物理装配和数学复现。",
@@ -5489,6 +5495,228 @@
           "void": "200"
         }
       ]
+    }
+  },
+  "stage_update_0963": {
+    "session": "study/SESSION-0963-GUIDE-WHOLE-BOOK-ORIGINAL-REVIEW-VOL4-PP65-68-R1.md",
+    "witness": "DLR-WIT-2228",
+    "volume": 4,
+    "printed_pages_complete": [
+      65,
+      66,
+      67,
+      68
+    ],
+    "complete_pdf_zero_based": [
+      190,
+      191,
+      192,
+      193
+    ],
+    "new_whole_book_complete_pages": 182,
+    "historical_complete_numbered_pages": 231,
+    "joint_confirmation": "助手档案累计，非读者逐页确认",
+    "archive_recovery_only": true,
+    "access_limit": "0971补登记前次档案范围和来源ID，不追认前次具体工具访问时点；p85–96于0971实际补证。"
+  },
+  "stage_update_0964": {
+    "session": "study/SESSION-0964-GUIDE-WHOLE-BOOK-ORIGINAL-REVIEW-VOL4-PP69-72-R1.md",
+    "witness": "DLR-WIT-2229",
+    "volume": 4,
+    "printed_pages_complete": [
+      69,
+      70,
+      71,
+      72
+    ],
+    "complete_pdf_zero_based": [
+      194,
+      195,
+      196,
+      197
+    ],
+    "new_whole_book_complete_pages": 186,
+    "historical_complete_numbered_pages": 231,
+    "joint_confirmation": "助手档案累计，非读者逐页确认",
+    "archive_recovery_only": true,
+    "access_limit": "0971补登记前次档案范围和来源ID，不追认前次具体工具访问时点；p85–96于0971实际补证。"
+  },
+  "stage_update_0965": {
+    "session": "study/SESSION-0965-GUIDE-WHOLE-BOOK-ORIGINAL-REVIEW-VOL4-PP73-76-R1.md",
+    "witness": "DLR-WIT-2230",
+    "volume": 4,
+    "printed_pages_complete": [
+      73,
+      74,
+      75,
+      76
+    ],
+    "complete_pdf_zero_based": [
+      198,
+      199,
+      200,
+      201
+    ],
+    "new_whole_book_complete_pages": 190,
+    "historical_complete_numbered_pages": 231,
+    "joint_confirmation": "助手档案累计，非读者逐页确认",
+    "archive_recovery_only": true,
+    "access_limit": "0971补登记前次档案范围和来源ID，不追认前次具体工具访问时点；p85–96于0971实际补证。"
+  },
+  "stage_update_0966": {
+    "session": "study/SESSION-0966-GUIDE-WHOLE-BOOK-ORIGINAL-REVIEW-VOL4-PP77-80-R1.md",
+    "witness": "DLR-WIT-2234",
+    "volume": 4,
+    "printed_pages_complete": [
+      77,
+      78,
+      79,
+      80
+    ],
+    "complete_pdf_zero_based": [
+      202,
+      203,
+      204,
+      205
+    ],
+    "new_whole_book_complete_pages": 194,
+    "historical_complete_numbered_pages": 231,
+    "joint_confirmation": "助手档案累计，非读者逐页确认",
+    "archive_recovery_only": true,
+    "access_limit": "0971补登记前次档案范围和来源ID，不追认前次具体工具访问时点；p85–96于0971实际补证。"
+  },
+  "stage_update_0967": {
+    "session": "study/SESSION-0967-GUIDE-WHOLE-BOOK-ORIGINAL-REVIEW-VOL4-PP81-84-R1.md",
+    "witness": "DLR-WIT-2239",
+    "volume": 4,
+    "printed_pages_complete": [
+      81,
+      82,
+      83,
+      84
+    ],
+    "complete_pdf_zero_based": [
+      206,
+      207,
+      208,
+      209
+    ],
+    "new_whole_book_complete_pages": 198,
+    "historical_complete_numbered_pages": 231,
+    "joint_confirmation": "助手档案累计，非读者逐页确认",
+    "archive_recovery_only": true,
+    "access_limit": "0971补登记前次档案范围和来源ID，不追认前次具体工具访问时点；p85–96于0971实际补证。"
+  },
+  "stage_update_0968": {
+    "session": "study/SESSION-0968-GUIDE-WHOLE-BOOK-ORIGINAL-REVIEW-VOL4-PP85-88-R1.md",
+    "witness": "DLR-WIT-2245",
+    "volume": 4,
+    "printed_pages_complete": [
+      85,
+      86,
+      87,
+      88
+    ],
+    "complete_pdf_zero_based": [
+      210,
+      211,
+      212,
+      213
+    ],
+    "new_whole_book_complete_pages": 202,
+    "historical_complete_numbered_pages": 231,
+    "joint_confirmation": "助手档案累计，非读者逐页确认",
+    "archive_recovery_only": true,
+    "access_limit": "0971补登记前次档案范围和来源ID，不追认前次具体工具访问时点；p85–96于0971实际补证。"
+  },
+  "stage_update_0969": {
+    "session": "study/SESSION-0969-GUIDE-WHOLE-BOOK-ORIGINAL-REVIEW-VOL4-PP89-92-R1.md",
+    "witness": "DLR-WIT-2246",
+    "volume": 4,
+    "printed_pages_complete": [
+      89,
+      90,
+      91,
+      92
+    ],
+    "complete_pdf_zero_based": [
+      214,
+      215,
+      216,
+      217
+    ],
+    "new_whole_book_complete_pages": 206,
+    "historical_complete_numbered_pages": 231,
+    "joint_confirmation": "助手档案累计，非读者逐页确认",
+    "archive_recovery_only": true,
+    "access_limit": "0971补登记前次档案范围和来源ID，不追认前次具体工具访问时点；p85–96于0971实际补证。"
+  },
+  "stage_update_0970": {
+    "session": "study/SESSION-0970-GUIDE-WHOLE-BOOK-ORIGINAL-REVIEW-VOL4-PP93-96-R1.md",
+    "witness": "DLR-WIT-2250",
+    "volume": 4,
+    "printed_pages_complete": [
+      93,
+      94,
+      95,
+      96
+    ],
+    "complete_pdf_zero_based": [
+      218,
+      219,
+      220,
+      221
+    ],
+    "new_whole_book_complete_pages": 210,
+    "historical_complete_numbered_pages": 231,
+    "joint_confirmation": "助手档案累计，非读者逐页确认",
+    "archive_recovery_only": true,
+    "access_limit": "0971补登记前次档案范围和来源ID，不追认前次具体工具访问时点；p85–96于0971实际补证。"
+  },
+  "stage_update_0971": {
+    "session": "study/SESSION-0971-GUIDE-WHOLE-BOOK-ORIGINAL-REVIEW-VOL4-PP97-98-R1.md",
+    "witness": "DLR-WIT-2254",
+    "volume": 4,
+    "printed_pages_complete": [
+      97,
+      98
+    ],
+    "complete_pdf_zero_based": [
+      222,
+      223
+    ],
+    "supplemental_prior_pages_pdf_zero_based": [
+      210,
+      211,
+      212,
+      213,
+      214,
+      215,
+      216,
+      217,
+      218,
+      219,
+      220,
+      221
+    ],
+    "carryover_only_pdf_zero_based": [
+      224
+    ],
+    "new_whole_book_complete_pages": 212,
+    "historical_complete_numbered_pages": 231,
+    "joint_confirmation": "只记助手复读；本次补链不重复计页",
+    "next": "卷四综合复审，之后卷五p1–22",
+    "access_limit": "未重取整本字节/SHA256、早刻或私人金针原图；此前具体访问声明不倒记",
+    "structural_audit": {
+      "ordinary_transmissions": [
+        "丑亥亥",
+        "午辰寅"
+      ],
+      "alternate_transmissions": "亥酉未",
+      "H2_initial_yin": 12,
+      "H2_all_yin": 6,
+      "H2_two_yin_one_yang": 6,
+      "H_vs_H2_initial_different": 11
     }
   }
 }
