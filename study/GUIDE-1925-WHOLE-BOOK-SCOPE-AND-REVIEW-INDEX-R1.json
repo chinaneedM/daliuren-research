@@ -12,22 +12,22 @@
       "DLR-WIT-0567",
       "DLR-WIT-0572"
     ],
-    "current_witness": "DLR-WIT-2185",
+    "current_witness": "DLR-WIT-2187",
     "current_screenshots": [
-      94,
-      95,
-      96,
-      97,
-      98
+      98,
+      99,
+      100,
+      101,
+      102
     ],
-    "current_access_purpose": "卷二印p33–36完整复读、p37承接"
+    "current_access_purpose": "卷二印p37–40完整复读、p41收句"
   },
   "coverage": {
     "historical_accepted_volume_pages": 231,
     "total_numbered_volume_pages": 234,
     "remaining_volume_pages": 3,
     "vol5_full_read_pages": 19,
-    "new_whole_book_review_pages": 88,
+    "new_whole_book_review_pages": 92,
     "non_volume_pdf_indices": [
       0,
       1,
@@ -108,7 +108,7 @@
       ],
       "historical_recorded_first_pass_complete_pages": 42,
       "historical_recorded_second_pass_complete_pages": 42,
-      "current_round_full_reread_pages": 36,
+      "current_round_full_reread_pages": 40,
       "acceptance_scope": "HISTORICAL_LIMITED_STAGE_ACCEPTANCE_RECORDED",
       "joint_vs_independent": "Historical sequential-study/assistant-review records; exact reader-confirmed coverage not inferred from counts."
     },
@@ -4033,6 +4033,79 @@
         504,
         2664,
         216
+      ]
+    }
+  },
+  "stage_update_0938": {
+    "session": "study/SESSION-0938-GUIDE-WHOLE-BOOK-ORIGINAL-REVIEW-VOL2-PP37-40-R1.md",
+    "witness": "DLR-WIT-2187",
+    "volume": 2,
+    "printed_pages_complete": [
+      37,
+      38,
+      39,
+      40
+    ],
+    "complete_pdf_zero_based": [
+      98,
+      99,
+      100,
+      101
+    ],
+    "carryover_only_pdf_zero_based": [
+      102
+    ],
+    "new_whole_book_complete_pages": 92,
+    "historical_complete_numbered_pages": 231,
+    "joint_confirmation": "只记助手实际复读进度",
+    "next_printed_page": 41,
+    "access_limit": "实际网络截图，未重新取得整本字节或核SHA256",
+    "structural_audit": {
+      "domain": 720,
+      "void_first_upper_vs_lodged_stem_landing": [
+        500,
+        100,
+        100,
+        20
+      ],
+      "void_lodged_stem_branch_vs_landing": [
+        500,
+        100,
+        100,
+        20
+      ],
+      "print_cast_seal_vs_reverse": [
+        600,
+        60,
+        60,
+        0
+      ],
+      "cast_seal_visible": [
+        685,
+        15,
+        20,
+        0
+      ],
+      "three_jian_unique": 720,
+      "three_jian_target_earth_vs_heaven_visible": [
+        456,
+        89,
+        39,
+        136
+      ],
+      "three_jian_target_heaven_distribution": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        240,
+        240,
+        240,
+        0,
+        0,
+        0,
+        0
       ]
     }
   }
