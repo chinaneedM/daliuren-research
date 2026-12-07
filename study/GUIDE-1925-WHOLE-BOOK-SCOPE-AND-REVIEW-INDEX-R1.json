@@ -12,22 +12,21 @@
       "DLR-WIT-0567",
       "DLR-WIT-0572"
     ],
-    "current_witness": "DLR-WIT-2199",
+    "current_witness": "DLR-WIT-2203",
     "current_screenshots": [
-      116,
-      117,
-      118,
-      119,
-      120
+      120,
+      121,
+      122,
+      123
     ],
-    "current_access_purpose": "卷三印p13–16完整复读，p17占讼收尾"
+    "current_access_purpose": "卷三印p17–20完整复读（含卷终）"
   },
   "coverage": {
     "historical_accepted_volume_pages": 231,
     "total_numbered_volume_pages": 234,
     "remaining_volume_pages": 3,
     "vol5_full_read_pages": 19,
-    "new_whole_book_review_pages": 110,
+    "new_whole_book_review_pages": 114,
     "non_volume_pdf_indices": [
       0,
       1,
@@ -132,7 +131,7 @@
       ],
       "historical_recorded_first_pass_complete_pages": 20,
       "historical_recorded_second_pass_complete_pages": 20,
-      "current_round_full_reread_pages": 16,
+      "current_round_full_reread_pages": 20,
       "acceptance_scope": "HISTORICAL_LIMITED_STAGE_ACCEPTANCE_RECORDED",
       "joint_vs_independent": "Historical sequential-study/assistant-review records; exact reader-confirmed coverage not inferred from counts."
     },
@@ -4485,6 +4484,59 @@
         88,
         37,
         21
+      ]
+    }
+  },
+  "stage_update_0945": {
+    "session": "study/SESSION-0945-GUIDE-WHOLE-BOOK-ORIGINAL-REVIEW-VOL3-PP17-20-R1.md",
+    "witness": "DLR-WIT-2203",
+    "volume": 3,
+    "printed_pages_complete": [
+      17,
+      18,
+      19,
+      20
+    ],
+    "complete_pdf_zero_based": [
+      120,
+      121,
+      122,
+      123
+    ],
+    "carryover_only_pdf_zero_based": [],
+    "new_whole_book_complete_pages": 114,
+    "historical_complete_numbered_pages": 231,
+    "joint_confirmation": "只记助手实际复读进度",
+    "next": "卷三综合复审",
+    "access_limit": "未重新取整本字节或核SHA256；未重开私人金针原图",
+    "structural_audit": {
+      "ordinary_domain": 385,
+      "unique_branches_3_to_6": [
+        28,
+        46,
+        176,
+        135
+      ],
+      "additional_transmission_branches_0_to_2": [
+        49,
+        188,
+        148
+      ],
+      "distinct_relative_classes_1_to_5": [
+        6,
+        9,
+        131,
+        184,
+        55
+      ],
+      "initial_occurrence_1_to_2": [
+        358,
+        27
+      ],
+      "overlap_1_to_3": [
+        148,
+        188,
+        49
       ]
     }
   }
