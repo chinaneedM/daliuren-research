@@ -34,7 +34,7 @@
     "total_numbered_volume_pages": 234,
     "remaining_volume_pages": 3,
     "vol5_full_read_pages": 19,
-    "new_whole_book_review_pages": 20,
+    "new_whole_book_review_pages": 24,
     "non_volume_pdf_indices": [
       0,
       1,
@@ -91,7 +91,7 @@
       ],
       "historical_recorded_first_pass_complete_pages": 52,
       "historical_recorded_second_pass_complete_pages": 52,
-      "current_round_full_reread_pages": 20,
+      "current_round_full_reread_pages": 24,
       "acceptance_scope": "HISTORICAL_LIMITED_STAGE_ACCEPTANCE_RECORDED",
       "joint_vs_independent": "Historical sequential-study/assistant-review records; exact reader-confirmed coverage not inferred from counts."
     },
@@ -2568,6 +2568,73 @@
         324,
         288,
         258
+      ]
+    }
+  },
+  "stage_update_0920": {
+    "session": "study/SESSION-0920-GUIDE-WHOLE-BOOK-ORIGINAL-REVIEW-VOL1-PP21-24-R1.md",
+    "witness": "DLR-WIT-2152",
+    "volume": 1,
+    "printed_pages_complete": [
+      21,
+      22,
+      23,
+      24
+    ],
+    "complete_pdf_zero_based": [
+      30,
+      31,
+      32,
+      33
+    ],
+    "carryover_only_pdf_zero_based": [
+      34
+    ],
+    "new_whole_book_complete_pages": 24,
+    "historical_complete_numbered_pages": 231,
+    "joint_confirmation": "只记助手实际复读进度",
+    "next_printed_page": 25,
+    "access_limit": "实际网络截图，未重新取得整本字节或核SHA256",
+    "structural_audit": {
+      "domain": 8640,
+      "dragon_in_four_lessons": 2706,
+      "dragon_relative_counts": [
+        2160,
+        1944,
+        864,
+        1728,
+        1944
+      ],
+      "dragon_wealth_mask": [
+        6264,
+        648,
+        1512,
+        216
+      ],
+      "dragon_seen_wealth_mask": [
+        1890,
+        252,
+        486,
+        78
+      ],
+      "action_proxy_earth_palaces": [
+        2,
+        3,
+        4,
+        0,
+        11
+      ],
+      "wealth_action_mask": [
+        4536,
+        504,
+        3240,
+        360
+      ],
+      "wealth_action_seen_mask": [
+        1512,
+        186,
+        864,
+        144
       ]
     }
   }
