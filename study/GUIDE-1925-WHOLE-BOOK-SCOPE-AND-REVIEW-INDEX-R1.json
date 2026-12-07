@@ -34,7 +34,7 @@
     "total_numbered_volume_pages": 234,
     "remaining_volume_pages": 3,
     "vol5_full_read_pages": 19,
-    "new_whole_book_review_pages": 40,
+    "new_whole_book_review_pages": 44,
     "non_volume_pdf_indices": [
       0,
       1,
@@ -91,7 +91,7 @@
       ],
       "historical_recorded_first_pass_complete_pages": 52,
       "historical_recorded_second_pass_complete_pages": 52,
-      "current_round_full_reread_pages": 40,
+      "current_round_full_reread_pages": 44,
       "acceptance_scope": "HISTORICAL_LIMITED_STAGE_ACCEPTANCE_RECORDED",
       "joint_vs_independent": "Historical sequential-study/assistant-review records; exact reader-confirmed coverage not inferred from counts."
     },
@@ -2927,6 +2927,85 @@
       "distinct_zhong": 12,
       "zhong_plus_day": 6,
       "mutual_cross_control": 9
+    }
+  },
+  "stage_update_0925": {
+    "session": "study/SESSION-0925-GUIDE-WHOLE-BOOK-ORIGINAL-REVIEW-VOL1-PP41-44-R1.md",
+    "witness": "DLR-WIT-2162",
+    "volume": 1,
+    "printed_pages_complete": [
+      41,
+      42,
+      43,
+      44
+    ],
+    "complete_pdf_zero_based": [
+      50,
+      51,
+      52,
+      53
+    ],
+    "locator_only_pdf_zero_based": [
+      54
+    ],
+    "new_whole_book_complete_pages": 44,
+    "historical_complete_numbered_pages": 231,
+    "joint_confirmation": "只记助手实际复读进度",
+    "next_printed_page": 45,
+    "access_limit": "实际网络截图，未重新取得整本字节或核SHA256",
+    "structural_audit": {
+      "four_upper_controls": 5,
+      "four_lower_controls": 7,
+      "four_distinct_spatial_sources": [
+        2,
+        3
+      ],
+      "zhuixu_full720_mask": [
+        697,
+        11,
+        11,
+        1
+      ],
+      "luanshou_full720_mask": [
+        699,
+        9,
+        9,
+        3
+      ],
+      "restricted_unique_direct_domain": 311,
+      "all_meng": 34,
+      "all_earth": 16,
+      "three_harmony_wood_metal_fire_water": [
+        15,
+        16,
+        15,
+        17
+      ],
+      "hour_controls_day_subdomain": 758,
+      "initial_daybranch_control_mask": [
+        406,
+        202,
+        114,
+        36
+      ],
+      "lide_earth_heaven_mask": [
+        5760,
+        1152,
+        1440,
+        288
+      ],
+      "gouchen_riding_earth_mask": [
+        5760,
+        1440,
+        1152,
+        288
+      ],
+      "gouchen_seen_mask": [
+        1548,
+        504,
+        264,
+        114
+      ]
     }
   }
 }
