@@ -3,7 +3,7 @@
   "date": "2026-12-06",
   "baseline_head": "b8a6fb722e2a21178a318b4617d9e8d35dedc12b",
   "source_id": "DLR-SRC-0002",
-  "scope_status": "FIVE_VOLUMES_HISTORICAL_231_OF_234_ORIGINAL_REVIEW_212_OF_234_VOL4_SYNTHESIS_PENDING",
+  "scope_status": "FIVE_VOLUMES_HISTORICAL_231_OF_234_ORIGINAL_REVIEW_212_OF_234_VOL4_SYNTHESIS_COMPLETE",
   "source": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/NLC416-12jh005348-45347_%E5%85%AD%E5%A3%AC%E6%8C%87%E5%8D%97.pdf",
     "pdf_pages": 248,
@@ -12,25 +12,16 @@
       "DLR-WIT-0567",
       "DLR-WIT-0572"
     ],
-    "current_witness": "DLR-WIT-2254",
+    "current_witness": "DLR-WIT-2259",
     "current_screenshots": [
-      210,
-      211,
-      212,
-      213,
-      214,
-      215,
-      216,
-      217,
-      218,
-      219,
-      220,
-      221,
+      126,
+      147,
+      202,
       222,
       223,
       224
     ],
-    "current_access_purpose": "卷四p85–96实际补证、p97–98新完成，卷五p1定位"
+    "current_access_purpose": "卷四五页抽样及卷五p1定位，不新增页"
   },
   "coverage": {
     "historical_accepted_volume_pages": 231,
@@ -1582,7 +1573,7 @@
     "joint_reading_boundary": "当前读者以继续授权推进，并非每页明确讨论或个人掌握确认；历史共同研习与独立复读按既有各卷档案恢复，不由231页数字推定双方逐页讨论。"
   },
   "review_route": {
-    "status": "VOL4_CUMULATIVE_REVIEW_COMPLETE_SYNTHESIS_PENDING_VOL5_NOT_STARTED",
+    "status": "VOL4_CUMULATIVE_REVIEW_AND_SYNTHESIS_COMPLETE_VOL5_NOT_STARTED",
     "entry_conditions": [
       "明确五卷234编号页和14非卷编号页的独立索引；原页实读按批登记，目录封面不计正文。",
       "优先图版11圆、地盘2底图、卷末起例联动，区分旋图可见、逐格辨字、物理装配和数学复现。",
@@ -5718,5 +5709,37 @@
       "H2_two_yin_one_yang": 6,
       "H_vs_H2_initial_different": 11
     }
+  },
+  "stage_update_0972": {
+    "session": "study/SESSION-0972-GUIDE-WHOLE-BOOK-REVIEW-VOL4-SYNTHESIS-R1.md",
+    "witness": "DLR-WIT-2259",
+    "volume": 4,
+    "synthesis_complete": true,
+    "archived_batches": 25,
+    "archived_unique_pages": 98,
+    "new_complete_review_pages": 0,
+    "actual_screenshots": [
+      126,
+      147,
+      202,
+      222,
+      223,
+      224
+    ],
+    "case_count": 125,
+    "domain_count": 22,
+    "geometry_groups": 108,
+    "shared_groups": 13,
+    "shared_members": 30,
+    "rules": 135,
+    "missingRules": [],
+    "missingIssues": [],
+    "domainCountMismatch": [],
+    "crossDomainClusters": 10,
+    "crossDomainMembers": 24,
+    "voidCount": 65,
+    "allSameTransmission": true,
+    "allSameVoid": true,
+    "next": "卷五p1–4真实辨读；p2–4缺口保留"
   }
 }
