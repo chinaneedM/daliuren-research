@@ -34,7 +34,7 @@
     "total_numbered_volume_pages": 234,
     "remaining_volume_pages": 3,
     "vol5_full_read_pages": 19,
-    "new_whole_book_review_pages": 56,
+    "new_whole_book_review_pages": 60,
     "non_volume_pdf_indices": [
       0,
       1,
@@ -115,7 +115,7 @@
       ],
       "historical_recorded_first_pass_complete_pages": 42,
       "historical_recorded_second_pass_complete_pages": 42,
-      "current_round_full_reread_pages": 4,
+      "current_round_full_reread_pages": 8,
       "acceptance_scope": "HISTORICAL_LIMITED_STAGE_ACCEPTANCE_RECORDED",
       "joint_vs_independent": "Historical sequential-study/assistant-review records; exact reader-confirmed coverage not inferred from counts."
     },
@@ -3407,6 +3407,114 @@
         158,
         200,
         27
+      ]
+    }
+  },
+  "stage_update_0930": {
+    "session": "study/SESSION-0930-GUIDE-WHOLE-BOOK-ORIGINAL-REVIEW-VOL2-PP5-8-R1.md",
+    "witness": "DLR-WIT-2171",
+    "volume": 2,
+    "printed_pages_complete": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "complete_pdf_zero_based": [
+      66,
+      67,
+      68,
+      69
+    ],
+    "carryover_only_pdf_zero_based": [
+      70
+    ],
+    "new_whole_book_complete_pages": 60,
+    "historical_complete_numbered_pages": 231,
+    "joint_confirmation": "只记助手实际复读进度",
+    "next_printed_page": 9,
+    "access_limit": "实际网络截图，未重新取得整本字节或核SHA256",
+    "structural_audit": {
+      "domain": 385,
+      "initial_vs_landing_relative_to_lodge": [
+        [
+          0,
+          7,
+          0,
+          11
+        ],
+        [
+          44,
+          51,
+          10,
+          52
+        ],
+        [
+          0,
+          14,
+          0,
+          10
+        ],
+        [
+          44,
+          64,
+          6,
+          72
+        ]
+      ],
+      "initial_lodge_vs_day_branch": [
+        [
+          0,
+          9,
+          1,
+          8
+        ],
+        [
+          9,
+          66,
+          10,
+          72
+        ],
+        [
+          1,
+          11,
+          0,
+          12
+        ],
+        [
+          11,
+          81,
+          18,
+          76
+        ]
+      ],
+      "differences": [
+        262,
+        243
+      ],
+      "cross_control_720": [
+        464,
+        116,
+        112,
+        28
+      ],
+      "cross_generation_720": [
+        461,
+        119,
+        115,
+        25
+      ],
+      "three_upper_rescue": [
+        4,
+        0,
+        7,
+        5
+      ],
+      "three_lower_rescue": [
+        14,
+        0,
+        10,
+        0
       ]
     }
   }
