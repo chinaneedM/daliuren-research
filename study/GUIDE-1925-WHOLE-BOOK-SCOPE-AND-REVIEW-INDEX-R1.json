@@ -26,7 +26,7 @@
     "total_numbered_volume_pages": 234,
     "remaining_volume_pages": 3,
     "vol5_full_read_pages": 19,
-    "new_whole_book_review_pages": 126,
+    "new_whole_book_review_pages": 130,
     "non_volume_pdf_indices": [
       0,
       1,
@@ -159,7 +159,7 @@
       ],
       "historical_recorded_first_pass_complete_pages": 98,
       "historical_recorded_second_pass_complete_pages": 98,
-      "current_round_full_reread_pages": 12,
+      "current_round_full_reread_pages": 16,
       "acceptance_scope": "HISTORICAL_LIMITED_STAGE_ACCEPTANCE_RECORDED",
       "joint_vs_independent": "Historical sequential-study/assistant-review records; exact reader-confirmed coverage not inferred from counts."
     },
@@ -4730,6 +4730,43 @@
       ],
       "multiquestion_case_id": "G1925-V4-D05-C02",
       "multiquestion_targets": 4
+    }
+  },
+  "stage_update_0950": {
+    "session": "study/SESSION-0950-GUIDE-WHOLE-BOOK-ORIGINAL-REVIEW-VOL4-PP13-16-R1.md",
+    "witness": "DLR-WIT-2211",
+    "volume": 4,
+    "printed_pages_complete": [
+      13,
+      14,
+      15,
+      16
+    ],
+    "complete_pdf_zero_based": [
+      138,
+      139,
+      140,
+      141
+    ],
+    "carryover_only_pdf_zero_based": [
+      142
+    ],
+    "new_whole_book_complete_pages": 130,
+    "historical_complete_numbered_pages": 231,
+    "joint_confirmation": "只记助手实际复读进度；累计沿登记，未重开旧页",
+    "next": "卷四p17–20",
+    "access_limit": "未重取整本字节或核SHA256；未重新查阅前12页、录文、历表、榜录或私人金针原照",
+    "structural_audit": {
+      "configurations": 7,
+      "unique_match": 5,
+      "priority_conflict": 1,
+      "unresolved": 1,
+      "sun_original": "子未寅",
+      "sun_candidate": "午丑申",
+      "fanyin_candidates": [
+        "亥巳亥",
+        "巳亥巳"
+      ]
     }
   }
 }
