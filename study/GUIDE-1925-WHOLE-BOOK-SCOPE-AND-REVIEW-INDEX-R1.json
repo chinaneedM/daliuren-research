@@ -12,22 +12,21 @@
       "DLR-WIT-0567",
       "DLR-WIT-0572"
     ],
-    "current_witness": "DLR-WIT-2195",
+    "current_witness": "DLR-WIT-2197",
     "current_screenshots": [
-      108,
-      109,
-      110,
-      111,
-      112
+      112,
+      113,
+      114,
+      115
     ],
-    "current_access_purpose": "卷三印p5–8完整复读，p9疾病承接"
+    "current_access_purpose": "卷三印p9–12完整复读，p12趋谒仅标题"
   },
   "coverage": {
     "historical_accepted_volume_pages": 231,
     "total_numbered_volume_pages": 234,
     "remaining_volume_pages": 3,
     "vol5_full_read_pages": 19,
-    "new_whole_book_review_pages": 102,
+    "new_whole_book_review_pages": 106,
     "non_volume_pdf_indices": [
       0,
       1,
@@ -132,7 +131,7 @@
       ],
       "historical_recorded_first_pass_complete_pages": 20,
       "historical_recorded_second_pass_complete_pages": 20,
-      "current_round_full_reread_pages": 8,
+      "current_round_full_reread_pages": 12,
       "acceptance_scope": "HISTORICAL_LIMITED_STAGE_ACCEPTANCE_RECORDED",
       "joint_vs_independent": "Historical sequential-study/assistant-review records; exact reader-confirmed coverage not inferred from counts."
     },
@@ -4364,6 +4363,69 @@
         0
       ],
       "union_all_pattern": "201"
+    }
+  },
+  "stage_update_0943": {
+    "session": "study/SESSION-0943-GUIDE-WHOLE-BOOK-ORIGINAL-REVIEW-VOL3-PP9-12-R1.md",
+    "witness": "DLR-WIT-2197",
+    "volume": 3,
+    "printed_pages_complete": [
+      9,
+      10,
+      11,
+      12
+    ],
+    "complete_pdf_zero_based": [
+      112,
+      113,
+      114,
+      115
+    ],
+    "new_whole_book_complete_pages": 106,
+    "historical_complete_numbered_pages": 231,
+    "joint_confirmation": "只记助手实际复读进度",
+    "next_printed_page": 13,
+    "access_limit": "未重新取整本字节或核SHA256；未重开私人金针原图",
+    "structural_audit": {
+      "four_lessons_domain": 720,
+      "offset3_vs4": [
+        420,
+        135,
+        135,
+        30
+      ],
+      "ordinary_domain": 385,
+      "ordinary_lessons": [
+        211,
+        81,
+        71,
+        22
+      ],
+      "ordinary_transmissions": [
+        181,
+        100,
+        100,
+        4
+      ],
+      "near_far_candidate_intersection": 0,
+      "near_far_day": [
+        285,
+        35,
+        65,
+        0
+      ],
+      "near_far_transmissions": [
+        222,
+        92,
+        71,
+        0
+      ],
+      "near_label_vs_upper": [
+        293,
+        0,
+        68,
+        24
+      ]
     }
   }
 }
