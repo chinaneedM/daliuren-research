@@ -34,7 +34,7 @@
     "total_numbered_volume_pages": 234,
     "remaining_volume_pages": 3,
     "vol5_full_read_pages": 19,
-    "new_whole_book_review_pages": 80,
+    "new_whole_book_review_pages": 84,
     "non_volume_pdf_indices": [
       0,
       1,
@@ -115,7 +115,7 @@
       ],
       "historical_recorded_first_pass_complete_pages": 42,
       "historical_recorded_second_pass_complete_pages": 42,
-      "current_round_full_reread_pages": 28,
+      "current_round_full_reread_pages": 32,
       "acceptance_scope": "HISTORICAL_LIMITED_STAGE_ACCEPTANCE_RECORDED",
       "joint_vs_independent": "Historical sequential-study/assistant-review records; exact reader-confirmed coverage not inferred from counts."
     },
@@ -3910,6 +3910,71 @@
         132,
         46,
         69,
+        0
+      ]
+    }
+  },
+  "stage_update_0936": {
+    "session": "study/SESSION-0936-GUIDE-WHOLE-BOOK-ORIGINAL-REVIEW-VOL2-PP29-32-R1.md",
+    "witness": "DLR-WIT-2183",
+    "volume": 2,
+    "printed_pages_complete": [
+      29,
+      30,
+      31,
+      32
+    ],
+    "complete_pdf_zero_based": [
+      90,
+      91,
+      92,
+      93
+    ],
+    "carryover_only_pdf_zero_based": [
+      94
+    ],
+    "new_whole_book_complete_pages": 84,
+    "historical_complete_numbered_pages": 231,
+    "joint_confirmation": "只记助手实际复读进度",
+    "next_printed_page": 33,
+    "access_limit": "实际网络截图，未重新取得整本字节或核SHA256",
+    "structural_audit": {
+      "domain": 385,
+      "cross_car_direct_upper_harmony_720": [
+        605,
+        55,
+        55,
+        5
+      ],
+      "cross_car_direct_upper_harmony_385": [
+        308,
+        38,
+        39,
+        0
+      ],
+      "jiuchou_day_count": 10,
+      "jiuchou_stem_branch_upper_chou_120": [
+        100,
+        10,
+        10,
+        0
+      ],
+      "jiuchou_stem_branch_upper_chou_71": [
+        58,
+        6,
+        7,
+        0
+      ],
+      "huanhuan_membership_endpoint_proxy": [
+        336,
+        43,
+        0,
+        6
+      ],
+      "hour_general_equals_daybranch_4620": [
+        3850,
+        385,
+        385,
         0
       ]
     }
