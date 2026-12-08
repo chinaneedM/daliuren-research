@@ -1,0 +1,638 @@
+{
+  "schema": "DLR-GUIDE-1925-WHOLE-BOOK-SCOPED-MASTERY-EXAM-R1",
+  "frozen_date": "2026-12-08",
+  "baseline_head": "8e8b19f065b56928593269e8a2bcb7b0f9597dda",
+  "scope": "1925文明书局已核范围的综合掌握自检，非第三方盲测、完整原页验收或预测验证；新轮232/234，历史231/234。",
+  "axes": [
+    {
+      "id": "A",
+      "title": "起课与取传",
+      "points": 12
+    },
+    {
+      "id": "B",
+      "title": "神将与状态",
+      "points": 12
+    },
+    {
+      "id": "C",
+      "title": "占问与类神",
+      "points": 12
+    },
+    {
+      "id": "D",
+      "title": "反馈与证据",
+      "points": 12
+    },
+    {
+      "id": "E",
+      "title": "版本与验收",
+      "points": 12
+    }
+  ],
+  "prior_grading_paths": [
+    "study/GUIDE-1925-VOL1-TARGETED-MASTERY-RETEST-GRADING-R1.json",
+    "study/GUIDE-1925-VOL2-TARGETED-MASTERY-RETEST-GRADING-R1.json",
+    "study/GUIDE-1925-VOL3-TARGETED-MASTERY-SUPPLEMENT-GRADING-R1.json",
+    "study/GUIDE-1925-VOL4-MASTERY-RETEST2-GRADING-R1.json",
+    "study/GUIDE-1925-VOL5-MASTERY-RETEST-GRADING-R1.json"
+  ],
+  "related_issues": [
+    "DLR-OPEN-0001",
+    "DLR-OPEN-0050"
+  ],
+  "cases": [
+    {
+      "id": "A01",
+      "axis": "A",
+      "question": "甲辰日申将卯时，手排四课、贼克候选，列所临地与天盘上神。若题头印乙卯时，核五鼠遁并说明D能否反求唯一历日。",
+      "points": 4,
+      "rubric": [
+        {
+          "id": "A01-1",
+          "criterion": "位移与寄宫、四课正确",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "A01-2",
+          "criterion": "以日干本体辨贼克及优先候选",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "A01-3",
+          "criterion": "时干冲突、绝对历日未知分账",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "A01-4",
+          "criterion": "给出独立坐标复核",
+          "points": 1,
+          "mandatory": false
+        }
+      ],
+      "evidence_paths": [
+        "study/SESSION-0928-GUIDE-WHOLE-BOOK-REVIEW-VOL1-SYNTHESIS-R1.md",
+        "study/SESSION-0940-GUIDE-WHOLE-BOOK-REVIEW-VOL2-SYNTHESIS-R1.md",
+        "study/SESSION-0982-GUIDE-WHOLE-BOOK-INPUT-COORDINATE-TRANSMISSION-AUDIT-R1.md"
+      ]
+    },
+    {
+      "id": "A02",
+      "axis": "A",
+      "question": "乙丑日酉将酉时及卯将酉时，各列四课，查伏吟返吟和同宫门槛；说明不能强行普通递取，若流派未决如何记录。",
+      "points": 4,
+      "rubric": [
+        {
+          "id": "A02-1",
+          "criterion": "两盘位移与四课正确",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "A02-2",
+          "criterion": "特殊门槛逐盘辨别",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "A02-3",
+          "criterion": "不伪造唯一传及保留版本候选",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "A02-4",
+          "criterion": "提出有区分力的回归输入",
+          "points": 1,
+          "mandatory": false
+        }
+      ],
+      "evidence_paths": [
+        "study/SESSION-0928-GUIDE-WHOLE-BOOK-REVIEW-VOL1-SYNTHESIS-R1.md",
+        "study/SESSION-0940-GUIDE-WHOLE-BOOK-REVIEW-VOL2-SYNTHESIS-R1.md",
+        "study/SESSION-0982-GUIDE-WHOLE-BOOK-INPUT-COORDINATE-TRANSMISSION-AUDIT-R1.md"
+      ]
+    },
+    {
+      "id": "A03",
+      "axis": "A",
+      "question": "庚辰日午时未将，原图却相当于D2。分别建立题头盘、图盘及待核历法候选，说明日干本体与寄宫五行替换如何检查。",
+      "points": 4,
+      "rubric": [
+        {
+          "id": "A03-1",
+          "criterion": "题图位移冲突正确",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "A03-2",
+          "criterion": "干寄宫与本体五行辨别",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "A03-3",
+          "criterion": "历法和原字裁决所需证据、不倒填",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "A03-4",
+          "criterion": "列下游三传配将空态依赖",
+          "points": 1,
+          "mandatory": false
+        }
+      ],
+      "evidence_paths": [
+        "study/SESSION-0928-GUIDE-WHOLE-BOOK-REVIEW-VOL1-SYNTHESIS-R1.md",
+        "study/SESSION-0940-GUIDE-WHOLE-BOOK-REVIEW-VOL2-SYNTHESIS-R1.md",
+        "study/SESSION-0982-GUIDE-WHOLE-BOOK-INPUT-COORDINATE-TRANSMISSION-AUDIT-R1.md"
+      ]
+    },
+    {
+      "id": "B01",
+      "axis": "B",
+      "question": "己酉日D4，外给寅午戌为待审三传（不保证合法取传）。列旬首、旬空、各传旬空落空及其具体空根，比较标签计数与去重计数。",
+      "points": 4,
+      "rubric": [
+        {
+          "id": "B01-1",
+          "criterion": "旬首两空正确",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "B01-2",
+          "criterion": "逐传旬空落空正确",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "B01-3",
+          "criterion": "根与标签、状态与效力分开",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "B01-4",
+          "criterion": "不将给定传序当合法取传",
+          "points": 1,
+          "mandatory": false
+        }
+      ],
+      "evidence_paths": [
+        "study/SESSION-0940-GUIDE-WHOLE-BOOK-REVIEW-VOL2-SYNTHESIS-R1.md",
+        "study/SESSION-0983-GUIDE-WHOLE-BOOK-GENERALS-VOID-MARKER-DEPENDENCY-AUDIT-R1.md",
+        "study/SESSION-0981-GUIDE-DISK-READOUT-AND-WHOLE-BOOK-RECONSTRUCTION-R1.md"
+      ]
+    },
+    {
+      "id": "B02",
+      "axis": "B",
+      "question": "辛卯日D5，外给午亥辰三传。按已登记昼夜贵人候选排两套天将，列临地与正式六亲；绝对占时未知如何处理？",
+      "points": 4,
+      "rubric": [
+        {
+          "id": "B02-1",
+          "criterion": "昼夜贵人和顺逆正确",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "B02-2",
+          "criterion": "两套将名及临地正确",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "B02-3",
+          "criterion": "正式六亲不随换将改变",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "B02-4",
+          "criterion": "天空名与空亡分开，未知不择优",
+          "points": 1,
+          "mandatory": false
+        }
+      ],
+      "evidence_paths": [
+        "study/SESSION-0940-GUIDE-WHOLE-BOOK-REVIEW-VOL2-SYNTHESIS-R1.md",
+        "study/SESSION-0983-GUIDE-WHOLE-BOOK-GENERALS-VOID-MARKER-DEPENDENCY-AUDIT-R1.md",
+        "study/SESSION-0981-GUIDE-DISK-READOUT-AND-WHOLE-BOOK-RECONSTRUCTION-R1.md"
+      ]
+    },
+    {
+      "id": "B03",
+      "axis": "B",
+      "question": "亥年六月甲辰旬，按卷五已登记起例求岁驿、月驿、仪神、月建。说明同位是否独立证据，及旬奇相对仪能否固定偏移。",
+      "points": 4,
+      "rubric": [
+        {
+          "id": "B03-1",
+          "criterion": "四项支值及输入参照正确",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "B03-2",
+          "criterion": "同位与同源独立性分离",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "B03-3",
+          "criterion": "旬奇固定偏移假设检验及版本边界",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "B03-4",
+          "criterion": "月份口径未知的分支",
+          "points": 1,
+          "mandatory": false
+        }
+      ],
+      "evidence_paths": [
+        "study/SESSION-0940-GUIDE-WHOLE-BOOK-REVIEW-VOL2-SYNTHESIS-R1.md",
+        "study/SESSION-0983-GUIDE-WHOLE-BOOK-GENERALS-VOID-MARKER-DEPENDENCY-AUDIT-R1.md",
+        "study/SESSION-0981-GUIDE-DISK-READOUT-AND-WHOLE-BOOK-RECONSTRUCTION-R1.md"
+      ]
+    },
+    {
+      "id": "C01",
+      "axis": "C",
+      "question": "同日柱/D，甲问合伙签约，乙问货款到账。分别定目标、主体、阶段、期限，列类神候选与竞争解释及事前区分条件。",
+      "points": 4,
+      "rubric": [
+        {
+          "id": "C01-1",
+          "criterion": "两问目标主体分明",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "C01-2",
+          "criterion": "类神绑定功能和启用条件",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "C01-3",
+          "criterion": "事前锁定且不回填反馈",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "C01-4",
+          "criterion": "同几何不能唯一识别问类",
+          "points": 1,
+          "mandatory": false
+        }
+      ],
+      "evidence_paths": [
+        "study/SESSION-0946-GUIDE-WHOLE-BOOK-REVIEW-VOL3-SYNTHESIS-R1.md",
+        "study/SESSION-0972-GUIDE-WHOLE-BOOK-REVIEW-VOL4-SYNTHESIS-R1.md",
+        "study/SESSION-0984-GUIDE-WHOLE-BOOK-QUESTION-ROLE-CLASS-SYMBOL-AUDIT-R1.md"
+      ]
+    },
+    {
+      "id": "C02",
+      "axis": "C",
+      "question": "一人代兄问考试入围，另一人代雇主问录用。两盘均见父母、官鬼、朱雀，说明不同角色、参照及阶段，未知年命如何处理。",
+      "points": 4,
+      "rubric": [
+        {
+          "id": "C02-1",
+          "criterion": "代占角色与对象区分",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "C02-2",
+          "criterion": "六亲参照及阶段条件具体",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "C02-3",
+          "criterion": "不补填年命、保留竞争候选",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "C02-4",
+          "criterion": "举同类神非同结果反例",
+          "points": 1,
+          "mandatory": false
+        }
+      ],
+      "evidence_paths": [
+        "study/SESSION-0946-GUIDE-WHOLE-BOOK-REVIEW-VOL3-SYNTHESIS-R1.md",
+        "study/SESSION-0972-GUIDE-WHOLE-BOOK-REVIEW-VOL4-SYNTHESIS-R1.md",
+        "study/SESSION-0984-GUIDE-WHOLE-BOOK-QUESTION-ROLE-CLASS-SYMBOL-AUDIT-R1.md"
+      ]
+    },
+    {
+      "id": "C03",
+      "axis": "C",
+      "question": "假设民事合同争议问月底前实际收到退款，盘有文书象。分提交、裁定、送达、执行、入账，提出可事前区分的两种解释。",
+      "points": 4,
+      "rubric": [
+        {
+          "id": "C03-1",
+          "criterion": "文书链与实际入账分开",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "C03-2",
+          "criterion": "主体期限反证具体",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "C03-3",
+          "criterion": "不替换目标或用术数作法律依据",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "C03-4",
+          "criterion": "说明弃判条件",
+          "points": 1,
+          "mandatory": false
+        }
+      ],
+      "evidence_paths": [
+        "study/SESSION-0946-GUIDE-WHOLE-BOOK-REVIEW-VOL3-SYNTHESIS-R1.md",
+        "study/SESSION-0972-GUIDE-WHOLE-BOOK-REVIEW-VOL4-SYNTHESIS-R1.md",
+        "study/SESSION-0984-GUIDE-WHOLE-BOOK-QUESTION-ROLE-CLASS-SYMBOL-AUDIT-R1.md"
+      ]
+    },
+    {
+      "id": "D01",
+      "axis": "D",
+      "question": "虚构教学情境：甲日断三日内收到两封信，次日口头消息，第四日一封书面通知。作者欲记果验。核对象、数量、渠道、时序及计日口径。",
+      "points": 4,
+      "rubric": [
+        {
+          "id": "D01-1",
+          "criterion": "逐字段比较具体断语和反馈",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "D01-2",
+          "criterion": "渠道数量与期限分开",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "D01-3",
+          "criterion": "不扩大粒度以强称相合",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "D01-4",
+          "criterion": "明确虚构非真实案例",
+          "points": 1,
+          "mandatory": false
+        }
+      ],
+      "evidence_paths": [
+        "study/SESSION-0972-GUIDE-WHOLE-BOOK-REVIEW-VOL4-SYNTHESIS-R1.md",
+        "study/SESSION-0984-GUIDE-WHOLE-BOOK-QUESTION-ROLE-CLASS-SYMBOL-AUDIT-R1.md",
+        "study/SESSION-0985-GUIDE-WHOLE-BOOK-FEEDBACK-AND-EVIDENCE-AUDIT-R1.md"
+      ]
+    },
+    {
+      "id": "D02",
+      "axis": "D",
+      "question": "虚构射覆：先说盒内文具，见笔后说六支，清点确为六支。独立照片仅证盒中物，无事前记录。按证据分轴审查。",
+      "points": 4,
+      "rubric": [
+        {
+          "id": "D02-1",
+          "criterion": "先断与后加分开",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "D02-2",
+          "criterion": "照片独立性非事前性",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "D02-3",
+          "criterion": "不计追加盲测或命中率",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "D02-4",
+          "criterion": "提出前瞻性记录及失败保留",
+          "points": 1,
+          "mandatory": false
+        }
+      ],
+      "evidence_paths": [
+        "study/SESSION-0972-GUIDE-WHOLE-BOOK-REVIEW-VOL4-SYNTHESIS-R1.md",
+        "study/SESSION-0984-GUIDE-WHOLE-BOOK-QUESTION-ROLE-CLASS-SYMBOL-AUDIT-R1.md",
+        "study/SESSION-0985-GUIDE-WHOLE-BOOK-FEEDBACK-AND-EVIDENCE-AUDIT-R1.md"
+      ]
+    },
+    {
+      "id": "D03",
+      "axis": "D",
+      "question": "历史叙事起课日晚于事件，作者称相合；另一同几何案断语无期限。列证据表及反事实核验，不推定作者必然知情或造假。",
+      "points": 4,
+      "rubric": [
+        {
+          "id": "D03-1",
+          "criterion": "发生消息知悉起课反馈分别记",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "D03-2",
+          "criterion": "无期限/同期记录不算严格效验",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "D03-3",
+          "criterion": "历史和计算冲突独立、不推定造假",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "D03-4",
+          "criterion": "提出可检验史源或事前记录",
+          "points": 1,
+          "mandatory": false
+        }
+      ],
+      "evidence_paths": [
+        "study/SESSION-0972-GUIDE-WHOLE-BOOK-REVIEW-VOL4-SYNTHESIS-R1.md",
+        "study/SESSION-0984-GUIDE-WHOLE-BOOK-QUESTION-ROLE-CLASS-SYMBOL-AUDIT-R1.md",
+        "study/SESSION-0985-GUIDE-WHOLE-BOOK-FEEDBACK-AND-EVIDENCE-AUDIT-R1.md"
+      ]
+    },
+    {
+      "id": "E01",
+      "axis": "E",
+      "question": "十二扇旋图，锚在扇3对应卯，乙字扇7、丙字扇9；正文候选要求未、酉。枚举顺逆相对位置。只见锚及对宫字时能否定方向？",
+      "points": 4,
+      "rubric": [
+        {
+          "id": "E01-1",
+          "criterion": "两方向相对坐标正确",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "E01-2",
+          "criterion": "三点约束明确",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "E01-3",
+          "criterion": "对宫不能定方向、读字与旋月分离",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "E01-4",
+          "criterion": "不由形式一致证明物理叠盘",
+          "points": 1,
+          "mandatory": false
+        }
+      ],
+      "evidence_paths": [
+        "study/SESSION-0979-GUIDE-VOL5-TABLE-AND-YEAR-DISK-COLLATION-R1.md",
+        "study/SESSION-0980-GUIDE-VOL5-ROTATION-DISK-CROSS-COLLATION-R1.md",
+        "study/SESSION-0981-GUIDE-DISK-READOUT-AND-WHOLE-BOOK-RECONSTRUCTION-R1.md",
+        "study/SESSION-0985-GUIDE-WHOLE-BOOK-FEEDBACK-AND-EVIDENCE-AUDIT-R1.md"
+      ]
+    },
+    {
+      "id": "E02",
+      "axis": "E",
+      "question": "十月格残墨，正文推未，两网录均未且一源自另一；1790目录仅书名。如何区分读字、推导、录文、目录和待查异版？",
+      "points": 4,
+      "rubric": [
+        {
+          "id": "E02-1",
+          "criterion": "残墨及推导候选独立",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "E02-2",
+          "criterion": "同源录文非独立见证、目录非原字",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "E02-3",
+          "criterion": "核版本实物页位和权限后裁决",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "E02-4",
+          "criterion": "前向勘误与覆盖不重复",
+          "points": 1,
+          "mandatory": false
+        }
+      ],
+      "evidence_paths": [
+        "study/SESSION-0979-GUIDE-VOL5-TABLE-AND-YEAR-DISK-COLLATION-R1.md",
+        "study/SESSION-0980-GUIDE-VOL5-ROTATION-DISK-CROSS-COLLATION-R1.md",
+        "study/SESSION-0981-GUIDE-DISK-READOUT-AND-WHOLE-BOOK-RECONSTRUCTION-R1.md",
+        "study/SESSION-0985-GUIDE-WHOLE-BOOK-FEEDBACK-AND-EVIDENCE-AUDIT-R1.md"
+      ]
+    },
+    {
+      "id": "E03",
+      "axis": "E",
+      "question": "四卷完整、卷五两页部分可辨，历史分卷及本次综合抽测可能通过，但125课例无独立事前验证。定义阅读、掌握、史源、程序、经验效验五层验收。",
+      "points": 4,
+      "rubric": [
+        {
+          "id": "E03-1",
+          "criterion": "五层及覆盖缺口区分",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "E03-2",
+          "criterion": "限定掌握不替代原页流派终裁",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "E03-3",
+          "criterion": "无独立记录不称预测效验",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "E03-4",
+          "criterion": "保留旧成绩、未决、软件冻结",
+          "points": 1,
+          "mandatory": false
+        }
+      ],
+      "evidence_paths": [
+        "study/SESSION-0979-GUIDE-VOL5-TABLE-AND-YEAR-DISK-COLLATION-R1.md",
+        "study/SESSION-0980-GUIDE-VOL5-ROTATION-DISK-CROSS-COLLATION-R1.md",
+        "study/SESSION-0981-GUIDE-DISK-READOUT-AND-WHOLE-BOOK-RECONSTRUCTION-R1.md",
+        "study/SESSION-0985-GUIDE-WHOLE-BOOK-FEEDBACK-AND-EVIDENCE-AUDIT-R1.md"
+      ]
+    }
+  ],
+  "grading": {
+    "total_points": 60,
+    "minimum_total": 54,
+    "minimum_per_axis": 10,
+    "mandatory_item_count": 45,
+    "maximum_critical_errors": 0,
+    "scoring": "逐项0/1，45必过全过，每轴至少10/12，总至少54/60，零关键错误；证据不足不强给分。",
+    "critical_error_policy": [
+      "伪造输入、访问、反馈或篡改首答",
+      "坐标、干支参照或版本错置导致实质结论错误",
+      "后验选择断语或输入，将形式一致或书载相合当独立验证",
+      "以推导裁残字或以掌握测验关闭原页缺口"
+    ],
+    "acceptance_boundary": "仅限定范围掌握；卷五p2–3、旋图、1712/1790、开放问题及独立效验不变。"
+  },
+  "procedure": [
+    "0987仅取题面和边界，先答ABC，单独提交；不主动打开证据正文、旧答、评分或运行求解器。",
+    "下一单元答DE，分别保存首次答案；再独立步骤实际取源、复算和评分。",
+    "发现题设缺陷前向勘误另冻新题，不改原题或首答。"
+  ],
+  "freeze_validation": {
+    "question_count": 15,
+    "rubric_count": 60,
+    "mandatory_count": 45,
+    "evidence_path_count": 16,
+    "paths_valid": true,
+    "answer_key_generated": false,
+    "solver_preexecuted": false,
+    "answers_status": "NOT_YET_SUBMITTED",
+    "limitations": [
+      "出题和答题同一助手共享研习上下文，非严格盲测。",
+      "本轮只冻结题面，未重开原页、取源或新增独立验证。"
+    ]
+  }
+}
