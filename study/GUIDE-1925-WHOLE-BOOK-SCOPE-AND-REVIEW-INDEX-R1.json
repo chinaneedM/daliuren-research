@@ -12,26 +12,28 @@
       "DLR-WIT-0567",
       "DLR-WIT-0572"
     ],
-    "current_witness": "DLR-WIT-2271",
+    "current_witness": "DLR-WIT-2275",
     "current_screenshots": [],
-    "current_access_purpose": "固定字节与卷五原嵌图复校，p4完整、p2–3部分、卷首图三定位",
+    "current_access_purpose": "原嵌图配对十圆，p2–3定点复校，p6刀砧表与轮比对",
     "current_sha256": "b2c24631dcc855bd0e2b1578b1050b26c792bc8e52b7bab6dbeae6ed2bc3db5d",
     "current_embedded_images": [
       6,
       7,
       8,
       9,
+      224,
       225,
       226,
-      227,
       228,
-      236,
+      229,
+      230,
+      231,
+      235,
       237,
+      238,
       239,
       240,
-      241,
-      243,
-      244
+      243
     ]
   },
   "coverage": {
@@ -1583,7 +1585,7 @@
     "joint_reading_boundary": "当前读者以继续授权推进，并非每页明确讨论或个人掌握确认；历史共同研习与独立复读按既有各卷档案恢复，不由231页数字推定双方逐页讨论。"
   },
   "review_route": {
-    "status": "VOL5_P1_PP4_22_COMPLETE_PP2_3_PARTIAL_CONTINUE_COLLATION",
+    "status": "VOL5_P1_PP4_22_COMPLETE_PP2_3_PARTIAL_TEN_CIRCLE_ALIGNMENT",
     "entry_conditions": [
       "明确五卷234编号页和14非卷编号页的独立索引；原页实读按批登记，目录封面不计正文。",
       "优先图版11圆、地盘2底图、卷末起例联动，区分旋图可见、逐格辨字、物理装配和数学复现。",
@@ -6197,5 +6199,303 @@
       ]
     },
     "next": "p2–3图格异文、独立早本与其余旋图层"
+  },
+  "stage_update_0980": {
+    "session": "study/SESSION-0980-GUIDE-VOL5-ROTATION-DISK-CROSS-COLLATION-R1.md",
+    "witness": "DLR-WIT-2275",
+    "specific_targets": {
+      "partial_pages": [
+        2,
+        3
+      ],
+      "p3_en_she_print": [
+        "壬丑",
+        "癸亥"
+      ],
+      "p3_en_she_transcription": [
+        "壬亥",
+        "癸丑"
+      ],
+      "seasonal_knife_first_print": "亥寅申巳",
+      "seasonal_knife_first_wheel": "亥寅巳申",
+      "seasonal_knife_second": "子卯午酉"
+    },
+    "circles": {
+      "picture_count": 11,
+      "groups_aligned": 10,
+      "sector_inputs": 46,
+      "model_count": 240,
+      "unassigned_circle": "图四右下，奇神候选",
+      "groups": [
+        {
+          "anchor": "太岁",
+          "figure": "图三上",
+          "example_branch": "子",
+          "physical_sector_by_relative_branch": [
+            [
+              2,
+              2
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              7
+            ],
+            [
+              8,
+              8
+            ],
+            [
+              10,
+              10
+            ],
+            [
+              11,
+              11
+            ]
+          ],
+          "clockwise_offset": 0
+        },
+        {
+          "anchor": "岁驿",
+          "figure": "图一右下",
+          "example_branch": "寅",
+          "physical_sector_by_relative_branch": [
+            [
+              1,
+              10
+            ],
+            [
+              2,
+              11
+            ],
+            [
+              6,
+              3
+            ],
+            [
+              7,
+              4
+            ]
+          ],
+          "clockwise_offset": 9
+        },
+        {
+          "anchor": "仪神",
+          "figure": "图四左上",
+          "example_branch": "子",
+          "physical_sector_by_relative_branch": [
+            [
+              1,
+              1
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              7,
+              7
+            ],
+            [
+              9,
+              9
+            ]
+          ],
+          "clockwise_offset": 0
+        },
+        {
+          "anchor": "天喜",
+          "figure": "图一大圆",
+          "example_branch": "戌",
+          "physical_sector_by_relative_branch": [
+            [
+              0,
+              11
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              6,
+              5
+            ],
+            [
+              7,
+              6
+            ],
+            [
+              8,
+              7
+            ],
+            [
+              9,
+              8
+            ],
+            [
+              11,
+              10
+            ]
+          ],
+          "clockwise_offset": 11
+        },
+        {
+          "anchor": "月建",
+          "figure": "图二上",
+          "example_branch": "寅",
+          "physical_sector_by_relative_branch": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "clockwise_offset": 0
+        },
+        {
+          "anchor": "月合",
+          "figure": "图二下",
+          "example_branch": "亥",
+          "physical_sector_by_relative_branch": [
+            [
+              1,
+              1
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              6
+            ]
+          ],
+          "clockwise_offset": 0
+        },
+        {
+          "anchor": "月驿",
+          "figure": "图三下",
+          "example_branch": "申",
+          "physical_sector_by_relative_branch": [
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              7
+            ],
+            [
+              9,
+              9
+            ],
+            [
+              10,
+              10
+            ],
+            [
+              11,
+              11
+            ]
+          ],
+          "clockwise_offset": 0
+        },
+        {
+          "anchor": "成神",
+          "figure": "图一左下",
+          "example_branch": "巳",
+          "physical_sector_by_relative_branch": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              8,
+              8
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "clockwise_offset": 0
+        },
+        {
+          "anchor": "天马",
+          "figure": "图四右上",
+          "example_branch": "午",
+          "physical_sector_by_relative_branch": [
+            [
+              8,
+              8
+            ],
+            [
+              9,
+              9
+            ]
+          ],
+          "clockwise_offset": 0
+        },
+        {
+          "anchor": "圣心",
+          "figure": "图四左下",
+          "example_branch": "亥",
+          "physical_sector_by_relative_branch": [
+            [
+              2,
+              2
+            ],
+            [
+              11,
+              11
+            ]
+          ],
+          "clockwise_offset": 0
+        }
+      ]
+    },
+    "new_whole_book_complete_pages": 232,
+    "historical_complete_numbered_pages": 231,
+    "joint_confirmation": "助手独立复读",
+    "next": "不同岁月旬的旋图读法验证与可核全书综合重建"
   }
 }
