@@ -1,0 +1,469 @@
+{
+  "schema": "DLR-GUIDE-1925-WHOLE-BOOK-SCOPED-MASTERY-GRADING-AB-R1",
+  "date": "2026-12-08",
+  "baseline_head": "948bdbc6ca0c9eeae5dd48f646d47f170d75a4b0",
+  "exam_path": "study/GUIDE-1925-WHOLE-BOOK-SCOPED-MASTERY-EXAM-R1.json",
+  "exam_blob": "722e0a118d194f4338657b2b7bb1004a5d17f5ab",
+  "abc_blob": "5cab908bbe8a5d461d4cbbf8632b1e559f9ae192",
+  "de_blob": "07dc6a5614530b31b994c8f865bd9439227e89d7",
+  "scope": "A/B轴六题24项后置评分，冻结标准不变，C/D/E待核。",
+  "method": "实际回读冻结题与ABC首答、6份研究档案；新写独立JS只复算题设，不调用生产求解器；实际打开主本及11截图，卷一及大全卷七网录；同一助手自检非外部盲测。",
+  "witnesses": [
+    "DLR-WIT-2295",
+    "DLR-WIT-2296",
+    "DLR-WIT-2297"
+  ],
+  "source_bindings": {
+    "study/SESSION-0928-GUIDE-WHOLE-BOOK-REVIEW-VOL1-SYNTHESIS-R1.md": "a630cfbc5c358073d14a91d8b89153df7e18dd29",
+    "study/SESSION-0940-GUIDE-WHOLE-BOOK-REVIEW-VOL2-SYNTHESIS-R1.md": "056bdc706f0a865226511de8df991f1508328c6d",
+    "study/SESSION-0982-GUIDE-WHOLE-BOOK-INPUT-COORDINATE-TRANSMISSION-AUDIT-R1.md": "1da6a73e02473e775c7470174ae4d14f207a92af",
+    "study/SESSION-0983-GUIDE-WHOLE-BOOK-GENERALS-VOID-MARKER-DEPENDENCY-AUDIT-R1.md": "601aa5f8fb34b26f878c9eafbef4ac4c75d02163",
+    "study/SESSION-0981-GUIDE-DISK-READOUT-AND-WHOLE-BOOK-RECONSTRUCTION-R1.md": "019a14ad18a038095b1045ca170705ae6782841b",
+    "study/SESSION-0979-GUIDE-VOL5-TABLE-AND-YEAR-DISK-COLLATION-R1.md": "9df95e957032cf79d16fd2b61a137ca55aca45e4"
+  },
+  "recalculation": {
+    "branch_order": "子丑寅卯辰巳午未申酉戌亥",
+    "lodging": [
+      2,
+      4,
+      5,
+      7,
+      5,
+      7,
+      8,
+      10,
+      11,
+      1
+    ],
+    "branch_element": [
+      4,
+      2,
+      0,
+      0,
+      2,
+      1,
+      1,
+      2,
+      3,
+      3,
+      2,
+      4
+    ],
+    "element_order": "木火土金水",
+    "formula": "H(x)=M(x+D), L(x)=M(x-D); U=[H(p),H²(p),H(z),H²(z)]; lower elements day stem body, U1, z, U3; kill(a,b)=(a+2)%5==b; unique lower-kill before upper-kill; parity only multi-candidate; special gates independent. void s=M(z-g),V=[M(s+10),M(s+11)], masks 1*V(x)+2*V(L(x)). General index=M(sign*(x-n)), sign by L(n).",
+    "charts": [
+      [
+        "甲辰",
+        5,
+        "寅未辰酉",
+        "未子酉寅",
+        "下贼,下贼,无克,下贼",
+        "未子寅",
+        "子寅"
+      ],
+      [
+        "乙丑",
+        0,
+        "辰辰丑丑",
+        "辰辰丑丑",
+        "下贼,无克,无克,无克",
+        "辰",
+        "唯一不筛比用"
+      ],
+      [
+        "乙丑",
+        6,
+        "辰戌丑未",
+        "戌辰未丑",
+        "下贼,无克,无克,无克",
+        "戌",
+        "唯一不筛比用"
+      ],
+      [
+        "庚辰",
+        1,
+        "申酉辰巳",
+        "酉戌巳午",
+        "无克,无克,无克,无克",
+        "",
+        ""
+      ],
+      [
+        "庚辰",
+        2,
+        "申戌辰午",
+        "戌子午申",
+        "无克,下贼,无克,下贼",
+        "子申",
+        "子申"
+      ],
+      [
+        "丁丑",
+        6,
+        "未丑丑未",
+        "丑未未丑",
+        "无克,无克,无克,无克",
+        "",
+        "后置无依测试"
+      ]
+    ],
+    "void_case": {
+      "xun": "甲辰",
+      "voids": "寅卯",
+      "positions": [
+        [
+          "寅",
+          "戌",
+          1,
+          "寅"
+        ],
+        [
+          "午",
+          "寅",
+          2,
+          "寅"
+        ],
+        [
+          "戌",
+          "午",
+          0,
+          ""
+        ]
+      ],
+      "tags": 2,
+      "roots": 1
+    },
+    "generals": {
+      "day": [
+        "午",
+        "丑",
+        1,
+        "贵人",
+        "青龙",
+        "太阴"
+      ],
+      "night": [
+        "寅",
+        "酉",
+        -1,
+        "太常",
+        "六合",
+        "太阴"
+      ],
+      "land": "丑午亥",
+      "relatives": "官鬼,子孙,父母"
+    },
+    "markers": {
+      "year_horse": "巳",
+      "month_horse_candidate": "巳",
+      "instrument": "辰",
+      "month_build": "未",
+      "qi_offsets": [
+        1,
+        3,
+        4,
+        6,
+        7,
+        9
+      ]
+    }
+  },
+  "cases": [
+    {
+      "id": "A01",
+      "axis": "A",
+      "evidence_paths": [
+        "study/SESSION-0928-GUIDE-WHOLE-BOOK-REVIEW-VOL1-SYNTHESIS-R1.md",
+        "study/SESSION-0940-GUIDE-WHOLE-BOOK-REVIEW-VOL2-SYNTHESIS-R1.md",
+        "study/SESSION-0982-GUIDE-WHOLE-BOOK-INPUT-COORDINATE-TRANSMISSION-AUDIT-R1.md"
+      ],
+      "items": [
+        {
+          "id": "A01-1",
+          "criterion": "位移与寄宫、四课正确",
+          "mandatory": true,
+          "points_awarded": 1,
+          "status": "PASS_WITHIN_FROZEN_SCOPE",
+          "reason": "独立H/L与本体复算D5、甲寄寅、上未子酉寅、临地寅未辰酉全合。"
+        },
+        {
+          "id": "A01-2",
+          "criterion": "以日干本体辨贼克及优先候选",
+          "mandatory": true,
+          "points_awarded": 1,
+          "status": "PASS_WITHIN_FROZEN_SCOPE",
+          "reason": "三下贼未子寅、无上克；甲阳比用留子寅，首答不擅定涉害。主本p4阴干列庚原印疑点不影响本甲日。"
+        },
+        {
+          "id": "A01-3",
+          "criterion": "时干冲突、绝对历日未知分账",
+          "mandatory": true,
+          "points_awarded": 1,
+          "status": "PASS_WITHIN_FROZEN_SCOPE",
+          "reason": "五鼠遁甲日起甲子，卯为丁；乙卯原字段保留；D不足以反推日期，符合0982证据分账。"
+        },
+        {
+          "id": "A01-4",
+          "criterion": "给出独立坐标复核",
+          "mandatory": false,
+          "points_awarded": 1,
+          "status": "PASS_WITHIN_FROZEN_SCOPE",
+          "reason": "首答四个逆查分别还原临地；本轮重算与其一致。"
+        }
+      ],
+      "points": 4
+    },
+    {
+      "id": "A02",
+      "axis": "A",
+      "evidence_paths": [
+        "study/SESSION-0928-GUIDE-WHOLE-BOOK-REVIEW-VOL1-SYNTHESIS-R1.md",
+        "study/SESSION-0940-GUIDE-WHOLE-BOOK-REVIEW-VOL2-SYNTHESIS-R1.md",
+        "study/SESSION-0982-GUIDE-WHOLE-BOOK-INPUT-COORDINATE-TRANSMISSION-AUDIT-R1.md"
+      ],
+      "items": [
+        {
+          "id": "A02-1",
+          "criterion": "两盘位移与四课正确",
+          "mandatory": true,
+          "points_awarded": 1,
+          "status": "PASS_WITHIN_FROZEN_SCOPE",
+          "reason": "D0上辰辰丑丑，D6上戌辰未丑，乙寄辰与支丑不共宫；均吻合。"
+        },
+        {
+          "id": "A02-2",
+          "criterion": "特殊门槛逐盘辨别",
+          "mandatory": true,
+          "points_awarded": 1,
+          "status": "PASS_WITHIN_FROZEN_SCOPE",
+          "reason": "识别两盘有克、伏吟辰自刑、返吟戌辰戌条件、同宫排除；冻结题仅要求门槛，并未要求裁定有争议的伏吟中末。"
+        },
+        {
+          "id": "A02-3",
+          "criterion": "不伪造唯一传及保留版本候选",
+          "mandatory": true,
+          "points_awarded": 1,
+          "status": "PASS_WITHIN_FROZEN_SCOPE",
+          "reason": "明确不强行辰辰辰、保留版本候选；主本p6阳用支阴用干与大全课经六乙取支例不同，继续保存，不能以得分终裁。"
+        },
+        {
+          "id": "A02-4",
+          "criterion": "提出有区分力的回归输入",
+          "mandatory": false,
+          "points_awarded": 1,
+          "status": "PASS_WITHIN_FROZEN_SCOPE",
+          "reason": "乙丑D0已是区别普通相因与改取中传的有效测试；另复算丁丑D6确无克，可补为无依回归输入（后置补充非首答）。"
+        }
+      ],
+      "points": 4
+    },
+    {
+      "id": "A03",
+      "axis": "A",
+      "evidence_paths": [
+        "study/SESSION-0928-GUIDE-WHOLE-BOOK-REVIEW-VOL1-SYNTHESIS-R1.md",
+        "study/SESSION-0940-GUIDE-WHOLE-BOOK-REVIEW-VOL2-SYNTHESIS-R1.md",
+        "study/SESSION-0982-GUIDE-WHOLE-BOOK-INPUT-COORDINATE-TRANSMISSION-AUDIT-R1.md"
+      ],
+      "items": [
+        {
+          "id": "A03-1",
+          "criterion": "题图位移冲突正确",
+          "mandatory": true,
+          "points_awarded": 1,
+          "status": "PASS_WITHIN_FROZEN_SCOPE",
+          "reason": "D1与D2四课上酉戌巳午/戌子午申均合；固定时或将的反事实也正确。"
+        },
+        {
+          "id": "A03-2",
+          "criterion": "干寄宫与本体五行辨别",
+          "mandatory": true,
+          "points_awarded": 1,
+          "status": "PASS_WITHIN_FROZEN_SCOPE",
+          "reason": "庚与申同金，乙与辰木土不同，正确区分位置与作用，不能普遍替代。"
+        },
+        {
+          "id": "A03-3",
+          "criterion": "历法和原字裁决所需证据、不倒填",
+          "mandatory": true,
+          "points_awarded": 1,
+          "status": "PASS_WITHIN_FROZEN_SCOPE",
+          "reason": "题图历法候选并列，需原字与绝对历日及交接条件；不从反馈反选。"
+        },
+        {
+          "id": "A03-4",
+          "criterion": "列下游三传配将空态依赖",
+          "mandatory": false,
+          "points_awarded": 1,
+          "status": "PASS_WITHIN_FROZEN_SCOPE",
+          "reason": "首答列三传、贵人临地/昼夜、旬首与落空反查等依赖；本轮补算D1无克、D2两下贼子申，确有差异。"
+        }
+      ],
+      "points": 4
+    },
+    {
+      "id": "B01",
+      "axis": "B",
+      "evidence_paths": [
+        "study/SESSION-0940-GUIDE-WHOLE-BOOK-REVIEW-VOL2-SYNTHESIS-R1.md",
+        "study/SESSION-0983-GUIDE-WHOLE-BOOK-GENERALS-VOID-MARKER-DEPENDENCY-AUDIT-R1.md",
+        "study/SESSION-0981-GUIDE-DISK-READOUT-AND-WHOLE-BOOK-RECONSTRUCTION-R1.md"
+      ],
+      "items": [
+        {
+          "id": "B01-1",
+          "criterion": "旬首两空正确",
+          "mandatory": true,
+          "points_awarded": 1,
+          "status": "PASS_WITHIN_FROZEN_SCOPE",
+          "reason": "己酉逆5为甲辰旬，寅卯空。"
+        },
+        {
+          "id": "B01-2",
+          "criterion": "逐传旬空落空正确",
+          "mandatory": true,
+          "points_awarded": 1,
+          "status": "PASS_WITHIN_FROZEN_SCOPE",
+          "reason": "寅临戌掩码1、午临寅掩码2、戌临午掩码0。"
+        },
+        {
+          "id": "B01-3",
+          "criterion": "根与标签、状态与效力分开",
+          "mandatory": true,
+          "points_awarded": 1,
+          "status": "PASS_WITHIN_FROZEN_SCOPE",
+          "reason": "两个空标签共享一寅根；不等独立效力。"
+        },
+        {
+          "id": "B01-4",
+          "criterion": "不将给定传序当合法取传",
+          "mandatory": false,
+          "points_awarded": 1,
+          "status": "PASS_WITHIN_FROZEN_SCOPE",
+          "reason": "明确外给传序不验证合法取传。"
+        }
+      ],
+      "points": 4
+    },
+    {
+      "id": "B02",
+      "axis": "B",
+      "evidence_paths": [
+        "study/SESSION-0940-GUIDE-WHOLE-BOOK-REVIEW-VOL2-SYNTHESIS-R1.md",
+        "study/SESSION-0983-GUIDE-WHOLE-BOOK-GENERALS-VOID-MARKER-DEPENDENCY-AUDIT-R1.md",
+        "study/SESSION-0981-GUIDE-DISK-READOUT-AND-WHOLE-BOOK-RECONSTRUCTION-R1.md"
+      ],
+      "items": [
+        {
+          "id": "B02-1",
+          "criterion": "昼夜贵人和顺逆正确",
+          "mandatory": true,
+          "points_awarded": 1,
+          "status": "PASS_WITHIN_FROZEN_SCOPE",
+          "reason": "按0983冻结候选辛昼午临丑顺、夜寅临酉逆，均合。"
+        },
+        {
+          "id": "B02-2",
+          "criterion": "两套将名及临地正确",
+          "mandatory": true,
+          "points_awarded": 1,
+          "status": "PASS_WITHIN_FROZEN_SCOPE",
+          "reason": "午亥辰临丑午亥；昼贵龙阴、夜常合阴；逐项一致。"
+        },
+        {
+          "id": "B02-3",
+          "criterion": "正式六亲不随换将改变",
+          "mandatory": true,
+          "points_awarded": 1,
+          "status": "PASS_WITHIN_FROZEN_SCOPE",
+          "reason": "辛金对午官鬼、亥子孙、辰父母，变将不变；本体三项恰同土木金仅为本题。"
+        },
+        {
+          "id": "B02-4",
+          "criterion": "天空名与空亡分开，未知不择优",
+          "mandatory": false,
+          "points_awarded": 1,
+          "status": "PASS_WITHIN_FROZEN_SCOPE",
+          "reason": "天空将名非空亡，未知占时并列两套不择优。"
+        }
+      ],
+      "points": 4
+    },
+    {
+      "id": "B03",
+      "axis": "B",
+      "evidence_paths": [
+        "study/SESSION-0940-GUIDE-WHOLE-BOOK-REVIEW-VOL2-SYNTHESIS-R1.md",
+        "study/SESSION-0983-GUIDE-WHOLE-BOOK-GENERALS-VOID-MARKER-DEPENDENCY-AUDIT-R1.md",
+        "study/SESSION-0981-GUIDE-DISK-READOUT-AND-WHOLE-BOOK-RECONSTRUCTION-R1.md"
+      ],
+      "items": [
+        {
+          "id": "B03-1",
+          "criterion": "四项支值及输入参照正确",
+          "mandatory": true,
+          "points_awarded": 1,
+          "status": "PASS_WITHIN_FROZEN_SCOPE",
+          "reason": "按0981登记候选岁驿2−3*(11 mod4)=巳、月驿8−3*5=巳、仪−2*4=辰、月建2+5=未。主本p20月厌／月驿仍是标签异文，本题明确考登记起例，不认作无争议原字。"
+        },
+        {
+          "id": "B03-2",
+          "criterion": "同位与同源独立性分离",
+          "mandatory": true,
+          "points_awarded": 1,
+          "status": "PASS_WITHIN_FROZEN_SCOPE",
+          "reason": "岁支与月序不同输入，巳同位非两独立实证。"
+        },
+        {
+          "id": "B03-3",
+          "criterion": "旬奇固定偏移假设检验及版本边界",
+          "mandatory": true,
+          "points_awarded": 1,
+          "status": "PASS_WITHIN_FROZEN_SCOPE",
+          "reason": "旬奇丑丑子子亥亥及仪子戌申午辰寅，顺距1/3/4/6/7/9；p15核奇序，首答正确且不裁物理盘。"
+        },
+        {
+          "id": "B03-4",
+          "criterion": "月份口径未知的分支",
+          "mandatory": false,
+          "points_awarded": 1,
+          "status": "PASS_WITHIN_FROZEN_SCOPE",
+          "reason": "明确农历/节月口径分支，不混日马月支马月驿，不择反馈。"
+        }
+      ],
+      "points": 4
+    }
+  ],
+  "summary": {
+    "graded_points": 24,
+    "awarded": 24,
+    "mandatory_passed": 18,
+    "mandatory_total_reviewed": 18,
+    "axis_scores": {
+      "A": 12,
+      "B": 12
+    },
+    "critical_errors_observed": 0,
+    "remaining_points": 36,
+    "remaining_mandatory": 27,
+    "overall_status": "NOT_YET_GRADED_NOT_ACCEPTED"
+  },
+  "caveats": [
+    {
+      "id": "AB-CAVEAT-01",
+      "question": "A02",
+      "text": "初传自刑：主本p6字面阳日用支、阴日用干；六壬大全卷七录文例乙丑辰丑戌。前者字面在乙丑会导向辰辰戌，不能自动认作通行规则；需核早本、既有金针规则及课例。首答只识别门槛并提示复核，未完整列双候选；冻结题不要求终裁，不扣未设项。"
+    },
+    {
+      "id": "AB-CAVEAT-02",
+      "question": "B03",
+      "text": "月驿公式是登记候选；主本p20原印月厌／月驿标签未终裁；不把公式相合当原字或物理轮用途证明。"
+    },
+    {
+      "id": "AB-CAVEAT-03",
+      "question": "A01",
+      "text": "主本p4阴干串原印庚，和前列阳干庚冲突；按已登记标准日干阴阳复算，不将原文静默修正。"
+    }
+  ],
+  "limits": "未重新读完整页或核整本SHA；未闭卷五p2–3或1712/1790，未新增独立效验；评分仅限冻结判据、并非全书掌握终验。"
+}
