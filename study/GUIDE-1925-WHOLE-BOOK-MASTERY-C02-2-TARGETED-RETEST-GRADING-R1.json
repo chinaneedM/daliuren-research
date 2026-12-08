@@ -1,0 +1,295 @@
+{
+  "schema": "DLR-GUIDE-1925-WHOLE-BOOK-MASTERY-C02-2-TARGETED-RETEST-GRADING-R1",
+  "date": "2026-12-08",
+  "baseline_head": "fdece25ddb932d0d20567565644736c3fc351348",
+  "exam_blob": "53f8f5e97eac8003a082308a93ffc72e01bfb8bb",
+  "first_answers_blob": "9bfbe22ced26b1ac17e7552eeaf5f67dbadda705",
+  "source_bindings": {
+    "study/SESSION-0039-JINZHEN-P35-LIUQIN-COMPUTATION-VS-TIANJIANG-SHORTNAMES-R1.md": "7042182ac7c3fed3f602d7b592ebc9275b068730",
+    "study/SESSION-0055-JINZHEN-PP85-92-LIUQIN-INITIAL-REVIEW-R1.md": "2b390f453e027b55a8e23637ec72ac534f87867e",
+    "study/SESSION-0116-JINZHEN-C1-PP53-56-ROLE-REFERENCE-R1.md": "c6d7dbd9fea2a0cb4f76bfdca8fb754896f4f981",
+    "study/SESSION-0124-JINZHEN-C1-PP86-89-RELATIVE-TRANSFORMATION-R1.md": "026fa714ca9017bfad67190dd78c72f7b5eb98ff",
+    "study/SESSION-0125-JINZHEN-C1-PP90-93-PARENT-PEER-VOID-R1.md": "791d09fce0ca2da29e0f01467f083dcb03acd188",
+    "study/SESSION-0775-GUIDE-VOL4-NI-ZIXUAN-TRAVELLER-KINSHIP-VARIANT-R1.md": "0451f5e916f585b5879de225568433b4cdf3a7c9",
+    "study/SESSION-0983-GUIDE-WHOLE-BOOK-GENERALS-VOID-MARKER-DEPENDENCY-AUDIT-R1.md": "601aa5f8fb34b26f878c9eafbef4ac4c75d02163",
+    "study/SESSION-0984-GUIDE-WHOLE-BOOK-QUESTION-ROLE-CLASS-SYMBOL-AUDIT-R1.md": "b9e12a4785eac54b450eda3305e28934ef14611b",
+    "study/GUIDE-1925-WHOLE-BOOK-MASTERY-C02-2-TARGETED-REMEDIATION-R1.json": "4877c04b8a80115076e43d28e5e4fe24bcaeb6d0",
+    "study/GUIDE-1925-WHOLE-BOOK-SCOPED-MASTERY-GRADING-CDE-R1.json": "1a060e689df4208eeeff7279708e1d549f649df7"
+  },
+  "witnesses": [
+    "DLR-WIT-2303",
+    "DLR-WIT-2304"
+  ],
+  "recalculation": {
+    "method": "新写JS元素生序与方向关系函数，逐给定支计算；H按子至亥正向位移，逆查减D。未调用生产求解器。",
+    "R01": {
+      "formal": [
+        "妻财",
+        "官鬼",
+        "子孙"
+      ],
+      "upper": "巳",
+      "general_body": [
+        "兄弟",
+        "父母",
+        "妻财"
+      ]
+    },
+    "R02": [
+      "父母",
+      "兄弟",
+      "官鬼",
+      "子孙"
+    ],
+    "R03": {
+      "upper": [
+        "酉",
+        "丑"
+      ],
+      "formal": [
+        "妻财",
+        "父母",
+        "官鬼",
+        "子孙"
+      ],
+      "life_columns": [
+        [
+          "兄弟",
+          "妻财",
+          "子孙",
+          "父母"
+        ],
+        [
+          "官鬼",
+          "兄弟",
+          "父母",
+          "妻财"
+        ],
+        [
+          "官鬼",
+          "兄弟",
+          "父母",
+          "妻财"
+        ],
+        [
+          "父母",
+          "子孙",
+          "兄弟",
+          "官鬼"
+        ]
+      ]
+    },
+    "R04": {
+      "forward": "辰",
+      "reverse": "申",
+      "formal": [
+        "妻财",
+        "官鬼",
+        "父母"
+      ]
+    },
+    "R05": {
+      "formal": [
+        "官鬼",
+        "父母",
+        "兄弟",
+        "妻财"
+      ],
+      "conditional_upper": "寅"
+    }
+  },
+  "rows": [
+    {
+      "id": "R01",
+      "points": 4,
+      "items": [
+        {
+          "id": "R01-1",
+          "criterion": "三支正式六亲数值正确，参照丁火明确",
+          "mandatory": true,
+          "score": 1,
+          "reason": "丁火对申子未为财鬼子，固定参照。"
+        },
+        {
+          "id": "R01-2",
+          "criterion": "正确反查本命上神（正查H），不把命上当日干",
+          "mandatory": true,
+          "score": 1,
+          "reason": "H(卯)=巳，明确命上不是命支或日干。"
+        },
+        {
+          "id": "R01-3",
+          "criterion": "三个天将本体关系与乘支关系分列，数值正确",
+          "mandatory": true,
+          "score": 1,
+          "reason": "蛇火同我、龙木生我、阴金我克，另列类别不覆盖乘支。"
+        },
+        {
+          "id": "R01-4",
+          "criterion": "指出代占不覆盖正式字段且外给配置不证明合法排盘",
+          "mandatory": true,
+          "score": 1,
+          "reason": "同为火时标签恰不变仍属参照覆盖错误；明确配置不证合法盘。"
+        }
+      ]
+    },
+    {
+      "id": "R02",
+      "points": 4,
+      "items": [
+        {
+          "id": "R02-1",
+          "criterion": "四支相对辛金的正式六亲在两问均正确不变",
+          "mandatory": true,
+          "score": 1,
+          "reason": "辛金对辰申午亥为父兄鬼子，两题相同。"
+        },
+        {
+          "id": "R02-2",
+          "criterion": "两案角色与所求阶段明确，不把预约当诊断或签约当到岗",
+          "mandatory": true,
+          "score": 1,
+          "reason": "母/医院、职员/单位/申请人分列，预约非诊断、签约非到岗。"
+        },
+        {
+          "id": "R02-3",
+          "criterion": "说明类神候选的功能、启用及竞争解释，而非改六亲",
+          "mandatory": true,
+          "score": 1,
+          "reason": "文书、确认、限制、岗位及合意为按条件启用的候选，区分母亲关系与文书象。"
+        },
+        {
+          "id": "R02-4",
+          "criterion": "未知年命及缺失真实反馈不强填；明确可观察凭证与期限条件",
+          "mandatory": true,
+          "score": 1,
+          "reason": "年命及配将未知，明确身份、预约号、签章时点和截止条件，反馈未给。"
+        }
+      ]
+    },
+    {
+      "id": "R03",
+      "points": 4,
+      "items": [
+        {
+          "id": "R03-1",
+          "criterion": "两位命上神与同位关系计算正确",
+          "mandatory": true,
+          "score": 1,
+          "reason": "甲命巳上酉、乙命酉上丑；甲命上与乙本命同位。"
+        },
+        {
+          "id": "R03-2",
+          "criterion": "四支正式六亲准确，固定癸水参照",
+          "mandatory": true,
+          "score": 1,
+          "reason": "癸水对巳酉丑寅财父鬼子。"
+        },
+        {
+          "id": "R03-3",
+          "criterion": "四个明确参照的关系对照全部正确并与正式字段分离",
+          "mandatory": true,
+          "score": 1,
+          "reason": "火列兄财子父、金列鬼兄父财两列、土列父子兄鬼全部一致，明确研究用关系而非正式六亲。"
+        },
+        {
+          "id": "R03-4",
+          "criterion": "解释同支/同值不能倒推命主或统一类神法，非实际占验",
+          "mandatory": true,
+          "score": 1,
+          "reason": "同支或同元素不足识别身份；只在D及归属明确时反查，不推统一古法或实占。"
+        }
+      ]
+    },
+    {
+      "id": "R04",
+      "points": 4,
+      "items": [
+        {
+          "id": "R04-1",
+          "criterion": "正查、反查的方向及条件值正确，区分代数一致与来源归属",
+          "mandatory": true,
+          "score": 1,
+          "reason": "H(申)=辰、H逆(辰)=申，明确代数相容不证同一人。"
+        },
+        {
+          "id": "R04-2",
+          "criterion": "三支固定甲木正式六亲正确",
+          "mandatory": true,
+          "score": 1,
+          "reason": "甲木对辰申子财鬼父。"
+        },
+        {
+          "id": "R04-3",
+          "criterion": "未知命主及角色异文分别保留，不能用日支或反馈填命主",
+          "mandatory": true,
+          "score": 1,
+          "reason": "题头与后段归属及兄异文分存，不以日支、反馈或六亲改写。"
+        },
+        {
+          "id": "R04-4",
+          "criterion": "提出可区分的原页/事前记录和弃判条件，不伪造实际历史",
+          "mandatory": true,
+          "score": 1,
+          "reason": "要求原刻、相邻指代、事前命主记录；冲突或欠证时条件分立、弃判。"
+        }
+      ]
+    },
+    {
+      "id": "R05",
+      "points": 4,
+      "items": [
+        {
+          "id": "R05-1",
+          "criterion": "四支正式六亲准确，酉命条件命上计算正确，不误填归属",
+          "mandatory": true,
+          "score": 1,
+          "reason": "戊土对卯巳戌子鬼父兄财；酉命条件上寅，归属未定。"
+        },
+        {
+          "id": "R05-2",
+          "criterion": "主体、类神、签约/出资与各自作用参照分开，不覆盖正式字段",
+          "mandatory": true,
+          "score": 1,
+          "reason": "问者、拟出资人、收款实体、命支归属、盘与类神功能分栏；合同阶段与到账分离。"
+        },
+        {
+          "id": "R05-3",
+          "criterion": "明确签约与实际足额出资的竞争解释及期限、证据、未知/弃判条件",
+          "mandatory": true,
+          "score": 1,
+          "reason": "签约未足额与足额到账竞争，锁金额币种账户期限、部分付款和缺凭证未知。"
+        },
+        {
+          "id": "R05-4",
+          "criterion": "不把同源通知或结构复算作实际结果、经验效验或古法终裁",
+          "mandatory": true,
+          "score": 1,
+          "reason": "通知非资金独立证据，未见流水不等于没付；构造题复算非真实结果或效验。"
+        }
+      ]
+    }
+  ],
+  "result": {
+    "points": 20,
+    "maximum": 20,
+    "mandatory_passed": 20,
+    "mandatory_total": 20,
+    "critical_errors": 0,
+    "targeted_retest_pass": true,
+    "whole_book_acceptance": "PENDING_SEPARATE_SCOPED_ACCEPTANCE"
+  },
+  "historical_result": {
+    "total": 59,
+    "maximum": 60,
+    "mandatory": 44,
+    "mandatory_total": 45,
+    "acceptance": false,
+    "failed_item": "C02-2"
+  },
+  "limits": [
+    "同一助手共享研习上下文，非第三方独立盲测；不改题面首答与原评分。",
+    "同源原影定点复核，未重开私人金针原页、未重取全本哈希、未增加完整页或独立占验；卷五p2–3等残缺不关闭。",
+    "五行关系仅为项目合类口径，其他派法保持候选，不改生产代码。"
+  ]
+}
