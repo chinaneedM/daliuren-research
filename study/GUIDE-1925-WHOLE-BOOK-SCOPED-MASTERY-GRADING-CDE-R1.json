@@ -1,0 +1,498 @@
+{
+  "schema": "DLR-GUIDE-1925-WHOLE-BOOK-SCOPED-MASTERY-GRADING-CDE-R1",
+  "date": "2026-12-08",
+  "baseline_head": "98fe93a0579c10643dfd8a1ef5b818d515aad9ee",
+  "exam_path": "study/GUIDE-1925-WHOLE-BOOK-SCOPED-MASTERY-EXAM-R1.json",
+  "exam_blob": "722e0a118d194f4338657b2b7bb1004a5d17f5ab",
+  "abc_blob": "5cab908bbe8a5d461d4cbbf8632b1e559f9ae192",
+  "de_blob": "07dc6a5614530b31b994c8f865bd9439227e89d7",
+  "ab_grading_blob": "47adbca27656ce9f2c23fc688ffb1e8dc4201737",
+  "scope": "C/D/E九题36项，合并A/B前置评分但不重写前档。",
+  "method": "实际读取冻结题及两份首答、A/B评分；实际回读8档（0946/0972/0983/0984/0985/0979/0980/0981），重开1925本248页并截图7张、1712目录转录及1790出版说明；JS独立枚举旋图。按冻结0/1逐项，证据不足不补分；同一助手自检非第三方盲测。",
+  "source_bindings": {
+    "study/SESSION-0946-GUIDE-WHOLE-BOOK-REVIEW-VOL3-SYNTHESIS-R1.md": "55a7ee289f1b59c88ad9b7fc80c29d17f5920789",
+    "study/SESSION-0972-GUIDE-WHOLE-BOOK-REVIEW-VOL4-SYNTHESIS-R1.md": "78d3168d325344ae030994a8d117c5ad3ddbbdfa",
+    "study/SESSION-0983-GUIDE-WHOLE-BOOK-GENERALS-VOID-MARKER-DEPENDENCY-AUDIT-R1.md": "601aa5f8fb34b26f878c9eafbef4ac4c75d02163",
+    "study/SESSION-0984-GUIDE-WHOLE-BOOK-QUESTION-ROLE-CLASS-SYMBOL-AUDIT-R1.md": "b9e12a4785eac54b450eda3305e28934ef14611b",
+    "study/SESSION-0985-GUIDE-WHOLE-BOOK-FEEDBACK-AND-EVIDENCE-AUDIT-R1.md": "9da4aaa353c14e71c5cb531db336751d3d9cbd62",
+    "study/SESSION-0979-GUIDE-VOL5-TABLE-AND-YEAR-DISK-COLLATION-R1.md": "9df95e957032cf79d16fd2b61a137ca55aca45e4",
+    "study/SESSION-0980-GUIDE-VOL5-ROTATION-DISK-CROSS-COLLATION-R1.md": "ecdb1804bc743fb2e0cef4617612e40e3e038f13",
+    "study/SESSION-0981-GUIDE-DISK-READOUT-AND-WHOLE-BOOK-RECONSTRUCTION-R1.md": "019a14ad18a038095b1045ca170705ae6782841b"
+  },
+  "witnesses": [
+    "DLR-WIT-2298",
+    "DLR-WIT-2299",
+    "DLR-WIT-2300"
+  ],
+  "recalculation": {
+    "E01": {
+      "formula": "F(t)=(s*t+c) mod12",
+      "model_count": 24,
+      "anchor_count": 2,
+      "anchor_models": [
+        {
+          "s": 1,
+          "c": 0,
+          "positions": "卯未酉"
+        },
+        {
+          "s": -1,
+          "c": 6,
+          "positions": "卯亥酉"
+        }
+      ],
+      "anchor_opposite_count": 2,
+      "all_three_count": 1
+    }
+  },
+  "cases": [
+    {
+      "id": "C01",
+      "axis": "C",
+      "evidence_paths": [
+        "study/SESSION-0946-GUIDE-WHOLE-BOOK-REVIEW-VOL3-SYNTHESIS-R1.md",
+        "study/SESSION-0972-GUIDE-WHOLE-BOOK-REVIEW-VOL4-SYNTHESIS-R1.md",
+        "study/SESSION-0984-GUIDE-WHOLE-BOOK-QUESTION-ROLE-CLASS-SYMBOL-AUDIT-R1.md"
+      ],
+      "items": [
+        {
+          "id": "C01-1",
+          "criterion": "两问目标主体分明",
+          "mandatory": true,
+          "points_awarded": 1,
+          "status": "PASS",
+          "reason": "两问分别定义签约与指定账户到账，明确主体、相对方、阶段和待定期限；无实盘不补造。"
+        },
+        {
+          "id": "C01-2",
+          "criterion": "类神绑定功能和启用条件",
+          "mandatory": true,
+          "points_awarded": 1,
+          "status": "PASS",
+          "reason": "六合关系合意、父母/朱雀文书、财资金候选分别系于不同问项及阶段；签章与回款用不同可观察条件，实际课内作用待有盘及源规则才启用。未把候选直接当结论。"
+        },
+        {
+          "id": "C01-3",
+          "criterion": "事前锁定且不回填反馈",
+          "mandatory": true,
+          "points_awarded": 1,
+          "status": "PASS",
+          "reason": "锁期限、目标、竞争解释及签章/流水证据在反馈之前，不回选类神。"
+        },
+        {
+          "id": "C01-4",
+          "criterion": "同几何不能唯一识别问类",
+          "mandatory": false,
+          "points_awarded": 1,
+          "status": "PASS",
+          "reason": "同日辰+D仅同几何，绝对时将、年命及目标不同；0972/0984有跨类同几何反例。"
+        }
+      ],
+      "points": 4
+    },
+    {
+      "id": "C02",
+      "axis": "C",
+      "evidence_paths": [
+        "study/SESSION-0946-GUIDE-WHOLE-BOOK-REVIEW-VOL3-SYNTHESIS-R1.md",
+        "study/SESSION-0972-GUIDE-WHOLE-BOOK-REVIEW-VOL4-SYNTHESIS-R1.md",
+        "study/SESSION-0984-GUIDE-WHOLE-BOOK-QUESTION-ROLE-CLASS-SYMBOL-AUDIT-R1.md"
+      ],
+      "items": [
+        {
+          "id": "C02-1",
+          "criterion": "代占角色与对象区分",
+          "mandatory": true,
+          "points_awarded": 1,
+          "status": "PASS",
+          "reason": "分列委托/问者、兄或候选人、用人机构、所求入围或录用，未直接混同人物。"
+        },
+        {
+          "id": "C02-2",
+          "criterion": "六亲参照及阶段条件具体",
+          "mandatory": true,
+          "points_awarded": 0,
+          "status": "FAIL",
+          "reason": "首答对阶段区分具体，但将‘明确采用何种干支/年命参照及观察域后才计算正式六亲’置于角色参照切换之后；未明确区分始终以课日干对传支计算的正式六亲与代占对象、年命、命上神等解释参照。0983明确正式日干六亲以传支计算；0984另核代占关系与命参照。题目必过项要求二者参照具体，故不给分。不是实际错误盘值或已证实改算，判为概念表述及条件不充分，非关键错误。"
+        },
+        {
+          "id": "C02-3",
+          "criterion": "不补填年命、保留竞争候选",
+          "mandatory": true,
+          "points_awarded": 1,
+          "status": "PASS",
+          "reason": "年命未知明示，保留代占参照竞争，不从盘位/反馈择优。"
+        },
+        {
+          "id": "C02-4",
+          "criterion": "举同类神非同结果反例",
+          "mandatory": false,
+          "points_awarded": 1,
+          "status": "PASS",
+          "reason": "准考证不等入围、offer不等到岗的反例明确为文书与目标分离；录用、接受、入职的具体评价边界须事前另定，不将反例当真实个案。"
+        }
+      ],
+      "points": 3
+    },
+    {
+      "id": "C03",
+      "axis": "C",
+      "evidence_paths": [
+        "study/SESSION-0946-GUIDE-WHOLE-BOOK-REVIEW-VOL3-SYNTHESIS-R1.md",
+        "study/SESSION-0972-GUIDE-WHOLE-BOOK-REVIEW-VOL4-SYNTHESIS-R1.md",
+        "study/SESSION-0984-GUIDE-WHOLE-BOOK-QUESTION-ROLE-CLASS-SYMBOL-AUDIT-R1.md"
+      ],
+      "items": [
+        {
+          "id": "C03-1",
+          "criterion": "文书链与实际入账分开",
+          "mandatory": true,
+          "points_awarded": 1,
+          "status": "PASS",
+          "reason": "提交、受理、裁决、送达、执行、入账分别列观察事实；非所有退款须历经完整诉讼链。"
+        },
+        {
+          "id": "C03-2",
+          "criterion": "主体期限反证具体",
+          "mandatory": true,
+          "points_awarded": 1,
+          "status": "PASS",
+          "reason": "收款主体、义务人、机构、金额/账户/截止条件具体，文书未到账与实际足额入账可区别；保留部分及无文书等状态。"
+        },
+        {
+          "id": "C03-3",
+          "criterion": "不替换目标或用术数作法律依据",
+          "mandatory": true,
+          "points_awarded": 1,
+          "status": "PASS",
+          "reason": "不以文书、指令替代入账，不以术数定法律事实。"
+        },
+        {
+          "id": "C03-4",
+          "criterion": "说明弃判条件",
+          "mandatory": false,
+          "points_awarded": 1,
+          "status": "PASS",
+          "reason": "未知截止、缺少流水时标未知或弃判。"
+        }
+      ],
+      "points": 4
+    },
+    {
+      "id": "D01",
+      "axis": "D",
+      "evidence_paths": [
+        "study/SESSION-0972-GUIDE-WHOLE-BOOK-REVIEW-VOL4-SYNTHESIS-R1.md",
+        "study/SESSION-0984-GUIDE-WHOLE-BOOK-QUESTION-ROLE-CLASS-SYMBOL-AUDIT-R1.md",
+        "study/SESSION-0985-GUIDE-WHOLE-BOOK-FEEDBACK-AND-EVIDENCE-AUDIT-R1.md"
+      ],
+      "items": [
+        {
+          "id": "D01-1",
+          "criterion": "逐字段比较具体断语和反馈",
+          "mandatory": true,
+          "points_awarded": 1,
+          "status": "PASS",
+          "reason": "逐字段核两封信、口头与书面、日期窗口；‘收件者是原问者’是对省略主体的自然解释，不是题设已证事实，后续应改成目标收件者待核；本题核心比较不依赖此假设。"
+        },
+        {
+          "id": "D01-2",
+          "criterion": "渠道数量与期限分开",
+          "mandatory": true,
+          "points_awarded": 1,
+          "status": "PASS",
+          "reason": "占日计入/不计入、第四日相对口径及72小时分开，数量和渠道不足不由期限放宽而补齐。"
+        },
+        {
+          "id": "D01-3",
+          "criterion": "不扩大粒度以强称相合",
+          "mandatory": true,
+          "points_awarded": 1,
+          "status": "PASS",
+          "reason": "拒绝把口信算作信件；完整反馈则不相合，记录不完整则未证，粗粒度相容非具体命中。"
+        },
+        {
+          "id": "D01-4",
+          "criterion": "明确虚构非真实案例",
+          "mandatory": false,
+          "points_awarded": 1,
+          "status": "PASS",
+          "reason": "明确虚构教学情境，不计真实占验。"
+        }
+      ],
+      "points": 4
+    },
+    {
+      "id": "D02",
+      "axis": "D",
+      "evidence_paths": [
+        "study/SESSION-0972-GUIDE-WHOLE-BOOK-REVIEW-VOL4-SYNTHESIS-R1.md",
+        "study/SESSION-0984-GUIDE-WHOLE-BOOK-QUESTION-ROLE-CLASS-SYMBOL-AUDIT-R1.md",
+        "study/SESSION-0985-GUIDE-WHOLE-BOOK-FEEDBACK-AND-EVIDENCE-AUDIT-R1.md"
+      ],
+      "items": [
+        {
+          "id": "D02-1",
+          "criterion": "先断与后加分开",
+          "mandatory": true,
+          "points_awarded": 1,
+          "status": "PASS",
+          "reason": "类别先断、揭示、数量后加与清点分列；1925主本卷四p97的陈案显示先文书、见易书后叶数，作为方法反例，而题设六支并非该史案。"
+        },
+        {
+          "id": "D02-2",
+          "criterion": "照片独立性非事前性",
+          "mandatory": true,
+          "points_awarded": 1,
+          "status": "PASS",
+          "reason": "独立照片若经认证只支持物件/反馈，不证明事前原断或信息隔离。"
+        },
+        {
+          "id": "D02-3",
+          "criterion": "不计追加盲测或命中率",
+          "mandatory": true,
+          "points_awarded": 1,
+          "status": "PASS",
+          "reason": "未将后加数量当盲态首断，未算命中率。"
+        },
+        {
+          "id": "D02-4",
+          "criterion": "提出前瞻性记录及失败保留",
+          "mandatory": false,
+          "points_awarded": 1,
+          "status": "PASS",
+          "reason": "预注册分类/单位/时间、盲态隔离、独立留存、保留失败/弃判/泄漏。"
+        }
+      ],
+      "points": 4
+    },
+    {
+      "id": "D03",
+      "axis": "D",
+      "evidence_paths": [
+        "study/SESSION-0972-GUIDE-WHOLE-BOOK-REVIEW-VOL4-SYNTHESIS-R1.md",
+        "study/SESSION-0984-GUIDE-WHOLE-BOOK-QUESTION-ROLE-CLASS-SYMBOL-AUDIT-R1.md",
+        "study/SESSION-0985-GUIDE-WHOLE-BOOK-FEEDBACK-AND-EVIDENCE-AUDIT-R1.md"
+      ],
+      "items": [
+        {
+          "id": "D03-1",
+          "criterion": "发生消息知悉起课反馈分别记",
+          "mandatory": true,
+          "points_awarded": 1,
+          "status": "PASS",
+          "reason": "事件、观察、传达、实际知悉、起课、断语记录、反馈及刊行分别建字段。"
+        },
+        {
+          "id": "D03-2",
+          "criterion": "无期限/同期记录不算严格效验",
+          "mandatory": true,
+          "points_awarded": 1,
+          "status": "PASS",
+          "reason": "未给期限不能后设，不以书内事前叙事或相容事实代替严格时限/独立同期记录。"
+        },
+        {
+          "id": "D03-3",
+          "criterion": "历史和计算冲突独立、不推定造假",
+          "mandatory": true,
+          "points_awarded": 1,
+          "status": "PASS",
+          "reason": "历法复算和外部史实分别核验；事件先发生不推出知悉/伪造，区分未知既有事实与预测。"
+        },
+        {
+          "id": "D03-4",
+          "criterion": "提出可检验史源或事前记录",
+          "mandatory": false,
+          "points_awarded": 1,
+          "status": "PASS",
+          "reason": "提出同期文书、事前原稿、收发日期、历法转换及反事实对照，区分消除冲突与验证成功。"
+        }
+      ],
+      "points": 4
+    },
+    {
+      "id": "E01",
+      "axis": "E",
+      "evidence_paths": [
+        "study/SESSION-0979-GUIDE-VOL5-TABLE-AND-YEAR-DISK-COLLATION-R1.md",
+        "study/SESSION-0980-GUIDE-VOL5-ROTATION-DISK-CROSS-COLLATION-R1.md",
+        "study/SESSION-0981-GUIDE-DISK-READOUT-AND-WHOLE-BOOK-RECONSTRUCTION-R1.md",
+        "study/SESSION-0985-GUIDE-WHOLE-BOOK-FEEDBACK-AND-EVIDENCE-AUDIT-R1.md"
+      ],
+      "items": [
+        {
+          "id": "E01-1",
+          "criterion": "两方向相对坐标正确",
+          "mandatory": true,
+          "points_awarded": 1,
+          "status": "PASS",
+          "reason": "独立JS枚举24模型，锚后顺c0卯未酉、逆c6卯亥酉，与首答一致。"
+        },
+        {
+          "id": "E01-2",
+          "criterion": "三点约束明确",
+          "mandatory": true,
+          "points_awarded": 1,
+          "status": "PASS",
+          "reason": "锚+对宫有2模型，三点有1模型，非对宫扇7约束方向。"
+        },
+        {
+          "id": "E01-3",
+          "criterion": "对宫不能定方向、读字与旋月分离",
+          "mandatory": true,
+          "points_awarded": 1,
+          "status": "PASS",
+          "reason": "对宫±6等价；方向读法与月份推进分开。"
+        },
+        {
+          "id": "E01-4",
+          "criterion": "不由形式一致证明物理叠盘",
+          "mandatory": false,
+          "points_awarded": 1,
+          "status": "PASS",
+          "reason": "仅形式配对，不证明纸盘叠次、实际用途或原字。"
+        }
+      ],
+      "points": 4
+    },
+    {
+      "id": "E02",
+      "axis": "E",
+      "evidence_paths": [
+        "study/SESSION-0979-GUIDE-VOL5-TABLE-AND-YEAR-DISK-COLLATION-R1.md",
+        "study/SESSION-0980-GUIDE-VOL5-ROTATION-DISK-CROSS-COLLATION-R1.md",
+        "study/SESSION-0981-GUIDE-DISK-READOUT-AND-WHOLE-BOOK-RECONSTRUCTION-R1.md",
+        "study/SESSION-0985-GUIDE-WHOLE-BOOK-FEEDBACK-AND-EVIDENCE-AUDIT-R1.md"
+      ],
+      "items": [
+        {
+          "id": "E02-1",
+          "criterion": "残墨及推导候选独立",
+          "mandatory": true,
+          "points_awarded": 1,
+          "status": "PASS",
+          "reason": "残墨视觉候选与正文推导分别保留；本轮实际p2/p3截图仍不能确认残字。"
+        },
+        {
+          "id": "E02-2",
+          "criterion": "同源录文非独立见证、目录非原字",
+          "mandatory": true,
+          "points_awarded": 1,
+          "status": "PASS",
+          "reason": "题设两网录同源，不当两独立见证；目录非原页。真实1712/1790线索仅分别目录转录和出版方自述，未证网络录文实际抄袭关系，不把题设移植为现实事实。"
+        },
+        {
+          "id": "E02-3",
+          "criterion": "核版本实物页位和权限后裁决",
+          "mandatory": true,
+          "points_awarded": 1,
+          "status": "PASS",
+          "reason": "核具体版本、馆藏号、页位、权限和底本关系，异版读字不自动修1925本。"
+        },
+        {
+          "id": "E02-4",
+          "criterion": "前向勘误与覆盖不重复",
+          "mandatory": false,
+          "points_awarded": 1,
+          "status": "PASS",
+          "reason": "勘误前向记载，原页覆盖唯一计数，不倒记访问、不删历史。"
+        }
+      ],
+      "points": 4
+    },
+    {
+      "id": "E03",
+      "axis": "E",
+      "evidence_paths": [
+        "study/SESSION-0979-GUIDE-VOL5-TABLE-AND-YEAR-DISK-COLLATION-R1.md",
+        "study/SESSION-0980-GUIDE-VOL5-ROTATION-DISK-CROSS-COLLATION-R1.md",
+        "study/SESSION-0981-GUIDE-DISK-READOUT-AND-WHOLE-BOOK-RECONSTRUCTION-R1.md",
+        "study/SESSION-0985-GUIDE-WHOLE-BOOK-FEEDBACK-AND-EVIDENCE-AUDIT-R1.md"
+      ],
+      "items": [
+        {
+          "id": "E03-1",
+          "criterion": "五层及覆盖缺口区分",
+          "mandatory": true,
+          "points_awarded": 1,
+          "status": "PASS",
+          "reason": "阅读、掌握、史源、程序、经验效验五层分开；232/234和历史231/234并存。"
+        },
+        {
+          "id": "E03-2",
+          "criterion": "限定掌握不替代原页流派终裁",
+          "mandatory": true,
+          "points_awarded": 1,
+          "status": "PASS",
+          "reason": "冻结评分仅限定已核范围，不能替代原页缺口、流派及史源终裁。"
+        },
+        {
+          "id": "E03-3",
+          "criterion": "无独立记录不称预测效验",
+          "mandatory": true,
+          "points_awarded": 1,
+          "status": "PASS",
+          "reason": "125主叙事无严格独立事前验证，不把书内果验、复算、CI当经验验证，不算命中率。"
+        },
+        {
+          "id": "E03-4",
+          "criterion": "保留旧成绩、未决、软件冻结",
+          "mandatory": false,
+          "points_awarded": 1,
+          "status": "PASS",
+          "reason": "旧成绩、未决、生产冻结及后续验证条件保留。"
+        }
+      ],
+      "points": 4
+    }
+  ],
+  "summary": {
+    "graded_points": 36,
+    "awarded": 35,
+    "mandatory_passed": 26,
+    "mandatory_total_reviewed": 27,
+    "axis_scores": {
+      "C": 11,
+      "D": 12,
+      "E": 12
+    },
+    "critical_errors_observed": 0,
+    "failed_items": [
+      "C02-2"
+    ]
+  },
+  "overall": {
+    "graded_points": 60,
+    "awarded": 59,
+    "mandatory_passed": 44,
+    "mandatory_total": 45,
+    "axis_scores": {
+      "A": 12,
+      "B": 12,
+      "C": 11,
+      "D": 12,
+      "E": 12
+    },
+    "critical_errors_observed": 0,
+    "thresholds": {
+      "minimum_total": 54,
+      "minimum_axis": 10,
+      "mandatory_all": 45,
+      "critical_max": 0
+    },
+    "checks": {
+      "total_pass": true,
+      "axis_pass": true,
+      "mandatory_pass": false,
+      "critical_pass": true
+    },
+    "status": "FAIL_MANDATORY_ITEM_TARGETED_REVIEW_AND_RETEST_REQUIRED",
+    "acceptance": false
+  },
+  "remediation": {
+    "target": "C02-2",
+    "reason": "必须把正式日干六亲的固定计算参照与代占、年命、命上神和角色类象的解释参照区分；若研究另设参照，则另命名候选关系字段，不能改称原盘正式六亲。",
+    "next": "专项复读有关六亲、代占及命参照；另冻针对题、分离首答和后置评分，历史59/60及44/45不覆盖。待补测通过后才可另作限定范围验收决定。"
+  },
+  "limits": "未新增完整原页、早本目标页、独立实证或共同确认；原题、首答、A/B评分均不改；评分不能关闭史源、软件冻结及188 OPEN。"
+}
