@@ -3,7 +3,7 @@
   "date": "2026-12-06",
   "baseline_head": "b8a6fb722e2a21178a318b4617d9e8d35dedc12b",
   "source_id": "DLR-SRC-0002",
-  "scope_status": "FIVE_VOLUMES_HISTORICAL_231_OF_234_ORIGINAL_REVIEW_231_OF_234_VOL5_P1_PP5_22_COMPLETE_PP2_4_PARTIAL",
+  "scope_status": "FIVE_VOLUMES_HISTORICAL_231_OF_234_ORIGINAL_REVIEW_232_OF_234_VOL5_P1_PP4_22_COMPLETE_PP2_3_PARTIAL",
   "source": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/NLC416-12jh005348-45347_%E5%85%AD%E5%A3%AC%E6%8C%87%E5%8D%97.pdf",
     "pdf_pages": 248,
@@ -12,27 +12,34 @@
       "DLR-WIT-0567",
       "DLR-WIT-0572"
     ],
-    "current_witness": "DLR-WIT-2269",
-    "current_screenshots": [
+    "current_witness": "DLR-WIT-2271",
+    "current_screenshots": [],
+    "current_access_purpose": "固定字节与卷五原嵌图复校，p4完整、p2–3部分、卷首图三定位",
+    "current_sha256": "b2c24631dcc855bd0e2b1578b1050b26c792bc8e52b7bab6dbeae6ed2bc3db5d",
+    "current_embedded_images": [
       6,
       7,
       8,
       9,
-      224,
+      225,
+      226,
+      227,
+      228,
+      236,
+      237,
+      239,
+      240,
+      241,
       243,
-      244,
-      245,
-      246,
-      247
-    ],
-    "current_access_purpose": "卷五p21–22完整、刊记及末图定位、卷首图与p1/p20复核"
+      244
+    ]
   },
   "coverage": {
     "historical_accepted_volume_pages": 231,
     "total_numbered_volume_pages": 234,
-    "remaining_volume_pages": 3,
-    "vol5_full_read_pages": 19,
-    "new_whole_book_review_pages": 231,
+    "remaining_volume_pages": 2,
+    "vol5_full_read_pages": 20,
+    "new_whole_book_review_pages": 232,
     "non_volume_pdf_indices": [
       0,
       1,
@@ -58,15 +65,14 @@
     "historical_complete_numbered_pages": 231,
     "vol5_incomplete_printed_pages": [
       2,
-      3,
-      4
+      3
     ],
     "vol5_incomplete_pdf_indices": [
       225,
-      226,
-      227
+      226
     ],
-    "historical_count_not_current_access": true
+    "historical_count_not_current_access": true,
+    "historical_remaining_numbered_pages": 3
   },
   "volumes": [
     {
@@ -189,7 +195,7 @@
       ],
       "historical_recorded_first_pass_complete_pages": 19,
       "historical_recorded_second_pass_complete_pages": 19,
-      "current_round_full_reread_pages": 19,
+      "current_round_full_reread_pages": 20,
       "acceptance_scope": "LIMITED_19_PAGES_RETEST_PASS_RECORDED_ORIGINAL_NOT_ACCEPTED_RETAINED",
       "joint_vs_independent": "Historical sequential-study/assistant-review records; exact reader-confirmed coverage not inferred from counts."
     }
@@ -1577,7 +1583,7 @@
     "joint_reading_boundary": "当前读者以继续授权推进，并非每页明确讨论或个人掌握确认；历史共同研习与独立复读按既有各卷档案恢复，不由231页数字推定双方逐页讨论。"
   },
   "review_route": {
-    "status": "VOL5_P1_PP5_20_COMPLETE_PP2_4_PARTIAL_CONTINUE_P21",
+    "status": "VOL5_P1_PP4_22_COMPLETE_PP2_3_PARTIAL_CONTINUE_COLLATION",
     "entry_conditions": [
       "明确五卷234编号页和14非卷编号页的独立索引；原页实读按批登记，目录封面不计正文。",
       "优先图版11圆、地盘2底图、卷末起例联动，区分旋图可见、逐格辨字、物理装配和数学复现。",
@@ -1613,7 +1619,7 @@
           4,
           5
         ],
-        "note": "逐卷按编号页真实逐段复读，跨页补齐后才计完整；每批记录实际截图/可复开来源、可读程度、条件、反例及跨卷关系，不能用旧摘要计数。卷五未闭合三页保留部分，不虚增。"
+        "note": "逐卷按编号页真实逐段复读，跨页补齐后才计完整。记录实际影像、可读程度、条件、反例及跨卷关系。卷五p2–3保留部分，当前覆盖见coverage。"
       },
       {
         "batch": "CROSS_BOOK_RECONSTRUCTION",
@@ -6134,5 +6140,62 @@
       "front_circle_count": 11
     },
     "next": "p2–4原嵌图专项校勘与1712/1790年异版"
+  },
+  "stage_update_0979": {
+    "session": "study/SESSION-0979-GUIDE-VOL5-TABLE-AND-YEAR-DISK-COLLATION-R1.md",
+    "witness": "DLR-WIT-2271",
+    "comparison_witnesses": [
+      "DLR-WIT-2272",
+      "DLR-WIT-2273",
+      "DLR-WIT-2274"
+    ],
+    "volume": 5,
+    "printed_pages_complete": [
+      4
+    ],
+    "complete_pdf_zero_based": [
+      227
+    ],
+    "partial_printed_pages_retained": [
+      2,
+      3
+    ],
+    "new_whole_book_complete_pages": 232,
+    "historical_complete_numbered_pages": 231,
+    "joint_confirmation": "助手独立复读",
+    "structural_audit": {
+      "p4_branch_table_cells_reviewed": 264,
+      "p4_hai_ghost_table": [
+        "丑",
+        "戌"
+      ],
+      "p18_hai_ghost_rule": [
+        "丑",
+        "未"
+      ],
+      "p3_lifecycle_image": "亥午寅酉寅酉巳子申卯",
+      "p16_matches": 10,
+      "session_0877_matches": 5,
+      "fahai_matches": 4,
+      "year_wheel_observed_sectors": [
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10,
+        11
+      ],
+      "year_wheel_direction_phase_candidates": 24,
+      "year_wheel_full_matches": [
+        {
+          "direction": "clockwise",
+          "offset": 0,
+          "matched": 8
+        }
+      ]
+    },
+    "next": "p2–3图格异文、独立早本与其余旋图层"
   }
 }
