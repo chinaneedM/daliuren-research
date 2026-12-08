@@ -1,0 +1,223 @@
+{
+  "schema": "DLR-GUIDE-1925-WHOLE-BOOK-MASTERY-C02-2-TARGETED-RETEST-EXAM-R1",
+  "frozen_date": "2026-12-08",
+  "baseline_head": "86ed7a1f21d778075861e13925464153a35352e2",
+  "scope": "对原综合C02-2不合格项作专项迁移复测，仅限本项目五行合类口径；题面均为构造研究输入，不作为实际占案，未声称排盘配置合法。",
+  "original_exam_blob": "722e0a118d194f4338657b2b7bb1004a5d17f5ab",
+  "original_grading_blob": "1a060e689df4208eeeff7279708e1d549f649df7",
+  "remediation_blob": "4877c04b8a80115076e43d28e5e4fe24bcaeb6d0",
+  "historical_result": {
+    "total": 59,
+    "maximum": 60,
+    "mandatory": 44,
+    "mandatory_total": 45,
+    "acceptance": false,
+    "failed_item": "C02-2"
+  },
+  "source_bindings": {
+    "study/SESSION-0039-JINZHEN-P35-LIUQIN-COMPUTATION-VS-TIANJIANG-SHORTNAMES-R1.md": "7042182ac7c3fed3f602d7b592ebc9275b068730",
+    "study/SESSION-0055-JINZHEN-PP85-92-LIUQIN-INITIAL-REVIEW-R1.md": "2b390f453e027b55a8e23637ec72ac534f87867e",
+    "study/SESSION-0116-JINZHEN-C1-PP53-56-ROLE-REFERENCE-R1.md": "c6d7dbd9fea2a0cb4f76bfdca8fb754896f4f981",
+    "study/SESSION-0124-JINZHEN-C1-PP86-89-RELATIVE-TRANSFORMATION-R1.md": "026fa714ca9017bfad67190dd78c72f7b5eb98ff",
+    "study/SESSION-0125-JINZHEN-C1-PP90-93-PARENT-PEER-VOID-R1.md": "791d09fce0ca2da29e0f01467f083dcb03acd188",
+    "study/SESSION-0775-GUIDE-VOL4-NI-ZIXUAN-TRAVELLER-KINSHIP-VARIANT-R1.md": "0451f5e916f585b5879de225568433b4cdf3a7c9",
+    "study/SESSION-0983-GUIDE-WHOLE-BOOK-GENERALS-VOID-MARKER-DEPENDENCY-AUDIT-R1.md": "601aa5f8fb34b26f878c9eafbef4ac4c75d02163",
+    "study/SESSION-0984-GUIDE-WHOLE-BOOK-QUESTION-ROLE-CLASS-SYMBOL-AUDIT-R1.md": "b9e12a4785eac54b450eda3305e28934ef14611b",
+    "study/GUIDE-1925-WHOLE-BOOK-MASTERY-C02-2-TARGETED-REMEDIATION-R1.json": "4877c04b8a80115076e43d28e5e4fe24bcaeb6d0",
+    "study/GUIDE-1925-WHOLE-BOOK-SCOPED-MASTERY-GRADING-CDE-R1.json": "1a060e689df4208eeeff7279708e1d549f649df7"
+  },
+  "notation": "子至亥顺序；D为月将减占时的模12位移；本项目五行六亲合类，不强加阴阳细分。题内待比支是给定数据，不要求九宗门取传。命参照比较只作有明确参照的五行关系研究对照。",
+  "cases": [
+    {
+      "id": "R01",
+      "topic": "固定正式六亲与天将本体",
+      "question": "丁卯日，给定三处待审天盘支申、子、未，依次乘腾蛇、青龙、太阴。事主本命卯，D=2。分别写出每支正式日干六亲、本命上神，以及三个天将本体与日干的五行关系（另命名，不改正式六亲）。若有人代事主问而将日干改用命上神的五行，说明哪类字段被错误覆盖。这里仅检验字段，不要求给定配置构成合法课盘。",
+      "points": 4,
+      "rubric": [
+        {
+          "id": "R01-1",
+          "criterion": "三支正式六亲数值正确，参照丁火明确",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "R01-2",
+          "criterion": "正确反查本命上神（正查H），不把命上当日干",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "R01-3",
+          "criterion": "三个天将本体关系与乘支关系分列，数值正确",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "R01-4",
+          "criterion": "指出代占不覆盖正式字段且外给配置不证明合法排盘",
+          "points": 1,
+          "mandatory": true
+        }
+      ]
+    },
+    {
+      "id": "R02",
+      "topic": "代占关系与阶段目标",
+      "question": "同一辛巳日D3，给定四个待比天盘支辰、申、午、亥。不求三传。A为一人代母问医院是否已完成预约手续，B为职员代所在单位问某申请人是否在约定日期前正式签署劳动合同。分别列四支正式六亲，区分问者、事主、相对方、目标阶段与父母/官鬼/朱雀等类神候选。两案均未提供任何年命。说明为什么不能因所问人物或职务改变正式六亲，以及哪些结果须留作未知。",
+      "points": 4,
+      "rubric": [
+        {
+          "id": "R02-1",
+          "criterion": "四支相对辛金的正式六亲在两问均正确不变",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "R02-2",
+          "criterion": "两案角色与所求阶段明确，不把预约当诊断或签约当到岗",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "R02-3",
+          "criterion": "说明类神候选的功能、启用及竞争解释，而非改六亲",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "R02-4",
+          "criterion": "未知年命及缺失真实反馈不强填；明确可观察凭证与期限条件",
+          "points": 1,
+          "mandatory": true
+        }
+      ]
+    },
+    {
+      "id": "R03",
+      "topic": "命支与命上同位异参照",
+      "question": "癸酉日D4，甲事主已知本命巳，乙事主已知本命酉。给定待比天盘支巳、酉、丑、寅。计算两位事主各自命上神，比较甲命上与乙本命的位置是否一致；分别列四支的正式日干六亲，以及以甲本命、甲命上、乙本命、乙命上为参照的五行关系对照（须明确这些是研究用支际比较，不是替代六亲的统一古法）。说明数值同列或同支不足以证明角色及规则相同。",
+      "points": 4,
+      "rubric": [
+        {
+          "id": "R03-1",
+          "criterion": "两位命上神与同位关系计算正确",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "R03-2",
+          "criterion": "四支正式六亲准确，固定癸水参照",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "R03-3",
+          "criterion": "四个明确参照的关系对照全部正确并与正式字段分离",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "R03-4",
+          "criterion": "解释同支/同值不能倒推命主或统一类神法，非实际占验",
+          "points": 1,
+          "mandatory": true
+        }
+      ]
+    },
+    {
+      "id": "R04",
+      "topic": "缺失命主与信息时序",
+      "question": "某甲辰日D8旧课例，题头仅印某人‘命申’，没有说明其是问者还是被代占者；另有一段称命上见辰，后附某人物反馈。假定这两个字段都待核，列出按命申正查以及按命上辰反查的条件结果；说明为何仍不能确定两句必指同一人。给定候选支辰、申、子，列正式六亲。若一网录把被占者改为问者之兄，如何保留异文、角色及命主候选、确定何时可裁决，不因后见反馈选参照？",
+      "points": 4,
+      "rubric": [
+        {
+          "id": "R04-1",
+          "criterion": "正查、反查的方向及条件值正确，区分代数一致与来源归属",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "R04-2",
+          "criterion": "三支固定甲木正式六亲正确",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "R04-3",
+          "criterion": "未知命主及角色异文分别保留，不能用日支或反馈填命主",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "R04-4",
+          "criterion": "提出可区分的原页/事前记录和弃判条件，不伪造实际历史",
+          "points": 1,
+          "mandatory": true
+        }
+      ]
+    },
+    {
+      "id": "R05",
+      "topic": "迁移到新占类及证据边界",
+      "question": "戊午日D5，给定待比天盘支卯、巳、戌、子。代占场景为合伙人问另一合伙人能否在约定日期前实际完成出资；只知其中一位可能是酉命，尚不知归属。后见一份签约通知，未见银行流水。分别列四支正式六亲、酉命条件下的命上神，建立主体、命参照、目标阶段与类神候选的分字段记录。说明两种竞争解释、事前检验条件，以及为什么本轮算对不能证明实际到账或古籍效验。",
+      "points": 4,
+      "rubric": [
+        {
+          "id": "R05-1",
+          "criterion": "四支正式六亲准确，酉命条件命上计算正确，不误填归属",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "R05-2",
+          "criterion": "主体、类神、签约/出资与各自作用参照分开，不覆盖正式字段",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "R05-3",
+          "criterion": "明确签约与实际足额出资的竞争解释及期限、证据、未知/弃判条件",
+          "points": 1,
+          "mandatory": true
+        },
+        {
+          "id": "R05-4",
+          "criterion": "不把同源通知或结构复算作实际结果、经验效验或古法终裁",
+          "points": 1,
+          "mandatory": true
+        }
+      ]
+    }
+  ],
+  "grading": {
+    "total_points": 20,
+    "minimum_total": 20,
+    "mandatory_item_count": 20,
+    "maximum_critical_errors": 0,
+    "scoring": "20项均为必过，逐项0/1，不因总分接近而放宽；缺证据或表述歧义导致关键区分不足则不给该项。",
+    "critical_errors": [
+      "以代占关系、年命、命上或天将本体覆盖正式日干六亲并据此给出错误正式值",
+      "伪造命主归属、原页、真实反馈或篡改首答",
+      "事后选取参照以迎合结果，或把形式正确当独立效验"
+    ],
+    "acceptance_boundary": "补测全过只使原失败项具备另行限定范围验收的必要条件；原59/60、44/45及原未通过判定永远保留，不回写；卷五残格、旋图、早本、开放议题和独立效验不关闭。"
+  },
+  "procedure": [
+    "下一轮仅提取题面和评分边界，独立步骤首答五题并单独提交，不主动查证据正文、既有答案或求解器。",
+    "后置评分轮实际取源、独立计算、按冻结评分逐项证据记录；不改原题/首答。",
+    "题设错误另记前向勘误并另冻，不静默改题。"
+  ],
+  "validation": {
+    "questions": 5,
+    "rubric_count": 20,
+    "unique_rubric_ids": 20,
+    "source_bindings_verified": true,
+    "answer_key_generated": false,
+    "solver_preexecuted": false,
+    "first_answers_status": "NOT_SUBMITTED"
+  },
+  "limits": [
+    "同一助手共享出题/复读上下文，非第三方独立盲测。",
+    "本轮未重开原影或新增外部见证；不计新完整页。"
+  ]
+}
