@@ -12,27 +12,17 @@
       "DLR-WIT-0567",
       "DLR-WIT-0572"
     ],
-    "current_witness": "DLR-WIT-2275",
+    "current_witness": "DLR-WIT-2278",
     "current_screenshots": [],
-    "current_access_purpose": "原嵌图配对十圆，p2–3定点复校，p6刀砧表与轮比对",
+    "current_access_purpose": "十圆换例、图四疑字及残格目标核读",
     "current_sha256": "b2c24631dcc855bd0e2b1578b1050b26c792bc8e52b7bab6dbeae6ed2bc3db5d",
     "current_embedded_images": [
-      6,
-      7,
-      8,
       9,
-      224,
       225,
       226,
-      228,
       229,
-      230,
-      231,
-      235,
-      237,
+      236,
       238,
-      239,
-      240,
       243
     ]
   },
@@ -1585,7 +1575,7 @@
     "joint_reading_boundary": "当前读者以继续授权推进，并非每页明确讨论或个人掌握确认；历史共同研习与独立复读按既有各卷档案恢复，不由231页数字推定双方逐页讨论。"
   },
   "review_route": {
-    "status": "VOL5_P1_PP4_22_COMPLETE_PP2_3_PARTIAL_TEN_CIRCLE_ALIGNMENT",
+    "status": "VOL5_P1_PP4_22_COMPLETE_PP2_3_PARTIAL_WHOLE_BOOK_RECONSTRUCTION_STARTED",
     "entry_conditions": [
       "明确五卷234编号页和14非卷编号页的独立索引；原页实读按批登记，目录封面不计正文。",
       "优先图版11圆、地盘2底图、卷末起例联动，区分旋图可见、逐格辨字、物理装配和数学复现。",
@@ -6497,5 +6487,127 @@
     "historical_complete_numbered_pages": 231,
     "joint_confirmation": "助手独立复读",
     "next": "不同岁月旬的旋图读法验证与可核全书综合重建"
+  },
+  "stage_update_0981": {
+    "session": "study/SESSION-0981-GUIDE-DISK-READOUT-AND-WHOLE-BOOK-RECONSTRUCTION-R1.md",
+    "witness": "DLR-WIT-2278",
+    "access_pdf_zero_based": [
+      9,
+      225,
+      226,
+      229,
+      236,
+      238,
+      243
+    ],
+    "partial_printed_pages_retained": [
+      2,
+      3
+    ],
+    "new_whole_book_complete_pages": 232,
+    "historical_complete_numbered_pages": 231,
+    "joint_confirmation": "助手独立专项",
+    "rotation_checks": {
+      "formal_inputs": 864,
+      "ten_anchor_matches": 8640,
+      "forty_six_sector_matches": 39744,
+      "reversed_readout_mismatches": 32832,
+      "year_month_horse_same": 216,
+      "knife_first_print_mismatches": 432,
+      "knife_second_print_mismatches": 0,
+      "heart_tentative_third_marker_fit": 2,
+      "unmarked_disk_unexcluded_alignments": 24,
+      "qi_relative_to_yi": [
+        1,
+        3,
+        4,
+        6,
+        7,
+        9
+      ],
+      "examples": [
+        {
+          "year": "子",
+          "month": 1,
+          "xun": "子",
+          "anchors": "子寅子戌寅亥申巳午亥",
+          "selected": "寅卯卯亥卯丑"
+        },
+        {
+          "year": "卯",
+          "month": 8,
+          "xun": "寅",
+          "anchors": "卯巳寅辰酉辰亥寅申申",
+          "selected": "巳午巳巳午戌"
+        },
+        {
+          "year": "酉",
+          "month": 2,
+          "xun": "午",
+          "anchors": "酉亥午戌卯戌巳申申巳",
+          "selected": "亥子酉亥子未"
+        }
+      ]
+    },
+    "whole_book_reconstruction": {
+      "status": "STARTED",
+      "reviewed_numbered_pages_by_volume": [
+        52,
+        42,
+        20,
+        98,
+        20
+      ],
+      "domain_index_entries": 44,
+      "case_main_narratives": 125,
+      "jinzhen_rule_index_entries": 135,
+      "chain": [
+        {
+          "name": "起课与取传",
+          "volumes": [
+            1,
+            2
+          ],
+          "study_sessions": [
+            "0928",
+            "0940"
+          ]
+        },
+        {
+          "name": "状态与作用",
+          "volumes": [
+            1,
+            2,
+            5
+          ],
+          "study_sessions": [
+            "0928",
+            "0940",
+            "0885",
+            "0980"
+          ]
+        },
+        {
+          "name": "占问与取象",
+          "volumes": [
+            3
+          ],
+          "study_sessions": [
+            "0946"
+          ]
+        },
+        {
+          "name": "课例与反馈",
+          "volumes": [
+            4
+          ],
+          "study_sessions": [
+            "0971",
+            "0972"
+          ]
+        }
+      ]
+    },
+    "next": "跨卷起课、角色坐标与普通/另传反例"
   }
 }
