@@ -3,7 +3,7 @@
   "date": "2026-12-06",
   "baseline_head": "b8a6fb722e2a21178a318b4617d9e8d35dedc12b",
   "source_id": "DLR-SRC-0002",
-  "scope_status": "FIVE_VOLUMES_HISTORICAL_231_OF_234_ORIGINAL_REVIEW_232_OF_234_VOL5_P1_PP4_22_COMPLETE_PP2_3_PARTIAL",
+  "scope_status": "FIVE_VOLUMES_HISTORICAL_231_OF_234_ORIGINAL_REVIEW_232_OF_234_SCOPED_STUDY_ACCEPTED_AFTER_TARGETED_RETEST_PP2_3_PARTIAL",
   "source": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/NLC416-12jh005348-45347_%E5%85%AD%E5%A3%AC%E6%8C%87%E5%8D%97.pdf",
     "pdf_pages": 248,
@@ -1575,7 +1575,7 @@
     "joint_reading_boundary": "当前读者以继续授权推进，并非每页明确讨论或个人掌握确认；历史共同研习与独立复读按既有各卷档案恢复，不由231页数字推定双方逐页讨论。"
   },
   "review_route": {
-    "status": "VOL5_P1_PP4_22_COMPLETE_PP2_3_PARTIAL_WHOLE_BOOK_RECONSTRUCTION_STARTED",
+    "status": "SCOPED_STUDY_ACCEPTED_REMAINING_SOURCE_GAPS_AND_CROSS_BOOK_ROUTE_PENDING",
     "entry_conditions": [
       "明确五卷234编号页和14非卷编号页的独立索引；原页实读按批登记，目录封面不计正文。",
       "优先图版11圆、地盘2底图、卷末起例联动，区分旋图可见、逐格辨字、物理装配和数学复现。",
@@ -6945,5 +6945,95 @@
       "graded": 0
     },
     "next": "SESSION-0994：核0993精确CI及R2回执，绑定专项补测冻结题库与五题首答，实际取源、独立复算及20项后置评分，按20/20、零关键错误门槛判专项补测；不改题面与首答。补测通过后另行限定范围综合验收，原59/60、44/45及未通过判定永久保留。卷五p2–3、旋图、1712／1790及伏吟自刑、月驿标签异文保持。新轮232/234（卷五20/22），历史231/234，188 OPEN/1 CLOSED，软件冻结，无独立效验。"
+  },
+  "stage_update_0994": {
+    "session": "study/SESSION-0994-GUIDE-WHOLE-BOOK-MASTERY-C02-2-TARGETED-RETEST-GRADING-R1.md",
+    "grading_blob": "c4b6453b2c6e1f8f41ff5c09ce6a5bf266f249e2",
+    "retest_score": 20,
+    "mandatory": 20,
+    "critical_errors": 0,
+    "acceptance": "TARGETED_RETEST_PASS_SCOPED_ACCEPTANCE_PENDING",
+    "source_access_correction": "WIT-2303–2304当轮访问时点缺工具凭据；0995实际补证，不倒记。"
+  },
+  "stage_update_0995": {
+    "session": "study/SESSION-0995-GUIDE-WHOLE-BOOK-SCOPED-STUDY-ACCEPTANCE-R1.md",
+    "acceptance_path": "study/GUIDE-1925-WHOLE-BOOK-SCOPED-STUDY-ACCEPTANCE-R1.json",
+    "whole_book_reconstruction": {
+      "status": "GUIDE_1925_WHOLE_BOOK_SCOPED_STUDY_ACCEPTED_AFTER_TARGETED_RETEST",
+      "acceptance": true,
+      "rule": "保留原考核未通过；总分及各轴已达阈值，其余44必过项通过，唯一缺口经另冻5题20必过全部通过，按0990/0992/0994规定另作限定范围判断。非原题补分或合并分数。",
+      "not_claimed": [
+        "234/234完整原页",
+        "所有版次/流派的掌握或终裁",
+        "第三方独立盲测",
+        "读者本人掌握或逐页共同确认",
+        "独立占验或预测效验",
+        "生产规则改变",
+        "自动进入第三书"
+      ]
+    },
+    "original": {
+      "questions": 15,
+      "items": 60,
+      "score": 59,
+      "max": 60,
+      "mandatory_passed": 44,
+      "mandatory_total": 45,
+      "axis": {
+        "A": 12,
+        "B": 12,
+        "C": 11,
+        "D": 12,
+        "E": 12
+      },
+      "critical_errors": 0,
+      "failed_item": "C02-2",
+      "accepted": false,
+      "unchanged": true
+    },
+    "retest": {
+      "questions": 5,
+      "items": 20,
+      "score": 20,
+      "mandatory_passed": 20,
+      "mandatory_total": 20,
+      "critical_errors": 0,
+      "accepted": true,
+      "target": "C02-2",
+      "coverage": [
+        "正式日干六亲与天将本体",
+        "代占身份及目标阶段",
+        "命支/命上同位异参照",
+        "命主未知及信息时序",
+        "新占类迁移及证据边界"
+      ]
+    },
+    "coverage": {
+      "historical_complete": 231,
+      "assistant_new_review_complete": 232,
+      "total_numbered": 234,
+      "volumes_complete": [
+        52,
+        42,
+        20,
+        98,
+        20
+      ],
+      "partial_vol5": [
+        2,
+        3
+      ],
+      "non_numbered_pdf_faces": 14,
+      "domains": 44,
+      "case_narratives": 125,
+      "jinzhen_rule_index_entries": 135,
+      "new_complete_pages_this_session": 0,
+      "joint_confirmation": false
+    },
+    "witnesses": [
+      "DLR-WIT-2305",
+      "DLR-WIT-2306"
+    ],
+    "next": "SESSION-0996：核0995精确CI及R2回执，依据两书已学范围与SESSION-0010用户书目，整理《金针》《指南》跨书知识差异与后续研习优先级，重点明确九宗门、类神与理气、占类现代迁移、古籍案例证据及版本取源的待办；制定第三书候选及合法版本、准入条件，不在本轮直接开启第三书正文、不重复已学《指掌赋》《会纂指南》，不绕过现有索引的第三书准入门槛。卷五p2–3、旋图、1712／1790、伏吟自刑、月驿异文及188 OPEN继续保留，后续有新影像再定向核读；232/234（卷五20/22），历史231/234，软件冻结，无独立效验。"
   }
 }

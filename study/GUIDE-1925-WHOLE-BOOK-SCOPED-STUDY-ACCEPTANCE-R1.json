@@ -1,0 +1,188 @@
+{
+  "schema": "DLR-GUIDE-1925-WHOLE-BOOK-SCOPED-STUDY-ACCEPTANCE-R1",
+  "date": "2026-12-08",
+  "baseline_head": "d1b72755a9353189f8ebfd814030880b7a9788f3",
+  "scope": "1925文明书局本现有已核范围的助手独立综合研习阶段收束，不是完整原页、读者个人掌握、古义终裁或预测验证。",
+  "bindings": {
+    "study/GUIDE-1925-WHOLE-BOOK-SCOPED-MASTERY-EXAM-R1.json": "722e0a118d194f4338657b2b7bb1004a5d17f5ab",
+    "study/GUIDE-1925-WHOLE-BOOK-SCOPED-MASTERY-FIRST-ANSWERS-ABC-R1.json": "5cab908bbe8a5d461d4cbbf8632b1e559f9ae192",
+    "study/GUIDE-1925-WHOLE-BOOK-SCOPED-MASTERY-FIRST-ANSWERS-DE-R1.json": "07dc6a5614530b31b994c8f865bd9439227e89d7",
+    "study/GUIDE-1925-WHOLE-BOOK-SCOPED-MASTERY-GRADING-AB-R1.json": "47adbca27656ce9f2c23fc688ffb1e8dc4201737",
+    "study/GUIDE-1925-WHOLE-BOOK-SCOPED-MASTERY-GRADING-CDE-R1.json": "1a060e689df4208eeeff7279708e1d549f649df7",
+    "study/GUIDE-1925-WHOLE-BOOK-MASTERY-C02-2-TARGETED-REMEDIATION-R1.json": "4877c04b8a80115076e43d28e5e4fe24bcaeb6d0",
+    "study/GUIDE-1925-WHOLE-BOOK-MASTERY-C02-2-TARGETED-RETEST-EXAM-R1.json": "53f8f5e97eac8003a082308a93ffc72e01bfb8bb",
+    "study/GUIDE-1925-WHOLE-BOOK-MASTERY-C02-2-TARGETED-RETEST-FIRST-ANSWERS-R1.json": "9bfbe22ced26b1ac17e7552eeaf5f67dbadda705",
+    "study/GUIDE-1925-WHOLE-BOOK-MASTERY-C02-2-TARGETED-RETEST-GRADING-R1.json": "c4b6453b2c6e1f8f41ff5c09ce6a5bf266f249e2",
+    "study/GUIDE-1925-VOL1-TARGETED-MASTERY-RETEST-GRADING-R1.json": "8ea475eab4ce3d2576ecdd244d86a5c03d181dc6",
+    "study/GUIDE-1925-VOL2-TARGETED-MASTERY-RETEST-GRADING-R1.json": "125918fc0715ac8b2b7452e01a6c7545309f60d2",
+    "study/GUIDE-1925-VOL3-TARGETED-MASTERY-SUPPLEMENT-GRADING-R1.json": "f61dd9593b1bb41898a6ea6126ca7fdfe6ebeb56",
+    "study/GUIDE-1925-VOL4-MASTERY-RETEST2-GRADING-R1.json": "4da425642b184b66e95bf0ab3ac64c60b721d9aa",
+    "study/GUIDE-1925-VOL5-MASTERY-RETEST-GRADING-R1.json": "0f78e63d3becf7cfdf4e6d91ca0fe35b4dbf01bc",
+    "study/GUIDE-1925-WHOLE-BOOK-SCOPE-AND-REVIEW-INDEX-R1.json": "27f40878d8fe9558d144030a4174740cf9d234d6"
+  },
+  "recovery": {
+    "tree": "4e7be9765bad7e4f28471c76dca13afa65529ae0",
+    "ci_run": 47988918329,
+    "jobs_passed": 5,
+    "open_pr": 0,
+    "receipt_bytes": 2922,
+    "receipt_bindings": 14,
+    "tree_entries": 1366,
+    "work_paths": 1348,
+    "missing": 0,
+    "open": 188,
+    "closed": 1,
+    "p0": [
+      "DLR-OPEN-0001"
+    ]
+  },
+  "coverage": {
+    "historical_complete": 231,
+    "assistant_new_review_complete": 232,
+    "total_numbered": 234,
+    "volumes_complete": [
+      52,
+      42,
+      20,
+      98,
+      20
+    ],
+    "partial_vol5": [
+      2,
+      3
+    ],
+    "non_numbered_pdf_faces": 14,
+    "domains": 44,
+    "case_narratives": 125,
+    "jinzhen_rule_index_entries": 135,
+    "new_complete_pages_this_session": 0,
+    "joint_confirmation": false
+  },
+  "volume_stage_reviews": [
+    {
+      "volume": 1,
+      "latest_retest_score": 72,
+      "max": 72,
+      "scope": "各卷历史限定验收",
+      "path": "study/GUIDE-1925-VOL1-TARGETED-MASTERY-RETEST-GRADING-R1.json"
+    },
+    {
+      "volume": 2,
+      "latest_retest_score": 32,
+      "max": 32,
+      "scope": "各卷历史限定验收",
+      "path": "study/GUIDE-1925-VOL2-TARGETED-MASTERY-RETEST-GRADING-R1.json"
+    },
+    {
+      "volume": 3,
+      "latest_retest_score": 24,
+      "max": 24,
+      "scope": "各卷历史限定验收",
+      "path": "study/GUIDE-1925-VOL3-TARGETED-MASTERY-SUPPLEMENT-GRADING-R1.json"
+    },
+    {
+      "volume": 4,
+      "latest_retest_score": 16,
+      "max": 16,
+      "scope": "各卷历史限定验收",
+      "path": "study/GUIDE-1925-VOL4-MASTERY-RETEST2-GRADING-R1.json"
+    },
+    {
+      "volume": 5,
+      "latest_retest_score": 24,
+      "max": 24,
+      "scope": "历史19页限定阶段，后续整书复读覆盖20页；两者不混计",
+      "path": "study/GUIDE-1925-VOL5-MASTERY-RETEST-GRADING-R1.json"
+    }
+  ],
+  "original": {
+    "questions": 15,
+    "items": 60,
+    "score": 59,
+    "max": 60,
+    "mandatory_passed": 44,
+    "mandatory_total": 45,
+    "axis": {
+      "A": 12,
+      "B": 12,
+      "C": 11,
+      "D": 12,
+      "E": 12
+    },
+    "critical_errors": 0,
+    "failed_item": "C02-2",
+    "accepted": false,
+    "unchanged": true
+  },
+  "retest": {
+    "questions": 5,
+    "items": 20,
+    "score": 20,
+    "mandatory_passed": 20,
+    "mandatory_total": 20,
+    "critical_errors": 0,
+    "accepted": true,
+    "target": "C02-2",
+    "coverage": [
+      "正式日干六亲与天将本体",
+      "代占身份及目标阶段",
+      "命支/命上同位异参照",
+      "命主未知及信息时序",
+      "新占类迁移及证据边界"
+    ]
+  },
+  "audit": {
+    "original_unique_answers": 15,
+    "original_rubric_exact_match": true,
+    "retest_unique_answers": 5,
+    "retest_rubric_exact_match": true,
+    "all_cross_blob_bindings_match": true,
+    "all_five_source_binding_sets_match": true,
+    "original_total_and_axis_thresholds_met": true,
+    "original_mandatory_gate_met": false,
+    "remaining_original_mandatory_item_count": 44,
+    "missing_knowledge_target_addressed_by_separate_retest": true,
+    "critical_errors_recorded_in_either_exam": 0
+  },
+  "decision": {
+    "status": "GUIDE_1925_WHOLE_BOOK_SCOPED_STUDY_ACCEPTED_AFTER_TARGETED_RETEST",
+    "acceptance": true,
+    "rule": "保留原考核未通过；总分及各轴已达阈值，其余44必过项通过，唯一缺口经另冻5题20必过全部通过，按0990/0992/0994规定另作限定范围判断。非原题补分或合并分数。",
+    "not_claimed": [
+      "234/234完整原页",
+      "所有版次/流派的掌握或终裁",
+      "第三方独立盲测",
+      "读者本人掌握或逐页共同确认",
+      "独立占验或预测效验",
+      "生产规则改变",
+      "自动进入第三书"
+    ]
+  },
+  "source_access": {
+    "witnesses": [
+      "DLR-WIT-2305",
+      "DLR-WIT-2306"
+    ],
+    "actual_pdf_zero_based": [
+      184,
+      186,
+      208
+    ],
+    "text_lines": [
+      7,
+      11
+    ],
+    "forward_correction": "0994关于WIT-2303–2304当轮实际访问的工具轨迹在当前可见会话缺证，不能追认；本轮实际获取对应录文及3图，仅本轮见证，补核六亲/命参照原事实，不回改题面、首答、评分。0994旧登记保持并在此追加更正。",
+    "limits": "同源定点影像与未绑定印次网络录文；未重取全本哈希，未取得私人原影或早本目标页。"
+  },
+  "remaining": [
+    "卷五p2–3残格",
+    "旋图图四罪煞/罪至、奇神及物理装配",
+    "1712/1790独立版次目标影像",
+    "伏吟自刑及月驿异文",
+    "开放问题188及P0",
+    "独立前瞻效验",
+    "第三书准入条件及跨书学习路线"
+  ],
+  "next": "SESSION-0996：核0995精确CI及R2回执，依据两书已学范围与SESSION-0010用户书目，整理《金针》《指南》跨书知识差异与后续研习优先级，重点明确九宗门、类神与理气、占类现代迁移、古籍案例证据及版本取源的待办；制定第三书候选及合法版本、准入条件，不在本轮直接开启第三书正文、不重复已学《指掌赋》《会纂指南》，不绕过现有索引的第三书准入门槛。卷五p2–3、旋图、1712／1790、伏吟自刑、月驿异文及188 OPEN继续保留，后续有新影像再定向核读；232/234（卷五20/22），历史231/234，软件冻结，无独立效验。"
+}
