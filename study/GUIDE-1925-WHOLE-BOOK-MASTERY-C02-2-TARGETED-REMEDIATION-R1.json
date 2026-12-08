@@ -1,0 +1,232 @@
+{
+  "schema": "DLR-GUIDE-WHOLE-BOOK-MASTERY-C02-2-TARGETED-REMEDIATION-R1",
+  "date": "2026-12-08",
+  "baseline_head": "6610535fb55cea202fb2910a3742c9cc0843460d",
+  "grading_blob": "1a060e689df4208eeeff7279708e1d549f649df7",
+  "historical_result": {
+    "total": 59,
+    "maximum": 60,
+    "mandatory": 44,
+    "mandatory_total": 45,
+    "acceptance": false,
+    "failed_item": "C02-2"
+  },
+  "source_bindings": {
+    "study/SESSION-0039-JINZHEN-P35-LIUQIN-COMPUTATION-VS-TIANJIANG-SHORTNAMES-R1.md": "7042182ac7c3fed3f602d7b592ebc9275b068730",
+    "study/SESSION-0055-JINZHEN-PP85-92-LIUQIN-INITIAL-REVIEW-R1.md": "2b390f453e027b55a8e23637ec72ac534f87867e",
+    "study/SESSION-0116-JINZHEN-C1-PP53-56-ROLE-REFERENCE-R1.md": "c6d7dbd9fea2a0cb4f76bfdca8fb754896f4f981",
+    "study/SESSION-0124-JINZHEN-C1-PP86-89-RELATIVE-TRANSFORMATION-R1.md": "026fa714ca9017bfad67190dd78c72f7b5eb98ff",
+    "study/SESSION-0125-JINZHEN-C1-PP90-93-PARENT-PEER-VOID-R1.md": "791d09fce0ca2da29e0f01467f083dcb03acd188",
+    "study/SESSION-0775-GUIDE-VOL4-NI-ZIXUAN-TRAVELLER-KINSHIP-VARIANT-R1.md": "0451f5e916f585b5879de225568433b4cdf3a7c9",
+    "study/SESSION-0983-GUIDE-WHOLE-BOOK-GENERALS-VOID-MARKER-DEPENDENCY-AUDIT-R1.md": "601aa5f8fb34b26f878c9eafbef4ac4c75d02163",
+    "study/SESSION-0984-GUIDE-WHOLE-BOOK-QUESTION-ROLE-CLASS-SYMBOL-AUDIT-R1.md": "b9e12a4785eac54b450eda3305e28934ef14611b"
+  },
+  "witnesses": [
+    "DLR-WIT-2301",
+    "DLR-WIT-2302"
+  ],
+  "findings": [
+    {
+      "id": "F1",
+      "type": "FORMAL_FIELD",
+      "rule": "在本项目采用的五行六亲口径下，正式六亲固定以课日干五行为参照，四课上神、三传支及年命相关支神可以分别计算对日干关系；不得因为代占或改选类神而覆盖。天将名称和本体五行不等同乘支六亲。",
+      "evidence": "金针p35历史档及当轮录文l7–13；卷四p83原影三传财子比与壬日一致。古籍官鬼阴阳细分及不同派法另留候选，不据此排除所有变通法。"
+    },
+    {
+      "id": "F2",
+      "type": "ROLE_REFERENCE",
+      "rule": "占问者、委托者、被占事主、对象和相对方是角色字段；父母、兄弟等可作关系定位的候选，但角色名称不自动证明对应神支，也不替换原盘六亲。应期、入围、录用、接受、到岗等目标分别冻结。",
+      "evidence": "金针p53–56/p85–92历史档；指南卷四p83占父原字。父/女异文只沿0775，未重新获得占女录文，不据反馈择。"
+    },
+    {
+      "id": "F3",
+      "type": "LIFE_REFERENCE",
+      "rule": "已知并归属明确的年命本支n、命上神H(n)、命上所乘天将分别登记。可另算支际作用，但字段名必须带参照、作用方向、对象和条件；以命支或命上五行模拟的五类关系只是研究对照标签，不声称古籍存在统一替代六亲法。",
+      "evidence": "指南p59初末引从子命、p61初末暗拱未命；乙未D7 H(子)=未与未命本支相同输出，角色及查法仍异。倪案庚午命相关文字虽见，不确定命主归属，不据此锁定。"
+    },
+    {
+      "id": "F4",
+      "type": "MISSING_INPUT",
+      "rule": "未知或归属未明的年命标未知，不能将课日支当默认命支，不能从命上单支反推实际命主（数学反查仅在明确H、对象及已知命上时成立）；也不拿后验选择参照。",
+      "evidence": "0983、0984及0775。"
+    },
+    {
+      "id": "F5",
+      "type": "EVIDENCE_BOUNDARY",
+      "rule": "六亲字段正确、类神候选适用、原典异文裁决、现实结果验证是不同任务；不将结构差异统计当占断错误率、预测权重或新生产规范。",
+      "evidence": "0116/0124/0125及既有冻结边界。"
+    }
+  ],
+  "recalculation": {
+    "method": "新写JS遍历60合法日柱×12D×12命支×12待比支；每个支分别与日干、命支、命上五行作五类有向关系比较。只枚举抽象组合，非实际历日、实际占例或概率。",
+    "branch_order": "子丑寅卯辰巳午未申酉戌亥",
+    "element_order": "木火土金水",
+    "branch_elements": [
+      4,
+      2,
+      0,
+      0,
+      2,
+      1,
+      1,
+      2,
+      3,
+      3,
+      2,
+      4
+    ],
+    "stem_element": "floor(干序/2)",
+    "relation_order_for_mod_difference": [
+      "兄弟",
+      "子孙",
+      "妻财",
+      "官鬼",
+      "父母"
+    ],
+    "formula": "M=(x%12+12)%12; H(n)=M(n+D); relative(a,b)=关系[(b-a+5)%5]。a为明确参照，b为目标。",
+    "rows": 103680,
+    "day_vs_life_difference": 82944,
+    "day_vs_life_upper_difference": 82944,
+    "life_vs_life_upper_difference": 80640,
+    "notes": "分别是比较标签不同的组合数，同一形式域且共享输入，不能视为独立经验样本。",
+    "examples": [
+      {
+        "label": "倪案原盘及假设午命参照",
+        "day": "壬戌",
+        "D": 9,
+        "target": "申巳寅亥",
+        "life": "午",
+        "life_upper": "卯",
+        "formal": [
+          "父母",
+          "妻财",
+          "子孙",
+          "兄弟"
+        ],
+        "life_relative": [
+          "妻财",
+          "兄弟",
+          "父母",
+          "官鬼"
+        ],
+        "life_upper_relative": [
+          "官鬼",
+          "子孙",
+          "兄弟",
+          "父母"
+        ],
+        "limit": "庚午命字见原影，命主归属仍未知；后两列纯条件对照，不当事实。父/女角色候选分别可取申父母、寅子孙，正式标签不变。"
+      },
+      {
+        "label": "乙未D7子命",
+        "day": "乙未",
+        "D": 7,
+        "target": "午丑申未",
+        "life": "子",
+        "life_upper": "未",
+        "formal": [
+          "子孙",
+          "妻财",
+          "官鬼",
+          "妻财"
+        ],
+        "life_relative": [
+          "妻财",
+          "官鬼",
+          "父母",
+          "官鬼"
+        ],
+        "life_upper_relative": [
+          "父母",
+          "兄弟",
+          "子孙",
+          "兄弟"
+        ],
+        "limit": "冯案子命按历史档案、p59原影；命上未为研究解释候选，非改变原传六亲。"
+      },
+      {
+        "label": "乙未D7未命",
+        "day": "乙未",
+        "D": 7,
+        "target": "午丑申未",
+        "life": "未",
+        "life_upper": "寅",
+        "formal": [
+          "子孙",
+          "妻财",
+          "官鬼",
+          "妻财"
+        ],
+        "life_relative": [
+          "父母",
+          "兄弟",
+          "子孙",
+          "兄弟"
+        ],
+        "life_upper_relative": [
+          "子孙",
+          "妻财",
+          "官鬼",
+          "妻财"
+        ],
+        "limit": "戚案p61未命；命上与日干同木，比较恰相同不能证明两个参照等价。"
+      },
+      {
+        "label": "构造甲子D5申命",
+        "day": "甲子",
+        "D": 5,
+        "target": "未子巳戌",
+        "life": "申",
+        "life_upper": "丑",
+        "formal": [
+          "妻财",
+          "父母",
+          "子孙",
+          "妻财"
+        ],
+        "life_relative": [
+          "父母",
+          "子孙",
+          "官鬼",
+          "父母"
+        ],
+        "life_upper_relative": [
+          "兄弟",
+          "妻财",
+          "父母",
+          "兄弟"
+        ],
+        "limit": "构造命支，用于反例，不是实际命主资料。"
+      }
+    ]
+  },
+  "field_contract_candidate": {
+    "fixed": [
+      "day_stem",
+      "target_heaven_branch",
+      "formal_day_relative",
+      "general_identity",
+      "general_element"
+    ],
+    "contextual": [
+      "question_target",
+      "asker",
+      "principal",
+      "counterparty",
+      "role_relation",
+      "life_branch_by_person",
+      "life_upper_by_person",
+      "context_relation_with_explicit_reference",
+      "source_rule_id",
+      "activation_condition",
+      "unknown_fields"
+    ],
+    "production_change": false
+  },
+  "next_test_design": "下一轮另冻至少四题，覆盖固定正式六亲数值、代占角色转换、命支与命上同位异参照、缺失命主及事前选择；每题独立保存首答，逐项0/1，所有必过项通过且零关键错误才可再议限定范围验收。此轮不出题、不作答、不改原评分。",
+  "limits": [
+    "实际打开金针公开录文，不重开私人原影；网络录文未绑定印次，不保存正文。",
+    "指南六张原影为同源抽查，未重取整本哈希或新增完整页；卷三维基文库打开失败，卷五p2–3仍部分。",
+    "1712/1790早本未取得目标影像；不新增共同确认、独立占验或生产代码。"
+  ]
+}
