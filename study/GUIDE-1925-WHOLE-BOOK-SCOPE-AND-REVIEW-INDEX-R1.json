@@ -6782,5 +6782,21 @@
       "critical_errors_allowed": 0
     },
     "next": "SESSION-0987：按0986冻结题库，仅取题面及评分边界，完成A/B/C九题首次答案并单独提交；不主动读取旧答案、旧评分、证据正文或运行求解器。后续D/E首答及后置评分另轮。卷五p2–3、旋图、1712／1790取源仍并行保持。新轮232/234（卷五20/22），历史231/234，188 OPEN/1 CLOSED，软件冻结，无独立效验。"
+  },
+  "stage_update_0987": {
+    "session": "study/SESSION-0987-GUIDE-WHOLE-BOOK-SCOPED-MASTERY-FIRST-ANSWERS-ABC-R1.md",
+    "answer_path": "study/GUIDE-1925-WHOLE-BOOK-SCOPED-MASTERY-FIRST-ANSWERS-ABC-R1.json",
+    "answer_blob": "5cab908bbe8a5d461d4cbbf8632b1e559f9ae192",
+    "exam_blob": "722e0a118d194f4338657b2b7bb1004a5d17f5ab",
+    "new_whole_book_complete_pages": 232,
+    "historical_complete_numbered_pages": 231,
+    "joint_confirmation": false,
+    "witnesses": [],
+    "whole_book_reconstruction": {
+      "status": "FIRST_ANSWERS_ABC_COMPLETE_DE_PENDING_NOT_GRADED",
+      "answered": 9,
+      "total": 15
+    },
+    "next": "SESSION-0988：仅取0986冻结题库D/E六题题面及评分边界，完成并单独封存首次答案，不主动读取ABC首答、旧评分、证据正文或运行求解器；后续实际取源、复算、逐项评分另轮。卷五p2–3、旋图及1712／1790取源并行保持。新轮232/234（卷五20/22），历史231/234，188 OPEN/1 CLOSED，软件冻结，无独立效验。"
   }
 }
