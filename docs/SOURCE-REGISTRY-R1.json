@@ -512,16 +512,16 @@
     },
     {
       "id": "DLR-SRC-0040",
-      "work_title": "六壬大全（CADAL四库类扫描目录，卷八至十二）",
+      "work_title": "六壬大全（CADAL四库类扫描目录，卷一及卷八至十二）",
       "author_attribution": "具体作者及版本谱系未核",
       "user_holds_physical": false,
-      "user_edition": "CADAL06054174/75/76/77；目录标四库子部术数类；具体阁本未核",
+      "user_edition": "CADAL06054174/75/76/77；目录标四库子部术数类；具体阁本未核；卷一CADAL06054168，112幅，具体阁本未核",
       "source_class": "HISTORICAL_DIGITAL_CARRIER_CATALOG",
       "online_location": "https://commons.wikimedia.org/wiki/File:CADAL06054177_六壬大全·卷十一~卷十二.djvu",
       "digital_status": "CATALOG_OR_EXISTING_BOUNDED_EXTRACTION_ONLY",
       "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
       "full_text_stored": false,
-      "notes": "2026-12-11 SESSION-2004：实际重开三个文件目录l123–129，题名卷九、十、十一至十二及CADAL号可核；目录虽标四库类，不足以绑定现有维基录文本或某阁原件。此次为载体层分离，不宣称跨作品错误。\nSESSION-2007：实际核卷八文件l123–127及分类l134–140；148页、4.41MB；新增旧见证归属4条（含分类目录）。未重看旧page1–4图像，不提升证据等级。"
+      "notes": "2026-12-11 SESSION-2004：实际重开三个文件目录l123–129，题名卷九、十、十一至十二及CADAL号可核；目录虽标四库类，不足以绑定现有维基录文本或某阁原件。此次为载体层分离，不宣称跨作品错误。\nSESSION-2007：实际核卷八文件l123–127及分类l134–140；148页、4.41MB；新增旧见证归属4条（含分类目录）。未重看旧page1–4图像，不提升证据等级。\nSESSION-2028：新增卷一06054168，Commons实见目录和封面；IA同号112幅及封面，Source Library目录明确指向该IA条目；数字载体关联候选，未比对内页或确认物理阁本；总钤图未见，不升级整卷证据等级。"
     },
     {
       "id": "DLR-SRC-0041",
@@ -43826,6 +43826,39 @@
       "url": "https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_482_(1700-1725).djvu/19",
       "facts_checked": "turn365831view0 l131–141未校对录文，turn558047view0实际影像中栏右半庚子三局，标涉害，发用午加申；H+D10复算午辰寅，大全特殊比和戌候选戌申午。",
       "limits": "局部图文核读；细字、天将、遁干未全部核；与已读集成同数字影印系列，非独立古本，不验证占断效验。"
+    },
+    {
+      "id": "DLR-WIT-3478",
+      "url": "https://commons.wikimedia.org/wiki/File:CADAL06054168_六壬大全·卷一.djvu",
+      "provider": "Commons CADAL卷一",
+      "evidence_grade": "DIGITAL_FACSIMILE_TARGETED_PAGE_READ",
+      "facts_checked": "turn884973view0 l100–106、123–127、161；turn335946view0实际500px封面图，四库全书子部，CADAL06054168、112幅；p8/p16直接缩图访问失败。",
+      "limits": "仅现代影印封面与目录，非总钤或古籍正文图；页8/16未读。",
+      "related_source": "DLR-SRC-0040",
+      "accessed_date": "2026-12-11",
+      "rights": "仅保存链接、定位及独立研究摘要，不复制扫描图。"
+    },
+    {
+      "id": "DLR-WIT-3479",
+      "url": "https://archive.org/details/06054168.cn",
+      "provider": "Internet Archive / 浙江大学",
+      "evidence_grade": "DIGITAL_FACSIMILE_TARGETED_PAGE_READ",
+      "facts_checked": "turn547724view0 l203–225、247–254：卷一、浙江大学、06054168.cn、112页；turn921917view0实际封面；PDF、page/n10及jpg访问失败。",
+      "limits": "仅封面与目录；同编号和封面不证明全部数字页同一，物理阁本未核。",
+      "related_source": "DLR-SRC-0040",
+      "accessed_date": "2026-12-11",
+      "rights": "仅保存链接、定位及独立研究摘要，不复制扫描图。"
+    },
+    {
+      "id": "DLR-WIT-3480",
+      "url": "https://sourcelibrary.org/zh/book/vol-1-1782365787283",
+      "provider": "Source Library",
+      "evidence_grade": "CATALOG_METADATA",
+      "facts_checked": "turn975777view0 l57–65、86–115、152–158：112扫描、浙江大学/CADAL，链接46实际指向IA 06054168.cn；单一文档阅读访问失败。",
+      "limits": "目录及平台说明，不采机器译文判术理，不视为独立古本。",
+      "related_source": "DLR-SRC-0040",
+      "accessed_date": "2026-12-11",
+      "rights": "仅保存链接、定位及独立研究摘要，不复制扫描图。"
     }
   ]
 }
