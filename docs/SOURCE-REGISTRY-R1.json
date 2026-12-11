@@ -808,6 +808,58 @@
       "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
       "full_text_stored": false,
       "notes": "检索段见自占推断生卒，正文定向访问失败；不证真实生卒。"
+    },
+    {
+      "id": "DLR-SRC-0063",
+      "work_title": "浙江通志·卷155",
+      "author_attribution": "清代官修地方志；引万历金华府志",
+      "user_holds_physical": false,
+      "user_edition": "网络见证，原刻未核",
+      "source_class": "HISTORICAL_CLASSIC_ONLINE_TEXT",
+      "online_location": "https://ctext.org/wiki.pl?chapter=429673&if=gb",
+      "digital_status": "PUBLIC_ONLINE_TEXT_UNBOUND_TO_PRINT_IMAGE",
+      "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
+      "full_text_stored": false,
+      "notes": "后出引录，未核万历底本或原页。"
+    },
+    {
+      "id": "DLR-SRC-0064",
+      "work_title": "文献集·卷七下·婺州路新城记",
+      "author_attribution": "黄溍文集；具体传本待核",
+      "user_holds_physical": false,
+      "user_edition": "网络见证，原刻未核",
+      "source_class": "HISTORICAL_CLASSIC_ONLINE_TEXT",
+      "online_location": "https://zh.wikisource.org/wiki/文獻集_(四庫全書本)/卷07下",
+      "digital_status": "PUBLIC_ONLINE_TEXT_UNBOUND_TO_PRINT_IMAGE",
+      "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
+      "full_text_stored": false,
+      "notes": "元代记文的后出数字录文线索，未核正文原影；所引图志未识别。"
+    },
+    {
+      "id": "DLR-SRC-0065",
+      "work_title": "金华府志·第8册扫描载体",
+      "author_attribution": "地方志；具体刻本待核",
+      "user_holds_physical": false,
+      "user_edition": "网络见证，原刻未核",
+      "source_class": "HISTORICAL_SCAN_LOCATOR",
+      "online_location": "https://upload.wikimedia.org/wikipedia/commons/a/ac/NLC892-411999018707-87260_%E9%87%91%E8%8F%AF%E5%BA%9C%E5%BF%97_%E7%AC%AC8%E5%86%8A.pdf#page=54",
+      "digital_status": "PUBLIC_SCAN_LOCATOR_IMAGE_UNVERIFIED",
+      "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
+      "full_text_stored": false,
+      "notes": "第54 PDF页提取文本，非亲见原页；印页、版本、月份需核图。"
+    },
+    {
+      "id": "DLR-SRC-0066",
+      "work_title": "建炎以来系年要录·卷34",
+      "author_attribution": "李心传",
+      "user_holds_physical": false,
+      "user_edition": "网络见证，原刻未核",
+      "source_class": "HISTORICAL_CLASSIC_ONLINE_TEXT",
+      "online_location": "https://ctext.org/wiki.pl?chapter=82535&if=gb",
+      "digital_status": "PUBLIC_ONLINE_TEXT_UNBOUND_TO_PRINT_IMAGE",
+      "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
+      "full_text_stored": false,
+      "notes": "仅检索段；须核条文确切纪日和同名人物身份。"
     }
   ],
   "external_witnesses": [
@@ -44091,6 +44143,50 @@
       "facts_checked": "turn769590search1：自占动静推生卒、似太末人；turn134602view0定向正文访问失败。",
       "limits": "未核原序、自占原页或物理底本。",
       "related_source": "DLR-SRC-0062",
+      "accessed_date": "2026-12-11",
+      "rights": "仅保存来源定位及独立摘要。"
+    },
+    {
+      "id": "DLR-WIT-3494",
+      "url": "https://ctext.org/wiki.pl?chapter=429673&if=gb",
+      "provider": "中国哲学书电子化计划",
+      "evidence_grade": "SEARCH_SNIPPET_ONLY",
+      "facts_checked": "turn598317search0：宣和三年以朝散郎知婺州；turn599924view0定向访问失败。",
+      "limits": "后出引录，未核万历底本或原页。",
+      "related_source": "DLR-SRC-0063",
+      "accessed_date": "2026-12-11",
+      "rights": "仅保存来源定位及独立摘要。"
+    },
+    {
+      "id": "DLR-WIT-3495",
+      "url": "https://zh.wikisource.org/wiki/文獻集_(四庫全書本)/卷07下",
+      "provider": "维基文库",
+      "evidence_grade": "SEARCH_SNIPPET_ONLY",
+      "facts_checked": "turn598317search1：据图志，宣和四年范之才重筑婺城；turn599924view1定向查找无匹配。",
+      "limits": "元代记文的后出数字录文线索，未核正文原影；所引图志未识别。",
+      "related_source": "DLR-SRC-0064",
+      "accessed_date": "2026-12-11",
+      "rights": "仅保存来源定位及独立摘要。"
+    },
+    {
+      "id": "DLR-WIT-3496",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/NLC892-411999018707-87260_%E9%87%91%E8%8F%AF%E5%BA%9C%E5%BF%97_%E7%AC%AC8%E5%86%8A.pdf#page=54",
+      "provider": "Wikimedia Commons（国图编号载体）",
+      "evidence_grade": "SCAN_TEXT_EXTRACTION_ONLY",
+      "facts_checked": "turn454492view0 l2136：宣和三年九月任，次年筑城；turn859740view0截图失败。",
+      "limits": "第54 PDF页提取文本，非亲见原页；印页、版本、月份需核图。",
+      "related_source": "DLR-SRC-0065",
+      "accessed_date": "2026-12-11",
+      "rights": "仅保存来源定位及独立摘要。"
+    },
+    {
+      "id": "DLR-WIT-3497",
+      "url": "https://ctext.org/wiki.pl?chapter=82535&if=gb",
+      "provider": "中国哲学书电子化计划",
+      "evidence_grade": "SEARCH_SNIPPET_ONLY",
+      "facts_checked": "turn885595search1：京西南路转运副使范之才起复任金均房州镇抚使兼知均州。",
+      "limits": "仅检索段；须核条文确切纪日和同名人物身份。",
+      "related_source": "DLR-SRC-0066",
       "accessed_date": "2026-12-11",
       "rights": "仅保存来源定位及独立摘要。"
     }
