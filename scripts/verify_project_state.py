@@ -60,6 +60,24 @@ def project_next_action(value):
         raise ValueError("Next action must be text")
     if len(value) <= 800:
         return value, None
+    # The explicit separator is a display boundary, not a resolution of old tasks.
+    active, sep, remainder = value.partition("\n")
+    marker, marker_sep, history = remainder.partition("\n")
+    if (sep and marker_sep and history and len(active) <= 800
+            and re.match(r"^SESSION-\d+[：:]", active)
+            and re.fullmatch(r"原有NEXT(?:完整)?保留[：:]", marker)):
+        return (active,
+                {"mode": "ACTIVE_PREFIX_ONLY", "canonical_path": STATE,
+                 "field": "highest_priority_next_action",
+                 "full_codepoints": len(value),
+                 "full_utf8_bytes": len(value.encode("utf-8")),
+                 "full_sha256": hashlib.sha256(value.encode("utf-8")).hexdigest(),
+                 "head_codepoints": len(active), "tail_codepoints": 0,
+                 "omitted_codepoints": len(value) - len(active),
+                 "historical_tail_first_line": 2,
+                 "historical_tail_lines": len(remainder.splitlines()),
+                 "historical_tail_sha256": hashlib.sha256(remainder.encode("utf-8")).hexdigest(),
+                 "warning": "PREVIEW ONLY: historical obligations retained; verify full field in tool layer"})
     return (value[:320] + "\n[... PREVIEW ONLY: read the exact canonical field ...]\n" + value[-480:],
             {"mode": "HEAD_TAIL_PREVIEW", "canonical_path": STATE,
              "field": "highest_priority_next_action", "full_codepoints": len(value),
