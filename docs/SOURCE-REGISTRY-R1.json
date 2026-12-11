@@ -925,6 +925,32 @@
       "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
       "full_text_stored": false,
       "notes": "实际提取文字，PDF第40–41页截图失败；未认定版本及原字。"
+    },
+    {
+      "id": "DLR-SRC-0072",
+      "work_title": "避暑录话·卷下 NLC416-06jh008792-96245扫描载体",
+      "author_attribution": "叶梦得",
+      "user_holds_physical": false,
+      "user_edition": "网络见证，原刻未核",
+      "source_class": "HISTORICAL_SCAN_LOCATOR",
+      "online_location": "https://upload.wikimedia.org/wikipedia/commons/1/16/NLC416-06jh008792-96245_%E9%81%BF%E6%9A%91%E9%8C%84%E8%A9%B1.pdf#page=67",
+      "digital_status": "PUBLIC_SCAN_LOCATOR_IMAGE_UNVERIFIED",
+      "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
+      "full_text_stored": false,
+      "notes": "PDF67提取核读，截图失败；宣和背景、范之才湖北察访寻鼎未获，处分字未核。"
+    },
+    {
+      "id": "DLR-SRC-0073",
+      "work_title": "夷坚甲志·卷第三 CADAL01024354识典载体",
+      "author_attribution": "洪迈；录文卷末署陆心源校重雕光绪五年",
+      "user_holds_physical": false,
+      "user_edition": "网络见证，原刻未核",
+      "source_class": "HISTORICAL_CLASSIC_ONLINE_TEXT",
+      "online_location": "https://www.shidianguji.com/zh/book/CADAL01024354/chapter/1lachhsmwe3ar",
+      "digital_status": "PUBLIC_ONLINE_TEXT_UNBOUND_TO_PRINT_IMAGE",
+      "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
+      "full_text_stored": false,
+      "notes": "检索片段含巢湖、九年及度岁和卷末刊记；未核实物影像及版本身份。"
     }
   ],
   "external_witnesses": [
@@ -44362,6 +44388,61 @@
       "evidence_grade": "SEARCH_LEAD_ONLY",
       "facts_checked": "turn569999view0 选举三三定向查周格未匹配；turn569999search0 现代转引宣和三年十二月二十七日直秘阁。",
       "limits": "方域既有来源0059为同作品不同卷，仅关联待核定位，不称选举条已读。",
+      "accessed_date": "2026-12-11",
+      "rights": "仅保存来源定位及独立摘要。"
+    },
+    {
+      "id": "DLR-WIT-3508",
+      "related_source": "DLR-SRC-0072",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/NLC416-06jh008792-96245_%E9%81%BF%E6%9A%91%E9%8C%84%E8%A9%B1.pdf#page=67",
+      "provider": "Wikimedia Commons",
+      "evidence_grade": "SCAN_TEXT_EXTRACTION_ONLY",
+      "facts_checked": "turn733067view0 L652–656：宣和搜求古器背景、范之才湖北察访报告鼎、掘而未获。turn123760view0 PDF零基66截图失败。",
+      "limits": "提取末句乱码，不定处分原字、年份、具体湖名或通州责居。",
+      "accessed_date": "2026-12-11",
+      "rights": "仅保存来源定位及独立摘要。"
+    },
+    {
+      "id": "DLR-WIT-3509",
+      "related_source": "DLR-SRC-0072",
+      "url": "https://www.shidianguji.com/zh/book/CADAL01036879/chapter/1l49w7beqwnbe",
+      "provider": "识典古籍",
+      "evidence_grade": "SEARCH_SNIPPET_ONLY",
+      "facts_checked": "turn310886search1：同书湖北察访、鼎事片段；turn167337view0定向正文查无匹配。",
+      "limits": "同作品不同数字载体，非独立历史证言；具体底本未核。",
+      "accessed_date": "2026-12-11",
+      "rights": "仅保存来源定位及独立摘要。"
+    },
+    {
+      "id": "DLR-WIT-3510",
+      "related_source": "DLR-SRC-0073",
+      "url": "https://www.shidianguji.com/zh/book/CADAL01024354/chapter/1lachhsmwe3ar",
+      "provider": "识典古籍",
+      "evidence_grade": "SEARCH_SNIPPET_ONLY",
+      "facts_checked": "turn495023search0：初见通州、巢湖鼎事、相去九年、度岁、范告与王黼、卷末光绪五年陆氏重雕刊记。",
+      "limits": "仅检索段，不计原图或版本实物身份；不可由录文确证刊记原字。",
+      "accessed_date": "2026-12-11",
+      "rights": "仅保存来源定位及独立摘要。"
+    },
+    {
+      "id": "DLR-WIT-3511",
+      "related_source": "DLR-SRC-0071",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/SSID-12679828_%E5%A4%B7%E5%A0%85%E5%BF%97_1.pdf#page=40",
+      "provider": "Wikimedia Commons",
+      "evidence_grade": "SEARCH_SNIPPET_ONLY",
+      "facts_checked": "turn495023search12：同案鼎事、相去九年、约十年；湖名提取灵。",
+      "limits": "既有截图失败；巢/灵可能OCR差，不裁异文。",
+      "accessed_date": "2026-12-11",
+      "rights": "仅保存来源定位及独立摘要。"
+    },
+    {
+      "id": "DLR-WIT-3512",
+      "related_source": "DLR-SRC-0069",
+      "url": "https://zh.wikisource.org/wiki/泊宅編_(四庫全書本)/全覽",
+      "provider": "维基文库",
+      "evidence_grade": "SEARCH_SNIPPET_ONLY",
+      "facts_checked": "turn310886search5：四龙称谓及直秘阁另列；turn167337view1定向全文查无匹配。",
+      "limits": "复查同一检索证据，不计原页、新术理单元或独立见证。",
       "accessed_date": "2026-12-11",
       "rights": "仅保存来源定位及独立摘要。"
     }
