@@ -65,7 +65,7 @@ def project_next_action(value):
     marker, marker_sep, history = remainder.partition("\n")
     if (sep and marker_sep and history and len(active) <= 800
             and re.match(r"^SESSION-\d+[：:]", active)
-            and re.fullmatch(r"原有NEXT(?:完整)?保留[：:]", marker)):
+            and re.fullmatch(r"原有NEXT(?:完整|（完整）|\(完整\))?保留[：:]", marker)):
         return (active,
                 {"mode": "ACTIVE_PREFIX_ONLY", "canonical_path": STATE,
                  "field": "highest_priority_next_action",

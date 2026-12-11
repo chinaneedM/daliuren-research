@@ -19,6 +19,19 @@ class NextProjectionTests(unittest.TestCase):
         self.assertEqual(meta["historical_tail_lines"], 2)
         self.assertEqual(meta["omitted_codepoints"], len(value) - len(active))
 
+    def test_parenthesized_history_markers_are_losslessly_bounded(self):
+        active = "SESSION-2015：继续核证。"
+        for marker in ("原有NEXT保留：", "原有NEXT完整保留：",
+                       "原有NEXT（完整）保留：", "原有NEXT(完整)保留:"):
+            with self.subTest(marker=marker):
+                tail = marker + "\n" + "历史义务𠮷" * 500
+                value = active + "\n" + tail
+                shown, meta = project_next_action(value)
+                self.assertEqual(shown, active)
+                self.assertEqual(meta["mode"], "ACTIVE_PREFIX_ONLY")
+                self.assertEqual(meta["full_sha256"], hashlib.sha256(value.encode("utf-8")).hexdigest())
+                self.assertEqual(meta["historical_tail_sha256"], hashlib.sha256(tail.encode("utf-8")).hexdigest())
+
     def test_no_explicit_separator_keeps_legacy_preview(self):
         value = "SESSION-2011：继续\n其他重要条款\n" + "义务" * 500
         shown, meta = project_next_action(value)
