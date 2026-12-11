@@ -1159,6 +1159,32 @@
       "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
       "full_text_stored": false,
       "notes": "SESSION-2043：仅自动提取，原图未得，职务未确定。"
+    },
+    {
+      "id": "DLR-SRC-0090",
+      "work_title": "广东通志·雍正本四库0563册转运副使题名",
+      "author_attribution": "郝玉麟等监修、鲁曾煜等编纂",
+      "user_holds_physical": false,
+      "user_edition": "网络录文或影像定位",
+      "source_class": "HISTORICAL_ONLINE_TRANSCRIPTION",
+      "online_location": "https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0563冊.djvu/34",
+      "digital_status": "PUBLIC_ONLINE_TEXT_UNBOUND_TO_PRINT_IMAGE",
+      "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
+      "full_text_stored": false,
+      "notes": "SESSION-2044：政和三年宋康年任转运副使，原图待核；区别道光本0089。"
+    },
+    {
+      "id": "DLR-SRC-0091",
+      "work_title": "苏州府志·道光本及另一载体宋康年官历定位",
+      "author_attribution": "具体版本及卷次待核",
+      "user_holds_physical": false,
+      "user_edition": "网络录文或影像定位",
+      "source_class": "HISTORICAL_SCAN_LOCATOR",
+      "online_location": "https://upload.wikimedia.org/wikipedia/commons/8/8b/NCPSSD-70006116_%E3%80%90%E9%81%93%E5%85%89%E3%80%91%E8%98%87%E5%B7%9E%E5%BA%9C%E5%BF%97%E4%B8%80%E7%99%BE%E4%BA%94%E5%8D%81%E5%8D%B7%E9%A6%96%E5%8D%81%E5%8D%B7_%E7%AC%AC%E5%8D%81%E4%B8%83%E5%86%8C.pdf#page=20",
+      "digital_status": "PUBLIC_ONLINE_TEXT_UNBOUND_TO_PRINT_IMAGE",
+      "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
+      "full_text_stored": false,
+      "notes": "SESSION-2044：两影像定位，均截图失败，不裁定任期。"
     }
   ],
   "external_witnesses": [
@@ -45036,6 +45062,83 @@
       "evidence_grade": "ACCESS_FAILED",
       "facts_checked": "turn311388view2目标PDF再次访问失败。",
       "limits": "无原图，不提升六月已故证据等级。",
+      "accessed_date": "2026-12-11",
+      "rights": "LINK_AND_ORIGINAL_SUMMARY_ONLY"
+    },
+    {
+      "id": "DLR-WIT-3548",
+      "related_source": "DLR-SRC-0090",
+      "url": "https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0563冊.djvu/34",
+      "provider": "维基文库",
+      "evidence_grade": "DIGITAL_TRANSCRIPTION",
+      "facts_checked": "turn737920view0 L103–131 未校录文转运副使栏目，宋康年政和三年任。",
+      "limits": "原图未核；未证具体月日、同名身份。",
+      "accessed_date": "2026-12-11",
+      "rights": "LINK_AND_ORIGINAL_SUMMARY_ONLY"
+    },
+    {
+      "id": "DLR-WIT-3549",
+      "related_source": "DLR-SRC-0090",
+      "url": "https://zh.wikisource.org/wiki/Index:文淵閣四庫全書_0563冊.djvu",
+      "provider": "维基文库",
+      "evidence_grade": "ONLINE_CATALOG_ONLY",
+      "facts_checked": "turn529503view0 L110–119：0563册广东通志（二），郝玉麟等监修。",
+      "limits": "索引不裁原字。",
+      "accessed_date": "2026-12-11",
+      "rights": "LINK_AND_ORIGINAL_SUMMARY_ONLY"
+    },
+    {
+      "id": "DLR-WIT-3550",
+      "related_source": "DLR-SRC-0090",
+      "url": "https://www.shidianguji.com/zh/book/SK1016/chapter/1leqqah0rg3dv",
+      "provider": "识典古籍",
+      "evidence_grade": "SEARCH_SNIPPET_ONLY",
+      "facts_checked": "turn749507search2：雍正广东通志转运副使栏目宋康年。",
+      "limits": "同书录文，不作独立历史事件。",
+      "accessed_date": "2026-12-11",
+      "rights": "LINK_AND_ORIGINAL_SUMMARY_ONLY"
+    },
+    {
+      "id": "DLR-WIT-3551",
+      "related_source": "DLR-SRC-0090",
+      "url": "https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0563冊.djvu/34",
+      "provider": "维基文库",
+      "evidence_grade": "ACCESS_FAILED",
+      "facts_checked": "turn529503view1图像链接访问失败。",
+      "limits": "不计原图。",
+      "accessed_date": "2026-12-11",
+      "rights": "LINK_AND_ORIGINAL_SUMMARY_ONLY"
+    },
+    {
+      "id": "DLR-WIT-3552",
+      "related_source": "DLR-SRC-0091",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/NCPSSD-70006116_%E3%80%90%E9%81%93%E5%85%89%E3%80%91%E8%98%87%E5%B7%9E%E5%BA%9C%E5%BF%97%E4%B8%80%E7%99%BE%E4%BA%94%E5%8D%81%E5%8D%B7%E9%A6%96%E5%8D%81%E5%8D%B7_%E7%AC%AC%E5%8D%81%E4%B8%83%E5%86%8C.pdf#page=20",
+      "provider": "Wikimedia Commons",
+      "evidence_grade": "SCAN_TEXT_EXTRACTION_ONLY",
+      "facts_checked": "turn741501view0 L979–1015 PDF20候选，turn944233view0截图失败。",
+      "limits": "自动描述不裁任期。",
+      "accessed_date": "2026-12-11",
+      "rights": "LINK_AND_ORIGINAL_SUMMARY_ONLY"
+    },
+    {
+      "id": "DLR-WIT-3553",
+      "related_source": "DLR-SRC-0091",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/SSID-10116702_%E8%98%87%E5%B7%9E%E5%BA%9C%E5%BF%97_1-6_part_05.pdf#page=150",
+      "provider": "Wikimedia Commons",
+      "evidence_grade": "SCAN_TEXT_EXTRACTION_ONLY",
+      "facts_checked": "turn741501view1 L47514–47548 PDF150印1427，turn944233view1截图失败。",
+      "limits": "版本及原影未核。",
+      "accessed_date": "2026-12-11",
+      "rights": "LINK_AND_ORIGINAL_SUMMARY_ONLY"
+    },
+    {
+      "id": "DLR-WIT-3554",
+      "related_source": "DLR-SRC-0086",
+      "url": "https://zh.wikisource.org/zh-hant/吳郡志/卷11",
+      "provider": "维基文库",
+      "evidence_grade": "DIGITAL_TRANSCRIPTION_RECHECK",
+      "facts_checked": "turn218776view0 L319–329：宋康年中奉大夫、政和，无确日。",
+      "limits": "与旧录文同主题，非独立新官历。",
       "accessed_date": "2026-12-11",
       "rights": "LINK_AND_ORIGINAL_SUMMARY_ONLY"
     }
