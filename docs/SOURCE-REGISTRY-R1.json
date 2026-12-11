@@ -729,7 +729,20 @@
       "digital_status": "PUBLIC_ONLINE_TEXT_UNBOUND_TO_PRINT_IMAGE",
       "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
       "full_text_stored": false,
-      "notes": "SESSION-2029：子部术数类列六壬口鉴一卷，当前录文未显示邵南著及页数。现代文章所引署名尚须原图核查；不可因电子录文省略作者否定原书存在署名。"
+      "notes": "SESSION-2029：子部术数类列六壬口鉴一卷，当前录文未显示邵南著及页数。现代文章所引署名尚须原图核查；不可因电子录文省略作者否定原书存在署名。 SESSION-2031：另一识典载体NGJ89241199901263869723电子录文有宋邵南著及一百九叶；两载体具体底本关系与印叶待核，见WIT3484。"
+    },
+    {
+      "id": "DLR-SRC-0057",
+      "work_title": "夷坚志·甲志卷三·邵南神术（网络录文检索片段）",
+      "author_attribution": "宋洪迈撰，网页署名；原版未核",
+      "user_holds_physical": false,
+      "user_edition": "网络录文底本不明，仅检索开段",
+      "source_class": "HISTORICAL_CLASSIC_ONLINE_TEXT",
+      "online_location": "https://higrid.net/show/bkgd-2-50-43.html",
+      "digital_status": "PUBLIC_ONLINE_TEXT_UNBOUND_TO_PRINT_IMAGE",
+      "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
+      "full_text_stored": false,
+      "notes": "SESSION-2031：检索正文开段记邵南严州人、精遁甲、宣和四年游临安；未读全篇、未核版次原图。同名同代不证同人；志怪不是实证。"
     }
   ],
   "external_witnesses": [
@@ -43903,6 +43916,28 @@
       "facts_checked": "turn480521search1：检索目录显示竹𡹛盦傳鈔書目一卷等合刊及版式，另有1902观古堂刊相关牌记。",
       "limits": "仅检索结果，未打开目标叶，不将1902牌记泛用于该书全部组成。",
       "related_source": "DLR-SRC-0056",
+      "accessed_date": "2026-12-11",
+      "rights": "仅保存来源定位及独立摘要。"
+    },
+    {
+      "id": "DLR-WIT-3484",
+      "url": "https://www.shidianguji.com/book/NGJ89241199901263869723/chapter/1lmye65miwca1",
+      "provider": "识典古籍",
+      "evidence_grade": "CATALOG_TARGETED_READ",
+      "facts_checked": "turn253426view0 l38–40、turn500059view0 l1529–1538：六壬口鉴一卷，宋邵南著，一百九叶。单页及全书入口同载体。",
+      "limits": "电子录文，未核印叶及具体版次；与NGJ892001929162317368实体关系未定，不能计独立古本。",
+      "related_source": "DLR-SRC-0056",
+      "accessed_date": "2026-12-11",
+      "rights": "仅保存来源定位及独立摘要。"
+    },
+    {
+      "id": "DLR-WIT-3485",
+      "url": "https://higrid.net/show/bkgd-2-50-43.html",
+      "provider": "嗨网古籍录文",
+      "evidence_grade": "CATALOG_SEARCH_SNIPPET_ONLY",
+      "facts_checked": "turn218939search0 检索返回正文开段：邵南严州人，精遁甲，宣和四年游临安；文脉主题索引亦显示前两项。",
+      "limits": "检索片段而非整篇或原图；底本不明；志怪叙述不证术数效验或同人身份。",
+      "related_source": "DLR-SRC-0057",
       "accessed_date": "2026-12-11",
       "rights": "仅保存来源定位及独立摘要。"
     }
