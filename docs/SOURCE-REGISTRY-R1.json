@@ -769,6 +769,45 @@
       "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
       "full_text_stored": false,
       "notes": "实际核严州、衢州条；地理行政归属不直接证明人物身份。"
+    },
+    {
+      "id": "DLR-SRC-0060",
+      "work_title": "宋史·卷22徽宗本纪、卷212宰辅表",
+      "author_attribution": "元脱脱等撰",
+      "user_holds_physical": false,
+      "user_edition": "网络录文，实际版本未核",
+      "source_class": "HISTORICAL_CLASSIC_ONLINE_TEXT",
+      "online_location": "https://zh.wikisource.org/zh/宋史/卷022",
+      "digital_status": "PUBLIC_ONLINE_TEXT_UNBOUND_TO_PRINT_IMAGE",
+      "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
+      "full_text_stored": false,
+      "notes": "卷22实际核宣和六年九月换相、十一月致仕；卷212仅检索段。"
+    },
+    {
+      "id": "DLR-SRC-0061",
+      "work_title": "宋宰辅编年录·卷12",
+      "author_attribution": "宋徐自明撰（具体版本待核）",
+      "user_holds_physical": false,
+      "user_edition": "网络录文，实际版本未核",
+      "source_class": "HISTORICAL_CLASSIC_ONLINE_TEXT",
+      "online_location": "https://zh.wikisource.org/zh-hans/宋宰輔編年錄/卷12",
+      "digital_status": "PUBLIC_ONLINE_TEXT_UNBOUND_TO_PRINT_IMAGE",
+      "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
+      "full_text_stored": false,
+      "notes": "检索段见十一月丙子致仕，未核整条正文或原图。"
+    },
+    {
+      "id": "DLR-SRC-0062",
+      "work_title": "六壬断案·程氏序网络录文候选",
+      "author_attribution": "程铨（程树勋）辑，署名及版本待原页核",
+      "user_holds_physical": false,
+      "user_edition": "网络录文，实际版本未核",
+      "source_class": "HISTORICAL_CLASSIC_ONLINE_TEXT",
+      "online_location": "https://ctext.org/wiki.pl?chapter=130164&if=gb",
+      "digital_status": "PUBLIC_ONLINE_TEXT_UNBOUND_TO_PRINT_IMAGE",
+      "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
+      "full_text_stored": false,
+      "notes": "检索段见自占推断生卒，正文定向访问失败；不证真实生卒。"
     }
   ],
   "external_witnesses": [
@@ -44008,6 +44047,50 @@
       "facts_checked": "turn931693view2 l842–858：宣和三年严州改名及衢州龙游改盈川；绍兴元年复龙游。",
       "limits": "网络录文未核原影，未复原宋代路线/里制/边界。",
       "related_source": "DLR-SRC-0059",
+      "accessed_date": "2026-12-11",
+      "rights": "仅保存来源定位及独立摘要。"
+    },
+    {
+      "id": "DLR-WIT-3490",
+      "url": "https://zh.wikisource.org/zh/宋史/卷022",
+      "provider": "维基文库",
+      "evidence_grade": "ONLINE_TRANSCRIPTION_TARGETED_READ",
+      "facts_checked": "turn907279view0 l271–296：1124九月乙亥换相，十一月丙子王黼致仕。",
+      "limits": "网络录文未核原影，不直接证范官历。",
+      "related_source": "DLR-SRC-0060",
+      "accessed_date": "2026-12-11",
+      "rights": "仅保存来源定位及独立摘要。"
+    },
+    {
+      "id": "DLR-WIT-3491",
+      "url": "https://zh.wikisource.org/wiki/宋史/卷212",
+      "provider": "维基文库",
+      "evidence_grade": "SEARCH_SNIPPET_ONLY",
+      "facts_checked": "turn907279search1/12：宰辅表致仕线索。",
+      "limits": "检索片段，未核原图。",
+      "related_source": "DLR-SRC-0060",
+      "accessed_date": "2026-12-11",
+      "rights": "仅保存来源定位及独立摘要。"
+    },
+    {
+      "id": "DLR-WIT-3492",
+      "url": "https://zh.wikisource.org/zh-hans/宋宰輔編年錄/卷12",
+      "provider": "维基文库",
+      "evidence_grade": "SEARCH_SNIPPET_ONLY",
+      "facts_checked": "turn907279search3：十一月丙子王黼致仕。",
+      "limits": "未核完整条目及印页。",
+      "related_source": "DLR-SRC-0061",
+      "accessed_date": "2026-12-11",
+      "rights": "仅保存来源定位及独立摘要。"
+    },
+    {
+      "id": "DLR-WIT-3493",
+      "url": "https://ctext.org/wiki.pl?chapter=130164&if=gb",
+      "provider": "中国哲学书电子化计划",
+      "evidence_grade": "SEARCH_SNIPPET_ONLY",
+      "facts_checked": "turn769590search1：自占动静推生卒、似太末人；turn134602view0定向正文访问失败。",
+      "limits": "未核原序、自占原页或物理底本。",
+      "related_source": "DLR-SRC-0062",
       "accessed_date": "2026-12-11",
       "rights": "仅保存来源定位及独立摘要。"
     }
