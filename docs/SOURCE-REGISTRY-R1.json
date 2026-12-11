@@ -547,7 +547,7 @@
       "digital_status": "PUBLIC_ONLINE_TEXT_UNBOUND_TO_PRINT_IMAGE",
       "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
       "full_text_stored": false,
-      "notes": "SESSION-2007：根目录与卷1、2、7、8、9、10、11、12实际打开；卷八首题课经集二、官爵课，与另题四库本卷八课经四、殃咎课不同。数字载体分离，不证明不同古本或谱系。旧证据等级不升；历史oldid未核不迁。"
+      "notes": "SESSION-2007：根目录与卷1、2、7、8、9、10、11、12实际打开；卷八首题课经集二、官爵课，与另题四库本卷八课经四、殃咎课不同。数字载体分离，不证明不同古本或谱系。旧证据等级不升；历史oldid未核不迁。\nSESSION-2010：实际重开根目录与卷1/2/7/8/9/10/11/12路径；oldid854581为2017-04-16卷十二修订，l118正文明确题钦定四库全书。此前“非四库题名”严格仅指站内页面标题，不排除文本自称四库、存在共享底本或编排差异；不称其非四库原本。"
     },
     {
       "id": "DLR-SRC-0043",
@@ -574,6 +574,32 @@
       "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
       "full_text_stored": false,
       "notes": "SESSION-2007：l4–18、414–429实际核读；包含多藏本多作品，非大全正文。GJ/702007（1704刻本）、GJ/78200、GJ/3007166分别保留目录线索，未查馆方原目录。"
+    },
+    {
+      "id": "DLR-SRC-0045",
+      "work_title": "六壬大全（识典古籍SK1599数字录文）",
+      "author_attribution": "平台署清佚名，非作者或底本独立考定",
+      "user_holds_physical": false,
+      "user_edition": "SK1599_ELECTRONIC_TEXT_UNBOUND",
+      "source_class": "HISTORICAL_CLASSIC_ONLINE_TEXT",
+      "online_location": "https://www.shidianguji.com/book/SK1599/chapter/1k1lql7vm2mgi",
+      "digital_status": "PUBLIC_ONLINE_TEXT_UNBOUND_TO_PRINT_IMAGE",
+      "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
+      "full_text_stored": false,
+      "notes": "SESSION-2010：书目根路径直开失败，但八个章节及四种语言变体确实返回同一SK1599书名；仅迁移已实际打开的精确URL。语言转换非独立版本；未确认具体阁本及影像关系。"
+    },
+    {
+      "id": "DLR-SRC-0046",
+      "work_title": "影印文渊阁四库全书第0808册（含六壬大全）",
+      "author_attribution": "Commons目录标台湾商务印书馆来源，具体影印版次待核",
+      "user_holds_physical": false,
+      "user_edition": "WIKIMEDIA_DJVU_0808_987P",
+      "source_class": "HISTORICAL_DIGITAL_CARRIER_CATALOG",
+      "online_location": "https://commons.wikimedia.org/wiki/File:文淵閣四庫全書_0808冊.djvu",
+      "digital_status": "BIBLIOGRAPHIC_METADATA_ONLY",
+      "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
+      "full_text_stored": false,
+      "notes": "SESSION-2010：实际目录l107/123–125载987页、93.98MB，册含多种术数书及六壬大全；未核六壬正文起讫或实际图像、不与故宫十册实物或CADAL绑定。"
     }
   ],
   "external_witnesses": [
@@ -2010,7 +2036,7 @@
     },
     {
       "id": "DLR-WIT-WEB-0007",
-      "related_source": "DLR-SRC-0004",
+      "related_source": "DLR-SRC-0045",
       "url": "https://www.shidianguji.com/book/SK1599/chapter/1k1lqklr7vxuu",
       "provider": "识典古籍《六壬大全》释十二将",
       "evidence_grade": "PUBLIC_ONLINE_HISTORICAL_TRANSCRIPTION_NO_FACSIMILE_COLLATION",
@@ -2023,7 +2049,7 @@
     },
     {
       "id": "DLR-WIT-WEB-0008",
-      "related_source": "DLR-SRC-0004",
+      "related_source": "DLR-SRC-0045",
       "url": "https://www.shidianguji.com/book/SK1599/chapter/1k1lqkhebdf02",
       "provider": "识典古籍《六壬大全》十二将释",
       "evidence_grade": "PUBLIC_ONLINE_HISTORICAL_TRANSCRIPTION_NO_FACSIMILE_COLLATION",
@@ -3324,7 +3350,7 @@
     },
     {
       "id": "DLR-WIT-0166",
-      "related_source": "DLR-SRC-0004",
+      "related_source": "DLR-SRC-0045",
       "url": "https://www.shidianguji.com/book/SK1599/chapter/1k1lql7vm2mgi",
       "provider": "识典古籍六壬大全毕法赋上",
       "evidence_grade": "TARGETED_ONLINE_TRANSCRIPTION_NO_FACSIMILE",
@@ -3364,7 +3390,7 @@
     },
     {
       "id": "DLR-WIT-0169",
-      "related_source": "DLR-SRC-0004",
+      "related_source": "DLR-SRC-0045",
       "url": "https://www.shidianguji.com/book/SK1599/chapter/1k1lqkzm8oug5",
       "provider": "识典古籍六壬大全天狱课",
       "evidence_grade": "TARGETED_ONLINE_TRANSCRIPTION_NO_FACSIMILE",
@@ -3416,7 +3442,7 @@
     },
     {
       "id": "DLR-WIT-0173",
-      "related_source": "DLR-SRC-0004",
+      "related_source": "DLR-SRC-0045",
       "url": "https://www.shidianguji.com/book/SK1599/chapter/1k1lqlbemcave",
       "provider": "识典古籍六壬大全毕法赋下",
       "evidence_grade": "TARGETED_ONLINE_TRANSCRIPTION_NO_FACSIMILE",
@@ -3534,7 +3560,7 @@
     },
     {
       "id": "DLR-WIT-0182",
-      "related_source": "DLR-SRC-0004",
+      "related_source": "DLR-SRC-0045",
       "url": "https://www.shidianguji.com/book/SK1599/chapter/1k1lql7vm2mgi",
       "provider": "识典古籍六壬大全毕法赋上",
       "evidence_grade": "TARGETED_ONLINE_TRANSCRIPTION_NO_FACSIMILE",
@@ -3560,7 +3586,7 @@
     },
     {
       "id": "DLR-WIT-0184",
-      "related_source": "DLR-SRC-0004",
+      "related_source": "DLR-SRC-0045",
       "url": "https://www.shidianguji.com/book/SK1599/chapter/1k1lql7vm2mgi",
       "provider": "识典古籍六壬大全毕法赋上",
       "evidence_grade": "TARGETED_ONLINE_TRANSCRIPTION_NO_FACSIMILE",
@@ -3612,7 +3638,7 @@
     },
     {
       "id": "DLR-WIT-0188",
-      "related_source": "DLR-SRC-0004",
+      "related_source": "DLR-SRC-0045",
       "url": "https://www.shidianguji.com/book/SK1599/chapter/1k1lql7vm2mgi",
       "provider": "识典古籍六壬大全毕法赋上",
       "evidence_grade": "TARGETED_ONLINE_TRANSCRIPTION_NO_FACSIMILE",
@@ -3677,7 +3703,7 @@
     },
     {
       "id": "DLR-WIT-0193",
-      "related_source": "DLR-SRC-0004",
+      "related_source": "DLR-SRC-0045",
       "url": "https://www.shidianguji.com/book/SK1599/chapter/1k1lql7vm2mgi",
       "provider": "识典古籍六壬大全毕法赋上",
       "facts_checked": [
@@ -3716,7 +3742,7 @@
     },
     {
       "id": "DLR-WIT-0196",
-      "related_source": "DLR-SRC-0004",
+      "related_source": "DLR-SRC-0045",
       "url": "https://www.shidianguji.com/book/SK1599/chapter/1k1lql7vm2mgi",
       "provider": "识典古籍六壬大全毕法赋上",
       "evidence_grade": "TARGETED_ONLINE_TRANSCRIPTION_NO_FACSIMILE",
@@ -4379,7 +4405,7 @@
     },
     {
       "id": "DLR-WIT-0247",
-      "related_source": "DLR-SRC-0004",
+      "related_source": "DLR-SRC-0045",
       "url": "https://www.shidianguji.com/book/SK1599/chapter/1k1lqkvtq4efe",
       "provider": "识典大全铸印课",
       "evidence_grade": "ONLINE_TRANSCRIPTION_TARGETED_PASSAGE_READ",
@@ -4574,7 +4600,7 @@
     },
     {
       "id": "DLR-WIT-0262",
-      "related_source": "DLR-SRC-0004",
+      "related_source": "DLR-SRC-0045",
       "url": "https://www.shidianguji.com/book/SK1599/chapter/1k1lql7vm2mgi",
       "provider": "识典大全毕法赋上",
       "evidence_grade": "ONLINE_TRANSCRIPTION_TARGETED_PASSAGE_READ",
@@ -4626,7 +4652,7 @@
     },
     {
       "id": "DLR-WIT-0266",
-      "related_source": "DLR-SRC-0004",
+      "related_source": "DLR-SRC-0045",
       "url": "https://www.shidianguji.com/book/SK1599/chapter/1k1lql7vm2mgi",
       "provider": "识典大全毕法上再核",
       "evidence_grade": "ONLINE_TRANSCRIPTION_TARGETED_PASSAGE_READ",
@@ -4955,7 +4981,7 @@
       "limits": "数字录文，未核原刻、独立传本、作者引用路径及预测效验。",
       "rights": "LINK_AND_ORIGINAL_SUMMARY_ONLY",
       "id": "DLR-WIT-0291",
-      "related_source": "DLR-SRC-0004",
+      "related_source": "DLR-SRC-0045",
       "url": "https://www.shidianguji.com/book/SK1599/chapter/1k1lqkvtq4efe",
       "provider": "识典大全铸印课",
       "facts_checked": [
@@ -5007,7 +5033,7 @@
       "limits": "数字录文，未核原刻、独立传本、作者引用路径及预测效验。",
       "rights": "LINK_AND_ORIGINAL_SUMMARY_ONLY",
       "id": "DLR-WIT-0295",
-      "related_source": "DLR-SRC-0004",
+      "related_source": "DLR-SRC-0045",
       "url": "https://www.shidianguji.com/book/SK1599/chapter/1k1lql7vm2mgi",
       "provider": "识典大全毕法赋上",
       "facts_checked": [
@@ -5033,7 +5059,7 @@
       "limits": "数字录文，未核原刻、独立传本、作者引用路径及预测效验。",
       "rights": "LINK_AND_ORIGINAL_SUMMARY_ONLY",
       "id": "DLR-WIT-0297",
-      "related_source": "DLR-SRC-0004",
+      "related_source": "DLR-SRC-0045",
       "url": "https://www.shidianguji.com/zh/book/SK1599/chapter/1k1lql7vm2mgi",
       "provider": "识典大全毕法赋上",
       "facts_checked": [
@@ -5562,7 +5588,7 @@
     },
     {
       "id": "DLR-WIT-0338",
-      "related_source": "DLR-SRC-0004",
+      "related_source": "DLR-SRC-0045",
       "url": "https://www.shidianguji.com/book/SK1599/chapter/1k1lqlbemcave",
       "provider": "识典六壬大全毕法赋下",
       "facts_checked": [
@@ -7009,7 +7035,7 @@
     },
     {
       "id": "DLR-WIT-0449",
-      "related_source": "DLR-SRC-0004",
+      "related_source": "DLR-SRC-0045",
       "url": "https://www.shidianguji.com/book/SK1599/chapter/1k1lqkzm8oug5",
       "provider": "识典《六壬大全》天狱课",
       "facts_checked": [
@@ -7152,7 +7178,7 @@
     },
     {
       "id": "DLR-WIT-0460",
-      "related_source": "DLR-SRC-0004",
+      "related_source": "DLR-SRC-0045",
       "url": "https://www.shidianguji.com/book/SK1599/chapter/1k1lql7vm2mgi",
       "provider": "识典《六壬大全》毕法赋上",
       "facts_checked": [
@@ -7282,7 +7308,7 @@
     },
     {
       "id": "DLR-WIT-0470",
-      "related_source": "DLR-SRC-0004",
+      "related_source": "DLR-SRC-0045",
       "url": "https://www.shidianguji.com/book/SK1599/chapter/1k1lqlbemcave",
       "provider": "识典古籍《六壬大全》毕法赋下",
       "facts_checked": [
@@ -7620,7 +7646,7 @@
     },
     {
       "id": "DLR-WIT-0496",
-      "related_source": "DLR-SRC-0004",
+      "related_source": "DLR-SRC-0045",
       "url": "https://www.shidianguji.com/book/SK1599/chapter/1k1lqlbemcave",
       "provider": "识典古籍《六壬大全》毕法赋下",
       "facts_checked": [
@@ -7921,7 +7947,7 @@
     },
     {
       "id": "DLR-WIT-0519",
-      "related_source": "DLR-SRC-0004",
+      "related_source": "DLR-SRC-0045",
       "url": "https://www.shidianguji.com/ens/book/SK1599/chapter/1k1lql7vm2mgi",
       "provider": "识典古籍《六壬大全》毕法赋上",
       "facts_checked": [
@@ -7934,7 +7960,7 @@
     },
     {
       "id": "DLR-WIT-0520",
-      "related_source": "DLR-SRC-0004",
+      "related_source": "DLR-SRC-0045",
       "url": "https://www.shidianguji.com/book/SK1599/chapter/1k1lqlbemcave",
       "provider": "识典古籍《六壬大全》毕法赋下",
       "facts_checked": [
@@ -8081,7 +8107,7 @@
     },
     {
       "id": "DLR-WIT-0531",
-      "related_source": "DLR-SRC-0004",
+      "related_source": "DLR-SRC-0045",
       "url": "https://www.shidianguji.com/book/SK1599/chapter/1k1lqlbemcave",
       "provider": "识典古籍《六壬大全》毕法赋下",
       "facts_checked": [
@@ -9972,7 +9998,7 @@
     },
     {
       "id": "DLR-WIT-0672",
-      "related_source": "DLR-SRC-0004",
+      "related_source": "DLR-SRC-0045",
       "url": "https://www.shidianguji.com/book/SK1599/chapter/1k1lqkvtq4efe",
       "provider": "识典古籍六壬大全铸印课录文",
       "evidence_grade": "ONLINE_TEXT_DIRECT_READ_EDITION_UNBOUND",
@@ -10051,7 +10077,7 @@
     },
     {
       "id": "DLR-WIT-0678",
-      "related_source": "DLR-SRC-0004",
+      "related_source": "DLR-SRC-0045",
       "url": "https://www.shidianguji.com/book/SK1599/chapter/1k1lqkvtq8yru",
       "provider": "识典古籍六壬大全三交录文",
       "evidence_grade": "ONLINE_TEXT_DIRECT_READ_EDITION_UNBOUND",
@@ -10064,7 +10090,7 @@
     },
     {
       "id": "DLR-WIT-0679",
-      "related_source": "DLR-SRC-0004",
+      "related_source": "DLR-SRC-0045",
       "url": "https://www.shidianguji.com/book/SK1599/chapter/1m1g2f0i0ecrf",
       "provider": "识典古籍六壬大全三交订讹录文",
       "evidence_grade": "ONLINE_TEXT_DIRECT_READ_EDITION_UNBOUND",
@@ -10144,7 +10170,7 @@
     },
     {
       "id": "DLR-WIT-0685",
-      "related_source": "DLR-SRC-0004",
+      "related_source": "DLR-SRC-0045",
       "url": "https://www.shidianguji.com/zh/book/SK1599/chapter/1k1lqkzm8oug5",
       "provider": "识典古籍六壬大全天狱录文",
       "evidence_grade": "ONLINE_TEXT_DIRECT_READ_EDITION_UNBOUND",
@@ -28192,7 +28218,7 @@
       "evidence_grade": "TEXT_UNBOUND",
       "facts_checked": "实际读l11–16，六壬大全毕法赋下，丑未贵、朱雀癸丑、四支五墓及四孟月。",
       "limits": "在线录文，不声称原刻或独立传承；未校底本影像。",
-      "related_source": "DLR-SRC-0004",
+      "related_source": "DLR-SRC-0045",
       "accessed_date": "2026-12-06",
       "rights": "仅登记链接与原创摘要，不复制全文或影像。"
     },
@@ -28467,7 +28493,7 @@
       "evidence_grade": "TEXT_UNBOUND",
       "facts_checked": "实际读l8–14铸印中传定义及丙子课例。",
       "limits": "原刻未核，已/巳录入差异保留。",
-      "related_source": "DLR-SRC-0004",
+      "related_source": "DLR-SRC-0045",
       "accessed_date": "2026-12-06",
       "rights": "仅登记链接与原创摘要，不复制全文或影像。"
     },
@@ -28489,7 +28515,7 @@
       "evidence_grade": "TEXT_UNBOUND",
       "facts_checked": "实际读l8–14三交三层与轩盖正七月例外。",
       "limits": "阴合合取/析取、年命旺相等完整条件仍未裁。",
-      "related_source": "DLR-SRC-0004",
+      "related_source": "DLR-SRC-0045",
       "accessed_date": "2026-12-06",
       "rights": "仅登记链接与原创摘要，不复制全文或影像。"
     },
@@ -34132,7 +34158,7 @@
       "evidence_grade": "ONLINE_TRANSCRIPTION_TARGETED_READ",
       "facts_checked": "卷十第51起、第52条题塞、末至第76法题。",
       "limits": "卷次及接缝抽读，未逐百条清点或核完整原影。",
-      "related_source": "DLR-SRC-0004",
+      "related_source": "DLR-SRC-0045",
       "accessed_date": "2026-12-08",
       "rights": "仅公开来源链接、定位与独立分析；未保存原影或未授权现代全文。"
     },
@@ -34209,7 +34235,7 @@
       "evidence_grade": "ONLINE_TRANSCRIPTION_TARGETED_READ",
       "facts_checked": "52条题及缺坐标，76标题位于末，下一篇续正文。",
       "limits": "仅录文与选段，未核全书原影。",
-      "related_source": "DLR-SRC-0004",
+      "related_source": "DLR-SRC-0045",
       "accessed_date": "2026-12-08",
       "rights": "仅公开来源链接、定位与独立分析；未保存原影或未经授权现代全文。"
     },
@@ -34363,7 +34389,7 @@
       "evidence_grade": "ONLINE_TRANSCRIPTION_TARGETED_READ",
       "facts_checked": "实际读首段及l47–212多窗口，52/65/66/75异文、63/64、72、74对照、76题尾",
       "limits": "若干坐标未显示；非独立古本，不等同原图",
-      "related_source": "DLR-SRC-0004",
+      "related_source": "DLR-SRC-0045",
       "accessed_date": "2026-12-08",
       "rights": "仅公开来源链接、定位与独立分析；未保存原影或未经授权现代全文。"
     },
@@ -35353,7 +35379,7 @@
       "evidence_grade": "CATALOG_METADATA",
       "facts_checked": "l101–137；文件元数据、来源和页面许可声明，未取字节。",
       "limits": "本轮实际网页访问；非完整原页、非独立效验，不校定古字或证明再分发权。",
-      "related_source": "DLR-SRC-0004",
+      "related_source": "DLR-SRC-0046",
       "accessed_date": "2026-12-08",
       "rights": "仅保存链接、定位和独立研究摘要。"
     },
@@ -37053,7 +37079,7 @@
     },
     {
       "id": "DLR-WIT-2875",
-      "related_source": "DLR-SRC-0004",
+      "related_source": "DLR-SRC-0042",
       "url": "https://zh.wikisource.org/w/index.php?title=六壬大全/12&oldid=854581",
       "provider": "维基文库",
       "evidence_grade": "ONLINE_TRANSCRIPTION_TARGETED_READ",
@@ -37460,7 +37486,7 @@
     },
     {
       "id": "DLR-WIT-2912",
-      "related_source": "DLR-SRC-0004",
+      "related_source": "DLR-SRC-0045",
       "url": "https://www.shidianguji.com/book/SK1599/chapter/1k1lqlbemcave",
       "provider": "识典古籍",
       "evidence_grade": "ONLINE_TRANSCRIPTION_TARGETED_READ",
@@ -37878,7 +37904,7 @@
     },
     {
       "id": "DLR-WIT-2950",
-      "related_source": "DLR-SRC-0004",
+      "related_source": "DLR-SRC-0045",
       "url": "https://www.shidianguji.com/book/SK1599/chapter/1k1lqkvtq8yru",
       "provider": "识典古籍",
       "evidence_grade": "ONLINE_TRANSCRIPTION_TARGETED_READ",
@@ -37889,7 +37915,7 @@
     },
     {
       "id": "DLR-WIT-2951",
-      "related_source": "DLR-SRC-0004",
+      "related_source": "DLR-SRC-0045",
       "url": "https://www.shidianguji.com/book/SK1599/chapter/1m1g2f0i0ecrf",
       "provider": "识典古籍",
       "evidence_grade": "ONLINE_TRANSCRIPTION_TARGETED_READ",
@@ -38032,7 +38058,7 @@
     },
     {
       "id": "DLR-WIT-2964",
-      "related_source": "DLR-SRC-0004",
+      "related_source": "DLR-SRC-0045",
       "url": "https://www.shidianguji.com/book/SK1599/chapter/1k1lqkvtq8yru",
       "provider": "识典古籍",
       "evidence_grade": "ONLINE_TRANSCRIPTION_TARGETED_READ",
@@ -38043,7 +38069,7 @@
     },
     {
       "id": "DLR-WIT-2965",
-      "related_source": "DLR-SRC-0004",
+      "related_source": "DLR-SRC-0045",
       "url": "https://www.shidianguji.com/book/SK1599/chapter/1m1g2f0i0ecrf",
       "provider": "识典古籍",
       "evidence_grade": "ONLINE_TRANSCRIPTION_TARGETED_READ",
@@ -43342,6 +43368,149 @@
       "facts_checked": "实际截图零基28、30、31、32，印p11、13–15；63/9/2/1+返吟2明文，24异法清单及乙卯、己丑己酉小注取亥与正文午、卯冲突复见。turn519871view0–3。",
       "limits": "未核p12、16–17完整上下文或另一版本，保留疑文，非全部规则或作者漏计证明。",
       "rights": "仅登记定位及独立分析，不复制图像或全文。"
+    },
+    {
+      "id": "DLR-WIT-3447",
+      "related_source": "DLR-SRC-0027",
+      "url": "https://zh.wikisource.org/zh-hans/欽定古今圖書集成/博物彙編/藝術典/第736卷",
+      "provider": "维基文库艺术典第736卷",
+      "evidence_grade": "ONLINE_TRANSCRIPTION_TARGETED_READ",
+      "accessed_date": "2026-12-11",
+      "facts_checked": "己卯D10 l170–176丑加卯、D4 l253–259未加卯、庚辰D10 l337–349午加申、癸未D8 l882–888巳加酉。turn991624view0–3",
+      "limits": "本轮实际电子窗口；不倒填前轮时点，不等同原刻、完整课图、独立异本或效验。",
+      "rights": "仅登记定位及独立分析，不复制正文或图像。"
+    },
+    {
+      "id": "DLR-WIT-3448",
+      "related_source": "DLR-SRC-0027",
+      "url": "https://zh.wikisource.org/zh-hans/欽定古今圖書集成/博物彙編/藝術典/第737卷",
+      "provider": "维基文库艺术典第737卷",
+      "evidence_grade": "ONLINE_TRANSCRIPTION_TARGETED_READ",
+      "accessed_date": "2026-12-11",
+      "facts_checked": "甲申D8 l196–202戌加寅。turn991624view4",
+      "limits": "本轮实际电子窗口；不倒填前轮时点，不等同原刻、完整课图、独立异本或效验。",
+      "rights": "仅登记定位及独立分析，不复制正文或图像。"
+    },
+    {
+      "id": "DLR-WIT-3449",
+      "related_source": "DLR-SRC-0027",
+      "url": "https://zh.wikisource.org/zh-hans/欽定古今圖書集成/博物彙編/藝術典/第738卷",
+      "provider": "维基文库艺术典第738卷",
+      "evidence_grade": "ONLINE_TRANSCRIPTION_TARGETED_READ",
+      "accessed_date": "2026-12-11",
+      "facts_checked": "己丑D8 l195–201巳加酉、庚寅D8 l362–374戌加寅、辛卯D10 l496–502丑加卯、中丁亥及申旬丁疑录、D4 l588–594未加卯。turn991624view5–7、turn103450view2",
+      "limits": "本轮实际电子窗口；不倒填前轮时点，不等同原刻、完整课图、独立异本或效验。",
+      "rights": "仅登记定位及独立分析，不复制正文或图像。"
+    },
+    {
+      "id": "DLR-WIT-3450",
+      "related_source": "DLR-SRC-0027",
+      "url": "https://zh.wikisource.org/zh-hans/欽定古今圖書集成/博物彙編/藝術典/第739卷",
+      "provider": "维基文库艺术典第739卷",
+      "evidence_grade": "ONLINE_TRANSCRIPTION_TARGETED_READ",
+      "accessed_date": "2026-12-11",
+      "facts_checked": "甲午D10 l176–182戌加子。turn965603view0",
+      "limits": "本轮实际电子窗口；不倒填前轮时点，不等同原刻、完整课图、独立异本或效验。",
+      "rights": "仅登记定位及独立分析，不复制正文或图像。"
+    },
+    {
+      "id": "DLR-WIT-3451",
+      "related_source": "DLR-SRC-0027",
+      "url": "https://zh.wikisource.org/zh-hans/欽定古今圖書集成/博物彙編/藝術典/第740卷",
+      "provider": "维基文库艺术典第740卷",
+      "evidence_grade": "ONLINE_TRANSCRIPTION_TARGETED_READ",
+      "accessed_date": "2026-12-11",
+      "facts_checked": "己亥D4 l258–264未加卯、癸卯D10 l868–880丑加卯，传金措辞保留。turn965603view1–2",
+      "limits": "本轮实际电子窗口；不倒填前轮时点，不等同原刻、完整课图、独立异本或效验。",
+      "rights": "仅登记定位及独立分析，不复制正文或图像。"
+    },
+    {
+      "id": "DLR-WIT-3452",
+      "related_source": "DLR-SRC-0027",
+      "url": "https://zh.wikisource.org/zh-hans/欽定古今圖書集成/博物彙編/藝術典/第741卷",
+      "provider": "维基文库艺术典第741卷",
+      "evidence_grade": "ONLINE_TRANSCRIPTION_TARGETED_READ",
+      "accessed_date": "2026-12-11",
+      "facts_checked": "甲辰D10 l176–182戌加子，D8 l204–208明确戌/子两发用、后文丑字疑，D5 l235–247寅加酉。turn103450view0、turn965603view3–4",
+      "limits": "本轮实际电子窗口；不倒填前轮时点，不等同原刻、完整课图、独立异本或效验。",
+      "rights": "仅登记定位及独立分析，不复制正文或图像。"
+    },
+    {
+      "id": "DLR-WIT-3453",
+      "related_source": "DLR-SRC-0027",
+      "url": "https://zh.wikisource.org/zh-hans/欽定古今圖書集成/博物彙編/藝術典/第742卷",
+      "provider": "维基文库艺术典第742卷",
+      "evidence_grade": "ONLINE_TRANSCRIPTION_TARGETED_READ",
+      "accessed_date": "2026-12-11",
+      "facts_checked": "己酉D8 l189–201巳加酉。turn965603view5",
+      "limits": "本轮实际电子窗口；不倒填前轮时点，不等同原刻、完整课图、独立异本或效验。",
+      "rights": "仅登记定位及独立分析，不复制正文或图像。"
+    },
+    {
+      "id": "DLR-WIT-3454",
+      "related_source": "DLR-SRC-0027",
+      "url": "https://zh.wikisource.org/zh-hans/欽定古今圖書集成/博物彙編/藝術典/第743卷",
+      "provider": "维基文库艺术典第743卷",
+      "evidence_grade": "ONLINE_TRANSCRIPTION_TARGETED_READ",
+      "accessed_date": "2026-12-11",
+      "facts_checked": "乙卯D10 l340–346丑加卯、D7 l381–393午加亥、D4 l423–429未加卯；中末旬空称谓不直接裁定。turn965603view6–7、turn103450view1",
+      "limits": "本轮实际电子窗口；不倒填前轮时点，不等同原刻、完整课图、独立异本或效验。",
+      "rights": "仅登记定位及独立分析，不复制正文或图像。"
+    },
+    {
+      "id": "DLR-WIT-3455",
+      "related_source": "DLR-SRC-0020",
+      "url": "https://www.shidianguji.com/book/NGJ89241199902327937425/chapter/1loxcwl68622y",
+      "provider": "识典集应钤卷三",
+      "evidence_grade": "ONLINE_TRANSCRIPTION_TARGETED_READ",
+      "accessed_date": "2026-12-11",
+      "facts_checked": "l3623–3637庚寅D8初戌中午末功曹寅；l4075–4091辛卯D10丑发用，申丁仍疑。turn309739view4–5",
+      "limits": "本轮实际电子窗口；不倒填前轮时点，不等同原刻、完整课图、独立异本或效验。",
+      "rights": "仅登记定位及独立分析，不复制正文或图像。"
+    },
+    {
+      "id": "DLR-WIT-3456",
+      "related_source": "DLR-SRC-0020",
+      "url": "https://www.shidianguji.com/book/NGJ89241199902327937425/chapter/1loxcytrii0be",
+      "provider": "识典集应钤卷八",
+      "evidence_grade": "ONLINE_TRANSCRIPTION_TARGETED_READ",
+      "accessed_date": "2026-12-11",
+      "facts_checked": "l1687–1705乙卯D7申受午克又丑墓，未开图，非直接明列完整三传。turn309739view6",
+      "limits": "本轮实际电子窗口；不倒填前轮时点，不等同原刻、完整课图、独立异本或效验。",
+      "rights": "仅登记定位及独立分析，不复制正文或图像。"
+    },
+    {
+      "id": "DLR-WIT-3457",
+      "related_source": "DLR-SRC-0045",
+      "url": "https://www.shidianguji.com/book/SK1599/chapter/1k1lql7vm2mgi",
+      "provider": "识典SK1599章节身份组",
+      "evidence_grade": "CATALOG_METADATA",
+      "accessed_date": "2026-12-11",
+      "facts_checked": "实际八章节及四语言变体：释十二将、十二将释、毕法赋上/下、天狱课、铸印课、三交课及三交订讹；turn103450view3/4、turn584500view0–5、turn309739view0–3。",
+      "limits": "仅页面身份、章节名及当前可见窗口，不承诺逐条旧引文重读、底本核实或独立版本。根目录仍失败。",
+      "rights": "仅登记定位及独立分析，不复制正文或图像。"
+    },
+    {
+      "id": "DLR-WIT-3458",
+      "related_source": "DLR-SRC-0042",
+      "url": "https://zh.wikisource.org/w/index.php?title=六壬大全/12&oldid=854581",
+      "provider": "维基文库卷十二历史修订",
+      "evidence_grade": "CATALOG_METADATA",
+      "accessed_date": "2026-12-11",
+      "facts_checked": "turn598591view3 l109–120：2017-04-16修订，页面标题六壬大全/12而正文题钦定四库全书、毕法赋下。",
+      "limits": "数字修订身份，不认定底本或旧引文全部准确。",
+      "rights": "仅登记定位及独立分析，不复制正文或图像。"
+    },
+    {
+      "id": "DLR-WIT-3459",
+      "related_source": "DLR-SRC-0046",
+      "url": "https://commons.wikimedia.org/wiki/File:文淵閣四庫全書_0808冊.djvu",
+      "provider": "Commons台湾商务印书馆0808册载体",
+      "evidence_grade": "CATALOG_METADATA",
+      "accessed_date": "2026-12-11",
+      "facts_checked": "turn598591view0 l107/123–125，987页、93.98MB、目录含六壬大全。",
+      "limits": "不曾取得字节、阅读原叶、核版次、权利或原藏本关系。",
+      "rights": "仅登记定位及独立分析，不复制正文或图像。"
     }
   ]
 }
