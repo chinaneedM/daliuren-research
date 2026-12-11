@@ -717,6 +717,19 @@
       "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
       "full_text_stored": false,
       "notes": "SESSION-2017：第9页正文及末题实见；网页题名与内文卷末题名分列，作品边界、独立底本与其他8页尚未核，非独立古本判定。"
+    },
+    {
+      "id": "DLR-SRC-0056",
+      "work_title": "竹崦庵传抄书目（观古堂书目丛刻录文及目录）",
+      "author_attribution": "赵魏撰，识典卷一录文署名；实际印叶未核",
+      "user_holds_physical": false,
+      "user_edition": "识典NGJ892001929162317368电子录文；CiNii BD01600100为相关合刊目录，具体同版未证",
+      "source_class": "HISTORICAL_CLASSIC_ONLINE_TEXT",
+      "online_location": "https://www.shidianguji.com/book/NGJ892001929162317368/chapter/1lvuut0xebbbv",
+      "digital_status": "PUBLIC_ONLINE_TEXT_UNBOUND_TO_PRINT_IMAGE",
+      "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
+      "full_text_stored": false,
+      "notes": "SESSION-2029：子部术数类列六壬口鉴一卷，当前录文未显示邵南著及页数。现代文章所引署名尚须原图核查；不可因电子录文省略作者否定原书存在署名。"
     }
   ],
   "external_witnesses": [
@@ -43859,6 +43872,39 @@
       "related_source": "DLR-SRC-0040",
       "accessed_date": "2026-12-11",
       "rights": "仅保存链接、定位及独立研究摘要，不复制扫描图。"
+    },
+    {
+      "id": "DLR-WIT-3481",
+      "url": "https://guji99.com/blog/959/",
+      "provider": "古籍觅宝／蝈蝈",
+      "evidence_grade": "SECONDARY_RESEARCH_DIRECT",
+      "facts_checked": "turn889126view0 l67–97、118：2025-10-07文章提出邵南即邵彦和，列书目、口鉴撮要歌序、李氏抄本断案及汇集四项线索。",
+      "limits": "现代二手考证，未直接查所引原件，不将作者署名等同作品真伪。",
+      "related_source": "DLR-SRC-0056",
+      "accessed_date": "2026-12-11",
+      "rights": "仅保存来源定位及独立摘要。"
+    },
+    {
+      "id": "DLR-WIT-3482",
+      "url": "https://www.shidianguji.com/book/NGJ892001929162317368/chapter/1lvuut0xebbbv",
+      "provider": "识典古籍",
+      "evidence_grade": "CATALOG_TARGETED_READ",
+      "facts_checked": "turn154127view0 l280–340：实际电子录文子部术数类列六壬口鉴一卷；该条当前显示无作者和页数。",
+      "limits": "非原叶图，不能判定省略、异本或书目本身无署名；未验证现代文章具体引文。",
+      "related_source": "DLR-SRC-0056",
+      "accessed_date": "2026-12-11",
+      "rights": "仅保存来源定位及独立摘要。"
+    },
+    {
+      "id": "DLR-WIT-3483",
+      "url": "https://ge.nii.ac.jp/ncid/BD01600100",
+      "provider": "CiNii Books",
+      "evidence_grade": "CATALOG_SEARCH_SNIPPET_ONLY",
+      "facts_checked": "turn480521search1：检索目录显示竹𡹛盦傳鈔書目一卷等合刊及版式，另有1902观古堂刊相关牌记。",
+      "limits": "仅检索结果，未打开目标叶，不将1902牌记泛用于该书全部组成。",
+      "related_source": "DLR-SRC-0056",
+      "accessed_date": "2026-12-11",
+      "rights": "仅保存来源定位及独立摘要。"
     }
   ]
 }
