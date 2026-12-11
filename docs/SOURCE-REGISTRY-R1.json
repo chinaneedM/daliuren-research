@@ -1185,6 +1185,19 @@
       "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
       "full_text_stored": false,
       "notes": "SESSION-2044：两影像定位，均截图失败，不裁定任期。"
+    },
+    {
+      "id": "DLR-SRC-0092",
+      "work_title": "元丰九域志卷五·婺州衢州龙游地里",
+      "author_attribution": "王存等奉敕编；四库本网络录文",
+      "user_holds_physical": false,
+      "user_edition": "识典SK0969卷五网络录文，原影未核",
+      "source_class": "HISTORICAL_CLASSIC_ONLINE_TEXT",
+      "online_location": "https://www.shidianguji.com/book/SK0969/chapter/1jurjwsh5ldf6",
+      "digital_status": "PUBLIC_ONLINE_TEXT_UNBOUND_TO_PRINT_IMAGE",
+      "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
+      "full_text_stored": false,
+      "notes": "宋代地理参照；州际方向和里程不能径作私人实际路线或籍贯证据。"
     }
   ],
   "external_witnesses": [
@@ -45184,6 +45197,83 @@
       "accessed_date": "2026-12-11",
       "facts_checked": "turn821040view0 L1769–1804：卷一印62之后题名列周格，随后印页64附近；据PDF108链接及提取次序定位候选PDF107附近；turn577013view0全PDF173页。",
       "limits": "两次截图turn315833view0、turn216769view0均失败；确切页号、官衔、纪日及字形待真实原影。提取误识李邈等，不取作校字证据。",
+      "rights": "LINK_AND_ORIGINAL_SUMMARY_ONLY"
+    },
+    {
+      "id": "DLR-WIT-3559",
+      "related_source": "DLR-SRC-0092",
+      "url": "https://www.shidianguji.com/book/SK0969/chapter/1jurjwsh5ldf6",
+      "provider": "识典古籍",
+      "evidence_grade": "DIGITAL_TRANSCRIPTION",
+      "accessed_date": "2026-12-11",
+      "facts_checked": "turn932354view2 L438–452婺州西、西南皆州界60里再至衢州130；turn932354view1 L560–575衢州东州界120再至婺州70、龙游州东75；双向州际合190。",
+      "limits": "同一版本录文，分段60/130与120/70有10里差，可能不同界点、道路、记录口径或录误；不得拼接或据差额确定县际里程。",
+      "rights": "LINK_AND_ORIGINAL_SUMMARY_ONLY"
+    },
+    {
+      "id": "DLR-WIT-3560",
+      "related_source": "DLR-SRC-0092",
+      "url": "https://zh.wikisource.org/zh-hans/浙江通志_(四庫全書本)/卷007",
+      "provider": "维基文库",
+      "evidence_grade": "SEARCH_SNIPPET_ONLY",
+      "accessed_date": "2026-12-11",
+      "facts_checked": "turn950122search5引宋史地理志宣和三年改盈川县、绍兴初复名，另记唐龙丘改属衢州。",
+      "limits": "后世转引，未核宋史原页和具体复名日期，不独立确认1131当时县名。",
+      "rights": "LINK_AND_ORIGINAL_SUMMARY_ONLY"
+    },
+    {
+      "id": "DLR-WIT-3561",
+      "related_source": "DLR-SRC-0062",
+      "url": "https://books.google.com/books/about/%E5%85%AD%E5%A3%AC%E6%96%B7%E6%A1%88.html?id=AFzwEAAAQBAJ",
+      "provider": "Google Books",
+      "evidence_grade": "SEARCH_SNIPPET_ONLY",
+      "accessed_date": "2026-12-11",
+      "facts_checked": "turn253815search6风车文化出版社书目摘要支持乡里读法。",
+      "limits": "现代书目检索文字，非印页，不证明独立古本。",
+      "rights": "LINK_AND_ORIGINAL_SUMMARY_ONLY"
+    },
+    {
+      "id": "DLR-WIT-3562",
+      "related_source": "DLR-SRC-0062",
+      "url": "https://www.xinyi.hk/goods-570.html",
+      "provider": "星易图书",
+      "evidence_grade": "SEARCH_SNIPPET_ONLY",
+      "accessed_date": "2026-12-11",
+      "facts_checked": "turn253815search5大六壬断案新编商品书目支持乡里读法，列翔大。",
+      "limits": "未核印次、正文原图及与2045新编PDF同一性；不购买。",
+      "rights": "LINK_AND_ORIGINAL_SUMMARY_ONLY"
+    },
+    {
+      "id": "DLR-WIT-3563",
+      "related_source": "DLR-SRC-0067",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/NLC511-023031404036299-36798_%E5%9A%B4%E5%B7%9E%E5%9C%96%E7%B6%93_%E9%99%84%E6%A0%A1%E5%AD%97%E8%A8%98_%E4%B8%80.pdf#page=106",
+      "provider": "Wikimedia Commons国图编号扫描",
+      "evidence_grade": "DIRECT_IMAGE_OBSERVED",
+      "accessed_date": "2026-12-11",
+      "facts_checked": "turn263946view0 PDF索引105即显示第106页，卷一印62；末述宣和前知州年月多不可考。",
+      "limits": "仅邻页原图，不含周格官衔日期。",
+      "rights": "LINK_AND_ORIGINAL_SUMMARY_ONLY"
+    },
+    {
+      "id": "DLR-WIT-3564",
+      "related_source": "DLR-SRC-0067",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/NLC511-023031404036299-36798_%E5%9A%B4%E5%B7%9E%E5%9C%96%E7%B6%93_%E9%99%84%E6%A0%A1%E5%AD%97%E8%A8%98_%E4%B8%80.pdf#page=108",
+      "provider": "Wikimedia Commons国图编号扫描",
+      "evidence_grade": "DIRECT_IMAGE_OBSERVED",
+      "accessed_date": "2026-12-11",
+      "facts_checked": "turn164535view1 PDF索引107即显示第108页，卷一印64；从李擢、潘良贵等题名续记。",
+      "limits": "仅邻页原图；中间PDF第107页两次截图失败。",
+      "rights": "LINK_AND_ORIGINAL_SUMMARY_ONLY"
+    },
+    {
+      "id": "DLR-WIT-3565",
+      "related_source": "DLR-SRC-0067",
+      "url": "https://www.shidianguji.com/zh/book/CADAL02086091/chapter/1l5hrjuxqyyay",
+      "provider": "识典古籍",
+      "evidence_grade": "DIGITAL_TRANSCRIPTION",
+      "accessed_date": "2026-12-11",
+      "facts_checked": "turn227821view0 L855–874题名李邈、周格、凌唐佐依次列出。",
+      "limits": "此载体题名仅人名，未见所求年月、官衔；同文传承独立性未证。",
       "rights": "LINK_AND_ORIGINAL_SUMMARY_ONLY"
     }
   ]
