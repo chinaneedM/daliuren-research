@@ -39,3 +39,38 @@
 ## 4. 长期协作
 
 未来新增术数学术项目在其独立章程和连续性协议中适配本机制。专题成熟后，可从已有证据记录生成可复审的跨术数文献关联视图或传承研究成果；任何正式图谱须按各项目的权威和证据规范生成，不在本次建立新的中央权威库。每次有实质增量再扩充，不为数量造关联。
+
+
+## 5. 既有研究资产回溯与首轮存量关联（2026-12-13）
+
+扩展第1、4节：除了随当前问题触发的增量关联，主动分阶段回溯三个项目已有公开研究资产；不要求无差别重做全部历史批次。先建立固定提交的目录与登记覆盖清单，再按作品/异名、版本实物、章节、术语、时间制度、理论、人物/引文、勘误等分层筛查，生成可重现的候选关联视图。优先共享已有原页定位与历史考据，不把同一原页的多次访问计为独立证据。每批记录实际覆盖（包括未扫分片/文件）、匹配规则、候选/排除、待核原页、固定提交及下一段范围；允许同名异书、异名同书、同卷不同段及非匹配。每次续接可在适当独立工作边界推进一段，不阻塞无依赖主线。保留各项目独立权威台账与研究优先级；本文件仅为协作规范及衍生索引，非新权威状态库。
+
+### 首轮范围快照
+
+实际获取下列三个固定提交的递归树（均未截断，计 blob 路径，不等于古籍或独立证据），并读取主来源登记 JSON；天问另读扩展登记清单但未展开所有分片。
+
+| 项目 | 固定提交 | blob 路径 | 主台账记录 |
+|---|---|---:|---|
+| 梅花 | [4012047](https://github.com/chinaneedM/meihua-yishu-research/commit/401204711959a2369d81a1d7c76990100dc8e1f3) | 472 | 338 sources |
+| 六壬 | [0af301a](https://github.com/chinaneedM/daliuren-research/commit/0af301a6c51f6506b5d11d0fec33e489f66b74ab) | 2478 | 98 entries + 3676 external_witnesses |
+| 天问 | [7e815be](https://github.com/chinaneedM/ziwei-bazi-model/commit/7e815be462f4379c94ccae1ebb6021c499d61a53) | 8143 | 647 sources；扩展清单383 shards，source_count字段合计1289（未独立验证各分片内容、去重或与主登记重合） |
+
+固定入口：[梅花来源登记](https://github.com/chinaneedM/meihua-yishu-research/blob/401204711959a2369d81a1d7c76990100dc8e1f3/docs/SOURCE-REGISTRY-R1.json)；[六壬来源登记](https://github.com/chinaneedM/daliuren-research/blob/0af301a6c51f6506b5d11d0fec33e489f66b74ab/docs/SOURCE-REGISTRY-R1.json)；[天问主外部来源登记](https://github.com/chinaneedM/ziwei-bazi-model/blob/7e815be462f4379c94ccae1ebb6021c499d61a53/docs/FUSION-CHART-HISTORICAL-PROVENANCE-EXTERNAL-SOURCE-REGISTRY-R1.json)及[扩展清单](https://github.com/chinaneedM/ziwei-bazi-model/blob/7e815be462f4379c94ccae1ebb6021c499d61a53/docs/FUSION-CHART-HISTORICAL-PROVENANCE-SOURCE-REGISTRY-EXTENSIONS-R1.json)。
+
+### 首批存量定位
+
+对主登记的 title/work_title/provider 字段作选择性繁简题名正则筛查，再从返回题名选取明确入口。下表为示例 ID，不是命中全表、同版本认定、原页重核或传承证明；空项表示本轮未列入。注意排除《南明史稿》《宋史纪事本末》等非同作品的子串误命中。下列关系在题名层级，不增加独立见证或效验。
+
+| 作品 | 梅花 | 六壬 | 天问 | 下一步比较边界 |
+|---|---|---|---|---|
+| 五行大义 | MH-S-0019, 0053, 0116 | DLR-SRC-0008, DLR-WIT-WEB-0022 | EXT-WIKISOURCE-WUXING-DAYI-GANHE | 卷二生死所、干合、孤虚分段；卷一影像另计 |
+| 三命通会 | MH-S-0020, 0338 | — | EXT-CTEXT-SMTHE-SIKU-V2, EXT-CTEXT-SANMING-V2-SEASONS | 卷二月令/四时，卷十一孤虚不可混 |
+| 协纪辨方书 | MH-S-0187 | — | EXT-WIKISOURCE-XIEJI-BIANFANG-FEILIAN, EXT-WIKISOURCE-XIEJI-BIANFANG-JIESHEN | 卷二与卷三/五的不同条文 |
+| 元史 | MH-S-0129, 0131, 0132 | — | EXT-YUANSHI-V55-SHOUSHI-JIUFU-LOCALITY, EXT-WIKISOURCE-YUANSHI-V54-SHOUSHI-QICE | 授时历卷52、54、55，昼夜刻、九服地方校准、节气计算 |
+| 宋史 | MH-S-0075, 0141, 0143 | DLR-SRC-0060, 0068, 0078 | EXT-WIKIMEDIA-SONGSHI-V76-HUANGYOU-ARROW-THRESHOLD, EXT-WIKISOURCE-SONGSHI-V75-DAILY-SUNRISE-LEAK-FORMULAE | 皇祐漏刻与观天历、人物/官制史料分开；非同卷即互证 |
+| 明史 | — | DLR-WIT-0209, DLR-WIT-0879 | EXT-CTEXT-MINGSHI-DATONG-CALENDAR, EXT-WIKISOURCE-MINGSHI-V35-DATONG-TIME | 明代历法与案例年代、职官史料 |
+| 四库全书总目 | MH-S-0012, 0013, 0316 | DLR-SRC-0029, DLR-WIT-0012 | EXT-SHIDIAN-SIKU-LUOJING-DINGMENZHEN-CATALOG, EXT-WIKISOURCE-SIKU-ZONGMU-V107-GUANLI-KELOU-GEOGRAPHIC-CALIBRATION | 分类、著录、作者/版本判断；各提要不得互代 |
+| 古今图书集成 | MH-S-0137, 0146, 0160 | DLR-SRC-0027, DLR-WIT-0616 | EXT-SHIDIAN-GUJIN-TUSHU-JICHENG-V597-SANMING-REUSE-CONTROL | 历法典及艺术典卷703、718、597等；汇编引文可能同源 |
+
+下一段存量工作：先从五行大义、三命通会、宋史/元史历法专题形成章段交叉定位，再针对天问扩展清单的相关分片和六壬公开研究文件目录追查；随后按阴阳五行/旺衰、历法与时间、干支神煞、易象及术语、人物与传承等队列逐步覆盖，记录负匹配与遗漏。只有直接核读支持才升级关联关系。首轮没有外部原页核验、没有逐文件读取11093个路径、没有展开383分片、没有修改算法/软件、没有新增历史研究批次；各项目原NEXT保留。私人资料及可识别信息不得进入公共衍生索引。
+
