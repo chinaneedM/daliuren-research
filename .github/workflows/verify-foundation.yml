@@ -35,6 +35,7 @@ jobs:
         run: |
           python -m scripts.context_archive_r3
           python -m scripts.context_location_index_r3
+          python -m scripts.context_next_r3 --head "$GITHUB_SHA"
       - name: Verify independent Tanyuan research replay
         run: |
           node scripts/research_tanyuan_720_audit.mjs --details
