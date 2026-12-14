@@ -49,7 +49,14 @@ assert.equal(blobs.get(policy),'e8e66a4762ebbe4ae179053e6af60f646afece1f');
 assert.equal(new Set(state.current_work_files).size,state.current_work_files.length);
 assert.equal(full.schema,'DALIUREN-CONTEXT-RECOVERY-R2');
 assert.equal(compact.schema,'DALIUREN-CONTEXT-RECOVERY-R3-COMPACT');
+const policyLines = decode(read('docs/PROJECT-CONTINUITY-PROTOCOL-R1.md')).split(/\r?\n/);
+const start = '<!-- DALIUREN-ACTION -->', end = '<!-- DALIUREN-ACTION-END -->';
+for (const tag of [start, end]) assert.equal(policyLines.filter(line=>line===tag).length,1);
+assert.equal(policyLines.indexOf(end),policyLines.indexOf(start)+2);
+const directive = policyLines[policyLines.indexOf(start)+1];
+assert.ok(directive.trim() && [...directive].length<=320);
 for (const receipt of [full,compact]) {
+    assert.equal(receipt.current_instruction,directive,'active instructions');
     assert.equal(receipt.head,head);
     assert.equal(receipt.tree,tree);
     assert.equal(receipt.authority,'DERIVED_ONLY');

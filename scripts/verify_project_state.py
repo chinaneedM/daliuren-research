@@ -47,12 +47,13 @@ def current_instruction(raw):
 def check_entry(raw, archive_blob):
     if len(raw) > 4096 or archive_blob != POLICY_BLOB:
         raise ValueError("review entry size or policy archive identity")
-    current_instruction(raw)
+    instruction = current_instruction(raw)
     entry = raw.decode("utf-8")
     for mark in ("DALIUREN-RESUME-ENTRY-END", "PROJECT-CONTINUITY-PROTOCOL-R1.md",
                  *(Path(p).name for p in GOVERNANCE if p.endswith(".md"))):
         if mark not in entry:
             raise ValueError("entry lacks " + mark)
+    return instruction
 
 def load(path):
     with (ROOT / path).open(encoding="utf-8") as stream:
@@ -168,6 +169,7 @@ def compact_recovery_plan(plan):
     result = {
         "schema": "DALIUREN-CONTEXT-RECOVERY-R3-COMPACT",
         "authority": "DERIVED_ONLY", "head": plan["head"], "tree": plan["tree"],
+        "current_instruction": plan["current_instruction"],
         "ci": plan["ci"], "full_receipt_sha256": canonical_sha256(plan),
         "bindings_sha256": canonical_sha256(bindings), "binding_count": len(bindings),
         "state_blob": bindings[STATE], "issues_blob": bindings[ISSUES],
@@ -217,7 +219,7 @@ def resume(head, compact=False):
     assert isinstance(work, list) and len(set(work)) == len(work), "Invalid work inventory"
     missing = sorted((required | set(work)) - tracked.keys())
     assert not missing, "Missing pinned paths: " + ", ".join(missing[:10])
-    check_entry(git("cat-file", "blob", tracked[ENTRY]), tracked[POLICY])
+    instruction = check_entry(git("cat-file", "blob", tracked[ENTRY]), tracked[POLICY])
 
     work_unit = state["last_completed_work_unit"]
     session_paths = current_session_paths(work_unit, work)
@@ -236,6 +238,7 @@ def resume(head, compact=False):
     plan = {
         "schema": "DALIUREN-CONTEXT-RECOVERY-R2",
         "authority": "DERIVED_ONLY",
+        "current_instruction": instruction,
         "head": head, "tree": tree, "ci": "VERIFY_EXACT_HEAD_ON_GITHUB",
         "bindings": bindings,
         "state_version": state["state_version"], "phase": state["phase"],

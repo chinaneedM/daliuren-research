@@ -8,6 +8,7 @@ from scripts.verify_project_state import STATE, ISSUES, canonical_sha256, compac
 
 def sample():
     return {"schema": "DALIUREN-CONTEXT-RECOVERY-R2", "authority": "DERIVED_ONLY",
+            "current_instruction": "先核验本轮目标，未交付则继续。",
             "head": "1"*40, "tree": "2"*40, "ci": "VERIFY_EXACT_HEAD_ON_GITHUB",
             "bindings": {STATE: "3"*40, ISSUES: "4"*40, "archive": "5"*40},
             "state_version": "0.6.439", "phase": "research",
@@ -26,6 +27,7 @@ class ContextCompactR3Tests(unittest.TestCase):
         self.assertEqual(report["full_receipt_sha256"], canonical_sha256(value))
         self.assertEqual(report["bindings_sha256"], canonical_sha256(value["bindings"]))
         self.assertEqual(report["p0"], value["p0"])
+        self.assertEqual(report["current_instruction"], value["current_instruction"])
         self.assertEqual(report["next_full_sha256"], hashlib.sha256("继续".encode()).hexdigest())
         self.assertLessEqual(len(json.dumps(report, ensure_ascii=False, separators=(",", ":")))+1, 3000)
         changed = copy.deepcopy(value)

@@ -7,8 +7,8 @@ import subprocess
 import sys
 from tempfile import TemporaryDirectory
 
-from scripts.verify_project_state import ROOT, ENTRY, current_instruction
-from scripts.context_review import indicators, load, read
+from scripts.verify_project_state import ROOT
+from scripts.context_review import indicators, load
 from scripts.review_cycle import bounded, require, unique_keys
 
 SCHEMAS = ("DALIUREN-CONTEXT-RECOVERY-R2", "DALIUREN-CONTEXT-RECOVERY-R3-COMPACT")
@@ -61,7 +61,7 @@ def audit(head, remote=None):
         data = decode(paths[1].read_bytes())
     blobs, rows = load(head)
     review = indicators(blobs, rows, data)
-    return {"current_instruction": current_instruction(read(blobs, ENTRY)),
+    return {"current_instruction": data["current_instruction"],
             "research_navigation_only": data["next_navigation"],
             **{key: data[key] for key in (
                 "head", "tree", "state_version", "binding_count", "current_session_paths",
