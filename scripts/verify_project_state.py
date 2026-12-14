@@ -33,9 +33,21 @@ GOVERNANCE = {POLICY, "docs/CROSS-PROJECT-CONTEXT-GOVERNANCE-R3.md",
               "docs/continuity/checkpoint-r3.json"}
 
 
+def current_instruction(raw):
+    lines = raw.decode("utf-8").splitlines()
+    start, end = "<!-- DALIUREN-ACTION -->", "<!-- DALIUREN-ACTION-END -->"
+    if lines.count(start) != 1 or lines.count(end) != 1:
+        raise ValueError("missing or ambiguous current instruction")
+    current = lines[lines.index(start)+1:lines.index(end)]
+    if len(current) != 1 or not current[0].strip() or len(current[0]) > 320:
+        raise ValueError("invalid current instruction")
+    return current[0]
+
+
 def check_entry(raw, archive_blob):
     if len(raw) > 4096 or archive_blob != POLICY_BLOB:
         raise ValueError("review entry size or policy archive identity")
+    current_instruction(raw)
     entry = raw.decode("utf-8")
     for mark in ("DALIUREN-RESUME-ENTRY-END", "PROJECT-CONTINUITY-PROTOCOL-R1.md",
                  *(Path(p).name for p in GOVERNANCE if p.endswith(".md"))):
@@ -100,8 +112,8 @@ def navigation_boundary(active, remainder, work_unit):
 
 def project_next_action(value, work_unit=None):
     """Bound only the display projection; never modify authoritative state."""
-    if not isinstance(value, str):
-        raise ValueError("Next action must be text")
+    if not isinstance(value, str) or not value.strip():
+        raise ValueError("Next action must be nonempty text")
     if len(value) <= 800:
         return value, None
     # The explicit separator is a display boundary, not a resolution of old tasks.

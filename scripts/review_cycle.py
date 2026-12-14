@@ -103,6 +103,7 @@ def validate(raw, previous=b"", paths=None):
             validate_observation(row)
         else:
             raise ValueError("unknown record type")
+        bounded(row)
     return rows
 
 

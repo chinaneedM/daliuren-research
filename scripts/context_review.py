@@ -73,7 +73,7 @@ def indicators(blobs, rows, compact):
     require(checkpoint["measured_head"] == anchor["head"], "checkpoint is not bound to the experiment")
     current = measure(blobs, compact)
     last = next(r for r in reversed(rows) if r["kind"] == "decision")
-    return {"last_decision": last["id"], "outcome": last["decision"],
+    return {"last_decision": last["id"], "topic": last["topic"], "outcome": last["decision"],
             "growth_review": alerts(current, checkpoint["measurements"]),
             "chat": observations(rows)}
 
