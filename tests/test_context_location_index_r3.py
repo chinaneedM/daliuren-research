@@ -2,6 +2,7 @@ import json
 import unittest
 
 from scripts.context_archive_r3 import FIELD, ROOT, STATE
+from scripts.context_location_ref_r3 import load_location
 from scripts.context_location_index_r3 import build_index, page, reconstruct, summarize
 
 
@@ -45,8 +46,9 @@ class ContextLocationIndexR3Tests(unittest.TestCase):
         path = ROOT / STATE
         before = path.read_bytes()
         state = json.loads(before)
-        records = build_index(state[FIELD], state["current_work_files"])
-        report = summarize(state[FIELD], records)
-        self.assertEqual(report["lines"], state[FIELD].count("\n") + 1)
-        self.assertEqual(reconstruct(records), state[FIELD])
+        value = load_location(state[FIELD], lambda p: (ROOT / p).read_bytes())
+        records = build_index(value, state["current_work_files"])
+        report = summarize(value, records)
+        self.assertEqual(report["lines"], value.count("\n") + 1)
+        self.assertEqual(reconstruct(records), value)
         self.assertEqual(before, path.read_bytes())

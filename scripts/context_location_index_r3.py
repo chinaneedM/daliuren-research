@@ -10,6 +10,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 from scripts.context_archive_r3 import FIELD, ROOT, STATE, digest
+from scripts.context_location_ref_r3 import load_location
 
 ID = re.compile(r"^(?:SESSION|STUDY)-\d+(?=[\s:：._-]|$)")
 PATH_ID = re.compile(r"(?:^|/)((?:SESSION|STUDY)-\d+)(?=[-_.]|$)")
@@ -86,7 +87,7 @@ def main():
     parser.add_argument("--limit", type=int, default=5)
     args = parser.parse_args()
     state = json.loads((ROOT / STATE).read_text(encoding="utf-8"))
-    value = state[FIELD]
+    value = load_location(state[FIELD], lambda path: (ROOT / path).read_bytes())
     records = build_index(value, state["current_work_files"])
     report = summarize(value, records)
     if args.id or args.unclassified or args.contains is not None:

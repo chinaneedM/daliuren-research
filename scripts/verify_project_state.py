@@ -7,6 +7,11 @@ import re
 import subprocess
 from pathlib import Path
 
+if __package__:
+    from .context_location_ref_r3 import load_location, load_pinned_location
+else:
+    from context_location_ref_r3 import load_location, load_pinned_location
+
 ROOT = Path(__file__).resolve().parents[1]
 REQUIRED = [
     "README.md", "docs/PROJECT-CHARTER-R1.md",
@@ -38,6 +43,7 @@ def verify():
     missing = [name for name in REQUIRED if not (ROOT / name).is_file()]
     assert not missing, "Missing files: " + repr(missing)
     state = load(STATE)
+    load_location(state["current_study_location"], lambda path: (ROOT / path).read_bytes())
     sources = load("docs/SOURCE-REGISTRY-R1.json")
     issues = load(ISSUES)
     assert state["repository"] == "chinaneedM/daliuren-research"
@@ -118,8 +124,11 @@ def resume(head):
     progress = state["statuses"]["joint_study"].split("; ")
     sequential = next((tag for tag in reversed(progress) if tag.startswith("BOOK_SEQUENTIAL_")), None)
     review = next((tag for tag in reversed(progress) if tag.startswith("C3_CUMULATIVE_")), None)
-    location = state["current_study_location"]
-    binding_paths = sorted(required | {STATE, ISSUES} | set(session_paths))
+    stored_location = state["current_study_location"]
+    location = load_pinned_location(stored_location, git, head)
+    location_paths = {stored_location["archive_path"]} if isinstance(stored_location, dict) else set()
+    assert location_paths <= tracked, "Missing pinned location archive"
+    binding_paths = sorted(required | {STATE, ISSUES} | set(session_paths) | location_paths)
     bindings = {path: git("rev-parse", f"{head}:{path}").decode().strip()
                 for path in binding_paths}
     plan = {

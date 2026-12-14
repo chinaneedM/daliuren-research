@@ -75,3 +75,21 @@ def append_location(value, suffix, read_archive):
 def compact_location(value, read_archive):
     """Return new reference and exact immutable bytes, without deleting history."""
     return make_reference(load_location(value, read_archive))
+
+
+def load_pinned_location(value, git, head):
+    """Archive is read from the exact commit, not the checkout or branch."""
+    if not isinstance(head, str) or not re.fullmatch(r"[0-9a-f]{40}", head):
+        raise ValueError("full commit SHA required")
+    if git("rev-parse", f"{head}^{{commit}}").decode().strip() != head:
+        raise ValueError("expected exact commit")
+    return load_location(value, lambda path: git("cat-file", "blob", f"{head}:{path}"))
+
+
+def verify_append_transition(old, new, read_old, read_new):
+    """Guard for normal append-only work or lossless storage compaction."""
+    previous = load_location(old, read_old)
+    current = load_location(new, read_new)
+    if not current.startswith(previous):
+        raise ValueError("location history changed or removed")
+    return len(current) - len(previous)

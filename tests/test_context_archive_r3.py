@@ -3,6 +3,7 @@ import json
 import unittest
 
 from scripts.context_archive_r3 import FIELD, ROOT, STATE, audit, pack, unpack
+from scripts.context_location_ref_r3 import load_location
 
 
 class ContextArchiveR3Tests(unittest.TestCase):
@@ -41,7 +42,7 @@ class ContextArchiveR3Tests(unittest.TestCase):
         report = audit()
         self.assertTrue(report["roundtrip"])
         self.assertEqual(report["field"], FIELD)
-        self.assertEqual(report["bytes"], len(state[FIELD].encode("utf-8")))
+        self.assertEqual(report["bytes"], len(load_location(state[FIELD], lambda p: (ROOT / p).read_bytes()).encode("utf-8")))
         self.assertFalse(report["consumers"]["unreadable"])
         self.assertEqual(path.read_bytes(), before)
         self.assertIn("scripts/verify_project_state.py", report["consumers"]["literal_matches"])

@@ -1,10 +1,14 @@
 import copy
 import json
 import unittest
+import subprocess
+import tempfile
+from pathlib import Path
 
 from scripts.context_archive_r3 import FIELD, ROOT, STATE
 from scripts.context_location_ref_r3 import (
     append_location, compact_location, load_location, make_reference,
+    load_pinned_location, verify_append_transition,
 )
 
 
@@ -55,7 +59,7 @@ class ContextLocationRefR3Tests(unittest.TestCase):
         path = ROOT / STATE
         before = path.read_bytes()
         state = json.loads(before)
-        original = state[FIELD]
+        original = load_location(state[FIELD], lambda p: (ROOT / p).read_bytes())
         ref, raw = make_reference(original)
         store = {ref["archive_path"]: raw}
         simulated = dict(state)
@@ -65,5 +69,42 @@ class ContextLocationRefR3Tests(unittest.TestCase):
                         len(original.encode("utf-8")))
         # A compatibility rollback restores the same semantic JSON object.
         simulated[FIELD] = load_location(simulated[FIELD], store.__getitem__)
-        self.assertEqual(simulated, state)
+        self.assertEqual(simulated, dict(state, **{FIELD: original}))
         self.assertEqual(path.read_bytes(), before)
+
+
+    def test_exact_git_commit_archive_not_worktree(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            def git(*args):
+                return subprocess.check_output(["git", "--no-replace-objects", "-C", tmp, *args],
+                                               stderr=subprocess.DEVNULL)
+            git("init")
+            ref, raw = make_reference("甲\r\n乙😀")
+            path = root / ref["archive_path"]
+            path.parent.mkdir(parents=True)
+            path.write_bytes(raw)
+            git("add", ".")
+            git("-c", "user.name=CI", "-c", "user.email=ci@example.invalid", "commit", "-m", "archive")
+            head = git("rev-parse", "HEAD").decode().strip()
+            path.write_bytes(b"tampered working tree")
+            self.assertEqual(load_pinned_location(ref, git, head), "甲\r\n乙😀")
+            with self.assertRaises(ValueError):
+                load_pinned_location(ref, git, "HEAD")
+            git("add", ".")
+            git("-c", "user.name=CI", "-c", "user.email=ci@example.invalid", "commit", "-m", "tamper")
+            new_head = git("rev-parse", "HEAD").decode().strip()
+            with self.assertRaises(ValueError):
+                load_pinned_location(ref, git, new_head)
+
+    def test_append_transition_rejects_loss_and_rewrite(self):
+        old = "甲\n乙"
+        ref, raw = make_reference(old)
+        store = {ref["archive_path"]: raw}
+        read = store.__getitem__
+        self.assertEqual(verify_append_transition(old, ref, read, read), 0)
+        newer = append_location(ref, "\n丙", read)
+        self.assertEqual(verify_append_transition(ref, newer, read, read), 2)
+        for invalid in ("甲", "壬\n乙", "乙\n甲"):
+            with self.assertRaises(ValueError):
+                verify_append_transition(ref, invalid, read, read)

@@ -5,6 +5,11 @@ import json
 import subprocess
 from pathlib import Path
 
+if __package__:
+    from .context_location_ref_r3 import load_location
+else:
+    from context_location_ref_r3 import load_location
+
 ROOT = Path(__file__).resolve().parents[1]
 STATE = "docs/PROJECT-CURRENT-STATE-R1.json"
 FIELD = "current_study_location"
@@ -82,7 +87,7 @@ def audit_consumers(root=ROOT):
 
 def audit(root=ROOT):
     state = json.loads((root / STATE).read_text(encoding="utf-8"))
-    value = state[FIELD]
+    value = load_location(state[FIELD], lambda path: (root / path).read_bytes())
     manifest, chunks = pack(value)
     if unpack(manifest, chunks) != value:
         raise ValueError("round-trip mismatch")
