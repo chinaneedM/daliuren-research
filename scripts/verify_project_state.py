@@ -99,7 +99,52 @@ def current_session_paths(work_unit, work):
             if session and path.startswith(f"study/SESSION-{session[1]}-")]
 
 
-def resume(head):
+def canonical_sha256(value):
+    raw = json.dumps(value, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
+    return hashlib.sha256(raw.encode("utf-8")).hexdigest()
+
+
+def compact_recovery_plan(plan):
+    """Derived presentation only; full R2 receipt is retained for verification."""
+    if plan["schema"] != "DALIUREN-CONTEXT-RECOVERY-R2" or plan["authority"] != "DERIVED_ONLY":
+        raise ValueError("unexpected recovery schema")
+    bindings = plan["bindings"]
+    if not isinstance(bindings, dict) or STATE not in bindings or ISSUES not in bindings:
+        raise ValueError("missing required bindings")
+    if any(not isinstance(sha, str) or not re.fullmatch(r"[0-9a-f]{40}", sha)
+           for sha in bindings.values()):
+        raise ValueError("invalid binding digest")
+    projection = plan.get("next_action_projection")
+    mode = projection["mode"] if projection else "FULL"
+    if mode not in ("FULL", "ACTIVE_PREFIX_ONLY", "HEAD_TAIL_PREVIEW"):
+        raise ValueError("unknown NEXT presentation")
+    result = {
+        "schema": "DALIUREN-CONTEXT-RECOVERY-R3-COMPACT",
+        "authority": "DERIVED_ONLY", "head": plan["head"], "tree": plan["tree"],
+        "ci": plan["ci"], "full_receipt_sha256": canonical_sha256(plan),
+        "bindings_sha256": canonical_sha256(bindings), "binding_count": len(bindings),
+        "state_blob": bindings[STATE], "issues_blob": bindings[ISSUES],
+        "state_version": plan["state_version"], "phase": plan["phase"],
+        "last_completed_work_unit": plan["last_completed_work_unit"],
+        "current_session_paths": plan["current_session_paths"],
+        "work_files_checked": plan["work_files_checked"],
+        "open_issue_count": plan["open_issue_count"], "p0": plan["p0"],
+        "next_mode": mode,
+        "next_navigation": plan["next_action"] if mode != "HEAD_TAIL_PREVIEW" else None,
+        "next_full_sha256": projection["full_sha256"] if projection else
+            hashlib.sha256(plan["next_action"].encode("utf-8")).hexdigest(),
+        "next_history_sha256": projection.get("historical_tail_sha256") if projection else None,
+        "joint_reading": plan["joint_reading"], "assistant_review": plan["assistant_review"],
+        "legacy_location_placeholder": plan["legacy_location_placeholder"],
+        "omitted_detail": "VERIFY_FULL_R2_RECEIPT_AND_RELEVANT_HISTORICAL_OBLIGATIONS",
+    }
+    raw = json.dumps(result, ensure_ascii=False, separators=(",", ":"))
+    if len(raw) + 1 > 3000:
+        raise ValueError("compact recovery exceeds budget; use exact full receipt with bounded projection")
+    return result
+
+
+def resume(head, compact=False):
     assert re.fullmatch(r"[0-9a-f]{40}", head), "Use the full commit SHA identified on GitHub"
 
     def git(*args):
@@ -150,6 +195,8 @@ def resume(head):
     }
     if next_projection is not None:
         plan["next_action_projection"] = next_projection
+    if compact:
+        plan = compact_recovery_plan(plan)
     raw = (json.dumps(plan, ensure_ascii=False, separators=(",", ":")) + "\n").encode("utf-8")
     assert len(raw) <= 12000, "Resume output exceeds budget; read the same blobs in bounded pages"
     print(raw.decode(), end="")
@@ -157,8 +204,11 @@ def resume(head):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--resume-head", help="Read a compact research handoff from a pinned commit")
+    parser.add_argument("--compact", action="store_true", help="Emit derived R3 compact receipt")
     args = parser.parse_args()
     if args.resume_head is None:
+        if args.compact:
+            parser.error("--compact requires --resume-head")
         verify()
     else:
-        resume(args.resume_head)
+        resume(args.resume_head, compact=args.compact)

@@ -17,7 +17,9 @@ jobs:
       - name: Validate foundation
         run: python scripts/verify_project_state.py
       - name: Emit exact-head bounded recovery receipt
-        run: python scripts/verify_project_state.py --resume-head "$GITHUB_SHA"
+        run: |
+          python scripts/verify_project_state.py --resume-head "$GITHUB_SHA"
+          python scripts/verify_project_state.py --resume-head "$GITHUB_SHA" --compact
       - name: Verify R3 history transition on main
         if: (github.event_name == 'push' && github.ref == 'refs/heads/main') || (github.event_name == 'pull_request' && github.base_ref == 'main')
         env:
