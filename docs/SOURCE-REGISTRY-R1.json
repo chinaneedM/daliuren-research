@@ -1601,6 +1601,19 @@
       "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
       "full_text_stored": false,
       "notes": "SESSION-2164 上海图书馆明王颉抄本为待核线索；不计原影或已验证版本。"
+    },
+    {
+      "id": "DLR-SRC-0124",
+      "work_title": "六壬神定经二卷（傅斯年图书馆光绪六年赵氏刊本）",
+      "author_attribution": "题宋杨惟德撰，清光绪六年会稽赵氏刊",
+      "user_holds_physical": false,
+      "user_edition": "OFFICIAL_CATALOG_AND_NON_TARGET_IMAGE",
+      "source_class": "HISTORICAL_SCAN_LOCATOR",
+      "online_location": "https://ascdc.digitalarchives.tw/collection_8446455.html",
+      "digital_status": "CATALOG_VERIFIED_NON_TARGET_OPENING_IMAGE_READ",
+      "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
+      "full_text_stored": false,
+      "notes": "SESSION-2165 官方索书号A 082 703，1880，二卷一册26cm；实见卷一目录末及正文开头同一画面，非卷二目标。"
     }
   ],
   "external_witnesses": [
@@ -49187,6 +49200,94 @@
       "evidence_grade": "ONLINE_TEXT_SEARCH_EXCERPT",
       "facts_checked": "通志卷68十卷、杨惟德等撰著录。",
       "limits": "非原影，不证现存本身份。",
+      "accessed_date": "2026-12-14",
+      "rights": "仅链接、定位及独立研究摘要"
+    },
+    {
+      "id": "DLR-WIT-3907",
+      "related_source": "DLR-SRC-0124",
+      "url": "https://ascdc.digitalarchives.tw/collection_8446455.html",
+      "provider": "中研院数字文化中心",
+      "evidence_grade": "CATALOG_TARGETED_READ",
+      "facts_checked": "官方馆目1880会稽赵氏刊本，傅斯年图书馆A 082 703，二卷一册26cm。",
+      "limits": "不外推其他印次。",
+      "accessed_date": "2026-12-14",
+      "rights": "仅链接、定位及独立研究摘要"
+    },
+    {
+      "id": "DLR-WIT-3908",
+      "related_source": "DLR-SRC-0124",
+      "url": "https://image.digitalarchives.tw/ImageCache/00/73/07/78.jpg",
+      "provider": "中研院数字典藏",
+      "evidence_grade": "DIRECT_IMAGE_SELECTED_PAGES",
+      "facts_checked": "同一开卷画面右目录末、左卷一正文首。",
+      "limits": "非目标卷二，缩略图不重复计数。",
+      "accessed_date": "2026-12-14",
+      "rights": "仅链接、定位及独立研究摘要"
+    },
+    {
+      "id": "DLR-WIT-3909",
+      "related_source": "DLR-SRC-0122",
+      "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?HasImage=&SourceID=1&item=f9eb40c78eca468caa2d5050380de017fDExMzQ3OA2.N1Z3ueNBB5INLRKspAVjIf387cXBN6cZxyjfG73R_mM_&page=&sourceWhereString=&whereString=IChDcmVhdGVyX05hbWUgbGlrZSAnJealiuaDn-W-tyUnIG9yIERvY3VtZW50X1dyaXRlciBsaWtlICcl5qWK5oOf5b63JScgb3IgSm91cm5hbF9Xcml0ZXIgbGlrZSAnJealiuaDn-W-tyUnICkg0.WzZ_aVM3GS5nAY8tpNuI8h9C7B4fAVpldHvk1CO_rNo_",
+      "provider": "国家图书馆中文古籍联合目录",
+      "evidence_grade": "CATALOG_TARGETED_READ",
+      "facts_checked": "1965影印光绪赵氏本，中研院文哲所藏tracy20002828。",
+      "limits": "非独立传本。",
+      "accessed_date": "2026-12-14",
+      "rights": "仅链接、定位及独立研究摘要"
+    },
+    {
+      "id": "DLR-WIT-3910",
+      "related_source": "DLR-SRC-0122",
+      "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?HasImage=&SourceID=1&item=9b95b4cb035346a794b03f0190d5dac3fDUzMzMyMg2.LQ8FzwJPMHXZTd9ek_6KjzqCc_mW8GVGZtox7sV2u2M_&page=&sourceWhereString=&whereString=IChDcmVhdGVyX05hbWUgbGlrZSAnJealiuaDn-W-tyUnIG9yIERvY3VtZW50X1dyaXRlciBsaWtlICcl5qWK5oOf5b63JScgb3IgSm91cm5hbF9Xcml0ZXIgbGlrZSAnJealiuaDn-W-tyUnICkg0.WzZ_aVM3GS5nAY8tpNuI8h9C7B4fAVpldHvk1CO_rNo_",
+      "provider": "国家图书馆中文古籍联合目录",
+      "evidence_grade": "CATALOG_TARGETED_READ",
+      "facts_checked": "中国国家图书馆藏二卷刻本rarecatx0174087。",
+      "limits": "不证扫描实体或十卷抄本。",
+      "accessed_date": "2026-12-14",
+      "rights": "仅链接、定位及独立研究摘要"
+    },
+    {
+      "id": "DLR-WIT-3911",
+      "related_source": "DLR-SRC-0123",
+      "url": "https://www.guoxuedashi.com/shumu/1676736rr.html",
+      "provider": "国学大师书目聚合",
+      "evidence_grade": "ONLINE_TEXT_SEARCH_EXCERPT",
+      "facts_checked": "上海图书馆藏十卷抄本线索。",
+      "limits": "详情打开失败，未列王颉及索书号，非官方馆目。",
+      "accessed_date": "2026-12-14",
+      "rights": "仅链接、定位及独立研究摘要"
+    },
+    {
+      "id": "DLR-WIT-3912",
+      "related_source": "DLR-SRC-0123",
+      "url": "https://www.guoxuedashi.com/shumu/483472p.html",
+      "provider": "国学大师书目聚合",
+      "evidence_grade": "CATALOG_TARGETED_READ",
+      "facts_checked": "版本十卷而卷数字段五卷。",
+      "limits": "馆藏不明，不与其他本合并。",
+      "accessed_date": "2026-12-14",
+      "rights": "仅链接、定位及独立研究摘要"
+    },
+    {
+      "id": "DLR-WIT-3913",
+      "related_source": "DLR-SRC-0123",
+      "url": "https://www.xinyi.hk/goods-7071.html",
+      "provider": "星易图书校订说明",
+      "evidence_grade": "BIBLIOGRAPHIC_LEAD",
+      "facts_checked": "现代校订者自述以上图王颉抄本为底本。",
+      "limits": "非官方馆藏记录，未获原影。",
+      "accessed_date": "2026-12-14",
+      "rights": "仅链接、定位及独立研究摘要"
+    },
+    {
+      "id": "DLR-WIT-3914",
+      "related_source": "DLR-SRC-0117",
+      "url": "https://www.shidianguji.com/zh/book/CADAL01023818/chapter/1lqbpssl906x2",
+      "provider": "识典古籍",
+      "evidence_grade": "ONLINE_TEXT_TARGETED_READ",
+      "facts_checked": "L44卷二目录、53–96崇天历明文及冬至后六历日条件例。",
+      "limits": "既有录文新增定向事实，非独立传本或实测。",
       "accessed_date": "2026-12-14",
       "rights": "仅链接、定位及独立研究摘要"
     }
