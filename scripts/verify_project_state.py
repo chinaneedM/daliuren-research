@@ -29,7 +29,8 @@ ENTRY = "docs/PROJECT-CONTINUITY-PROTOCOL-R1.md"
 POLICY = "docs/PROJECT-CONTINUITY-PROTOCOL-R1-FULL-20261214.md"
 POLICY_BLOB = "e8e66a4762ebbe4ae179053e6af60f646afece1f"
 GOVERNANCE = {POLICY, "docs/CROSS-PROJECT-CONTEXT-GOVERNANCE-R3.md",
-              "docs/CONTEXT-ARCHIVE-R3-PILOT.md"}
+              "docs/CONTEXT-ARCHIVE-R3-PILOT.md", "docs/continuity/review-r3.jsonl",
+              "docs/continuity/checkpoint-r3.json"}
 
 
 def check_entry(raw, archive_blob):
@@ -37,7 +38,7 @@ def check_entry(raw, archive_blob):
         raise ValueError("review entry size or policy archive identity")
     entry = raw.decode("utf-8")
     for mark in ("DALIUREN-RESUME-ENTRY-END", "PROJECT-CONTINUITY-PROTOCOL-R1.md",
-                 *(Path(p).name for p in GOVERNANCE)):
+                 *(Path(p).name for p in GOVERNANCE if p.endswith(".md"))):
         if mark not in entry:
             raise ValueError("entry lacks " + mark)
 

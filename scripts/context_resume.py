@@ -7,6 +7,7 @@ import sys
 from tempfile import TemporaryDirectory
 
 from scripts.verify_project_state import ROOT
+from scripts.context_review import indicators, load
 
 
 def audit(head, remote=None):
@@ -23,12 +24,14 @@ def audit(head, remote=None):
                 raise ValueError("remote receipt differs")
         run("node", "scripts/verify_recovery_receipts_r3.mjs", head, *paths)
         data = json.loads(paths[1].read_bytes())
+    review = indicators(*load(head), data)
     return {**{key: data[key] for key in (
         "head", "tree", "state_version", "binding_count", "current_session_paths",
         "open_issue_count", "p0", "next_mode", "next_navigation", "next_full_sha256",
         "joint_reading", "assistant_review")},
         "receipts": "LOCAL_AND_SUPPLIED_MATCH" if remote else "LOCAL_REPLAY_ONLY",
-        "ci": "CHECK_EXACT_REMOTE_RUNS", "history": "RETAINED_CHECK_RELEVANT_PAGES"}
+        "ci": "CHECK_EXACT_REMOTE_RUNS", "history": "RETAINED_CHECK_RELEVANT_PAGES",
+        "review": review}
 
 
 if __name__ == "__main__":

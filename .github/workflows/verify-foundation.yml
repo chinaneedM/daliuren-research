@@ -35,6 +35,8 @@ jobs:
             git fetch --no-tags --depth=1 origin "$BASE_SHA"
           fi
           python -m scripts.context_transition_r3 --old-head "$BASE_SHA" --new-head "$GITHUB_SHA"
+          python -m scripts.context_review --base "$BASE_SHA" --head "$GITHUB_SHA"
+          python -m scripts.context_resume --head "$GITHUB_SHA" --receipts "$RUNNER_TEMP/context-r2.json" "$RUNNER_TEMP/context-r3.json" > "$RUNNER_TEMP/resume-display.json"
       - name: Audit R3 archive and location index (read-only)
         run: |
           python -m scripts.context_archive_r3

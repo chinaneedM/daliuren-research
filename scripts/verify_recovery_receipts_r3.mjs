@@ -42,7 +42,7 @@ const expected = [STATE, ISSUES, policy, 'README.md', 'study/SESSION-TEMPLATE-R1
     'DIGITAL-SOURCE-POLICY-R1','JOINT-STUDY-METHOD-R1','LONG-TERM-RESEARCH-VISION-R1',
     'PROJECT-CONTINUITY-PROTOCOL-R1','PROJECT-CONTINUITY-PROTOCOL-R2',
     'CROSS-PROJECT-CONTEXT-GOVERNANCE-R3','CONTEXT-ARCHIVE-R3-PILOT'].map(n=>'docs/'+n+'.md'),
-    'docs/SOURCE-REGISTRY-R1.json'];
+    'docs/SOURCE-REGISTRY-R1.json','docs/continuity/review-r3.jsonl','docs/continuity/checkpoint-r3.json'];
 if (typeof state.current_study_location !== 'string') expected.push(state.current_study_location.archive_path);
 equal(Object.keys(full.bindings).sort(),expected.sort(),'required bindings');
 assert.equal(blobs.get(policy),'e8e66a4762ebbe4ae179053e6af60f646afece1f');
