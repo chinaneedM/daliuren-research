@@ -14,6 +14,15 @@ from scripts.context_location_ref_r3 import load_pinned_location
 ROOT = Path(__file__).resolve().parents[1]
 STATE = "docs/PROJECT-CURRENT-STATE-R1.json"
 FIELD = "current_study_location"
+NEXT = "highest_priority_next_action"
+
+
+def verify_next(old, new):
+    """An ordinary update may prepend whole lines only, keeping every prior byte."""
+    if not all(isinstance(x, str) and x.strip() for x in (old, new)):
+        raise ValueError("missing NEXT history")
+    if old != new and not new.endswith("\n" + old):
+        raise ValueError("NEXT history changed or removed")
 
 
 def read_state(git, head):
@@ -26,6 +35,7 @@ def read_state(git, head):
 
 def verify_transition(git, old_head, new_head):
     old, new = read_state(git, old_head), read_state(git, new_head)
+    verify_next(old.get(NEXT), new.get(NEXT))
     before = load_pinned_location(old[FIELD], git, old_head)
     after = load_pinned_location(new[FIELD], git, new_head)
     if not after.startswith(before):
@@ -38,7 +48,8 @@ def verify_transition(git, old_head, new_head):
     return {"schema": "R3-LOCATION-TRANSITION-V1", "old_head": old_head,
             "new_head": new_head, "format_change": changed_format,
             "appended_codepoints": len(after) - len(before),
-            "result": "PASS", "scope": "ENDPOINT_LOCATION_HISTORY_ONLY"}
+            "next_prepended_codepoints": len(new[NEXT]) - len(old[NEXT]),
+            "result": "PASS", "scope": "ENDPOINT_LOCATION_AND_NEXT_HISTORY"}
 
 
 def main():

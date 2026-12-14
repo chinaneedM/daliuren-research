@@ -23,7 +23,7 @@ const blobs = new Map();
 for (const row of decode(git('ls-tree','-rz','--full-tree',tree)).split('\0').filter(Boolean)) {
     const sep = row.indexOf('\t');
     const [mode,type,id] = row.slice(0,sep).split(' ');
-    if (type === 'blob') blobs.set(row.slice(sep+1),id);
+    if (type === 'blob' && ['100644','100755'].includes(mode)) blobs.set(row.slice(sep+1),id);
 }
 const read = path => {
     assert.ok(blobs.has(path), 'path absent from pinned tree: '+path);
@@ -33,6 +33,20 @@ const state = JSON.parse(decode(read(STATE)));
 const opened = JSON.parse(decode(read(ISSUES))).entries.filter(x => x.status==='OPEN');
 const full = JSON.parse(readFileSync(fullPath,'utf8'));
 const compact = JSON.parse(readFileSync(compactPath,'utf8'));
+const done = /^(?:SESSION|STUDY)-(\d+)(?:[-_]|$)/.exec(state.last_completed_work_unit);
+const sessions = state.current_work_files.filter(p=>done && p.startsWith('study/SESSION-'+done[1]+'-'));
+if (done) assert.ok(sessions.length);
+const policy = 'docs/PROJECT-CONTINUITY-PROTOCOL-R1-FULL-20261214.md';
+const expected = [STATE, ISSUES, policy, 'README.md', 'study/SESSION-TEMPLATE-R1.md',
+    ...sessions, ...['PROJECT-CHARTER-R1','RESEARCH-ROADMAP-R1','SOFTWARE-ARCHITECTURE-R1',
+    'DIGITAL-SOURCE-POLICY-R1','JOINT-STUDY-METHOD-R1','LONG-TERM-RESEARCH-VISION-R1',
+    'PROJECT-CONTINUITY-PROTOCOL-R1','PROJECT-CONTINUITY-PROTOCOL-R2',
+    'CROSS-PROJECT-CONTEXT-GOVERNANCE-R3','CONTEXT-ARCHIVE-R3-PILOT'].map(n=>'docs/'+n+'.md'),
+    'docs/SOURCE-REGISTRY-R1.json'];
+if (typeof state.current_study_location !== 'string') expected.push(state.current_study_location.archive_path);
+equal(Object.keys(full.bindings).sort(),expected.sort(),'required bindings');
+assert.equal(blobs.get(policy),'e8e66a4762ebbe4ae179053e6af60f646afece1f');
+assert.equal(new Set(state.current_work_files).size,state.current_work_files.length);
 assert.equal(full.schema,'DALIUREN-CONTEXT-RECOVERY-R2');
 assert.equal(compact.schema,'DALIUREN-CONTEXT-RECOVERY-R3-COMPACT');
 for (const receipt of [full,compact]) {
@@ -40,12 +54,16 @@ for (const receipt of [full,compact]) {
     assert.equal(receipt.tree,tree);
     assert.equal(receipt.authority,'DERIVED_ONLY');
     assert.equal(receipt.state_version,state.state_version);
+    assert.equal(receipt.phase,state.phase);
+    equal(receipt.current_session_paths,sessions,'current session paths');
     assert.equal(receipt.last_completed_work_unit,state.last_completed_work_unit);
     assert.equal(receipt.work_files_checked,state.current_work_files.length);
     assert.equal(receipt.open_issue_count,opened.length);
     equal(receipt.p0,opened.filter(x=>x.priority==='P0').map(x=>({id:x.id,title:x.title})), 'P0');
 }
 assert.equal(sha(canonical(full)),compact.full_receipt_sha256);
+for (const key of ['joint_reading','assistant_review','legacy_location_placeholder','ci'])
+    equal(full[key],compact[key],key);
 assert.equal(sha(canonical(full.bindings)),compact.bindings_sha256);
 assert.equal(Object.keys(full.bindings).length,compact.binding_count);
 assert.equal(full.bindings[STATE],compact.state_blob);
@@ -76,16 +94,34 @@ if (projection) {
     if (projection.mode==='ACTIVE_PREFIX_ONLY') {
         const first = next.indexOf('\n');
         assert.ok(first>=0);
+        const lines = next.split('\n');
+        let sequence = Number(done[1])+1, i = 0;
+        assert.ok([...lines[0]].length <= 800);
+        while (/^SESSION-/.test(lines[i])) {
+            const match = /^SESSION-([0-9]{1,9})[：:](.+)$/u.exec(lines[i++]);
+            assert.ok(match && match[2].trim() && Number(match[1])===sequence--);
+        }
+        assert.ok(i>0 && /^原有NEXT(?:完整|（完整）|\(完整\))?保留[：:]$/u.test(lines[i]));
+        assert.ok(lines.slice(i+1).some(line=>line.trim()));
         assert.equal(full.next_action,next.slice(0,first));
+        assert.equal(projection.head_codepoints,[...full.next_action].length);
+        assert.equal(projection.historical_tail_first_line,2);
+        assert.equal(projection.omitted_codepoints,[...next].length-projection.head_codepoints);
         assert.equal(compact.next_navigation,full.next_action);
         assert.equal(sha(next.slice(first+1)),projection.historical_tail_sha256);
         assert.equal(compact.next_history_sha256,projection.historical_tail_sha256);
     } else {
         assert.equal(projection.mode,'HEAD_TAIL_PREVIEW');
+        const chars = [...next];
+        assert.equal(full.next_action,chars.slice(0,320).join('') +
+            '\n[... PREVIEW ONLY: read the exact canonical field ...]\n'+chars.slice(-480).join(''));
+        assert.equal(compact.next_history_sha256,null);
         assert.equal(compact.next_navigation,null);
     }
 } else {
     assert.equal(compact.next_mode,'FULL');
+    assert.equal(full.next_action,next);
+    assert.ok([...next].length<=800);
     assert.equal(compact.next_navigation,next);
 }
 assert.ok([...JSON.stringify(compact)].length+1<=3000);

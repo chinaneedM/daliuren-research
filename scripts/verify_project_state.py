@@ -25,6 +25,21 @@ REQUIRED = [
 STATE = "docs/PROJECT-CURRENT-STATE-R1.json"
 ISSUES = "docs/OPEN-QUESTIONS-R1.json"
 STUDY_METHOD = "docs/JOINT-STUDY-METHOD-R1.md"
+ENTRY = "docs/PROJECT-CONTINUITY-PROTOCOL-R1.md"
+POLICY = "docs/PROJECT-CONTINUITY-PROTOCOL-R1-FULL-20261214.md"
+POLICY_BLOB = "e8e66a4762ebbe4ae179053e6af60f646afece1f"
+GOVERNANCE = {POLICY, "docs/CROSS-PROJECT-CONTEXT-GOVERNANCE-R3.md",
+              "docs/CONTEXT-ARCHIVE-R3-PILOT.md"}
+
+
+def check_entry(raw, archive_blob):
+    if len(raw) > 4096 or archive_blob != POLICY_BLOB:
+        raise ValueError("review entry size or policy archive identity")
+    entry = raw.decode("utf-8")
+    for mark in ("DALIUREN-RESUME-ENTRY-END", "PROJECT-CONTINUITY-PROTOCOL-R1.md",
+                 *(Path(p).name for p in GOVERNANCE)):
+        if mark not in entry:
+            raise ValueError("entry lacks " + mark)
 
 def load(path):
     with (ROOT / path).open(encoding="utf-8") as stream:
@@ -60,7 +75,29 @@ def verify():
     print("PASS: foundational records and semantic handoff are internally consistent.")
     print("NOTE: Deterministic chart tests run separately; no full chart or divination validation.")
 
-def project_next_action(value):
+def navigation_boundary(active, remainder, work_unit):
+    """Recognise a marked history, including the inherited adjacent SESSION layout."""
+    first = re.fullmatch(r"SESSION-([0-9]{1,9})[：:](.+)", active)
+    if not first or not first[2].strip() or len(active) > 800:
+        return False
+    number = int(first[1])
+    if work_unit is not None:
+        done = re.match(r"(?:STUDY|SESSION)-([0-9]{1,9})(?:[-_]|$)", work_unit)
+        if not done or int(done[1]) + 1 != number:
+            return False
+    # The entire remainder (including prior sessions) stays in the tail hash.
+    lines = remainder.split("\n")
+    for index, line in enumerate(lines):
+        if re.fullmatch(r"原有NEXT(?:完整|（完整）|\(完整\))?保留[：:]", line):
+            return any(item.strip() for item in lines[index + 1:])
+        prior = re.fullmatch(r"SESSION-([0-9]{1,9})[：:](.+)", line)
+        if not prior or not prior[2].strip() or int(prior[1]) != number - 1:
+            return False
+        number -= 1
+    return False
+
+
+def project_next_action(value, work_unit=None):
     """Bound only the display projection; never modify authoritative state."""
     if not isinstance(value, str):
         raise ValueError("Next action must be text")
@@ -68,10 +105,7 @@ def project_next_action(value):
         return value, None
     # The explicit separator is a display boundary, not a resolution of old tasks.
     active, sep, remainder = value.partition("\n")
-    marker, marker_sep, history = remainder.partition("\n")
-    if (sep and marker_sep and history and len(active) <= 800
-            and re.match(r"^SESSION-\d+[：:]", active)
-            and re.fullmatch(r"原有NEXT(?:完整|（完整）|\(完整\))?保留[：:]", marker)):
+    if sep and navigation_boundary(active, remainder, work_unit):
         return (active,
                 {"mode": "ACTIVE_PREFIX_ONLY", "canonical_path": STATE,
                  "field": "highest_priority_next_action",
@@ -145,6 +179,8 @@ def compact_recovery_plan(plan):
 
 
 def resume(head, compact=False):
+    if not __debug__:
+        raise RuntimeError("run without -O to retain validation")
     assert re.fullmatch(r"[0-9a-f]{40}", head), "Use the full commit SHA identified on GitHub"
 
     def git(*args):
@@ -154,28 +190,36 @@ def resume(head, compact=False):
     assert resolved == head, "Expected a commit object"
     state = json.loads(git("cat-file", "blob", f"{head}:{STATE}"))
     opened = check_issues(state, json.loads(git("cat-file", "blob", f"{head}:{ISSUES}")))
-    tracked = set(git("ls-tree", "-rz", "--name-only", tree).decode().split("\0"))
-    required = set(REQUIRED) | {STUDY_METHOD, "docs/LONG-TERM-RESEARCH-VISION-R1.md",
+    tracked = {}
+    for record in git("ls-tree", "-rz", tree).decode().split("\0"):
+        if not record:
+            continue
+        metadata, path = record.split("\t", 1)
+        mode, kind, oid = metadata.split()
+        if mode in ("100644", "100755") and kind == "blob":
+            tracked[path] = oid
+    required = set(REQUIRED) | GOVERNANCE | {STUDY_METHOD, "docs/LONG-TERM-RESEARCH-VISION-R1.md",
                                 "docs/PROJECT-CONTINUITY-PROTOCOL-R2.md"}
     work = state["current_work_files"]
-    missing = sorted((required | set(work)) - tracked)
+    assert isinstance(work, list) and len(set(work)) == len(work), "Invalid work inventory"
+    missing = sorted((required | set(work)) - tracked.keys())
     assert not missing, "Missing pinned paths: " + ", ".join(missing[:10])
+    check_entry(git("cat-file", "blob", tracked[ENTRY]), tracked[POLICY])
 
     work_unit = state["last_completed_work_unit"]
     session_paths = current_session_paths(work_unit, work)
     if re.match(r"(?:STUDY|SESSION)-\d+(?:[-_]|$)", work_unit):
         assert session_paths, "Current numbered session has no matching path"
-    next_action, next_projection = project_next_action(state["highest_priority_next_action"])
+    next_action, next_projection = project_next_action(state["highest_priority_next_action"], work_unit)
     progress = state["statuses"]["joint_study"].split("; ")
     sequential = next((tag for tag in reversed(progress) if tag.startswith("BOOK_SEQUENTIAL_")), None)
     review = next((tag for tag in reversed(progress) if tag.startswith("C3_CUMULATIVE_")), None)
     stored_location = state["current_study_location"]
     location = load_pinned_location(stored_location, git, head)
     location_paths = {stored_location["archive_path"]} if isinstance(stored_location, dict) else set()
-    assert location_paths <= tracked, "Missing pinned location archive"
+    assert location_paths <= tracked.keys(), "Missing pinned location archive"
     binding_paths = sorted(required | {STATE, ISSUES} | set(session_paths) | location_paths)
-    bindings = {path: git("rev-parse", f"{head}:{path}").decode().strip()
-                for path in binding_paths}
+    bindings = {path: tracked[path] for path in binding_paths}
     plan = {
         "schema": "DALIUREN-CONTEXT-RECOVERY-R2",
         "authority": "DERIVED_ONLY",

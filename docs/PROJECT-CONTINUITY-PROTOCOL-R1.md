@@ -1,13 +1,11 @@
-# 大六壬项目连续性协议 R1 — 紧凑入口 R2.5（2026-12-14）
-用户启动语不变。远端 main 是唯一进度事实源。旧完整 R1 原字节保存在 [完整约束与历史](PROJECT-CONTINUITY-PROTOCOL-R1-FULL-20261214.md)，R2 详规在 [上下文治理](PROJECT-CONTINUITY-PROTOCOL-R2.md)。本入口仅替代启动取数方式；全部学术、质量、隐私、软件冻结、出版、复读及证据约束仍生效。不得删除旧约束或历史待办。
-**故障优先**：用户报告新对话首轮即截断；此前 R2.4 仍出现整篇协议和工具目录回显。本次将常用入口物理缩短，不称平台故障已修复。
-1. 首调用只精确匹配 GitHub fetch_file/fetch（已知名称直接调用），每次工具输出统一限幅：`const emit=v=>{const z=JSON.stringify(v);text(z.length<=3000?z:JSON.stringify({error:"OUTPUT_BUDGET_EXCEEDED",length:z.length}))};` 禁止其他 text、原始响应、全工具目录、原日志、完整大 JSON/tree；字符串只测长度或截取，不枚举索引。启动主动输出目标≤6000字符，非平台上限。
-2. 从远端获取 main 的实时 HEAD/tree、最近提交、开放 PR、精确 HEAD Actions；在工具层解析并投影必要标量、状态及变更。所有文件固定该 HEAD；不得将其他提交的 CI 当当前验收。读取同一 HEAD 的现有精确恢复回执（verify-foundation.yml 中 Emit exact-head bounded recovery receipt），工具层验证、投影，不回显完整日志。WORK 可运行 scripts/verify_project_state.py --resume-head <完整SHA>。
-3. 在工具层解析权威 docs/PROJECT-CURRENT-STATE-R1.json、tree、OPEN 台账，核对所有工作路径及开放问题身份、P0；保留完整 NEXT，按原 R2 的全文/尾部摘要、长度及首行验证回执。只返回版本、当前 SESSION 路径、当前行动、P0、共同研习/独立复读前沿的必要字段。仅以活动首行作导航，不将它冒充全部 NEXT；相关历史义务按主题分页取出。无回执或验证失败，按完整R1/R2对同一blob有界核查，不假称恢复通过。
-4. 章程、路线图、架构、数字来源、共同研习方法、长期愿景、来源及问题台账等按绑定blob变化与实际依赖核验，必要原文、P0、条件、反例、跨术数关联不得省略。历史会话、完整R1及R2只在需要时按行取；完整约束持续有效，不重复注入全文。启动有异常先保存事实、修复入口，不推进依赖未验收的研究。
-5. 在实质成果边界按原规范提交、读回、验收，保持状态与NEXT一致。研究单元按真实独立增量，不计治理文字；未通过门禁不宣称完成。不得将当前HEAD写进权威状态。用户报告的触发频率与已知工具输出异常单列；观察至少三个可比新对话，未知平台内部原因保持未知。
-固定启动语：继续《大六壬》项目：chinaneedM/daliuren-research，main。按 docs/PROJECT-CONTINUITY-PROTOCOL-R1.md 的远端最新规范恢复并继续推进。
-2026-12-14 用户明确：两项专项（上下文治理、长期方法演进）最高优先；实质研究/功能复原暂缓，保持各自NEXT，待用户确认恢复。按 [R3 总体设计与迁移计划](CROSS-PROJECT-CONTEXT-GOVERNANCE-R3.md) 的当前治理 NEXT 定向推进；不移动实质研究断点。其他项目独立适配。
-R3存储兼容：current_study_location 已改为归档引用对象；固定HEAD验原档及追加后缀，不全量回显。正常追加只改 append_suffix（保留分隔符），禁止覆盖对象或删历史；读写、回滚按[试点契约](CONTEXT-ARCHIVE-R3-PILOT.md)执行。活动义务未自动分类。
-R3紧凑回执仅展示：工具层比对完整R2、绑定、NEXT及归档摘要后使用；不以关键词命中判定历史义务完成。
+# 大六壬｜固定续接入口 R3（2026-12-14）
+
+继续《大六壬》项目：chinaneedM/daliuren-research，main。按 docs/PROJECT-CONTINUITY-PROTOCOL-R1.md 的远端最新规范恢复并继续推进。
+
+**当前先做上下文治理与长期持续优化。** 实质研究和功能暂停，用户明确恢复后再推进。研究 NEXT 留在权威状态，专项进度见[四项目约定及当前行动](CROSS-PROJECT-CONTEXT-GOVERNANCE-R3.md)末节。四仓各自验收，不共用进度。模型变化、文件变小或 CI 成功均不能证明平台问题已解决。
+
+1. 首调用直接用已知 GitHub 工具或仅精确匹配所需名称。在工具内解析，禁止回显目录、原日志、整树、状态或历史长串，禁止枚举字符串索引。所有主动输出经同一限幅出口，先按类型和字段白名单投影，序列化超过 3000 字符只报长度并按需分页。启动累计目标 6000 字符。必要原证据另行定向展开，不静默截断。
+2. 远端 main 唯一权威。现场定位完整 HEAD、tree、最近提交、开放 PR、该提交全部适用 Actions。固定该 SHA 读取 foundation-records 的 R2、R3 两行 JSON，在工具层核验。WORK 可用 `python -m scripts.context_resume --head <SHA> --receipts <R2文件> <R3文件>`。省略回执时仅本地复算。查验缺失、失败或分支变化须回到同一提交的权威文件复核，不借用旧 CI，不推进未验收的依赖。
+3. 同一树核对全部绑定、章程和实际依赖、工作路径、OPEN 身份和 P0、共同研习和独立复读前沿。校验完整 NEXT 长度及摘要、首行和历史尾部。首行只导航。历史义务用 `python -m scripts.context_next_r3 --head <SHA> --contains <词>` 定位，再按行和偏移取原文。未匹配不能判闭。研习位置按[归档契约](CONTEXT-ARCHIVE-R3-PILOT.md)核原档并只追加 append_suffix。NEXT 新行动按整行前置，保留原串。
+4. 依赖 blob 变化或有疑义时补读[完整 R1](PROJECT-CONTINUITY-PROTOCOL-R1-FULL-20261214.md)、[R2](PROJECT-CONTINUITY-PROTOCOL-R2.md)对应原文。所有学术、来源、隐私、权限、出版、复读、条件反例、跨术数、第三书和软件冻结门禁继续生效。实质边界及时提交、读回和验收，不把 HEAD 写入状态，治理不计研究单元。真实新对话观察与自动测试分开，未知保持未知。
 <!-- DALIUREN-RESUME-ENTRY-END -->

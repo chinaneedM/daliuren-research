@@ -31,10 +31,10 @@ def bounded(report):
     return report
 
 
-def inventory(value):
+def inventory(value, work_unit=None):
     if not isinstance(value, str):
         raise TypeError("NEXT must be text")
-    active, meta = project_next_action(value)
+    active, meta = project_next_action(value, work_unit)
     mode = meta["mode"] if meta else "FULL"
     lines = value.split("\n")
     return bounded({"schema": "R3-NEXT-INVENTORY-V1", "sha256": digest(value),
@@ -64,7 +64,7 @@ def page(value, *, query=None, start=1, limit=5):
         report = {"schema": "R3-NEXT-LOCATORS-V1", "source_sha256": digest(value),
                   "matches": len(matches), "start": start, "records": candidate,
                   "next": start + len(candidate) if start + len(candidate) <= len(matches) else None}
-        if len(encoded(report)) > MAX_OUTPUT:
+        if len(encoded(report)) + 51 > MAX_OUTPUT:
             break
         selected = candidate
     if not selected and start <= len(matches):
@@ -91,7 +91,7 @@ def segment(value, line, offset=0, count=MAX_SEGMENT):
                   "line": line, "line_sha256": digest(text), "line_codepoints": len(text),
                   "offset": offset, "end": end, "text": text[offset:end],
                   "next_offset": end if end < len(text) else None}
-        if len(encoded(report)) <= MAX_OUTPUT:
+        if len(encoded(report)) + 51 <= MAX_OUTPUT:
             return report
         if end <= offset:
             raise ValueError("segment cannot fit")
@@ -112,13 +112,14 @@ def main():
     args = parser.parse_args()
     def git(*argv):
         return subprocess.check_output(["git", "--no-replace-objects", "-C", str(ROOT), *argv])
-    value = read_state(git, args.head)[FIELD]
+    state = read_state(git, args.head)
+    value = state[FIELD]
     if args.line is not None:
         result = segment(value, args.line, args.offset)
     elif args.list or args.contains is not None:
         result = page(value, query=args.contains, start=args.start, limit=args.limit)
     else:
-        result = inventory(value)
+        result = inventory(value, state["last_completed_work_unit"])
     print(encoded(bounded(dict(result, head=args.head))))
 
 

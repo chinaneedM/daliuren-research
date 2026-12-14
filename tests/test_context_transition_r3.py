@@ -24,7 +24,8 @@ class ContextTransitionR3Tests(unittest.TestCase):
             state_path.parent.mkdir(parents=True)
 
             def commit(value, marker="unchanged"):
-                state_path.write_bytes(json.dumps({FIELD: value, "marker": marker},
+                state_path.write_bytes(json.dumps({FIELD: value, "marker": marker,
+                                                   "highest_priority_next_action": "未结"},
                                                   ensure_ascii=False).encode("utf-8"))
                 git("add", ".")
                 git("-c", "user.name=CI", "-c", "user.email=ci@example.invalid",
