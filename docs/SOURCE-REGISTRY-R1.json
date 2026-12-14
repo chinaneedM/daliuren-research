@@ -1380,6 +1380,32 @@
       "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
       "full_text_stored": false,
       "notes": "SESSION-2138：第4、5页定向打开六键，和殆知阁甲辰D10/D5、甲午D10有连续文本及疑似共同讹字相同；不计独立传本，未见图。"
+    },
+    {
+      "id": "DLR-SRC-0107",
+      "work_title": "御定星历考原（天乙贵人条）",
+      "author_attribution": "清代官方历书；本轮仅核在线录文，具体底本未独立核定",
+      "user_holds_physical": false,
+      "user_edition": "ELECTRONIC_CARRIER_EDITION_UNBOUND",
+      "source_class": "HISTORICAL_CLASSIC_ONLINE_TEXT",
+      "online_location": "https://www.shidianguji.com/book/SK1618/chapter/1jurstuq9gxs9",
+      "digital_status": "PUBLIC_ONLINE_TEXT_UNBOUND_TO_PRINT_IMAGE",
+      "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
+      "full_text_stored": false,
+      "notes": "SESSION-2155 L7–29曹氏、通书干合、歌及季节语，原影未核。"
+    },
+    {
+      "id": "DLR-SRC-0108",
+      "work_title": "钦定协纪辨方书（四库本卷七录文）",
+      "author_attribution": "清代官方历书；本轮仅核在线录文，具体底本未独立核定",
+      "user_holds_physical": false,
+      "user_edition": "ELECTRONIC_CARRIER_EDITION_UNBOUND",
+      "source_class": "HISTORICAL_CLASSIC_ONLINE_TEXT",
+      "online_location": "https://zh.wikisource.org/zh-hans/钦定协纪辨方书_(四库全书本)/卷07",
+      "digital_status": "PUBLIC_ONLINE_TEXT_UNBOUND_TO_PRINT_IMAGE",
+      "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
+      "full_text_stored": false,
+      "notes": "SESSION-2155 L131–142、158–159，蠡海集、曹氏、通书、考原引文与昼夜取用；原影未核。"
     }
   ],
   "external_witnesses": [
@@ -48449,6 +48475,50 @@
       "evidence_grade": "TEXT_TARGETED_READ",
       "facts_checked": "L6清代编校者批评大全仍沿俗例，先天贵人图未用，并援星历考原和协纪辨方书。",
       "limits": "编校者立场非预测效验；未核两书原条及原叶。",
+      "accessed_date": "2026-12-14",
+      "rights": "仅链接、定位及独立研究摘要"
+    },
+    {
+      "id": "DLR-WIT-3860",
+      "related_source": "DLR-SRC-0107",
+      "url": "https://www.shidianguji.com/book/SK1618/chapter/1jurstuq9gxs9",
+      "provider": "识典御定星历考原",
+      "evidence_grade": "TEXT_TARGETED_READ",
+      "facts_checked": "L7–29曹氏与通书两完整候选，取干合气为阳阴，另有冬至后旦昼、夏至后暮夜文字。",
+      "limits": "录文巳己混；未见原影，季节条件待核。",
+      "accessed_date": "2026-12-14",
+      "rights": "仅链接、定位及独立研究摘要"
+    },
+    {
+      "id": "DLR-WIT-3861",
+      "related_source": "DLR-SRC-0108",
+      "url": "https://zh.wikisource.org/zh-hans/钦定协纪辨方书_(四库全书本)/卷07",
+      "provider": "维基文库四库协纪卷七",
+      "evidence_grade": "TEXT_TARGETED_READ",
+      "facts_checked": "L131–142干合起例、曹氏、蠡海集转引，日出入界；L158–159择时昼阳夜阴、部分时辰兼占。",
+      "limits": "未见原叶；转引非直接源；不作预测效验。",
+      "accessed_date": "2026-12-14",
+      "rights": "仅链接、定位及独立研究摘要"
+    },
+    {
+      "id": "DLR-WIT-3862",
+      "related_source": "DLR-SRC-0007",
+      "url": "https://libokang.com/zh-hans/classics/liuren/essential-words-on-liuren/",
+      "provider": "Libo康立波国学粹言录文",
+      "evidence_grade": "TEXT_TARGETED_READ",
+      "facts_checked": "L407完整常用贵人表，卯申昼酉寅夜，地盘顺逆另列。",
+      "limits": "同著另一录文载体非独立传本。",
+      "accessed_date": "2026-12-14",
+      "rights": "仅链接、定位及独立研究摘要"
+    },
+    {
+      "id": "DLR-WIT-3863",
+      "related_source": "DLR-SRC-0004",
+      "url": "https://zh.wikisource.org/zh/六壬大全/1",
+      "provider": "维基文库大全卷一",
+      "evidence_grade": "TEXT_TARGETED_READ",
+      "facts_checked": "L2894–2924先后天贵神图及干合图说，末称近不用。",
+      "limits": "图录文字排版错位、未见图原刻，不统一课例起法。",
       "accessed_date": "2026-12-14",
       "rights": "仅链接、定位及独立研究摘要"
     }
