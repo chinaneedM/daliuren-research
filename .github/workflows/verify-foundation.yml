@@ -42,6 +42,13 @@ jobs:
           python -m scripts.context_archive_r3
           python -m scripts.context_location_index_r3
           python -m scripts.context_next_r3 --head "$GITHUB_SHA"
+      - name: Verify pre-0213 typed location without displaying historical content
+        run: |
+          boundary=653aa82dc7e9642a9054a86a9e537bbf874bedb5
+          if ! git cat-file -e "$boundary^{commit}" 2>/dev/null || ! git rev-parse --verify "$boundary^" >/dev/null 2>&1; then
+            git fetch --no-tags --depth=2 origin "$boundary"
+          fi
+          python -m scripts.context_pre0213 --head "$GITHUB_SHA"
       - name: Verify independent Tanyuan research replay
         run: |
           node scripts/research_tanyuan_720_audit.mjs --details

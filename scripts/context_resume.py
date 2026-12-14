@@ -69,6 +69,7 @@ def audit(head, remote=None):
                 "joint_reading", "assistant_review")},
             "receipts": "LOCAL_AND_SUPPLIED_MATCH" if remote is not None else "LOCAL_REPLAY_ONLY",
             "ci": "CHECK_EXACT_REMOTE_RUNS", "history": "RETAINED_CHECK_RELEVANT_PAGES",
+            "pre_0213": "HISTORICAL_ONLY_SEE_PILOT" if data["legacy_location_placeholder"] else None,
             "review": review}
 
 

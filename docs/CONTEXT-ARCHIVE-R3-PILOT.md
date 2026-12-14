@@ -49,3 +49,17 @@ CHAT手工读写契约（必须遵守）：固定最新HEAD获取状态；旧字
 
 ## 2026-12-14 CHAT 观察（SESSION-2138 后）
 用户报告新对话三小轮触发上下文；较此前首轮/两轮报告改善，未达到5–7轮目标，任务负载不完全可比，未证平台修复。基线 bfe6773874faf33afc084231290e67ad103704ae：精确HEAD CI成功，R3独立回执PASS（15绑定、2519路径、189 OPEN、1 P0；完整3242/紧凑1903字符）。本次CHAT初始误回显全GitHub工具目录；两个投影超限（3096、166131字符，后者因误含完整current_work_files），限幅拒绝生效；修正为路径计数及必要字段，不能把拒绝前长度当实际上下文用量。后续只直接调用已知工具，禁止目录回显、完整数组投影；不增加协议分支。用户端真实触发原因未知，继续观察可比新对话。研究NEXT SESSION-2139、全部历史义务及门禁不动。
+
+## 2026-12-14　SESSION-0213 前的研习位置
+
+历史日志首行的 `[object Object]` 不能还原为原对象。回查 [0212 时的状态](https://github.com/chinaneedM/daliuren-research/blob/9d6aa419db623009a064a57112395e4175b75b14/docs/PROJECT-CURRENT-STATE-R1.json) 与[其直接后继](https://github.com/chinaneedM/daliuren-research/blob/653aa82dc7e9642a9054a86a9e537bbf874bedb5/docs/PROJECT-CURRENT-STATE-R1.json)，确认 current_study_location 从 11 字段对象变为带占位符的 174 码点字符串。现有归档完整保留后者开头。原对象在前一提交，包含当时共同讨论位置、独立复读和准备记录。旧 next 与页码均属历史，不改变现今研究入口。
+
+只在需要历史原值时使用。浅克隆缺原对象时，先取这两个历史提交。以下命令在已核对远端的仓库运行，将 SHA 换为本次完整提交号。
+
+```sh
+git fetch --no-tags --depth=2 origin 653aa82dc7e9642a9054a86a9e537bbf874bedb5
+python -m scripts.context_pre0213 --head "$SHA"
+python -m scripts.context_pre0213 --head "$SHA" --field joint_discussion_frontier --offset 0
+```
+
+第一条 Python 命令只输出清单和校验结果。调取单字段按 next_offset 取完 fragment，拼接后按 UTF-8 校验 field_sha256，再解析一次 JSON，保留数值和嵌套对象类型。字段仍受原隐私与引用约束。固定两个 Git blob、同一父子链、对象规范化摘要和现行日志完整前缀，任一不匹配即停止使用该历史来源。无 Git 环境可用上方固定提交读取对应状态，工具内校验后按需取字段。日常恢复无需回显旧记录。旧档、追加后缀及现行权威状态均不重写。
