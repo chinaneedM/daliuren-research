@@ -80,6 +80,8 @@ class ContextLocationRefR3Tests(unittest.TestCase):
                 return subprocess.check_output(["git", "--no-replace-objects", "-C", tmp, *args],
                                                stderr=subprocess.DEVNULL)
             git("init")
+            git("config", "core.autocrlf", "true")
+            (root / ".gitattributes").write_bytes((ROOT / ".gitattributes").read_bytes())
             ref, raw = make_reference("甲\r\n乙😀")
             path = root / ref["archive_path"]
             path.parent.mkdir(parents=True)
@@ -87,6 +89,7 @@ class ContextLocationRefR3Tests(unittest.TestCase):
             git("add", ".")
             git("-c", "user.name=CI", "-c", "user.email=ci@example.invalid", "commit", "-m", "archive")
             head = git("rev-parse", "HEAD").decode().strip()
+            self.assertEqual(git("cat-file", "blob", f"{head}:{ref['archive_path']}"), raw)
             path.write_bytes(b"tampered working tree")
             self.assertEqual(load_pinned_location(ref, git, head), "甲\r\n乙😀")
             with self.assertRaises(ValueError):

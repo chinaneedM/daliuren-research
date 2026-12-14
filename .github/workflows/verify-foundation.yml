@@ -18,6 +18,19 @@ jobs:
         run: python scripts/verify_project_state.py
       - name: Emit exact-head bounded recovery receipt
         run: python scripts/verify_project_state.py --resume-head "$GITHUB_SHA"
+      - name: Verify R3 history transition on main
+        if: (github.event_name == 'push' && github.ref == 'refs/heads/main') || (github.event_name == 'pull_request' && github.base_ref == 'main')
+        env:
+          BASE_SHA: ${{ github.event.before || github.event.pull_request.base.sha }}
+        run: |
+          if [[ ! "$BASE_SHA" =~ ^[0-9a-f]{40}$ || "$BASE_SHA" == 0000000000000000000000000000000000000000 ]]; then
+            echo 'Missing valid previous commit; cannot verify history transition' >&2
+            exit 1
+          fi
+          if ! git cat-file -e "$BASE_SHA^{commit}" 2>/dev/null; then
+            git fetch --no-tags --depth=1 origin "$BASE_SHA"
+          fi
+          python -m scripts.context_transition_r3 --old-head "$BASE_SHA" --new-head "$GITHUB_SHA"
       - name: Audit R3 archive and location index (read-only)
         run: |
           python -m scripts.context_archive_r3
