@@ -152,8 +152,15 @@ def observations(rows):
     passed = [r for r in consecutive if r["first_complete"] is True and
               r["triggered"] is False and r["rounds"] is not None and r["rounds"] >= 3
               and r["overflow"] == 0 and r["ci"] == "success"]
+    # A completed dialogue can reach a useful round count and eventually hit its
+    # context limit. Keep this descriptive metric separate from clean acceptance.
+    known_rounds = [r["rounds"] for r in consecutive if r["rounds"] is not None]
     return {"observed": len(samples), "latest_comparable": len(consecutive),
             "meeting_target": len(passed), "window_met": len(passed) == 3,
+            "rounds_known": len(known_rounds),
+            "reached_3": sum(n >= 3 for n in known_rounds),
+            "reached_5": sum(n >= 5 for n in known_rounds),
+            "reached_7": sum(n >= 7 for n in known_rounds),
             "last": samples[-1]["id"] if samples else None,
             "scope": "RECORDED_SESSIONS_ONLY"}
 

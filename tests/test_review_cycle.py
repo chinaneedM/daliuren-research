@@ -101,6 +101,23 @@ class ReviewCycleTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             validate(after + records(dict(follow, fields={"rounds": 5})), after)
 
+    def test_round_reach_is_distinct_from_clean_acceptance(self):
+        rows = validate(records(sample(1, rounds=7, triggered=True),
+                                sample(2, rounds=5, overflow=1),
+                                sample(3, rounds=None, triggered=None)))
+        result = observations(rows)
+        self.assertEqual(result["rounds_known"], 2)
+        self.assertEqual(result["reached_3"], 2)
+        self.assertEqual(result["reached_5"], 2)
+        self.assertEqual(result["reached_7"], 1)
+        self.assertEqual(result["meeting_target"], 0)
+        self.assertFalse(result["window_met"])
+        other = sample(4, rounds=7)
+        other["cohort"]["mode"] = "different"
+        result = observations(validate(records(*rows, other)))
+        self.assertEqual(result["rounds_known"], 1)
+        self.assertEqual(result["reached_7"], 1)
+
     def test_soft_growth_and_hard_budget(self):
         self.assertEqual(alerts({"size": 124}, {"size": 100}), [])
         self.assertEqual(alerts({"size": 125}, {"size": 100}), ["size"])
