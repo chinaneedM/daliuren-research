@@ -1822,6 +1822,32 @@
       "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
       "full_text_stored": false,
       "notes": "四正差及夜半均摊解释，识典OCR，未核原影；作者馆目https://ctext.org/wiki.pl?if=gb&remap=gb&res=735272。"
+    },
+    {
+      "id": "DLR-SRC-0141",
+      "work_title": "潜研堂文集卷十四·答问十一",
+      "author_attribution": "清 钱大昕",
+      "user_holds_physical": false,
+      "user_edition": "数字载体，具体版本层待核",
+      "source_class": "HISTORICAL_PRIMARY_TEXT",
+      "online_location": "https://www.shidianguji.com/zh/book/SBCK290/chapter/SBCK290_59",
+      "digital_status": "PUBLIC_ONLINE_TEXT_UNBOUND_TO_ORIGINAL",
+      "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
+      "full_text_stored": false,
+      "notes": "分辨周岁及周天象限，明引梅氏骈枝；录文核读，未核钱氏原叶。"
+    },
+    {
+      "id": "DLR-SRC-0142",
+      "work_title": "历学骈枝卷四（历算全书卷二十四）",
+      "author_attribution": "清 梅文鼎",
+      "user_holds_physical": false,
+      "user_edition": "数字载体，具体版本层待核",
+      "source_class": "HISTORICAL_PRIMARY_TEXT",
+      "online_location": "https://www.shidianguji.com/zh/book/SK1538/chapter/1la134yy1lder",
+      "digital_status": "PUBLIC_ONLINE_TEXT_UNBOUND_TO_ORIGINAL",
+      "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
+      "full_text_stored": false,
+      "notes": "四库本数字图表局部核读；清代复原立成，非元代原表；完整版本谱系待核。"
     }
   ],
   "external_witnesses": [
@@ -51224,6 +51250,72 @@
       "accessed_date": "2026-12-15",
       "facts_checked": "PDF零基5、印48，1299木星算例用365.2425及1294年后诸应。",
       "limits": "现代研究原版，非元代原表。",
+      "rights": "仅链接、定位及独立研究摘要"
+    },
+    {
+      "id": "DLR-WIT-4072",
+      "related_source": "DLR-SRC-0141",
+      "url": "https://www.shidianguji.com/zh/book/SBCK290/chapter/SBCK290_59",
+      "provider": "识典古籍四部丛刊系录文",
+      "evidence_grade": "ONLINE_TEXT_TARGETED_READ",
+      "accessed_date": "2026-12-15",
+      "facts_checked": "L30：区分岁周91.310625和天周91.314375；盈缩限用岁周，黄赤变率用天周，明引梅氏。",
+      "limits": "后世解释，未直接回答四正加时定象度条；原叶未核。",
+      "rights": "仅链接、定位及独立研究摘要"
+    },
+    {
+      "id": "DLR-WIT-4073",
+      "related_source": "DLR-SRC-0141",
+      "url": "https://www.shidianguji.com/book/HY5255/chapter/1l1z9p471bs3u",
+      "provider": "识典古籍HY5255录文",
+      "evidence_grade": "ONLINE_TEXT_TARGETED_READ",
+      "accessed_date": "2026-12-15",
+      "facts_checked": "L732–775及777–830；两象限、古法日平行一度及定气度分命日分。",
+      "limits": "OCR存在缺字，不独立于钱氏著作。",
+      "rights": "仅链接、定位及独立研究摘要"
+    },
+    {
+      "id": "DLR-WIT-4074",
+      "related_source": "DLR-SRC-0142",
+      "url": "https://zh.wikisource.org/wiki/歷算全書_(四庫全書本)/卷二十四",
+      "provider": "维基文库四库本录文",
+      "evidence_grade": "ONLINE_TEXT_TARGETED_READ",
+      "accessed_date": "2026-12-15",
+      "facts_checked": "L133、137：本限加盈积/减缩积，所用岁周象限91.310625。",
+      "limits": "2.4014为简略写法，非两精确累计数；未核该注文原叶。",
+      "rights": "仅链接、定位及独立研究摘要"
+    },
+    {
+      "id": "DLR-WIT-4075",
+      "related_source": "DLR-SRC-0142",
+      "url": "https://www.shidianguji.com/zh/book/SK1538/chapter/1la134yy1lder",
+      "provider": "识典古籍四库本图表",
+      "evidence_grade": "ORIGINAL_SCAN_PAGE_TARGETED_READ",
+      "accessed_date": "2026-12-15",
+      "facts_checked": "章节L36图13，SK1538_figure_00416，冬表89日末行盈缩积24014.4161分、行度1。",
+      "limits": "局部图实际可读，版层仍待核；清代表。",
+      "rights": "仅链接、定位及独立研究摘要"
+    },
+    {
+      "id": "DLR-WIT-4076",
+      "related_source": "DLR-SRC-0142",
+      "url": "https://www.shidianguji.com/zh/book/SK1538/chapter/1la134yy1lder",
+      "provider": "识典古籍四库本图表",
+      "evidence_grade": "ORIGINAL_SCAN_PAGE_TARGETED_READ",
+      "accessed_date": "2026-12-15",
+      "facts_checked": "章节L38–39图26，SK1538_figure_00429，夏表94日末行盈缩积24013.5032分、行度1。",
+      "limits": "局部图实际可读，非高丽史原叶。",
+      "rights": "仅链接、定位及独立研究摘要"
+    },
+    {
+      "id": "DLR-WIT-4077",
+      "related_source": "DLR-SRC-0142",
+      "url": "https://www.shidianguji.com/zh/book/SK1538/chapter/1la134yy1lder",
+      "provider": "识典古籍四库本图表",
+      "evidence_grade": "ORIGINAL_SCAN_PAGE_TARGETED_READ",
+      "accessed_date": "2026-12-15",
+      "facts_checked": "章节L38图17，SK1538_figure_00420，夏表28日盈缩加分354.5101、行度0.964549。",
+      "limits": "直接支持计算候选，不能裁定高丽史录文或原版。",
       "rights": "仅链接、定位及独立研究摘要"
     }
   ]
