@@ -8,4 +8,5 @@
 5. 在实质成果边界按原规范提交、读回、验收，保持状态与NEXT一致。研究单元按真实独立增量，不计治理文字；未通过门禁不宣称完成。不得将当前HEAD写进权威状态。用户报告的触发频率与已知工具输出异常单列；观察至少三个可比新对话，未知平台内部原因保持未知。
 固定启动语：继续《大六壬》项目：chinaneedM/daliuren-research，main。按 docs/PROJECT-CONTINUITY-PROTOCOL-R1.md 的远端最新规范恢复并继续推进。
 跨项目上下文故障治理优先：按 [R3 总体设计与迁移计划](CROSS-PROJECT-CONTEXT-GOVERNANCE-R3.md) 的当前治理 NEXT 定向推进；不移动实质研究断点。其他项目独立适配。
+R3存储兼容：current_study_location 已改为归档引用对象；固定HEAD验原档及追加后缀，不全量回显。正常追加只改 append_suffix（保留分隔符），禁止覆盖对象或删历史；读写、回滚按[试点契约](CONTEXT-ARCHIVE-R3-PILOT.md)执行。活动义务未自动分类。
 <!-- DALIUREN-RESUME-ENTRY-END -->

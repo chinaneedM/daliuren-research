@@ -19,3 +19,9 @@
 ## 2026-12-14 第五步：Windows 字节保护及历史提交门禁
 基线 76f6f8faa40665e51dd826abc6ed5534edec971c，CI 49220162666：foundation 250项通过，其他三项成功，desktop-windows-runtime-parity 失败（job 151419711448，真实临时Git归档测试 archive byte length mismatch）。初步原因为 Windows Git 文本换行归一化；未直接取得旧runner配置值。新增归档路径 -text，并令临时Git测试显式 core.autocrlf=true、使用仓库属性、比较实际提交blob与原始字节；新CI验证跨平台修复，不宣称已通过。
 新增 scripts/context_transition_r3.py 与真实临时Git测试，检查两个精确提交的归档重建、历史原值为后继前缀；旧/新格式切换必须独立无损且其余状态字段不变。main push/目标main PR 在CI自动获取前一提交或PR base，精确验证到本次HEAD，失败不予CI验收。此为提交后端点检测，不是服务端pre-receive、不能保证阻止未验收写入，也不审计多提交中间状态；不更改分支保护。未来实际迁移仍须写入前校验及原子提交、读回与CI。原权威状态、SESSION-2134、189 OPEN及研究门禁未修改。下一步：先核验新CI包括Windows，再做实际归档候选及兼容人工写入契约；不得在失败门禁下迁移。
+
+## 2026-12-14 第六步：真实单字段存储迁移及CHAT兼容契约
+基线 dffb08df97e3b9fae2eefe6adc2084a6e5acc5a9，CI 49220523683 五作业成功，Linux及Windows维护运行时251项通过，跨平台修复及真实提交门禁通过。状态版本0.6.439，189 OPEN一致，P0 DLR-OPEN-0001，SESSION-2134 NEXT原样。
+将 current_study_location 的完整原值（809428 UTF-8字节、381867码点，SHA256 25e72a0d06ae17fac2a7a7bc34e610aec00709aad069ae9e569722836dc6d97b，1259行）放入内容寻址路径 docs/context-archive/location/25e72a0d06ae17fac2a7a7bc34e610aec00709aad069ae9e569722836dc6d97b.txt；原字段仅改为 R3-LOCATION-REFERENCE-V1 对象，append_suffix 初始为空。其余状态字段和值不变，原状态blob 7814d8a267e7646b36b302c4722b2b91a8484c68 仍在基线提交。此为存储分离，不声称已完成活动义务语义分类。所有历史义务、重复行、范围编号及未分类记录保持可检索。新状态文件预计 356489 UTF-8字节（实际以远端tree读回为准）。
+CHAT手工读写契约（必须遵守）：固定最新HEAD获取状态；旧字符串和新对象均由已验证统一读取语义解析。新对象必须先校验schema、内容寻址路径、归档精确UTF-8字节及SHA256、码点长度，重建原值+append_suffix；不得在模型输出全值。需要相关历史时按原值行/关键词/编号有界投影，核查当前SESSION及完整NEXT、P0和实际历史依赖；未分类不能视为已完成。正常新增记录仅在 append_suffix 末尾加原样字符串（调用者负责换行），不改变旧归档定位、旧后缀或其他历史；写入前核对新值前缀、状态其他变更及当前分支，原子提交并读回、验精确HEAD CI。重封存或回滚必须无损、独立且其余状态字段不变，旧归档不删；不得直接对对象做字符串拼接或覆盖。若任何校验、CI、手工兼容或读回失败，停止推进依赖研究，按旧基线精确恢复并前向纠错，禁止强制回退分支。程序外写入仍只能依靠协议+提交后CI，不能声称服务器拦截。
+本批为首个实际迁移；新CI及真实CHAT稳定性均待验。无研究单元或开放问题变化，其他仓库未写入。
