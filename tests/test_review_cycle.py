@@ -64,6 +64,43 @@ class ReviewCycleTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 validate(invalid)
 
+    def test_late_observation_fills_keep_original_order_and_count(self):
+        first = sample(1, rounds=None, triggered=None)
+        update = dict(kind="observation_update", id="fill-1", head=first["head"],
+                      sample=first["id"], previous=first["id"],
+                      fields={"rounds": 4, "triggered": False}, evidence="SYNTHETIC TEST ONLY")
+        old = records(first, sample(2), sample(3))
+        self.assertFalse(observations(validate(old))["window_met"])
+        rows = validate(old + records(update), old)
+        scored = observations(rows)
+        self.assertEqual(scored["observed"], 3)
+        self.assertEqual(scored["last"], "synthetic-3")
+        self.assertTrue(scored["window_met"])
+        self.assertIsNone(rows[0]["rounds"])
+
+    def test_late_observation_fill_cannot_rewrite_or_fabricate_sample(self):
+        first = sample(1, rounds=None, triggered=None)
+        base = records(first)
+        update = dict(kind="observation_update", id="fill-1", head=first["head"],
+                      sample=first["id"], previous=first["id"],
+                      fields={"rounds": 4}, evidence="SYNTHETIC TEST ONLY")
+        for change in ({"sample": "absent"}, {"previous": "absent"}, {"head": "b" * 40},
+                       {"fields": {"overflow": 1}}, {"fields": {"rounds": None}},
+                       {"fields": {"rounds": True}}, {"fields": {"ci": "success"}},
+                       {"fields": {"rounds": 4, "cohort": {}}}, {"fields": {}},
+                       {"evidence": ""}):
+            with self.subTest(**change), self.assertRaises(ValueError):
+                validate(base + records(dict(update, **change)), base)
+        after = base + records(update)
+        follow = dict(update, id="fill-2", previous="fill-1", fields={"triggered": True})
+        rows = validate(after + records(follow), after)
+        self.assertEqual(observations(rows)["observed"], 1)
+        self.assertEqual(observations(rows)["meeting_target"], 0)
+        with self.assertRaises(ValueError):
+            validate(after + records(dict(follow, previous=first["id"])), after)
+        with self.assertRaises(ValueError):
+            validate(after + records(dict(follow, fields={"rounds": 5})), after)
+
     def test_soft_growth_and_hard_budget(self):
         self.assertEqual(alerts({"size": 124}, {"size": 100}), [])
         self.assertEqual(alerts({"size": 125}, {"size": 100}), ["size"])

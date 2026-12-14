@@ -18,6 +18,8 @@ OBSERVATION = COMMON | {
     "visible_chars", "overflow", "saved", "rework", "ci", "evidence"
 }
 PROFILE = {"model", "mode", "method", "workload", "scope"}
+OBSERVATION_UPDATE = COMMON | {"sample", "previous", "fields", "evidence"}
+FILLABLE = {"first_complete", "triggered", "rounds", "calls", "visible_chars", "overflow", "saved", "rework"}
 
 
 def require(condition, reason):
@@ -86,11 +88,31 @@ def validate_observation(row):
         require(row["rounds"] in (0, None), "inconsistent first turn")
 
 
+def apply_observation_update(row, samples, revisions):
+    require(set(row) == OBSERVATION_UPDATE, "invalid observation update")
+    sample = row["sample"]
+    require(matches(ID, sample) and sample in samples, "unknown observation sample")
+    require(row["previous"] == revisions[sample], "stale observation revision")
+    original = samples[sample]
+    require(row["head"] == original["head"], "observation head changed")
+    require(label(row["evidence"]), "observation update needs evidence")
+    fields = row["fields"]
+    require(type(fields) is dict and bool(fields) and fields.keys() <= FILLABLE,
+            "invalid observation update fields")
+    require(all(original[k] is None and v is not None for k, v in fields.items()),
+            "only fill unknown observation fields")
+    updated = dict(original, **fields)
+    validate_observation(updated)
+    samples[sample] = updated
+    revisions[sample] = row["id"]
+
+
 def validate(raw, previous=b"", paths=None):
     require(raw.startswith(previous), "review history rewritten")
     rows = parse(raw)
     old = len(parse(previous))
     seen, latest = set(), {}
+    samples, revisions = {}, {}
     for i, row in enumerate(rows):
         require(matches(ID, row.get("id")) and row["id"] not in seen, "duplicate or missing record id")
         seen.add(row["id"])
@@ -101,6 +123,10 @@ def validate(raw, previous=b"", paths=None):
                 require(set(row["evidence"]) <= paths, "new evidence path missing")
         elif row.get("kind") == "observation":
             validate_observation(row)
+            samples[row["id"]] = row
+            revisions[row["id"]] = row["id"]
+        elif row.get("kind") == "observation_update":
+            apply_observation_update(row, samples, revisions)
         else:
             raise ValueError("unknown record type")
         bounded(row)
@@ -108,7 +134,14 @@ def validate(raw, previous=b"", paths=None):
 
 
 def observations(rows):
-    samples = [r for r in rows if r["kind"] == "observation"]
+    by_sample, revisions = {}, {}
+    for row in rows:
+        if row["kind"] == "observation":
+            by_sample[row["id"]] = row
+            revisions[row["id"]] = row["id"]
+        elif row["kind"] == "observation_update":
+            apply_observation_update(row, by_sample, revisions)
+    samples = list(by_sample.values())
     consecutive = []
     for row in reversed(samples):
         if row["cohort"] != samples[-1]["cohort"] or "unknown" in row["cohort"].values():
