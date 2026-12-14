@@ -18,6 +18,10 @@ jobs:
         run: python scripts/verify_project_state.py
       - name: Emit exact-head bounded recovery receipt
         run: python scripts/verify_project_state.py --resume-head "$GITHUB_SHA"
+      - name: Audit R3 archive and location index (read-only)
+        run: |
+          python -m scripts.context_archive_r3
+          python -m scripts.context_location_index_r3
       - name: Verify independent Tanyuan research replay
         run: |
           node scripts/research_tanyuan_720_audit.mjs --details
