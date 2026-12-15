@@ -10,6 +10,23 @@ from scripts.verify_project_state import ENTRY, ROOT, STATE
 
 RECORDS = "docs/continuity/review-r3.jsonl"
 LIMITS = "docs/continuity/checkpoint-r3.json"
+REJECTED_BASE = "b71e99fe6837dcdea0e295754afa2ee74b668638"
+REJECTED_ROW = "docs/continuity/repairs/20261215-chat-04-rejected-row.jsonl"
+
+
+def repair_rejected_base(base, old, raw, archived):
+    """One exact failed transition only; keep all previously accepted bytes."""
+    require(base == REJECTED_BASE, "not the rejected base")
+    require(old.endswith(b"\n"), "incomplete rejected record")
+    prefix, line = old[:-1].rsplit(b"\n", 1)
+    require(archived == line + b"\n", "rejected original must be archived verbatim")
+    row = json.loads(line)
+    require(row["id"] == "dlr-20261215-chat-04" and row["kind"] == "observation"
+            and row["saved"] is True and line.count(b'"saved":true') == 1,
+            "unexpected rejected row")
+    corrected = prefix + b"\n" + line.replace(b'"saved":true', b'"saved":1') + b"\n"
+    require(raw == corrected, "only the rejected saved count may change")
+    return corrected
 
 
 def git(*args):
@@ -56,6 +73,8 @@ def load(head, base=None, draft=b""):
             old = read(before, RECORDS)
     raw = read(blobs, RECORDS)
     # On first admission require real evidence paths. Later moves do not invalidate history.
+    if base == REJECTED_BASE:
+        old = repair_rejected_base(base, old, raw, read(blobs, REJECTED_ROW))
     rows = validate(raw + draft, old if base else raw, set(blobs))
     require(bool(rows), "empty review history")
     if base and LIMITS in before and blobs[LIMITS] != before[LIMITS]:

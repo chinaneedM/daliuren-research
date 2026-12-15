@@ -1,6 +1,6 @@
 import unittest
 
-from scripts.context_review import RECORDS, ROOT, alerts
+from scripts.context_review import RECORDS, ROOT, REJECTED_BASE, alerts, repair_rejected_base
 from scripts.review_cycle import bounded, observations, parse, validate
 
 
@@ -21,6 +21,24 @@ def records(*rows):
 class ReviewCycleTests(unittest.TestCase):
     def setUp(self):
         self.initial = parse((ROOT / RECORDS).read_bytes())[0]
+
+    def test_exact_rejected_observation_repair(self):
+        original = b'{"kind":"observation","id":"dlr-20261215-chat-04","saved":true}\n'
+        prefix = records(self.initial)
+        old = prefix + original
+        fixed = prefix + original.replace(b'"saved":true', b'"saved":1')
+        self.assertEqual(repair_rejected_base(REJECTED_BASE, old, fixed, original), fixed)
+        for base, new, archived in [
+            ("a" * 40, fixed, original),
+            (REJECTED_BASE, fixed + original, original),
+            (REJECTED_BASE, fixed.replace(b'"saved":1', b'"saved":2'), original),
+            (REJECTED_BASE, fixed[1:], original),
+            (REJECTED_BASE, fixed, b"wrong"),
+        ]:
+            with self.assertRaises(ValueError):
+                repair_rejected_base(base, old, new, archived)
+        with self.assertRaises(ValueError):
+            validate(records(sample(7, saved=True)))
 
     def test_history_and_distinct_topics(self):
         old = records(self.initial)
