@@ -3070,6 +3070,58 @@
       "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
       "full_text_stored": false,
       "notes": "SESSION-2336：检索摘要称北京大学图书馆藏，未独立核官方馆目，直开失败。"
+    },
+    {
+      "id": "DLR-SRC-0237",
+      "work_title": "增訂六壬秘笈（1941年馆藏扫描目录）",
+      "author_attribution": "韋千里著述",
+      "user_holds_physical": false,
+      "user_edition": "馆藏扫描目录，未核原页",
+      "source_class": "HISTORICAL_CLASSIC_ONLINE_TEXT",
+      "online_location": "https://commons.wikimedia.org/wiki/File:NLC416-07jh011638-5284_%E5%A2%9E%E8%A8%82%E5%85%AD%E5%A3%AC%E7%A7%98%E7%AC%88.pdf",
+      "digital_status": "PUBLIC_ONLINE_TEXT_UNBOUND_TO_ORIGINAL",
+      "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
+      "full_text_stored": false,
+      "notes": "SESSION-2337：馆藏扫描目录，未核原页；仅作传播史定位，不作术理有效性证明。"
+    },
+    {
+      "id": "DLR-SRC-0238",
+      "work_title": "壬學述古（1995年合刊与现代再版）",
+      "author_attribution": "曹仁麟述",
+      "user_holds_physical": false,
+      "user_edition": "现代合刊书目，初刊不明",
+      "source_class": "HISTORICAL_CLASSIC_ONLINE_TEXT",
+      "online_location": "https://swfc.com.tw/products_detail/1642.htm",
+      "digital_status": "PUBLIC_ONLINE_TEXT_UNBOUND_TO_ORIGINAL",
+      "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
+      "full_text_stored": false,
+      "notes": "SESSION-2337：现代合刊书目，初刊不明；仅作传播史定位，不作术理有效性证明。"
+    },
+    {
+      "id": "DLR-SRC-0239",
+      "work_title": "六壬金鉸剪（未绑定底本转录）",
+      "author_attribution": "徐養浩著、陳維輝訂",
+      "user_holds_physical": false,
+      "user_edition": "电子转录，底本暂缺",
+      "source_class": "HISTORICAL_CLASSIC_ONLINE_TEXT",
+      "online_location": "https://ctext.org/wiki.pl?if=gb&remap=gb&res=353106",
+      "digital_status": "PUBLIC_ONLINE_TEXT_UNBOUND_TO_ORIGINAL",
+      "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
+      "full_text_stored": false,
+      "notes": "SESSION-2337：电子转录，底本暂缺；仅作传播史定位，不作术理有效性证明。"
+    },
+    {
+      "id": "DLR-SRC-0240",
+      "work_title": "大六壬的古天文學原理及心智哲學機理研究（上下）",
+      "author_attribution": "冉景中",
+      "user_holds_physical": false,
+      "user_edition": "现代研究专著书目，未读正文",
+      "source_class": "HISTORICAL_CLASSIC_ONLINE_TEXT",
+      "online_location": "https://www.huamulan.tw/index.php?c=VolumnAction&editionNo=216&publishNo=4",
+      "digital_status": "PUBLIC_ONLINE_TEXT_UNBOUND_TO_ORIGINAL",
+      "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
+      "full_text_stored": false,
+      "notes": "SESSION-2337：现代研究专著书目，未读正文；仅作传播史定位，不作术理有效性证明。"
     }
   ],
   "external_witnesses": [
@@ -58103,6 +58155,105 @@
       "evidence_grade": "SEARCH_INDEX_ONLY",
       "facts_checked": "摘要著录徐昂一卷、民国38年南通翰墨林书局铅印、北大馆藏。",
       "limits": "直开失败，尚非北大官方馆目或原影。",
+      "accessed_date": "2026-12-15",
+      "rights": "仅链接、定位及独立研究摘要"
+    },
+    {
+      "id": "DLR-WIT-4584",
+      "related_source": "DLR-SRC-0018",
+      "url": "https://academic.oup.com/view-large/322381697",
+      "provider": "Oxford Academic 论文表1",
+      "evidence_grade": "SECONDARY_CATALOG_ONLY",
+      "facts_checked": "表1据1929-11-29《新闻报》中西书局广告列蒋问天《六壬学讲义书六壬钥》。",
+      "limits": "学术转录而非报纸原影，广告证传播不证销量、初版或师承。",
+      "accessed_date": "2026-12-15",
+      "rights": "仅链接、定位及独立研究摘要"
+    },
+    {
+      "id": "DLR-WIT-4585",
+      "related_source": "DLR-SRC-0237",
+      "url": "https://commons.wikimedia.org/wiki/File:NLC416-07jh011638-5284_%E5%A2%9E%E8%A8%82%E5%85%AD%E5%A3%AC%E7%A7%98%E7%AC%88.pdf",
+      "provider": "Wikimedia Commons转载NLC目录",
+      "evidence_grade": "CATALOG_ONLY",
+      "facts_checked": "目录著录上海韦氏命苑总发行、民国30年（1941）、五卷；扫描对象422页。",
+      "limits": "原PDF打开失败，未查版权页；不可将目录年当初刊，也不能自动等同1942重印底本。",
+      "accessed_date": "2026-12-15",
+      "rights": "仅链接、定位及独立研究摘要"
+    },
+    {
+      "id": "DLR-WIT-4586",
+      "related_source": "DLR-SRC-0235",
+      "url": "https://store.showwe.tw/books.aspx?b=3493",
+      "provider": "秀威书店",
+      "evidence_grade": "CATALOG_ONLY",
+      "facts_checked": "新修订版简介称据1942年虚白庐藏本，原名六壬秘笈，后用占卜讲义题名。",
+      "limits": "出版者说明，非独立1942原页或改名年份。",
+      "accessed_date": "2026-12-15",
+      "rights": "仅链接、定位及独立研究摘要"
+    },
+    {
+      "id": "DLR-WIT-4587",
+      "related_source": "DLR-SRC-0238",
+      "url": "https://swfc.com.tw/products_detail/1642.htm",
+      "provider": "新文豐出版公司",
+      "evidence_grade": "CATALOG_ONLY",
+      "facts_checked": "1995-06-01合刊壬学述古与大六壬探原，精装ISBN9571714380，珍本术数42。",
+      "limits": "合刊日期不是民国初刊日期。",
+      "accessed_date": "2026-12-15",
+      "rights": "仅链接、定位及独立研究摘要"
+    },
+    {
+      "id": "DLR-WIT-4588",
+      "related_source": "DLR-SRC-0238",
+      "url": "https://ge.nii.ac.jp/ncid/BA65301210",
+      "provider": "CiNii馆目检索",
+      "evidence_grade": "SEARCH_INDEX_ONLY",
+      "facts_checked": "BA65301210，1995.6新文豐，原本责任曹仁麟述，东京大学馆藏线索。",
+      "limits": "直开失败，待馆目原记录复核。",
+      "accessed_date": "2026-12-15",
+      "rights": "仅链接、定位及独立研究摘要"
+    },
+    {
+      "id": "DLR-WIT-4589",
+      "related_source": "DLR-SRC-0238",
+      "url": "https://isbn.ncl.edu.tw/NEW_ISBNNet/main_DisplayRecord_Popup.php?KeepThis=true&Pact=view&Pkey=1141117%2A0154&TB_iframe=true&height=480&width=780",
+      "provider": "台湾国家图书馆ISBN平台",
+      "evidence_grade": "CATALOG_ONLY",
+      "facts_checked": "ISBN9786267821206，172页，2026-06，已送存；目录包括本原、课传、占法。",
+      "limits": "送存为现代版本事实，不证明民国原本年代或术理。",
+      "accessed_date": "2026-12-15",
+      "rights": "仅链接、定位及独立研究摘要"
+    },
+    {
+      "id": "DLR-WIT-4590",
+      "related_source": "DLR-SRC-0238",
+      "url": "https://klccab.ebook.hyread.com.tw/bookDetail.jsp?id=23281",
+      "provider": "基隆市文化观光局HyRead",
+      "evidence_grade": "CATALOG_ONLY",
+      "facts_checked": "心一堂版简介称曹氏整理所藏黄帝龙首金匮玉衢经。",
+      "limits": "现代简介，古钞本身份及文字依赖未见实物。",
+      "accessed_date": "2026-12-15",
+      "rights": "仅链接、定位及独立研究摘要"
+    },
+    {
+      "id": "DLR-WIT-4591",
+      "related_source": "DLR-SRC-0239",
+      "url": "https://ctext.org/wiki.pl?chapter=612616&if=en",
+      "provider": "中国哲学书电子化计划",
+      "evidence_grade": "ONLINE_TEXT_TARGETED_READ",
+      "facts_checked": "电子文本题署徐养浩著陈维辉订；版本字段暂缺。",
+      "limits": "仅转录题署，不证初刊、年代、作者真实身份。",
+      "accessed_date": "2026-12-15",
+      "rights": "仅链接、定位及独立研究摘要"
+    },
+    {
+      "id": "DLR-WIT-4592",
+      "related_source": "DLR-SRC-0240",
+      "url": "https://www.huamulan.tw/index.php?c=VolumnAction&editionNo=216&publishNo=4",
+      "provider": "花木蘭文化事業公司",
+      "evidence_grade": "CATALOG_ONLY",
+      "facts_checked": "中国学术思想研究辑刊二九编14、15册，ISBN9789864857166及9789864857173。",
+      "limits": "只定位学术出版，不证书内天文或哲学主张。",
       "accessed_date": "2026-12-15",
       "rights": "仅链接、定位及独立研究摘要"
     }
