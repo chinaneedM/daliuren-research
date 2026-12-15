@@ -2082,6 +2082,45 @@
       "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
       "full_text_stored": false,
       "notes": "政和二年至重和元年20条明确书朔，含政和七年十二月干支疑误"
+    },
+    {
+      "id": "DLR-SRC-0161",
+      "work_title": "宋史·卷20（徽宗本纪二）",
+      "author_attribution": "传统史籍编纂",
+      "user_holds_physical": false,
+      "user_edition": "在线录文，原影未核",
+      "source_class": "HISTORICAL_CLASSIC_ONLINE_TEXT",
+      "online_location": "https://zh.wikisource.org/wiki/宋史/卷020",
+      "digital_status": "PUBLIC_ONLINE_TEXT_UNBOUND_TO_ORIGINAL",
+      "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
+      "full_text_stored": false,
+      "notes": "崇宁四年至政和元年明确书朔及纪元历颁布"
+    },
+    {
+      "id": "DLR-SRC-0162",
+      "work_title": "古今图书集成·庶徵典卷50",
+      "author_attribution": "传统史籍编纂",
+      "user_holds_physical": false,
+      "user_edition": "在线录文，原影未核",
+      "source_class": "HISTORICAL_CLASSIC_ONLINE_TEXT",
+      "online_location": "https://zh.wikisource.org/zh-hant/欽定古今圖書集成/曆象彙編/庶徵典/第050卷",
+      "digital_status": "PUBLIC_ONLINE_TEXT_UNBOUND_TO_ORIGINAL",
+      "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
+      "full_text_stored": false,
+      "notes": "明示转引宋史本纪"
+    },
+    {
+      "id": "DLR-SRC-0163",
+      "work_title": "宋史新编·天文",
+      "author_attribution": "传统史籍编纂",
+      "user_holds_physical": false,
+      "user_edition": "在线录文，原影未核",
+      "source_class": "HISTORICAL_CLASSIC_ONLINE_TEXT",
+      "online_location": "https://www.shidianguji.com/zh/book/HY2120/chapter/1mbcpgfgsda12",
+      "digital_status": "PUBLIC_ONLINE_TEXT_UNBOUND_TO_ORIGINAL",
+      "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
+      "full_text_stored": false,
+      "notes": "妖星段，仅系月朔，未载干支"
     }
   ],
   "external_witnesses": [
@@ -55135,6 +55174,50 @@
       "evidence_grade": "CALENDAR_CORROBORATION_NOT_PRIMARY_HISTORICAL_SOURCE",
       "facts_checked": "L2761–2890：1112–1119月序、1117十二月甲寅",
       "limits": "仅定位及疑误候选的二级支持，非官历原本",
+      "accessed_date": "2026-12-15",
+      "rights": "仅链接、定位及独立研究摘要"
+    },
+    {
+      "id": "DLR-WIT-4404",
+      "related_source": "DLR-SRC-0161",
+      "url": "https://zh.wikisource.org/wiki/宋史/卷020",
+      "provider": "维基文库点校录文",
+      "evidence_grade": "ONLINE_TEXT_TARGETED_READ",
+      "facts_checked": "L135–326：17明确书朔；L171颁历、L175/183预报未亏、L210/226/290日食",
+      "limits": "颁布非生效日，不计追算为官历",
+      "accessed_date": "2026-12-15",
+      "rights": "仅链接、定位及独立研究摘要"
+    },
+    {
+      "id": "DLR-WIT-4405",
+      "related_source": "DLR-SRC-0125",
+      "url": "https://www.chengxua.com/lishi/LiaoJinYuan_calendars_simp.html",
+      "provider": "宋辽金元朔闰异同表",
+      "evidence_grade": "CALENDAR_CORROBORATION_NOT_PRIMARY_HISTORICAL_SOURCE",
+      "facts_checked": "L2644–2773、2844–2873月序",
+      "limits": "现代整理，仅定位及二级对照",
+      "accessed_date": "2026-12-15",
+      "rights": "仅链接、定位及独立研究摘要"
+    },
+    {
+      "id": "DLR-WIT-4406",
+      "related_source": "DLR-SRC-0162",
+      "url": "https://zh.wikisource.org/zh-hant/欽定古今圖書集成/曆象彙編/庶徵典/第050卷",
+      "provider": "维基文库录文",
+      "evidence_grade": "ONLINE_TEXT_TARGETED_READ",
+      "facts_checked": "L240–241政和七年星变引戊申朔",
+      "limits": "明确转引本纪，不独立",
+      "accessed_date": "2026-12-15",
+      "rights": "仅链接、定位及独立研究摘要"
+    },
+    {
+      "id": "DLR-WIT-4407",
+      "related_source": "DLR-SRC-0163",
+      "url": "https://www.shidianguji.com/zh/book/HY2120/chapter/1mbcpgfgsda12",
+      "provider": "识典古籍录文",
+      "evidence_grade": "ONLINE_TEXT_TARGETED_READ",
+      "facts_checked": "L71–73政和七年十二月朔妖星",
+      "limits": "未载干支，非校正证据",
       "accessed_date": "2026-12-15",
       "rights": "仅链接、定位及独立研究摘要"
     }
