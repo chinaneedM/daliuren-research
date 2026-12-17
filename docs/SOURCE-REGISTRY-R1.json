@@ -4812,6 +4812,45 @@
       "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
       "full_text_stored": false,
       "notes": "SESSION-2382：辛巳日相同课盘四例的载体、出处及原文/现代解释分层。"
+    },
+    {
+      "id": "DLR-SRC-0371",
+      "work_title": "大六壬探原·凡例及参考书目（玄学原文录文）",
+      "author_attribution": "传袁树珊；平台录文底本未核",
+      "user_holds_physical": false,
+      "user_edition": "在线录文，未核底本",
+      "source_class": "HISTORICAL_PRIMARY_TEXT",
+      "online_location": "https://dclef.com/xuanxuedocs/%E5%A4%A7%E5%85%AD%E5%A3%AC%E6%8E%A2%E5%8E%9F/000%E5%87%A1%E4%BE%8B.html",
+      "digital_status": "PUBLIC_ONLINE_TEXT_UNBOUND_TO_ORIGINAL",
+      "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
+      "full_text_stored": false,
+      "notes": "SESSION-2383：L825–915；直接取舍和引用边、稿刊纪年；文字异形保留。"
+    },
+    {
+      "id": "DLR-SRC-0372",
+      "work_title": "六壬类聚四卷（东京大学东洋文化研究所藏1862候选刊本）",
+      "author_attribution": "纪大奎辑著，定州杨照藜素园校刊",
+      "user_holds_physical": false,
+      "user_edition": "CiNii BB19214725，四册；仅馆藏目录",
+      "source_class": "HISTORICAL_PRIMARY_TEXT",
+      "online_location": "https://ci.nii.ac.jp/ncid/BB19214725",
+      "digital_status": "PUBLIC_ONLINE_TEXT_UNBOUND_TO_ORIGINAL",
+      "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
+      "full_text_stored": false,
+      "notes": "SESSION-2383：馆录封面壬戌及校刊，缺叶重叶乱叶；并非名古屋藏本的同一物理对象。"
+    },
+    {
+      "id": "DLR-SRC-0373",
+      "work_title": "一字诀玉连环·毕法集览·壬学琐记（2014合刊校订序转载）",
+      "author_attribution": "现代校订序署庄圆；古书分别传徐次宾、程树勋",
+      "user_holds_physical": false,
+      "user_edition": "网页转载现代校订序，底本原叶未见",
+      "source_class": "MODERN_SECONDARY_COMMENTARY",
+      "online_location": "https://wsdoc.cn/article.asp?id=904",
+      "digital_status": "PUBLIC_ONLINE_TEXT_UNBOUND_TO_ORIGINAL",
+      "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
+      "full_text_stored": false,
+      "notes": "SESSION-2383：序称2014合刊；嘉庆1811稿及同治1872许凤歧抄本与袁氏著录刊本须区分。"
     }
   ],
   "external_witnesses": [
@@ -62991,6 +63030,83 @@
       "evidence_grade": "ONLINE_TEXT_TARGETED_READ",
       "facts_checked": "L2030–2039崇正丙子陆金吾问陈东明出师标指南，盘同，只有辛卯时未明月将。",
       "limits": "不能从盘倒推后冒称原文明载月将；不据汇选判指南版本。",
+      "accessed_date": "2026-12-18",
+      "rights": "仅链接、定位及独立研究摘要"
+    },
+    {
+      "id": "DLR-WIT-4870",
+      "related_source": "DLR-SRC-0371",
+      "url": "https://dclef.com/xuanxuedocs/%E5%A4%A7%E5%85%AD%E5%A3%AC%E6%8E%A2%E5%8E%9F/000%E5%87%A1%E4%BE%8B.html",
+      "provider": "玄学原文",
+      "evidence_grade": "ONLINE_TEXT_TARGETED_READ",
+      "facts_checked": "L839–853：袁氏分别论涉害、月将、贵人及课体，对寻原部分规则批评、部分采用。",
+      "limits": "网络录文；不等于袁氏原刊；学术评价不等于算法或效验定论。",
+      "accessed_date": "2026-12-18",
+      "rights": "仅链接、定位及独立研究摘要"
+    },
+    {
+      "id": "DLR-WIT-4871",
+      "related_source": "DLR-SRC-0371",
+      "url": "https://dclef.com/xuanxuedocs/%E5%A4%A7%E5%85%AD%E5%A3%AC%E6%8E%A2%E5%8E%9F/000%E5%87%A1%E4%BE%8B.html",
+      "provider": "玄学原文",
+      "evidence_grade": "ONLINE_TEXT_TARGETED_READ",
+      "facts_checked": "L884–915：清代诸家参考书目及稿、抄、刊纪年；张鋐1800稿/1886刊；张纯照1810刊；程氏1811稿/1872刊。",
+      "limits": "同载体非独立原本；待对照各本序跋，不能据年份裁初刻。",
+      "accessed_date": "2026-12-18",
+      "rights": "仅链接、定位及独立研究摘要"
+    },
+    {
+      "id": "DLR-WIT-4872",
+      "related_source": "DLR-SRC-0372",
+      "url": "https://ci.nii.ac.jp/ncid/BB19214725",
+      "provider": "CiNii Books",
+      "evidence_grade": "CATALOG_TARGETED_READ",
+      "facts_checked": "L108–174、186–189：东京大学馆藏四卷四册，封面壬戌新镌、卷首杨照藜素园校刊；卷3缺28叶、35叶重、51–52乱。",
+      "limits": "目录转述原物特征，1862为著录推定，未目验封面或正文。",
+      "accessed_date": "2026-12-18",
+      "rights": "仅链接、定位及独立研究摘要"
+    },
+    {
+      "id": "DLR-WIT-4873",
+      "related_source": "DLR-SRC-0362",
+      "url": "https://ci.nii.ac.jp/ncid/BA60349730?l=en",
+      "provider": "CiNii Books",
+      "evidence_grade": "CATALOG_TARGETED_READ",
+      "facts_checked": "L115–121、134–166：1997年4月《六壬集成》第一册含类聚四卷及其余五种作品；722页。",
+      "limits": "现代合刊书目；未核底本与拼配，不等同国图06575旧钞本。",
+      "accessed_date": "2026-12-18",
+      "rights": "仅链接、定位及独立研究摘要"
+    },
+    {
+      "id": "DLR-WIT-4874",
+      "related_source": "DLR-SRC-0373",
+      "url": "https://wsdoc.cn/article.asp?id=904",
+      "provider": "五术文库",
+      "evidence_grade": "ONLINE_TEXT_TARGETED_READ",
+      "facts_checked": "L24–39：2014现代校订序称玉连环1864刻本缺三节后补；毕法集览据1811稿、1872许凤歧抄本；琐记旧整理本有脱漏。",
+      "limits": "现代序转述及补配声明，不是古本原叶；同治1872抄本不等于袁氏书目所述刊本。",
+      "accessed_date": "2026-12-18",
+      "rights": "仅链接、定位及独立研究摘要"
+    },
+    {
+      "id": "DLR-WIT-4875",
+      "related_source": "DLR-SRC-0225",
+      "url": "https://www.guoxuedashi.com/shumu/820052cm.html",
+      "provider": "国学大师",
+      "evidence_grade": "SEARCH_INDEX_ONLY",
+      "facts_checked": "检索摘要著录山西省图书馆1852四卷刻本、纪大奎辑。",
+      "limits": "本轮正文访问失败，仅线索；不同URL可能重合目录，未升格为原刻。",
+      "accessed_date": "2026-12-18",
+      "rights": "仅链接、定位及独立研究摘要"
+    },
+    {
+      "id": "DLR-WIT-4876",
+      "related_source": "DLR-SRC-0014",
+      "url": "https://www.guoxuedashi.com/shumu/gj-655473gq.html",
+      "provider": "国学大师",
+      "evidence_grade": "SEARCH_INDEX_ONLY",
+      "facts_checked": "检索摘要题大六壬寻原四卷，张纯照撰，一册。",
+      "limits": "正文访问失败，未获刊年及馆藏完整信息，不绑定1810/1818/民国版。",
       "accessed_date": "2026-12-18",
       "rights": "仅链接、定位及独立研究摘要"
     }
