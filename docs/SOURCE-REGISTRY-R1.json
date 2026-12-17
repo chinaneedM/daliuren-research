@@ -4669,6 +4669,45 @@
       "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
       "full_text_stored": false,
       "notes": "SESSION-2377：弘治十一年十二月甲午钦天监吴昊奏、礼部覆议、帝裁示；原影与实际录取待核。"
+    },
+    {
+      "id": "DLR-SRC-0360",
+      "work_title": "大六壬集成（台北国图06575钞本）",
+      "author_attribution": "不详",
+      "user_holds_physical": false,
+      "user_edition": "国图306.4 06575，不分卷三册；Commons书目",
+      "source_class": "HISTORICAL_CLASSIC_ONLINE_TEXT",
+      "online_location": "https://commons.wikimedia.org/wiki/File:NCL-06575_%E5%A4%A7%E5%85%AD%E5%A3%AC%E9%9B%86%E6%88%90.pdf",
+      "digital_status": "PUBLIC_ONLINE_TEXT_UNBOUND_TO_ORIGINAL",
+      "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
+      "full_text_stored": false,
+      "notes": "SESSION-2378：载体身份确见，时代未标；PDF300页但打开失败，不等于万历32年抄本或1995/1997汇编。"
+    },
+    {
+      "id": "DLR-SRC-0361",
+      "work_title": "六壬集成（1995黄山书社影印汇编）",
+      "author_attribution": "刘永明主编",
+      "user_holds_physical": false,
+      "user_edition": "CiNii BN15156020，1995.6，722页",
+      "source_class": "HISTORICAL_CLASSIC_ONLINE_TEXT",
+      "online_location": "https://ci.nii.ac.jp/ncid/BN15156020",
+      "digital_status": "PUBLIC_ONLINE_TEXT_UNBOUND_TO_ORIGINAL",
+      "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
+      "full_text_stored": false,
+      "notes": "SESSION-2378：现代汇编书目，底本待核；不可当同名古籍。"
+    },
+    {
+      "id": "DLR-SRC-0362",
+      "work_title": "六壬集成（1997增补四库未收术数类古籍大全第4集）",
+      "author_attribution": "刘永明主编",
+      "user_holds_physical": false,
+      "user_edition": "江苏广陵古籍刻印社1997.4，CiNii分册书目",
+      "source_class": "HISTORICAL_CLASSIC_ONLINE_TEXT",
+      "online_location": "https://ci.nii.ac.jp/ncid/BA60650074",
+      "digital_status": "PUBLIC_ONLINE_TEXT_UNBOUND_TO_ORIGINAL",
+      "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
+      "full_text_stored": false,
+      "notes": "SESSION-2378：第2/3册大全，第7册摘要、王学琐记、指南；与既有第4册SRC0296交叉，非古籍成书年。"
     }
   ],
   "external_witnesses": [
@@ -62551,6 +62590,72 @@
       "evidence_grade": "ONLINE_TEXT_TARGETED_READ",
       "facts_checked": "检索摘要复见卷104大定六壬连写及每府一二人。",
       "limits": "仅检索摘要；非原图；现代标点不能裁定术名。",
+      "accessed_date": "2026-12-18",
+      "rights": "仅链接、定位及独立研究摘要"
+    },
+    {
+      "id": "DLR-WIT-4843",
+      "related_source": "DLR-SRC-0360",
+      "url": "https://commons.wikimedia.org/wiki/File:NCL-06575_%E5%A4%A7%E5%85%AD%E5%A3%AC%E9%9B%86%E6%88%90.pdf",
+      "provider": "Commons国图扫描书目",
+      "evidence_grade": "CATALOG_TARGETED_READ",
+      "facts_checked": "L107、123–125：不分卷三册，索书号306.4 06575，扫描300页，著录藏印及行款。",
+      "limits": "原PDF点击失败；年代、内容、编者未由原图确认。",
+      "accessed_date": "2026-12-18",
+      "rights": "仅链接、定位及独立研究摘要"
+    },
+    {
+      "id": "DLR-WIT-4844",
+      "related_source": "DLR-SRC-0361",
+      "url": "https://ci.nii.ac.jp/ncid/BN15156020",
+      "provider": "CiNii Books",
+      "evidence_grade": "CATALOG_TARGETED_READ",
+      "facts_checked": "L108–124、167–188：刘永明主编，黄山书社1995.6，影印722页。",
+      "limits": "未核各底本；不等于1997增补本。",
+      "accessed_date": "2026-12-18",
+      "rights": "仅链接、定位及独立研究摘要"
+    },
+    {
+      "id": "DLR-WIT-4845",
+      "related_source": "DLR-SRC-0362",
+      "url": "https://ci.nii.ac.jp/ncid/BA60650074",
+      "provider": "CiNii Books",
+      "evidence_grade": "CATALOG_TARGETED_READ",
+      "facts_checked": "L114–123、139–149：1997.4第2、3册大全，馆藏两册。",
+      "limits": "未核卷端、底本或与四库本异同。",
+      "accessed_date": "2026-12-18",
+      "rights": "仅链接、定位及独立研究摘要"
+    },
+    {
+      "id": "DLR-WIT-4846",
+      "related_source": "DLR-SRC-0362",
+      "url": "https://ci.nii.ac.jp/ncid/BA60650802?l=en",
+      "provider": "CiNii Books",
+      "evidence_grade": "CATALOG_TARGETED_READ",
+      "facts_checked": "L114–147：第7册合收六壬摘要、王学琐记、大六壬指南。",
+      "limits": "未核底本及卷次；与第4册记录不是同一分册。",
+      "accessed_date": "2026-12-18",
+      "rights": "仅链接、定位及独立研究摘要"
+    },
+    {
+      "id": "DLR-WIT-4847",
+      "related_source": "DLR-SRC-0224",
+      "url": "https://www.shidianguji.com/zh/book/SK0000A/chapter/1kgsnqnt293j6",
+      "provider": "识典古籍",
+      "evidence_grade": "ONLINE_TEXT_TARGETED_READ",
+      "facts_checked": "L5–6：十二卷、不著撰人、郭载騋校、馆臣以为明刊；袁祥三十三卷同题未必同书；批评贵人及分野而保留旧录。",
+      "limits": "同一四库提要复核，非独立史源；原图未核。",
+      "accessed_date": "2026-12-18",
+      "rights": "仅链接、定位及独立研究摘要"
+    },
+    {
+      "id": "DLR-WIT-4848",
+      "related_source": "DLR-SRC-0233",
+      "url": "https://zh.wikisource.org/zh-hans/钦定大清会典_(四库全书本)/全览3",
+      "provider": "维基文库四库本录文",
+      "evidence_grade": "ONLINE_TEXT_TARGETED_READ",
+      "facts_checked": "L3032–3048：钦天监三科、满汉及西洋官、历象考成/仪象考成/万年书/协纪辨方书职责链，地方日出入与节气经纬测定。",
+      "limits": "限定卷86职掌，不证明六壬科或实际占课；未核原影。",
       "accessed_date": "2026-12-18",
       "rights": "仅链接、定位及独立研究摘要"
     }
