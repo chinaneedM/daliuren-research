@@ -4,8 +4,8 @@
 
 <!-- DALIUREN-ACTION -->
 用户已明确恢复正常研究，从研究 NEXT 续做；治理随实际任务观测，软件原冻结及学术门禁不变。多组任务先定交付目标和备选。每组保存后，若只差一句“继续”就能推进本轮目标，立即接做。等验收时先做独立项。收尾说清实效和停因，不凑时长。
-跨术数图式考据及软件设计共用[图式研究原则 R1](CROSS-SYSTEM-GRAPHIC-FORMS-RESEARCH-AND-DESIGN-R1.md)，不改变既有研究NEXT和软件门禁。
 <!-- DALIUREN-ACTION-END -->
+跨术数图式考据及软件设计共用[图式研究原则 R1](CROSS-SYSTEM-GRAPHIC-FORMS-RESEARCH-AND-DESIGN-R1.md)，不改变既有研究NEXT和软件门禁。
 
 研究 NEXT 按证据推进，治理见[四项目约定及当前行动](CROSS-PROJECT-CONTEXT-GOVERNANCE-R3.md)末节。四仓独立验收。模型变化、文件变小或 CI 成功均不能证明平台问题已解决。
 
