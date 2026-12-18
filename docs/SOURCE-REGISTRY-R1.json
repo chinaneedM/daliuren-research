@@ -5475,6 +5475,58 @@
       "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
       "full_text_stored": false,
       "notes": "国图书号A01458；目录82页，抄本蓝格10行18字；别责八专异句原叶及独立性待核。"
+    },
+    {
+      "id": "DLR-SRC-0422",
+      "work_title": "重校正地理新书（金明昌三年张谦刊本）",
+      "author_attribution": "宋王洙等奉敕修；金毕履道校补、张谦附补",
+      "user_holds_physical": false,
+      "user_edition": "台北国图06509，1192刊；目标原叶未得",
+      "source_class": "HISTORICAL_CLASSIC_ONLINE_TEXT",
+      "online_location": "https://commons.wikimedia.org/wiki/File:NCL-06509_重校正地理新書.pdf",
+      "digital_status": "CATALOG_METADATA_ONLY",
+      "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
+      "full_text_stored": false,
+      "notes": "十五卷六册，276扫描页；馆目和扫描目录相符，不能直接定单条规则年代。"
+    },
+    {
+      "id": "DLR-SRC-0423",
+      "work_title": "重校正地理新书（影钞金刊本）",
+      "author_attribution": "宋王洙等；金毕履道、张谦",
+      "user_holds_physical": false,
+      "user_edition": "台北国图06510，影钞1192刊本；实际抄年未定",
+      "source_class": "HISTORICAL_CLASSIC_ONLINE_TEXT",
+      "online_location": "https://commons.wikimedia.org/wiki/File:NCL-06510_重校正地理新書.pdf",
+      "digital_status": "CATALOG_METADATA_ONLY",
+      "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
+      "full_text_stored": false,
+      "notes": "264扫描页；卷十一目标页截图失败，不计金代原刻或独立编纂。"
+    },
+    {
+      "id": "DLR-SRC-0424",
+      "work_title": "重校正地理新书（CADAL卷十一录文）",
+      "author_attribution": "北宋官修、后世校补；网页题清佚名辑待辨",
+      "user_holds_physical": false,
+      "user_edition": "CADAL02094296，具体卷册与底本关系待核",
+      "source_class": "HISTORICAL_CLASSIC_ONLINE_TEXT",
+      "online_location": "https://www.shidianguji.com/zh/book/CADAL02094296/chapter/1lb2rq5r0xwrq",
+      "digital_status": "PUBLIC_ONLINE_TEXT_UNBOUND_TO_ORIGINAL",
+      "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
+      "full_text_stored": false,
+      "notes": "录文严重识别错，不据网页题署定版本。"
+    },
+    {
+      "id": "DLR-SRC-0425",
+      "work_title": "周易函书约存·六壬（四库录文）",
+      "author_attribution": "清胡煦撰",
+      "user_holds_physical": false,
+      "user_edition": "识典SK0144录文，未核原叶",
+      "source_class": "HISTORICAL_CLASSIC_ONLINE_TEXT",
+      "online_location": "https://www.shidianguji.com/book/SK0144/chapter/1l9rkicz3d9gr",
+      "digital_status": "PUBLIC_ONLINE_TEXT_UNBOUND_TO_ORIGINAL",
+      "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
+      "full_text_stored": false,
+      "notes": "十干寄宫全表、避四正及干禄解释；不回推唐宋成因。"
     }
   ],
   "external_witnesses": [
@@ -64831,6 +64883,72 @@
       "evidence_grade": "SCAN_TEXT_EXTRACTION_ONLY",
       "facts_checked": "PDF第54页文字层L3849–3868：二月庚申坤时与天空巽木线索。",
       "limits": "零基53截图失败，文字层噪声重；不称原叶已核，卷册身份和字形待辨。",
+      "accessed_date": "2026-12-18",
+      "rights": "仅链接、定位及原创研究摘要"
+    },
+    {
+      "id": "DLR-WIT-4977",
+      "related_source": "DLR-SRC-0422",
+      "url": "https://rbook.ncl.edu.tw/NCLSearch/Selection/Details/37",
+      "provider": "台北国图善本专题及详细馆目",
+      "evidence_grade": "CATALOG_TARGETED_READ",
+      "facts_checked": "详细馆目L35–60标06509、1192张谦刊、十五卷六册及三序。",
+      "limits": "馆目证据；目标规则原叶未得。",
+      "accessed_date": "2026-12-18",
+      "rights": "仅链接、定位及原创研究摘要"
+    },
+    {
+      "id": "DLR-WIT-4978",
+      "related_source": "DLR-SRC-0422",
+      "url": "https://commons.wikimedia.org/wiki/File:NCL-06509_重校正地理新書.pdf",
+      "provider": "Commons扫描目录",
+      "evidence_grade": "CATALOG_TARGETED_READ",
+      "facts_checked": "L107、122–129，276页、139.06MB、06509、金刊。",
+      "limits": "原PDF点击失败。",
+      "accessed_date": "2026-12-18",
+      "rights": "仅链接、定位及原创研究摘要"
+    },
+    {
+      "id": "DLR-WIT-4979",
+      "related_source": "DLR-SRC-0423",
+      "url": "https://commons.wikimedia.org/wiki/File:NCL-06510_重校正地理新書.pdf",
+      "provider": "Commons扫描目录",
+      "evidence_grade": "CATALOG_TARGETED_READ",
+      "facts_checked": "L107、122–128：影钞金明昌三年刊本，264页、06510。",
+      "limits": "1192是底本刊年，不是已证影钞年；卷十一零基161、162截图失败。",
+      "accessed_date": "2026-12-18",
+      "rights": "仅链接、定位及原创研究摘要"
+    },
+    {
+      "id": "DLR-WIT-4980",
+      "related_source": "DLR-SRC-0424",
+      "url": "https://www.shidianguji.com/zh/book/CADAL02094296/chapter/1lb2rq5r0xwrq",
+      "provider": "识典录文",
+      "evidence_grade": "ONLINE_TEXT_TARGETED_READ",
+      "facts_checked": "L6卷十一，L45–55三甲子图题，L109–125庚申匹配不是目标例；加坤无匹配。",
+      "limits": "识别噪声及缺漏，不据搜索阴性证明无该段。",
+      "accessed_date": "2026-12-18",
+      "rights": "仅链接、定位及原创研究摘要"
+    },
+    {
+      "id": "DLR-WIT-4981",
+      "related_source": "DLR-SRC-0154",
+      "url": "https://www.shidianguji.com/zh/book/SK1390/chapter/1l94varbcsr3i",
+      "provider": "识典四库录文",
+      "evidence_grade": "ONLINE_TEXT_TARGETED_READ",
+      "facts_checked": "L252–256庚申申时加申、乾、巽，甲戊庚昼丑夜未；L258–279月将与四维。",
+      "limits": "与旧WIT4974同类读法，非独立古本；国图226580原PDF未得。",
+      "accessed_date": "2026-12-18",
+      "rights": "仅链接、定位及原创研究摘要"
+    },
+    {
+      "id": "DLR-WIT-4982",
+      "related_source": "DLR-SRC-0425",
+      "url": "https://www.shidianguji.com/book/SK0144/chapter/1l9rkicz3d9gr",
+      "provider": "识典四库录文",
+      "evidence_grade": "ONLINE_TEXT_TARGETED_READ",
+      "facts_checked": "L12–19列完整十干寄宫及避四正，戊己随丙丁先寄巳午，后移阴干。",
+      "limits": "清人解释，不作为宋以前理论形成的实证。",
       "accessed_date": "2026-12-18",
       "rights": "仅链接、定位及原创研究摘要"
     }
