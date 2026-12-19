@@ -7503,6 +7503,32 @@
       "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
       "full_text_stored": false,
       "notes": "扫描抽取层定局定位，零基32截图失败，未确认目标页原字。"
+    },
+    {
+      "id": "DLR-SRC-0578",
+      "work_title": "国家图书馆善本介绍（重校正地理新书06509书影）",
+      "author_attribution": "台湾国家图书馆",
+      "user_holds_physical": false,
+      "user_edition": "公开网络载体",
+      "source_class": "ONLINE_TEXT_LOCATOR",
+      "online_location": "https://www.ncl.edu.tw/files/file_pool/1/0Q083561188783677725/e95ba255-b720-40dd-861b-5a06d411d058.pdf",
+      "digital_status": "ONLINE_TEXT_TARGETED_READ",
+      "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
+      "full_text_stored": false,
+      "notes": "印15页实见金刊本目录书影，非卷十一目标原页。"
+    },
+    {
+      "id": "DLR-SRC-0579",
+      "work_title": "地理新书校理（南开大学馆藏目录）",
+      "author_attribution": "金身佳校理",
+      "user_holds_physical": false,
+      "user_edition": "公开网络载体",
+      "source_class": "ONLINE_TEXT_LOCATOR",
+      "online_location": "https://space.nankai.edu.cn/mspace/searchDetailLocal/me1f975babc338ef2363dec38935f701f",
+      "digital_status": "ONLINE_TEXT_TARGETED_READ",
+      "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
+      "full_text_stored": false,
+      "notes": "搜索索引称以续修四库本为底、台湾集文书局图解本对校；页面正文无法访问。"
     }
   ],
   "external_witnesses": [
@@ -71041,6 +71067,72 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC892-GBZX0301011955-285035_%E6%AC%BD%E5%AE%9A%E5%8D%94%E7%BA%AA%E8%BE%A8%E6%96%B9%E4%B9%A6_%E4%B8%89%E5%8D%81%E5%85%AD%E5%8D%B7_%E7%AC%AC21%E5%86%8A.pdf#page=28",
       "facts_checked": "L1321–1408定局谷雨、小满、大暑定位，L1507–1512大寒标题；OCR多错。",
       "limits": "截图零基32失败，不能解决大寒丁日阳阴疑文。"
+    },
+    {
+      "id": "DLR-WIT-5357",
+      "related_source": "DLR-SRC-0125",
+      "accessed_date": "2026-12-19",
+      "rights": "仅链接、定位及独立摘要",
+      "provider": "中研院史语所",
+      "evidence_grade": "ACADEMIC_SECONDARY_TARGETED_PAGE_IMAGES",
+      "url": "https://www11.ihp.sinica.edu.tw/storage/w2_file/2857pjdPbqn.pdf",
+      "facts_checked": "印248/249、零基3/4重新截图；印248实际坤、戊、昼，而抽取层卯、戌、画；天空乙字可见，注11明确金身佳校理304–305。",
+      "limits": "旧WIT4973的论文页复核，新增的是文字层差分，不计新古籍页；不把论文引文当金刊原文。"
+    },
+    {
+      "id": "DLR-WIT-5358",
+      "related_source": "DLR-SRC-0422",
+      "accessed_date": "2026-12-19",
+      "rights": "仅链接、定位及独立摘要",
+      "provider": "台湾国家图书馆",
+      "evidence_grade": "BIBLIOGRAPHIC_METADATA",
+      "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?HasImage=&SourceID=1&item=52eedecf9bf74948bf7b0a99556cf48afDcyNzQ00.MsKe71X3BIVrJsqu7D0wprZm5cDHp_6qje3WGp2r7b4_&page=&sourceWhereString=&whereString=",
+      "facts_checked": "L43–60馆目1192壬子、17行30字、六册，1899翁同龢跋述宋两次敕修、金毕氏图解、张氏补完及另一丁氏藏本。",
+      "limits": "馆方跋文转写非跋原影，另一藏本现址未证。"
+    },
+    {
+      "id": "DLR-WIT-5359",
+      "related_source": "DLR-SRC-0578",
+      "accessed_date": "2026-12-19",
+      "rights": "仅链接、定位及独立摘要",
+      "provider": "台湾国家图书馆",
+      "evidence_grade": "ORIGINAL_SCAN_PAGE_TARGETED_READ",
+      "url": "https://www.ncl.edu.tw/files/file_pool/1/0Q083561188783677725/e95ba255-b720-40dd-861b-5a06d411d058.pdf",
+      "facts_checked": "PDF零基14实际目验目录书影，标题监本补完地理新书目录，见表景、二十四气昼夜刻漏图等条。",
+      "limits": "馆方选萃中转载原叶局部，非全书或目标卷十一择时图。"
+    },
+    {
+      "id": "DLR-WIT-5360",
+      "related_source": "DLR-SRC-0579",
+      "accessed_date": "2026-12-19",
+      "rights": "仅链接、定位及独立摘要",
+      "provider": "南开大学图书馆",
+      "evidence_grade": "SEARCH_EXTRACT_ONLY",
+      "url": "https://space.nankai.edu.cn/mspace/searchDetailLocal/me1f975babc338ef2363dec38935f701f",
+      "facts_checked": "检索摘要称现代校理以续修四库全书本为底，与集文书局图解本对校。",
+      "limits": "页面打开0行，底本谱系仍需现代校理原书出版说明验证。"
+    },
+    {
+      "id": "DLR-WIT-5361",
+      "related_source": "DLR-SRC-0424",
+      "accessed_date": "2026-12-19",
+      "rights": "仅链接、定位及独立摘要",
+      "provider": "识典古籍",
+      "evidence_grade": "ONLINE_TRANSCRIPTION_TARGETED_READ",
+      "url": "https://www.shidianguji.com/zh/book/CADAL02094296/chapter/1lb2rpjuokd96",
+      "facts_checked": "L15、37–41张谦序称补正及附文，王洙序称乾坤宝典成后高丽国王请书获写本；杨惟德等参与新历纠正。",
+      "limits": "录文有大量疑字，不能据此确认全部细节、具体请书年或六壬段已传入。"
+    },
+    {
+      "id": "DLR-WIT-5362",
+      "related_source": "DLR-SRC-0424",
+      "accessed_date": "2026-12-19",
+      "rights": "仅链接、定位及独立摘要",
+      "provider": "识典古籍",
+      "evidence_grade": "SCAN_TEXT_EXTRACTION_ONLY",
+      "url": "https://www.shidianguji.com/zh/book/CADAL02094296/chapter/1lb2rq5r0xwrq",
+      "facts_checked": "L386–432、440–512择时、四煞没、岁差、入次和初正四刻条；OCR多讹。",
+      "limits": "正文定位，不读作定本文字，不把百刻表归属宋或金。"
     }
   ]
 }
