@@ -6827,6 +6827,45 @@
       "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
       "full_text_stored": false,
       "notes": "SESSION-2462：L120–126、164–166，1044十一月壬午圜丘祭；不直接提供实测冬至时刻。"
+    },
+    {
+      "id": "DLR-SRC-0526",
+      "work_title": "太白陰經卷十（维基文库录文）",
+      "author_attribution": "题唐李筌撰；现存传本层次待核",
+      "user_holds_physical": false,
+      "user_edition": "题唐李筌，数字录文，底本未校",
+      "source_class": "HISTORICAL_CLASSIC_ONLINE_TEXT",
+      "online_location": "https://zh.wikisource.org/zh-hant/太白陰經/卷十",
+      "digital_status": "ONLINE_TEXT_TARGETED_READ",
+      "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
+      "full_text_stored": false,
+      "notes": "SESSION-2464：元玄女式、推月将法；天乙七月、神后十将保留原录疑字。"
+    },
+    {
+      "id": "DLR-SRC-0527",
+      "work_title": "太白陰經卷四（中国哲学书电子化计划录文）",
+      "author_attribution": "题唐李筌撰；现存传本层次待核",
+      "user_holds_physical": false,
+      "user_edition": "题唐李筌，卷四数字录文",
+      "source_class": "HISTORICAL_CLASSIC_ONLINE_TEXT",
+      "online_location": "https://ctext.org/wiki.pl?chapter=450333&if=en",
+      "digital_status": "ONLINE_TEXT_TARGETED_READ",
+      "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
+      "full_text_stored": false,
+      "notes": "SESSION-2464：第44段中气、合宿、辰次、分野及将名配对。"
+    },
+    {
+      "id": "DLR-SRC-0528",
+      "work_title": "神機制敵太白陰經十卷（上海图书馆扫描version 2）",
+      "author_attribution": "题唐李筌撰；现存传本层次待核",
+      "user_holds_physical": false,
+      "user_edition": "扫描载体，版次及卷叶待核",
+      "source_class": "HISTORICAL_SCAN_LOCATOR",
+      "online_location": "https://upload.wikimedia.org/wikipedia/commons/1/15/Shanghai_%E7%A5%9E%E6%A9%9F%E5%88%B6%E6%95%B5%E5%A4%AA%E7%99%BD%E9%99%B0%E7%B6%93%E5%8D%81%E5%8D%B7_version_2.pdf",
+      "digital_status": "ONLINE_CATALOG_LOCATED",
+      "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
+      "full_text_stored": false,
+      "notes": "SESSION-2464：索引第143页目标文字层可读；截图零基142、143均失败，不能记原影。"
     }
   ],
   "external_witnesses": [
@@ -68968,6 +69007,83 @@
       "url": "https://zh.wikisource.org/zh-hant/宋史_(四庫全書本)/卷072",
       "facts_checked": "L224–260转周、入转、定日和注历进朔规则与点校录文相容；网页L247仅转日表标题。",
       "limits": "缺表不等同原书缺表；无新原影，未完成日入分及交食校验。"
+    },
+    {
+      "id": "DLR-WIT-5230",
+      "related_source": "DLR-SRC-0526",
+      "accessed_date": "2026-12-19",
+      "rights": "仅链接、定位及独立摘要",
+      "provider": "维基文库卷十",
+      "evidence_grade": "ONLINE_TEXT_TARGETED_READ",
+      "url": "https://zh.wikisource.org/zh-hant/太白陰經/卷十",
+      "facts_checked": "L179及推月将法：十二月合神为月将，以月将加正时；天乙七月、神后十将原录。",
+      "limits": "题唐非该段唐写本证明，配对不决定换将瞬时。"
+    },
+    {
+      "id": "DLR-WIT-5231",
+      "related_source": "DLR-SRC-0526",
+      "accessed_date": "2026-12-19",
+      "rights": "仅链接、定位及独立摘要",
+      "provider": "ctext卷十",
+      "evidence_grade": "ONLINE_TEXT_TARGETED_READ",
+      "url": "https://ctext.org/wiki.pl?chapter=725114&if=en",
+      "facts_checked": "第3–5、14段：合神、月将正时及四课；天乙七月、神后十将同录。",
+      "limits": "与维基可能同源，不作独立传本。"
+    },
+    {
+      "id": "DLR-WIT-5232",
+      "related_source": "DLR-SRC-0527",
+      "accessed_date": "2026-12-19",
+      "rights": "仅链接、定位及独立摘要",
+      "provider": "ctext卷四",
+      "evidence_grade": "ONLINE_TEXT_TARGETED_READ",
+      "url": "https://ctext.org/wiki.pl?chapter=450333&if=en",
+      "facts_checked": "第44段雨水营室八度亥登明、处暑翼九度巳太乙；中气、宿、次、分野及月将配对。",
+      "limits": "不证明中气瞬时即换将，唐代归属及底本未定。"
+    },
+    {
+      "id": "DLR-WIT-5233",
+      "related_source": "DLR-SRC-0527",
+      "accessed_date": "2026-12-19",
+      "rights": "仅链接、定位及独立摘要",
+      "provider": "识典四库太白阴经",
+      "evidence_grade": "ONLINE_TEXT_TARGETED_READ",
+      "url": "https://www.shidianguji.com/zh/book/SK1389/chapter/1ly18768utooe",
+      "facts_checked": "雨水营室八度亥登明、春分奎娄十三度戌河魁；与卷四录文结构相容。",
+      "limits": "网页录文非四库原影；逐项宿度未校。"
+    },
+    {
+      "id": "DLR-WIT-5234",
+      "related_source": "DLR-SRC-0528",
+      "accessed_date": "2026-12-19",
+      "rights": "仅链接、定位及独立摘要",
+      "provider": "上图扫描PDF机器文字层",
+      "evidence_grade": "PUBLIC_SEARCH_INDEX_EXCERPT_NO_FACSIMILE_COLLATION",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Shanghai_%E7%A5%9E%E6%A9%9F%E5%88%B6%E6%95%B5%E5%A4%AA%E7%99%BD%E9%99%B0%E7%B6%93%E5%8D%81%E5%8D%B7_version_2.pdf#page=143",
+      "facts_checked": "L8731–8776卷十月将条、L8778以下四课；机器文字天魁、大乙等候选，含月建合神配对。",
+      "limits": "机器解析错乱，零基142/143截图失败，不据此裁定异字；原影0。"
+    },
+    {
+      "id": "DLR-WIT-5235",
+      "related_source": "DLR-SRC-0206",
+      "accessed_date": "2026-12-19",
+      "rights": "仅链接、定位及独立摘要",
+      "provider": "维基文库黄帝龙首经",
+      "evidence_grade": "ONLINE_TEXT_TARGETED_READ",
+      "url": "https://zh.wikisource.org/wiki/黃帝龍首經",
+      "facts_checked": "月将临卯及加时之应用；月宿每日推移、月将与月厌分别处理。",
+      "limits": "正统道藏系录文，不能确定古层始年；不以月宿表推出月将阈值。"
+    },
+    {
+      "id": "DLR-WIT-5236",
+      "related_source": "DLR-SRC-0307",
+      "accessed_date": "2026-12-19",
+      "rights": "仅链接、定位及独立摘要",
+      "provider": "数字藏经洞P.3322",
+      "evidence_grade": "ONLINE_CATALOG_LOCATED",
+      "url": "https://cave17.e-dunhuang.com/item/FRA.BNF.Pel%403322%40WX.Chs.html",
+      "facts_checked": "推占书目录及网页摘要见功曹、太一等字样。",
+      "limits": "网页机器摘要非写卷原文，未目验目标页，不用于推定换将机制。"
     }
   ]
 }
