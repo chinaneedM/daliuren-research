@@ -7477,6 +7477,32 @@
       "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
       "full_text_stored": false,
       "notes": "1867馆藏数字化线索，仅文件检索结果，未阅目标图。"
+    },
+    {
+      "id": "DLR-SRC-0576",
+      "work_title": "钦定协纪辨方书（殆知阁全书录文）",
+      "author_attribution": "清允禄等奉敕撰",
+      "user_holds_physical": false,
+      "user_edition": "公开网络载体",
+      "source_class": "ONLINE_TEXT_LOCATOR",
+      "online_location": "https://daizhige.org/%E6%98%93%E8%97%8F/%E6%9C%AF%E6%95%B0/%E9%92%A6%E5%AE%9A%E5%8D%8F%E7%BA%AA%E8%BE%A8%E6%96%B9%E4%B9%A6.html",
+      "digital_status": "ONLINE_TEXT_TARGETED_READ",
+      "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
+      "full_text_stored": false,
+      "notes": "L2303–2415京师节气日出入表及纬度，原刻未核。"
+    },
+    {
+      "id": "DLR-SRC-0577",
+      "work_title": "钦定协纪辨方书（国图三十六卷第21册扫描）",
+      "author_attribution": "清允禄等奉敕撰",
+      "user_holds_physical": false,
+      "user_edition": "公开网络载体",
+      "source_class": "ONLINE_TEXT_LOCATOR",
+      "online_location": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC892-GBZX0301011955-285035_%E6%AC%BD%E5%AE%9A%E5%8D%94%E7%BA%AA%E8%BE%A8%E6%96%B9%E4%B9%A6_%E4%B8%89%E5%8D%81%E5%85%AD%E5%8D%B7_%E7%AC%AC21%E5%86%8A.pdf",
+      "digital_status": "ONLINE_TEXT_TARGETED_READ",
+      "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
+      "full_text_stored": false,
+      "notes": "扫描抽取层定局定位，零基32截图失败，未确认目标页原字。"
     }
   ],
   "external_witnesses": [
@@ -70960,6 +70986,61 @@
       "url": "https://www.shidianguji.com/book/SK1619/chapter/1l9lm14wf7483",
       "facts_checked": "L5–186夏至至大寒八将；大寒丁日寅时标阳贵酉，起例酉实阴贵，与选择纪要夕格冲突。",
       "limits": "网络录文，不能定原书讹字，未取原影。"
+    },
+    {
+      "id": "DLR-WIT-5352",
+      "related_source": "DLR-SRC-0576",
+      "accessed_date": "2026-12-19",
+      "rights": "仅链接、定位及独立摘要",
+      "provider": "殆知阁",
+      "evidence_grade": "ONLINE_TEXT_TARGETED_READ",
+      "url": "https://daizhige.org/%E6%98%93%E8%97%8F/%E6%9C%AF%E6%95%B0/%E9%92%A6%E5%AE%9A%E5%8D%8F%E7%BA%AA%E8%BE%A8%E6%96%B9%E4%B9%A6.html",
+      "facts_checked": "L2303–2415，京师北极出地39度55分；十二中气日出入时支及昼夜96刻制，按纬度各地有别。",
+      "limits": "网络录文，原刻与地点时间基准尚未独立核定。"
+    },
+    {
+      "id": "DLR-WIT-5353",
+      "related_source": "DLR-SRC-0108",
+      "accessed_date": "2026-12-19",
+      "rights": "仅链接、定位及独立摘要",
+      "provider": "维基文库",
+      "evidence_grade": "ONLINE_TEXT_TARGETED_READ",
+      "url": "https://zh.wikisource.org/zh-hant/欽定協紀辨方書_(四庫全書本)/全覽1",
+      "facts_checked": "贵登天门条明确卯酉辰戌可兼昼夜，另有一日零或两时。",
+      "limits": "不将四支全部固定重叠理解为原意；清文不是宋式直接证据。"
+    },
+    {
+      "id": "DLR-WIT-5354",
+      "related_source": "DLR-SRC-0572",
+      "accessed_date": "2026-12-19",
+      "rights": "仅链接、定位及独立摘要",
+      "provider": "维基文库",
+      "evidence_grade": "ONLINE_TEXT_TARGETED_READ",
+      "url": "https://zh.wikisource.org/zh-hant/選擇紀要/序",
+      "facts_checked": "1867丁卯序明确编者提举云观，批评以推命书代择时学习，提出以新编替换命书；列曹震圭、李光地、梅谷成、魏鉴及协吉通义。",
+      "limits": "序文本为编纂动机和建议，不是考试制度正式采纳档案。"
+    },
+    {
+      "id": "DLR-WIT-5355",
+      "related_source": "DLR-SRC-0575",
+      "accessed_date": "2026-12-19",
+      "rights": "仅链接、定位及独立摘要",
+      "provider": "维基共享资源",
+      "evidence_grade": "BIBLIOGRAPHIC_METADATA",
+      "url": "https://commons.wikimedia.org/wiki/Category:選擇紀要",
+      "facts_checked": "目录列CNTS-00047979054两册113/119页及CNTS-00089414633共248页。",
+      "limits": "未打开目标原印表；不同扫描是否同版未知。"
+    },
+    {
+      "id": "DLR-WIT-5356",
+      "related_source": "DLR-SRC-0577",
+      "accessed_date": "2026-12-19",
+      "rights": "仅链接、定位及独立摘要",
+      "provider": "国图扫描网络载体",
+      "evidence_grade": "SCAN_TEXT_EXTRACTION_ONLY",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC892-GBZX0301011955-285035_%E6%AC%BD%E5%AE%9A%E5%8D%94%E7%BA%AA%E8%BE%A8%E6%96%B9%E4%B9%A6_%E4%B8%89%E5%8D%81%E5%85%AD%E5%8D%B7_%E7%AC%AC21%E5%86%8A.pdf#page=28",
+      "facts_checked": "L1321–1408定局谷雨、小满、大暑定位，L1507–1512大寒标题；OCR多错。",
+      "limits": "截图零基32失败，不能解决大寒丁日阳阴疑文。"
     }
   ]
 }
