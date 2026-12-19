@@ -6515,6 +6515,32 @@
       "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
       "full_text_stored": false,
       "notes": "SESSION-2451：钱说系转引；殷历归属是王引之判断，所引历志原页待核。"
+    },
+    {
+      "id": "DLR-SRC-0502",
+      "work_title": "续汉书·律历志（数字录文）",
+      "author_attribution": "司马彪",
+      "user_holds_physical": false,
+      "user_edition": "在线数字录文，原影未核",
+      "source_class": "ONLINE_TEXT_LOCATOR",
+      "online_location": "https://www.shidianguji.com/zh/book/HY2998/chapter/1kvp7ooan2aed",
+      "digital_status": "ONLINE_TEXT_TARGETED_READ",
+      "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
+      "full_text_stored": false,
+      "notes": "SESSION-2452：与SRC0183集解版区分，原影未核。"
+    },
+    {
+      "id": "DLR-SRC-0503",
+      "work_title": "史记三家注·历书",
+      "author_attribution": "司马迁、裴骃、司马贞、张守节",
+      "user_holds_physical": false,
+      "user_edition": "在线数字录文，原影未核",
+      "source_class": "ONLINE_TEXT_LOCATOR",
+      "online_location": "https://ctext.org/wiki.pl?chapter=383741&if=en",
+      "digital_status": "ONLINE_TEXT_TARGETED_READ",
+      "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
+      "full_text_stored": false,
+      "notes": "SESSION-2452：正文与索隐正义分列，原影未核。"
     }
   ],
   "external_witnesses": [
@@ -67908,6 +67934,83 @@
       "url": "https://www.shidianguji.com/book/CADAL01025102/chapter/1l45oe1m5cx6z",
       "facts_checked": "L54：引钱氏考异，王引之以殷历天正解释毕陬，并引续汉书律历志。",
       "limits": "钱说系转引；殷历归属是王引之判断，所引历志原页待核。"
+    },
+    {
+      "id": "DLR-WIT-5162",
+      "related_source": "DLR-SRC-0502",
+      "accessed_date": "2026-12-19",
+      "rights": "仅链接、定位及独立摘要",
+      "provider": "识典古籍HY2998录文",
+      "evidence_grade": "ONLINE_TEXT_TARGETED_READ",
+      "url": "https://www.shidianguji.com/zh/book/HY2998/chapter/1kvp7ooan2aed",
+      "facts_checked": "L61–64：刘洪上言，甲寅元天正甲子朔旦冬至、牛初；乙卯元人正己巳朔旦立春、天庙五度；课校未得厥正。",
+      "limits": "同篇文字层讹字多，不以录文定字；不是实测天象。"
+    },
+    {
+      "id": "DLR-WIT-5163",
+      "related_source": "DLR-SRC-0502",
+      "accessed_date": "2026-12-19",
+      "rights": "仅链接、定位及独立摘要",
+      "provider": "识典古籍CADAL续汉志",
+      "evidence_grade": "BIBLIOGRAPHIC_METADATA",
+      "url": "https://www.shidianguji.com/zh/book/CADAL06211947/chapter/1lmcjrjlnur6y",
+      "facts_checked": "卷三论列七历历元，颛顼乙卯、殷甲寅；太初丁丑，三统另追上元。",
+      "limits": "检索文字可见，find接口失败；定位见证，非原影。"
+    },
+    {
+      "id": "DLR-WIT-5164",
+      "related_source": "DLR-SRC-0502",
+      "accessed_date": "2026-12-19",
+      "rights": "仅链接、定位及独立摘要",
+      "provider": "维基共享PDF中華書局聚珍本",
+      "evidence_grade": "ONLINE_TEXT_TARGETED_READ",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/SSID-12352128_%E5%BE%8C%E6%BC%A2%E6%9B%B8_4.pdf#page=145",
+      "facts_checked": "PDF文字层L3651–3665、页145：刘洪两元对举，天庙五度跨页；版心十三。",
+      "limits": "截图144失败，不计原影；文字层错字待校。"
+    },
+    {
+      "id": "DLR-WIT-5165",
+      "related_source": "DLR-SRC-0503",
+      "accessed_date": "2026-12-19",
+      "rights": "仅链接、定位及独立摘要",
+      "provider": "中国哲学书电子化计划",
+      "evidence_grade": "ONLINE_TEXT_TARGETED_READ",
+      "url": "https://ctext.org/wiki.pl?chapter=383741&if=en",
+      "facts_checked": "L58–65：毕聚正文与索隐星宿解释分离；索隐以建子为正释夜半，建寅则平旦。",
+      "limits": "注释不是正文或独立观测；原影待核。"
+    },
+    {
+      "id": "DLR-WIT-5166",
+      "related_source": "DLR-SRC-0501",
+      "accessed_date": "2026-12-19",
+      "rights": "仅链接、定位及独立摘要",
+      "provider": "维基文库读书杂志",
+      "evidence_grade": "ONLINE_TEXT_TARGETED_READ",
+      "url": "https://zh.wikisource.org/zh-hant/%E8%AE%80%E6%9B%B8%E9%9B%9C%E5%BF%97/%E5%8F%B2%E8%A8%98",
+      "facts_checked": "L1055–1058：王引之明言殷历与颛顼历历元，太初元年建子与二年建寅，正月、历元须区别。",
+      "limits": "清人考释；非汉代直接制度记载；同书异载体。"
+    },
+    {
+      "id": "DLR-WIT-5167",
+      "related_source": "DLR-SRC-0501",
+      "accessed_date": "2026-12-19",
+      "rights": "仅链接、定位及独立摘要",
+      "provider": "维基共享读书杂志PDF",
+      "evidence_grade": "ONLINE_TEXT_TARGETED_READ",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/NLC416-10jh001279-45999_%E8%AE%80%E6%9B%B8%E9%9B%9C%E8%AA%8C.pdf#page=159",
+      "facts_checked": "PDF文字层L2350–2359、页159：王引之论历元与岁首；与维基录文主论一致。",
+      "limits": "截图158失败；文字层误认刘洪为刘歆等，不作异文结论。"
+    },
+    {
+      "id": "DLR-WIT-5168",
+      "related_source": "DLR-SRC-0180",
+      "accessed_date": "2026-12-19",
+      "rights": "仅链接、定位及独立摘要",
+      "provider": "中国哲学书电子化计划汉书律历志",
+      "evidence_grade": "ONLINE_TEXT_TARGETED_READ",
+      "url": "https://ctext.org/han-shu/lv-li-zhi/zh",
+      "facts_checked": "律历志下武帝条：太初元年前十一月甲子朔旦冬至，岁在星纪婺女六度，汉志岁名困敦。",
+      "limits": "所引汉志与班固叙述区分；不作历元年份实际观测。"
     }
   ]
 }
