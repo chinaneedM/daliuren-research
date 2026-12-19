@@ -1,0 +1,5 @@
+# NEXT导航长度修复（SESSION-2449后）
+
+基线 e40d928a5aa4c1fbb6bb906a081fc51f0aeebeca，tree 07323ba7b09c1c8877781323b6a8ebfa2dbc517a；run50473212580，3/5 success，foundation-records及desktop-windows-runtime-parity failure。R3独立恢复审计及历史转换PASS；foundation在READ_PINNED_NEXT_PAGES退出，Windows test_actual_navigation_is_bound_to_session失败。原NEXT首行894码点超navigation_boundary的800门限，引发HEAD_TAIL_PREVIEW。原因是多轮复制上一首行再附加摘要，非排盘核心算法失败。修复不放宽800门限、不改变测试、不移动研究完成标记。以364码点的紧凑导航及现有契约允许的“原有NEXT完整保留：”标识前置旧NEXT，旧串完全保留。189 OPEN/P0、研究路径、位置归档、软件冻结及所有门禁保持。待新HEAD全CI核验，不将治理修复计作研究成果。
+
+独立待核研究线索（未计SESSION-2450完成、未增来源登记）：王宁2017补议 https://blog.sina.com.cn/s/blog_57c4f8f10102xbhk.html L131–148，认为岁为太阴雌神、北斗雌雄属天文解释；黄儒宣2019 https://www11.ihp.sinica.edu.tw/storage/w2_file/3644gPWvgrW.pdf 印696、698–699文字层，L335–340据整理者以岁为小岁且由十二月名体现，L389–395主张建厌分别运行于天地，并区别大小时与大小岁步进。视角反射不改变指代与运行空间，故2449镜像假设不能解释全部争议。PDF截图15、16、18失败，不声称目验原图。待CI恢复后继续SESSION-2450正式登记和检验。
