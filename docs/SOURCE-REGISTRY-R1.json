@@ -6944,6 +6944,45 @@
       "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
       "full_text_stored": false,
       "notes": "SESSION-2466：三书源流为后世考论，非汉代亡书正文。"
+    },
+    {
+      "id": "DLR-SRC-0535",
+      "work_title": "隋书卷34经籍志三（品古籍录文）",
+      "author_attribution": "唐修隋书",
+      "user_holds_physical": false,
+      "user_edition": "网络录文或书目",
+      "source_class": "HISTORICAL_CLASSIC_ONLINE_TEXT",
+      "online_location": "https://www.pinguji.cn/bookContent/47aa5011e6614c79aaf3249768935bd3_61242c2bca464f19ab511830c6fe3d72.html",
+      "digital_status": "ONLINE_TEXT_TARGETED_READ",
+      "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
+      "full_text_stored": false,
+      "notes": "与SRC0202对读，非独立古本。"
+    },
+    {
+      "id": "DLR-SRC-0536",
+      "work_title": "肩水金关汉简（伍）出版目录",
+      "author_attribution": "甘肃简牍博物馆等编",
+      "user_holds_physical": false,
+      "user_edition": "网络录文或书目",
+      "source_class": "ONLINE_TEXT_LOCATOR",
+      "online_location": "https://www.megbook.com.hk/mall/detail.jsp?proID=2881671",
+      "digital_status": "ONLINE_TEXT_TARGETED_READ",
+      "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
+      "full_text_stored": false,
+      "notes": "卷伍覆盖73EJF3:1–636，原页未见。"
+    },
+    {
+      "id": "DLR-SRC-0537",
+      "work_title": "樂浪 Lo-Lang（王盱墓报告书目线索）",
+      "author_attribution": "原田淑人等",
+      "user_holds_physical": false,
+      "user_edition": "网络录文或书目",
+      "source_class": "ONLINE_TEXT_LOCATOR",
+      "online_location": "https://ci.nii.ac.jp/ncid/BN10758762",
+      "digital_status": "ONLINE_TEXT_TARGETED_READ",
+      "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
+      "full_text_stored": false,
+      "notes": "刀江书院1930，原报告待核。"
     }
   ],
   "external_witnesses": [
@@ -69316,6 +69355,105 @@
       "url": "https://www.shidianguji.com/book/CADAL02096527/chapter/1laypr170xnae",
       "facts_checked": "后世研究联系汉书转位十二神及两种羡门式书，三书共65卷。",
       "limits": "清人考论与假说，非三书原文，不以月令关联断直接传承。"
+    },
+    {
+      "id": "DLR-WIT-5251",
+      "related_source": "DLR-SRC-0202",
+      "accessed_date": "2026-12-19",
+      "rights": "仅链接、定位及独立摘要",
+      "provider": "维基文库卷34",
+      "evidence_grade": "ONLINE_TEXT_TARGETED_READ",
+      "url": "https://zh.wikisource.org/zh-hans/隋書/卷34",
+      "facts_checked": "L1500/1508、1684–1686：龙首经2、玄女式经要法1、六壬式经杂占9、六壬释兆6卷；梁六壬式经3卷亡。",
+      "limits": "书目非正文。"
+    },
+    {
+      "id": "DLR-WIT-5252",
+      "related_source": "DLR-SRC-0535",
+      "accessed_date": "2026-12-19",
+      "rights": "仅链接、定位及独立摘要",
+      "provider": "品古籍卷34",
+      "evidence_grade": "ONLINE_TEXT_TARGETED_READ",
+      "url": "https://www.pinguji.cn/bookContent/47aa5011e6614c79aaf3249768935bd3_61242c2bca464f19ab511830c6fe3d72.html",
+      "facts_checked": "L898六壬三项卷数同前。",
+      "limits": "双录文非双古本。"
+    },
+    {
+      "id": "DLR-WIT-5253",
+      "related_source": "DLR-SRC-0533",
+      "accessed_date": "2026-12-19",
+      "rights": "仅链接、定位及独立摘要",
+      "provider": "程少轩2016附图",
+      "evidence_grade": "ACADEMIC_SECONDARY_TARGETED_PAGE_IMAGES",
+      "url": "https://fdgwz.org.cn/ewebeditor/uploadfile/articles/2016/08/26/20160826233913610001.jpg",
+      "facts_checked": "实见73EJF3:447A残牍黑白照片、旁列释文缺字框。",
+      "limits": "转载照片，未取得原整理本彩色或红外页；补文不算实存。"
+    },
+    {
+      "id": "DLR-WIT-5254",
+      "related_source": "DLR-SRC-0536",
+      "accessed_date": "2026-12-19",
+      "rights": "仅链接、定位及独立摘要",
+      "provider": "香港大书城目录",
+      "evidence_grade": "BIBLIOGRAPHIC_METADATA",
+      "url": "https://www.megbook.com.hk/mall/detail.jsp?proID=2881671",
+      "facts_checked": "卷伍覆盖73EJF3:1–636。",
+      "limits": "仅书目，未核页码。"
+    },
+    {
+      "id": "DLR-WIT-5255",
+      "related_source": "DLR-SRC-0193",
+      "accessed_date": "2026-12-19",
+      "rights": "仅链接、定位及独立摘要",
+      "provider": "程少轩2019图二",
+      "evidence_grade": "ACADEMIC_SECONDARY_TARGETED_PAGE_IMAGES",
+      "url": "https://www.fdgwz.org.cn/Content/ewebeditor/uploadfile/2019/07/20190731202822569002.png",
+      "facts_checked": "王盱墓二手摹图：方圆、七星线、剖面。",
+      "limits": "王振铎1989 p110非原发掘图。"
+    },
+    {
+      "id": "DLR-WIT-5256",
+      "related_source": "DLR-SRC-0193",
+      "accessed_date": "2026-12-19",
+      "rights": "仅链接、定位及独立摘要",
+      "provider": "程少轩2019图三",
+      "evidence_grade": "ACADEMIC_SECONDARY_TARGETED_PAGE_IMAGES",
+      "url": "https://www.fdgwz.org.cn/Content/ewebeditor/uploadfile/2019/07/20190731202822849003.png",
+      "facts_checked": "石岩里201天盘残件摹图，虚线补环。",
+      "limits": "王振铎1989 p107，虚线非实存。"
+    },
+    {
+      "id": "DLR-WIT-5257",
+      "related_source": "DLR-SRC-0193",
+      "accessed_date": "2026-12-19",
+      "rights": "仅链接、定位及独立摘要",
+      "provider": "程少轩2019图六照片",
+      "evidence_grade": "ACADEMIC_SECONDARY_TARGETED_PAGE_IMAGES",
+      "url": "https://www.fdgwz.org.cn/Content/ewebeditor/uploadfile/2019/07/20190731202822200006.jpg",
+      "facts_checked": "武威M62圆方部件低清照片。",
+      "limits": "文物1972(12)p15转载，不足逐字辨铭。"
+    },
+    {
+      "id": "DLR-WIT-5258",
+      "related_source": "DLR-SRC-0193",
+      "accessed_date": "2026-12-19",
+      "rights": "仅链接、定位及独立摘要",
+      "provider": "程少轩2019图六摹图",
+      "evidence_grade": "ACADEMIC_SECONDARY_TARGETED_PAGE_IMAGES",
+      "url": "https://www.fdgwz.org.cn/Content/ewebeditor/uploadfile/2019/07/20190731202822857007.png",
+      "facts_checked": "武威M62斗形、圆方盘及剖面。",
+      "limits": "与照片同器，摹图非铭文原件。"
+    },
+    {
+      "id": "DLR-WIT-5259",
+      "related_source": "DLR-SRC-0537",
+      "accessed_date": "2026-12-19",
+      "rights": "仅链接、定位及独立摘要",
+      "provider": "CiNii Books",
+      "evidence_grade": "BIBLIOGRAPHIC_METADATA",
+      "url": "https://ci.nii.ac.jp/ncid/BN10758762",
+      "facts_checked": "刀江书院1930年11月书目。",
+      "limits": "未读原报告。"
     }
   ]
 }
