@@ -3,9 +3,11 @@ import shutil
 import subprocess
 import tempfile
 import unittest
+from unittest.mock import patch
 from pathlib import Path
 from scripts.registry_compat import REGISTRY, OBJECT_DIR, SOURCE, WITNESS, SCHEMA, digest
 from scripts.registry_transition import audit, transition
+from scripts import registry_consumer_audit
 
 
 def enc(x):
@@ -69,3 +71,24 @@ class TransitionTests(unittest.TestCase):
     def test_snapshot_replacement(self):
         self.manifest();h=self.commit();self.manifest(self.raw+b' ');new=self.commit()
         with self.assertRaisesRegex(ValueError,'snapshot'):transition(self.root,h,new)
+
+    def test_ci_transition_consumer_detected(self):
+        path = '.github/workflows/verify-foundation.yml'
+        commands = (
+            'run: python scripts/registry_transition.py --head "$GITHUB_SHA"\n',
+            'run: python -m scripts.registry_transition --old-head "$BASE_SHA" --head "$GITHUB_SHA"\n',
+        )
+        with patch.dict(registry_consumer_audit.KNOWN, {path: 'CI'}, clear=True):
+            for command in commands:
+                self.write(path, command.encode()); h = self.commit()
+                result = registry_consumer_audit.audit(self.root, h)
+                self.assertEqual(result['result'], 'PASS')
+                self.assertEqual(result['direct_consumer_count'], 1)
+
+    def test_ci_consumer_removal_still_detected(self):
+        path = '.github/workflows/verify-foundation.yml'
+        self.write(path, b'run: python unrelated.py\n'); h = self.commit()
+        with patch.dict(registry_consumer_audit.KNOWN, {path: 'CI'}, clear=True):
+            result = registry_consumer_audit.audit(self.root, h)
+        self.assertEqual(result['result'], 'REVIEW_REQUIRED')
+        self.assertEqual(result['missing_preview'], [path])

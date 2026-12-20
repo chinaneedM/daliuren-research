@@ -8,7 +8,7 @@ from pathlib import Path
 SELF = 'scripts/registry_consumer_audit.py'
 EXTENSIONS = {'.py', '.mjs', '.js', '.yaml', '.yml', '.ps1', '.sh'}
 ROOTS = ('scripts/', 'tests/', '.github/workflows/', 'daliuren/', 'study/')
-PATTERN = re.compile(r'SOURCE-REGISTRY|external_witnesses|source_registry|registry_legacy|registry_path', re.I)
+PATTERN = re.compile(r'SOURCE-REGISTRY|external_witnesses|source_registry|registry_legacy|registry_path|registry_transition', re.I)
 KNOWN = {
     '.github/workflows/verify-foundation.yml': 'CI',
     'scripts/registry_legacy_replay.py': 'dual-runtime legacy audit',
