@@ -17,6 +17,8 @@ KNOWN = {
     'tests/test_m05_closure.py': 'historical source ID validation',
     'scripts/registry_compat.py': 'workspace compatibility and content replay',
     'tests/test_registry_compat.py': 'compatibility fixtures',
+    'scripts/registry_pinned_replay.mjs': 'independent pinned replay',
+    'tests/test_registry_pinned.py': 'pinned dual-runtime fixtures',
 }
 
 

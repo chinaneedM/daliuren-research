@@ -161,3 +161,23 @@ def load_workspace(root):
                 raise ValueError('not ordinary directory')
         return current.read_bytes()
     return load(read)[2]
+
+
+def load_pinned(git, head):
+    """Read exact commit objects and return every registry path actually consumed."""
+    if not re.fullmatch(r'[0-9a-f]{40}', head) or git('cat-file', '-t', head).strip() != b'commit':
+        raise ValueError('exact commit required')
+    bindings = {}
+    def read(path):
+        record = git('ls-tree', '-z', head, '--', path)
+        match = re.fullmatch(rb'100644 blob ([0-9a-f]{40})\t([^\x00]+)\x00', record)
+        if not match or match[2].decode('utf-8') != path:
+            raise ValueError('missing or invalid pinned registry path: ' + path)
+        oid = match[1].decode('ascii')
+        raw = git('cat-file', 'blob', oid)
+        if hashlib.sha1(f'blob {len(raw)}\0'.encode('ascii') + raw).hexdigest() != oid:
+            raise ValueError('pinned registry blob mismatch')
+        bindings[path] = oid
+        return raw
+    manifest, raw, registry = load(read)
+    return manifest, raw, registry, bindings

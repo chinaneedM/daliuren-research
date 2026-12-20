@@ -9,10 +9,10 @@ from pathlib import Path
 
 if __package__:
     from .context_location_ref_r3 import load_location, load_pinned_location
-    from .registry_compat import load_workspace
+    from .registry_compat import load_workspace, load_pinned
 else:
     from context_location_ref_r3 import load_location, load_pinned_location
-    from registry_compat import load_workspace
+    from registry_compat import load_workspace, load_pinned
 
 ROOT = Path(__file__).resolve().parents[1]
 REQUIRED = [
@@ -235,7 +235,9 @@ def resume(head, compact=False):
     location = load_pinned_location(stored_location, git, head)
     location_paths = {stored_location["archive_path"]} if isinstance(stored_location, dict) else set()
     assert location_paths <= tracked.keys(), "Missing pinned location archive"
-    binding_paths = sorted(required | {STATE, ISSUES} | set(session_paths) | location_paths)
+    _, _, _, registry_bindings = load_pinned(git, head)
+    assert all(tracked.get(path) == oid for path, oid in registry_bindings.items()), "Registry binding mismatch"
+    binding_paths = sorted(required | {STATE, ISSUES} | set(session_paths) | location_paths | set(registry_bindings))
     bindings = {path: tracked[path] for path in binding_paths}
     plan = {
         "schema": "DALIUREN-CONTEXT-RECOVERY-R2",

@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {execFileSync} from 'node:child_process';
 import {readFileSync} from 'node:fs';
+import {loadPinned} from './registry_pinned_replay.mjs';
 
 const STATE = 'docs/PROJECT-CURRENT-STATE-R1.json';
 const ISSUES = 'docs/OPEN-QUESTIONS-R1.json';
@@ -44,7 +45,14 @@ const expected = [STATE, ISSUES, policy, 'README.md', 'study/SESSION-TEMPLATE-R1
     'CROSS-PROJECT-CONTEXT-GOVERNANCE-R3','CONTEXT-ARCHIVE-R3-PILOT'].map(n=>'docs/'+n+'.md'),
     'docs/SOURCE-REGISTRY-R1.json','docs/continuity/review-r3.jsonl','docs/continuity/checkpoint-r3.json'];
 if (typeof state.current_study_location !== 'string') expected.push(state.current_study_location.archive_path);
-equal(Object.keys(full.bindings).sort(),expected.sort(),'required bindings');
+const registry = loadPinned(path => {
+    const m = /^100644 blob ([0-9a-f]{40})\t([^\0]+)\0$/.exec(decode(git('ls-tree','-z',head,'--',path)));
+    assert.ok(m && m[2] === path && m[1] === blobs.get(path), 'invalid pinned registry path');
+    const b = git('cat-file','blob',m[1]);
+    assert.equal(createHash('sha1').update(Buffer.from('blob '+b.length+'\0')).update(b).digest('hex'),m[1]);
+    return b;
+});
+equal(Object.keys(full.bindings).sort(),[...new Set([...expected,...registry.paths])].sort(),'required bindings');
 assert.equal(blobs.get(policy),'e8e66a4762ebbe4ae179053e6af60f646afece1f');
 assert.equal(new Set(state.current_work_files).size,state.current_work_files.length);
 assert.equal(full.schema,'DALIUREN-CONTEXT-RECOVERY-R2');
