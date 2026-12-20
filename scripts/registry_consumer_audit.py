@@ -19,6 +19,8 @@ KNOWN = {
     'tests/test_registry_compat.py': 'compatibility fixtures',
     'scripts/registry_pinned_replay.mjs': 'independent pinned replay',
     'tests/test_registry_pinned.py': 'pinned dual-runtime fixtures',
+    'scripts/registry_transition.py': 'compatible dual-runtime replay and endpoint transition',
+    'tests/test_registry_transition.py': 'transition fixtures',
 }
 
 

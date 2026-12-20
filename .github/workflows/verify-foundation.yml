@@ -18,8 +18,8 @@ jobs:
         run: python scripts/verify_project_state.py
       - name: Audit registry consumer inventory (read-only)
         run: python scripts/registry_consumer_audit.py --head "$GITHUB_SHA"
-      - name: Verify legacy source registry dual-runtime replay (read-only)
-        run: python scripts/registry_legacy_replay.py --head "$GITHUB_SHA"
+      - name: Verify compatible source registry dual-runtime replay (read-only)
+        run: python scripts/registry_transition.py --head "$GITHUB_SHA"
       - name: Emit exact-head bounded recovery receipt
         run: |
           set -o pipefail
@@ -38,6 +38,7 @@ jobs:
           if ! git cat-file -e "$BASE_SHA^{commit}" 2>/dev/null; then
             git fetch --no-tags --depth=1 origin "$BASE_SHA"
           fi
+          python -m scripts.registry_transition --old-head "$BASE_SHA" --head "$GITHUB_SHA"
           python -m scripts.context_transition_r3 --old-head "$BASE_SHA" --new-head "$GITHUB_SHA"
           python -m scripts.context_review --base "$BASE_SHA" --head "$GITHUB_SHA"
           python -m scripts.context_resume --head "$GITHUB_SHA" --receipts "$RUNNER_TEMP/context-r2.json" "$RUNNER_TEMP/context-r3.json" > "$RUNNER_TEMP/resume-display.json"
