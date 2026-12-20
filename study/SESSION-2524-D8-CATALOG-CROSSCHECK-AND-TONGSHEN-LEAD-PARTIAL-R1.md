@@ -61,3 +61,17 @@
 4. 实际打开 CiNii BC05283454、BC10864988，前者 L118–120、171–172 核对广岛大学卷五索书号及登录号，后者 L119–121 确认长春堂与1599序；本轮未进一步核实所有版框尺寸等旧著录细节。实际打开 BN09118821 L118–129、BA52622459 L114–132，确认1918目录及2000影印丛书的出版线索；未核实目标页。实际打开 Commons 国图第2册文件描述 L106、123–152，善本17700、清劳权校、57页；点击原文件不可访问，未取得原影。
 
 本轮仅补记实读定位、异文及不确定性；不新设见证、不改写台账、不提升证据等级。SESSION-2524仍为部分进展，目标原叶及旧NEXT剩余分支未完成，189 OPEN、P0、第三书、案例预注册及软件冻结不变。新提交待CI验收。
+
+## 补充：口诀纂、纂义与课钤数量的实际复核
+
+固定基线 aa0defdacae83bb77f56c8450b661cb95f37cbc5，tree 47087be245c67f14afa0fa40e0c545d89711c1ad；run50629074912 五作业成功，663来源/5602见证、51绑定、189 OPEN/P0=1。以下网页均为本轮真实工具取证，不以先前聊天引用标识充当原始证据。
+
+1. 《文献通考》第25册国图影像 https://upload.wikimedia.org/wikipedia/commons/c/c8/NLC892-412004000635-2556_%E6%96%87%E7%8D%BB%E9%80%9A%E8%80%83_%E7%AC%AC25%E5%86%8A.pdf#page=40 ：实际取得零基第39页（数字页40）截图，右半叶六壬课钤条，清楚可辨七百二十三課，末字三有三横，下一栏为三傳入神。版心叶九。同一PDF提取L1351–1353却作七百二十課，不能用提取文字覆盖原影；这直接复核既有WIT5495，不重复登记。另实际打开识典《文献通考》卷220 https://www.shidianguji.com/book/NGJ892412000007397216442/chapter/1lwxq9f6e90dq L250作723；《昭德先生郡斋读书志》 https://www.shidianguji.com/book/SBCK425/chapter/1kmbcfinmha92 L8作720。既有WIT5499记另一四库传本原影720，本轮未重新取得该图。60×12=720是数学结构；723在该《通考》实物中确存，非本次OCR制造，尚不能判定错误始于何次传抄或刊刻，亦不推定三种额外课式。
+
+2. 实际打开钱曾《读书敏求记》卷三 https://www.shidianguji.com/book/CADAL02053271/chapter/1lahnujnndi4v L452–454，及《也是翁藏书目录》卷六 https://www.shidianguji.com/book/NA05249/chapter/1kyal0gz3yomb L20。均明列壬课纂义十二卷、720课、64名、宗首九课、夷山老叟得传无伪子、勒成十二册；两段高度一致。后者网页卷首及卷一载钱曾署名，不能因书名不同即计两位独立古代著录者，尚待两书文本关系与具体底本原叶核对。旧WIT5544已有前一载体证据；新增对读暂记于研究稿，不登记独立作品或见证数。此处64名和九宗亦不自动等同所有现代课体分类。
+
+3. 实际打开台湾国图古籍详目（书号06558，检索正题名六壬集應鈐）：https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?HasImage=&SourceID=1&item=e8138ce910384a6f9ac2a55377c2233ffDcyNzg10.JaplK4kWoNFXzaBmgjfnxUhHeAUJUHctV3vmj4k83Rw_&page=73&sourceWhereString=&whereString=IChEYXRlX0NyZWF0ZWQgbGlrZSAnJTEzNjgtMTY0NCUnIG9yIERvY3VtZW50X1llYXIgbGlrZSAnJTEzNjgtMTY0NCUnICkg0.uN8Hbg4H8DIBTkt7OlCBZwah95CKiQ5IChxtfgBLAv4_ L36–56：著录黄宾廷撰、明朱丝栏钞本60卷30册、10行20字；两序分别弘治十五年（1502）与成化三年（1467）。序跋者字段夷山老叟而第二序署名九山老叟，保留目录内部异文，待原叶；不径定同人。Commons文件 https://commons.wikimedia.org/wiki/File:NCL-06558_1_六壬集應鈐.pdf L106、123–126 同一馆藏元数据，第一PDF共1000页，非第二独立见证。该本和大陆国图善本13802不能仅据题名合并；本轮未取得两序原影。
+
+4. 口诀纂：2020华龄本商品目录 https://www.yuntaigo.com/book.action?recordid=bG9raG5rZmM5Nzg3NTE2OTE1MzYz 署明林昌长编、肖岱宗郑同校注；重刊术藏目录亦署林昌长，既有WIT5537、5539。另检索到2013年论坛筹备出版消息 https://fengshui-168.net/forum.php?extra=page%3D1&mod=viewthread&tid=104747 摘要称佚名、以术藏明代稿本为底本，实际打开失败，仅候选线索，不以未读正文裁定作者。口诀纂四卷与壬课纂义十二卷，现有题名、卷数与归属线索不同；缺乏原稿序跋、明确异名记载或连续文本校勘，不得合并为同书。
+
+本轮以实际原影复核及既有书目对读为成果，不增台账计数，不改变冻结算法。SESSION-2524仍有原叶、作者与异名等剩余问题；不将负面检索当成不存在证明。189 OPEN及全部门禁不动。新提交待CI验收。
