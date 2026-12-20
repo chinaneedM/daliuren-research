@@ -5,6 +5,7 @@ import unittest
 from pathlib import Path
 from itertools import product
 
+from scripts.registry_compat import load_workspace
 from daliuren.annual_markers import build_annual_markers
 from daliuren.binding_markers import build_binding_markers
 from daliuren.calendar_markers import build_calendar_markers
@@ -38,7 +39,7 @@ class M05ClosureTests(unittest.TestCase):
                       "study/JINZHEN-C2-RULE-INDEX-DELTA-R1.json",
                       "study/JINZHEN-C3-RULE-INDEX-DELTA-R1.json")
         rules = {x["id"] for path in rule_paths for x in read_json(path)["entries"]}
-        registry = read_json("docs/SOURCE-REGISTRY-R1.json")
+        registry = load_workspace(ROOT)
         questions = read_json("docs/OPEN-QUESTIONS-R1.json")
         ids = rules | {x["id"] for key in ("entries","external_witnesses")
                        for x in registry[key]} | {x["id"] for x in questions["entries"]}

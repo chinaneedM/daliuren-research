@@ -9,8 +9,10 @@ from pathlib import Path
 
 if __package__:
     from .context_location_ref_r3 import load_location, load_pinned_location
+    from .registry_compat import load_workspace
 else:
     from context_location_ref_r3 import load_location, load_pinned_location
+    from registry_compat import load_workspace
 
 ROOT = Path(__file__).resolve().parents[1]
 REQUIRED = [
@@ -73,7 +75,7 @@ def verify():
     assert not missing, "Missing files: " + repr(missing)
     state = load(STATE)
     load_location(state["current_study_location"], lambda path: (ROOT / path).read_bytes())
-    sources = load("docs/SOURCE-REGISTRY-R1.json")
+    sources = load_workspace(ROOT)
     issues = load(ISSUES)
     assert state["repository"] == "chinaneedM/daliuren-research"
     assert state["default_branch"] == "main"

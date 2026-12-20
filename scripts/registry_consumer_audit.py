@@ -15,6 +15,8 @@ KNOWN = {
     'scripts/verify_project_state.py': 'workspace and pinned recovery',
     'scripts/verify_recovery_receipts_r3.mjs': 'independent pinned bindings',
     'tests/test_m05_closure.py': 'historical source ID validation',
+    'scripts/registry_compat.py': 'workspace compatibility and content replay',
+    'tests/test_registry_compat.py': 'compatibility fixtures',
 }
 
 
