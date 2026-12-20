@@ -16,6 +16,8 @@ jobs:
           python-version: '3.11'
       - name: Validate foundation
         run: python scripts/verify_project_state.py
+      - name: Audit registry consumer inventory (read-only)
+        run: python scripts/registry_consumer_audit.py --head "$GITHUB_SHA"
       - name: Verify legacy source registry dual-runtime replay (read-only)
         run: python scripts/registry_legacy_replay.py --head "$GITHUB_SHA"
       - name: Emit exact-head bounded recovery receipt
