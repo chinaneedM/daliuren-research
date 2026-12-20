@@ -39,3 +39,11 @@
 ## 正式迁移前跨平台字节保护
 
 基线 9e39937747b3dbfd0468269db3c586cffbdef473，tree fcaa4b5081a468366f2c5bcd6cd36fad6eb2052e，run50622136633 五作业成功；209文件/11消费者、未知0、遗漏0，旧台账双语言回放及端点历史审计 PASS。迁移前检查发现原 .gitattributes 尚未覆盖来源分片。临时 Git 仓 core.autocrlf=true 实测：无 -text 时 LF 文件检出为 CRLF；加 -text 后精确恢复 LF。先单独提交来源入口及对象目录字节保护规则，避免正式迁移混入其他文件。原台账及状态保持不变；完整CI通过后才迁移。此项治理不计学术研究单元。
+
+## 正式迁移生产验收及首次真实增量
+
+基线 971d996b0017c152159d2cf9ae84b66a9bf0c9ed，tree 8c7f2e6c6dd7cb87c876aea4441603b55964561a，run50624184977 5/5成功；foundation-records job156208333470：兼容回放 PASS，LOSSLESS_MIGRATION PASS，3,415,792原字节、27分片、662来源/5595见证、0增量，SHA256与旧快照一致。R2/R3 47绑定，紧凑2048字符，R2全文7695字符，2965工作路径、189 OPEN/P0=1。仅入口由3415792缩为3776字节，不等于资料总量或平台上下文同比缩小。
+
+新读取契约：同一固定HEAD的 docs/SOURCE-REGISTRY-R1.json 是唯一权威manifest；由 scripts.registry_compat.load_pinned 或 load_workspace 解析，后者仅限工作树。工具侧按对象摘要及长度重建，严禁整份回显、直接将manifest当 entries/external_witnesses、重写原快照或回退旧格式。新增真实记录或有证勘误先去重、核来源关联和旧值，构建不超过131072字节的delta（previous_chain、updated_on、entries、external_witnesses、corrections），SHA256命名对象；manifest仅尾加引用，chain_tip=SHA256(ASCII `DLR-REGISTRY-R2\n前链\n增量SHA256\n`)。精确HEAD、非强制更新、读回、双运行时CI及端点历史校验。避免逐轮重复读取27个对象：同一已验收HEAD复用只读索引；新HEAD只定向复核变化对象，需全量重建时在工具内处理并投影。历史旧格式路径仅供固定旧提交考证，不可作为现行第二权威。R2完整回执上限仍12000字符，随增量增长需巡检，暂未实现聚合绑定或自动重封存。
+
+本次恢复SESSION-2524的独立目录支线，新登记DLR-WIT-5596（广岛大学 BC05283454）及5597（东京大学长春堂后印本 BC10864988），两条均为直接打开网页核实的CATALOG_METADATA；不冒充叶图观察。早前对话提出的BB03107158和BB2008295X经实际打开分别是清人藏书目录合刊，并非《登坛必究》记录，撤回相关判断；旧权威台账无该两条链接，未发生误入库。首个delta=274efe4fea098dbd0e942fe75fcd43ee60151d6b82c90fea49789e2d4cba3f8e，1640字节，新增0来源/2见证/0勘误，预期逻辑662/5597。仅保存部分研究证据及治理验收，不完成SESSION-2524，不移动状态NEXT、问题台账、第三书、案例预注册或软件门禁。待本提交真实双运行时增量CI、APPEND端点回执验收，不提前宣称平台触限改善。
