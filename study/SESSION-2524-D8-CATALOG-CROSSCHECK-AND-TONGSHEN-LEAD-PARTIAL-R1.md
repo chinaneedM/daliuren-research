@@ -537,3 +537,16 @@ Commons两母文件直开和A数字6/B数字7的直接页级URL起初不可达�
 实际打开Harvard drs 54077502第一册文件描述 https://commons.wikimedia.org/wiki/File:Harvard_drs_54077502_登壇必究_v.1.pdf L122–156（turn592274view1）：馆方数据转录题王鸣鹤编辑、袁世忠校正、四十卷，42册、25cm；1599–1620范围；张朝瑞1599序等，框20.9×13.9cm，10行20字、白口、四周双边或单边、单黑鱼尾、版心上书名中类目及卷次；第一数字文件96页84.52MB。Harvard馆方编号990079383890203941及DRS54077502；直接馆方目录与原PDF点击均失败（turn337843view0/1），仅作文件描述/目录级证据，不计目标原影，不把1599序认作刊年，也不以同一署名确定与CADAL A/B关系。中国哲学书电子化计划library res2649直接打开失败。当前尚未对该馆目做全台账去重，不新增来源/见证。后续优先有界续读实际目标页或可核第三方影像，若持续不可达则利用篇章映射或其他独立旧NEXT义务推进，避免从第一页无界重复导航。
 
 原manifest、671来源/5616见证、189 OPEN/P0、第三书、案例预注册、软件冻结均不变；SESSION-2524未闭合。本轮目录统计为可复算新结果，不代表新独立古本或印年已定。
+
+
+## 补充：哈佛燕京藏本六壬卷首原影与三套载体篇章锚点
+
+同对话，固定基线 4b84b7e1880bb24f468daddb811ae10e878a590b，tree ea23c88222ce6a537bb0b79e3ca33ba83d36c3ad，run50648657643；提交前作业：desktop-linux-window:completed/success；desktop-windows:completed/success；desktop-windows-package:completed/success；desktop-windows-runtime-parity:in_progress/pending；foundation-records:completed/success。仅独立文献对照，不推进未验收软件依赖。
+
+本轮真实web取证：搜索找到Harvard v.5第3页的抽取结果，原PDF https://upload.wikimedia.org/wikipedia/commons/2/21/Harvard_drs_54077502_%E7%99%BB%E5%A3%87%E5%BF%85%E7%A9%B6_v.5.pdf 及馆方IIIF manifest均直开失败；尝试PDF截图亦因返回不是可截图PDF失败，不计为原影。另循 https://commons.wikimedia.org/wiki/Category:登壇必究 L322 点击第5册文件描述，逐次next page到数字3、4页，再点击最高分辨率图，实际获得两张可见1920px扫描页。文件描述 https://commons.wikimedia.org/wiki/File:Harvard_drs_54077502_登壇必究_v.5.pdf L101–156、237–257，46数字页、43189543字节，公布SHA1 7b973d32a6a7aa7aa7b401e906cd8029583a3688（未自行下载复算）。馆目42册、1599–1620、张朝瑞1599序均为整书目录层，不当实见序末。
+
+C本第5册数字3页实际高清图：https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Harvard_drs_54077502_%E7%99%BB%E5%A3%87%E5%BF%85%E7%A9%B6_v.5.pdf/page3-1920px-Harvard_drs_54077502_%E7%99%BB%E5%A3%87%E5%BF%85%E7%A9%B6_v.5.pdf.jpg （本轮turn538645view0）。题登壇必究六壬卷一，淮陰王鳴鶴編輯、姑蘇袁世忠校正，门生小字两行与全校，贵阳鍾伏武清楚，另一姓名尚待复读，不以检索抽取漏字定全署名；正文輯六壬説，藏印见哈佛大学哈佛燕京图书馆。数字4页实际高清图为同URL的page4-1920px（turn829119view0），右半叶为輯六壬説末段，左半叶起六壬軍帳賦，版心局部裁切。可辨旺相休囚（该页原影支持囚；与先前电子录文旺相休四区别），赋文与小字夹注明确分层。该图同一数字页容纳两个半叶，不以数字页号作古叶号。
+
+以既有A=CADAL02092205、B=CADAL02114709的实见记录对照（本轮未重新观察A/B）：輯六壬説开篇A2/B2/C3；末段A3/B3/C4右半叶；六壬軍帳賦开篇A4/B4/C4左半叶。C与B同六壬卷一题及门生全校署名，较A卷之五更近，然而C与B是否同版木、改刻、翻刻、后印或共同底本，须比较逐字字形、版框、刻痕、缺损和序跋，不能据三锚点裁定。C有合拍双半叶实例，说明数字页数直接比较尤其危险；前轮A/B数字页差异仍仅目录尺度，不得推广为正文缺页数。三套版次及全部数字分册对应未完成，未核C首册序末，不以目录1599序断实际印年。
+
+新增实际图像2张，尚未完成台账定向查重，暂存定位而不增加来源/见证ID。旧manifest及671来源/5616见证不变，状态NEXT、189 OPEN/P0、第三书、案例预注册、软件冻结保持；SESSION-2524未闭合。后续优先核对B/C同一半叶字形与版框、具体校者署名及独立馆目；若受阻则转其他原有D8义务，不无界重复下载或导航。
