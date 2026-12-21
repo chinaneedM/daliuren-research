@@ -1,0 +1,398 @@
+{
+  "schema": "DLR_SHUOYUE_HELDOUT_CASE_AND_ZIPING_RELATION_R1",
+  "basis_head": "91c2253a0e31a1a18020969aab1b97b17f615893",
+  "accessed": "2026-12-21",
+  "sources": [
+    {
+      "url": "https://www.scribd.com/document/744420503/张鋐-大六壬说约",
+      "actual_url": "https://www.scribd.com/document/744420503/%25E5%25BC%25A0%25E9%258B%2590-%25E5%25A4%25A7%25E5%2585%25AD%25E5%25A3%25AC%25E8%25AF%25B4%25BA%25A6",
+      "grade": "CURRENT_ELECTRONIC_TEXT_READ",
+      "lines": [
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159,
+        160,
+        161,
+        233,
+        937,
+        1185,
+        1831,
+        1865,
+        1867,
+        1868
+      ],
+      "note": "L1867甲辰巳时戌将明示寅加酉发用；日期与D5准确匹配。L937丙子申加子是D8而非目标D7；L233丙子为行年非占课。搜索子平、人元、申中戊、申宫戊未命中，仅限该电子文本；L1831申遁戊是旬遁干非藏干。"
+    },
+    {
+      "url": "https://luckclub.cn/bazi/001/061/",
+      "lines": [
+        15,
+        17,
+        19,
+        21
+      ],
+      "grade": "CURRENT_ELECTRONIC_TEXT_READ",
+      "note": "渊海子平地支藏遁歌12支集合与既有常见表一致，申明列庚壬戊；不认定宋代原本。"
+    },
+    {
+      "url": "https://www.shidianguji.com/book/SK1610/chapter/1kf5v6o9by5o3",
+      "lines": [
+        5,
+        6,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        26
+      ],
+      "grade": "CURRENT_ELECTRONIC_TEXT_READ",
+      "note": "三命通会论人元司事月令分日及再考玉井表、醉醒子评论层次独立。申有坤土或己戊两土，功能不同于静态藏干。艮坤仅按土性作模拟，不转换成某一天干。"
+    }
+  ],
+  "heldout": {
+    "target": {
+      "key": "甲辰/5",
+      "prior": "子",
+      "candidates": [
+        {
+          "u": "子",
+          "l": "未",
+          "rank": 1,
+          "baseline": 3,
+          "hypothesis": 2,
+          "removed": 1
+        },
+        {
+          "u": "寅",
+          "l": "酉",
+          "rank": 2,
+          "baseline": 2,
+          "hypothesis": 2,
+          "removed": 0
+        }
+      ],
+      "baseline_finalists": [
+        "子"
+      ],
+      "hypothesis_finalists": [
+        "寅"
+      ]
+    },
+    "observed_initial": "寅",
+    "source_line": 1867,
+    "observed_trans": null,
+    "computed_trans": "寅未子",
+    "prior_image_other_work": {
+      "day": "甲辰",
+      "u": "未",
+      "d": 5,
+      "trans": "子巳戌",
+      "alt": "寅未子",
+      "comment_initial": "子",
+      "printed_page": 15,
+      "pdf_zero_based": 41,
+      "pairs": [
+        {
+          "upper": "寅",
+          "lower": "酉",
+          "count": 2,
+          "match_basis": "EXACT_LOWER_GOD",
+          "computed_lower": "酉",
+          "E": 1,
+          "I": 2
+        },
+        {
+          "upper": "子",
+          "lower": "未",
+          "count": 3,
+          "match_basis": "EXACT_LOWER_GOD",
+          "computed_lower": "未",
+          "E": 1,
+          "I": 3
+        }
+      ],
+      "heading_match": true,
+      "alternative_rank_match": true,
+      "I_trans_match": true
+    },
+    "status": "PREDECLARED_KEY_NEW_TEXTUAL_OUTCOME_SUPPORTS_HYPOTHESIS_NOT_FULL_RULE_PROOF",
+    "other": {
+      "key": "丙子/7",
+      "prior": "子",
+      "candidates": [
+        {
+          "u": "子",
+          "l": "丙",
+          "rank": 3,
+          "baseline": 6,
+          "hypothesis": 5,
+          "removed": 1
+        },
+        {
+          "u": "寅",
+          "l": "未",
+          "rank": 1,
+          "baseline": 6,
+          "hypothesis": 6,
+          "removed": 0
+        }
+      ],
+      "baseline_finalists": [
+        "子"
+      ],
+      "hypothesis_finalists": [
+        "寅"
+      ],
+      "status": "NO_MATCHING_D7_EXAMPLE_FOUND_IN_THIS_ELECTRONIC_TEXT"
+    }
+  },
+  "cross_system": {
+    "scope": "三种十二支条目用于功能对比，月令分日不等于静态藏干。只作等权条目计数反事实，非古籍原法；艮坤按土、玉井己戊分计，月令天数未用于涉害。",
+    "maps": [
+      {
+        "id": "ZI_PING_STATIC",
+        "entries": {
+          "子": "癸",
+          "丑": "癸辛己",
+          "寅": "甲丙戊",
+          "卯": "乙",
+          "辰": "乙戊癸",
+          "巳": "庚丙戊",
+          "午": "丁己",
+          "未": "乙己丁",
+          "申": "庚壬戊",
+          "酉": "辛",
+          "戌": "辛丁戊",
+          "亥": "壬甲"
+        }
+      },
+      {
+        "id": "MONTH_COMMAND_SECTION",
+        "entries": {
+          "子": "壬癸",
+          "丑": "癸庚己",
+          "寅": "艮丙甲",
+          "卯": "甲乙",
+          "辰": "乙壬戊",
+          "巳": "戊庚丙",
+          "午": "丙丁",
+          "未": "丁甲己",
+          "申": "坤壬庚",
+          "酉": "庚辛",
+          "戌": "辛丙戊",
+          "亥": "戊甲壬"
+        }
+      },
+      {
+        "id": "YU_JING_QUOTED_TABLE",
+        "entries": {
+          "子": "癸壬辛",
+          "丑": "己癸辛",
+          "寅": "己丙甲",
+          "卯": "乙甲癸",
+          "辰": "戊乙癸",
+          "巳": "丙戊庚",
+          "午": "丁丙乙",
+          "未": "己乙丁",
+          "申": "庚己戊壬",
+          "酉": "辛庚丁",
+          "戌": "戊辛丁",
+          "亥": "壬甲戊"
+        }
+      }
+    ],
+    "examples": [
+      {
+        "key": "丁卯/10",
+        "observed_counts": {
+          "丑": 3,
+          "亥": 9
+        },
+        "observed_initial": "亥",
+        "counts": [
+          {
+            "id": "ZI_PING_STATIC",
+            "candidates": [
+              {
+                "u": "丑",
+                "count": 3,
+                "rank": 2
+              },
+              {
+                "u": "亥",
+                "count": 10,
+                "rank": 1
+              }
+            ]
+          },
+          {
+            "id": "MONTH_COMMAND_SECTION",
+            "candidates": [
+              {
+                "u": "丑",
+                "count": 3,
+                "rank": 2
+              },
+              {
+                "u": "亥",
+                "count": 9,
+                "rank": 1
+              }
+            ]
+          },
+          {
+            "id": "YU_JING_QUOTED_TABLE",
+            "candidates": [
+              {
+                "u": "丑",
+                "count": 4,
+                "rank": 2
+              },
+              {
+                "u": "亥",
+                "count": 10,
+                "rank": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "丁巳/7",
+        "observed_counts": {
+          "酉": 5,
+          "未": 5
+        },
+        "observed_initial": "酉",
+        "counts": [
+          {
+            "id": "ZI_PING_STATIC",
+            "candidates": [
+              {
+                "u": "酉",
+                "count": 5,
+                "rank": 3
+              },
+              {
+                "u": "未",
+                "count": 5,
+                "rank": 2
+              }
+            ]
+          },
+          {
+            "id": "MONTH_COMMAND_SECTION",
+            "candidates": [
+              {
+                "u": "酉",
+                "count": 6,
+                "rank": 3
+              },
+              {
+                "u": "未",
+                "count": 6,
+                "rank": 2
+              }
+            ]
+          },
+          {
+            "id": "YU_JING_QUOTED_TABLE",
+            "candidates": [
+              {
+                "u": "酉",
+                "count": 6,
+                "rank": 3
+              },
+              {
+                "u": "未",
+                "count": 7,
+                "rank": 2
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "己酉/8",
+        "observed_counts": {
+          "巳": 6,
+          "卯": 6
+        },
+        "observed_initial": "巳",
+        "counts": [
+          {
+            "id": "ZI_PING_STATIC",
+            "candidates": [
+              {
+                "u": "卯",
+                "count": 6,
+                "rank": 1
+              },
+              {
+                "u": "巳",
+                "count": 6,
+                "rank": 2
+              }
+            ]
+          },
+          {
+            "id": "MONTH_COMMAND_SECTION",
+            "candidates": [
+              {
+                "u": "卯",
+                "count": 7,
+                "rank": 1
+              },
+              {
+                "u": "巳",
+                "count": 7,
+                "rank": 2
+              }
+            ]
+          },
+          {
+            "id": "YU_JING_QUOTED_TABLE",
+            "candidates": [
+              {
+                "u": "卯",
+                "count": 8,
+                "rank": 1
+              },
+              {
+                "u": "巳",
+                "count": 8,
+                "rank": 2
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "stat": [
+      {
+        "id": "ZI_PING_STATIC",
+        "document_count_matches": 5
+      },
+      {
+        "id": "MONTH_COMMAND_SECTION",
+        "document_count_matches": 2
+      },
+      {
+        "id": "YU_JING_QUOTED_TABLE",
+        "document_count_matches": 0
+      }
+    ]
+  },
+  "limits": "同一部书不同章节的预设课键检验，不是独立传本；只核初传不验证疾病吉凶。未取得原影，未证张氏直接引用子平，未将反事实表归张氏；原刻与另一判别课丙子继续待考。"
+}
