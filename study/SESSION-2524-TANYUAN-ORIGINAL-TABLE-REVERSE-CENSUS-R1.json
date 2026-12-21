@@ -1,0 +1,855 @@
+{
+  "schema": "DLR_TANYUAN_ORIGINAL_TABLE_REVERSE_CENSUS_R1",
+  "basis_head": "e620671720b85135c3f886c09ac33b77bd89ef4d",
+  "source": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/NLC416-12jh003129-43598_%E5%A4%A7%E5%85%AD%E5%A3%AC%E6%8E%A2%E5%8E%9F.pdf",
+    "identifier": "NLC416-12jh003129-43598",
+    "grade": "DIRECT_IMAGE_OBSERVED_SINGLE_READER",
+    "printed_summary_pages": [
+      28,
+      29
+    ],
+    "printed_table_pages": [
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "pdf_zero_based_table_pages": [
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63
+    ],
+    "note": "All 17 screenshots displayed in this turn; manual reverse selection of target labels, not OCR, not a full transcription of all 720 triplets. Cross-page locator uses page displaying the label. Page 38 screenshot initially failed then succeeded."
+  },
+  "scope": "All labels involving 涉害、见机、察微、缀瑕 in the original table including 无依 compound labels; compare both directions against prior computation; no independent second reader or predictive verification.",
+  "counts": {
+    "S": 40,
+    "C": 24,
+    "J": 9,
+    "A": 2,
+    "R": 1,
+    "FS": 4,
+    "FR": 2
+  },
+  "metrics": {
+    "original_rows": 82,
+    "ordinary": 76,
+    "fanyin": 6,
+    "unique_keys": 82,
+    "missing": 0,
+    "extra": 0,
+    "trans_matches": 82,
+    "normalized_label_matches": 81,
+    "corrected_list_matches": 24
+  },
+  "original_summary": {
+    "categories": {
+      "始入": 104,
+      "重审": 114,
+      "元首": 119,
+      "比用": 53,
+      "知一": 29,
+      "涉害": 63,
+      "见机": 9,
+      "察微": 2,
+      "缀瑕": 1,
+      "嚆矢": 40,
+      "弹射": 25,
+      "虎视": 4,
+      "冬蛇掩目": 12,
+      "别责": 9,
+      "八专": 16,
+      "无依": 54,
+      "无亲": 6,
+      "不虞": 6,
+      "自任": 24,
+      "自信": 9,
+      "杜传": 21
+    },
+    "sum": 720,
+    "fanyin_secondary": {
+      "涉害": 4,
+      "缀瑕": 2
+    },
+    "note": "Secondary labels are contained in 无依54 and not added to 720. Ordinary 76 vs summary75 remains. Summary categories add to720; do not simply change63 to64 and claim corrected total."
+  },
+  "classification_conflict": [
+    {
+      "day": "丁卯",
+      "u": "申",
+      "trans": "辰巳午",
+      "label": "涉害",
+      "code": "S",
+      "printed_label_page": 30,
+      "pdf_zero_based": 47
+    }
+  ],
+  "rows": [
+    {
+      "day": "甲子",
+      "u": "申",
+      "trans": "寅申寅",
+      "label": "无依、涉害",
+      "code": "FS",
+      "printed_label_page": 30,
+      "pdf_zero_based": 47
+    },
+    {
+      "day": "丁卯",
+      "u": "巳",
+      "trans": "亥酉未",
+      "label": "改正涉害",
+      "code": "C",
+      "printed_label_page": 30,
+      "pdf_zero_based": 47
+    },
+    {
+      "day": "丁卯",
+      "u": "申",
+      "trans": "辰巳午",
+      "label": "涉害",
+      "code": "S",
+      "printed_label_page": 30,
+      "pdf_zero_based": 47
+    },
+    {
+      "day": "丁卯",
+      "u": "亥",
+      "trans": "亥卯未",
+      "label": "改正涉害",
+      "code": "C",
+      "printed_label_page": 30,
+      "pdf_zero_based": 47
+    },
+    {
+      "day": "戊辰",
+      "u": "子",
+      "trans": "子未寅",
+      "label": "缀瑕",
+      "code": "R",
+      "printed_label_page": 31,
+      "pdf_zero_based": 48
+    },
+    {
+      "day": "戊辰",
+      "u": "亥",
+      "trans": "亥巳亥",
+      "label": "无依、缀瑕",
+      "code": "FR",
+      "printed_label_page": 31,
+      "pdf_zero_based": 48
+    },
+    {
+      "day": "己巳",
+      "u": "寅",
+      "trans": "酉辰亥",
+      "label": "涉害",
+      "code": "S",
+      "printed_label_page": 31,
+      "pdf_zero_based": 48
+    },
+    {
+      "day": "己巳",
+      "u": "亥",
+      "trans": "酉丑巳",
+      "label": "涉害",
+      "code": "S",
+      "printed_label_page": 31,
+      "pdf_zero_based": 48
+    },
+    {
+      "day": "庚午",
+      "u": "子",
+      "trans": "辰申子",
+      "label": "察微",
+      "code": "A",
+      "printed_label_page": 31,
+      "pdf_zero_based": 48
+    },
+    {
+      "day": "庚午",
+      "u": "寅",
+      "trans": "寅申寅",
+      "label": "无依、涉害",
+      "code": "FS",
+      "printed_label_page": 31,
+      "pdf_zero_based": 48
+    },
+    {
+      "day": "庚午",
+      "u": "辰",
+      "trans": "子申辰",
+      "label": "改正涉害",
+      "code": "C",
+      "printed_label_page": 31,
+      "pdf_zero_based": 48
+    },
+    {
+      "day": "庚午",
+      "u": "午",
+      "trans": "寅子戌",
+      "label": "改正涉害",
+      "code": "C",
+      "printed_label_page": 31,
+      "pdf_zero_based": 48
+    },
+    {
+      "day": "庚午",
+      "u": "戌",
+      "trans": "申戌子",
+      "label": "涉害",
+      "code": "S",
+      "printed_label_page": 31,
+      "pdf_zero_based": 48
+    },
+    {
+      "day": "辛未",
+      "u": "卯",
+      "trans": "巳戌卯",
+      "label": "涉害",
+      "code": "S",
+      "printed_label_page": 31,
+      "pdf_zero_based": 48
+    },
+    {
+      "day": "辛未",
+      "u": "巳",
+      "trans": "酉辰亥",
+      "label": "涉害",
+      "code": "S",
+      "printed_label_page": 31,
+      "pdf_zero_based": 48
+    },
+    {
+      "day": "壬申",
+      "u": "午",
+      "trans": "午丑申",
+      "label": "涉害",
+      "code": "S",
+      "printed_label_page": 32,
+      "pdf_zero_based": 49
+    },
+    {
+      "day": "癸酉",
+      "u": "巳",
+      "trans": "酉丑巳",
+      "label": "涉害",
+      "code": "S",
+      "printed_label_page": 32,
+      "pdf_zero_based": 49
+    },
+    {
+      "day": "癸酉",
+      "u": "申",
+      "trans": "亥午丑",
+      "label": "改正涉害",
+      "code": "C",
+      "printed_label_page": 32,
+      "pdf_zero_based": 49
+    },
+    {
+      "day": "癸酉",
+      "u": "戌",
+      "trans": "午卯子",
+      "label": "涉害",
+      "code": "S",
+      "printed_label_page": 32,
+      "pdf_zero_based": 49
+    },
+    {
+      "day": "甲戌",
+      "u": "子",
+      "trans": "午辰寅",
+      "label": "涉害",
+      "code": "S",
+      "printed_label_page": 32,
+      "pdf_zero_based": 49
+    },
+    {
+      "day": "甲戌",
+      "u": "辰",
+      "trans": "辰午申",
+      "label": "涉害",
+      "code": "S",
+      "printed_label_page": 32,
+      "pdf_zero_based": 49
+    },
+    {
+      "day": "乙亥",
+      "u": "子",
+      "trans": "未卯亥",
+      "label": "见机",
+      "code": "J",
+      "printed_label_page": 32,
+      "pdf_zero_based": 49
+    },
+    {
+      "day": "丙子",
+      "u": "子",
+      "trans": "子未寅",
+      "label": "见机",
+      "code": "J",
+      "printed_label_page": 33,
+      "pdf_zero_based": 50
+    },
+    {
+      "day": "己卯",
+      "u": "卯",
+      "trans": "未卯亥",
+      "label": "见机",
+      "code": "J",
+      "printed_label_page": 33,
+      "pdf_zero_based": 50
+    },
+    {
+      "day": "己卯",
+      "u": "巳",
+      "trans": "亥酉未",
+      "label": "改正涉害",
+      "code": "C",
+      "printed_label_page": 33,
+      "pdf_zero_based": 50
+    },
+    {
+      "day": "己卯",
+      "u": "亥",
+      "trans": "亥卯未",
+      "label": "改正涉害",
+      "code": "C",
+      "printed_label_page": 34,
+      "pdf_zero_based": 51
+    },
+    {
+      "day": "庚辰",
+      "u": "卯",
+      "trans": "午丑申",
+      "label": "涉害",
+      "code": "S",
+      "printed_label_page": 34,
+      "pdf_zero_based": 51
+    },
+    {
+      "day": "庚辰",
+      "u": "午",
+      "trans": "寅子戌",
+      "label": "改正涉害",
+      "code": "C",
+      "printed_label_page": 34,
+      "pdf_zero_based": 51
+    },
+    {
+      "day": "庚辰",
+      "u": "戌",
+      "trans": "申戌子",
+      "label": "涉害",
+      "code": "S",
+      "printed_label_page": 34,
+      "pdf_zero_based": 51
+    },
+    {
+      "day": "辛巳",
+      "u": "巳",
+      "trans": "未寅酉",
+      "label": "涉害",
+      "code": "S",
+      "printed_label_page": 34,
+      "pdf_zero_based": 51
+    },
+    {
+      "day": "癸未",
+      "u": "巳",
+      "trans": "酉丑巳",
+      "label": "涉害",
+      "code": "S",
+      "printed_label_page": 35,
+      "pdf_zero_based": 52
+    },
+    {
+      "day": "癸未",
+      "u": "酉",
+      "trans": "卯亥未",
+      "label": "改正涉害",
+      "code": "C",
+      "printed_label_page": 35,
+      "pdf_zero_based": 52
+    },
+    {
+      "day": "甲申",
+      "u": "子",
+      "trans": "午辰寅",
+      "label": "涉害",
+      "code": "S",
+      "printed_label_page": 35,
+      "pdf_zero_based": 52
+    },
+    {
+      "day": "甲申",
+      "u": "辰",
+      "trans": "辰午申",
+      "label": "涉害",
+      "code": "S",
+      "printed_label_page": 35,
+      "pdf_zero_based": 52
+    },
+    {
+      "day": "甲申",
+      "u": "戌",
+      "trans": "子申辰",
+      "label": "改正涉害",
+      "code": "C",
+      "printed_label_page": 35,
+      "pdf_zero_based": 52
+    },
+    {
+      "day": "丁亥",
+      "u": "卯",
+      "trans": "未卯亥",
+      "label": "见机",
+      "code": "J",
+      "printed_label_page": 36,
+      "pdf_zero_based": 53
+    },
+    {
+      "day": "戊子",
+      "u": "寅",
+      "trans": "寅亥申",
+      "label": "涉害",
+      "code": "S",
+      "printed_label_page": 36,
+      "pdf_zero_based": 53
+    },
+    {
+      "day": "己丑",
+      "u": "卯",
+      "trans": "卯亥未",
+      "label": "改正涉害",
+      "code": "C",
+      "printed_label_page": 36,
+      "pdf_zero_based": 53
+    },
+    {
+      "day": "己丑",
+      "u": "亥",
+      "trans": "酉丑巳",
+      "label": "涉害",
+      "code": "S",
+      "printed_label_page": 36,
+      "pdf_zero_based": 53
+    },
+    {
+      "day": "庚寅",
+      "u": "辰",
+      "trans": "子申辰",
+      "label": "改正涉害",
+      "code": "C",
+      "printed_label_page": 36,
+      "pdf_zero_based": 53
+    },
+    {
+      "day": "庚寅",
+      "u": "午",
+      "trans": "午辰寅",
+      "label": "涉害",
+      "code": "S",
+      "printed_label_page": 36,
+      "pdf_zero_based": 53
+    },
+    {
+      "day": "庚寅",
+      "u": "戌",
+      "trans": "辰午申",
+      "label": "涉害",
+      "code": "S",
+      "printed_label_page": 37,
+      "pdf_zero_based": 54
+    },
+    {
+      "day": "辛卯",
+      "u": "寅",
+      "trans": "亥卯未",
+      "label": "改正涉害",
+      "code": "C",
+      "printed_label_page": 37,
+      "pdf_zero_based": 54
+    },
+    {
+      "day": "辛卯",
+      "u": "申",
+      "trans": "亥酉未",
+      "label": "改正涉害",
+      "code": "C",
+      "printed_label_page": 37,
+      "pdf_zero_based": 54
+    },
+    {
+      "day": "癸巳",
+      "u": "巳",
+      "trans": "酉丑巳",
+      "label": "涉害",
+      "code": "S",
+      "printed_label_page": 37,
+      "pdf_zero_based": 54
+    },
+    {
+      "day": "甲午",
+      "u": "子",
+      "trans": "寅子戌",
+      "label": "改正涉害",
+      "code": "C",
+      "printed_label_page": 37,
+      "pdf_zero_based": 54
+    },
+    {
+      "day": "甲午",
+      "u": "辰",
+      "trans": "辰午申",
+      "label": "涉害",
+      "code": "S",
+      "printed_label_page": 38,
+      "pdf_zero_based": 55
+    },
+    {
+      "day": "甲午",
+      "u": "申",
+      "trans": "寅申寅",
+      "label": "无依、涉害",
+      "code": "FS",
+      "printed_label_page": 38,
+      "pdf_zero_based": 55
+    },
+    {
+      "day": "丁酉",
+      "u": "子",
+      "trans": "未子巳",
+      "label": "涉害",
+      "code": "S",
+      "printed_label_page": 38,
+      "pdf_zero_based": 55
+    },
+    {
+      "day": "戊戌",
+      "u": "亥",
+      "trans": "亥巳亥",
+      "label": "无依、缀瑕",
+      "code": "FR",
+      "printed_label_page": 39,
+      "pdf_zero_based": 56
+    },
+    {
+      "day": "己亥",
+      "u": "卯",
+      "trans": "未卯亥",
+      "label": "见机",
+      "code": "J",
+      "printed_label_page": 39,
+      "pdf_zero_based": 56
+    },
+    {
+      "day": "己亥",
+      "u": "酉",
+      "trans": "丑卯巳",
+      "label": "涉害",
+      "code": "S",
+      "printed_label_page": 39,
+      "pdf_zero_based": 56
+    },
+    {
+      "day": "己亥",
+      "u": "亥",
+      "trans": "亥卯未",
+      "label": "改正涉害",
+      "code": "C",
+      "printed_label_page": 39,
+      "pdf_zero_based": 56
+    },
+    {
+      "day": "庚子",
+      "u": "寅",
+      "trans": "寅申寅",
+      "label": "无依、涉害",
+      "code": "FS",
+      "printed_label_page": 39,
+      "pdf_zero_based": 56
+    },
+    {
+      "day": "庚子",
+      "u": "午",
+      "trans": "午辰寅",
+      "label": "涉害",
+      "code": "S",
+      "printed_label_page": 39,
+      "pdf_zero_based": 56
+    },
+    {
+      "day": "庚子",
+      "u": "戌",
+      "trans": "辰午申",
+      "label": "涉害",
+      "code": "S",
+      "printed_label_page": 39,
+      "pdf_zero_based": 56
+    },
+    {
+      "day": "癸卯",
+      "u": "巳",
+      "trans": "酉丑巳",
+      "label": "涉害",
+      "code": "S",
+      "printed_label_page": 40,
+      "pdf_zero_based": 57
+    },
+    {
+      "day": "癸卯",
+      "u": "酉",
+      "trans": "未卯亥",
+      "label": "涉害",
+      "code": "S",
+      "printed_label_page": 40,
+      "pdf_zero_based": 57
+    },
+    {
+      "day": "癸卯",
+      "u": "亥",
+      "trans": "亥酉未",
+      "label": "改正涉害",
+      "code": "C",
+      "printed_label_page": 40,
+      "pdf_zero_based": 57
+    },
+    {
+      "day": "甲辰",
+      "u": "子",
+      "trans": "寅子戌",
+      "label": "改正涉害",
+      "code": "C",
+      "printed_label_page": 40,
+      "pdf_zero_based": 57
+    },
+    {
+      "day": "甲辰",
+      "u": "辰",
+      "trans": "辰午申",
+      "label": "涉害",
+      "code": "S",
+      "printed_label_page": 40,
+      "pdf_zero_based": 57
+    },
+    {
+      "day": "甲辰",
+      "u": "未",
+      "trans": "子巳戌",
+      "label": "改正涉害",
+      "code": "C",
+      "printed_label_page": 40,
+      "pdf_zero_based": 57
+    },
+    {
+      "day": "甲辰",
+      "u": "戌",
+      "trans": "子申辰",
+      "label": "改正涉害",
+      "code": "C",
+      "printed_label_page": 40,
+      "pdf_zero_based": 57
+    },
+    {
+      "day": "戊申",
+      "u": "子",
+      "trans": "子未寅",
+      "label": "涉害",
+      "code": "S",
+      "printed_label_page": 41,
+      "pdf_zero_based": 58
+    },
+    {
+      "day": "己酉",
+      "u": "子",
+      "trans": "未子巳",
+      "label": "涉害",
+      "code": "S",
+      "printed_label_page": 42,
+      "pdf_zero_based": 59
+    },
+    {
+      "day": "己酉",
+      "u": "卯",
+      "trans": "卯亥未",
+      "label": "改正涉害",
+      "code": "C",
+      "printed_label_page": 42,
+      "pdf_zero_based": 59
+    },
+    {
+      "day": "庚戌",
+      "u": "子",
+      "trans": "辰申子",
+      "label": "察微",
+      "code": "A",
+      "printed_label_page": 42,
+      "pdf_zero_based": 59
+    },
+    {
+      "day": "辛亥",
+      "u": "子",
+      "trans": "丑卯巳",
+      "label": "涉害",
+      "code": "S",
+      "printed_label_page": 42,
+      "pdf_zero_based": 59
+    },
+    {
+      "day": "辛亥",
+      "u": "午",
+      "trans": "未卯亥",
+      "label": "见机",
+      "code": "J",
+      "printed_label_page": 42,
+      "pdf_zero_based": 59
+    },
+    {
+      "day": "壬子",
+      "u": "未",
+      "trans": "未卯亥",
+      "label": "见机",
+      "code": "J",
+      "printed_label_page": 42,
+      "pdf_zero_based": 59
+    },
+    {
+      "day": "癸丑",
+      "u": "巳",
+      "trans": "酉丑巳",
+      "label": "涉害",
+      "code": "S",
+      "printed_label_page": 43,
+      "pdf_zero_based": 60
+    },
+    {
+      "day": "乙卯",
+      "u": "寅",
+      "trans": "亥酉未",
+      "label": "改正涉害",
+      "code": "C",
+      "printed_label_page": 43,
+      "pdf_zero_based": 60
+    },
+    {
+      "day": "乙卯",
+      "u": "未",
+      "trans": "酉子卯",
+      "label": "涉害",
+      "code": "S",
+      "printed_label_page": 43,
+      "pdf_zero_based": 60
+    },
+    {
+      "day": "乙卯",
+      "u": "申",
+      "trans": "亥卯未",
+      "label": "改正涉害",
+      "code": "C",
+      "printed_label_page": 43,
+      "pdf_zero_based": 60
+    },
+    {
+      "day": "乙卯",
+      "u": "亥",
+      "trans": "午丑申",
+      "label": "改正涉害",
+      "code": "C",
+      "printed_label_page": 43,
+      "pdf_zero_based": 60
+    },
+    {
+      "day": "丁巳",
+      "u": "寅",
+      "trans": "酉辰亥",
+      "label": "涉害",
+      "code": "S",
+      "printed_label_page": 44,
+      "pdf_zero_based": 61
+    },
+    {
+      "day": "辛酉",
+      "u": "卯",
+      "trans": "未子巳",
+      "label": "涉害",
+      "code": "S",
+      "printed_label_page": 45,
+      "pdf_zero_based": 62
+    },
+    {
+      "day": "壬戌",
+      "u": "辰",
+      "trans": "辰酉寅",
+      "label": "涉害",
+      "code": "S",
+      "printed_label_page": 45,
+      "pdf_zero_based": 62
+    },
+    {
+      "day": "壬戌",
+      "u": "未",
+      "trans": "未卯亥",
+      "label": "见机",
+      "code": "J",
+      "printed_label_page": 45,
+      "pdf_zero_based": 62
+    },
+    {
+      "day": "癸亥",
+      "u": "卯",
+      "trans": "丑卯巳",
+      "label": "涉害",
+      "code": "S",
+      "printed_label_page": 45,
+      "pdf_zero_based": 62
+    },
+    {
+      "day": "癸亥",
+      "u": "巳",
+      "trans": "酉丑巳",
+      "label": "涉害",
+      "code": "S",
+      "printed_label_page": 45,
+      "pdf_zero_based": 62
+    },
+    {
+      "day": "癸亥",
+      "u": "酉",
+      "trans": "未卯亥",
+      "label": "见机",
+      "code": "J",
+      "printed_label_page": 46,
+      "pdf_zero_based": 63
+    }
+  ]
+}
