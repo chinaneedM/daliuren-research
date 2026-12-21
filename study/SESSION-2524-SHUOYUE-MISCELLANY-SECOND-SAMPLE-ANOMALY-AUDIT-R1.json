@@ -1,0 +1,351 @@
+{
+  "schema": "DLR_SHUOYUE_MISCELLANY_SECOND_SAMPLE_ANOMALY_AUDIT_R1",
+  "basis_head": "5bc7bbf856dc0490c5cd458122236b05509aa1cb",
+  "accessed": "2026-12-21",
+  "sources": [
+    {
+      "url": "https://wap.bjoshop.com/library/detail.asp?id=392118",
+      "grade": "CURRENT_TARGETED_ELECTRONIC_TEXT_READ",
+      "lines": [
+        66,
+        75,
+        207,
+        238,
+        239,
+        252,
+        267,
+        343,
+        386,
+        390
+      ],
+      "note": "Actual direct read; L390 author describes selecting examples, not a count of unique reconstructable charts. L343 is an attributed older case, not author firsthand. L386 is animal birth narrative; only chart structure tested. No outcome validation."
+    }
+  ],
+  "scope": "New 4 explicit time/general keys and 4 separate inferred-from-stem-upper keys. Do not infer input from the target output. De-duplicate against first 20 by key. No full-book census claim.",
+  "metrics": {
+    "new_explicit": 4,
+    "new_derived": 4,
+    "new_full": 6,
+    "new_initial": 2,
+    "new_compatible": 8,
+    "cumulative_explicit": 24,
+    "cumulative_explicit_model": 22,
+    "cumulative_explicit_jingwei": 23,
+    "derived_multi": 2,
+    "alternate_offset_matches": 0,
+    "same_offset_model_days": 8,
+    "same_stem_model_days": 1
+  },
+  "rows": [
+    {
+      "day": "丁巳",
+      "time": "申",
+      "gen": "子",
+      "obs": "酉",
+      "line": 66,
+      "d": 4,
+      "basis": "explicit_time_general",
+      "key": "丁巳/4",
+      "model": "酉丑巳",
+      "jingwei": "酉丑巳",
+      "model_match": true,
+      "jingwei_match": true,
+      "class": "重审",
+      "baseline": null,
+      "hypothesis": null
+    },
+    {
+      "day": "甲子",
+      "time": "卯",
+      "gen": "丑",
+      "obs": "戌申午",
+      "line": 267,
+      "d": 10,
+      "basis": "explicit_time_general",
+      "key": "甲子/10",
+      "model": "戌申午",
+      "jingwei": "戌申午",
+      "model_match": true,
+      "jingwei_match": true,
+      "class": "元首",
+      "baseline": null,
+      "hypothesis": null
+    },
+    {
+      "day": "辛巳",
+      "time": "未",
+      "gen": "卯",
+      "obs": "午寅戌",
+      "line": 343,
+      "d": 8,
+      "basis": "explicit_time_general",
+      "key": "辛巳/8",
+      "model": "午寅戌",
+      "jingwei": "午寅戌",
+      "model_match": true,
+      "jingwei_match": true,
+      "class": "元首",
+      "baseline": null,
+      "hypothesis": null
+    },
+    {
+      "day": "庚申",
+      "time": "亥",
+      "gen": "酉",
+      "obs": "午辰寅",
+      "line": 386,
+      "d": 10,
+      "basis": "explicit_time_general",
+      "key": "庚申/10",
+      "model": "午辰寅",
+      "jingwei": "午辰寅",
+      "model_match": true,
+      "jingwei_match": true,
+      "class": "元首",
+      "baseline": null,
+      "hypothesis": null
+    },
+    {
+      "day": "辛卯",
+      "upper": "午",
+      "obs": "未卯亥",
+      "line": 75,
+      "d": 8,
+      "basis": "derived_from_stem_upper_not_transmissions",
+      "key": "辛卯/8",
+      "model": "未卯亥",
+      "jingwei": "未卯亥",
+      "model_match": true,
+      "jingwei_match": true,
+      "class": "知一",
+      "baseline": null,
+      "hypothesis": null
+    },
+    {
+      "day": "戊子",
+      "upper": "寅",
+      "obs": "寅亥申",
+      "line": 238,
+      "d": 9,
+      "basis": "derived_from_stem_upper_not_transmissions",
+      "key": "戊子/9",
+      "model": "寅亥申",
+      "jingwei": "寅亥申",
+      "model_match": true,
+      "jingwei_match": true,
+      "class": "涉害",
+      "baseline": [
+        "寅"
+      ],
+      "hypothesis": [
+        "寅"
+      ]
+    },
+    {
+      "day": "庚申",
+      "upper": "巳",
+      "obs": "巳寅亥",
+      "line": 239,
+      "d": 9,
+      "basis": "derived_from_stem_upper_not_transmissions",
+      "key": "庚申/9",
+      "model": "巳寅亥",
+      "jingwei": "巳寅亥",
+      "model_match": true,
+      "jingwei_match": true,
+      "class": "元首",
+      "baseline": null,
+      "hypothesis": null
+    },
+    {
+      "day": "乙亥",
+      "upper": "子",
+      "obs": "未",
+      "line": 252,
+      "d": 8,
+      "basis": "derived_from_stem_upper_not_transmissions",
+      "key": "乙亥/8",
+      "model": "未卯亥",
+      "jingwei": "未卯亥",
+      "model_match": true,
+      "jingwei_match": true,
+      "class": "见机",
+      "baseline": [
+        "卯"
+      ],
+      "hypothesis": [
+        "卯"
+      ]
+    }
+  ],
+  "anomaly": {
+    "key": "乙卯/1",
+    "observed": "寅卯辰",
+    "offset_scan": [
+      {
+        "d": 0,
+        "model": "辰卯子",
+        "jingwei": "辰卯子",
+        "top": "卯卯辰辰"
+      },
+      {
+        "d": 11,
+        "model": "丑子亥",
+        "jingwei": "丑子亥",
+        "top": "丑寅寅卯"
+      },
+      {
+        "d": 10,
+        "model": "亥酉未",
+        "jingwei": "丑亥酉",
+        "top": "亥丑子寅"
+      },
+      {
+        "d": 9,
+        "model": "丑戌未",
+        "jingwei": "丑戌未",
+        "top": "酉子戌丑"
+      },
+      {
+        "d": 8,
+        "model": "未卯亥",
+        "jingwei": "未卯亥",
+        "top": "未亥申子"
+      },
+      {
+        "d": 7,
+        "model": "午丑申",
+        "jingwei": "戌巳子",
+        "top": "巳戌午亥"
+      },
+      {
+        "d": 6,
+        "model": "卯酉卯",
+        "jingwei": "卯酉卯",
+        "top": "卯酉辰戌"
+      },
+      {
+        "d": 5,
+        "model": "寅未子",
+        "jingwei": "寅未子",
+        "top": "丑申寅酉"
+      },
+      {
+        "d": 4,
+        "model": "亥卯未",
+        "jingwei": "未亥卯",
+        "top": "亥未子申"
+      },
+      {
+        "d": 3,
+        "model": "酉子卯",
+        "jingwei": "酉子卯",
+        "top": "酉午戌未"
+      },
+      {
+        "d": 2,
+        "model": "申戌子",
+        "jingwei": "申戌子",
+        "top": "未巳申午"
+      },
+      {
+        "d": 1,
+        "model": "辰巳午",
+        "jingwei": "辰巳午",
+        "top": "巳辰午巳"
+      }
+    ],
+    "same_offset_possible_days": [
+      {
+        "day": "乙丑",
+        "lessons": [
+          "巳乙",
+          "午巳",
+          "寅丑",
+          "卯寅"
+        ],
+        "model": "寅卯辰",
+        "stem_unchanged": true
+      },
+      {
+        "day": "丙子",
+        "lessons": [
+          "午丙",
+          "未午",
+          "丑子",
+          "寅丑"
+        ],
+        "model": "寅卯辰",
+        "stem_unchanged": false
+      },
+      {
+        "day": "戊子",
+        "lessons": [
+          "午戊",
+          "未午",
+          "丑子",
+          "寅丑"
+        ],
+        "model": "寅卯辰",
+        "stem_unchanged": false
+      },
+      {
+        "day": "己丑",
+        "lessons": [
+          "申己",
+          "酉申",
+          "寅丑",
+          "卯寅"
+        ],
+        "model": "寅卯辰",
+        "stem_unchanged": false
+      },
+      {
+        "day": "庚子",
+        "lessons": [
+          "酉庚",
+          "戌酉",
+          "丑子",
+          "寅丑"
+        ],
+        "model": "寅卯辰",
+        "stem_unchanged": false
+      },
+      {
+        "day": "辛丑",
+        "lessons": [
+          "亥辛",
+          "子亥",
+          "寅丑",
+          "卯寅"
+        ],
+        "model": "寅卯辰",
+        "stem_unchanged": false
+      },
+      {
+        "day": "壬子",
+        "lessons": [
+          "子壬",
+          "丑子",
+          "丑子",
+          "寅丑"
+        ],
+        "model": "寅卯辰",
+        "stem_unchanged": false
+      },
+      {
+        "day": "癸丑",
+        "lessons": [
+          "寅癸",
+          "卯寅",
+          "寅丑",
+          "卯寅"
+        ],
+        "model": "寅卯辰",
+        "stem_unchanged": false
+      }
+    ],
+    "hypothesis": "乙丑/1 is the only same-stem day in the prior model matching the stated transmission at D1. Changing only time/general (offset) within 乙卯 does not reproduce all three in either inherited table. This is a candidate emendation hypothesis, not established typo; source year/month/date need independent calendrical and original-leaf evidence; other textual/rule explanations remain possible."
+  },
+  "limits": "No new original images, no current original alternative electronic witness reread, no new 申戊 discriminator. Comparison conditioned on inherited models, not proof of exact date or predictive outcomes. No formal algorithm or state transition."
+}
