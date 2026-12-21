@@ -1,0 +1,1441 @@
+{
+  "schema": "DLR_CUIYAN_COUNT_SCOPE_AND_WITNESS_AUDIT_R1",
+  "basis_head": "7b36a43dae1b79cc35e6d2be680fd447f1629e3f",
+  "accessed": "2026-12-21",
+  "sources": [
+    {
+      "url": "https://www.shidianguji.com/zh/book/NCL06574A/chapter/1lytk81lo2b03",
+      "grade": "CURRENT_SEARCH_RETURN_TEXT",
+      "counts": [
+        53,
+        26,
+        13
+      ],
+      "scope": "search output explicitly shows target passage; no original image"
+    },
+    {
+      "url": "https://libokang.com/zh-hant/classics/liuren/essential-words-on-liuren/",
+      "lines": [
+        308,
+        311
+      ],
+      "grade": "ONLINE_TEXT_TARGETED_READ",
+      "counts": [
+        53,
+        26,
+        3
+      ],
+      "scope": "复等与古法段复读；前两数沿用此前审计及本轮检索"
+    },
+    {
+      "url": "https://www.panquan.net/post/443",
+      "lines": [
+        168,
+        170,
+        172
+      ],
+      "grade": "ONLINE_TEXT_TARGETED_READ",
+      "counts": [
+        53,
+        26,
+        3
+      ],
+      "scope": "复等与察微原文复读；见机数见本轮搜索摘要"
+    },
+    {
+      "url": "https://www.golla.tw/sm/liuren/87408.html",
+      "lines": [
+        56,
+        58,
+        60,
+        61,
+        63,
+        65
+      ],
+      "grade": "ONLINE_TEXT_TARGETED_READ",
+      "counts": [
+        53,
+        26,
+        3
+      ]
+    }
+  ],
+  "lineage": "Textual independence unknown. Similar wording is not independent manuscript confirmation.",
+  "image_access": {
+    "catalog": "https://commons.wikimedia.org/wiki/File:NCL-06574_六壬粹言.pdf",
+    "catalog_lines": [
+      107,
+      123,
+      125,
+      126,
+      166
+    ],
+    "number": "306.4 06574",
+    "description": "钞本六卷三册，330数字页；序署道光六年，不定实际抄写年",
+    "mother_pdf": "https://upload.wikimedia.org/wikipedia/commons/b/b3/NCL-06574_%E5%85%AD%E5%A3%AC%E7%B2%B9%E8%A8%80.pdf",
+    "access_result": "not accessible via web tool",
+    "target_images_observed": 0,
+    "identity_with_NCL06574A": "UNVERIFIED; suffix not ignored",
+    "secondary_leads": [
+      {
+        "url": "https://cialloshushu.com/library/NCL06574A/index.html",
+        "grade": "SEARCH_RESULT_ONLY",
+        "note": "署道光六年品莲堂钞本；未核原叶或官方著录"
+      },
+      {
+        "url": "https://www.guoxuedashi.com/shumu/gj-848475uf.html",
+        "grade": "SEARCH_RESULT_ONLY",
+        "note": "国图咸丰十年刻本线索；非原影"
+      }
+    ]
+  },
+  "scope": "Inherited 82 candidates (76 ordinary +6 fanyin), conditional rank classification only, not exhaustive independent Cuiyan algorithm.",
+  "metrics": {
+    "rank_baseline": {
+      "见机": 54,
+      "察微": 25,
+      "复等": 3,
+      "季": 0
+    },
+    "observed_jingwei_candidate_class": {
+      "见机": 52,
+      "察微": 26,
+      "复等": 3,
+      "季": 0,
+      "候选外": 1
+    },
+    "printed_three_total": 82,
+    "printed_thirteen_total": 92,
+    "counterfactual_move_Yimao_D7_only": {
+      "见机": 53,
+      "察微": 26,
+      "复等": 3,
+      "季": 0
+    }
+  },
+  "rows": [
+    {
+      "key": "丁卯/1",
+      "baseline_class": "察微",
+      "observed_initial": "辰",
+      "observed_class": "察微",
+      "observed_trans": "辰巳午",
+      "compatible": true,
+      "source_lines": [
+        49,
+        50,
+        51,
+        52,
+        53
+      ],
+      "column": 12
+    },
+    {
+      "key": "丁卯/4",
+      "baseline_class": "察微",
+      "observed_initial": "未",
+      "observed_class": "察微",
+      "observed_trans": "未亥卯",
+      "compatible": true,
+      "source_lines": [
+        49,
+        50,
+        51,
+        52,
+        53
+      ],
+      "column": 9
+    },
+    {
+      "key": "丁卯/10",
+      "baseline_class": "察微",
+      "observed_initial": "丑",
+      "observed_class": "察微",
+      "observed_trans": "丑亥酉",
+      "compatible": true,
+      "source_lines": [
+        49,
+        50,
+        51,
+        52,
+        53
+      ],
+      "column": 3
+    },
+    {
+      "key": "戊辰/7",
+      "baseline_class": "复等",
+      "observed_initial": "子",
+      "observed_class": "复等",
+      "observed_trans": "子未寅",
+      "compatible": true,
+      "source_lines": [
+        59,
+        60,
+        61,
+        62,
+        63
+      ],
+      "column": 6
+    },
+    {
+      "key": "己巳/4",
+      "baseline_class": "见机",
+      "observed_initial": "酉",
+      "observed_class": "见机",
+      "observed_trans": "酉丑巳",
+      "compatible": true,
+      "source_lines": [
+        69,
+        70,
+        71,
+        72,
+        73
+      ],
+      "column": 9
+    },
+    {
+      "key": "己巳/7",
+      "baseline_class": "见机",
+      "observed_initial": "酉",
+      "observed_class": "见机",
+      "observed_trans": "酉辰亥",
+      "compatible": true,
+      "source_lines": [
+        69,
+        70,
+        71,
+        72,
+        73
+      ],
+      "column": 6
+    },
+    {
+      "key": "庚午/2",
+      "baseline_class": "察微",
+      "observed_initial": "申",
+      "observed_class": "察微",
+      "observed_trans": "申戌子",
+      "compatible": true,
+      "source_lines": [
+        79,
+        80,
+        81,
+        82,
+        83
+      ],
+      "column": 11
+    },
+    {
+      "key": "庚午/4",
+      "baseline_class": "察微",
+      "observed_initial": "辰",
+      "observed_class": "察微",
+      "observed_trans": "辰申子",
+      "compatible": true,
+      "source_lines": [
+        79,
+        80,
+        81,
+        82,
+        83
+      ],
+      "column": 9
+    },
+    {
+      "key": "庚午/8",
+      "baseline_class": "见机",
+      "observed_initial": "戌",
+      "observed_class": "见机",
+      "observed_trans": "戌午寅",
+      "compatible": true,
+      "source_lines": [
+        79,
+        80,
+        81,
+        82,
+        83
+      ],
+      "column": 5
+    },
+    {
+      "key": "庚午/10",
+      "baseline_class": "见机",
+      "observed_initial": "午",
+      "observed_class": "见机",
+      "observed_trans": "午辰寅",
+      "compatible": true,
+      "source_lines": [
+        79,
+        80,
+        81,
+        82,
+        83
+      ],
+      "column": 3
+    },
+    {
+      "key": "辛未/5",
+      "baseline_class": "察微",
+      "observed_initial": "巳",
+      "observed_class": "察微",
+      "observed_trans": "巳戌卯",
+      "compatible": true,
+      "source_lines": [
+        89,
+        90,
+        91,
+        92,
+        93
+      ],
+      "column": 8
+    },
+    {
+      "key": "辛未/7",
+      "baseline_class": "见机",
+      "observed_initial": "酉",
+      "observed_class": "见机",
+      "observed_trans": "酉辰亥",
+      "compatible": true,
+      "source_lines": [
+        89,
+        90,
+        91,
+        92,
+        93
+      ],
+      "column": 6
+    },
+    {
+      "key": "壬申/7",
+      "baseline_class": "见机",
+      "observed_initial": "午",
+      "observed_class": "见机",
+      "observed_trans": "午丑申",
+      "compatible": true,
+      "source_lines": [
+        99,
+        100,
+        101,
+        102,
+        103
+      ],
+      "column": 6
+    },
+    {
+      "key": "癸酉/4",
+      "baseline_class": "见机",
+      "observed_initial": "酉",
+      "observed_class": "见机",
+      "observed_trans": "酉丑巳",
+      "compatible": true,
+      "source_lines": [
+        109,
+        110,
+        111,
+        112,
+        113
+      ],
+      "column": 9
+    },
+    {
+      "key": "癸酉/7",
+      "baseline_class": "见机",
+      "observed_initial": "卯",
+      "observed_class": "见机",
+      "observed_trans": "卯戌巳",
+      "compatible": true,
+      "source_lines": [
+        109,
+        110,
+        111,
+        112,
+        113
+      ],
+      "column": 6
+    },
+    {
+      "key": "癸酉/9",
+      "baseline_class": "察微",
+      "observed_initial": "午",
+      "observed_class": "察微",
+      "observed_trans": "午卯子",
+      "compatible": true,
+      "source_lines": [
+        109,
+        110,
+        111,
+        112,
+        113
+      ],
+      "column": 4
+    },
+    {
+      "key": "甲戌/2",
+      "baseline_class": "见机",
+      "observed_initial": "辰",
+      "observed_class": "见机",
+      "observed_trans": "辰午申",
+      "compatible": true,
+      "source_lines": [
+        119,
+        120,
+        121,
+        122,
+        123
+      ],
+      "column": 11
+    },
+    {
+      "key": "甲戌/10",
+      "baseline_class": "见机",
+      "observed_initial": "午",
+      "observed_class": "见机",
+      "observed_trans": "午辰寅",
+      "compatible": true,
+      "source_lines": [
+        119,
+        120,
+        121,
+        122,
+        123
+      ],
+      "column": 3
+    },
+    {
+      "key": "乙亥/8",
+      "baseline_class": "见机",
+      "observed_initial": "未",
+      "observed_class": "见机",
+      "observed_trans": "未卯亥",
+      "compatible": true,
+      "source_lines": [
+        129,
+        130,
+        131,
+        132,
+        133
+      ],
+      "column": 5
+    },
+    {
+      "key": "丙子/7",
+      "baseline_class": "见机",
+      "observed_initial": "子",
+      "observed_class": "见机",
+      "observed_trans": "子未寅",
+      "compatible": true,
+      "source_lines": [
+        139,
+        140,
+        141,
+        142,
+        143
+      ],
+      "column": 6
+    },
+    {
+      "key": "己卯/4",
+      "baseline_class": "察微",
+      "observed_initial": "未",
+      "observed_class": "察微",
+      "observed_trans": "未亥卯",
+      "compatible": true,
+      "source_lines": [
+        169,
+        170,
+        171,
+        172,
+        173
+      ],
+      "column": 9
+    },
+    {
+      "key": "己卯/8",
+      "baseline_class": "见机",
+      "observed_initial": "未",
+      "observed_class": "见机",
+      "observed_trans": "未卯亥",
+      "compatible": true,
+      "source_lines": [
+        169,
+        170,
+        171,
+        172,
+        173
+      ],
+      "column": 5
+    },
+    {
+      "key": "己卯/10",
+      "baseline_class": "察微",
+      "observed_initial": "丑",
+      "observed_class": "察微",
+      "observed_trans": "丑亥酉",
+      "compatible": true,
+      "source_lines": [
+        169,
+        170,
+        171,
+        172,
+        173
+      ],
+      "column": 3
+    },
+    {
+      "key": "庚辰/2",
+      "baseline_class": "察微",
+      "observed_initial": "申",
+      "observed_class": "察微",
+      "observed_trans": "申戌子",
+      "compatible": true,
+      "source_lines": [
+        179,
+        180,
+        181,
+        182,
+        183
+      ],
+      "column": 11
+    },
+    {
+      "key": "庚辰/7",
+      "baseline_class": "见机",
+      "observed_initial": "午",
+      "observed_class": "见机",
+      "observed_trans": "午丑申",
+      "compatible": true,
+      "source_lines": [
+        179,
+        180,
+        181,
+        182,
+        183
+      ],
+      "column": 6
+    },
+    {
+      "key": "庚辰/10",
+      "baseline_class": "见机",
+      "observed_initial": "午",
+      "observed_class": "见机",
+      "observed_trans": "午辰寅",
+      "compatible": true,
+      "source_lines": [
+        179,
+        180,
+        181,
+        182,
+        183
+      ],
+      "column": 3
+    },
+    {
+      "key": "辛巳/7",
+      "baseline_class": "察微",
+      "observed_initial": "未",
+      "observed_class": "察微",
+      "observed_trans": "未寅酉",
+      "compatible": true,
+      "source_lines": [
+        189,
+        190,
+        191,
+        192,
+        193
+      ],
+      "column": 6
+    },
+    {
+      "key": "癸未/4",
+      "baseline_class": "见机",
+      "observed_initial": "酉",
+      "observed_class": "见机",
+      "observed_trans": "酉丑巳",
+      "compatible": true,
+      "source_lines": [
+        209,
+        210,
+        211,
+        212,
+        213
+      ],
+      "column": 9
+    },
+    {
+      "key": "癸未/8",
+      "baseline_class": "察微",
+      "observed_initial": "巳",
+      "observed_class": "察微",
+      "observed_trans": "巳丑酉",
+      "compatible": true,
+      "source_lines": [
+        209,
+        210,
+        211,
+        212,
+        213
+      ],
+      "column": 5
+    },
+    {
+      "key": "甲申/2",
+      "baseline_class": "见机",
+      "observed_initial": "辰",
+      "observed_class": "见机",
+      "observed_trans": "辰午申",
+      "compatible": true,
+      "source_lines": [
+        219,
+        220,
+        221,
+        222,
+        223
+      ],
+      "column": 11
+    },
+    {
+      "key": "甲申/8",
+      "baseline_class": "见机",
+      "observed_initial": "戌",
+      "observed_class": "见机",
+      "observed_trans": "戌午寅",
+      "compatible": true,
+      "source_lines": [
+        219,
+        220,
+        221,
+        222,
+        223
+      ],
+      "column": 5
+    },
+    {
+      "key": "甲申/10",
+      "baseline_class": "见机",
+      "observed_initial": "午",
+      "observed_class": "见机",
+      "observed_trans": "午辰寅",
+      "compatible": true,
+      "source_lines": [
+        219,
+        220,
+        221,
+        222,
+        223
+      ],
+      "column": 3
+    },
+    {
+      "key": "丁亥/8",
+      "baseline_class": "见机",
+      "observed_initial": "未",
+      "observed_class": "见机",
+      "observed_trans": "未卯亥",
+      "compatible": true,
+      "source_lines": [
+        249,
+        250,
+        251,
+        252,
+        253
+      ],
+      "column": 5
+    },
+    {
+      "key": "戊子/9",
+      "baseline_class": "见机",
+      "observed_initial": "寅",
+      "observed_class": "见机",
+      "observed_trans": "寅亥申",
+      "compatible": true,
+      "source_lines": [
+        259,
+        260,
+        261,
+        262,
+        263
+      ],
+      "column": 4
+    },
+    {
+      "key": "己丑/4",
+      "baseline_class": "见机",
+      "observed_initial": "酉",
+      "observed_class": "见机",
+      "observed_trans": "酉丑巳",
+      "compatible": true,
+      "source_lines": [
+        269,
+        270,
+        271,
+        272,
+        273
+      ],
+      "column": 9
+    },
+    {
+      "key": "己丑/8",
+      "baseline_class": "察微",
+      "observed_initial": "巳",
+      "observed_class": "察微",
+      "observed_trans": "巳丑酉",
+      "compatible": true,
+      "source_lines": [
+        269,
+        270,
+        271,
+        272,
+        273
+      ],
+      "column": 5
+    },
+    {
+      "key": "庚寅/2",
+      "baseline_class": "见机",
+      "observed_initial": "辰",
+      "observed_class": "见机",
+      "observed_trans": "辰午申",
+      "compatible": true,
+      "source_lines": [
+        279,
+        280,
+        281,
+        282,
+        283
+      ],
+      "column": 11
+    },
+    {
+      "key": "庚寅/8",
+      "baseline_class": "见机",
+      "observed_initial": "戌",
+      "observed_class": "见机",
+      "observed_trans": "戌午寅",
+      "compatible": true,
+      "source_lines": [
+        279,
+        280,
+        281,
+        282,
+        283
+      ],
+      "column": 5
+    },
+    {
+      "key": "庚寅/10",
+      "baseline_class": "见机",
+      "observed_initial": "午",
+      "observed_class": "见机",
+      "observed_trans": "午辰寅",
+      "compatible": true,
+      "source_lines": [
+        279,
+        280,
+        281,
+        282,
+        283
+      ],
+      "column": 3
+    },
+    {
+      "key": "辛卯/4",
+      "baseline_class": "察微",
+      "observed_initial": "未",
+      "observed_class": "察微",
+      "observed_trans": "未亥卯",
+      "compatible": true,
+      "source_lines": [
+        289,
+        290,
+        291,
+        292,
+        293
+      ],
+      "column": 9
+    },
+    {
+      "key": "辛卯/10",
+      "baseline_class": "察微",
+      "observed_initial": "丑",
+      "observed_class": "察微",
+      "observed_trans": "丑亥酉",
+      "compatible": true,
+      "source_lines": [
+        289,
+        290,
+        291,
+        292,
+        293
+      ],
+      "column": 3
+    },
+    {
+      "key": "癸巳/4",
+      "baseline_class": "见机",
+      "observed_initial": "酉",
+      "observed_class": "见机",
+      "observed_trans": "酉丑巳",
+      "compatible": true,
+      "source_lines": [
+        309,
+        310,
+        311,
+        312,
+        313
+      ],
+      "column": 9
+    },
+    {
+      "key": "甲午/2",
+      "baseline_class": "见机",
+      "observed_initial": "辰",
+      "observed_class": "见机",
+      "observed_trans": "辰午申",
+      "compatible": true,
+      "source_lines": [
+        319,
+        320,
+        321,
+        322,
+        323
+      ],
+      "column": 11
+    },
+    {
+      "key": "甲午/10",
+      "baseline_class": "察微",
+      "observed_initial": "戌",
+      "observed_class": "察微",
+      "observed_trans": "戌申午",
+      "compatible": true,
+      "source_lines": [
+        319,
+        320,
+        321,
+        322,
+        323
+      ],
+      "column": 3
+    },
+    {
+      "key": "丁酉/5",
+      "baseline_class": "见机",
+      "observed_initial": "未",
+      "observed_class": "见机",
+      "observed_trans": "未子巳",
+      "compatible": true,
+      "source_lines": [
+        349,
+        350,
+        351,
+        352,
+        353
+      ],
+      "column": 8
+    },
+    {
+      "key": "己亥/2",
+      "baseline_class": "见机",
+      "observed_initial": "丑",
+      "observed_class": "见机",
+      "observed_trans": "丑卯巳",
+      "compatible": true,
+      "source_lines": [
+        369,
+        370,
+        371,
+        372,
+        373
+      ],
+      "column": 11
+    },
+    {
+      "key": "己亥/4",
+      "baseline_class": "察微",
+      "observed_initial": "未",
+      "observed_class": "察微",
+      "observed_trans": "未亥卯",
+      "compatible": true,
+      "source_lines": [
+        369,
+        370,
+        371,
+        372,
+        373
+      ],
+      "column": 9
+    },
+    {
+      "key": "己亥/8",
+      "baseline_class": "见机",
+      "observed_initial": "未",
+      "observed_class": "见机",
+      "observed_trans": "未卯亥",
+      "compatible": true,
+      "source_lines": [
+        369,
+        370,
+        371,
+        372,
+        373
+      ],
+      "column": 5
+    },
+    {
+      "key": "庚子/2",
+      "baseline_class": "见机",
+      "observed_initial": "辰",
+      "observed_class": "见机",
+      "observed_trans": "辰午申",
+      "compatible": true,
+      "source_lines": [
+        379,
+        380,
+        381,
+        382,
+        383
+      ],
+      "column": 11
+    },
+    {
+      "key": "庚子/10",
+      "baseline_class": "见机",
+      "observed_initial": "午",
+      "observed_class": "见机",
+      "observed_trans": "午辰寅",
+      "compatible": true,
+      "source_lines": [
+        379,
+        380,
+        381,
+        382,
+        383
+      ],
+      "column": 3
+    },
+    {
+      "key": "癸卯/4",
+      "baseline_class": "见机",
+      "observed_initial": "酉",
+      "observed_class": "见机",
+      "observed_trans": "酉丑巳",
+      "compatible": true,
+      "source_lines": [
+        409,
+        410,
+        411,
+        412,
+        413
+      ],
+      "column": 9
+    },
+    {
+      "key": "癸卯/8",
+      "baseline_class": "见机",
+      "observed_initial": "未",
+      "observed_class": "见机",
+      "observed_trans": "未卯亥",
+      "compatible": true,
+      "source_lines": [
+        409,
+        410,
+        411,
+        412,
+        413
+      ],
+      "column": 5
+    },
+    {
+      "key": "癸卯/10",
+      "baseline_class": "察微",
+      "observed_initial": "丑",
+      "observed_class": "察微",
+      "observed_trans": "丑亥酉",
+      "compatible": true,
+      "source_lines": [
+        409,
+        410,
+        411,
+        412,
+        413
+      ],
+      "column": 3
+    },
+    {
+      "key": "甲辰/2",
+      "baseline_class": "见机",
+      "observed_initial": "辰",
+      "observed_class": "见机",
+      "observed_trans": "辰午申",
+      "compatible": true,
+      "source_lines": [
+        419,
+        420,
+        421,
+        422,
+        423
+      ],
+      "column": 11
+    },
+    {
+      "key": "甲辰/5",
+      "baseline_class": "察微",
+      "observed_initial": "寅",
+      "observed_class": "察微",
+      "observed_trans": "寅未子",
+      "compatible": true,
+      "source_lines": [
+        419,
+        420,
+        421,
+        422,
+        423
+      ],
+      "column": 8
+    },
+    {
+      "key": "甲辰/8",
+      "baseline_class": "见机",
+      "observed_initial": "戌",
+      "observed_class": "见机",
+      "observed_trans": "戌午寅",
+      "compatible": true,
+      "source_lines": [
+        419,
+        420,
+        421,
+        422,
+        423
+      ],
+      "column": 5
+    },
+    {
+      "key": "甲辰/10",
+      "baseline_class": "察微",
+      "observed_initial": "戌",
+      "observed_class": "察微",
+      "observed_trans": "戌申午",
+      "compatible": true,
+      "source_lines": [
+        419,
+        420,
+        421,
+        422,
+        423
+      ],
+      "column": 3
+    },
+    {
+      "key": "戊申/7",
+      "baseline_class": "见机",
+      "observed_initial": "子",
+      "observed_class": "见机",
+      "observed_trans": "子未寅",
+      "compatible": true,
+      "source_lines": [
+        459,
+        460,
+        461,
+        462,
+        463
+      ],
+      "column": 6
+    },
+    {
+      "key": "己酉/5",
+      "baseline_class": "见机",
+      "observed_initial": "未",
+      "observed_class": "见机",
+      "observed_trans": "未子巳",
+      "compatible": true,
+      "source_lines": [
+        469,
+        470,
+        471,
+        472,
+        473
+      ],
+      "column": 8
+    },
+    {
+      "key": "己酉/8",
+      "baseline_class": "察微",
+      "observed_initial": "巳",
+      "observed_class": "察微",
+      "observed_trans": "巳丑酉",
+      "compatible": true,
+      "source_lines": [
+        469,
+        470,
+        471,
+        472,
+        473
+      ],
+      "column": 5
+    },
+    {
+      "key": "庚戌/4",
+      "baseline_class": "察微",
+      "observed_initial": "辰",
+      "observed_class": "察微",
+      "observed_trans": "辰申子",
+      "compatible": true,
+      "source_lines": [
+        479,
+        480,
+        481,
+        482,
+        483
+      ],
+      "column": 9
+    },
+    {
+      "key": "辛亥/2",
+      "baseline_class": "见机",
+      "observed_initial": "丑",
+      "observed_class": "见机",
+      "observed_trans": "丑卯巳",
+      "compatible": true,
+      "source_lines": [
+        489,
+        490,
+        491,
+        492,
+        493
+      ],
+      "column": 11
+    },
+    {
+      "key": "辛亥/8",
+      "baseline_class": "见机",
+      "observed_initial": "未",
+      "observed_class": "见机",
+      "observed_trans": "未卯亥",
+      "compatible": true,
+      "source_lines": [
+        489,
+        490,
+        491,
+        492,
+        493
+      ],
+      "column": 5
+    },
+    {
+      "key": "壬子/8",
+      "baseline_class": "见机",
+      "observed_initial": "未",
+      "observed_class": "见机",
+      "observed_trans": "未卯亥",
+      "compatible": true,
+      "source_lines": [
+        499,
+        500,
+        501,
+        502,
+        503
+      ],
+      "column": 5
+    },
+    {
+      "key": "癸丑/4",
+      "baseline_class": "见机",
+      "observed_initial": "酉",
+      "observed_class": "见机",
+      "observed_trans": "酉丑巳",
+      "compatible": true,
+      "source_lines": [
+        509,
+        510,
+        511,
+        512,
+        513
+      ],
+      "column": 9
+    },
+    {
+      "key": "乙卯/3",
+      "baseline_class": "察微",
+      "observed_initial": "酉",
+      "observed_class": "察微",
+      "observed_trans": "酉子卯",
+      "compatible": true,
+      "source_lines": [
+        529,
+        530,
+        531,
+        532,
+        533
+      ],
+      "column": 10
+    },
+    {
+      "key": "乙卯/4",
+      "baseline_class": "察微",
+      "observed_initial": "未",
+      "observed_class": "察微",
+      "observed_trans": "未亥卯",
+      "compatible": true,
+      "source_lines": [
+        529,
+        530,
+        531,
+        532,
+        533
+      ],
+      "column": 9
+    },
+    {
+      "key": "乙卯/7",
+      "baseline_class": "见机",
+      "observed_initial": "戌",
+      "observed_class": "察微",
+      "observed_trans": "戌巳子",
+      "compatible": false,
+      "source_lines": [
+        529,
+        530,
+        531,
+        532,
+        533
+      ],
+      "column": 6
+    },
+    {
+      "key": "乙卯/10",
+      "baseline_class": "察微",
+      "observed_initial": "丑",
+      "observed_class": "察微",
+      "observed_trans": "丑亥酉",
+      "compatible": true,
+      "source_lines": [
+        529,
+        530,
+        531,
+        532,
+        533
+      ],
+      "column": 3
+    },
+    {
+      "key": "丁巳/7",
+      "baseline_class": "见机",
+      "observed_initial": "酉",
+      "observed_class": "见机",
+      "observed_trans": "酉辰亥",
+      "compatible": true,
+      "source_lines": [
+        549,
+        550,
+        551,
+        552,
+        553
+      ],
+      "column": 6
+    },
+    {
+      "key": "辛酉/5",
+      "baseline_class": "见机",
+      "observed_initial": "未",
+      "observed_class": "见机",
+      "observed_trans": "未子巳",
+      "compatible": true,
+      "source_lines": [
+        589,
+        590,
+        591,
+        592,
+        593
+      ],
+      "column": 8
+    },
+    {
+      "key": "壬戌/5",
+      "baseline_class": "见机",
+      "observed_initial": "辰",
+      "observed_class": "见机",
+      "observed_trans": "辰酉寅",
+      "compatible": true,
+      "source_lines": [
+        599,
+        600,
+        601,
+        602,
+        603
+      ],
+      "column": 8
+    },
+    {
+      "key": "壬戌/8",
+      "baseline_class": "见机",
+      "observed_initial": "未",
+      "observed_class": "见机",
+      "observed_trans": "未卯亥",
+      "compatible": true,
+      "source_lines": [
+        599,
+        600,
+        601,
+        602,
+        603
+      ],
+      "column": 5
+    },
+    {
+      "key": "癸亥/2",
+      "baseline_class": "见机",
+      "observed_initial": "丑",
+      "observed_class": "见机",
+      "observed_trans": "丑卯巳",
+      "compatible": true,
+      "source_lines": [
+        609,
+        610,
+        611,
+        612,
+        613
+      ],
+      "column": 11
+    },
+    {
+      "key": "癸亥/4",
+      "baseline_class": "见机",
+      "observed_initial": "酉",
+      "observed_class": "见机",
+      "observed_trans": "酉丑巳",
+      "compatible": true,
+      "source_lines": [
+        609,
+        610,
+        611,
+        612,
+        613
+      ],
+      "column": 9
+    },
+    {
+      "key": "癸亥/8",
+      "baseline_class": "见机",
+      "observed_initial": "未",
+      "observed_class": "见机",
+      "observed_trans": "未卯亥",
+      "compatible": true,
+      "source_lines": [
+        609,
+        610,
+        611,
+        612,
+        613
+      ],
+      "column": 5
+    },
+    {
+      "key": "甲子/6",
+      "baseline_class": "见机",
+      "observed_initial": "寅",
+      "observed_class": "见机",
+      "observed_trans": "寅申寅",
+      "compatible": true,
+      "source_lines": [
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "column": 7
+    },
+    {
+      "key": "戊辰/6",
+      "baseline_class": "复等",
+      "observed_initial": "巳",
+      "observed_class": "复等",
+      "observed_trans": "巳亥巳",
+      "compatible": true,
+      "source_lines": [
+        59,
+        60,
+        61,
+        62,
+        63
+      ],
+      "column": 7
+    },
+    {
+      "key": "庚午/6",
+      "baseline_class": "见机",
+      "observed_initial": "寅",
+      "observed_class": "见机",
+      "observed_trans": "寅申寅",
+      "compatible": true,
+      "source_lines": [
+        79,
+        80,
+        81,
+        82,
+        83
+      ],
+      "column": 7
+    },
+    {
+      "key": "甲午/6",
+      "baseline_class": "见机",
+      "observed_initial": "申",
+      "observed_class": "候选外",
+      "observed_trans": "申寅申",
+      "compatible": false,
+      "source_lines": [
+        319,
+        320,
+        321,
+        322,
+        323
+      ],
+      "column": 7
+    },
+    {
+      "key": "戊戌/6",
+      "baseline_class": "复等",
+      "observed_initial": "巳",
+      "observed_class": "复等",
+      "observed_trans": "巳亥巳",
+      "compatible": true,
+      "source_lines": [
+        359,
+        360,
+        361,
+        362,
+        363
+      ],
+      "column": 7
+    },
+    {
+      "key": "庚子/6",
+      "baseline_class": "见机",
+      "observed_initial": "寅",
+      "observed_class": "见机",
+      "observed_trans": "寅申寅",
+      "compatible": true,
+      "source_lines": [
+        379,
+        380,
+        381,
+        382,
+        383
+      ],
+      "column": 7
+    }
+  ],
+  "discriminators": [
+    {
+      "key": "乙卯/7",
+      "note": "由孟候选午改为仲候选戌，单独反事实使54/25/3变53/26/3；只是一种解释数量的假设，不能推定粹言此局实际取戌。"
+    },
+    {
+      "key": "甲午/6",
+      "note": "经纬取申，非既有候选寅午；保留候选外。不可用上一反事实掩盖此问题。"
+    }
+  ],
+  "limits": "No original target leaf. Do not infer Cuiyan's full classification from aggregate counts or use Jingwei table as Cuiyan table. No source registry additions without deduplication."
+}
