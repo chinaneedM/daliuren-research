@@ -1,0 +1,404 @@
+{
+  "schema": "DLR_RENZHAN_HUIXUAN_SHUOYUE_QUOTATIONS_TIANJIANG_AUDIT_R1",
+  "basis_head": "a0d47f9c791d4ce7180341087867ef5bc44b9f9b",
+  "accessed": "2026-12-21",
+  "sources": [
+    {
+      "url": "https://libokang.com/zh-hans/classics/liuren/a-collected-selection-of-ren-divinations/",
+      "lines": [
+        5284,
+        5287,
+        5290,
+        5293,
+        6281,
+        6285,
+        6288,
+        7007,
+        7011,
+        7014,
+        7017,
+        7427,
+        7430,
+        7644,
+        7647
+      ],
+      "grade": "CURRENT_ELECTRONIC_TEXT_AND_FLATTENED_DIAGRAM_READ",
+      "note": "实际读图的电子扁平录文与原断，不把现代白话解释作为古籍见证；未取得原影。"
+    },
+    {
+      "url": "https://wap.bjoshop.com/library/detail.asp?id=392118",
+      "lines": [
+        103,
+        105,
+        107,
+        386
+      ],
+      "grade": "CURRENT_ELECTRONIC_TEXT_READ",
+      "note": "本轮L105、107、386实际打开，L103同叙事为上一轮已有引文；壬寅L103本轮尚未定向打开，归属由既有样本及汇选原断匹配。"
+    }
+  ],
+  "scope": "Five previously located explicit quotations of Shuoyue; source chart vs prose separated. Dedup by day/offset for geometry, by narrative for historical cases. Noble arrays inherited from prior project comparative protocol; day 卯至申, night 酉至寅 only test assumption. Compute heaven noble landing on earth, reverse 巳午未申酉戌, forward other six. Not proof of actual clock/time convention or original edition.",
+  "noble_assumption": {
+    "day": [
+      "丑",
+      "子",
+      "亥",
+      "亥",
+      "丑",
+      "子",
+      "丑",
+      "午",
+      "卯",
+      "卯"
+    ],
+    "night": [
+      "未",
+      "申",
+      "酉",
+      "酉",
+      "未",
+      "申",
+      "未",
+      "寅",
+      "巳",
+      "巳"
+    ],
+    "order": [
+      "贵",
+      "蛇",
+      "朱",
+      "合",
+      "勾",
+      "龙",
+      "空",
+      "虎",
+      "常",
+      "玄",
+      "阴",
+      "后"
+    ]
+  },
+  "metrics": {
+    "quoted": 5,
+    "previous": 4,
+    "new": 1,
+    "trans_model_match": 5,
+    "trans_table_match": 5,
+    "diagram_fixed_match": 4,
+    "diagram_either_match": 5
+  },
+  "rows": [
+    {
+      "day": {
+        "noble": "卯",
+        "earth": "午",
+        "direction": "逆",
+        "trans_jiang": [
+          "阴",
+          "蛇",
+          "勾"
+        ],
+        "diagram_match": false,
+        "narrative_match": null
+      },
+      "gen": "未",
+      "time": "戌",
+      "trans": "巳寅亥",
+      "jiang": [
+        "贵",
+        "合",
+        "空"
+      ],
+      "noble": "巳",
+      "excerpt_lines": [
+        5284,
+        5287,
+        5290,
+        5293
+      ],
+      "original_lines": [
+        103
+      ],
+      "note": "择期与未核后续结果分开",
+      "key": "壬寅/9",
+      "d": 9,
+      "previous": true,
+      "model": "巳寅亥",
+      "jingwei": "巳寅亥",
+      "night": {
+        "noble": "巳",
+        "earth": "申",
+        "direction": "逆",
+        "trans_jiang": [
+          "贵",
+          "合",
+          "空"
+        ],
+        "diagram_match": true,
+        "narrative_match": null
+      },
+      "fixed": "night",
+      "model_match": true,
+      "table_match": true
+    },
+    {
+      "day": {
+        "noble": "卯",
+        "earth": "午",
+        "direction": "逆",
+        "trans_jiang": [
+          "玄",
+          "贵",
+          "合"
+        ],
+        "diagram_match": true,
+        "narrative_match": false
+      },
+      "gen": "午",
+      "time": "酉",
+      "trans": "午卯子",
+      "jiang": [
+        "玄",
+        "贵",
+        "合"
+      ],
+      "noble": "卯",
+      "excerpt_lines": [
+        6281,
+        6285,
+        6288,
+        7017
+      ],
+      "original_lines": [
+        105
+      ],
+      "narrative_jiang": {
+        "午": "后",
+        "巳": "贵"
+      },
+      "note": "图午玄与文午后；同段另称巳贵。图与文均保留。",
+      "key": "壬子/9",
+      "d": 9,
+      "previous": true,
+      "model": "午卯子",
+      "jingwei": "午卯子",
+      "night": {
+        "noble": "巳",
+        "earth": "申",
+        "direction": "逆",
+        "trans_jiang": [
+          "后",
+          "朱",
+          "龙"
+        ],
+        "diagram_match": false,
+        "narrative_match": true
+      },
+      "fixed": "night",
+      "model_match": true,
+      "table_match": true
+    },
+    {
+      "day": {
+        "noble": "亥",
+        "earth": "戌",
+        "direction": "逆",
+        "trans_jiang": [
+          "合",
+          "朱",
+          "蛇"
+        ],
+        "diagram_match": true,
+        "narrative_match": null
+      },
+      "gen": "酉",
+      "time": "申",
+      "trans": "申酉戌",
+      "jiang": [
+        "合",
+        "朱",
+        "蛇"
+      ],
+      "noble": "亥",
+      "excerpt_lines": [
+        7007,
+        7011,
+        7014
+      ],
+      "original_lines": [
+        105
+      ],
+      "key": "丁巳/1",
+      "d": 1,
+      "previous": true,
+      "model": "申酉戌",
+      "jingwei": "申酉戌",
+      "night": {
+        "noble": "酉",
+        "earth": "申",
+        "direction": "逆",
+        "trans_jiang": [
+          "蛇",
+          "贵",
+          "后"
+        ],
+        "diagram_match": false,
+        "narrative_match": null
+      },
+      "fixed": "day",
+      "model_match": true,
+      "table_match": true
+    },
+    {
+      "day": {
+        "noble": "丑",
+        "earth": "卯",
+        "direction": "顺",
+        "trans_jiang": [
+          "龙",
+          "合",
+          "蛇"
+        ],
+        "diagram_match": false,
+        "narrative_match": null
+      },
+      "gen": "酉",
+      "time": "亥",
+      "trans": "午辰寅",
+      "jiang": [
+        "蛇",
+        "合",
+        "龙"
+      ],
+      "noble": "未",
+      "excerpt_lines": [
+        7427,
+        7430
+      ],
+      "original_lines": [
+        386
+      ],
+      "key": "庚申/10",
+      "d": 10,
+      "previous": true,
+      "model": "午辰寅",
+      "jingwei": "午辰寅",
+      "night": {
+        "noble": "未",
+        "earth": "酉",
+        "direction": "逆",
+        "trans_jiang": [
+          "蛇",
+          "合",
+          "龙"
+        ],
+        "diagram_match": true,
+        "narrative_match": null
+      },
+      "fixed": "night",
+      "model_match": true,
+      "table_match": true
+    },
+    {
+      "day": {
+        "noble": "卯",
+        "earth": "子",
+        "direction": "顺",
+        "trans_jiang": [
+          "蛇",
+          "勾",
+          "虎"
+        ],
+        "diagram_match": false,
+        "narrative_match": null
+      },
+      "gen": "巳",
+      "time": "寅",
+      "trans": "辰未戌",
+      "jiang": [
+        "后",
+        "朱",
+        "龙"
+      ],
+      "noble": "巳",
+      "excerpt_lines": [
+        7644,
+        7647
+      ],
+      "original_lines": [
+        107
+      ],
+      "note": "说约仅有日时将、干上与干阴叙述，未明列三传；汇选图增补三传证据。",
+      "key": "壬戌/3",
+      "d": 3,
+      "previous": false,
+      "model": "辰未戌",
+      "jingwei": "辰未戌",
+      "night": {
+        "noble": "巳",
+        "earth": "寅",
+        "direction": "顺",
+        "trans_jiang": [
+          "后",
+          "朱",
+          "龙"
+        ],
+        "diagram_match": true,
+        "narrative_match": null
+      },
+      "fixed": "night",
+      "model_match": true,
+      "table_match": true
+    }
+  ],
+  "remote_new": {
+    "key": "壬戌/3",
+    "day": "壬戌",
+    "d": 3,
+    "lessons": [
+      "寅壬",
+      "巳寅",
+      "丑戌",
+      "辰丑"
+    ],
+    "incoming": [
+      "丑",
+      "辰"
+    ],
+    "outgoing": [
+      "巳"
+    ],
+    "raw": [
+      "丑",
+      "辰"
+    ],
+    "distinct": [
+      "丑",
+      "辰"
+    ],
+    "after": [
+      "辰"
+    ],
+    "merged_counterfactual": [
+      "辰"
+    ],
+    "bazhuan": false,
+    "remote": true,
+    "old_kind": "嚆矢",
+    "old_candidates": [
+      "辰"
+    ],
+    "old_agreement": true,
+    "computed_trans": "辰未戌",
+    "model": "辰未戌",
+    "table": "辰未戌",
+    "table_lines": [
+      599,
+      600,
+      601,
+      602,
+      603
+    ]
+  },
+  "limits": "No independent original scan. Same textual quotations do not count as independent divination cases. Four prior keys and one additional quoted transmission, not five new cases. No change to production noble rule. 壬子 contradiction might be different editorial chart reconstruction, rule or transcription; not proven. No newly found 32-target discriminator."
+}
