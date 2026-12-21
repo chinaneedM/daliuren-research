@@ -1,0 +1,423 @@
+{
+  "schema": "DLR_JINGWEI_XIANJIAN_SEMANTIC_TIE_AUDIT_R1",
+  "basis_head": "aae3f860380f54b4f8ef26f1325659dcd7fb59f4",
+  "accessed": "2026-12-21",
+  "sources": [
+    {
+      "url": "https://lfglib.cn/text/yilib/208381.html",
+      "lines": [
+        87,
+        107
+      ],
+      "note": "两处原文均含属日中先见之时；没有规定时序起点"
+    },
+    {
+      "url": "https://libokang.com/zh-hant/classics/liuren/the-warp-and-weft-of-liuren/",
+      "lines": [
+        197,
+        199
+      ],
+      "note": "原文与现代白话分离；白话按日中时序解释，不是古文独立见证"
+    },
+    {
+      "url": "https://zh.wikisource.org/zh-hans/六壬大全/7",
+      "lines": [
+        484,
+        488,
+        492,
+        495,
+        499,
+        507,
+        509,
+        530
+      ],
+      "note": "缀瑕释干上神为干两课先见、支上神为支两课先见；该规则在涉害深浅与孟仲层级之后"
+    },
+    {
+      "url": "https://www.yiology.mobi/books/卜/大六壬/大六壬探原/",
+      "lines": [
+        183,
+        184,
+        185,
+        261,
+        263
+      ],
+      "note": "袁氏明确主张戊日取干上，普通一局与返吟两局分开"
+    },
+    {
+      "url": "https://wap.bjoshop.com/library/detail.asp?id=392364",
+      "lines": [
+        59,
+        60,
+        61,
+        62,
+        63,
+        359,
+        360,
+        361,
+        362,
+        363
+      ],
+      "note": "本次重新实读三并列键，分别第6/7列和第7列；与存档一致"
+    }
+  ],
+  "scope": "Three highest-rank ties inherited from 82-key candidate test; compare predeclared literal interpretations plus cyclic start sensitivity; not independent reconstruction or proof of Jingwei authorial intention.",
+  "metrics": {
+    "ties": 3,
+    "ordinary": 1,
+    "fanyin": 2,
+    "preferred_filter_discriminating": 1,
+    "scores": {
+      "preferred_lesson_order": {
+        "all": 1,
+        "ordinary": 1,
+        "fanyin": 0
+      },
+      "earth_branch_zi_first": {
+        "all": 1,
+        "ordinary": 1,
+        "fanyin": 0
+      },
+      "heaven_branch_zi_first": {
+        "all": 3,
+        "ordinary": 1,
+        "fanyin": 2
+      },
+      "heaven_branch_yin_first": {
+        "all": 3,
+        "ordinary": 1,
+        "fanyin": 2
+      }
+    },
+    "common_matching_cyclic_starts": [
+      "子",
+      "丑",
+      "寅",
+      "卯",
+      "辰",
+      "巳"
+    ]
+  },
+  "rows": [
+    {
+      "key": "戊辰/7",
+      "day": "戊辰",
+      "d": 7,
+      "lessons": [
+        "子/戊",
+        "未/子",
+        "亥/辰",
+        "午/亥"
+      ],
+      "eligible": [
+        {
+          "u": "子",
+          "l": "戊",
+          "start": "巳",
+          "rank": 3,
+          "I": 4,
+          "lesson_index": 1
+        }
+      ],
+      "preferred_lessons": [
+        1,
+        2
+      ],
+      "preferred_filter_discriminates": true,
+      "observed": "子未寅",
+      "model": "子未寅",
+      "predictions": {
+        "preferred_lesson_order": {
+          "initial": "子",
+          "trans": "子未寅",
+          "match": true
+        },
+        "earth_branch_zi_first": {
+          "initial": "子",
+          "trans": "子未寅",
+          "match": true
+        },
+        "heaven_branch_zi_first": {
+          "initial": "子",
+          "trans": "子未寅",
+          "match": true
+        },
+        "heaven_branch_yin_first": {
+          "initial": "子",
+          "trans": "子未寅",
+          "match": true
+        }
+      },
+      "cyclic_start_sensitivity": [
+        {
+          "start": "子",
+          "chosen": "子"
+        },
+        {
+          "start": "丑",
+          "chosen": "子"
+        },
+        {
+          "start": "寅",
+          "chosen": "子"
+        },
+        {
+          "start": "卯",
+          "chosen": "子"
+        },
+        {
+          "start": "辰",
+          "chosen": "子"
+        },
+        {
+          "start": "巳",
+          "chosen": "子"
+        },
+        {
+          "start": "午",
+          "chosen": "子"
+        },
+        {
+          "start": "未",
+          "chosen": "子"
+        },
+        {
+          "start": "申",
+          "chosen": "子"
+        },
+        {
+          "start": "酉",
+          "chosen": "子"
+        },
+        {
+          "start": "戌",
+          "chosen": "子"
+        },
+        {
+          "start": "亥",
+          "chosen": "子"
+        }
+      ],
+      "cyclic_match_count": 12
+    },
+    {
+      "key": "戊辰/6",
+      "day": "戊辰",
+      "d": 6,
+      "lessons": [
+        "亥/戊",
+        "巳/亥",
+        "戌/辰",
+        "辰/戌"
+      ],
+      "eligible": [
+        {
+          "u": "亥",
+          "l": "戊",
+          "start": "巳",
+          "rank": 3,
+          "I": 4,
+          "lesson_index": 1
+        },
+        {
+          "u": "巳",
+          "l": "亥",
+          "start": "亥",
+          "rank": 3,
+          "I": 4,
+          "lesson_index": 2
+        }
+      ],
+      "preferred_lessons": [
+        1,
+        2
+      ],
+      "preferred_filter_discriminates": false,
+      "observed": "巳亥巳",
+      "model": "亥巳亥",
+      "predictions": {
+        "preferred_lesson_order": {
+          "initial": "亥",
+          "trans": "亥巳亥",
+          "match": false
+        },
+        "earth_branch_zi_first": {
+          "initial": "亥",
+          "trans": "亥巳亥",
+          "match": false
+        },
+        "heaven_branch_zi_first": {
+          "initial": "巳",
+          "trans": "巳亥巳",
+          "match": true
+        },
+        "heaven_branch_yin_first": {
+          "initial": "巳",
+          "trans": "巳亥巳",
+          "match": true
+        }
+      },
+      "cyclic_start_sensitivity": [
+        {
+          "start": "子",
+          "chosen": "巳"
+        },
+        {
+          "start": "丑",
+          "chosen": "巳"
+        },
+        {
+          "start": "寅",
+          "chosen": "巳"
+        },
+        {
+          "start": "卯",
+          "chosen": "巳"
+        },
+        {
+          "start": "辰",
+          "chosen": "巳"
+        },
+        {
+          "start": "巳",
+          "chosen": "巳"
+        },
+        {
+          "start": "午",
+          "chosen": "亥"
+        },
+        {
+          "start": "未",
+          "chosen": "亥"
+        },
+        {
+          "start": "申",
+          "chosen": "亥"
+        },
+        {
+          "start": "酉",
+          "chosen": "亥"
+        },
+        {
+          "start": "戌",
+          "chosen": "亥"
+        },
+        {
+          "start": "亥",
+          "chosen": "亥"
+        }
+      ],
+      "cyclic_match_count": 6
+    },
+    {
+      "key": "戊戌/6",
+      "day": "戊戌",
+      "d": 6,
+      "lessons": [
+        "亥/戊",
+        "巳/亥",
+        "辰/戌",
+        "戌/辰"
+      ],
+      "eligible": [
+        {
+          "u": "亥",
+          "l": "戊",
+          "start": "巳",
+          "rank": 3,
+          "I": 4,
+          "lesson_index": 1
+        },
+        {
+          "u": "巳",
+          "l": "亥",
+          "start": "亥",
+          "rank": 3,
+          "I": 4,
+          "lesson_index": 2
+        }
+      ],
+      "preferred_lessons": [
+        1,
+        2
+      ],
+      "preferred_filter_discriminates": false,
+      "observed": "巳亥巳",
+      "model": "亥巳亥",
+      "predictions": {
+        "preferred_lesson_order": {
+          "initial": "亥",
+          "trans": "亥巳亥",
+          "match": false
+        },
+        "earth_branch_zi_first": {
+          "initial": "亥",
+          "trans": "亥巳亥",
+          "match": false
+        },
+        "heaven_branch_zi_first": {
+          "initial": "巳",
+          "trans": "巳亥巳",
+          "match": true
+        },
+        "heaven_branch_yin_first": {
+          "initial": "巳",
+          "trans": "巳亥巳",
+          "match": true
+        }
+      },
+      "cyclic_start_sensitivity": [
+        {
+          "start": "子",
+          "chosen": "巳"
+        },
+        {
+          "start": "丑",
+          "chosen": "巳"
+        },
+        {
+          "start": "寅",
+          "chosen": "巳"
+        },
+        {
+          "start": "卯",
+          "chosen": "巳"
+        },
+        {
+          "start": "辰",
+          "chosen": "巳"
+        },
+        {
+          "start": "巳",
+          "chosen": "巳"
+        },
+        {
+          "start": "午",
+          "chosen": "亥"
+        },
+        {
+          "start": "未",
+          "chosen": "亥"
+        },
+        {
+          "start": "申",
+          "chosen": "亥"
+        },
+        {
+          "start": "酉",
+          "chosen": "亥"
+        },
+        {
+          "start": "戌",
+          "chosen": "亥"
+        },
+        {
+          "start": "亥",
+          "chosen": "亥"
+        }
+      ],
+      "cyclic_match_count": 6
+    }
+  ],
+  "limits": "All ties are Yang Wu days. No Yin day tests. Two Fanyin share same stem-lesson structure and cannot count as independent distinguishing shapes. Ordinary tie alone cannot distinguish any of four displayed hypotheses. A clock ordering could require actual month general/time beyond 720 chart key; no evidence here for origin or rotation. Do not select a model by fitting these three rows; original leaves unverified."
+}
