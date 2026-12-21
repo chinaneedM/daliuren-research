@@ -1,0 +1,895 @@
+{
+  "schema": "DLR_TANYUAN_1946_SHEHAI_24_IMAGE_AUDIT_R1",
+  "basis_head": "ec72142783c910e8d10307691e5075d574824d22",
+  "source": {
+    "identifier": "NLC416-12jh005312-44906",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/NLC416-12jh005312-44906_%E5%A4%A7%E5%85%AD%E5%A3%AC%E6%8E%A2%E5%8E%9F.pdf",
+    "catalog": "https://commons.wikimedia.org/wiki/File:NLC416-12jh005312-44906_大六壬探原.pdf",
+    "catalog_year": 1946,
+    "grade": "DIRECT_IMAGE_OBSERVED_SINGLE_READER",
+    "pdf_pages": 188,
+    "successful_screens": [
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      65,
+      66,
+      71,
+      72,
+      73
+    ],
+    "printed_offset": 26
+  },
+  "scope": "Current independently opened scan; source headings, paired counts and alternatives manually read from printed pp15–16, 19 grouped headings expanded to 24 day/offset keys. Compare frozen earlier computation. Counts expanded from shared printed groups, not 48 independent quotations. Earlier 158-page scan remains unverified.",
+  "metrics": {
+    "printed_groups": 19,
+    "expanded_keys": 24,
+    "heading_matches": 24,
+    "I_trans_matches": 24,
+    "I_count_exact_lower_matches": 47,
+    "I_count_lodged_equivalence_matches": 1,
+    "E_count_matches": 0,
+    "alternative_rank_matches": 23,
+    "comment_initial_matches": 23
+  },
+  "rows": [
+    {
+      "day": "甲申",
+      "u": "戌",
+      "d": 8,
+      "trans": "子申辰",
+      "alt": "戌午寅",
+      "comment_initial": "子",
+      "printed_page": 15,
+      "pdf_zero_based": 41,
+      "pairs": [
+        {
+          "upper": "戌",
+          "lower": "甲",
+          "count": 4,
+          "match_basis": "EXACT_LOWER_GOD",
+          "computed_lower": "甲",
+          "E": 2,
+          "I": 4
+        },
+        {
+          "upper": "子",
+          "lower": "辰",
+          "count": 5,
+          "match_basis": "EXACT_LOWER_GOD",
+          "computed_lower": "辰",
+          "E": 4,
+          "I": 5
+        }
+      ],
+      "heading_match": true,
+      "alternative_rank_match": true,
+      "I_trans_match": true
+    },
+    {
+      "day": "甲午",
+      "u": "子",
+      "d": 10,
+      "trans": "寅子戌",
+      "alt": "戌申午",
+      "comment_initial": "寅",
+      "printed_page": 15,
+      "pdf_zero_based": 41,
+      "pairs": [
+        {
+          "upper": "戌",
+          "lower": "子",
+          "count": 2,
+          "match_basis": "EXACT_LOWER_GOD",
+          "computed_lower": "子",
+          "E": 1,
+          "I": 2
+        },
+        {
+          "upper": "寅",
+          "lower": "辰",
+          "count": 6,
+          "match_basis": "EXACT_LOWER_GOD",
+          "computed_lower": "辰",
+          "E": 5,
+          "I": 6
+        }
+      ],
+      "heading_match": true,
+      "alternative_rank_match": true,
+      "I_trans_match": true
+    },
+    {
+      "day": "甲辰",
+      "u": "子",
+      "d": 10,
+      "trans": "寅子戌",
+      "alt": "戌申午",
+      "comment_initial": "寅",
+      "printed_page": 15,
+      "pdf_zero_based": 41,
+      "pairs": [
+        {
+          "upper": "戌",
+          "lower": "子",
+          "count": 2,
+          "match_basis": "EXACT_LOWER_GOD",
+          "computed_lower": "子",
+          "E": 1,
+          "I": 2
+        },
+        {
+          "upper": "寅",
+          "lower": "辰",
+          "count": 6,
+          "match_basis": "EXACT_LOWER_GOD",
+          "computed_lower": "辰",
+          "E": 5,
+          "I": 6
+        }
+      ],
+      "heading_match": true,
+      "alternative_rank_match": true,
+      "I_trans_match": true
+    },
+    {
+      "day": "甲辰",
+      "u": "未",
+      "d": 5,
+      "trans": "子巳戌",
+      "alt": "寅未子",
+      "comment_initial": "子",
+      "printed_page": 15,
+      "pdf_zero_based": 41,
+      "pairs": [
+        {
+          "upper": "寅",
+          "lower": "酉",
+          "count": 2,
+          "match_basis": "EXACT_LOWER_GOD",
+          "computed_lower": "酉",
+          "E": 1,
+          "I": 2
+        },
+        {
+          "upper": "子",
+          "lower": "未",
+          "count": 3,
+          "match_basis": "EXACT_LOWER_GOD",
+          "computed_lower": "未",
+          "E": 1,
+          "I": 3
+        }
+      ],
+      "heading_match": true,
+      "alternative_rank_match": true,
+      "I_trans_match": true
+    },
+    {
+      "day": "甲辰",
+      "u": "戌",
+      "d": 8,
+      "trans": "子申辰",
+      "alt": "戌午寅",
+      "comment_initial": "子",
+      "printed_page": 15,
+      "pdf_zero_based": 41,
+      "pairs": [
+        {
+          "upper": "戌",
+          "lower": "甲",
+          "count": 4,
+          "match_basis": "EXACT_LOWER_GOD",
+          "computed_lower": "甲",
+          "E": 2,
+          "I": 4
+        },
+        {
+          "upper": "子",
+          "lower": "辰",
+          "count": 5,
+          "match_basis": "EXACT_LOWER_GOD",
+          "computed_lower": "辰",
+          "E": 4,
+          "I": 5
+        }
+      ],
+      "heading_match": true,
+      "alternative_rank_match": true,
+      "I_trans_match": true
+    },
+    {
+      "day": "乙卯",
+      "u": "寅",
+      "d": 10,
+      "trans": "亥酉未",
+      "alt": "丑亥酉",
+      "comment_initial": "亥",
+      "printed_page": 15,
+      "pdf_zero_based": 41,
+      "pairs": [
+        {
+          "upper": "丑",
+          "lower": "卯",
+          "count": 2,
+          "match_basis": "EXACT_LOWER_GOD",
+          "computed_lower": "卯",
+          "E": 1,
+          "I": 2
+        },
+        {
+          "upper": "亥",
+          "lower": "丑",
+          "count": 6,
+          "match_basis": "EXACT_LOWER_GOD",
+          "computed_lower": "丑",
+          "E": 5,
+          "I": 6
+        }
+      ],
+      "heading_match": true,
+      "alternative_rank_match": true,
+      "I_trans_match": true
+    },
+    {
+      "day": "乙卯",
+      "u": "申",
+      "d": 4,
+      "trans": "亥卯未",
+      "alt": "未亥卯",
+      "comment_initial": "亥",
+      "printed_page": 15,
+      "pdf_zero_based": 41,
+      "pairs": [
+        {
+          "upper": "未",
+          "lower": "卯",
+          "count": 2,
+          "match_basis": "EXACT_LOWER_GOD",
+          "computed_lower": "卯",
+          "E": 1,
+          "I": 2
+        },
+        {
+          "upper": "亥",
+          "lower": "未",
+          "count": 3,
+          "match_basis": "EXACT_LOWER_GOD",
+          "computed_lower": "未",
+          "E": 1,
+          "I": 3
+        }
+      ],
+      "heading_match": true,
+      "alternative_rank_match": true,
+      "I_trans_match": true
+    },
+    {
+      "day": "乙卯",
+      "u": "亥",
+      "d": 7,
+      "trans": "午丑申",
+      "alt": "戌巳子",
+      "comment_initial": "亥",
+      "printed_page": 15,
+      "pdf_zero_based": 41,
+      "pairs": [
+        {
+          "upper": "戌",
+          "lower": "卯",
+          "count": 2,
+          "match_basis": "EXACT_LOWER_GOD",
+          "computed_lower": "卯",
+          "E": 1,
+          "I": 2
+        },
+        {
+          "upper": "午",
+          "lower": "亥",
+          "count": 4,
+          "match_basis": "EXACT_LOWER_GOD",
+          "computed_lower": "亥",
+          "E": 2,
+          "I": 4
+        }
+      ],
+      "heading_match": true,
+      "alternative_rank_match": false,
+      "I_trans_match": true
+    },
+    {
+      "day": "丁卯",
+      "u": "巳",
+      "d": 10,
+      "trans": "亥酉未",
+      "alt": "丑亥酉",
+      "comment_initial": "亥",
+      "printed_page": 16,
+      "pdf_zero_based": 42,
+      "pairs": [
+        {
+          "upper": "丑",
+          "lower": "卯",
+          "count": 2,
+          "match_basis": "EXACT_LOWER_GOD",
+          "computed_lower": "卯",
+          "E": 1,
+          "I": 2
+        },
+        {
+          "upper": "亥",
+          "lower": "丑",
+          "count": 6,
+          "match_basis": "EXACT_LOWER_GOD",
+          "computed_lower": "丑",
+          "E": 5,
+          "I": 6
+        }
+      ],
+      "heading_match": true,
+      "alternative_rank_match": true,
+      "I_trans_match": true
+    },
+    {
+      "day": "丁卯",
+      "u": "亥",
+      "d": 4,
+      "trans": "亥卯未",
+      "alt": "未亥卯",
+      "comment_initial": "亥",
+      "printed_page": 16,
+      "pdf_zero_based": 42,
+      "pairs": [
+        {
+          "upper": "未",
+          "lower": "卯",
+          "count": 2,
+          "match_basis": "EXACT_LOWER_GOD",
+          "computed_lower": "卯",
+          "E": 1,
+          "I": 2
+        },
+        {
+          "upper": "亥",
+          "lower": "未",
+          "count": 3,
+          "match_basis": "EXACT_LOWER_GOD",
+          "computed_lower": "未",
+          "E": 1,
+          "I": 3
+        }
+      ],
+      "heading_match": true,
+      "alternative_rank_match": true,
+      "I_trans_match": true
+    },
+    {
+      "day": "己卯",
+      "u": "巳",
+      "d": 10,
+      "trans": "亥酉未",
+      "alt": "丑亥酉",
+      "comment_initial": "亥",
+      "printed_page": 16,
+      "pdf_zero_based": 42,
+      "pairs": [
+        {
+          "upper": "丑",
+          "lower": "卯",
+          "count": 2,
+          "match_basis": "EXACT_LOWER_GOD",
+          "computed_lower": "卯",
+          "E": 1,
+          "I": 2
+        },
+        {
+          "upper": "亥",
+          "lower": "丑",
+          "count": 6,
+          "match_basis": "EXACT_LOWER_GOD",
+          "computed_lower": "丑",
+          "E": 5,
+          "I": 6
+        }
+      ],
+      "heading_match": true,
+      "alternative_rank_match": true,
+      "I_trans_match": true
+    },
+    {
+      "day": "己卯",
+      "u": "亥",
+      "d": 4,
+      "trans": "亥卯未",
+      "alt": "未亥卯",
+      "comment_initial": "亥",
+      "printed_page": 16,
+      "pdf_zero_based": 42,
+      "pairs": [
+        {
+          "upper": "未",
+          "lower": "卯",
+          "count": 2,
+          "match_basis": "EXACT_LOWER_GOD",
+          "computed_lower": "卯",
+          "E": 1,
+          "I": 2
+        },
+        {
+          "upper": "亥",
+          "lower": "未",
+          "count": 3,
+          "match_basis": "EXACT_LOWER_GOD",
+          "computed_lower": "未",
+          "E": 1,
+          "I": 3
+        }
+      ],
+      "heading_match": true,
+      "alternative_rank_match": true,
+      "I_trans_match": true
+    },
+    {
+      "day": "己亥",
+      "u": "亥",
+      "d": 4,
+      "trans": "亥卯未",
+      "alt": "未亥卯",
+      "comment_initial": "亥",
+      "printed_page": 16,
+      "pdf_zero_based": 42,
+      "pairs": [
+        {
+          "upper": "未",
+          "lower": "卯",
+          "count": 2,
+          "match_basis": "EXACT_LOWER_GOD",
+          "computed_lower": "卯",
+          "E": 1,
+          "I": 2
+        },
+        {
+          "upper": "亥",
+          "lower": "未",
+          "count": 3,
+          "match_basis": "SAME_LODGED_PALACE",
+          "computed_lower": "己",
+          "E": 1,
+          "I": 3
+        }
+      ],
+      "heading_match": true,
+      "alternative_rank_match": true,
+      "I_trans_match": true
+    },
+    {
+      "day": "己丑",
+      "u": "卯",
+      "d": 8,
+      "trans": "卯亥未",
+      "alt": "巳丑酉",
+      "comment_initial": "卯",
+      "printed_page": 16,
+      "pdf_zero_based": 42,
+      "pairs": [
+        {
+          "upper": "巳",
+          "lower": "酉",
+          "count": 2,
+          "match_basis": "EXACT_LOWER_GOD",
+          "computed_lower": "酉",
+          "E": 1,
+          "I": 2
+        },
+        {
+          "upper": "卯",
+          "lower": "己",
+          "count": 4,
+          "match_basis": "EXACT_LOWER_GOD",
+          "computed_lower": "己",
+          "E": 2,
+          "I": 4
+        }
+      ],
+      "heading_match": true,
+      "alternative_rank_match": true,
+      "I_trans_match": true
+    },
+    {
+      "day": "己酉",
+      "u": "卯",
+      "d": 8,
+      "trans": "卯亥未",
+      "alt": "巳丑酉",
+      "comment_initial": "卯",
+      "printed_page": 16,
+      "pdf_zero_based": 42,
+      "pairs": [
+        {
+          "upper": "巳",
+          "lower": "酉",
+          "count": 2,
+          "match_basis": "EXACT_LOWER_GOD",
+          "computed_lower": "酉",
+          "E": 1,
+          "I": 2
+        },
+        {
+          "upper": "卯",
+          "lower": "己",
+          "count": 4,
+          "match_basis": "EXACT_LOWER_GOD",
+          "computed_lower": "己",
+          "E": 2,
+          "I": 4
+        }
+      ],
+      "heading_match": true,
+      "alternative_rank_match": true,
+      "I_trans_match": true
+    },
+    {
+      "day": "庚午",
+      "u": "辰",
+      "d": 8,
+      "trans": "子申辰",
+      "alt": "戌午寅",
+      "comment_initial": "子",
+      "printed_page": 16,
+      "pdf_zero_based": 42,
+      "pairs": [
+        {
+          "upper": "戌",
+          "lower": "寅",
+          "count": 4,
+          "match_basis": "EXACT_LOWER_GOD",
+          "computed_lower": "寅",
+          "E": 2,
+          "I": 4
+        },
+        {
+          "upper": "子",
+          "lower": "辰",
+          "count": 5,
+          "match_basis": "EXACT_LOWER_GOD",
+          "computed_lower": "辰",
+          "E": 4,
+          "I": 5
+        }
+      ],
+      "heading_match": true,
+      "alternative_rank_match": true,
+      "I_trans_match": true
+    },
+    {
+      "day": "庚寅",
+      "u": "辰",
+      "d": 8,
+      "trans": "子申辰",
+      "alt": "戌午寅",
+      "comment_initial": "子",
+      "printed_page": 16,
+      "pdf_zero_based": 42,
+      "pairs": [
+        {
+          "upper": "戌",
+          "lower": "寅",
+          "count": 4,
+          "match_basis": "EXACT_LOWER_GOD",
+          "computed_lower": "寅",
+          "E": 2,
+          "I": 4
+        },
+        {
+          "upper": "子",
+          "lower": "辰",
+          "count": 5,
+          "match_basis": "EXACT_LOWER_GOD",
+          "computed_lower": "辰",
+          "E": 4,
+          "I": 5
+        }
+      ],
+      "heading_match": true,
+      "alternative_rank_match": true,
+      "I_trans_match": true
+    },
+    {
+      "day": "庚午",
+      "u": "午",
+      "d": 10,
+      "trans": "寅子戌",
+      "alt": "午辰寅",
+      "comment_initial": "寅",
+      "printed_page": 16,
+      "pdf_zero_based": 42,
+      "pairs": [
+        {
+          "upper": "午",
+          "lower": "庚",
+          "count": 4,
+          "match_basis": "EXACT_LOWER_GOD",
+          "computed_lower": "庚",
+          "E": 2,
+          "I": 4
+        },
+        {
+          "upper": "寅",
+          "lower": "辰",
+          "count": 6,
+          "match_basis": "EXACT_LOWER_GOD",
+          "computed_lower": "辰",
+          "E": 5,
+          "I": 6
+        }
+      ],
+      "heading_match": true,
+      "alternative_rank_match": true,
+      "I_trans_match": true
+    },
+    {
+      "day": "庚辰",
+      "u": "午",
+      "d": 10,
+      "trans": "寅子戌",
+      "alt": "午辰寅",
+      "comment_initial": "寅",
+      "printed_page": 16,
+      "pdf_zero_based": 42,
+      "pairs": [
+        {
+          "upper": "午",
+          "lower": "庚",
+          "count": 4,
+          "match_basis": "EXACT_LOWER_GOD",
+          "computed_lower": "庚",
+          "E": 2,
+          "I": 4
+        },
+        {
+          "upper": "寅",
+          "lower": "辰",
+          "count": 6,
+          "match_basis": "EXACT_LOWER_GOD",
+          "computed_lower": "辰",
+          "E": 5,
+          "I": 6
+        }
+      ],
+      "heading_match": true,
+      "alternative_rank_match": true,
+      "I_trans_match": true
+    },
+    {
+      "day": "辛卯",
+      "u": "寅",
+      "d": 4,
+      "trans": "亥卯未",
+      "alt": "未亥卯",
+      "comment_initial": "亥",
+      "printed_page": 16,
+      "pdf_zero_based": 42,
+      "pairs": [
+        {
+          "upper": "未",
+          "lower": "卯",
+          "count": 2,
+          "match_basis": "EXACT_LOWER_GOD",
+          "computed_lower": "卯",
+          "E": 1,
+          "I": 2
+        },
+        {
+          "upper": "亥",
+          "lower": "未",
+          "count": 3,
+          "match_basis": "EXACT_LOWER_GOD",
+          "computed_lower": "未",
+          "E": 1,
+          "I": 3
+        }
+      ],
+      "heading_match": true,
+      "alternative_rank_match": true,
+      "I_trans_match": true
+    },
+    {
+      "day": "辛卯",
+      "u": "申",
+      "d": 10,
+      "trans": "亥酉未",
+      "alt": "丑亥酉",
+      "comment_initial": "亥",
+      "printed_page": 16,
+      "pdf_zero_based": 42,
+      "pairs": [
+        {
+          "upper": "丑",
+          "lower": "卯",
+          "count": 2,
+          "match_basis": "EXACT_LOWER_GOD",
+          "computed_lower": "卯",
+          "E": 1,
+          "I": 2
+        },
+        {
+          "upper": "亥",
+          "lower": "丑",
+          "count": 6,
+          "match_basis": "EXACT_LOWER_GOD",
+          "computed_lower": "丑",
+          "E": 5,
+          "I": 6
+        }
+      ],
+      "heading_match": true,
+      "alternative_rank_match": true,
+      "I_trans_match": true
+    },
+    {
+      "day": "癸酉",
+      "u": "申",
+      "d": 7,
+      "trans": "亥午丑",
+      "alt": "卯戌巳",
+      "comment_initial": "亥",
+      "printed_page": 16,
+      "pdf_zero_based": 42,
+      "pairs": [
+        {
+          "upper": "卯",
+          "lower": "申",
+          "count": 4,
+          "match_basis": "EXACT_LOWER_GOD",
+          "computed_lower": "申",
+          "E": 2,
+          "I": 4
+        },
+        {
+          "upper": "亥",
+          "lower": "辰",
+          "count": 5,
+          "match_basis": "EXACT_LOWER_GOD",
+          "computed_lower": "辰",
+          "E": 4,
+          "I": 5
+        }
+      ],
+      "heading_match": true,
+      "alternative_rank_match": true,
+      "I_trans_match": true
+    },
+    {
+      "day": "癸未",
+      "u": "酉",
+      "d": 8,
+      "trans": "卯亥未",
+      "alt": "巳丑酉",
+      "comment_initial": "卯",
+      "printed_page": 16,
+      "pdf_zero_based": 42,
+      "pairs": [
+        {
+          "upper": "巳",
+          "lower": "酉",
+          "count": 2,
+          "match_basis": "EXACT_LOWER_GOD",
+          "computed_lower": "酉",
+          "E": 1,
+          "I": 2
+        },
+        {
+          "upper": "卯",
+          "lower": "未",
+          "count": 4,
+          "match_basis": "EXACT_LOWER_GOD",
+          "computed_lower": "未",
+          "E": 2,
+          "I": 4
+        }
+      ],
+      "heading_match": true,
+      "alternative_rank_match": true,
+      "I_trans_match": true
+    },
+    {
+      "day": "癸卯",
+      "u": "亥",
+      "d": 10,
+      "trans": "亥酉未",
+      "alt": "丑亥酉",
+      "comment_initial": "亥",
+      "printed_page": 16,
+      "pdf_zero_based": 42,
+      "pairs": [
+        {
+          "upper": "丑",
+          "lower": "卯",
+          "count": 2,
+          "match_basis": "EXACT_LOWER_GOD",
+          "computed_lower": "卯",
+          "E": 1,
+          "I": 2
+        },
+        {
+          "upper": "亥",
+          "lower": "丑",
+          "count": 6,
+          "match_basis": "EXACT_LOWER_GOD",
+          "computed_lower": "丑",
+          "E": 5,
+          "I": 6
+        }
+      ],
+      "heading_match": true,
+      "alternative_rank_match": true,
+      "I_trans_match": true
+    }
+  ],
+  "table_checks": [
+    {
+      "day": "乙卯",
+      "u": "亥",
+      "trans": "午丑申",
+      "label": "改正涉害",
+      "page": 47,
+      "index": 73
+    },
+    {
+      "day": "己丑",
+      "u": "卯",
+      "trans": "卯亥未",
+      "label": "改正涉害",
+      "page": 39,
+      "index": 65
+    },
+    {
+      "day": "己酉",
+      "u": "卯",
+      "trans": "卯亥未",
+      "label": "改正涉害",
+      "page": 45,
+      "index": 71
+    }
+  ],
+  "issues": [
+    {
+      "day": "乙卯",
+      "u": "亥",
+      "note": "Heading and table agree 午丑申; commentary appears to say 取亥, inconsistent with own 2/4 counts and heading; rejected alternative 戌巳子 not predicted by simple rank-first model. Keep literal reading separate; other-book source not verified."
+    },
+    {
+      "day": "己亥",
+      "u": "亥",
+      "note": "Shared printed note 亥加未, actual lesson 亥加己. 己寄未 makes counts equivalent; 47 exact lower matches plus 1 normalized match, not 48 exact four-lesson matches."
+    },
+    {
+      "day": "己丑、己酉",
+      "u": "卯",
+      "note": "1946 scan commentary reads 卯加己、四重、取卯; heading and original table also 卯亥未. Prior suspicion of commentary selecting 亥 not supported by current scan; retain old text as historical record only."
+    }
+  ],
+  "other_fanyin": {
+    "page": 17,
+    "index": 43,
+    "days": [
+      "戊辰",
+      "戊戌"
+    ],
+    "u": "亥",
+    "trans": "亥巳亥",
+    "counts": [
+      4,
+      4
+    ],
+    "note": "Original observed, no new independent count computation in this audit."
+  }
+}
