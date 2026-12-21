@@ -1,0 +1,1202 @@
+{
+  "schema": "DLR_TANYUAN_SHEHAI_24_CASES_CROSSWALK_R1",
+  "basis_head": "00b4b369d8b5b430f76129a97b6de22621af7535",
+  "source": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/NLC416-12jh003129-43598_%E5%A4%A7%E5%85%AD%E5%A3%AC%E6%8E%A2%E5%8E%9F.pdf",
+    "identifier": "NLC416-12jh003129-43598",
+    "grade": "DIRECT_IMAGE_OBSERVED",
+    "printed_pages": [
+      12,
+      13,
+      14,
+      15
+    ],
+    "pdf_zero_based_pages": [
+      29,
+      30,
+      31,
+      32
+    ],
+    "note": "Printed headings manually read; grouped days expanded; separate 2 fan-yin not included; OCR rejected where image differs"
+  },
+  "scope": "Historical author-selected correction list, not random validation or definitive full algorithm. Prior Licheng/Shanghai evidence inherited, not freshly verified this turn.",
+  "metrics": {
+    "count": 24,
+    "prior_overlap": 17,
+    "extra": 7,
+    "E": 18,
+    "I": 24,
+    "rank": 1
+  },
+  "records": [
+    {
+      "day": "甲申",
+      "u": "戌",
+      "d": 8,
+      "trans": "子申辰",
+      "printed_page": 13,
+      "pdf_page_index": 30,
+      "dir": "下贼",
+      "rows": [
+        {
+          "u": "戌",
+          "l": "甲",
+          "start": "寅",
+          "path": "寅卯辰巳午未申酉",
+          "hits": "寅甲卯乙",
+          "E": 2,
+          "I": 4,
+          "rank": 3
+        },
+        {
+          "u": "子",
+          "l": "辰",
+          "start": "辰",
+          "path": "辰巳午未申酉戌亥",
+          "hits": "辰戊未己戌",
+          "E": 4,
+          "I": 5,
+          "rank": 1
+        }
+      ],
+      "E": [
+        "子"
+      ],
+      "I": [
+        "子"
+      ],
+      "rank": [
+        "戌"
+      ],
+      "licheng_prior": {
+        "grade": "INHERITED_PRIOR_LOG_NOT_RECHECKED_THIS_TURN",
+        "primary": "戌",
+        "alternative": null,
+        "volume": 737,
+        "lines": "193–202"
+      },
+      "shanghai_prior": {
+        "grade": "INHERITED_INITIAL_READING_NOT_RECHECKED_THIS_TURN",
+        "trans": "子申辰",
+        "basis": "EXPLICIT_LABEL_INITIAL_READ"
+      }
+    },
+    {
+      "day": "甲午",
+      "u": "子",
+      "d": 10,
+      "trans": "寅子戌",
+      "printed_page": 13,
+      "pdf_page_index": 30,
+      "dir": "上克",
+      "rows": [
+        {
+          "u": "戌",
+          "l": "子",
+          "start": "子",
+          "path": "子丑寅卯辰巳午未申酉",
+          "hits": "子癸",
+          "E": 1,
+          "I": 2,
+          "rank": 2
+        },
+        {
+          "u": "寅",
+          "l": "辰",
+          "start": "辰",
+          "path": "辰巳午未申酉戌亥子丑",
+          "hits": "辰戊未己戌丑",
+          "E": 5,
+          "I": 6,
+          "rank": 1
+        }
+      ],
+      "E": [
+        "寅"
+      ],
+      "I": [
+        "寅"
+      ],
+      "rank": [
+        "戌"
+      ],
+      "licheng_prior": {
+        "grade": "INHERITED_PRIOR_LOG_NOT_RECHECKED_THIS_TURN",
+        "primary": "戌",
+        "alternative": null,
+        "volume": 739,
+        "lines": "171–182"
+      },
+      "shanghai_prior": {
+        "grade": "INHERITED_INITIAL_READING_NOT_RECHECKED_THIS_TURN",
+        "trans": "戌申午",
+        "basis": "INFERRED_COMPLEMENT"
+      }
+    },
+    {
+      "day": "甲辰",
+      "u": "子",
+      "d": 10,
+      "trans": "寅子戌",
+      "printed_page": 13,
+      "pdf_page_index": 30,
+      "dir": "上克",
+      "rows": [
+        {
+          "u": "戌",
+          "l": "子",
+          "start": "子",
+          "path": "子丑寅卯辰巳午未申酉",
+          "hits": "子癸",
+          "E": 1,
+          "I": 2,
+          "rank": 2
+        },
+        {
+          "u": "寅",
+          "l": "辰",
+          "start": "辰",
+          "path": "辰巳午未申酉戌亥子丑",
+          "hits": "辰戊未己戌丑",
+          "E": 5,
+          "I": 6,
+          "rank": 1
+        }
+      ],
+      "E": [
+        "寅"
+      ],
+      "I": [
+        "寅"
+      ],
+      "rank": [
+        "戌"
+      ],
+      "licheng_prior": {
+        "grade": "INHERITED_PRIOR_LOG_NOT_RECHECKED_THIS_TURN",
+        "primary": "戌",
+        "alternative": null,
+        "volume": 741,
+        "lines": "171–182"
+      },
+      "shanghai_prior": {
+        "grade": "INHERITED_INITIAL_READING_NOT_RECHECKED_THIS_TURN",
+        "trans": "戌申午",
+        "basis": "INFERRED_COMPLEMENT"
+      }
+    },
+    {
+      "day": "甲辰",
+      "u": "未",
+      "d": 5,
+      "trans": "子巳戌",
+      "printed_page": 13,
+      "pdf_page_index": 30,
+      "dir": "下贼",
+      "rows": [
+        {
+          "u": "子",
+          "l": "未",
+          "start": "未",
+          "path": "未申酉戌亥",
+          "hits": "未己戌",
+          "E": 1,
+          "I": 3,
+          "rank": 1
+        },
+        {
+          "u": "寅",
+          "l": "酉",
+          "start": "酉",
+          "path": "酉戌亥子丑",
+          "hits": "酉辛",
+          "E": 1,
+          "I": 2,
+          "rank": 2
+        }
+      ],
+      "E": [
+        "寅"
+      ],
+      "I": [
+        "子"
+      ],
+      "rank": [
+        "寅"
+      ],
+      "licheng_prior": null,
+      "shanghai_prior": {
+        "grade": "INHERITED_INITIAL_READING_NOT_RECHECKED_THIS_TURN",
+        "trans": "寅未子",
+        "basis": "EXPLICIT_LABEL_INITIAL_READ"
+      }
+    },
+    {
+      "day": "甲辰",
+      "u": "戌",
+      "d": 8,
+      "trans": "子申辰",
+      "printed_page": 13,
+      "pdf_page_index": 30,
+      "dir": "下贼",
+      "rows": [
+        {
+          "u": "戌",
+          "l": "甲",
+          "start": "寅",
+          "path": "寅卯辰巳午未申酉",
+          "hits": "寅甲卯乙",
+          "E": 2,
+          "I": 4,
+          "rank": 3
+        },
+        {
+          "u": "子",
+          "l": "辰",
+          "start": "辰",
+          "path": "辰巳午未申酉戌亥",
+          "hits": "辰戊未己戌",
+          "E": 4,
+          "I": 5,
+          "rank": 1
+        }
+      ],
+      "E": [
+        "子"
+      ],
+      "I": [
+        "子"
+      ],
+      "rank": [
+        "戌"
+      ],
+      "licheng_prior": {
+        "grade": "INHERITED_PRIOR_LOG_NOT_RECHECKED_THIS_TURN",
+        "primary": "戌",
+        "alternative": "子",
+        "volume": 741,
+        "lines": "199–208"
+      },
+      "shanghai_prior": {
+        "grade": "INHERITED_INITIAL_READING_NOT_RECHECKED_THIS_TURN",
+        "trans": "子申辰",
+        "basis": "EXPLICIT_LABEL_INITIAL_READ"
+      }
+    },
+    {
+      "day": "乙卯",
+      "u": "寅",
+      "d": 10,
+      "trans": "亥酉未",
+      "printed_page": 13,
+      "pdf_page_index": 30,
+      "dir": "下贼",
+      "rows": [
+        {
+          "u": "丑",
+          "l": "卯",
+          "start": "卯",
+          "path": "卯辰巳午未申酉戌亥子",
+          "hits": "卯乙",
+          "E": 1,
+          "I": 2,
+          "rank": 2
+        },
+        {
+          "u": "亥",
+          "l": "丑",
+          "start": "丑",
+          "path": "丑寅卯辰巳午未申酉戌",
+          "hits": "丑辰戊未己戌",
+          "E": 5,
+          "I": 6,
+          "rank": 1
+        }
+      ],
+      "E": [
+        "亥"
+      ],
+      "I": [
+        "亥"
+      ],
+      "rank": [
+        "丑"
+      ],
+      "licheng_prior": {
+        "grade": "INHERITED_PRIOR_LOG_NOT_RECHECKED_THIS_TURN",
+        "primary": "丑",
+        "alternative": null,
+        "volume": 743,
+        "lines": "335–346"
+      },
+      "shanghai_prior": null
+    },
+    {
+      "day": "乙卯",
+      "u": "申",
+      "d": 4,
+      "trans": "亥卯未",
+      "printed_page": 13,
+      "pdf_page_index": 30,
+      "dir": "下贼",
+      "rows": [
+        {
+          "u": "未",
+          "l": "卯",
+          "start": "卯",
+          "path": "卯辰巳午",
+          "hits": "卯乙",
+          "E": 1,
+          "I": 2,
+          "rank": 2
+        },
+        {
+          "u": "亥",
+          "l": "未",
+          "start": "未",
+          "path": "未申酉戌",
+          "hits": "未己戌",
+          "E": 1,
+          "I": 3,
+          "rank": 1
+        }
+      ],
+      "E": [
+        "未"
+      ],
+      "I": [
+        "亥"
+      ],
+      "rank": [
+        "未"
+      ],
+      "licheng_prior": null,
+      "shanghai_prior": null
+    },
+    {
+      "day": "乙卯",
+      "u": "亥",
+      "d": 7,
+      "trans": "午丑申",
+      "printed_page": 14,
+      "pdf_page_index": 31,
+      "dir": "下贼",
+      "rows": [
+        {
+          "u": "午",
+          "l": "亥",
+          "start": "亥",
+          "path": "亥子丑寅卯辰巳",
+          "hits": "亥壬子癸",
+          "E": 2,
+          "I": 4,
+          "rank": 3
+        },
+        {
+          "u": "戌",
+          "l": "卯",
+          "start": "卯",
+          "path": "卯辰巳午未申酉",
+          "hits": "卯乙",
+          "E": 1,
+          "I": 2,
+          "rank": 2
+        }
+      ],
+      "E": [
+        "午"
+      ],
+      "I": [
+        "午"
+      ],
+      "rank": [
+        "午"
+      ],
+      "licheng_prior": null,
+      "shanghai_prior": null
+    },
+    {
+      "day": "丁卯",
+      "u": "巳",
+      "d": 10,
+      "trans": "亥酉未",
+      "printed_page": 14,
+      "pdf_page_index": 31,
+      "dir": "下贼",
+      "rows": [
+        {
+          "u": "丑",
+          "l": "卯",
+          "start": "卯",
+          "path": "卯辰巳午未申酉戌亥子",
+          "hits": "卯乙",
+          "E": 1,
+          "I": 2,
+          "rank": 2
+        },
+        {
+          "u": "亥",
+          "l": "丑",
+          "start": "丑",
+          "path": "丑寅卯辰巳午未申酉戌",
+          "hits": "丑辰戊未己戌",
+          "E": 5,
+          "I": 6,
+          "rank": 1
+        }
+      ],
+      "E": [
+        "亥"
+      ],
+      "I": [
+        "亥"
+      ],
+      "rank": [
+        "丑"
+      ],
+      "licheng_prior": {
+        "grade": "INHERITED_PRIOR_LOG_NOT_RECHECKED_THIS_TURN",
+        "primary": "丑",
+        "alternative": null,
+        "volume": 733,
+        "lines": "730–741"
+      },
+      "shanghai_prior": {
+        "grade": "INHERITED_INITIAL_READING_NOT_RECHECKED_THIS_TURN",
+        "trans": "亥酉未",
+        "basis": "EXPLICIT_LABEL_INITIAL_READ"
+      }
+    },
+    {
+      "day": "丁卯",
+      "u": "亥",
+      "d": 4,
+      "trans": "亥卯未",
+      "printed_page": 14,
+      "pdf_page_index": 31,
+      "dir": "下贼",
+      "rows": [
+        {
+          "u": "未",
+          "l": "卯",
+          "start": "卯",
+          "path": "卯辰巳午",
+          "hits": "卯乙",
+          "E": 1,
+          "I": 2,
+          "rank": 2
+        },
+        {
+          "u": "亥",
+          "l": "未",
+          "start": "未",
+          "path": "未申酉戌",
+          "hits": "未己戌",
+          "E": 1,
+          "I": 3,
+          "rank": 1
+        }
+      ],
+      "E": [
+        "未"
+      ],
+      "I": [
+        "亥"
+      ],
+      "rank": [
+        "未"
+      ],
+      "licheng_prior": null,
+      "shanghai_prior": null
+    },
+    {
+      "day": "己卯",
+      "u": "巳",
+      "d": 10,
+      "trans": "亥酉未",
+      "printed_page": 14,
+      "pdf_page_index": 31,
+      "dir": "下贼",
+      "rows": [
+        {
+          "u": "丑",
+          "l": "卯",
+          "start": "卯",
+          "path": "卯辰巳午未申酉戌亥子",
+          "hits": "卯乙",
+          "E": 1,
+          "I": 2,
+          "rank": 2
+        },
+        {
+          "u": "亥",
+          "l": "丑",
+          "start": "丑",
+          "path": "丑寅卯辰巳午未申酉戌",
+          "hits": "丑辰戊未己戌",
+          "E": 5,
+          "I": 6,
+          "rank": 1
+        }
+      ],
+      "E": [
+        "亥"
+      ],
+      "I": [
+        "亥"
+      ],
+      "rank": [
+        "丑"
+      ],
+      "licheng_prior": {
+        "grade": "INHERITED_PRIOR_LOG_NOT_RECHECKED_THIS_TURN",
+        "primary": "丑",
+        "alternative": null,
+        "volume": 736,
+        "lines": "165–176"
+      },
+      "shanghai_prior": null
+    },
+    {
+      "day": "己卯",
+      "u": "亥",
+      "d": 4,
+      "trans": "亥卯未",
+      "printed_page": 14,
+      "pdf_page_index": 31,
+      "dir": "下贼",
+      "rows": [
+        {
+          "u": "亥",
+          "l": "己",
+          "start": "未",
+          "path": "未申酉戌",
+          "hits": "未己戌",
+          "E": 1,
+          "I": 3,
+          "rank": 1
+        },
+        {
+          "u": "未",
+          "l": "卯",
+          "start": "卯",
+          "path": "卯辰巳午",
+          "hits": "卯乙",
+          "E": 1,
+          "I": 2,
+          "rank": 2
+        },
+        {
+          "u": "亥",
+          "l": "未",
+          "start": "未",
+          "path": "未申酉戌",
+          "hits": "未己戌",
+          "E": 1,
+          "I": 3,
+          "rank": 1
+        }
+      ],
+      "E": [
+        "未"
+      ],
+      "I": [
+        "亥"
+      ],
+      "rank": [
+        "未"
+      ],
+      "licheng_prior": null,
+      "shanghai_prior": null
+    },
+    {
+      "day": "己亥",
+      "u": "亥",
+      "d": 4,
+      "trans": "亥卯未",
+      "printed_page": 14,
+      "pdf_page_index": 31,
+      "dir": "下贼",
+      "rows": [
+        {
+          "u": "亥",
+          "l": "己",
+          "start": "未",
+          "path": "未申酉戌",
+          "hits": "未己戌",
+          "E": 1,
+          "I": 3,
+          "rank": 1
+        },
+        {
+          "u": "未",
+          "l": "卯",
+          "start": "卯",
+          "path": "卯辰巳午",
+          "hits": "卯乙",
+          "E": 1,
+          "I": 2,
+          "rank": 2
+        }
+      ],
+      "E": [
+        "未"
+      ],
+      "I": [
+        "亥"
+      ],
+      "rank": [
+        "未"
+      ],
+      "licheng_prior": null,
+      "shanghai_prior": null
+    },
+    {
+      "day": "己丑",
+      "u": "卯",
+      "d": 8,
+      "trans": "卯亥未",
+      "printed_page": 14,
+      "pdf_page_index": 31,
+      "dir": "上克",
+      "rows": [
+        {
+          "u": "卯",
+          "l": "己",
+          "start": "未",
+          "path": "未申酉戌亥子丑寅",
+          "hits": "未己戌丑",
+          "E": 2,
+          "I": 4,
+          "rank": 1
+        },
+        {
+          "u": "巳",
+          "l": "酉",
+          "start": "酉",
+          "path": "酉戌亥子丑寅卯辰",
+          "hits": "酉辛",
+          "E": 1,
+          "I": 2,
+          "rank": 2
+        }
+      ],
+      "E": [
+        "卯"
+      ],
+      "I": [
+        "卯"
+      ],
+      "rank": [
+        "巳"
+      ],
+      "licheng_prior": {
+        "grade": "INHERITED_PRIOR_LOG_NOT_RECHECKED_THIS_TURN",
+        "primary": "巳",
+        "alternative": null,
+        "volume": 738,
+        "lines": "190–201"
+      },
+      "shanghai_prior": null
+    },
+    {
+      "day": "己酉",
+      "u": "卯",
+      "d": 8,
+      "trans": "卯亥未",
+      "printed_page": 14,
+      "pdf_page_index": 31,
+      "dir": "上克",
+      "rows": [
+        {
+          "u": "卯",
+          "l": "己",
+          "start": "未",
+          "path": "未申酉戌亥子丑寅",
+          "hits": "未己戌丑",
+          "E": 2,
+          "I": 4,
+          "rank": 1
+        },
+        {
+          "u": "巳",
+          "l": "酉",
+          "start": "酉",
+          "path": "酉戌亥子丑寅卯辰",
+          "hits": "酉辛",
+          "E": 1,
+          "I": 2,
+          "rank": 2
+        }
+      ],
+      "E": [
+        "卯"
+      ],
+      "I": [
+        "卯"
+      ],
+      "rank": [
+        "巳"
+      ],
+      "licheng_prior": {
+        "grade": "INHERITED_PRIOR_LOG_NOT_RECHECKED_THIS_TURN",
+        "primary": "巳",
+        "alternative": null,
+        "volume": 742,
+        "lines": "189–201"
+      },
+      "shanghai_prior": null
+    },
+    {
+      "day": "庚寅",
+      "u": "辰",
+      "d": 8,
+      "trans": "子申辰",
+      "printed_page": 14,
+      "pdf_page_index": 31,
+      "dir": "下贼",
+      "rows": [
+        {
+          "u": "子",
+          "l": "辰",
+          "start": "辰",
+          "path": "辰巳午未申酉戌亥",
+          "hits": "辰戊未己戌",
+          "E": 4,
+          "I": 5,
+          "rank": 1
+        },
+        {
+          "u": "戌",
+          "l": "寅",
+          "start": "寅",
+          "path": "寅卯辰巳午未申酉",
+          "hits": "寅甲卯乙",
+          "E": 2,
+          "I": 4,
+          "rank": 3
+        }
+      ],
+      "E": [
+        "子"
+      ],
+      "I": [
+        "子"
+      ],
+      "rank": [
+        "戌"
+      ],
+      "licheng_prior": {
+        "grade": "INHERITED_PRIOR_LOG_NOT_RECHECKED_THIS_TURN",
+        "primary": "戌",
+        "alternative": null,
+        "volume": 738,
+        "lines": "362–374"
+      },
+      "shanghai_prior": null
+    },
+    {
+      "day": "庚午",
+      "u": "辰",
+      "d": 8,
+      "trans": "子申辰",
+      "printed_page": 14,
+      "pdf_page_index": 31,
+      "dir": "下贼",
+      "rows": [
+        {
+          "u": "子",
+          "l": "辰",
+          "start": "辰",
+          "path": "辰巳午未申酉戌亥",
+          "hits": "辰戊未己戌",
+          "E": 4,
+          "I": 5,
+          "rank": 1
+        },
+        {
+          "u": "戌",
+          "l": "寅",
+          "start": "寅",
+          "path": "寅卯辰巳午未申酉",
+          "hits": "寅甲卯乙",
+          "E": 2,
+          "I": 4,
+          "rank": 3
+        }
+      ],
+      "E": [
+        "子"
+      ],
+      "I": [
+        "子"
+      ],
+      "rank": [
+        "戌"
+      ],
+      "licheng_prior": {
+        "grade": "INHERITED_PRIOR_LOG_NOT_RECHECKED_THIS_TURN",
+        "primary": "戌",
+        "alternative": null,
+        "volume": 734,
+        "lines": "379–390"
+      },
+      "shanghai_prior": null
+    },
+    {
+      "day": "庚辰",
+      "u": "午",
+      "d": 10,
+      "trans": "寅子戌",
+      "printed_page": 14,
+      "pdf_page_index": 31,
+      "dir": "上克",
+      "rows": [
+        {
+          "u": "午",
+          "l": "庚",
+          "start": "申",
+          "path": "申酉戌亥子丑寅卯辰巳",
+          "hits": "申庚酉辛",
+          "E": 2,
+          "I": 4,
+          "rank": 3
+        },
+        {
+          "u": "寅",
+          "l": "辰",
+          "start": "辰",
+          "path": "辰巳午未申酉戌亥子丑",
+          "hits": "辰戊未己戌丑",
+          "E": 5,
+          "I": 6,
+          "rank": 1
+        }
+      ],
+      "E": [
+        "寅"
+      ],
+      "I": [
+        "寅"
+      ],
+      "rank": [
+        "午"
+      ],
+      "licheng_prior": {
+        "grade": "INHERITED_PRIOR_LOG_NOT_RECHECKED_THIS_TURN",
+        "primary": "午",
+        "alternative": null,
+        "volume": 736,
+        "lines": "337–349"
+      },
+      "shanghai_prior": null
+    },
+    {
+      "day": "庚午",
+      "u": "午",
+      "d": 10,
+      "trans": "寅子戌",
+      "printed_page": 14,
+      "pdf_page_index": 31,
+      "dir": "上克",
+      "rows": [
+        {
+          "u": "午",
+          "l": "庚",
+          "start": "申",
+          "path": "申酉戌亥子丑寅卯辰巳",
+          "hits": "申庚酉辛",
+          "E": 2,
+          "I": 4,
+          "rank": 3
+        },
+        {
+          "u": "寅",
+          "l": "辰",
+          "start": "辰",
+          "path": "辰巳午未申酉戌亥子丑",
+          "hits": "辰戊未己戌丑",
+          "E": 5,
+          "I": 6,
+          "rank": 1
+        }
+      ],
+      "E": [
+        "寅"
+      ],
+      "I": [
+        "寅"
+      ],
+      "rank": [
+        "午"
+      ],
+      "licheng_prior": {
+        "grade": "INHERITED_PRIOR_LOG_NOT_RECHECKED_THIS_TURN",
+        "primary": "午",
+        "alternative": null,
+        "volume": 734,
+        "lines": "351–362"
+      },
+      "shanghai_prior": null
+    },
+    {
+      "day": "辛卯",
+      "u": "寅",
+      "d": 4,
+      "trans": "亥卯未",
+      "printed_page": 14,
+      "pdf_page_index": 31,
+      "dir": "下贼",
+      "rows": [
+        {
+          "u": "未",
+          "l": "卯",
+          "start": "卯",
+          "path": "卯辰巳午",
+          "hits": "卯乙",
+          "E": 1,
+          "I": 2,
+          "rank": 2
+        },
+        {
+          "u": "亥",
+          "l": "未",
+          "start": "未",
+          "path": "未申酉戌",
+          "hits": "未己戌",
+          "E": 1,
+          "I": 3,
+          "rank": 1
+        }
+      ],
+      "E": [
+        "未"
+      ],
+      "I": [
+        "亥"
+      ],
+      "rank": [
+        "未"
+      ],
+      "licheng_prior": null,
+      "shanghai_prior": null
+    },
+    {
+      "day": "辛卯",
+      "u": "申",
+      "d": 10,
+      "trans": "亥酉未",
+      "printed_page": 14,
+      "pdf_page_index": 31,
+      "dir": "下贼",
+      "rows": [
+        {
+          "u": "丑",
+          "l": "卯",
+          "start": "卯",
+          "path": "卯辰巳午未申酉戌亥子",
+          "hits": "卯乙",
+          "E": 1,
+          "I": 2,
+          "rank": 2
+        },
+        {
+          "u": "亥",
+          "l": "丑",
+          "start": "丑",
+          "path": "丑寅卯辰巳午未申酉戌",
+          "hits": "丑辰戊未己戌",
+          "E": 5,
+          "I": 6,
+          "rank": 1
+        }
+      ],
+      "E": [
+        "亥"
+      ],
+      "I": [
+        "亥"
+      ],
+      "rank": [
+        "丑"
+      ],
+      "licheng_prior": {
+        "grade": "INHERITED_PRIOR_LOG_NOT_RECHECKED_THIS_TURN",
+        "primary": "丑",
+        "alternative": null,
+        "volume": 738,
+        "lines": "491–502"
+      },
+      "shanghai_prior": null
+    },
+    {
+      "day": "癸酉",
+      "u": "申",
+      "d": 7,
+      "trans": "亥午丑",
+      "printed_page": 14,
+      "pdf_page_index": 31,
+      "dir": "下贼",
+      "rows": [
+        {
+          "u": "卯",
+          "l": "申",
+          "start": "申",
+          "path": "申酉戌亥子丑寅",
+          "hits": "申庚酉辛",
+          "E": 2,
+          "I": 4,
+          "rank": 3
+        },
+        {
+          "u": "亥",
+          "l": "辰",
+          "start": "辰",
+          "path": "辰巳午未申酉戌",
+          "hits": "辰戊未己戌",
+          "E": 4,
+          "I": 5,
+          "rank": 1
+        }
+      ],
+      "E": [
+        "亥"
+      ],
+      "I": [
+        "亥"
+      ],
+      "rank": [
+        "卯"
+      ],
+      "licheng_prior": {
+        "grade": "INHERITED_PRIOR_LOG_NOT_RECHECKED_THIS_TURN",
+        "primary": "卯",
+        "alternative": null,
+        "volume": 734,
+        "lines": "931–942"
+      },
+      "shanghai_prior": null
+    },
+    {
+      "day": "癸未",
+      "u": "酉",
+      "d": 8,
+      "trans": "卯亥未",
+      "printed_page": 15,
+      "pdf_page_index": 32,
+      "dir": "上克",
+      "rows": [
+        {
+          "u": "巳",
+          "l": "酉",
+          "start": "酉",
+          "path": "酉戌亥子丑寅卯辰",
+          "hits": "酉辛",
+          "E": 1,
+          "I": 2,
+          "rank": 2
+        },
+        {
+          "u": "卯",
+          "l": "未",
+          "start": "未",
+          "path": "未申酉戌亥子丑寅",
+          "hits": "未己戌丑",
+          "E": 2,
+          "I": 4,
+          "rank": 1
+        }
+      ],
+      "E": [
+        "卯"
+      ],
+      "I": [
+        "卯"
+      ],
+      "rank": [
+        "巳"
+      ],
+      "licheng_prior": {
+        "grade": "INHERITED_PRIOR_LOG_NOT_RECHECKED_THIS_TURN",
+        "primary": "巳",
+        "alternative": null,
+        "volume": 736,
+        "lines": "877–888"
+      },
+      "shanghai_prior": null
+    },
+    {
+      "day": "癸卯",
+      "u": "亥",
+      "d": 10,
+      "trans": "亥酉未",
+      "printed_page": 15,
+      "pdf_page_index": 32,
+      "dir": "下贼",
+      "rows": [
+        {
+          "u": "丑",
+          "l": "卯",
+          "start": "卯",
+          "path": "卯辰巳午未申酉戌亥子",
+          "hits": "卯乙",
+          "E": 1,
+          "I": 2,
+          "rank": 2
+        },
+        {
+          "u": "亥",
+          "l": "丑",
+          "start": "丑",
+          "path": "丑寅卯辰巳午未申酉戌",
+          "hits": "丑辰戊未己戌",
+          "E": 5,
+          "I": 6,
+          "rank": 1
+        }
+      ],
+      "E": [
+        "亥"
+      ],
+      "I": [
+        "亥"
+      ],
+      "rank": [
+        "丑"
+      ],
+      "licheng_prior": {
+        "grade": "INHERITED_PRIOR_LOG_NOT_RECHECKED_THIS_TURN",
+        "primary": "丑",
+        "alternative": null,
+        "volume": 740,
+        "lines": "868–880"
+      },
+      "shanghai_prior": null
+    }
+  ],
+  "anomalies": [
+    {
+      "day": "乙卯",
+      "u": "亥",
+      "note": "heading 午丑申; explanatory selection appears 亥, inconsistent; recheck glyph and edition. Match based on heading only."
+    },
+    {
+      "day": "己丑/己酉",
+      "u": "卯",
+      "note": "heading 卯亥未; explanatory text appears 亥加卯 / 取亥, inconsistent; do not silently correct."
+    },
+    {
+      "note": "Printed p.12 groups 經緯、指南、尋原、類聚、粹言 in the author's criticism, not independent verification of each edition."
+    }
+  ],
+  "other_fanyin": {
+    "days": [
+      "戊辰",
+      "戊戌"
+    ],
+    "u": "亥",
+    "trans": "亥巳亥",
+    "printed_page": 15,
+    "status": "SEPARATE_AUTHOR_LIST_NOT_RECALCULATED"
+  }
+}
