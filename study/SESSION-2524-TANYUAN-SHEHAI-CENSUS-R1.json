@@ -1,0 +1,3809 @@
+{
+  "schema": "DLR_TANYUAN_SHEHAI_CENSUS_R1",
+  "basis_head": "1ab413bc59e31c0b7bd6ef28ab0b1ae68a93c1f5",
+  "source": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/NLC416-12jh003129-43598_%E5%A4%A7%E5%85%AD%E5%A3%AC%E6%8E%A2%E5%8E%9F.pdf",
+    "identifier": "NLC416-12jh003129-43598",
+    "observations": [
+      {
+        "printed_page": 11,
+        "pdf_zero_based": 28,
+        "kind": "DIRECT_IMAGE",
+        "fact": "63涉害、9见机、2察微、1缀瑕，另2返吟缀瑕"
+      },
+      {
+        "printed_page": 28,
+        "pdf_zero_based": 45,
+        "kind": "DIRECT_IMAGE",
+        "fact": "重复63、9、2、1分类数量"
+      },
+      {
+        "printed_page": 16,
+        "pdf_zero_based": 33,
+        "kind": "DIRECT_IMAGE",
+        "fact": "庚午察微2/2；戊辰复等4/4"
+      }
+    ],
+    "table_checks": [
+      {
+        "day": "丁卯",
+        "d": 1,
+        "u": "申",
+        "trans": "辰巳午",
+        "label": "涉害",
+        "printed_page": 30,
+        "pdf_zero_based": 47,
+        "calculated_label": "察微",
+        "calculated_trans": "辰巳午",
+        "label_match": false,
+        "trans_match": true
+      },
+      {
+        "day": "庚午",
+        "d": 4,
+        "u": "子",
+        "trans": "辰申子",
+        "label": "察微",
+        "printed_page": 31,
+        "pdf_zero_based": 48,
+        "calculated_label": "察微",
+        "calculated_trans": "辰申子",
+        "label_match": true,
+        "trans_match": true
+      },
+      {
+        "day": "庚戌",
+        "d": 4,
+        "u": "子",
+        "trans": "辰申子",
+        "label": "察微",
+        "printed_page": 42,
+        "pdf_zero_based": 59,
+        "calculated_label": "察微",
+        "calculated_trans": "辰申子",
+        "label_match": true,
+        "trans_match": true
+      },
+      {
+        "day": "丙子",
+        "d": 7,
+        "u": "子",
+        "trans": "子未寅",
+        "label": "见机",
+        "printed_page": 15,
+        "pdf_zero_based": 32,
+        "calculated_label": "见机",
+        "calculated_trans": "子未寅",
+        "label_match": true,
+        "trans_match": true
+      },
+      {
+        "day": "戊辰",
+        "d": 7,
+        "u": "子",
+        "trans": "子未寅",
+        "label": "复等",
+        "printed_page": 17,
+        "pdf_zero_based": 34,
+        "calculated_label": "复等",
+        "calculated_trans": "子未寅",
+        "label_match": true,
+        "trans_match": true
+      }
+    ],
+    "online_text": "https://www.yiology.mobi/books/卜/大六壬/大六壬探原/"
+  },
+  "scope": "600 non-fuyin/fanyin keys; unique upper candidates after thief/ke priority and parity; retain distinct lower gods; ordinary candidates only; compare I count then rank; no final prediction validation; not full table transcription",
+  "printed_counts": {
+    "涉害": 63,
+    "见机": 9,
+    "察微": 2,
+    "复等": 1
+  },
+  "calculated_counts": {
+    "涉害": 63,
+    "见机": 9,
+    "察微": 3,
+    "复等": 1
+  },
+  "ordinary_candidates": [
+    {
+      "day": "丁卯",
+      "d": 1,
+      "u": "申",
+      "dir": "下贼",
+      "four_lessons": [
+        "申/丁",
+        "酉/申",
+        "辰/卯",
+        "巳/辰"
+      ],
+      "candidates": [
+        {
+          "u": "申",
+          "l": "丁",
+          "start": "未",
+          "path": "未",
+          "hits": "丁",
+          "E": 0,
+          "I": 1,
+          "rank": 1
+        },
+        {
+          "u": "辰",
+          "l": "卯",
+          "start": "卯",
+          "path": "卯",
+          "hits": "卯",
+          "E": 0,
+          "I": 1,
+          "rank": 2
+        }
+      ],
+      "kind": "察微",
+      "finalists": [
+        "辰"
+      ],
+      "initial": "辰",
+      "trans": "辰巳午",
+      "duplicate_upper": false
+    },
+    {
+      "day": "丁卯",
+      "d": 4,
+      "u": "亥",
+      "dir": "下贼",
+      "four_lessons": [
+        "亥/丁",
+        "卯/亥",
+        "未/卯",
+        "亥/未"
+      ],
+      "candidates": [
+        {
+          "u": "未",
+          "l": "卯",
+          "start": "卯",
+          "path": "卯辰巳午",
+          "hits": "卯乙",
+          "E": 1,
+          "I": 2,
+          "rank": 2
+        },
+        {
+          "u": "亥",
+          "l": "未",
+          "start": "未",
+          "path": "未申酉戌",
+          "hits": "未己戌",
+          "E": 1,
+          "I": 3,
+          "rank": 1
+        }
+      ],
+      "kind": "涉害",
+      "finalists": [
+        "亥"
+      ],
+      "initial": "亥",
+      "trans": "亥卯未",
+      "duplicate_upper": false
+    },
+    {
+      "day": "丁卯",
+      "d": 10,
+      "u": "巳",
+      "dir": "下贼",
+      "four_lessons": [
+        "巳/丁",
+        "卯/巳",
+        "丑/卯",
+        "亥/丑"
+      ],
+      "candidates": [
+        {
+          "u": "丑",
+          "l": "卯",
+          "start": "卯",
+          "path": "卯辰巳午未申酉戌亥子",
+          "hits": "卯乙",
+          "E": 1,
+          "I": 2,
+          "rank": 2
+        },
+        {
+          "u": "亥",
+          "l": "丑",
+          "start": "丑",
+          "path": "丑寅卯辰巳午未申酉戌",
+          "hits": "丑辰戊未己戌",
+          "E": 5,
+          "I": 6,
+          "rank": 1
+        }
+      ],
+      "kind": "涉害",
+      "finalists": [
+        "亥"
+      ],
+      "initial": "亥",
+      "trans": "亥酉未",
+      "duplicate_upper": false
+    },
+    {
+      "day": "戊辰",
+      "d": 7,
+      "u": "子",
+      "dir": "下贼",
+      "four_lessons": [
+        "子/戊",
+        "未/子",
+        "亥/辰",
+        "午/亥"
+      ],
+      "candidates": [
+        {
+          "u": "子",
+          "l": "戊",
+          "start": "巳",
+          "path": "巳午未申酉戌亥",
+          "hits": "戊未己戌",
+          "E": 3,
+          "I": 4,
+          "rank": 3
+        },
+        {
+          "u": "午",
+          "l": "亥",
+          "start": "亥",
+          "path": "亥子丑寅卯辰巳",
+          "hits": "亥壬子癸",
+          "E": 2,
+          "I": 4,
+          "rank": 3
+        }
+      ],
+      "kind": "复等",
+      "finalists": [
+        "子",
+        "午"
+      ],
+      "initial": "子",
+      "trans": "子未寅",
+      "duplicate_upper": false
+    },
+    {
+      "day": "己巳",
+      "d": 4,
+      "u": "亥",
+      "dir": "下贼",
+      "four_lessons": [
+        "亥/己",
+        "卯/亥",
+        "酉/巳",
+        "丑/酉"
+      ],
+      "candidates": [
+        {
+          "u": "亥",
+          "l": "己",
+          "start": "未",
+          "path": "未申酉戌",
+          "hits": "未己戌",
+          "E": 1,
+          "I": 3,
+          "rank": 1
+        },
+        {
+          "u": "酉",
+          "l": "巳",
+          "start": "巳",
+          "path": "巳午未申",
+          "hits": "巳丙午丁",
+          "E": 2,
+          "I": 4,
+          "rank": 3
+        }
+      ],
+      "kind": "涉害",
+      "finalists": [
+        "酉"
+      ],
+      "initial": "酉",
+      "trans": "酉丑巳",
+      "duplicate_upper": false
+    },
+    {
+      "day": "己巳",
+      "d": 7,
+      "u": "寅",
+      "dir": "上克",
+      "four_lessons": [
+        "寅/己",
+        "酉/寅",
+        "子/巳",
+        "未/子"
+      ],
+      "candidates": [
+        {
+          "u": "酉",
+          "l": "寅",
+          "start": "寅",
+          "path": "寅卯辰巳午未申",
+          "hits": "寅甲卯乙",
+          "E": 2,
+          "I": 4,
+          "rank": 3
+        },
+        {
+          "u": "未",
+          "l": "子",
+          "start": "子",
+          "path": "子丑寅卯辰巳午",
+          "hits": "子癸",
+          "E": 1,
+          "I": 2,
+          "rank": 2
+        }
+      ],
+      "kind": "涉害",
+      "finalists": [
+        "酉"
+      ],
+      "initial": "酉",
+      "trans": "酉辰亥",
+      "duplicate_upper": false
+    },
+    {
+      "day": "庚午",
+      "d": 2,
+      "u": "戌",
+      "dir": "下贼",
+      "four_lessons": [
+        "戌/庚",
+        "子/戌",
+        "申/午",
+        "戌/申"
+      ],
+      "candidates": [
+        {
+          "u": "子",
+          "l": "戌",
+          "start": "戌",
+          "path": "戌亥",
+          "hits": "戌",
+          "E": 0,
+          "I": 1,
+          "rank": 1
+        },
+        {
+          "u": "申",
+          "l": "午",
+          "start": "午",
+          "path": "午未",
+          "hits": "午丁",
+          "E": 1,
+          "I": 2,
+          "rank": 2
+        }
+      ],
+      "kind": "涉害",
+      "finalists": [
+        "申"
+      ],
+      "initial": "申",
+      "trans": "申戌子",
+      "duplicate_upper": false
+    },
+    {
+      "day": "庚午",
+      "d": 4,
+      "u": "子",
+      "dir": "上克",
+      "four_lessons": [
+        "子/庚",
+        "辰/子",
+        "戌/午",
+        "寅/戌"
+      ],
+      "candidates": [
+        {
+          "u": "辰",
+          "l": "子",
+          "start": "子",
+          "path": "子丑寅卯",
+          "hits": "子癸",
+          "E": 1,
+          "I": 2,
+          "rank": 2
+        },
+        {
+          "u": "寅",
+          "l": "戌",
+          "start": "戌",
+          "path": "戌亥子丑",
+          "hits": "戌丑",
+          "E": 1,
+          "I": 2,
+          "rank": 1
+        }
+      ],
+      "kind": "察微",
+      "finalists": [
+        "辰"
+      ],
+      "initial": "辰",
+      "trans": "辰申子",
+      "duplicate_upper": false
+    },
+    {
+      "day": "庚午",
+      "d": 8,
+      "u": "辰",
+      "dir": "下贼",
+      "four_lessons": [
+        "辰/庚",
+        "子/辰",
+        "寅/午",
+        "戌/寅"
+      ],
+      "candidates": [
+        {
+          "u": "子",
+          "l": "辰",
+          "start": "辰",
+          "path": "辰巳午未申酉戌亥",
+          "hits": "辰戊未己戌",
+          "E": 4,
+          "I": 5,
+          "rank": 1
+        },
+        {
+          "u": "戌",
+          "l": "寅",
+          "start": "寅",
+          "path": "寅卯辰巳午未申酉",
+          "hits": "寅甲卯乙",
+          "E": 2,
+          "I": 4,
+          "rank": 3
+        }
+      ],
+      "kind": "涉害",
+      "finalists": [
+        "子"
+      ],
+      "initial": "子",
+      "trans": "子申辰",
+      "duplicate_upper": false
+    },
+    {
+      "day": "庚午",
+      "d": 10,
+      "u": "午",
+      "dir": "上克",
+      "four_lessons": [
+        "午/庚",
+        "辰/午",
+        "辰/午",
+        "寅/辰"
+      ],
+      "candidates": [
+        {
+          "u": "午",
+          "l": "庚",
+          "start": "申",
+          "path": "申酉戌亥子丑寅卯辰巳",
+          "hits": "申庚酉辛",
+          "E": 2,
+          "I": 4,
+          "rank": 3
+        },
+        {
+          "u": "寅",
+          "l": "辰",
+          "start": "辰",
+          "path": "辰巳午未申酉戌亥子丑",
+          "hits": "辰戊未己戌丑",
+          "E": 5,
+          "I": 6,
+          "rank": 1
+        }
+      ],
+      "kind": "涉害",
+      "finalists": [
+        "寅"
+      ],
+      "initial": "寅",
+      "trans": "寅子戌",
+      "duplicate_upper": false
+    },
+    {
+      "day": "辛未",
+      "d": 5,
+      "u": "卯",
+      "dir": "下贼",
+      "four_lessons": [
+        "卯/辛",
+        "申/卯",
+        "子/未",
+        "巳/子"
+      ],
+      "candidates": [
+        {
+          "u": "卯",
+          "l": "辛",
+          "start": "戌",
+          "path": "戌亥子丑寅",
+          "hits": "辛",
+          "E": 0,
+          "I": 1,
+          "rank": 1
+        },
+        {
+          "u": "巳",
+          "l": "子",
+          "start": "子",
+          "path": "子丑寅卯辰",
+          "hits": "子癸",
+          "E": 1,
+          "I": 2,
+          "rank": 2
+        }
+      ],
+      "kind": "涉害",
+      "finalists": [
+        "巳"
+      ],
+      "initial": "巳",
+      "trans": "巳戌卯",
+      "duplicate_upper": false
+    },
+    {
+      "day": "辛未",
+      "d": 7,
+      "u": "巳",
+      "dir": "上克",
+      "four_lessons": [
+        "巳/辛",
+        "子/巳",
+        "寅/未",
+        "酉/寅"
+      ],
+      "candidates": [
+        {
+          "u": "巳",
+          "l": "辛",
+          "start": "戌",
+          "path": "戌亥子丑寅卯辰",
+          "hits": "辛",
+          "E": 0,
+          "I": 1,
+          "rank": 1
+        },
+        {
+          "u": "酉",
+          "l": "寅",
+          "start": "寅",
+          "path": "寅卯辰巳午未申",
+          "hits": "寅甲卯乙",
+          "E": 2,
+          "I": 4,
+          "rank": 3
+        }
+      ],
+      "kind": "涉害",
+      "finalists": [
+        "酉"
+      ],
+      "initial": "酉",
+      "trans": "酉辰亥",
+      "duplicate_upper": false
+    },
+    {
+      "day": "壬申",
+      "d": 7,
+      "u": "午",
+      "dir": "下贼",
+      "four_lessons": [
+        "午/壬",
+        "丑/午",
+        "卯/申",
+        "戌/卯"
+      ],
+      "candidates": [
+        {
+          "u": "午",
+          "l": "壬",
+          "start": "亥",
+          "path": "亥子丑寅卯辰巳",
+          "hits": "亥壬子癸",
+          "E": 2,
+          "I": 4,
+          "rank": 3
+        },
+        {
+          "u": "戌",
+          "l": "卯",
+          "start": "卯",
+          "path": "卯辰巳午未申酉",
+          "hits": "卯乙",
+          "E": 1,
+          "I": 2,
+          "rank": 2
+        }
+      ],
+      "kind": "涉害",
+      "finalists": [
+        "午"
+      ],
+      "initial": "午",
+      "trans": "午丑申",
+      "duplicate_upper": false
+    },
+    {
+      "day": "癸酉",
+      "d": 4,
+      "u": "巳",
+      "dir": "下贼",
+      "four_lessons": [
+        "巳/癸",
+        "酉/巳",
+        "丑/酉",
+        "巳/丑"
+      ],
+      "candidates": [
+        {
+          "u": "巳",
+          "l": "癸",
+          "start": "丑",
+          "path": "丑寅卯辰",
+          "hits": "癸",
+          "E": 0,
+          "I": 1,
+          "rank": 1
+        },
+        {
+          "u": "酉",
+          "l": "巳",
+          "start": "巳",
+          "path": "巳午未申",
+          "hits": "巳丙午丁",
+          "E": 2,
+          "I": 4,
+          "rank": 3
+        }
+      ],
+      "kind": "涉害",
+      "finalists": [
+        "酉"
+      ],
+      "initial": "酉",
+      "trans": "酉丑巳",
+      "duplicate_upper": false
+    },
+    {
+      "day": "癸酉",
+      "d": 7,
+      "u": "申",
+      "dir": "下贼",
+      "four_lessons": [
+        "申/癸",
+        "卯/申",
+        "辰/酉",
+        "亥/辰"
+      ],
+      "candidates": [
+        {
+          "u": "卯",
+          "l": "申",
+          "start": "申",
+          "path": "申酉戌亥子丑寅",
+          "hits": "申庚酉辛",
+          "E": 2,
+          "I": 4,
+          "rank": 3
+        },
+        {
+          "u": "亥",
+          "l": "辰",
+          "start": "辰",
+          "path": "辰巳午未申酉戌",
+          "hits": "辰戊未己戌",
+          "E": 4,
+          "I": 5,
+          "rank": 1
+        }
+      ],
+      "kind": "涉害",
+      "finalists": [
+        "亥"
+      ],
+      "initial": "亥",
+      "trans": "亥午丑",
+      "duplicate_upper": false
+    },
+    {
+      "day": "癸酉",
+      "d": 9,
+      "u": "戌",
+      "dir": "上克",
+      "four_lessons": [
+        "戌/癸",
+        "未/戌",
+        "午/酉",
+        "卯/午"
+      ],
+      "candidates": [
+        {
+          "u": "戌",
+          "l": "癸",
+          "start": "丑",
+          "path": "丑寅卯辰巳午未申酉",
+          "hits": "癸",
+          "E": 0,
+          "I": 1,
+          "rank": 1
+        },
+        {
+          "u": "午",
+          "l": "酉",
+          "start": "酉",
+          "path": "酉戌亥子丑寅卯辰巳",
+          "hits": "酉辛",
+          "E": 1,
+          "I": 2,
+          "rank": 2
+        }
+      ],
+      "kind": "涉害",
+      "finalists": [
+        "午"
+      ],
+      "initial": "午",
+      "trans": "午卯子",
+      "duplicate_upper": false
+    },
+    {
+      "day": "甲戌",
+      "d": 2,
+      "u": "辰",
+      "dir": "下贼",
+      "four_lessons": [
+        "辰/甲",
+        "午/辰",
+        "子/戌",
+        "寅/子"
+      ],
+      "candidates": [
+        {
+          "u": "辰",
+          "l": "甲",
+          "start": "寅",
+          "path": "寅卯",
+          "hits": "寅甲卯",
+          "E": 1,
+          "I": 3,
+          "rank": 3
+        },
+        {
+          "u": "子",
+          "l": "戌",
+          "start": "戌",
+          "path": "戌亥",
+          "hits": "戌",
+          "E": 0,
+          "I": 1,
+          "rank": 1
+        }
+      ],
+      "kind": "涉害",
+      "finalists": [
+        "辰"
+      ],
+      "initial": "辰",
+      "trans": "辰午申",
+      "duplicate_upper": false
+    },
+    {
+      "day": "甲戌",
+      "d": 10,
+      "u": "子",
+      "dir": "上克",
+      "four_lessons": [
+        "子/甲",
+        "戌/子",
+        "申/戌",
+        "午/申"
+      ],
+      "candidates": [
+        {
+          "u": "戌",
+          "l": "子",
+          "start": "子",
+          "path": "子丑寅卯辰巳午未申酉",
+          "hits": "子癸",
+          "E": 1,
+          "I": 2,
+          "rank": 2
+        },
+        {
+          "u": "午",
+          "l": "申",
+          "start": "申",
+          "path": "申酉戌亥子丑寅卯辰巳",
+          "hits": "申庚酉辛",
+          "E": 2,
+          "I": 4,
+          "rank": 3
+        }
+      ],
+      "kind": "涉害",
+      "finalists": [
+        "午"
+      ],
+      "initial": "午",
+      "trans": "午辰寅",
+      "duplicate_upper": false
+    },
+    {
+      "day": "乙亥",
+      "d": 8,
+      "u": "子",
+      "dir": "上克",
+      "four_lessons": [
+        "子/乙",
+        "申/子",
+        "未/亥",
+        "卯/未"
+      ],
+      "candidates": [
+        {
+          "u": "未",
+          "l": "亥",
+          "start": "亥",
+          "path": "亥子丑寅卯辰巳午",
+          "hits": "亥壬子癸",
+          "E": 2,
+          "I": 4,
+          "rank": 3
+        },
+        {
+          "u": "卯",
+          "l": "未",
+          "start": "未",
+          "path": "未申酉戌亥子丑寅",
+          "hits": "未己戌丑",
+          "E": 2,
+          "I": 4,
+          "rank": 1
+        }
+      ],
+      "kind": "见机",
+      "finalists": [
+        "未"
+      ],
+      "initial": "未",
+      "trans": "未卯亥",
+      "duplicate_upper": false
+    },
+    {
+      "day": "丙子",
+      "d": 7,
+      "u": "子",
+      "dir": "上克",
+      "four_lessons": [
+        "子/丙",
+        "未/子",
+        "未/子",
+        "寅/未"
+      ],
+      "candidates": [
+        {
+          "u": "子",
+          "l": "丙",
+          "start": "巳",
+          "path": "巳午未申酉戌亥",
+          "hits": "巳丙午丁",
+          "E": 2,
+          "I": 4,
+          "rank": 3
+        },
+        {
+          "u": "寅",
+          "l": "未",
+          "start": "未",
+          "path": "未申酉戌亥子丑",
+          "hits": "未己戌丑",
+          "E": 2,
+          "I": 4,
+          "rank": 1
+        }
+      ],
+      "kind": "见机",
+      "finalists": [
+        "子"
+      ],
+      "initial": "子",
+      "trans": "子未寅",
+      "duplicate_upper": false
+    },
+    {
+      "day": "己卯",
+      "d": 4,
+      "u": "亥",
+      "dir": "下贼",
+      "four_lessons": [
+        "亥/己",
+        "卯/亥",
+        "未/卯",
+        "亥/未"
+      ],
+      "candidates": [
+        {
+          "u": "亥",
+          "l": "己",
+          "start": "未",
+          "path": "未申酉戌",
+          "hits": "未己戌",
+          "E": 1,
+          "I": 3,
+          "rank": 1
+        },
+        {
+          "u": "未",
+          "l": "卯",
+          "start": "卯",
+          "path": "卯辰巳午",
+          "hits": "卯乙",
+          "E": 1,
+          "I": 2,
+          "rank": 2
+        },
+        {
+          "u": "亥",
+          "l": "未",
+          "start": "未",
+          "path": "未申酉戌",
+          "hits": "未己戌",
+          "E": 1,
+          "I": 3,
+          "rank": 1
+        }
+      ],
+      "kind": "涉害",
+      "finalists": [
+        "亥"
+      ],
+      "initial": "亥",
+      "trans": "亥卯未",
+      "duplicate_upper": true
+    },
+    {
+      "day": "己卯",
+      "d": 8,
+      "u": "卯",
+      "dir": "上克",
+      "four_lessons": [
+        "卯/己",
+        "亥/卯",
+        "亥/卯",
+        "未/亥"
+      ],
+      "candidates": [
+        {
+          "u": "卯",
+          "l": "己",
+          "start": "未",
+          "path": "未申酉戌亥子丑寅",
+          "hits": "未己戌丑",
+          "E": 2,
+          "I": 4,
+          "rank": 1
+        },
+        {
+          "u": "未",
+          "l": "亥",
+          "start": "亥",
+          "path": "亥子丑寅卯辰巳午",
+          "hits": "亥壬子癸",
+          "E": 2,
+          "I": 4,
+          "rank": 3
+        }
+      ],
+      "kind": "见机",
+      "finalists": [
+        "未"
+      ],
+      "initial": "未",
+      "trans": "未卯亥",
+      "duplicate_upper": false
+    },
+    {
+      "day": "己卯",
+      "d": 10,
+      "u": "巳",
+      "dir": "下贼",
+      "four_lessons": [
+        "巳/己",
+        "卯/巳",
+        "丑/卯",
+        "亥/丑"
+      ],
+      "candidates": [
+        {
+          "u": "丑",
+          "l": "卯",
+          "start": "卯",
+          "path": "卯辰巳午未申酉戌亥子",
+          "hits": "卯乙",
+          "E": 1,
+          "I": 2,
+          "rank": 2
+        },
+        {
+          "u": "亥",
+          "l": "丑",
+          "start": "丑",
+          "path": "丑寅卯辰巳午未申酉戌",
+          "hits": "丑辰戊未己戌",
+          "E": 5,
+          "I": 6,
+          "rank": 1
+        }
+      ],
+      "kind": "涉害",
+      "finalists": [
+        "亥"
+      ],
+      "initial": "亥",
+      "trans": "亥酉未",
+      "duplicate_upper": false
+    },
+    {
+      "day": "庚辰",
+      "d": 2,
+      "u": "戌",
+      "dir": "下贼",
+      "four_lessons": [
+        "戌/庚",
+        "子/戌",
+        "午/辰",
+        "申/午"
+      ],
+      "candidates": [
+        {
+          "u": "子",
+          "l": "戌",
+          "start": "戌",
+          "path": "戌亥",
+          "hits": "戌",
+          "E": 0,
+          "I": 1,
+          "rank": 1
+        },
+        {
+          "u": "申",
+          "l": "午",
+          "start": "午",
+          "path": "午未",
+          "hits": "午丁",
+          "E": 1,
+          "I": 2,
+          "rank": 2
+        }
+      ],
+      "kind": "涉害",
+      "finalists": [
+        "申"
+      ],
+      "initial": "申",
+      "trans": "申戌子",
+      "duplicate_upper": false
+    },
+    {
+      "day": "庚辰",
+      "d": 7,
+      "u": "卯",
+      "dir": "下贼",
+      "four_lessons": [
+        "卯/庚",
+        "戌/卯",
+        "亥/辰",
+        "午/亥"
+      ],
+      "candidates": [
+        {
+          "u": "戌",
+          "l": "卯",
+          "start": "卯",
+          "path": "卯辰巳午未申酉",
+          "hits": "卯乙",
+          "E": 1,
+          "I": 2,
+          "rank": 2
+        },
+        {
+          "u": "午",
+          "l": "亥",
+          "start": "亥",
+          "path": "亥子丑寅卯辰巳",
+          "hits": "亥壬子癸",
+          "E": 2,
+          "I": 4,
+          "rank": 3
+        }
+      ],
+      "kind": "涉害",
+      "finalists": [
+        "午"
+      ],
+      "initial": "午",
+      "trans": "午丑申",
+      "duplicate_upper": false
+    },
+    {
+      "day": "庚辰",
+      "d": 10,
+      "u": "午",
+      "dir": "上克",
+      "four_lessons": [
+        "午/庚",
+        "辰/午",
+        "寅/辰",
+        "子/寅"
+      ],
+      "candidates": [
+        {
+          "u": "午",
+          "l": "庚",
+          "start": "申",
+          "path": "申酉戌亥子丑寅卯辰巳",
+          "hits": "申庚酉辛",
+          "E": 2,
+          "I": 4,
+          "rank": 3
+        },
+        {
+          "u": "寅",
+          "l": "辰",
+          "start": "辰",
+          "path": "辰巳午未申酉戌亥子丑",
+          "hits": "辰戊未己戌丑",
+          "E": 5,
+          "I": 6,
+          "rank": 1
+        }
+      ],
+      "kind": "涉害",
+      "finalists": [
+        "寅"
+      ],
+      "initial": "寅",
+      "trans": "寅子戌",
+      "duplicate_upper": false
+    },
+    {
+      "day": "辛巳",
+      "d": 7,
+      "u": "巳",
+      "dir": "上克",
+      "four_lessons": [
+        "巳/辛",
+        "子/巳",
+        "子/巳",
+        "未/子"
+      ],
+      "candidates": [
+        {
+          "u": "巳",
+          "l": "辛",
+          "start": "戌",
+          "path": "戌亥子丑寅卯辰",
+          "hits": "辛",
+          "E": 0,
+          "I": 1,
+          "rank": 1
+        },
+        {
+          "u": "未",
+          "l": "子",
+          "start": "子",
+          "path": "子丑寅卯辰巳午",
+          "hits": "子癸",
+          "E": 1,
+          "I": 2,
+          "rank": 2
+        }
+      ],
+      "kind": "涉害",
+      "finalists": [
+        "未"
+      ],
+      "initial": "未",
+      "trans": "未寅酉",
+      "duplicate_upper": false
+    },
+    {
+      "day": "癸未",
+      "d": 4,
+      "u": "巳",
+      "dir": "下贼",
+      "four_lessons": [
+        "巳/癸",
+        "酉/巳",
+        "亥/未",
+        "卯/亥"
+      ],
+      "candidates": [
+        {
+          "u": "巳",
+          "l": "癸",
+          "start": "丑",
+          "path": "丑寅卯辰",
+          "hits": "癸",
+          "E": 0,
+          "I": 1,
+          "rank": 1
+        },
+        {
+          "u": "酉",
+          "l": "巳",
+          "start": "巳",
+          "path": "巳午未申",
+          "hits": "巳丙午丁",
+          "E": 2,
+          "I": 4,
+          "rank": 3
+        },
+        {
+          "u": "亥",
+          "l": "未",
+          "start": "未",
+          "path": "未申酉戌",
+          "hits": "未己戌",
+          "E": 1,
+          "I": 3,
+          "rank": 1
+        }
+      ],
+      "kind": "涉害",
+      "finalists": [
+        "酉"
+      ],
+      "initial": "酉",
+      "trans": "酉丑巳",
+      "duplicate_upper": false
+    },
+    {
+      "day": "癸未",
+      "d": 8,
+      "u": "酉",
+      "dir": "上克",
+      "four_lessons": [
+        "酉/癸",
+        "巳/酉",
+        "卯/未",
+        "亥/卯"
+      ],
+      "candidates": [
+        {
+          "u": "巳",
+          "l": "酉",
+          "start": "酉",
+          "path": "酉戌亥子丑寅卯辰",
+          "hits": "酉辛",
+          "E": 1,
+          "I": 2,
+          "rank": 2
+        },
+        {
+          "u": "卯",
+          "l": "未",
+          "start": "未",
+          "path": "未申酉戌亥子丑寅",
+          "hits": "未己戌丑",
+          "E": 2,
+          "I": 4,
+          "rank": 1
+        }
+      ],
+      "kind": "涉害",
+      "finalists": [
+        "卯"
+      ],
+      "initial": "卯",
+      "trans": "卯亥未",
+      "duplicate_upper": false
+    },
+    {
+      "day": "甲申",
+      "d": 2,
+      "u": "辰",
+      "dir": "下贼",
+      "four_lessons": [
+        "辰/甲",
+        "午/辰",
+        "戌/申",
+        "子/戌"
+      ],
+      "candidates": [
+        {
+          "u": "辰",
+          "l": "甲",
+          "start": "寅",
+          "path": "寅卯",
+          "hits": "寅甲卯",
+          "E": 1,
+          "I": 3,
+          "rank": 3
+        },
+        {
+          "u": "子",
+          "l": "戌",
+          "start": "戌",
+          "path": "戌亥",
+          "hits": "戌",
+          "E": 0,
+          "I": 1,
+          "rank": 1
+        }
+      ],
+      "kind": "涉害",
+      "finalists": [
+        "辰"
+      ],
+      "initial": "辰",
+      "trans": "辰午申",
+      "duplicate_upper": false
+    },
+    {
+      "day": "甲申",
+      "d": 8,
+      "u": "戌",
+      "dir": "下贼",
+      "four_lessons": [
+        "戌/甲",
+        "午/戌",
+        "辰/申",
+        "子/辰"
+      ],
+      "candidates": [
+        {
+          "u": "戌",
+          "l": "甲",
+          "start": "寅",
+          "path": "寅卯辰巳午未申酉",
+          "hits": "寅甲卯乙",
+          "E": 2,
+          "I": 4,
+          "rank": 3
+        },
+        {
+          "u": "子",
+          "l": "辰",
+          "start": "辰",
+          "path": "辰巳午未申酉戌亥",
+          "hits": "辰戊未己戌",
+          "E": 4,
+          "I": 5,
+          "rank": 1
+        }
+      ],
+      "kind": "涉害",
+      "finalists": [
+        "子"
+      ],
+      "initial": "子",
+      "trans": "子申辰",
+      "duplicate_upper": false
+    },
+    {
+      "day": "甲申",
+      "d": 10,
+      "u": "子",
+      "dir": "上克",
+      "four_lessons": [
+        "子/甲",
+        "戌/子",
+        "午/申",
+        "辰/午"
+      ],
+      "candidates": [
+        {
+          "u": "戌",
+          "l": "子",
+          "start": "子",
+          "path": "子丑寅卯辰巳午未申酉",
+          "hits": "子癸",
+          "E": 1,
+          "I": 2,
+          "rank": 2
+        },
+        {
+          "u": "午",
+          "l": "申",
+          "start": "申",
+          "path": "申酉戌亥子丑寅卯辰巳",
+          "hits": "申庚酉辛",
+          "E": 2,
+          "I": 4,
+          "rank": 3
+        }
+      ],
+      "kind": "涉害",
+      "finalists": [
+        "午"
+      ],
+      "initial": "午",
+      "trans": "午辰寅",
+      "duplicate_upper": false
+    },
+    {
+      "day": "丁亥",
+      "d": 8,
+      "u": "卯",
+      "dir": "上克",
+      "four_lessons": [
+        "卯/丁",
+        "亥/卯",
+        "未/亥",
+        "卯/未"
+      ],
+      "candidates": [
+        {
+          "u": "未",
+          "l": "亥",
+          "start": "亥",
+          "path": "亥子丑寅卯辰巳午",
+          "hits": "亥壬子癸",
+          "E": 2,
+          "I": 4,
+          "rank": 3
+        },
+        {
+          "u": "卯",
+          "l": "未",
+          "start": "未",
+          "path": "未申酉戌亥子丑寅",
+          "hits": "未己戌丑",
+          "E": 2,
+          "I": 4,
+          "rank": 1
+        }
+      ],
+      "kind": "见机",
+      "finalists": [
+        "未"
+      ],
+      "initial": "未",
+      "trans": "未卯亥",
+      "duplicate_upper": false
+    },
+    {
+      "day": "戊子",
+      "d": 9,
+      "u": "寅",
+      "dir": "上克",
+      "four_lessons": [
+        "寅/戊",
+        "亥/寅",
+        "酉/子",
+        "午/酉"
+      ],
+      "candidates": [
+        {
+          "u": "寅",
+          "l": "戊",
+          "start": "巳",
+          "path": "巳午未申酉戌亥子丑",
+          "hits": "戊未己戌丑",
+          "E": 4,
+          "I": 5,
+          "rank": 3
+        },
+        {
+          "u": "午",
+          "l": "酉",
+          "start": "酉",
+          "path": "酉戌亥子丑寅卯辰巳",
+          "hits": "酉辛",
+          "E": 1,
+          "I": 2,
+          "rank": 2
+        }
+      ],
+      "kind": "涉害",
+      "finalists": [
+        "寅"
+      ],
+      "initial": "寅",
+      "trans": "寅亥申",
+      "duplicate_upper": false
+    },
+    {
+      "day": "己丑",
+      "d": 4,
+      "u": "亥",
+      "dir": "下贼",
+      "four_lessons": [
+        "亥/己",
+        "卯/亥",
+        "巳/丑",
+        "酉/巳"
+      ],
+      "candidates": [
+        {
+          "u": "亥",
+          "l": "己",
+          "start": "未",
+          "path": "未申酉戌",
+          "hits": "未己戌",
+          "E": 1,
+          "I": 3,
+          "rank": 1
+        },
+        {
+          "u": "酉",
+          "l": "巳",
+          "start": "巳",
+          "path": "巳午未申",
+          "hits": "巳丙午丁",
+          "E": 2,
+          "I": 4,
+          "rank": 3
+        }
+      ],
+      "kind": "涉害",
+      "finalists": [
+        "酉"
+      ],
+      "initial": "酉",
+      "trans": "酉丑巳",
+      "duplicate_upper": false
+    },
+    {
+      "day": "己丑",
+      "d": 8,
+      "u": "卯",
+      "dir": "上克",
+      "four_lessons": [
+        "卯/己",
+        "亥/卯",
+        "酉/丑",
+        "巳/酉"
+      ],
+      "candidates": [
+        {
+          "u": "卯",
+          "l": "己",
+          "start": "未",
+          "path": "未申酉戌亥子丑寅",
+          "hits": "未己戌丑",
+          "E": 2,
+          "I": 4,
+          "rank": 1
+        },
+        {
+          "u": "巳",
+          "l": "酉",
+          "start": "酉",
+          "path": "酉戌亥子丑寅卯辰",
+          "hits": "酉辛",
+          "E": 1,
+          "I": 2,
+          "rank": 2
+        }
+      ],
+      "kind": "涉害",
+      "finalists": [
+        "卯"
+      ],
+      "initial": "卯",
+      "trans": "卯亥未",
+      "duplicate_upper": false
+    },
+    {
+      "day": "庚寅",
+      "d": 2,
+      "u": "戌",
+      "dir": "下贼",
+      "four_lessons": [
+        "戌/庚",
+        "子/戌",
+        "辰/寅",
+        "午/辰"
+      ],
+      "candidates": [
+        {
+          "u": "子",
+          "l": "戌",
+          "start": "戌",
+          "path": "戌亥",
+          "hits": "戌",
+          "E": 0,
+          "I": 1,
+          "rank": 1
+        },
+        {
+          "u": "辰",
+          "l": "寅",
+          "start": "寅",
+          "path": "寅卯",
+          "hits": "寅甲卯",
+          "E": 1,
+          "I": 3,
+          "rank": 3
+        }
+      ],
+      "kind": "涉害",
+      "finalists": [
+        "辰"
+      ],
+      "initial": "辰",
+      "trans": "辰午申",
+      "duplicate_upper": false
+    },
+    {
+      "day": "庚寅",
+      "d": 8,
+      "u": "辰",
+      "dir": "下贼",
+      "four_lessons": [
+        "辰/庚",
+        "子/辰",
+        "戌/寅",
+        "午/戌"
+      ],
+      "candidates": [
+        {
+          "u": "子",
+          "l": "辰",
+          "start": "辰",
+          "path": "辰巳午未申酉戌亥",
+          "hits": "辰戊未己戌",
+          "E": 4,
+          "I": 5,
+          "rank": 1
+        },
+        {
+          "u": "戌",
+          "l": "寅",
+          "start": "寅",
+          "path": "寅卯辰巳午未申酉",
+          "hits": "寅甲卯乙",
+          "E": 2,
+          "I": 4,
+          "rank": 3
+        }
+      ],
+      "kind": "涉害",
+      "finalists": [
+        "子"
+      ],
+      "initial": "子",
+      "trans": "子申辰",
+      "duplicate_upper": false
+    },
+    {
+      "day": "庚寅",
+      "d": 10,
+      "u": "午",
+      "dir": "上克",
+      "four_lessons": [
+        "午/庚",
+        "辰/午",
+        "子/寅",
+        "戌/子"
+      ],
+      "candidates": [
+        {
+          "u": "午",
+          "l": "庚",
+          "start": "申",
+          "path": "申酉戌亥子丑寅卯辰巳",
+          "hits": "申庚酉辛",
+          "E": 2,
+          "I": 4,
+          "rank": 3
+        },
+        {
+          "u": "戌",
+          "l": "子",
+          "start": "子",
+          "path": "子丑寅卯辰巳午未申酉",
+          "hits": "子癸",
+          "E": 1,
+          "I": 2,
+          "rank": 2
+        }
+      ],
+      "kind": "涉害",
+      "finalists": [
+        "午"
+      ],
+      "initial": "午",
+      "trans": "午辰寅",
+      "duplicate_upper": false
+    },
+    {
+      "day": "辛卯",
+      "d": 4,
+      "u": "寅",
+      "dir": "下贼",
+      "four_lessons": [
+        "寅/辛",
+        "午/寅",
+        "未/卯",
+        "亥/未"
+      ],
+      "candidates": [
+        {
+          "u": "未",
+          "l": "卯",
+          "start": "卯",
+          "path": "卯辰巳午",
+          "hits": "卯乙",
+          "E": 1,
+          "I": 2,
+          "rank": 2
+        },
+        {
+          "u": "亥",
+          "l": "未",
+          "start": "未",
+          "path": "未申酉戌",
+          "hits": "未己戌",
+          "E": 1,
+          "I": 3,
+          "rank": 1
+        }
+      ],
+      "kind": "涉害",
+      "finalists": [
+        "亥"
+      ],
+      "initial": "亥",
+      "trans": "亥卯未",
+      "duplicate_upper": false
+    },
+    {
+      "day": "辛卯",
+      "d": 10,
+      "u": "申",
+      "dir": "下贼",
+      "four_lessons": [
+        "申/辛",
+        "午/申",
+        "丑/卯",
+        "亥/丑"
+      ],
+      "candidates": [
+        {
+          "u": "丑",
+          "l": "卯",
+          "start": "卯",
+          "path": "卯辰巳午未申酉戌亥子",
+          "hits": "卯乙",
+          "E": 1,
+          "I": 2,
+          "rank": 2
+        },
+        {
+          "u": "亥",
+          "l": "丑",
+          "start": "丑",
+          "path": "丑寅卯辰巳午未申酉戌",
+          "hits": "丑辰戊未己戌",
+          "E": 5,
+          "I": 6,
+          "rank": 1
+        }
+      ],
+      "kind": "涉害",
+      "finalists": [
+        "亥"
+      ],
+      "initial": "亥",
+      "trans": "亥酉未",
+      "duplicate_upper": false
+    },
+    {
+      "day": "癸巳",
+      "d": 4,
+      "u": "巳",
+      "dir": "下贼",
+      "four_lessons": [
+        "巳/癸",
+        "酉/巳",
+        "酉/巳",
+        "丑/酉"
+      ],
+      "candidates": [
+        {
+          "u": "巳",
+          "l": "癸",
+          "start": "丑",
+          "path": "丑寅卯辰",
+          "hits": "癸",
+          "E": 0,
+          "I": 1,
+          "rank": 1
+        },
+        {
+          "u": "酉",
+          "l": "巳",
+          "start": "巳",
+          "path": "巳午未申",
+          "hits": "巳丙午丁",
+          "E": 2,
+          "I": 4,
+          "rank": 3
+        }
+      ],
+      "kind": "涉害",
+      "finalists": [
+        "酉"
+      ],
+      "initial": "酉",
+      "trans": "酉丑巳",
+      "duplicate_upper": false
+    },
+    {
+      "day": "甲午",
+      "d": 2,
+      "u": "辰",
+      "dir": "下贼",
+      "four_lessons": [
+        "辰/甲",
+        "午/辰",
+        "申/午",
+        "戌/申"
+      ],
+      "candidates": [
+        {
+          "u": "辰",
+          "l": "甲",
+          "start": "寅",
+          "path": "寅卯",
+          "hits": "寅甲卯",
+          "E": 1,
+          "I": 3,
+          "rank": 3
+        },
+        {
+          "u": "申",
+          "l": "午",
+          "start": "午",
+          "path": "午未",
+          "hits": "午丁",
+          "E": 1,
+          "I": 2,
+          "rank": 2
+        }
+      ],
+      "kind": "涉害",
+      "finalists": [
+        "辰"
+      ],
+      "initial": "辰",
+      "trans": "辰午申",
+      "duplicate_upper": false
+    },
+    {
+      "day": "甲午",
+      "d": 10,
+      "u": "子",
+      "dir": "上克",
+      "four_lessons": [
+        "子/甲",
+        "戌/子",
+        "辰/午",
+        "寅/辰"
+      ],
+      "candidates": [
+        {
+          "u": "戌",
+          "l": "子",
+          "start": "子",
+          "path": "子丑寅卯辰巳午未申酉",
+          "hits": "子癸",
+          "E": 1,
+          "I": 2,
+          "rank": 2
+        },
+        {
+          "u": "寅",
+          "l": "辰",
+          "start": "辰",
+          "path": "辰巳午未申酉戌亥子丑",
+          "hits": "辰戊未己戌丑",
+          "E": 5,
+          "I": 6,
+          "rank": 1
+        }
+      ],
+      "kind": "涉害",
+      "finalists": [
+        "寅"
+      ],
+      "initial": "寅",
+      "trans": "寅子戌",
+      "duplicate_upper": false
+    },
+    {
+      "day": "丁酉",
+      "d": 5,
+      "u": "子",
+      "dir": "下贼",
+      "four_lessons": [
+        "子/丁",
+        "巳/子",
+        "寅/酉",
+        "未/寅"
+      ],
+      "candidates": [
+        {
+          "u": "巳",
+          "l": "子",
+          "start": "子",
+          "path": "子丑寅卯辰",
+          "hits": "子癸",
+          "E": 1,
+          "I": 2,
+          "rank": 2
+        },
+        {
+          "u": "未",
+          "l": "寅",
+          "start": "寅",
+          "path": "寅卯辰巳午",
+          "hits": "寅甲卯乙",
+          "E": 2,
+          "I": 4,
+          "rank": 3
+        }
+      ],
+      "kind": "涉害",
+      "finalists": [
+        "未"
+      ],
+      "initial": "未",
+      "trans": "未子巳",
+      "duplicate_upper": false
+    },
+    {
+      "day": "己亥",
+      "d": 2,
+      "u": "酉",
+      "dir": "上克",
+      "four_lessons": [
+        "酉/己",
+        "亥/酉",
+        "丑/亥",
+        "卯/丑"
+      ],
+      "candidates": [
+        {
+          "u": "丑",
+          "l": "亥",
+          "start": "亥",
+          "path": "亥子",
+          "hits": "亥壬子",
+          "E": 1,
+          "I": 3,
+          "rank": 3
+        },
+        {
+          "u": "卯",
+          "l": "丑",
+          "start": "丑",
+          "path": "丑寅",
+          "hits": "丑",
+          "E": 0,
+          "I": 1,
+          "rank": 1
+        }
+      ],
+      "kind": "涉害",
+      "finalists": [
+        "丑"
+      ],
+      "initial": "丑",
+      "trans": "丑卯巳",
+      "duplicate_upper": false
+    },
+    {
+      "day": "己亥",
+      "d": 4,
+      "u": "亥",
+      "dir": "下贼",
+      "four_lessons": [
+        "亥/己",
+        "卯/亥",
+        "卯/亥",
+        "未/卯"
+      ],
+      "candidates": [
+        {
+          "u": "亥",
+          "l": "己",
+          "start": "未",
+          "path": "未申酉戌",
+          "hits": "未己戌",
+          "E": 1,
+          "I": 3,
+          "rank": 1
+        },
+        {
+          "u": "未",
+          "l": "卯",
+          "start": "卯",
+          "path": "卯辰巳午",
+          "hits": "卯乙",
+          "E": 1,
+          "I": 2,
+          "rank": 2
+        }
+      ],
+      "kind": "涉害",
+      "finalists": [
+        "亥"
+      ],
+      "initial": "亥",
+      "trans": "亥卯未",
+      "duplicate_upper": false
+    },
+    {
+      "day": "己亥",
+      "d": 8,
+      "u": "卯",
+      "dir": "上克",
+      "four_lessons": [
+        "卯/己",
+        "亥/卯",
+        "未/亥",
+        "卯/未"
+      ],
+      "candidates": [
+        {
+          "u": "卯",
+          "l": "己",
+          "start": "未",
+          "path": "未申酉戌亥子丑寅",
+          "hits": "未己戌丑",
+          "E": 2,
+          "I": 4,
+          "rank": 1
+        },
+        {
+          "u": "未",
+          "l": "亥",
+          "start": "亥",
+          "path": "亥子丑寅卯辰巳午",
+          "hits": "亥壬子癸",
+          "E": 2,
+          "I": 4,
+          "rank": 3
+        },
+        {
+          "u": "卯",
+          "l": "未",
+          "start": "未",
+          "path": "未申酉戌亥子丑寅",
+          "hits": "未己戌丑",
+          "E": 2,
+          "I": 4,
+          "rank": 1
+        }
+      ],
+      "kind": "见机",
+      "finalists": [
+        "未"
+      ],
+      "initial": "未",
+      "trans": "未卯亥",
+      "duplicate_upper": true
+    },
+    {
+      "day": "庚子",
+      "d": 2,
+      "u": "戌",
+      "dir": "下贼",
+      "four_lessons": [
+        "戌/庚",
+        "子/戌",
+        "寅/子",
+        "辰/寅"
+      ],
+      "candidates": [
+        {
+          "u": "子",
+          "l": "戌",
+          "start": "戌",
+          "path": "戌亥",
+          "hits": "戌",
+          "E": 0,
+          "I": 1,
+          "rank": 1
+        },
+        {
+          "u": "辰",
+          "l": "寅",
+          "start": "寅",
+          "path": "寅卯",
+          "hits": "寅甲卯",
+          "E": 1,
+          "I": 3,
+          "rank": 3
+        }
+      ],
+      "kind": "涉害",
+      "finalists": [
+        "辰"
+      ],
+      "initial": "辰",
+      "trans": "辰午申",
+      "duplicate_upper": false
+    },
+    {
+      "day": "庚子",
+      "d": 10,
+      "u": "午",
+      "dir": "上克",
+      "four_lessons": [
+        "午/庚",
+        "辰/午",
+        "戌/子",
+        "申/戌"
+      ],
+      "candidates": [
+        {
+          "u": "午",
+          "l": "庚",
+          "start": "申",
+          "path": "申酉戌亥子丑寅卯辰巳",
+          "hits": "申庚酉辛",
+          "E": 2,
+          "I": 4,
+          "rank": 3
+        },
+        {
+          "u": "戌",
+          "l": "子",
+          "start": "子",
+          "path": "子丑寅卯辰巳午未申酉",
+          "hits": "子癸",
+          "E": 1,
+          "I": 2,
+          "rank": 2
+        }
+      ],
+      "kind": "涉害",
+      "finalists": [
+        "午"
+      ],
+      "initial": "午",
+      "trans": "午辰寅",
+      "duplicate_upper": false
+    },
+    {
+      "day": "癸卯",
+      "d": 4,
+      "u": "巳",
+      "dir": "下贼",
+      "four_lessons": [
+        "巳/癸",
+        "酉/巳",
+        "未/卯",
+        "亥/未"
+      ],
+      "candidates": [
+        {
+          "u": "巳",
+          "l": "癸",
+          "start": "丑",
+          "path": "丑寅卯辰",
+          "hits": "癸",
+          "E": 0,
+          "I": 1,
+          "rank": 1
+        },
+        {
+          "u": "酉",
+          "l": "巳",
+          "start": "巳",
+          "path": "巳午未申",
+          "hits": "巳丙午丁",
+          "E": 2,
+          "I": 4,
+          "rank": 3
+        },
+        {
+          "u": "未",
+          "l": "卯",
+          "start": "卯",
+          "path": "卯辰巳午",
+          "hits": "卯乙",
+          "E": 1,
+          "I": 2,
+          "rank": 2
+        },
+        {
+          "u": "亥",
+          "l": "未",
+          "start": "未",
+          "path": "未申酉戌",
+          "hits": "未己戌",
+          "E": 1,
+          "I": 3,
+          "rank": 1
+        }
+      ],
+      "kind": "涉害",
+      "finalists": [
+        "酉"
+      ],
+      "initial": "酉",
+      "trans": "酉丑巳",
+      "duplicate_upper": false
+    },
+    {
+      "day": "癸卯",
+      "d": 8,
+      "u": "酉",
+      "dir": "上克",
+      "four_lessons": [
+        "酉/癸",
+        "巳/酉",
+        "亥/卯",
+        "未/亥"
+      ],
+      "candidates": [
+        {
+          "u": "巳",
+          "l": "酉",
+          "start": "酉",
+          "path": "酉戌亥子丑寅卯辰",
+          "hits": "酉辛",
+          "E": 1,
+          "I": 2,
+          "rank": 2
+        },
+        {
+          "u": "未",
+          "l": "亥",
+          "start": "亥",
+          "path": "亥子丑寅卯辰巳午",
+          "hits": "亥壬子癸",
+          "E": 2,
+          "I": 4,
+          "rank": 3
+        }
+      ],
+      "kind": "涉害",
+      "finalists": [
+        "未"
+      ],
+      "initial": "未",
+      "trans": "未卯亥",
+      "duplicate_upper": false
+    },
+    {
+      "day": "癸卯",
+      "d": 10,
+      "u": "亥",
+      "dir": "下贼",
+      "four_lessons": [
+        "亥/癸",
+        "酉/亥",
+        "丑/卯",
+        "亥/丑"
+      ],
+      "candidates": [
+        {
+          "u": "丑",
+          "l": "卯",
+          "start": "卯",
+          "path": "卯辰巳午未申酉戌亥子",
+          "hits": "卯乙",
+          "E": 1,
+          "I": 2,
+          "rank": 2
+        },
+        {
+          "u": "亥",
+          "l": "丑",
+          "start": "丑",
+          "path": "丑寅卯辰巳午未申酉戌",
+          "hits": "丑辰戊未己戌",
+          "E": 5,
+          "I": 6,
+          "rank": 1
+        }
+      ],
+      "kind": "涉害",
+      "finalists": [
+        "亥"
+      ],
+      "initial": "亥",
+      "trans": "亥酉未",
+      "duplicate_upper": false
+    },
+    {
+      "day": "甲辰",
+      "d": 2,
+      "u": "辰",
+      "dir": "下贼",
+      "four_lessons": [
+        "辰/甲",
+        "午/辰",
+        "午/辰",
+        "申/午"
+      ],
+      "candidates": [
+        {
+          "u": "辰",
+          "l": "甲",
+          "start": "寅",
+          "path": "寅卯",
+          "hits": "寅甲卯",
+          "E": 1,
+          "I": 3,
+          "rank": 3
+        },
+        {
+          "u": "申",
+          "l": "午",
+          "start": "午",
+          "path": "午未",
+          "hits": "午丁",
+          "E": 1,
+          "I": 2,
+          "rank": 2
+        }
+      ],
+      "kind": "涉害",
+      "finalists": [
+        "辰"
+      ],
+      "initial": "辰",
+      "trans": "辰午申",
+      "duplicate_upper": false
+    },
+    {
+      "day": "甲辰",
+      "d": 5,
+      "u": "未",
+      "dir": "下贼",
+      "four_lessons": [
+        "未/甲",
+        "子/未",
+        "酉/辰",
+        "寅/酉"
+      ],
+      "candidates": [
+        {
+          "u": "子",
+          "l": "未",
+          "start": "未",
+          "path": "未申酉戌亥",
+          "hits": "未己戌",
+          "E": 1,
+          "I": 3,
+          "rank": 1
+        },
+        {
+          "u": "寅",
+          "l": "酉",
+          "start": "酉",
+          "path": "酉戌亥子丑",
+          "hits": "酉辛",
+          "E": 1,
+          "I": 2,
+          "rank": 2
+        }
+      ],
+      "kind": "涉害",
+      "finalists": [
+        "子"
+      ],
+      "initial": "子",
+      "trans": "子巳戌",
+      "duplicate_upper": false
+    },
+    {
+      "day": "甲辰",
+      "d": 8,
+      "u": "戌",
+      "dir": "下贼",
+      "four_lessons": [
+        "戌/甲",
+        "午/戌",
+        "子/辰",
+        "申/子"
+      ],
+      "candidates": [
+        {
+          "u": "戌",
+          "l": "甲",
+          "start": "寅",
+          "path": "寅卯辰巳午未申酉",
+          "hits": "寅甲卯乙",
+          "E": 2,
+          "I": 4,
+          "rank": 3
+        },
+        {
+          "u": "子",
+          "l": "辰",
+          "start": "辰",
+          "path": "辰巳午未申酉戌亥",
+          "hits": "辰戊未己戌",
+          "E": 4,
+          "I": 5,
+          "rank": 1
+        }
+      ],
+      "kind": "涉害",
+      "finalists": [
+        "子"
+      ],
+      "initial": "子",
+      "trans": "子申辰",
+      "duplicate_upper": false
+    },
+    {
+      "day": "甲辰",
+      "d": 10,
+      "u": "子",
+      "dir": "上克",
+      "four_lessons": [
+        "子/甲",
+        "戌/子",
+        "寅/辰",
+        "子/寅"
+      ],
+      "candidates": [
+        {
+          "u": "戌",
+          "l": "子",
+          "start": "子",
+          "path": "子丑寅卯辰巳午未申酉",
+          "hits": "子癸",
+          "E": 1,
+          "I": 2,
+          "rank": 2
+        },
+        {
+          "u": "寅",
+          "l": "辰",
+          "start": "辰",
+          "path": "辰巳午未申酉戌亥子丑",
+          "hits": "辰戊未己戌丑",
+          "E": 5,
+          "I": 6,
+          "rank": 1
+        }
+      ],
+      "kind": "涉害",
+      "finalists": [
+        "寅"
+      ],
+      "initial": "寅",
+      "trans": "寅子戌",
+      "duplicate_upper": false
+    },
+    {
+      "day": "戊申",
+      "d": 7,
+      "u": "子",
+      "dir": "下贼",
+      "four_lessons": [
+        "子/戊",
+        "未/子",
+        "卯/申",
+        "戌/卯"
+      ],
+      "candidates": [
+        {
+          "u": "子",
+          "l": "戊",
+          "start": "巳",
+          "path": "巳午未申酉戌亥",
+          "hits": "戊未己戌",
+          "E": 3,
+          "I": 4,
+          "rank": 3
+        },
+        {
+          "u": "戌",
+          "l": "卯",
+          "start": "卯",
+          "path": "卯辰巳午未申酉",
+          "hits": "卯乙",
+          "E": 1,
+          "I": 2,
+          "rank": 2
+        }
+      ],
+      "kind": "涉害",
+      "finalists": [
+        "子"
+      ],
+      "initial": "子",
+      "trans": "子未寅",
+      "duplicate_upper": false
+    },
+    {
+      "day": "己酉",
+      "d": 5,
+      "u": "子",
+      "dir": "下贼",
+      "four_lessons": [
+        "子/己",
+        "巳/子",
+        "寅/酉",
+        "未/寅"
+      ],
+      "candidates": [
+        {
+          "u": "巳",
+          "l": "子",
+          "start": "子",
+          "path": "子丑寅卯辰",
+          "hits": "子癸",
+          "E": 1,
+          "I": 2,
+          "rank": 2
+        },
+        {
+          "u": "未",
+          "l": "寅",
+          "start": "寅",
+          "path": "寅卯辰巳午",
+          "hits": "寅甲卯乙",
+          "E": 2,
+          "I": 4,
+          "rank": 3
+        }
+      ],
+      "kind": "涉害",
+      "finalists": [
+        "未"
+      ],
+      "initial": "未",
+      "trans": "未子巳",
+      "duplicate_upper": false
+    },
+    {
+      "day": "己酉",
+      "d": 8,
+      "u": "卯",
+      "dir": "上克",
+      "four_lessons": [
+        "卯/己",
+        "亥/卯",
+        "巳/酉",
+        "丑/巳"
+      ],
+      "candidates": [
+        {
+          "u": "卯",
+          "l": "己",
+          "start": "未",
+          "path": "未申酉戌亥子丑寅",
+          "hits": "未己戌丑",
+          "E": 2,
+          "I": 4,
+          "rank": 1
+        },
+        {
+          "u": "巳",
+          "l": "酉",
+          "start": "酉",
+          "path": "酉戌亥子丑寅卯辰",
+          "hits": "酉辛",
+          "E": 1,
+          "I": 2,
+          "rank": 2
+        }
+      ],
+      "kind": "涉害",
+      "finalists": [
+        "卯"
+      ],
+      "initial": "卯",
+      "trans": "卯亥未",
+      "duplicate_upper": false
+    },
+    {
+      "day": "庚戌",
+      "d": 4,
+      "u": "子",
+      "dir": "上克",
+      "four_lessons": [
+        "子/庚",
+        "辰/子",
+        "寅/戌",
+        "午/寅"
+      ],
+      "candidates": [
+        {
+          "u": "辰",
+          "l": "子",
+          "start": "子",
+          "path": "子丑寅卯",
+          "hits": "子癸",
+          "E": 1,
+          "I": 2,
+          "rank": 2
+        },
+        {
+          "u": "寅",
+          "l": "戌",
+          "start": "戌",
+          "path": "戌亥子丑",
+          "hits": "戌丑",
+          "E": 1,
+          "I": 2,
+          "rank": 1
+        }
+      ],
+      "kind": "察微",
+      "finalists": [
+        "辰"
+      ],
+      "initial": "辰",
+      "trans": "辰申子",
+      "duplicate_upper": false
+    },
+    {
+      "day": "辛亥",
+      "d": 2,
+      "u": "子",
+      "dir": "上克",
+      "four_lessons": [
+        "子/辛",
+        "寅/子",
+        "丑/亥",
+        "卯/丑"
+      ],
+      "candidates": [
+        {
+          "u": "丑",
+          "l": "亥",
+          "start": "亥",
+          "path": "亥子",
+          "hits": "亥壬子",
+          "E": 1,
+          "I": 3,
+          "rank": 3
+        },
+        {
+          "u": "卯",
+          "l": "丑",
+          "start": "丑",
+          "path": "丑寅",
+          "hits": "丑",
+          "E": 0,
+          "I": 1,
+          "rank": 1
+        }
+      ],
+      "kind": "涉害",
+      "finalists": [
+        "丑"
+      ],
+      "initial": "丑",
+      "trans": "丑卯巳",
+      "duplicate_upper": false
+    },
+    {
+      "day": "辛亥",
+      "d": 8,
+      "u": "午",
+      "dir": "上克",
+      "four_lessons": [
+        "午/辛",
+        "寅/午",
+        "未/亥",
+        "卯/未"
+      ],
+      "candidates": [
+        {
+          "u": "未",
+          "l": "亥",
+          "start": "亥",
+          "path": "亥子丑寅卯辰巳午",
+          "hits": "亥壬子癸",
+          "E": 2,
+          "I": 4,
+          "rank": 3
+        },
+        {
+          "u": "卯",
+          "l": "未",
+          "start": "未",
+          "path": "未申酉戌亥子丑寅",
+          "hits": "未己戌丑",
+          "E": 2,
+          "I": 4,
+          "rank": 1
+        }
+      ],
+      "kind": "见机",
+      "finalists": [
+        "未"
+      ],
+      "initial": "未",
+      "trans": "未卯亥",
+      "duplicate_upper": false
+    },
+    {
+      "day": "壬子",
+      "d": 8,
+      "u": "未",
+      "dir": "上克",
+      "four_lessons": [
+        "未/壬",
+        "卯/未",
+        "申/子",
+        "辰/申"
+      ],
+      "candidates": [
+        {
+          "u": "未",
+          "l": "壬",
+          "start": "亥",
+          "path": "亥子丑寅卯辰巳午",
+          "hits": "亥壬子癸",
+          "E": 2,
+          "I": 4,
+          "rank": 3
+        },
+        {
+          "u": "卯",
+          "l": "未",
+          "start": "未",
+          "path": "未申酉戌亥子丑寅",
+          "hits": "未己戌丑",
+          "E": 2,
+          "I": 4,
+          "rank": 1
+        }
+      ],
+      "kind": "见机",
+      "finalists": [
+        "未"
+      ],
+      "initial": "未",
+      "trans": "未卯亥",
+      "duplicate_upper": false
+    },
+    {
+      "day": "癸丑",
+      "d": 4,
+      "u": "巳",
+      "dir": "下贼",
+      "four_lessons": [
+        "巳/癸",
+        "酉/巳",
+        "巳/丑",
+        "酉/巳"
+      ],
+      "candidates": [
+        {
+          "u": "巳",
+          "l": "癸",
+          "start": "丑",
+          "path": "丑寅卯辰",
+          "hits": "癸",
+          "E": 0,
+          "I": 1,
+          "rank": 1
+        },
+        {
+          "u": "酉",
+          "l": "巳",
+          "start": "巳",
+          "path": "巳午未申",
+          "hits": "巳丙午丁",
+          "E": 2,
+          "I": 4,
+          "rank": 3
+        }
+      ],
+      "kind": "涉害",
+      "finalists": [
+        "酉"
+      ],
+      "initial": "酉",
+      "trans": "酉丑巳",
+      "duplicate_upper": false
+    },
+    {
+      "day": "乙卯",
+      "d": 3,
+      "u": "未",
+      "dir": "下贼",
+      "four_lessons": [
+        "未/乙",
+        "戌/未",
+        "午/卯",
+        "酉/午"
+      ],
+      "candidates": [
+        {
+          "u": "未",
+          "l": "乙",
+          "start": "辰",
+          "path": "辰巳午",
+          "hits": "乙",
+          "E": 0,
+          "I": 1,
+          "rank": 1
+        },
+        {
+          "u": "酉",
+          "l": "午",
+          "start": "午",
+          "path": "午未申",
+          "hits": "午丁",
+          "E": 1,
+          "I": 2,
+          "rank": 2
+        }
+      ],
+      "kind": "涉害",
+      "finalists": [
+        "酉"
+      ],
+      "initial": "酉",
+      "trans": "酉子卯",
+      "duplicate_upper": false
+    },
+    {
+      "day": "乙卯",
+      "d": 4,
+      "u": "申",
+      "dir": "下贼",
+      "four_lessons": [
+        "申/乙",
+        "子/申",
+        "未/卯",
+        "亥/未"
+      ],
+      "candidates": [
+        {
+          "u": "未",
+          "l": "卯",
+          "start": "卯",
+          "path": "卯辰巳午",
+          "hits": "卯乙",
+          "E": 1,
+          "I": 2,
+          "rank": 2
+        },
+        {
+          "u": "亥",
+          "l": "未",
+          "start": "未",
+          "path": "未申酉戌",
+          "hits": "未己戌",
+          "E": 1,
+          "I": 3,
+          "rank": 1
+        }
+      ],
+      "kind": "涉害",
+      "finalists": [
+        "亥"
+      ],
+      "initial": "亥",
+      "trans": "亥卯未",
+      "duplicate_upper": false
+    },
+    {
+      "day": "乙卯",
+      "d": 7,
+      "u": "亥",
+      "dir": "下贼",
+      "four_lessons": [
+        "亥/乙",
+        "午/亥",
+        "戌/卯",
+        "巳/戌"
+      ],
+      "candidates": [
+        {
+          "u": "午",
+          "l": "亥",
+          "start": "亥",
+          "path": "亥子丑寅卯辰巳",
+          "hits": "亥壬子癸",
+          "E": 2,
+          "I": 4,
+          "rank": 3
+        },
+        {
+          "u": "戌",
+          "l": "卯",
+          "start": "卯",
+          "path": "卯辰巳午未申酉",
+          "hits": "卯乙",
+          "E": 1,
+          "I": 2,
+          "rank": 2
+        }
+      ],
+      "kind": "涉害",
+      "finalists": [
+        "午"
+      ],
+      "initial": "午",
+      "trans": "午丑申",
+      "duplicate_upper": false
+    },
+    {
+      "day": "乙卯",
+      "d": 10,
+      "u": "寅",
+      "dir": "下贼",
+      "four_lessons": [
+        "寅/乙",
+        "子/寅",
+        "丑/卯",
+        "亥/丑"
+      ],
+      "candidates": [
+        {
+          "u": "丑",
+          "l": "卯",
+          "start": "卯",
+          "path": "卯辰巳午未申酉戌亥子",
+          "hits": "卯乙",
+          "E": 1,
+          "I": 2,
+          "rank": 2
+        },
+        {
+          "u": "亥",
+          "l": "丑",
+          "start": "丑",
+          "path": "丑寅卯辰巳午未申酉戌",
+          "hits": "丑辰戊未己戌",
+          "E": 5,
+          "I": 6,
+          "rank": 1
+        }
+      ],
+      "kind": "涉害",
+      "finalists": [
+        "亥"
+      ],
+      "initial": "亥",
+      "trans": "亥酉未",
+      "duplicate_upper": false
+    },
+    {
+      "day": "丁巳",
+      "d": 7,
+      "u": "寅",
+      "dir": "上克",
+      "four_lessons": [
+        "寅/丁",
+        "酉/寅",
+        "子/巳",
+        "未/子"
+      ],
+      "candidates": [
+        {
+          "u": "酉",
+          "l": "寅",
+          "start": "寅",
+          "path": "寅卯辰巳午未申",
+          "hits": "寅甲卯乙",
+          "E": 2,
+          "I": 4,
+          "rank": 3
+        },
+        {
+          "u": "未",
+          "l": "子",
+          "start": "子",
+          "path": "子丑寅卯辰巳午",
+          "hits": "子癸",
+          "E": 1,
+          "I": 2,
+          "rank": 2
+        }
+      ],
+      "kind": "涉害",
+      "finalists": [
+        "酉"
+      ],
+      "initial": "酉",
+      "trans": "酉辰亥",
+      "duplicate_upper": false
+    },
+    {
+      "day": "辛酉",
+      "d": 5,
+      "u": "卯",
+      "dir": "下贼",
+      "four_lessons": [
+        "卯/辛",
+        "申/卯",
+        "寅/酉",
+        "未/寅"
+      ],
+      "candidates": [
+        {
+          "u": "卯",
+          "l": "辛",
+          "start": "戌",
+          "path": "戌亥子丑寅",
+          "hits": "辛",
+          "E": 0,
+          "I": 1,
+          "rank": 1
+        },
+        {
+          "u": "未",
+          "l": "寅",
+          "start": "寅",
+          "path": "寅卯辰巳午",
+          "hits": "寅甲卯乙",
+          "E": 2,
+          "I": 4,
+          "rank": 3
+        }
+      ],
+      "kind": "涉害",
+      "finalists": [
+        "未"
+      ],
+      "initial": "未",
+      "trans": "未子巳",
+      "duplicate_upper": false
+    },
+    {
+      "day": "壬戌",
+      "d": 5,
+      "u": "辰",
+      "dir": "上克",
+      "four_lessons": [
+        "辰/壬",
+        "酉/辰",
+        "卯/戌",
+        "申/卯"
+      ],
+      "candidates": [
+        {
+          "u": "辰",
+          "l": "壬",
+          "start": "亥",
+          "path": "亥子丑寅卯",
+          "hits": "亥壬子癸",
+          "E": 2,
+          "I": 4,
+          "rank": 3
+        },
+        {
+          "u": "申",
+          "l": "卯",
+          "start": "卯",
+          "path": "卯辰巳午未",
+          "hits": "卯乙",
+          "E": 1,
+          "I": 2,
+          "rank": 2
+        }
+      ],
+      "kind": "涉害",
+      "finalists": [
+        "辰"
+      ],
+      "initial": "辰",
+      "trans": "辰酉寅",
+      "duplicate_upper": false
+    },
+    {
+      "day": "壬戌",
+      "d": 8,
+      "u": "未",
+      "dir": "上克",
+      "four_lessons": [
+        "未/壬",
+        "卯/未",
+        "午/戌",
+        "寅/午"
+      ],
+      "candidates": [
+        {
+          "u": "未",
+          "l": "壬",
+          "start": "亥",
+          "path": "亥子丑寅卯辰巳午",
+          "hits": "亥壬子癸",
+          "E": 2,
+          "I": 4,
+          "rank": 3
+        },
+        {
+          "u": "卯",
+          "l": "未",
+          "start": "未",
+          "path": "未申酉戌亥子丑寅",
+          "hits": "未己戌丑",
+          "E": 2,
+          "I": 4,
+          "rank": 1
+        }
+      ],
+      "kind": "见机",
+      "finalists": [
+        "未"
+      ],
+      "initial": "未",
+      "trans": "未卯亥",
+      "duplicate_upper": false
+    },
+    {
+      "day": "癸亥",
+      "d": 2,
+      "u": "卯",
+      "dir": "上克",
+      "four_lessons": [
+        "卯/癸",
+        "巳/卯",
+        "丑/亥",
+        "卯/丑"
+      ],
+      "candidates": [
+        {
+          "u": "丑",
+          "l": "亥",
+          "start": "亥",
+          "path": "亥子",
+          "hits": "亥壬子",
+          "E": 1,
+          "I": 3,
+          "rank": 3
+        },
+        {
+          "u": "卯",
+          "l": "丑",
+          "start": "丑",
+          "path": "丑寅",
+          "hits": "丑",
+          "E": 0,
+          "I": 1,
+          "rank": 1
+        }
+      ],
+      "kind": "涉害",
+      "finalists": [
+        "丑"
+      ],
+      "initial": "丑",
+      "trans": "丑卯巳",
+      "duplicate_upper": false
+    },
+    {
+      "day": "癸亥",
+      "d": 4,
+      "u": "巳",
+      "dir": "下贼",
+      "four_lessons": [
+        "巳/癸",
+        "酉/巳",
+        "卯/亥",
+        "未/卯"
+      ],
+      "candidates": [
+        {
+          "u": "巳",
+          "l": "癸",
+          "start": "丑",
+          "path": "丑寅卯辰",
+          "hits": "癸",
+          "E": 0,
+          "I": 1,
+          "rank": 1
+        },
+        {
+          "u": "酉",
+          "l": "巳",
+          "start": "巳",
+          "path": "巳午未申",
+          "hits": "巳丙午丁",
+          "E": 2,
+          "I": 4,
+          "rank": 3
+        },
+        {
+          "u": "未",
+          "l": "卯",
+          "start": "卯",
+          "path": "卯辰巳午",
+          "hits": "卯乙",
+          "E": 1,
+          "I": 2,
+          "rank": 2
+        }
+      ],
+      "kind": "涉害",
+      "finalists": [
+        "酉"
+      ],
+      "initial": "酉",
+      "trans": "酉丑巳",
+      "duplicate_upper": false
+    },
+    {
+      "day": "癸亥",
+      "d": 8,
+      "u": "酉",
+      "dir": "上克",
+      "four_lessons": [
+        "酉/癸",
+        "巳/酉",
+        "未/亥",
+        "卯/未"
+      ],
+      "candidates": [
+        {
+          "u": "巳",
+          "l": "酉",
+          "start": "酉",
+          "path": "酉戌亥子丑寅卯辰",
+          "hits": "酉辛",
+          "E": 1,
+          "I": 2,
+          "rank": 2
+        },
+        {
+          "u": "未",
+          "l": "亥",
+          "start": "亥",
+          "path": "亥子丑寅卯辰巳午",
+          "hits": "亥壬子癸",
+          "E": 2,
+          "I": 4,
+          "rank": 3
+        },
+        {
+          "u": "卯",
+          "l": "未",
+          "start": "未",
+          "path": "未申酉戌亥子丑寅",
+          "hits": "未己戌丑",
+          "E": 2,
+          "I": 4,
+          "rank": 1
+        }
+      ],
+      "kind": "见机",
+      "finalists": [
+        "未"
+      ],
+      "initial": "未",
+      "trans": "未卯亥",
+      "duplicate_upper": false
+    }
+  ],
+  "prior_24_regression": [
+    {
+      "day": "甲申",
+      "d": 8,
+      "expected": "子申辰",
+      "actual": "子申辰",
+      "match": true
+    },
+    {
+      "day": "甲午",
+      "d": 10,
+      "expected": "寅子戌",
+      "actual": "寅子戌",
+      "match": true
+    },
+    {
+      "day": "甲辰",
+      "d": 10,
+      "expected": "寅子戌",
+      "actual": "寅子戌",
+      "match": true
+    },
+    {
+      "day": "甲辰",
+      "d": 5,
+      "expected": "子巳戌",
+      "actual": "子巳戌",
+      "match": true
+    },
+    {
+      "day": "甲辰",
+      "d": 8,
+      "expected": "子申辰",
+      "actual": "子申辰",
+      "match": true
+    },
+    {
+      "day": "乙卯",
+      "d": 10,
+      "expected": "亥酉未",
+      "actual": "亥酉未",
+      "match": true
+    },
+    {
+      "day": "乙卯",
+      "d": 4,
+      "expected": "亥卯未",
+      "actual": "亥卯未",
+      "match": true
+    },
+    {
+      "day": "乙卯",
+      "d": 7,
+      "expected": "午丑申",
+      "actual": "午丑申",
+      "match": true
+    },
+    {
+      "day": "丁卯",
+      "d": 10,
+      "expected": "亥酉未",
+      "actual": "亥酉未",
+      "match": true
+    },
+    {
+      "day": "丁卯",
+      "d": 4,
+      "expected": "亥卯未",
+      "actual": "亥卯未",
+      "match": true
+    },
+    {
+      "day": "己卯",
+      "d": 10,
+      "expected": "亥酉未",
+      "actual": "亥酉未",
+      "match": true
+    },
+    {
+      "day": "己卯",
+      "d": 4,
+      "expected": "亥卯未",
+      "actual": "亥卯未",
+      "match": true
+    },
+    {
+      "day": "己亥",
+      "d": 4,
+      "expected": "亥卯未",
+      "actual": "亥卯未",
+      "match": true
+    },
+    {
+      "day": "己丑",
+      "d": 8,
+      "expected": "卯亥未",
+      "actual": "卯亥未",
+      "match": true
+    },
+    {
+      "day": "己酉",
+      "d": 8,
+      "expected": "卯亥未",
+      "actual": "卯亥未",
+      "match": true
+    },
+    {
+      "day": "庚寅",
+      "d": 8,
+      "expected": "子申辰",
+      "actual": "子申辰",
+      "match": true
+    },
+    {
+      "day": "庚午",
+      "d": 8,
+      "expected": "子申辰",
+      "actual": "子申辰",
+      "match": true
+    },
+    {
+      "day": "庚辰",
+      "d": 10,
+      "expected": "寅子戌",
+      "actual": "寅子戌",
+      "match": true
+    },
+    {
+      "day": "庚午",
+      "d": 10,
+      "expected": "寅子戌",
+      "actual": "寅子戌",
+      "match": true
+    },
+    {
+      "day": "辛卯",
+      "d": 4,
+      "expected": "亥卯未",
+      "actual": "亥卯未",
+      "match": true
+    },
+    {
+      "day": "辛卯",
+      "d": 10,
+      "expected": "亥酉未",
+      "actual": "亥酉未",
+      "match": true
+    },
+    {
+      "day": "癸酉",
+      "d": 7,
+      "expected": "亥午丑",
+      "actual": "亥午丑",
+      "match": true
+    },
+    {
+      "day": "癸未",
+      "d": 8,
+      "expected": "卯亥未",
+      "actual": "卯亥未",
+      "match": true
+    },
+    {
+      "day": "癸卯",
+      "d": 10,
+      "expected": "亥酉未",
+      "actual": "亥酉未",
+      "match": true
+    }
+  ],
+  "fanyin_multi_candidates": [
+    {
+      "day": "甲子",
+      "d": 6,
+      "u": "申",
+      "dir": "下贼",
+      "four_lessons": [
+        "申/甲",
+        "寅/申",
+        "午/子",
+        "子/午"
+      ],
+      "candidates": [
+        {
+          "u": "寅",
+          "l": "申",
+          "start": "申",
+          "path": "申酉戌亥子丑",
+          "hits": "申庚酉辛",
+          "E": 2,
+          "I": 4,
+          "rank": 3
+        },
+        {
+          "u": "午",
+          "l": "子",
+          "start": "子",
+          "path": "子丑寅卯辰巳",
+          "hits": "子癸",
+          "E": 1,
+          "I": 2,
+          "rank": 2
+        }
+      ],
+      "kind": "涉害",
+      "finalists": [
+        "寅"
+      ],
+      "initial": "寅",
+      "trans": "寅申寅",
+      "duplicate_upper": false
+    },
+    {
+      "day": "戊辰",
+      "d": 6,
+      "u": "亥",
+      "dir": "下贼",
+      "four_lessons": [
+        "亥/戊",
+        "巳/亥",
+        "戌/辰",
+        "辰/戌"
+      ],
+      "candidates": [
+        {
+          "u": "亥",
+          "l": "戊",
+          "start": "巳",
+          "path": "巳午未申酉戌",
+          "hits": "戊未己戌",
+          "E": 3,
+          "I": 4,
+          "rank": 3
+        },
+        {
+          "u": "巳",
+          "l": "亥",
+          "start": "亥",
+          "path": "亥子丑寅卯辰",
+          "hits": "亥壬子癸",
+          "E": 2,
+          "I": 4,
+          "rank": 3
+        }
+      ],
+      "kind": "复等",
+      "finalists": [
+        "亥",
+        "巳"
+      ],
+      "initial": "亥",
+      "trans": "亥巳亥",
+      "duplicate_upper": false
+    },
+    {
+      "day": "庚午",
+      "d": 6,
+      "u": "寅",
+      "dir": "下贼",
+      "four_lessons": [
+        "寅/庚",
+        "申/寅",
+        "子/午",
+        "午/子"
+      ],
+      "candidates": [
+        {
+          "u": "寅",
+          "l": "庚",
+          "start": "申",
+          "path": "申酉戌亥子丑",
+          "hits": "申庚酉辛",
+          "E": 2,
+          "I": 4,
+          "rank": 3
+        },
+        {
+          "u": "午",
+          "l": "子",
+          "start": "子",
+          "path": "子丑寅卯辰巳",
+          "hits": "子癸",
+          "E": 1,
+          "I": 2,
+          "rank": 2
+        }
+      ],
+      "kind": "涉害",
+      "finalists": [
+        "寅"
+      ],
+      "initial": "寅",
+      "trans": "寅申寅",
+      "duplicate_upper": false
+    },
+    {
+      "day": "甲午",
+      "d": 6,
+      "u": "申",
+      "dir": "下贼",
+      "four_lessons": [
+        "申/甲",
+        "寅/申",
+        "子/午",
+        "午/子"
+      ],
+      "candidates": [
+        {
+          "u": "寅",
+          "l": "申",
+          "start": "申",
+          "path": "申酉戌亥子丑",
+          "hits": "申庚酉辛",
+          "E": 2,
+          "I": 4,
+          "rank": 3
+        },
+        {
+          "u": "午",
+          "l": "子",
+          "start": "子",
+          "path": "子丑寅卯辰巳",
+          "hits": "子癸",
+          "E": 1,
+          "I": 2,
+          "rank": 2
+        }
+      ],
+      "kind": "涉害",
+      "finalists": [
+        "寅"
+      ],
+      "initial": "寅",
+      "trans": "寅申寅",
+      "duplicate_upper": false
+    },
+    {
+      "day": "戊戌",
+      "d": 6,
+      "u": "亥",
+      "dir": "下贼",
+      "four_lessons": [
+        "亥/戊",
+        "巳/亥",
+        "辰/戌",
+        "戌/辰"
+      ],
+      "candidates": [
+        {
+          "u": "亥",
+          "l": "戊",
+          "start": "巳",
+          "path": "巳午未申酉戌",
+          "hits": "戊未己戌",
+          "E": 3,
+          "I": 4,
+          "rank": 3
+        },
+        {
+          "u": "巳",
+          "l": "亥",
+          "start": "亥",
+          "path": "亥子丑寅卯辰",
+          "hits": "亥壬子癸",
+          "E": 2,
+          "I": 4,
+          "rank": 3
+        }
+      ],
+      "kind": "复等",
+      "finalists": [
+        "亥",
+        "巳"
+      ],
+      "initial": "亥",
+      "trans": "亥巳亥",
+      "duplicate_upper": false
+    },
+    {
+      "day": "庚子",
+      "d": 6,
+      "u": "寅",
+      "dir": "下贼",
+      "four_lessons": [
+        "寅/庚",
+        "申/寅",
+        "午/子",
+        "子/午"
+      ],
+      "candidates": [
+        {
+          "u": "寅",
+          "l": "庚",
+          "start": "申",
+          "path": "申酉戌亥子丑",
+          "hits": "申庚酉辛",
+          "E": 2,
+          "I": 4,
+          "rank": 3
+        },
+        {
+          "u": "午",
+          "l": "子",
+          "start": "子",
+          "path": "子丑寅卯辰巳",
+          "hits": "子癸",
+          "E": 1,
+          "I": 2,
+          "rank": 2
+        }
+      ],
+      "kind": "涉害",
+      "finalists": [
+        "寅"
+      ],
+      "initial": "寅",
+      "trans": "寅申寅",
+      "duplicate_upper": false
+    }
+  ],
+  "fanyin_target_two": [
+    {
+      "day": "戊辰",
+      "d": 6,
+      "u": "亥",
+      "dir": "下贼",
+      "four_lessons": [
+        "亥/戊",
+        "巳/亥",
+        "戌/辰",
+        "辰/戌"
+      ],
+      "candidates": [
+        {
+          "u": "亥",
+          "l": "戊",
+          "start": "巳",
+          "path": "巳午未申酉戌",
+          "hits": "戊未己戌",
+          "E": 3,
+          "I": 4,
+          "rank": 3
+        },
+        {
+          "u": "巳",
+          "l": "亥",
+          "start": "亥",
+          "path": "亥子丑寅卯辰",
+          "hits": "亥壬子癸",
+          "E": 2,
+          "I": 4,
+          "rank": 3
+        }
+      ],
+      "kind": "复等",
+      "finalists": [
+        "亥",
+        "巳"
+      ],
+      "initial": "亥",
+      "trans": "亥巳亥",
+      "duplicate_upper": false
+    },
+    {
+      "day": "戊戌",
+      "d": 6,
+      "u": "亥",
+      "dir": "下贼",
+      "four_lessons": [
+        "亥/戊",
+        "巳/亥",
+        "辰/戌",
+        "戌/辰"
+      ],
+      "candidates": [
+        {
+          "u": "亥",
+          "l": "戊",
+          "start": "巳",
+          "path": "巳午未申酉戌",
+          "hits": "戊未己戌",
+          "E": 3,
+          "I": 4,
+          "rank": 3
+        },
+        {
+          "u": "巳",
+          "l": "亥",
+          "start": "亥",
+          "path": "亥子丑寅卯辰",
+          "hits": "亥壬子癸",
+          "E": 2,
+          "I": 4,
+          "rank": 3
+        }
+      ],
+      "kind": "复等",
+      "finalists": [
+        "亥",
+        "巳"
+      ],
+      "initial": "亥",
+      "trans": "亥巳亥",
+      "duplicate_upper": false
+    }
+  ],
+  "discrepancy": {
+    "day": "丁卯",
+    "d": 1,
+    "reason": "I=1/1, upper 辰 at 卯 rank2 vs 申 at 未 rank1; calculated 察微, original table prints 涉害; both 辰巳午. Difference in classification plus total, not three-transmission error; remaining ordinary table not fully checked."
+  }
+}
