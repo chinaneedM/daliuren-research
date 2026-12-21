@@ -1,0 +1,2575 @@
+{
+  "schema": "DLR_SHUOYUE_SHEN_WU_SENSITIVITY_AUDIT_R1",
+  "basis_head": "502dccd6ec7e5c8f64d15f43919a0209a12589ce",
+  "accessed": "2026-12-21",
+  "sources": [
+    {
+      "url": "https://sanqing.com.tw/en/%E5%A4%A7%E5%85%AD%E5%A3%AC%E8%AA%AA%E7%B4%84/",
+      "lines": [
+        194
+      ],
+      "grade": "CURRENT_ELECTRONIC_TEXT_READ",
+      "note": "Explicit itemized 9 counts, no 申戊; 寅藏甲丙戊、卯藏乙; no full table established."
+    },
+    {
+      "url": "https://www.scribd.com/document/744420503/",
+      "lines": [
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159,
+        160,
+        161
+      ],
+      "grade": "CURRENT_ELECTRONIC_TEXT_READ",
+      "note": "Same itemized counts and three examples; textual lineage unknown."
+    },
+    {
+      "url": "https://www.shuge.org/meet/topic/160880/",
+      "lines": [
+        6,
+        8,
+        27,
+        31,
+        33,
+        39
+      ],
+      "grade": "CURRENT_FORUM_REPORT",
+      "note": "Readers report shared manuscript/modern typesetting and errors; not verified provenance."
+    },
+    {
+      "url": "https://www.xinyi.hk/goods-718.html",
+      "lines": [
+        183,
+        184,
+        186,
+        188,
+        192,
+        193,
+        194
+      ],
+      "grade": "CURRENT_RETAIL_METADATA",
+      "note": "八卦斋影印342页两册，初版1997、出版日期2009，未读目标页或版权页。"
+    },
+    {
+      "url": "https://wap.bjoshop.com/library/detail.asp?id=300869",
+      "grade": "SEARCH_RESULT_ONLY",
+      "note": "探原凡例说约嘉庆庚申稿、光绪丙戌刊本，1800/1886为换算，刊本未核。"
+    }
+  ],
+  "scope": "Inherited candidate paths and literal received-ke hidden-stem model; remove only 申中戊 as a hypothetical global rule to measure sensitivity. Not adopted or inferred as Zhang's full table. Compare maximum count then lower-palace rank, keep ties.",
+  "metrics": {
+    "keys": 82,
+    "candidates": 171,
+    "affected_candidates": 26,
+    "affected_keys": 25,
+    "changed_finalists": 2,
+    "baseline_document_counts": 5,
+    "hypothesis_document_counts": 6,
+    "baseline_prior_compatible": 67,
+    "hypothesis_prior_compatible": 65
+  },
+  "examples": [
+    {
+      "key": "丁卯/10",
+      "observed_counts": {
+        "丑": 3,
+        "亥": 9
+      },
+      "observed_initial": "亥",
+      "counts": [
+        {
+          "u": "丑",
+          "observed": 3,
+          "baseline": 3,
+          "hypothesis": 3
+        },
+        {
+          "u": "亥",
+          "observed": 9,
+          "baseline": 10,
+          "hypothesis": 9
+        }
+      ],
+      "baseline_finalists": [
+        "亥"
+      ],
+      "hypothesis_finalists": [
+        "亥"
+      ]
+    },
+    {
+      "key": "丁巳/7",
+      "observed_counts": {
+        "酉": 5,
+        "未": 5
+      },
+      "observed_initial": "酉",
+      "counts": [
+        {
+          "u": "酉",
+          "observed": 5,
+          "baseline": 5,
+          "hypothesis": 5
+        },
+        {
+          "u": "未",
+          "observed": 5,
+          "baseline": 5,
+          "hypothesis": 5
+        }
+      ],
+      "baseline_finalists": [
+        "酉"
+      ],
+      "hypothesis_finalists": [
+        "酉"
+      ]
+    },
+    {
+      "key": "己酉/8",
+      "observed_counts": {
+        "巳": 6,
+        "卯": 6
+      },
+      "observed_initial": "巳",
+      "counts": [
+        {
+          "u": "卯",
+          "observed": 6,
+          "baseline": 6,
+          "hypothesis": 6
+        },
+        {
+          "u": "巳",
+          "observed": 6,
+          "baseline": 6,
+          "hypothesis": 6
+        }
+      ],
+      "baseline_finalists": [
+        "巳"
+      ],
+      "hypothesis_finalists": [
+        "巳"
+      ]
+    }
+  ],
+  "changed": [
+    {
+      "key": "丙子/7",
+      "prior": "子",
+      "candidates": [
+        {
+          "u": "子",
+          "l": "丙",
+          "rank": 3,
+          "baseline": 6,
+          "hypothesis": 5,
+          "removed": 1
+        },
+        {
+          "u": "寅",
+          "l": "未",
+          "rank": 1,
+          "baseline": 6,
+          "hypothesis": 6,
+          "removed": 0
+        }
+      ],
+      "baseline_finalists": [
+        "子"
+      ],
+      "hypothesis_finalists": [
+        "寅"
+      ]
+    },
+    {
+      "key": "甲辰/5",
+      "prior": "子",
+      "candidates": [
+        {
+          "u": "子",
+          "l": "未",
+          "rank": 1,
+          "baseline": 3,
+          "hypothesis": 2,
+          "removed": 1
+        },
+        {
+          "u": "寅",
+          "l": "酉",
+          "rank": 2,
+          "baseline": 2,
+          "hypothesis": 2,
+          "removed": 0
+        }
+      ],
+      "baseline_finalists": [
+        "子"
+      ],
+      "hypothesis_finalists": [
+        "寅"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "key": "丁卯/1",
+      "prior": "辰",
+      "candidates": [
+        {
+          "u": "申",
+          "l": "丁",
+          "rank": 1,
+          "baseline": 0,
+          "hypothesis": 0,
+          "removed": 0
+        },
+        {
+          "u": "辰",
+          "l": "卯",
+          "rank": 2,
+          "baseline": 0,
+          "hypothesis": 0,
+          "removed": 0
+        }
+      ],
+      "baseline_finalists": [
+        "辰"
+      ],
+      "hypothesis_finalists": [
+        "辰"
+      ]
+    },
+    {
+      "key": "丁卯/4",
+      "prior": "亥",
+      "candidates": [
+        {
+          "u": "未",
+          "l": "卯",
+          "rank": 2,
+          "baseline": 1,
+          "hypothesis": 1,
+          "removed": 0
+        },
+        {
+          "u": "亥",
+          "l": "未",
+          "rank": 1,
+          "baseline": 3,
+          "hypothesis": 2,
+          "removed": 1
+        }
+      ],
+      "baseline_finalists": [
+        "亥"
+      ],
+      "hypothesis_finalists": [
+        "亥"
+      ]
+    },
+    {
+      "key": "丁卯/10",
+      "prior": "亥",
+      "candidates": [
+        {
+          "u": "丑",
+          "l": "卯",
+          "rank": 2,
+          "baseline": 3,
+          "hypothesis": 3,
+          "removed": 0
+        },
+        {
+          "u": "亥",
+          "l": "丑",
+          "rank": 1,
+          "baseline": 10,
+          "hypothesis": 9,
+          "removed": 1
+        }
+      ],
+      "baseline_finalists": [
+        "亥"
+      ],
+      "hypothesis_finalists": [
+        "亥"
+      ]
+    },
+    {
+      "key": "戊辰/7",
+      "prior": "子",
+      "candidates": [
+        {
+          "u": "子",
+          "l": "戊",
+          "rank": 3,
+          "baseline": 6,
+          "hypothesis": 5,
+          "removed": 1
+        },
+        {
+          "u": "午",
+          "l": "亥",
+          "rank": 3,
+          "baseline": 4,
+          "hypothesis": 4,
+          "removed": 0
+        }
+      ],
+      "baseline_finalists": [
+        "子"
+      ],
+      "hypothesis_finalists": [
+        "子"
+      ]
+    },
+    {
+      "key": "己巳/4",
+      "prior": "酉",
+      "candidates": [
+        {
+          "u": "亥",
+          "l": "己",
+          "rank": 1,
+          "baseline": 3,
+          "hypothesis": 2,
+          "removed": 1
+        },
+        {
+          "u": "酉",
+          "l": "巳",
+          "rank": 3,
+          "baseline": 3,
+          "hypothesis": 3,
+          "removed": 0
+        }
+      ],
+      "baseline_finalists": [
+        "酉"
+      ],
+      "hypothesis_finalists": [
+        "酉"
+      ]
+    },
+    {
+      "key": "己巳/7",
+      "prior": "酉",
+      "candidates": [
+        {
+          "u": "酉",
+          "l": "寅",
+          "rank": 3,
+          "baseline": 5,
+          "hypothesis": 5,
+          "removed": 0
+        },
+        {
+          "u": "未",
+          "l": "子",
+          "rank": 2,
+          "baseline": 5,
+          "hypothesis": 5,
+          "removed": 0
+        }
+      ],
+      "baseline_finalists": [
+        "酉"
+      ],
+      "hypothesis_finalists": [
+        "酉"
+      ]
+    },
+    {
+      "key": "庚午/2",
+      "prior": "申",
+      "candidates": [
+        {
+          "u": "子",
+          "l": "戌",
+          "rank": 1,
+          "baseline": 0,
+          "hypothesis": 0,
+          "removed": 0
+        },
+        {
+          "u": "申",
+          "l": "午",
+          "rank": 2,
+          "baseline": 1,
+          "hypothesis": 1,
+          "removed": 0
+        }
+      ],
+      "baseline_finalists": [
+        "申"
+      ],
+      "hypothesis_finalists": [
+        "申"
+      ]
+    },
+    {
+      "key": "庚午/4",
+      "prior": "辰",
+      "candidates": [
+        {
+          "u": "辰",
+          "l": "子",
+          "rank": 2,
+          "baseline": 4,
+          "hypothesis": 4,
+          "removed": 0
+        },
+        {
+          "u": "寅",
+          "l": "戌",
+          "rank": 1,
+          "baseline": 1,
+          "hypothesis": 1,
+          "removed": 0
+        }
+      ],
+      "baseline_finalists": [
+        "辰"
+      ],
+      "hypothesis_finalists": [
+        "辰"
+      ]
+    },
+    {
+      "key": "庚午/8",
+      "prior": "子",
+      "candidates": [
+        {
+          "u": "子",
+          "l": "辰",
+          "rank": 1,
+          "baseline": 7,
+          "hypothesis": 6,
+          "removed": 1
+        },
+        {
+          "u": "戌",
+          "l": "寅",
+          "rank": 3,
+          "baseline": 4,
+          "hypothesis": 4,
+          "removed": 0
+        }
+      ],
+      "baseline_finalists": [
+        "子"
+      ],
+      "hypothesis_finalists": [
+        "子"
+      ]
+    },
+    {
+      "key": "庚午/10",
+      "prior": "寅",
+      "candidates": [
+        {
+          "u": "午",
+          "l": "庚",
+          "rank": 3,
+          "baseline": 6,
+          "hypothesis": 6,
+          "removed": 0
+        },
+        {
+          "u": "寅",
+          "l": "辰",
+          "rank": 1,
+          "baseline": 7,
+          "hypothesis": 7,
+          "removed": 0
+        }
+      ],
+      "baseline_finalists": [
+        "寅"
+      ],
+      "hypothesis_finalists": [
+        "寅"
+      ]
+    },
+    {
+      "key": "辛未/5",
+      "prior": "巳",
+      "candidates": [
+        {
+          "u": "卯",
+          "l": "辛",
+          "rank": 1,
+          "baseline": 1,
+          "hypothesis": 1,
+          "removed": 0
+        },
+        {
+          "u": "巳",
+          "l": "子",
+          "rank": 2,
+          "baseline": 2,
+          "hypothesis": 2,
+          "removed": 0
+        }
+      ],
+      "baseline_finalists": [
+        "巳"
+      ],
+      "hypothesis_finalists": [
+        "巳"
+      ]
+    },
+    {
+      "key": "辛未/7",
+      "prior": "酉",
+      "candidates": [
+        {
+          "u": "巳",
+          "l": "辛",
+          "rank": 1,
+          "baseline": 6,
+          "hypothesis": 6,
+          "removed": 0
+        },
+        {
+          "u": "酉",
+          "l": "寅",
+          "rank": 3,
+          "baseline": 5,
+          "hypothesis": 5,
+          "removed": 0
+        }
+      ],
+      "baseline_finalists": [
+        "巳"
+      ],
+      "hypothesis_finalists": [
+        "巳"
+      ]
+    },
+    {
+      "key": "壬申/7",
+      "prior": "午",
+      "candidates": [
+        {
+          "u": "午",
+          "l": "壬",
+          "rank": 3,
+          "baseline": 4,
+          "hypothesis": 4,
+          "removed": 0
+        },
+        {
+          "u": "戌",
+          "l": "卯",
+          "rank": 2,
+          "baseline": 2,
+          "hypothesis": 2,
+          "removed": 0
+        }
+      ],
+      "baseline_finalists": [
+        "午"
+      ],
+      "hypothesis_finalists": [
+        "午"
+      ]
+    },
+    {
+      "key": "癸酉/4",
+      "prior": "酉",
+      "candidates": [
+        {
+          "u": "巳",
+          "l": "癸",
+          "rank": 1,
+          "baseline": 1,
+          "hypothesis": 1,
+          "removed": 0
+        },
+        {
+          "u": "酉",
+          "l": "巳",
+          "rank": 3,
+          "baseline": 3,
+          "hypothesis": 3,
+          "removed": 0
+        }
+      ],
+      "baseline_finalists": [
+        "酉"
+      ],
+      "hypothesis_finalists": [
+        "酉"
+      ]
+    },
+    {
+      "key": "癸酉/7",
+      "prior": "亥",
+      "candidates": [
+        {
+          "u": "卯",
+          "l": "申",
+          "rank": 3,
+          "baseline": 4,
+          "hypothesis": 4,
+          "removed": 0
+        },
+        {
+          "u": "亥",
+          "l": "辰",
+          "rank": 1,
+          "baseline": 7,
+          "hypothesis": 6,
+          "removed": 1
+        }
+      ],
+      "baseline_finalists": [
+        "亥"
+      ],
+      "hypothesis_finalists": [
+        "亥"
+      ]
+    },
+    {
+      "key": "癸酉/9",
+      "prior": "午",
+      "candidates": [
+        {
+          "u": "戌",
+          "l": "癸",
+          "rank": 1,
+          "baseline": 6,
+          "hypothesis": 6,
+          "removed": 0
+        },
+        {
+          "u": "午",
+          "l": "酉",
+          "rank": 2,
+          "baseline": 6,
+          "hypothesis": 6,
+          "removed": 0
+        }
+      ],
+      "baseline_finalists": [
+        "午"
+      ],
+      "hypothesis_finalists": [
+        "午"
+      ]
+    },
+    {
+      "key": "甲戌/2",
+      "prior": "辰",
+      "candidates": [
+        {
+          "u": "辰",
+          "l": "甲",
+          "rank": 3,
+          "baseline": 2,
+          "hypothesis": 2,
+          "removed": 0
+        },
+        {
+          "u": "子",
+          "l": "戌",
+          "rank": 1,
+          "baseline": 0,
+          "hypothesis": 0,
+          "removed": 0
+        }
+      ],
+      "baseline_finalists": [
+        "辰"
+      ],
+      "hypothesis_finalists": [
+        "辰"
+      ]
+    },
+    {
+      "key": "甲戌/10",
+      "prior": "午",
+      "candidates": [
+        {
+          "u": "戌",
+          "l": "子",
+          "rank": 2,
+          "baseline": 6,
+          "hypothesis": 6,
+          "removed": 0
+        },
+        {
+          "u": "午",
+          "l": "申",
+          "rank": 3,
+          "baseline": 6,
+          "hypothesis": 6,
+          "removed": 0
+        }
+      ],
+      "baseline_finalists": [
+        "午"
+      ],
+      "hypothesis_finalists": [
+        "午"
+      ]
+    },
+    {
+      "key": "乙亥/8",
+      "prior": "未",
+      "candidates": [
+        {
+          "u": "未",
+          "l": "亥",
+          "rank": 3,
+          "baseline": 5,
+          "hypothesis": 5,
+          "removed": 0
+        },
+        {
+          "u": "卯",
+          "l": "未",
+          "rank": 1,
+          "baseline": 6,
+          "hypothesis": 6,
+          "removed": 0
+        }
+      ],
+      "baseline_finalists": [
+        "卯"
+      ],
+      "hypothesis_finalists": [
+        "卯"
+      ]
+    },
+    {
+      "key": "丙子/7",
+      "prior": "子",
+      "candidates": [
+        {
+          "u": "子",
+          "l": "丙",
+          "rank": 3,
+          "baseline": 6,
+          "hypothesis": 5,
+          "removed": 1
+        },
+        {
+          "u": "寅",
+          "l": "未",
+          "rank": 1,
+          "baseline": 6,
+          "hypothesis": 6,
+          "removed": 0
+        }
+      ],
+      "baseline_finalists": [
+        "子"
+      ],
+      "hypothesis_finalists": [
+        "寅"
+      ]
+    },
+    {
+      "key": "己卯/4",
+      "prior": "亥",
+      "candidates": [
+        {
+          "u": "亥",
+          "l": "己",
+          "rank": 1,
+          "baseline": 3,
+          "hypothesis": 2,
+          "removed": 1
+        },
+        {
+          "u": "未",
+          "l": "卯",
+          "rank": 2,
+          "baseline": 1,
+          "hypothesis": 1,
+          "removed": 0
+        },
+        {
+          "u": "亥",
+          "l": "未",
+          "rank": 1,
+          "baseline": 3,
+          "hypothesis": 2,
+          "removed": 1
+        }
+      ],
+      "baseline_finalists": [
+        "亥"
+      ],
+      "hypothesis_finalists": [
+        "亥"
+      ]
+    },
+    {
+      "key": "己卯/8",
+      "prior": "未",
+      "candidates": [
+        {
+          "u": "卯",
+          "l": "己",
+          "rank": 1,
+          "baseline": 6,
+          "hypothesis": 6,
+          "removed": 0
+        },
+        {
+          "u": "未",
+          "l": "亥",
+          "rank": 3,
+          "baseline": 5,
+          "hypothesis": 5,
+          "removed": 0
+        }
+      ],
+      "baseline_finalists": [
+        "卯"
+      ],
+      "hypothesis_finalists": [
+        "卯"
+      ]
+    },
+    {
+      "key": "己卯/10",
+      "prior": "亥",
+      "candidates": [
+        {
+          "u": "丑",
+          "l": "卯",
+          "rank": 2,
+          "baseline": 3,
+          "hypothesis": 3,
+          "removed": 0
+        },
+        {
+          "u": "亥",
+          "l": "丑",
+          "rank": 1,
+          "baseline": 10,
+          "hypothesis": 9,
+          "removed": 1
+        }
+      ],
+      "baseline_finalists": [
+        "亥"
+      ],
+      "hypothesis_finalists": [
+        "亥"
+      ]
+    },
+    {
+      "key": "庚辰/2",
+      "prior": "申",
+      "candidates": [
+        {
+          "u": "子",
+          "l": "戌",
+          "rank": 1,
+          "baseline": 0,
+          "hypothesis": 0,
+          "removed": 0
+        },
+        {
+          "u": "申",
+          "l": "午",
+          "rank": 2,
+          "baseline": 1,
+          "hypothesis": 1,
+          "removed": 0
+        }
+      ],
+      "baseline_finalists": [
+        "申"
+      ],
+      "hypothesis_finalists": [
+        "申"
+      ]
+    },
+    {
+      "key": "庚辰/7",
+      "prior": "午",
+      "candidates": [
+        {
+          "u": "戌",
+          "l": "卯",
+          "rank": 2,
+          "baseline": 2,
+          "hypothesis": 2,
+          "removed": 0
+        },
+        {
+          "u": "午",
+          "l": "亥",
+          "rank": 3,
+          "baseline": 4,
+          "hypothesis": 4,
+          "removed": 0
+        }
+      ],
+      "baseline_finalists": [
+        "午"
+      ],
+      "hypothesis_finalists": [
+        "午"
+      ]
+    },
+    {
+      "key": "庚辰/10",
+      "prior": "寅",
+      "candidates": [
+        {
+          "u": "午",
+          "l": "庚",
+          "rank": 3,
+          "baseline": 6,
+          "hypothesis": 6,
+          "removed": 0
+        },
+        {
+          "u": "寅",
+          "l": "辰",
+          "rank": 1,
+          "baseline": 7,
+          "hypothesis": 7,
+          "removed": 0
+        }
+      ],
+      "baseline_finalists": [
+        "寅"
+      ],
+      "hypothesis_finalists": [
+        "寅"
+      ]
+    },
+    {
+      "key": "辛巳/7",
+      "prior": "未",
+      "candidates": [
+        {
+          "u": "巳",
+          "l": "辛",
+          "rank": 1,
+          "baseline": 6,
+          "hypothesis": 6,
+          "removed": 0
+        },
+        {
+          "u": "未",
+          "l": "子",
+          "rank": 2,
+          "baseline": 5,
+          "hypothesis": 5,
+          "removed": 0
+        }
+      ],
+      "baseline_finalists": [
+        "巳"
+      ],
+      "hypothesis_finalists": [
+        "巳"
+      ]
+    },
+    {
+      "key": "癸未/4",
+      "prior": "酉",
+      "candidates": [
+        {
+          "u": "巳",
+          "l": "癸",
+          "rank": 1,
+          "baseline": 1,
+          "hypothesis": 1,
+          "removed": 0
+        },
+        {
+          "u": "酉",
+          "l": "巳",
+          "rank": 3,
+          "baseline": 3,
+          "hypothesis": 3,
+          "removed": 0
+        },
+        {
+          "u": "亥",
+          "l": "未",
+          "rank": 1,
+          "baseline": 3,
+          "hypothesis": 2,
+          "removed": 1
+        }
+      ],
+      "baseline_finalists": [
+        "酉"
+      ],
+      "hypothesis_finalists": [
+        "酉"
+      ]
+    },
+    {
+      "key": "癸未/8",
+      "prior": "卯",
+      "candidates": [
+        {
+          "u": "巳",
+          "l": "酉",
+          "rank": 2,
+          "baseline": 6,
+          "hypothesis": 6,
+          "removed": 0
+        },
+        {
+          "u": "卯",
+          "l": "未",
+          "rank": 1,
+          "baseline": 6,
+          "hypothesis": 6,
+          "removed": 0
+        }
+      ],
+      "baseline_finalists": [
+        "巳"
+      ],
+      "hypothesis_finalists": [
+        "巳"
+      ]
+    },
+    {
+      "key": "甲申/2",
+      "prior": "辰",
+      "candidates": [
+        {
+          "u": "辰",
+          "l": "甲",
+          "rank": 3,
+          "baseline": 2,
+          "hypothesis": 2,
+          "removed": 0
+        },
+        {
+          "u": "子",
+          "l": "戌",
+          "rank": 1,
+          "baseline": 0,
+          "hypothesis": 0,
+          "removed": 0
+        }
+      ],
+      "baseline_finalists": [
+        "辰"
+      ],
+      "hypothesis_finalists": [
+        "辰"
+      ]
+    },
+    {
+      "key": "甲申/8",
+      "prior": "子",
+      "candidates": [
+        {
+          "u": "戌",
+          "l": "甲",
+          "rank": 3,
+          "baseline": 4,
+          "hypothesis": 4,
+          "removed": 0
+        },
+        {
+          "u": "子",
+          "l": "辰",
+          "rank": 1,
+          "baseline": 7,
+          "hypothesis": 6,
+          "removed": 1
+        }
+      ],
+      "baseline_finalists": [
+        "子"
+      ],
+      "hypothesis_finalists": [
+        "子"
+      ]
+    },
+    {
+      "key": "甲申/10",
+      "prior": "午",
+      "candidates": [
+        {
+          "u": "戌",
+          "l": "子",
+          "rank": 2,
+          "baseline": 6,
+          "hypothesis": 6,
+          "removed": 0
+        },
+        {
+          "u": "午",
+          "l": "申",
+          "rank": 3,
+          "baseline": 6,
+          "hypothesis": 6,
+          "removed": 0
+        }
+      ],
+      "baseline_finalists": [
+        "午"
+      ],
+      "hypothesis_finalists": [
+        "午"
+      ]
+    },
+    {
+      "key": "丁亥/8",
+      "prior": "未",
+      "candidates": [
+        {
+          "u": "未",
+          "l": "亥",
+          "rank": 3,
+          "baseline": 5,
+          "hypothesis": 5,
+          "removed": 0
+        },
+        {
+          "u": "卯",
+          "l": "未",
+          "rank": 1,
+          "baseline": 6,
+          "hypothesis": 6,
+          "removed": 0
+        }
+      ],
+      "baseline_finalists": [
+        "卯"
+      ],
+      "hypothesis_finalists": [
+        "卯"
+      ]
+    },
+    {
+      "key": "戊子/9",
+      "prior": "寅",
+      "candidates": [
+        {
+          "u": "寅",
+          "l": "戊",
+          "rank": 3,
+          "baseline": 6,
+          "hypothesis": 6,
+          "removed": 0
+        },
+        {
+          "u": "午",
+          "l": "酉",
+          "rank": 2,
+          "baseline": 6,
+          "hypothesis": 6,
+          "removed": 0
+        }
+      ],
+      "baseline_finalists": [
+        "寅"
+      ],
+      "hypothesis_finalists": [
+        "寅"
+      ]
+    },
+    {
+      "key": "己丑/4",
+      "prior": "酉",
+      "candidates": [
+        {
+          "u": "亥",
+          "l": "己",
+          "rank": 1,
+          "baseline": 3,
+          "hypothesis": 2,
+          "removed": 1
+        },
+        {
+          "u": "酉",
+          "l": "巳",
+          "rank": 3,
+          "baseline": 3,
+          "hypothesis": 3,
+          "removed": 0
+        }
+      ],
+      "baseline_finalists": [
+        "酉"
+      ],
+      "hypothesis_finalists": [
+        "酉"
+      ]
+    },
+    {
+      "key": "己丑/8",
+      "prior": "卯",
+      "candidates": [
+        {
+          "u": "卯",
+          "l": "己",
+          "rank": 1,
+          "baseline": 6,
+          "hypothesis": 6,
+          "removed": 0
+        },
+        {
+          "u": "巳",
+          "l": "酉",
+          "rank": 2,
+          "baseline": 6,
+          "hypothesis": 6,
+          "removed": 0
+        }
+      ],
+      "baseline_finalists": [
+        "巳"
+      ],
+      "hypothesis_finalists": [
+        "巳"
+      ]
+    },
+    {
+      "key": "庚寅/2",
+      "prior": "辰",
+      "candidates": [
+        {
+          "u": "子",
+          "l": "戌",
+          "rank": 1,
+          "baseline": 0,
+          "hypothesis": 0,
+          "removed": 0
+        },
+        {
+          "u": "辰",
+          "l": "寅",
+          "rank": 3,
+          "baseline": 2,
+          "hypothesis": 2,
+          "removed": 0
+        }
+      ],
+      "baseline_finalists": [
+        "辰"
+      ],
+      "hypothesis_finalists": [
+        "辰"
+      ]
+    },
+    {
+      "key": "庚寅/8",
+      "prior": "子",
+      "candidates": [
+        {
+          "u": "子",
+          "l": "辰",
+          "rank": 1,
+          "baseline": 7,
+          "hypothesis": 6,
+          "removed": 1
+        },
+        {
+          "u": "戌",
+          "l": "寅",
+          "rank": 3,
+          "baseline": 4,
+          "hypothesis": 4,
+          "removed": 0
+        }
+      ],
+      "baseline_finalists": [
+        "子"
+      ],
+      "hypothesis_finalists": [
+        "子"
+      ]
+    },
+    {
+      "key": "庚寅/10",
+      "prior": "午",
+      "candidates": [
+        {
+          "u": "午",
+          "l": "庚",
+          "rank": 3,
+          "baseline": 6,
+          "hypothesis": 6,
+          "removed": 0
+        },
+        {
+          "u": "戌",
+          "l": "子",
+          "rank": 2,
+          "baseline": 6,
+          "hypothesis": 6,
+          "removed": 0
+        }
+      ],
+      "baseline_finalists": [
+        "午"
+      ],
+      "hypothesis_finalists": [
+        "午"
+      ]
+    },
+    {
+      "key": "辛卯/4",
+      "prior": "亥",
+      "candidates": [
+        {
+          "u": "未",
+          "l": "卯",
+          "rank": 2,
+          "baseline": 1,
+          "hypothesis": 1,
+          "removed": 0
+        },
+        {
+          "u": "亥",
+          "l": "未",
+          "rank": 1,
+          "baseline": 3,
+          "hypothesis": 2,
+          "removed": 1
+        }
+      ],
+      "baseline_finalists": [
+        "亥"
+      ],
+      "hypothesis_finalists": [
+        "亥"
+      ]
+    },
+    {
+      "key": "辛卯/10",
+      "prior": "亥",
+      "candidates": [
+        {
+          "u": "丑",
+          "l": "卯",
+          "rank": 2,
+          "baseline": 3,
+          "hypothesis": 3,
+          "removed": 0
+        },
+        {
+          "u": "亥",
+          "l": "丑",
+          "rank": 1,
+          "baseline": 10,
+          "hypothesis": 9,
+          "removed": 1
+        }
+      ],
+      "baseline_finalists": [
+        "亥"
+      ],
+      "hypothesis_finalists": [
+        "亥"
+      ]
+    },
+    {
+      "key": "癸巳/4",
+      "prior": "酉",
+      "candidates": [
+        {
+          "u": "巳",
+          "l": "癸",
+          "rank": 1,
+          "baseline": 1,
+          "hypothesis": 1,
+          "removed": 0
+        },
+        {
+          "u": "酉",
+          "l": "巳",
+          "rank": 3,
+          "baseline": 3,
+          "hypothesis": 3,
+          "removed": 0
+        }
+      ],
+      "baseline_finalists": [
+        "酉"
+      ],
+      "hypothesis_finalists": [
+        "酉"
+      ]
+    },
+    {
+      "key": "甲午/2",
+      "prior": "辰",
+      "candidates": [
+        {
+          "u": "辰",
+          "l": "甲",
+          "rank": 3,
+          "baseline": 2,
+          "hypothesis": 2,
+          "removed": 0
+        },
+        {
+          "u": "申",
+          "l": "午",
+          "rank": 2,
+          "baseline": 1,
+          "hypothesis": 1,
+          "removed": 0
+        }
+      ],
+      "baseline_finalists": [
+        "辰"
+      ],
+      "hypothesis_finalists": [
+        "辰"
+      ]
+    },
+    {
+      "key": "甲午/10",
+      "prior": "寅",
+      "candidates": [
+        {
+          "u": "戌",
+          "l": "子",
+          "rank": 2,
+          "baseline": 6,
+          "hypothesis": 6,
+          "removed": 0
+        },
+        {
+          "u": "寅",
+          "l": "辰",
+          "rank": 1,
+          "baseline": 7,
+          "hypothesis": 7,
+          "removed": 0
+        }
+      ],
+      "baseline_finalists": [
+        "寅"
+      ],
+      "hypothesis_finalists": [
+        "寅"
+      ]
+    },
+    {
+      "key": "丁酉/5",
+      "prior": "未",
+      "candidates": [
+        {
+          "u": "巳",
+          "l": "子",
+          "rank": 2,
+          "baseline": 2,
+          "hypothesis": 2,
+          "removed": 0
+        },
+        {
+          "u": "未",
+          "l": "寅",
+          "rank": 3,
+          "baseline": 3,
+          "hypothesis": 3,
+          "removed": 0
+        }
+      ],
+      "baseline_finalists": [
+        "未"
+      ],
+      "hypothesis_finalists": [
+        "未"
+      ]
+    },
+    {
+      "key": "己亥/2",
+      "prior": "丑",
+      "candidates": [
+        {
+          "u": "丑",
+          "l": "亥",
+          "rank": 3,
+          "baseline": 0,
+          "hypothesis": 0,
+          "removed": 0
+        },
+        {
+          "u": "卯",
+          "l": "丑",
+          "rank": 1,
+          "baseline": 0,
+          "hypothesis": 0,
+          "removed": 0
+        }
+      ],
+      "baseline_finalists": [
+        "丑"
+      ],
+      "hypothesis_finalists": [
+        "丑"
+      ]
+    },
+    {
+      "key": "己亥/4",
+      "prior": "亥",
+      "candidates": [
+        {
+          "u": "亥",
+          "l": "己",
+          "rank": 1,
+          "baseline": 3,
+          "hypothesis": 2,
+          "removed": 1
+        },
+        {
+          "u": "未",
+          "l": "卯",
+          "rank": 2,
+          "baseline": 1,
+          "hypothesis": 1,
+          "removed": 0
+        }
+      ],
+      "baseline_finalists": [
+        "亥"
+      ],
+      "hypothesis_finalists": [
+        "亥"
+      ]
+    },
+    {
+      "key": "己亥/8",
+      "prior": "未",
+      "candidates": [
+        {
+          "u": "卯",
+          "l": "己",
+          "rank": 1,
+          "baseline": 6,
+          "hypothesis": 6,
+          "removed": 0
+        },
+        {
+          "u": "未",
+          "l": "亥",
+          "rank": 3,
+          "baseline": 5,
+          "hypothesis": 5,
+          "removed": 0
+        },
+        {
+          "u": "卯",
+          "l": "未",
+          "rank": 1,
+          "baseline": 6,
+          "hypothesis": 6,
+          "removed": 0
+        }
+      ],
+      "baseline_finalists": [
+        "卯"
+      ],
+      "hypothesis_finalists": [
+        "卯"
+      ]
+    },
+    {
+      "key": "庚子/2",
+      "prior": "辰",
+      "candidates": [
+        {
+          "u": "子",
+          "l": "戌",
+          "rank": 1,
+          "baseline": 0,
+          "hypothesis": 0,
+          "removed": 0
+        },
+        {
+          "u": "辰",
+          "l": "寅",
+          "rank": 3,
+          "baseline": 2,
+          "hypothesis": 2,
+          "removed": 0
+        }
+      ],
+      "baseline_finalists": [
+        "辰"
+      ],
+      "hypothesis_finalists": [
+        "辰"
+      ]
+    },
+    {
+      "key": "庚子/10",
+      "prior": "午",
+      "candidates": [
+        {
+          "u": "午",
+          "l": "庚",
+          "rank": 3,
+          "baseline": 6,
+          "hypothesis": 6,
+          "removed": 0
+        },
+        {
+          "u": "戌",
+          "l": "子",
+          "rank": 2,
+          "baseline": 6,
+          "hypothesis": 6,
+          "removed": 0
+        }
+      ],
+      "baseline_finalists": [
+        "午"
+      ],
+      "hypothesis_finalists": [
+        "午"
+      ]
+    },
+    {
+      "key": "癸卯/4",
+      "prior": "酉",
+      "candidates": [
+        {
+          "u": "巳",
+          "l": "癸",
+          "rank": 1,
+          "baseline": 1,
+          "hypothesis": 1,
+          "removed": 0
+        },
+        {
+          "u": "酉",
+          "l": "巳",
+          "rank": 3,
+          "baseline": 3,
+          "hypothesis": 3,
+          "removed": 0
+        },
+        {
+          "u": "未",
+          "l": "卯",
+          "rank": 2,
+          "baseline": 1,
+          "hypothesis": 1,
+          "removed": 0
+        },
+        {
+          "u": "亥",
+          "l": "未",
+          "rank": 1,
+          "baseline": 3,
+          "hypothesis": 2,
+          "removed": 1
+        }
+      ],
+      "baseline_finalists": [
+        "酉"
+      ],
+      "hypothesis_finalists": [
+        "酉"
+      ]
+    },
+    {
+      "key": "癸卯/8",
+      "prior": "未",
+      "candidates": [
+        {
+          "u": "巳",
+          "l": "酉",
+          "rank": 2,
+          "baseline": 6,
+          "hypothesis": 6,
+          "removed": 0
+        },
+        {
+          "u": "未",
+          "l": "亥",
+          "rank": 3,
+          "baseline": 5,
+          "hypothesis": 5,
+          "removed": 0
+        }
+      ],
+      "baseline_finalists": [
+        "巳"
+      ],
+      "hypothesis_finalists": [
+        "巳"
+      ]
+    },
+    {
+      "key": "癸卯/10",
+      "prior": "亥",
+      "candidates": [
+        {
+          "u": "丑",
+          "l": "卯",
+          "rank": 2,
+          "baseline": 3,
+          "hypothesis": 3,
+          "removed": 0
+        },
+        {
+          "u": "亥",
+          "l": "丑",
+          "rank": 1,
+          "baseline": 10,
+          "hypothesis": 9,
+          "removed": 1
+        }
+      ],
+      "baseline_finalists": [
+        "亥"
+      ],
+      "hypothesis_finalists": [
+        "亥"
+      ]
+    },
+    {
+      "key": "甲辰/2",
+      "prior": "辰",
+      "candidates": [
+        {
+          "u": "辰",
+          "l": "甲",
+          "rank": 3,
+          "baseline": 2,
+          "hypothesis": 2,
+          "removed": 0
+        },
+        {
+          "u": "申",
+          "l": "午",
+          "rank": 2,
+          "baseline": 1,
+          "hypothesis": 1,
+          "removed": 0
+        }
+      ],
+      "baseline_finalists": [
+        "辰"
+      ],
+      "hypothesis_finalists": [
+        "辰"
+      ]
+    },
+    {
+      "key": "甲辰/5",
+      "prior": "子",
+      "candidates": [
+        {
+          "u": "子",
+          "l": "未",
+          "rank": 1,
+          "baseline": 3,
+          "hypothesis": 2,
+          "removed": 1
+        },
+        {
+          "u": "寅",
+          "l": "酉",
+          "rank": 2,
+          "baseline": 2,
+          "hypothesis": 2,
+          "removed": 0
+        }
+      ],
+      "baseline_finalists": [
+        "子"
+      ],
+      "hypothesis_finalists": [
+        "寅"
+      ]
+    },
+    {
+      "key": "甲辰/8",
+      "prior": "子",
+      "candidates": [
+        {
+          "u": "戌",
+          "l": "甲",
+          "rank": 3,
+          "baseline": 4,
+          "hypothesis": 4,
+          "removed": 0
+        },
+        {
+          "u": "子",
+          "l": "辰",
+          "rank": 1,
+          "baseline": 7,
+          "hypothesis": 6,
+          "removed": 1
+        }
+      ],
+      "baseline_finalists": [
+        "子"
+      ],
+      "hypothesis_finalists": [
+        "子"
+      ]
+    },
+    {
+      "key": "甲辰/10",
+      "prior": "寅",
+      "candidates": [
+        {
+          "u": "戌",
+          "l": "子",
+          "rank": 2,
+          "baseline": 6,
+          "hypothesis": 6,
+          "removed": 0
+        },
+        {
+          "u": "寅",
+          "l": "辰",
+          "rank": 1,
+          "baseline": 7,
+          "hypothesis": 7,
+          "removed": 0
+        }
+      ],
+      "baseline_finalists": [
+        "寅"
+      ],
+      "hypothesis_finalists": [
+        "寅"
+      ]
+    },
+    {
+      "key": "戊申/7",
+      "prior": "子",
+      "candidates": [
+        {
+          "u": "子",
+          "l": "戊",
+          "rank": 3,
+          "baseline": 6,
+          "hypothesis": 5,
+          "removed": 1
+        },
+        {
+          "u": "戌",
+          "l": "卯",
+          "rank": 2,
+          "baseline": 2,
+          "hypothesis": 2,
+          "removed": 0
+        }
+      ],
+      "baseline_finalists": [
+        "子"
+      ],
+      "hypothesis_finalists": [
+        "子"
+      ]
+    },
+    {
+      "key": "己酉/5",
+      "prior": "未",
+      "candidates": [
+        {
+          "u": "巳",
+          "l": "子",
+          "rank": 2,
+          "baseline": 2,
+          "hypothesis": 2,
+          "removed": 0
+        },
+        {
+          "u": "未",
+          "l": "寅",
+          "rank": 3,
+          "baseline": 3,
+          "hypothesis": 3,
+          "removed": 0
+        }
+      ],
+      "baseline_finalists": [
+        "未"
+      ],
+      "hypothesis_finalists": [
+        "未"
+      ]
+    },
+    {
+      "key": "己酉/8",
+      "prior": "卯",
+      "candidates": [
+        {
+          "u": "卯",
+          "l": "己",
+          "rank": 1,
+          "baseline": 6,
+          "hypothesis": 6,
+          "removed": 0
+        },
+        {
+          "u": "巳",
+          "l": "酉",
+          "rank": 2,
+          "baseline": 6,
+          "hypothesis": 6,
+          "removed": 0
+        }
+      ],
+      "baseline_finalists": [
+        "巳"
+      ],
+      "hypothesis_finalists": [
+        "巳"
+      ]
+    },
+    {
+      "key": "庚戌/4",
+      "prior": "辰",
+      "candidates": [
+        {
+          "u": "辰",
+          "l": "子",
+          "rank": 2,
+          "baseline": 4,
+          "hypothesis": 4,
+          "removed": 0
+        },
+        {
+          "u": "寅",
+          "l": "戌",
+          "rank": 1,
+          "baseline": 1,
+          "hypothesis": 1,
+          "removed": 0
+        }
+      ],
+      "baseline_finalists": [
+        "辰"
+      ],
+      "hypothesis_finalists": [
+        "辰"
+      ]
+    },
+    {
+      "key": "辛亥/2",
+      "prior": "丑",
+      "candidates": [
+        {
+          "u": "丑",
+          "l": "亥",
+          "rank": 3,
+          "baseline": 0,
+          "hypothesis": 0,
+          "removed": 0
+        },
+        {
+          "u": "卯",
+          "l": "丑",
+          "rank": 1,
+          "baseline": 0,
+          "hypothesis": 0,
+          "removed": 0
+        }
+      ],
+      "baseline_finalists": [
+        "丑"
+      ],
+      "hypothesis_finalists": [
+        "丑"
+      ]
+    },
+    {
+      "key": "辛亥/8",
+      "prior": "未",
+      "candidates": [
+        {
+          "u": "未",
+          "l": "亥",
+          "rank": 3,
+          "baseline": 5,
+          "hypothesis": 5,
+          "removed": 0
+        },
+        {
+          "u": "卯",
+          "l": "未",
+          "rank": 1,
+          "baseline": 6,
+          "hypothesis": 6,
+          "removed": 0
+        }
+      ],
+      "baseline_finalists": [
+        "卯"
+      ],
+      "hypothesis_finalists": [
+        "卯"
+      ]
+    },
+    {
+      "key": "壬子/8",
+      "prior": "未",
+      "candidates": [
+        {
+          "u": "未",
+          "l": "壬",
+          "rank": 3,
+          "baseline": 5,
+          "hypothesis": 5,
+          "removed": 0
+        },
+        {
+          "u": "卯",
+          "l": "未",
+          "rank": 1,
+          "baseline": 6,
+          "hypothesis": 6,
+          "removed": 0
+        }
+      ],
+      "baseline_finalists": [
+        "卯"
+      ],
+      "hypothesis_finalists": [
+        "卯"
+      ]
+    },
+    {
+      "key": "癸丑/4",
+      "prior": "酉",
+      "candidates": [
+        {
+          "u": "巳",
+          "l": "癸",
+          "rank": 1,
+          "baseline": 1,
+          "hypothesis": 1,
+          "removed": 0
+        },
+        {
+          "u": "酉",
+          "l": "巳",
+          "rank": 3,
+          "baseline": 3,
+          "hypothesis": 3,
+          "removed": 0
+        }
+      ],
+      "baseline_finalists": [
+        "酉"
+      ],
+      "hypothesis_finalists": [
+        "酉"
+      ]
+    },
+    {
+      "key": "乙卯/3",
+      "prior": "酉",
+      "candidates": [
+        {
+          "u": "未",
+          "l": "乙",
+          "rank": 1,
+          "baseline": 0,
+          "hypothesis": 0,
+          "removed": 0
+        },
+        {
+          "u": "酉",
+          "l": "午",
+          "rank": 2,
+          "baseline": 1,
+          "hypothesis": 1,
+          "removed": 0
+        }
+      ],
+      "baseline_finalists": [
+        "酉"
+      ],
+      "hypothesis_finalists": [
+        "酉"
+      ]
+    },
+    {
+      "key": "乙卯/4",
+      "prior": "亥",
+      "candidates": [
+        {
+          "u": "未",
+          "l": "卯",
+          "rank": 2,
+          "baseline": 1,
+          "hypothesis": 1,
+          "removed": 0
+        },
+        {
+          "u": "亥",
+          "l": "未",
+          "rank": 1,
+          "baseline": 3,
+          "hypothesis": 2,
+          "removed": 1
+        }
+      ],
+      "baseline_finalists": [
+        "亥"
+      ],
+      "hypothesis_finalists": [
+        "亥"
+      ]
+    },
+    {
+      "key": "乙卯/7",
+      "prior": "午",
+      "candidates": [
+        {
+          "u": "午",
+          "l": "亥",
+          "rank": 3,
+          "baseline": 4,
+          "hypothesis": 4,
+          "removed": 0
+        },
+        {
+          "u": "戌",
+          "l": "卯",
+          "rank": 2,
+          "baseline": 2,
+          "hypothesis": 2,
+          "removed": 0
+        }
+      ],
+      "baseline_finalists": [
+        "午"
+      ],
+      "hypothesis_finalists": [
+        "午"
+      ]
+    },
+    {
+      "key": "乙卯/10",
+      "prior": "亥",
+      "candidates": [
+        {
+          "u": "丑",
+          "l": "卯",
+          "rank": 2,
+          "baseline": 3,
+          "hypothesis": 3,
+          "removed": 0
+        },
+        {
+          "u": "亥",
+          "l": "丑",
+          "rank": 1,
+          "baseline": 10,
+          "hypothesis": 9,
+          "removed": 1
+        }
+      ],
+      "baseline_finalists": [
+        "亥"
+      ],
+      "hypothesis_finalists": [
+        "亥"
+      ]
+    },
+    {
+      "key": "丁巳/7",
+      "prior": "酉",
+      "candidates": [
+        {
+          "u": "酉",
+          "l": "寅",
+          "rank": 3,
+          "baseline": 5,
+          "hypothesis": 5,
+          "removed": 0
+        },
+        {
+          "u": "未",
+          "l": "子",
+          "rank": 2,
+          "baseline": 5,
+          "hypothesis": 5,
+          "removed": 0
+        }
+      ],
+      "baseline_finalists": [
+        "酉"
+      ],
+      "hypothesis_finalists": [
+        "酉"
+      ]
+    },
+    {
+      "key": "辛酉/5",
+      "prior": "未",
+      "candidates": [
+        {
+          "u": "卯",
+          "l": "辛",
+          "rank": 1,
+          "baseline": 1,
+          "hypothesis": 1,
+          "removed": 0
+        },
+        {
+          "u": "未",
+          "l": "寅",
+          "rank": 3,
+          "baseline": 3,
+          "hypothesis": 3,
+          "removed": 0
+        }
+      ],
+      "baseline_finalists": [
+        "未"
+      ],
+      "hypothesis_finalists": [
+        "未"
+      ]
+    },
+    {
+      "key": "壬戌/5",
+      "prior": "辰",
+      "candidates": [
+        {
+          "u": "辰",
+          "l": "壬",
+          "rank": 3,
+          "baseline": 4,
+          "hypothesis": 4,
+          "removed": 0
+        },
+        {
+          "u": "申",
+          "l": "卯",
+          "rank": 2,
+          "baseline": 5,
+          "hypothesis": 5,
+          "removed": 0
+        }
+      ],
+      "baseline_finalists": [
+        "申"
+      ],
+      "hypothesis_finalists": [
+        "申"
+      ]
+    },
+    {
+      "key": "壬戌/8",
+      "prior": "未",
+      "candidates": [
+        {
+          "u": "未",
+          "l": "壬",
+          "rank": 3,
+          "baseline": 5,
+          "hypothesis": 5,
+          "removed": 0
+        },
+        {
+          "u": "卯",
+          "l": "未",
+          "rank": 1,
+          "baseline": 6,
+          "hypothesis": 6,
+          "removed": 0
+        }
+      ],
+      "baseline_finalists": [
+        "卯"
+      ],
+      "hypothesis_finalists": [
+        "卯"
+      ]
+    },
+    {
+      "key": "癸亥/2",
+      "prior": "丑",
+      "candidates": [
+        {
+          "u": "丑",
+          "l": "亥",
+          "rank": 3,
+          "baseline": 0,
+          "hypothesis": 0,
+          "removed": 0
+        },
+        {
+          "u": "卯",
+          "l": "丑",
+          "rank": 1,
+          "baseline": 0,
+          "hypothesis": 0,
+          "removed": 0
+        }
+      ],
+      "baseline_finalists": [
+        "丑"
+      ],
+      "hypothesis_finalists": [
+        "丑"
+      ]
+    },
+    {
+      "key": "癸亥/4",
+      "prior": "酉",
+      "candidates": [
+        {
+          "u": "巳",
+          "l": "癸",
+          "rank": 1,
+          "baseline": 1,
+          "hypothesis": 1,
+          "removed": 0
+        },
+        {
+          "u": "酉",
+          "l": "巳",
+          "rank": 3,
+          "baseline": 3,
+          "hypothesis": 3,
+          "removed": 0
+        },
+        {
+          "u": "未",
+          "l": "卯",
+          "rank": 2,
+          "baseline": 1,
+          "hypothesis": 1,
+          "removed": 0
+        }
+      ],
+      "baseline_finalists": [
+        "酉"
+      ],
+      "hypothesis_finalists": [
+        "酉"
+      ]
+    },
+    {
+      "key": "癸亥/8",
+      "prior": "未",
+      "candidates": [
+        {
+          "u": "巳",
+          "l": "酉",
+          "rank": 2,
+          "baseline": 6,
+          "hypothesis": 6,
+          "removed": 0
+        },
+        {
+          "u": "未",
+          "l": "亥",
+          "rank": 3,
+          "baseline": 5,
+          "hypothesis": 5,
+          "removed": 0
+        },
+        {
+          "u": "卯",
+          "l": "未",
+          "rank": 1,
+          "baseline": 6,
+          "hypothesis": 6,
+          "removed": 0
+        }
+      ],
+      "baseline_finalists": [
+        "巳"
+      ],
+      "hypothesis_finalists": [
+        "巳"
+      ]
+    },
+    {
+      "key": "甲子/6",
+      "prior": "寅",
+      "candidates": [
+        {
+          "u": "寅",
+          "l": "申",
+          "rank": 3,
+          "baseline": 4,
+          "hypothesis": 4,
+          "removed": 0
+        },
+        {
+          "u": "午",
+          "l": "子",
+          "rank": 2,
+          "baseline": 2,
+          "hypothesis": 2,
+          "removed": 0
+        }
+      ],
+      "baseline_finalists": [
+        "寅"
+      ],
+      "hypothesis_finalists": [
+        "寅"
+      ]
+    },
+    {
+      "key": "戊辰/6",
+      "prior": "亥",
+      "candidates": [
+        {
+          "u": "亥",
+          "l": "戊",
+          "rank": 3,
+          "baseline": 6,
+          "hypothesis": 5,
+          "removed": 1
+        },
+        {
+          "u": "巳",
+          "l": "亥",
+          "rank": 3,
+          "baseline": 4,
+          "hypothesis": 4,
+          "removed": 0
+        }
+      ],
+      "baseline_finalists": [
+        "亥"
+      ],
+      "hypothesis_finalists": [
+        "亥"
+      ]
+    },
+    {
+      "key": "庚午/6",
+      "prior": "寅",
+      "candidates": [
+        {
+          "u": "寅",
+          "l": "庚",
+          "rank": 3,
+          "baseline": 4,
+          "hypothesis": 4,
+          "removed": 0
+        },
+        {
+          "u": "午",
+          "l": "子",
+          "rank": 2,
+          "baseline": 2,
+          "hypothesis": 2,
+          "removed": 0
+        }
+      ],
+      "baseline_finalists": [
+        "寅"
+      ],
+      "hypothesis_finalists": [
+        "寅"
+      ]
+    },
+    {
+      "key": "甲午/6",
+      "prior": "寅",
+      "candidates": [
+        {
+          "u": "寅",
+          "l": "申",
+          "rank": 3,
+          "baseline": 4,
+          "hypothesis": 4,
+          "removed": 0
+        },
+        {
+          "u": "午",
+          "l": "子",
+          "rank": 2,
+          "baseline": 2,
+          "hypothesis": 2,
+          "removed": 0
+        }
+      ],
+      "baseline_finalists": [
+        "寅"
+      ],
+      "hypothesis_finalists": [
+        "寅"
+      ]
+    },
+    {
+      "key": "戊戌/6",
+      "prior": "亥",
+      "candidates": [
+        {
+          "u": "亥",
+          "l": "戊",
+          "rank": 3,
+          "baseline": 6,
+          "hypothesis": 5,
+          "removed": 1
+        },
+        {
+          "u": "巳",
+          "l": "亥",
+          "rank": 3,
+          "baseline": 4,
+          "hypothesis": 4,
+          "removed": 0
+        }
+      ],
+      "baseline_finalists": [
+        "亥"
+      ],
+      "hypothesis_finalists": [
+        "亥"
+      ]
+    },
+    {
+      "key": "庚子/6",
+      "prior": "寅",
+      "candidates": [
+        {
+          "u": "寅",
+          "l": "庚",
+          "rank": 3,
+          "baseline": 4,
+          "hypothesis": 4,
+          "removed": 0
+        },
+        {
+          "u": "午",
+          "l": "子",
+          "rank": 2,
+          "baseline": 2,
+          "hypothesis": 2,
+          "removed": 0
+        }
+      ],
+      "baseline_finalists": [
+        "寅"
+      ],
+      "hypothesis_finalists": [
+        "寅"
+      ]
+    }
+  ],
+  "limits": "No new original leaf obtained; two electronic copies may derive from one transcription. The hypothetical removal fits the observed discrepancy by construction and is not independent validation. Only candidate rows already in 82-key set; no production code or source registry change."
+}
