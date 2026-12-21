@@ -1,0 +1,288 @@
+{
+  "schema": "DLR_SHEHAI_HISTORICAL_TEXT_LAYERS_R1",
+  "basis_head": "3479e8a08950b63c9f19de5e018376faed261d6a",
+  "accessed": "2026-12-21",
+  "witnesses": [
+    {
+      "work": "景祐六壬神定经",
+      "section": "御制序",
+      "url": "https://www.shidianguji.com/book/CADAL01023818/chapter/1lm1qjd5y4pia",
+      "lines": [
+        5,
+        7,
+        8,
+        10
+      ],
+      "grade": "ONLINE_TEXT_TARGETED_READ",
+      "claim": "现存电子录文序称奉命集古说成十卷。宋代编纂背景是文献归属线索，不能直接给现存抄本定年。"
+    },
+    {
+      "work": "景祐六壬神定经",
+      "section": "卷二释用式第三十一，引金匮经",
+      "url": "https://www.shidianguji.com/book/CADAL01023818/chapter/1lqbpssl906x2",
+      "lines": [
+        44,
+        116,
+        117,
+        120
+      ],
+      "grade": "ONLINE_TEXT_TARGETED_READ",
+      "claim": "比后取害深，复等刚日干上柔日支上；未给重数、端点、寄干分计方法。只能定位现存传本所引，不能断定独立金匮经年代或原貌。",
+      "negative_control": {
+        "section": "释害第十七",
+        "line": 40,
+        "subject": "地支六害，非九宗门涉害数法"
+      }
+    },
+    {
+      "work": "大六壬心镜",
+      "section": "卷一涉害第三",
+      "url": "https://luckclub.cn/daliuren/004/003/",
+      "lines": [
+        19,
+        23,
+        25,
+        27
+      ],
+      "grade": "ONLINE_TEXT_TARGETED_READ",
+      "claim": "歌诀与经注支持取害深及复等刚柔；未明起终点。网页混郑按、补文，保留层次。"
+    },
+    {
+      "work": "四库全书总目",
+      "section": "卷111 六壬心镜要及开云观月经",
+      "url": "https://zh.wikisource.org/zh/欽定四庫全書總目_(浙本)/卷111",
+      "lines": [
+        344,
+        348,
+        375,
+        379
+      ],
+      "grade": "ONLINE_TEXT_TARGETED_READ",
+      "claim": "馆臣题心镜要宋徐道符，与常见唐署异；观月经著录不署作者、馆臣据焦竑推蒋日新。均为书目判断而非原作成书年代证据。"
+    },
+    {
+      "work": "六壬大全",
+      "section": "四库本卷五订讹及观月经",
+      "url": "https://zh.wikisource.org/zh-hans/六壬大全_(四库全书本)/卷05",
+      "lines": [
+        238,
+        239,
+        241,
+        242,
+        244,
+        246,
+        247,
+        248,
+        250,
+        251
+      ],
+      "grade": "ONLINE_TEXT_TARGETED_READ",
+      "claim": "订讹数例支持E分计；观月经甲辰2/4、甲午1/1亦对应E。两篇共享编纂载体，不作为相互独立传本；观月经甲辰例河魁/神后之季仲称呼指候选上神，与地盘所临层级不同。"
+    },
+    {
+      "work": "家藏大六壬灵觉经",
+      "section": "卷一涉害课",
+      "url": "https://www.qiwentop.com/yizang/shu-shu/liu-ren-ling-jue-jing/1/",
+      "lines": [
+        290,
+        292,
+        294,
+        296,
+        298,
+        300
+      ],
+      "grade": "ONLINE_TEXT_TARGETED_READ",
+      "claim": "明称孟仲季取法为捷法，另推历数克贼之多寡并引示斯。支持两法并存和此篇作者评价，不能证明历史上的简化方向、年代或原作者。"
+    },
+    {
+      "work": "大六壬探原",
+      "section": "既有1946本24例重数",
+      "path": "study/SESSION-2524-TANYUAN-1946-SHEHAI-24-IMAGE-AUDIT-R1.json",
+      "grade": "INHERITED_IMAGE_AUDIT_NOT_REOPENED",
+      "claim": "48项重数支持I分计（含一寄宫归一），终点未区分。与E文献例分开，不证明袁氏首创。"
+    }
+  ],
+  "examples": [
+    {
+      "key": "甲午/2",
+      "candidates": [
+        {
+          "u": "辰",
+          "l": "甲",
+          "start": "寅",
+          "E": 1,
+          "I": 3,
+          "rank": 3,
+          "hits": [
+            {
+              "palace": "寅",
+              "branchHit": true,
+              "stemHits": [
+                "甲"
+              ],
+              "atStart": true,
+              "atEnd": false
+            },
+            {
+              "palace": "卯",
+              "branchHit": true,
+              "stemHits": [],
+              "atStart": false,
+              "atEnd": false
+            },
+            {
+              "palace": "辰",
+              "branchHit": false,
+              "stemHits": [
+                "乙"
+              ],
+              "atStart": false,
+              "atEnd": true
+            }
+          ]
+        },
+        {
+          "u": "申",
+          "l": "午",
+          "start": "午",
+          "E": 1,
+          "I": 2,
+          "rank": 2,
+          "hits": [
+            {
+              "palace": "午",
+              "branchHit": true,
+              "stemHits": [],
+              "atStart": true,
+              "atEnd": false
+            },
+            {
+              "palace": "未",
+              "branchHit": false,
+              "stemHits": [
+                "丁"
+              ],
+              "atStart": false,
+              "atEnd": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "甲辰/8",
+      "candidates": [
+        {
+          "u": "戌",
+          "l": "甲",
+          "start": "寅",
+          "E": 2,
+          "I": 4,
+          "rank": 3,
+          "hits": [
+            {
+              "palace": "寅",
+              "branchHit": true,
+              "stemHits": [
+                "甲"
+              ],
+              "atStart": true,
+              "atEnd": false
+            },
+            {
+              "palace": "卯",
+              "branchHit": true,
+              "stemHits": [],
+              "atStart": false,
+              "atEnd": false
+            },
+            {
+              "palace": "辰",
+              "branchHit": false,
+              "stemHits": [
+                "乙"
+              ],
+              "atStart": false,
+              "atEnd": false
+            }
+          ]
+        },
+        {
+          "u": "子",
+          "l": "辰",
+          "start": "辰",
+          "E": 4,
+          "I": 5,
+          "rank": 1,
+          "hits": [
+            {
+              "palace": "辰",
+              "branchHit": true,
+              "stemHits": [],
+              "atStart": true,
+              "atEnd": false
+            },
+            {
+              "palace": "巳",
+              "branchHit": false,
+              "stemHits": [
+                "戊"
+              ],
+              "atStart": false,
+              "atEnd": false
+            },
+            {
+              "palace": "未",
+              "branchHit": true,
+              "stemHits": [
+                "己"
+              ],
+              "atStart": false,
+              "atEnd": false
+            },
+            {
+              "palace": "戌",
+              "branchHit": true,
+              "stemHits": [],
+              "atStart": false,
+              "atEnd": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "comparison": {
+    "guanYueJiaChen": {
+      "printed_counts": [
+        2,
+        4
+      ],
+      "E": [
+        2,
+        4
+      ],
+      "I": [
+        4,
+        5
+      ],
+      "text": "L247 河魁为季、神后为仲；实际下宫寅/辰为孟/季；文本本宫名称与现代地盘层级不同，不能混用。"
+    },
+    "guanYueJiaWu": {
+      "printed_counts": [
+        1,
+        1
+      ],
+      "E": [
+        1,
+        1
+      ],
+      "I": [
+        3,
+        2
+      ],
+      "text": "L248 先举例仍不能区分其他决定因素。"
+    }
+  },
+  "limits": "不建立未经证实的单线源流，不把宋书所引古经直接定年；没有新原影，未核灵觉经/示斯独立古本。旧数据不算新增独立见证。未增注册台账ID待去重。"
+}
