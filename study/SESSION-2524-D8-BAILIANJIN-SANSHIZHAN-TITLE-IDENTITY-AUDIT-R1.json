@@ -1,0 +1,94 @@
+{
+  "schema": "DLR_D8_BAILIANJIN_SANSHIZHAN_TITLE_IDENTITY_AUDIT_R1",
+  "basis_head": "1e935b6f8432accfc9520ce096c1773b03061a08",
+  "accessed": "2026-12-21",
+  "sources": [
+    {
+      "url": "https://www.shidianguji.com/zh/mid-page/7589399460599824394",
+      "grade": "CURRENT_DIRECT_ELECTRONIC_TEXT_READ",
+      "lines": [
+        0,
+        2,
+        12,
+        14,
+        20,
+        22,
+        24,
+        26,
+        28
+      ],
+      "note": "赵魏书目片段分别列兵機三十占一卷、六壬百鍊金一卷，后者下有二十八葉字样。六壬大占下接宋祝泌撰。点击母书链接失败，不读叶数归属为原影事实。"
+    },
+    {
+      "url": "https://www.shidianguji.com/book/NGJ892001929162317368/chapter/1lvuut0xebbbv",
+      "grade": "CURRENT_DIRECT_ELECTRONIC_TEXT_READ",
+      "lines": [
+        6,
+        326,
+        328,
+        330,
+        332,
+        334,
+        336,
+        338,
+        340
+      ],
+      "note": "观古堂书目丛刻收赵魏书目，亦分列兵机三十占一卷及六壬百炼金一卷。该载体既有记录，不新增独立著录者；本轮新提取的是两书名分列的冲突维度。"
+    },
+    {
+      "url": "https://ctext.org/wiki.pl?chapter=73883&if=gb&remap=gb",
+      "grade": "CURRENT_SEARCH_RETURN_TEXT",
+      "line": 37,
+      "note": "郑体功校语引吕汉枫称三十占又名百炼金、查之炜撰，并称自注心镜兵占；证据为转述，不是查氏原序。既有线索重现。"
+    },
+    {
+      "url": "https://zh.wikisource.org/wiki/四庫全書總目提要/卷111",
+      "grade": "CURRENT_SEARCH_RETURN_TEXT",
+      "note": "六壬兵占二卷不著编者，百炼金为首卷组成部分之一。四库提要对象是汇编，不足否定组成篇章作者。识典对应页面本轮直接打开失败。"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Harvard_drs_54077502_%E7%99%BB%E5%A3%87%E5%BF%85%E7%A9%B6_v.5.pdf#page=17",
+      "grade": "CURRENT_PDF_EXTRACTED_TEXT_READ_SCREENSHOT_FAILED",
+      "lines": [
+        466,
+        469,
+        499,
+        505,
+        514
+      ],
+      "note": "实际打开带页锚的PDF抽取层，见六壬兵機三十占法、六壬兵機三十占法註解两标题。数字17、18页截图失败，抽取字乱，未见原影，不抄录占法正文或确定具体叶码、署名。"
+    }
+  ],
+  "identity_matrix": [
+    {
+      "record": "赵魏书目两项",
+      "relation": "SEPARATE_CATALOG_ENTRIES",
+      "can_establish": "两个题名在同一目录分列",
+      "cannot_establish": "两作品不同、著者、版本先后"
+    },
+    {
+      "record": "郑体功转述",
+      "relation": "REPORTED_ALTERNATIVE_TITLE",
+      "can_establish": "清代校注记载异名及查氏归名的传闻来源",
+      "cannot_establish": "所有题名三十占或百炼金的本子均为同一文本"
+    },
+    {
+      "record": "四库兵占提要",
+      "relation": "COMPONENT_OF_COMPILATION",
+      "can_establish": "百炼金为兵占汇编组成篇章",
+      "cannot_establish": "组成篇章的独立作者及与三十占同异"
+    },
+    {
+      "record": "Harvard登坛必究第五数字册",
+      "relation": "TITLE_AND_COMMENTARY_HEADING_IN_EXTRACTED_LAYER",
+      "can_establish": "抽取层有三十占法及注解题",
+      "cannot_establish": "原影字形、全文同异、作者"
+    }
+  ],
+  "next_tests": [
+    "先取赵魏书目原叶，核两项边界、卷叶数及有无同本注记",
+    "核Harvard第五册数字17、18页及相邻叶，只校篇题、序跋、署名、版心",
+    "定位百炼金独立原本，按篇目结构、开篇及结束位置对读；同题或同文局部不足判同本"
+  ],
+  "limits": "本轮无新原影。目录分列不等于不同作品；既有《心镜》异名说不当撤销。未对全部来源台账完成新URL查重，不赋新ID；历史NEXT、正式算法及冻结门禁不改。"
+}
