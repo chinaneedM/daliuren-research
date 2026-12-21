@@ -1,0 +1,159 @@
+{
+  "schema": "DLR_TANYUAN_1946_IMAGE_GAP_AUDIT_R1",
+  "basis_head": "7e210b9401e104c96e8b224a443f0064b347d562",
+  "source": {
+    "identifier": "NLC416-12jh005312-44906",
+    "catalog": "https://commons.wikimedia.org/wiki/File:NLC416-12jh005312-44906_大六壬探原.pdf",
+    "pdf": "https://upload.wikimedia.org/wikipedia/commons/7/73/NLC416-12jh005312-44906_%E5%A4%A7%E5%85%AD%E5%A3%AC%E6%8E%A2%E5%8E%9F.pdf",
+    "publisher": "润德书局",
+    "catalog_publication_year": 1946,
+    "year_basis": "Commons catalog publication date 民国三十五年; colophon not independently examined",
+    "digital_pages": 188,
+    "grade": "DIRECT_IMAGE_OBSERVED_SINGLE_READER",
+    "observed_target_pages": [
+      29,
+      31,
+      32,
+      33,
+      34,
+      38
+    ],
+    "offset_zero_based": 26,
+    "accessed": "2026-12-21",
+    "failed_original": {
+      "identifier": "NLC416-12jh003129-43598",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/NLC416-12jh003129-43598_%E5%A4%A7%E5%85%AD%E5%A3%AC%E6%8E%A2%E5%8E%9F.pdf",
+      "status": "ACCESS_FAILED"
+    }
+  },
+  "electronic_source": {
+    "url": "https://www.yiology.mobi/books/卜/大六壬/大六壬探原/",
+    "summary_lines": "579–582",
+    "rule_line": 512,
+    "conflicting_summary_line": 595,
+    "observed_this_turn": true
+  },
+  "scope": "Two previously absent target keys independently read in 1946 cataloged scan. Current electronic summary independently read. Prior 118 electronic comparisons inherited, not reverified this turn; no upgrade to original image status. No full scan collation or assertion of earlier scan observations.",
+  "gap_matches": [
+    {
+      "day": "丁卯",
+      "d": 0,
+      "u": "未",
+      "trans": "卯子午",
+      "label": "杜传",
+      "printed_page": 34,
+      "pdf_zero_based": 60,
+      "prior_computed_trans": "卯子午",
+      "prior_computed_label": "杜传",
+      "trans_match": true,
+      "label_match": true
+    },
+    {
+      "day": "甲申",
+      "d": 6,
+      "u": "申",
+      "trans": "寅申寅",
+      "label": "无依、重审",
+      "printed_page": 38,
+      "pdf_zero_based": 64,
+      "prior_computed_trans": "寅申寅",
+      "prior_computed_label": "无依、重审",
+      "trans_match": true,
+      "label_match": true
+    }
+  ],
+  "other_image_observations": [
+    {
+      "day": "丁卯",
+      "u": "申",
+      "trans": "辰巳午",
+      "label": "涉害",
+      "printed_page": 34,
+      "pdf_zero_based": 60
+    },
+    {
+      "day": "丁卯",
+      "u": "午",
+      "trans": "丑子亥",
+      "label": "始入",
+      "printed_page": 34,
+      "pdf_zero_based": 60
+    },
+    {
+      "day": "甲申",
+      "u": "酉",
+      "trans": "戌巳子",
+      "label": "比用",
+      "printed_page": 38,
+      "pdf_zero_based": 64
+    }
+  ],
+  "summary": {
+    "printed": {
+      "始入": 104,
+      "重审": 114,
+      "元首": 119,
+      "比用": 53,
+      "知一": 29,
+      "涉害": 63,
+      "见机": 9,
+      "察微": 2,
+      "缀瑕": 1
+    },
+    "electronic": {
+      "始入": 105,
+      "重审": 115,
+      "元首": 118,
+      "比用": 52,
+      "知一": 29,
+      "涉害": 63,
+      "见机": 9,
+      "察微": 2,
+      "缀瑕": 1
+    },
+    "differences": {
+      "始入": -1,
+      "重审": -1,
+      "元首": 1,
+      "比用": 1,
+      "知一": 0,
+      "涉害": 0,
+      "见机": 0,
+      "察微": 0,
+      "缀瑕": 0
+    },
+    "printed_direct_total": 494,
+    "electronic_direct_total": 494,
+    "status": "DIFFERENCE_CONFIRMED_IN_THIS_SCAN_VS_ELECTRONIC_TEXT; electronic exemplar unidentified; not evidence of first scan content"
+  },
+  "internal_conflict": {
+    "rule": {
+      "printed_page": 29,
+      "pdf_zero_based": 55,
+      "day_group": "丁己辛三卯日",
+      "trans": "卯子午"
+    },
+    "summary": {
+      "printed_page": 33,
+      "pdf_zero_based": 59,
+      "day_group": "丁己辛三卯日",
+      "trans": "卯午子"
+    },
+    "table": {
+      "printed_page": 34,
+      "pdf_zero_based": 60,
+      "day": "丁卯",
+      "trans": "卯子午",
+      "label": "杜传"
+    },
+    "status": "INTERNAL_CONFLICT_OBSERVED_IN_1946_CATALOGED_SCAN; not merely electronic transcription discrepancy"
+  },
+  "metrics": {
+    "new_image_gap_keys": 2,
+    "new_image_gap_matches": 2,
+    "prior_electronic_rows_inherited": 118,
+    "mixed_evidence_coverage_recorded": 120,
+    "independently_rechecked_prior_118_this_turn": 0
+  },
+  "source_registration": "No new registry ID pending exact existing-source/witness dedup; source and page locators preserved in this research appendix. Do not treat prior unsupported statements as verified by this independent scan."
+}
