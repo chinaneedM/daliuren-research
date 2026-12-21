@@ -1,0 +1,491 @@
+{
+  "schema": "DLR_SHUOYUE_MIDDLE_LOWER_TARGET_AND_REPEATED_KEY_AUDIT_R1",
+  "basis_head": "a1c8e8fc4e77d10fa857d2580c29946de2f04422",
+  "accessed": "2026-12-21",
+  "sources": [
+    {
+      "url": "https://xuanlinyi.com/article_detail?id=392117",
+      "lines": [
+        272,
+        273,
+        274,
+        284,
+        313,
+        317,
+        327,
+        331,
+        334,
+        350,
+        351,
+        352,
+        355,
+        448,
+        453,
+        551,
+        565
+      ],
+      "grade": "CURRENT_DIRECT_ELECTRONIC_TEXT_READ",
+      "note": "卷中及同页卷下。L565庚午子加辰为用。L355另一个乙卯日卯时辰将明确辰加卯为用，与卷末异常同键而不同叙事。L351仲位无寄是十干寄宫语境，不能等同无藏干。"
+    },
+    {
+      "url": "https://www.scribd.com/document/744420503/张鋐-大六壬说约",
+      "lines": [
+        1354
+      ],
+      "grade": "CURRENT_DIRECT_FIND_MATCH",
+      "note": "同句庚午日子加辰命中，未独立核其底本；本轮未读取该行全文。"
+    },
+    {
+      "url": "https://wap.bjoshop.com/library/detail.asp?id=392118",
+      "lines": [
+        72,
+        75
+      ],
+      "grade": "CURRENT_DIRECT_ELECTRONIC_TEXT_READ",
+      "note": "同日异偏移排除，不把庚午酉加午D3作D8。"
+    },
+    {
+      "url": "https://libokang.com/zh-hans/classics/liuren/a-collected-selection-of-ren-divinations/",
+      "lines": [
+        5284,
+        6281,
+        7007,
+        7427,
+        7644
+      ],
+      "grade": "CURRENT_DIRECT_ELECTRONIC_TEXT_READ",
+      "note": "明确归说约的引用线索，暂未用新键计分；现代解释另层，不当原文。"
+    }
+  ],
+  "scope": "Bounded targeted sample from current middle/lower text. Distinguish explicit time/general, independent stem upper, and offset derived from observed initial's upper/lower position. Last category is outcome-dependent input reconstruction, not independent holdout. Duplicate key from a different narrative retained separately. No original leaf.",
+  "metrics": {
+    "new_keys": 18,
+    "explicit_new": 4,
+    "stem_upper_new": 5,
+    "position_dependent_new": 9,
+    "predeclared_new_hits": 1,
+    "new_model_compatible": 18,
+    "new_jingwei_compatible": 17,
+    "repeat_key_distinct_example": 1,
+    "cumulative_unique": 46,
+    "cumulative_explicit": 28,
+    "cumulative_independent_stem": 9
+  },
+  "rows": [
+    {
+      "day": "壬戌",
+      "time": "子",
+      "gen": "午",
+      "obs": "巳",
+      "line": 355,
+      "basis": "explicit_time_general",
+      "d": 6,
+      "key": "壬戌/6",
+      "previous_key": false,
+      "model": "巳亥巳",
+      "jingwei": "巳亥巳",
+      "predeclared_target": null,
+      "model_match": true,
+      "jingwei_match": true
+    },
+    {
+      "day": "乙卯",
+      "time": "卯",
+      "gen": "辰",
+      "obs": "辰",
+      "line": 355,
+      "basis": "explicit_time_general",
+      "d": 1,
+      "key": "乙卯/1",
+      "previous_key": true,
+      "model": "辰巳午",
+      "jingwei": "辰巳午",
+      "predeclared_target": null,
+      "model_match": true,
+      "jingwei_match": true
+    },
+    {
+      "day": "甲子",
+      "time": "亥",
+      "gen": "卯",
+      "obs": "辰申子",
+      "line": 453,
+      "basis": "explicit_time_general",
+      "d": 4,
+      "key": "甲子/4",
+      "previous_key": false,
+      "model": "辰申子",
+      "jingwei": "辰申子",
+      "predeclared_target": null,
+      "model_match": true,
+      "jingwei_match": true
+    },
+    {
+      "day": "戊戌",
+      "time": "巳",
+      "gen": "申",
+      "obs": "亥寅巳",
+      "line": 453,
+      "basis": "explicit_time_general",
+      "d": 3,
+      "key": "戊戌/3",
+      "previous_key": false,
+      "model": "亥寅巳",
+      "jingwei": "亥寅巳",
+      "predeclared_target": null,
+      "model_match": true,
+      "jingwei_match": true
+    },
+    {
+      "day": "乙丑",
+      "time": "巳",
+      "gen": "丑",
+      "obs": "巳丑酉",
+      "line": 551,
+      "basis": "explicit_time_general",
+      "d": 8,
+      "key": "乙丑/8",
+      "previous_key": false,
+      "model": "巳丑酉",
+      "jingwei": "巳丑酉",
+      "predeclared_target": null,
+      "model_match": true,
+      "jingwei_match": true
+    },
+    {
+      "day": "己酉",
+      "upper": "辰",
+      "obs": "午卯子",
+      "line": 334,
+      "basis": "independent_stem_upper",
+      "d": 9,
+      "key": "己酉/9",
+      "previous_key": false,
+      "model": "午卯子",
+      "jingwei": "午卯子",
+      "predeclared_target": null,
+      "model_match": true,
+      "jingwei_match": true
+    },
+    {
+      "day": "甲辰",
+      "upper": "午",
+      "obs": "申子辰",
+      "line": 448,
+      "basis": "independent_stem_upper",
+      "d": 4,
+      "key": "甲辰/4",
+      "previous_key": false,
+      "model": "申子辰",
+      "jingwei": "申子辰",
+      "predeclared_target": null,
+      "model_match": true,
+      "jingwei_match": true
+    },
+    {
+      "day": "丙申",
+      "upper": "申",
+      "obs": "申亥寅",
+      "line": 448,
+      "basis": "independent_stem_upper",
+      "d": 3,
+      "key": "丙申/3",
+      "previous_key": false,
+      "model": "申亥寅",
+      "jingwei": "申亥寅",
+      "predeclared_target": null,
+      "model_match": true,
+      "jingwei_match": true
+    },
+    {
+      "day": "丙戌",
+      "upper": "子",
+      "obs": "子未寅",
+      "line": 317,
+      "basis": "independent_stem_upper",
+      "d": 7,
+      "key": "丙戌/7",
+      "previous_key": false,
+      "model": "子未寅",
+      "jingwei": "子未寅",
+      "predeclared_target": null,
+      "model_match": true,
+      "jingwei_match": true
+    },
+    {
+      "day": "辛卯",
+      "upper": "未",
+      "obs": "子未子",
+      "line": 327,
+      "basis": "independent_stem_upper",
+      "d": 9,
+      "key": "辛卯/9",
+      "previous_key": false,
+      "model": "子未子",
+      "jingwei": "子未子",
+      "predeclared_target": null,
+      "model_match": true,
+      "jingwei_match": true
+    },
+    {
+      "day": "庚午",
+      "upper": "子",
+      "lower": "辰",
+      "obs": "子",
+      "line": 565,
+      "basis": "initial_position_dependent",
+      "d": 8,
+      "key": "庚午/8",
+      "previous_key": false,
+      "model": "子申辰",
+      "jingwei": "戌午寅",
+      "predeclared_target": {
+        "rank": [
+          "戌"
+        ],
+        "E": [
+          "子"
+        ],
+        "I": [
+          "子"
+        ],
+        "hidden": [
+          "子"
+        ],
+        "omit": [
+          "子"
+        ],
+        "directional": [
+          "子"
+        ]
+      },
+      "model_match": true,
+      "jingwei_match": false
+    },
+    {
+      "day": "丙子",
+      "upper": "申",
+      "lower": "子",
+      "obs": "申",
+      "line": 284,
+      "basis": "initial_position_dependent",
+      "d": 8,
+      "key": "丙子/8",
+      "previous_key": false,
+      "model": "申辰子",
+      "jingwei": "申辰子",
+      "predeclared_target": null,
+      "model_match": true,
+      "jingwei_match": true
+    },
+    {
+      "day": "乙未",
+      "upper": "申",
+      "lower": "午",
+      "obs": "申",
+      "line": 273,
+      "basis": "initial_position_dependent",
+      "d": 2,
+      "key": "乙未/2",
+      "previous_key": false,
+      "model": "申戌子",
+      "jingwei": "申戌子",
+      "predeclared_target": null,
+      "model_match": true,
+      "jingwei_match": true
+    },
+    {
+      "day": "己巳",
+      "upper": "寅",
+      "lower": "巳",
+      "obs": "寅",
+      "line": 272,
+      "basis": "initial_position_dependent",
+      "d": 9,
+      "key": "己巳/9",
+      "previous_key": false,
+      "model": "寅亥申",
+      "jingwei": "寅亥申",
+      "predeclared_target": null,
+      "model_match": true,
+      "jingwei_match": true
+    },
+    {
+      "day": "己丑",
+      "upper": "寅",
+      "lower": "丑",
+      "obs": "寅",
+      "line": 272,
+      "basis": "initial_position_dependent",
+      "d": 1,
+      "key": "己丑/1",
+      "previous_key": false,
+      "model": "寅卯辰",
+      "jingwei": "寅卯辰",
+      "predeclared_target": null,
+      "model_match": true,
+      "jingwei_match": true
+    },
+    {
+      "day": "辛未",
+      "upper": "巳",
+      "lower": "午",
+      "obs": "巳",
+      "line": 274,
+      "basis": "initial_position_dependent",
+      "d": 11,
+      "key": "辛未/11",
+      "previous_key": false,
+      "model": "巳辰卯",
+      "jingwei": "巳辰卯",
+      "predeclared_target": null,
+      "model_match": true,
+      "jingwei_match": true
+    },
+    {
+      "day": "乙酉",
+      "upper": "申",
+      "lower": "酉",
+      "obs": "申",
+      "line": 274,
+      "basis": "initial_position_dependent",
+      "d": 11,
+      "key": "乙酉/11",
+      "previous_key": false,
+      "model": "申未午",
+      "jingwei": "申未午",
+      "predeclared_target": null,
+      "model_match": true,
+      "jingwei_match": true
+    },
+    {
+      "day": "乙丑",
+      "upper": "戌",
+      "lower": "辰",
+      "obs": "戌",
+      "line": 331,
+      "basis": "initial_position_dependent",
+      "d": 6,
+      "key": "乙丑/6",
+      "previous_key": false,
+      "model": "戌辰戌",
+      "jingwei": "戌辰戌",
+      "predeclared_target": null,
+      "model_match": true,
+      "jingwei_match": true
+    },
+    {
+      "day": "庚辰",
+      "upper": "午",
+      "lower": "巳",
+      "obs": "午",
+      "line": 313,
+      "basis": "initial_position_dependent",
+      "d": 1,
+      "key": "庚辰/1",
+      "previous_key": false,
+      "model": "午未申",
+      "jingwei": "午未申",
+      "predeclared_target": null,
+      "model_match": true,
+      "jingwei_match": true
+    }
+  ],
+  "target": {
+    "day": "庚午",
+    "upper": "子",
+    "lower": "辰",
+    "obs": "子",
+    "line": 565,
+    "basis": "initial_position_dependent",
+    "d": 8,
+    "key": "庚午/8",
+    "previous_key": false,
+    "model": "子申辰",
+    "jingwei": "戌午寅",
+    "predeclared_target": {
+      "rank": [
+        "戌"
+      ],
+      "E": [
+        "子"
+      ],
+      "I": [
+        "子"
+      ],
+      "hidden": [
+        "子"
+      ],
+      "omit": [
+        "子"
+      ],
+      "directional": [
+        "子"
+      ]
+    },
+    "model_match": true,
+    "jingwei_match": false,
+    "counts": [
+      {
+        "u": "子",
+        "l": "辰",
+        "rank": 1,
+        "E": 4,
+        "I": 5
+      },
+      {
+        "u": "戌",
+        "l": "寅",
+        "rank": 3,
+        "E": 2,
+        "I": 4
+      }
+    ],
+    "hidden": {
+      "key": "庚午/8",
+      "prior": "子",
+      "candidates": [
+        {
+          "u": "子",
+          "l": "辰",
+          "rank": 1,
+          "baseline": 7,
+          "hypothesis": 6,
+          "removed": 1
+        },
+        {
+          "u": "戌",
+          "l": "寅",
+          "rank": 3,
+          "baseline": 4,
+          "hypothesis": 4,
+          "removed": 0
+        }
+      ],
+      "baseline_finalists": [
+        "子"
+      ],
+      "hypothesis_finalists": [
+        "子"
+      ]
+    },
+    "interpretation": "Supports 子 vs rank 戌 conditional on stated upper/lower position; cannot discriminate hidden vs lodging counts. Full transmissions computed, not explicit."
+  },
+  "repeat_key": {
+    "key": "乙卯/1",
+    "middle_lower": {
+      "line": 355,
+      "date": "丙辰年九月乙卯日卯时辰将",
+      "initial": "辰",
+      "d": 1
+    },
+    "previous": {
+      "source": "SHUOYUE-MISCELLANY-20-CASE-PILOT",
+      "line": 207,
+      "initial": "寅",
+      "trans": "寅卯辰"
+    },
+    "interpretation": "Different narratives, same offset and day. Internal evidence supports discrepancy; does not prove original misprint or date correction."
+  },
+  "limits": "No new original images. No claim of exhaustive 32-target search. No independent full input for 庚午 target, no new 丙子D7, no proof of 申戊 omission. Preserve prior totals separately by provenance. No source registry or production changes."
+}
