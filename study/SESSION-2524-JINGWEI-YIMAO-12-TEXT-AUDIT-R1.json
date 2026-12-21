@@ -1,0 +1,368 @@
+{
+  "schema": "DLR_JINGWEI_YIMAO_12_TEXT_AUDIT_R1",
+  "basis_head": "8fbe754354a46e4653ff5c783853663facc42f04",
+  "scope": "Current electronic text retrieval; original images not examined. Compare 12 columns of Jingwei fixed table with Tanyuan electronic entries; independent Licheng prose for target case. No definitive original edition attribution.",
+  "sources": {
+    "jingwei_table": {
+      "url": "https://wap.bjoshop.com/library/detail.asp?id=392364",
+      "lines": "528–537",
+      "raw_rows": [
+        "辰丑丑丑未戌卯寅未酉申辰",
+        "卯子亥戌卯巳酉未亥子戌巳",
+        "子亥酉未亥子卯子卯卯子午",
+        "卯卯辰辰 丑寅寅卯 亥丑子寅 酉子戌丑 未亥申子 巳戌午亥 卯酉辰戌 丑申寅酉 亥未子申 酉午戌未 未巳申午 巳辰午巳",
+        "卯卯辰乙 寅卯卯乙 丑卯寅乙 子卯丑乙 亥卯子乙 戌卯亥乙 酉卯戌乙 申卯酉乙 未卯申乙 午卯未乙 巳卯午乙 辰卯巳乙"
+      ]
+    },
+    "jingwei_rule": {
+      "url": "https://lfglib.cn/text/yilib/208381.html",
+      "lines": "90,109–110",
+      "reading": "孟位优先，无孟取仲，同层阳取干两课先见、阴取支两课先见"
+    },
+    "tanyuan": {
+      "url": "https://www.yiology.mobi/books/卜/大六壬/大六壬探原/",
+      "lines": "184,202–212,1293–1305"
+    },
+    "licheng": {
+      "url": "https://zh.wikisource.org/zh-hant/欽定古今圖書集成/博物彙編/藝術典/第743卷",
+      "lines": "381–393",
+      "reading": "乙卯六局发用午加亥"
+    }
+  },
+  "rows": [
+    {
+      "column": 1,
+      "day": "乙卯",
+      "u": "辰",
+      "d": 0,
+      "jingwei_trans": "辰卯子",
+      "jingwei_lessons": [
+        "辰/乙",
+        "辰/辰",
+        "卯/卯",
+        "卯/卯"
+      ],
+      "computed_lessons": [
+        "辰/乙",
+        "辰/辰",
+        "卯/卯",
+        "卯/卯"
+      ],
+      "lessons_match": true,
+      "tanyuan_trans": "辰卯子",
+      "same_trans": true,
+      "prior_model": null
+    },
+    {
+      "column": 2,
+      "day": "乙卯",
+      "u": "卯",
+      "d": 11,
+      "jingwei_trans": "丑子亥",
+      "jingwei_lessons": [
+        "卯/乙",
+        "寅/卯",
+        "寅/卯",
+        "丑/寅"
+      ],
+      "computed_lessons": [
+        "卯/乙",
+        "寅/卯",
+        "寅/卯",
+        "丑/寅"
+      ],
+      "lessons_match": true,
+      "tanyuan_trans": "丑子亥",
+      "same_trans": true,
+      "prior_model": null
+    },
+    {
+      "column": 3,
+      "day": "乙卯",
+      "u": "寅",
+      "d": 10,
+      "jingwei_trans": "丑亥酉",
+      "jingwei_lessons": [
+        "寅/乙",
+        "子/寅",
+        "丑/卯",
+        "亥/丑"
+      ],
+      "computed_lessons": [
+        "寅/乙",
+        "子/寅",
+        "丑/卯",
+        "亥/丑"
+      ],
+      "lessons_match": true,
+      "tanyuan_trans": "亥酉未",
+      "same_trans": false,
+      "prior_model": {
+        "I": [
+          "亥"
+        ],
+        "rank": [
+          "丑"
+        ]
+      }
+    },
+    {
+      "column": 4,
+      "day": "乙卯",
+      "u": "丑",
+      "d": 9,
+      "jingwei_trans": "丑戌未",
+      "jingwei_lessons": [
+        "丑/乙",
+        "戌/丑",
+        "子/卯",
+        "酉/子"
+      ],
+      "computed_lessons": [
+        "丑/乙",
+        "戌/丑",
+        "子/卯",
+        "酉/子"
+      ],
+      "lessons_match": true,
+      "tanyuan_trans": "丑戌未",
+      "same_trans": true,
+      "prior_model": null
+    },
+    {
+      "column": 5,
+      "day": "乙卯",
+      "u": "子",
+      "d": 8,
+      "jingwei_trans": "未卯亥",
+      "jingwei_lessons": [
+        "子/乙",
+        "申/子",
+        "亥/卯",
+        "未/亥"
+      ],
+      "computed_lessons": [
+        "子/乙",
+        "申/子",
+        "亥/卯",
+        "未/亥"
+      ],
+      "lessons_match": true,
+      "tanyuan_trans": "未卯亥",
+      "same_trans": true,
+      "prior_model": null
+    },
+    {
+      "column": 6,
+      "day": "乙卯",
+      "u": "亥",
+      "d": 7,
+      "jingwei_trans": "戌巳子",
+      "jingwei_lessons": [
+        "亥/乙",
+        "午/亥",
+        "戌/卯",
+        "巳/戌"
+      ],
+      "computed_lessons": [
+        "亥/乙",
+        "午/亥",
+        "戌/卯",
+        "巳/戌"
+      ],
+      "lessons_match": true,
+      "tanyuan_trans": "午丑申",
+      "same_trans": false,
+      "prior_model": {
+        "I": [
+          "午"
+        ],
+        "rank": [
+          "午"
+        ]
+      }
+    },
+    {
+      "column": 7,
+      "day": "乙卯",
+      "u": "戌",
+      "d": 6,
+      "jingwei_trans": "卯酉卯",
+      "jingwei_lessons": [
+        "戌/乙",
+        "辰/戌",
+        "酉/卯",
+        "卯/酉"
+      ],
+      "computed_lessons": [
+        "戌/乙",
+        "辰/戌",
+        "酉/卯",
+        "卯/酉"
+      ],
+      "lessons_match": true,
+      "tanyuan_trans": "卯酉卯",
+      "same_trans": true,
+      "prior_model": null
+    },
+    {
+      "column": 8,
+      "day": "乙卯",
+      "u": "酉",
+      "d": 5,
+      "jingwei_trans": "寅未子",
+      "jingwei_lessons": [
+        "酉/乙",
+        "寅/酉",
+        "申/卯",
+        "丑/申"
+      ],
+      "computed_lessons": [
+        "酉/乙",
+        "寅/酉",
+        "申/卯",
+        "丑/申"
+      ],
+      "lessons_match": true,
+      "tanyuan_trans": "寅未子",
+      "same_trans": true,
+      "prior_model": null
+    },
+    {
+      "column": 9,
+      "day": "乙卯",
+      "u": "申",
+      "d": 4,
+      "jingwei_trans": "未亥卯",
+      "jingwei_lessons": [
+        "申/乙",
+        "子/申",
+        "未/卯",
+        "亥/未"
+      ],
+      "computed_lessons": [
+        "申/乙",
+        "子/申",
+        "未/卯",
+        "亥/未"
+      ],
+      "lessons_match": true,
+      "tanyuan_trans": "亥卯未",
+      "same_trans": false,
+      "prior_model": {
+        "I": [
+          "亥"
+        ],
+        "rank": [
+          "未"
+        ]
+      }
+    },
+    {
+      "column": 10,
+      "day": "乙卯",
+      "u": "未",
+      "d": 3,
+      "jingwei_trans": "酉子卯",
+      "jingwei_lessons": [
+        "未/乙",
+        "戌/未",
+        "午/卯",
+        "酉/午"
+      ],
+      "computed_lessons": [
+        "未/乙",
+        "戌/未",
+        "午/卯",
+        "酉/午"
+      ],
+      "lessons_match": true,
+      "tanyuan_trans": "酉子卯",
+      "same_trans": true,
+      "prior_model": null
+    },
+    {
+      "column": 11,
+      "day": "乙卯",
+      "u": "午",
+      "d": 2,
+      "jingwei_trans": "申戌子",
+      "jingwei_lessons": [
+        "午/乙",
+        "申/午",
+        "巳/卯",
+        "未/巳"
+      ],
+      "computed_lessons": [
+        "午/乙",
+        "申/午",
+        "巳/卯",
+        "未/巳"
+      ],
+      "lessons_match": true,
+      "tanyuan_trans": "申戌子",
+      "same_trans": true,
+      "prior_model": null
+    },
+    {
+      "column": 12,
+      "day": "乙卯",
+      "u": "巳",
+      "d": 1,
+      "jingwei_trans": "辰巳午",
+      "jingwei_lessons": [
+        "巳/乙",
+        "午/巳",
+        "辰/卯",
+        "巳/辰"
+      ],
+      "computed_lessons": [
+        "巳/乙",
+        "午/巳",
+        "辰/卯",
+        "巳/辰"
+      ],
+      "lessons_match": true,
+      "tanyuan_trans": "辰巳午",
+      "same_trans": true,
+      "prior_model": null
+    }
+  ],
+  "metrics": {
+    "table_columns": 12,
+    "lesson_matches": 12,
+    "trans_agreements": 9,
+    "trans_differences": 3
+  },
+  "target": {
+    "day": "乙卯",
+    "u": "亥",
+    "d": 7,
+    "lessons": [
+      "亥/乙",
+      "午/亥",
+      "戌/卯",
+      "巳/戌"
+    ],
+    "candidates": [
+      {
+        "upper": "午",
+        "lower": "亥",
+        "rank": "孟",
+        "I": 4
+      },
+      {
+        "upper": "戌",
+        "lower": "卯",
+        "rank": "仲",
+        "I": 2
+      }
+    ],
+    "jingwei_rule_predicts": "午丑申",
+    "jingwei_table": "戌巳子",
+    "tanyuan_comment_literal": "取亥",
+    "status": "ELECTRONIC_RULE_TABLE_CONFLICT; ORIGINALS_UNVERIFIED",
+    "note": "Both candidates yang, day yin; no same-parity candidate. Explicit Meng-first rule predicts 午, not 戌. Do not reinterpret yin-day branch preference as overriding Meng-first without evidence."
+  },
+  "evidence_limit": "Actual current web text supports these specific transcriptions only. Earlier claimed image evidence not independently reproduced here; no new source/witness registration pending dedup."
+}
