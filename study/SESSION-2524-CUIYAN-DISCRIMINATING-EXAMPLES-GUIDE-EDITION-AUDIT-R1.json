@@ -1,0 +1,380 @@
+{
+  "schema": "DLR_CUIYAN_DISCRIMINATING_EXAMPLES_GUIDE_EDITION_AUDIT_R1",
+  "basis_head": "a6f0aadfa6b2dc604d73efa5c2b1ac3f95bebdc4",
+  "accessed": "2026-12-21",
+  "sources": [
+    {
+      "url": "https://www.qiwentop.com/yizang/shu-shu/liu-ren-cui-yan/2/",
+      "grade": "ONLINE_TEXT_TARGETED_READ",
+      "lines": [
+        56,
+        58,
+        60,
+        61,
+        63,
+        65
+      ],
+      "note": "正文孟仲与按语深浅明确分段；复等三课；丁卯按语1/5重。"
+    },
+    {
+      "url": "https://www.shidianguji.com/book/NCL06574A/chapter/1lytk81lo2b03",
+      "grade": "ONLINE_TEXT_TARGETED_READ",
+      "lines": [
+        177,
+        181,
+        183,
+        185,
+        187,
+        189,
+        191,
+        192,
+        194
+      ],
+      "note": "十三课原字保留；丁卯按语有讹字，仍明列五与一及取亥。癸未一课己癸与另一载体巳癸不同，未改原录。"
+    },
+    {
+      "url": "https://pdfyl.ertongbook.com/08/30349087.pdf",
+      "grade": "MODERN_EDITION_SCAN_TARGETED_VISUAL",
+      "edition": "华龄出版社2013年1月第1版第1印，郑同编校",
+      "isbn": "978-7-5169-0227-1",
+      "digital_pages_zero_based": [
+        0,
+        2,
+        9,
+        10
+      ],
+      "printed_pages": [
+        2,
+        3
+      ],
+      "observed": "封面及版权页、正文克多比用涉害段确实取得截图。先孟后仲正文成立。目标段未见网络另增的不以深浅为义的强调句。第3页脚注另有阴阳日干支取舍，注释层另立，不直接归陈氏。原刻本未核；不复制图片或全本。"
+    },
+    {
+      "url": "https://www.zhaosir.online/Books/BookChapterDetail.aspx?did=1782",
+      "grade": "ONLINE_TEXT_TARGETED_READ",
+      "lines": [
+        37,
+        38,
+        40,
+        42
+      ],
+      "note": "L40为网络额外强调段，其作者归属未核，不能直接署陈氏。"
+    }
+  ],
+  "blocked": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:NCL-06574_六壬粹言.pdf",
+      "grade": "CATALOG_ONLY",
+      "lines": [
+        107,
+        123,
+        126
+      ],
+      "note": "实际点击原PDF失败，未核粹言原叶或三/十三异读。"
+    }
+  ],
+  "rows": [
+    {
+      "day": "癸未",
+      "d": 4,
+      "section": "正文见机",
+      "initial": "酉",
+      "explicit_trans": "酉丑巳",
+      "line": 60,
+      "shidian_lines": [
+        183,
+        185
+      ],
+      "upper": "酉",
+      "lessons": [
+        "巳/癸",
+        "酉/巳",
+        "亥/未",
+        "卯/亥"
+      ],
+      "candidates": [
+        {
+          "u": "巳",
+          "l": "癸",
+          "start": "丑",
+          "path": "丑寅卯辰",
+          "hits": "癸",
+          "E": 0,
+          "I": 1,
+          "rank": 1
+        },
+        {
+          "u": "酉",
+          "l": "巳",
+          "start": "巳",
+          "path": "巳午未申",
+          "hits": "巳丙午丁",
+          "E": 2,
+          "I": 4,
+          "rank": 3
+        },
+        {
+          "u": "亥",
+          "l": "未",
+          "start": "未",
+          "path": "未申酉戌",
+          "hits": "未己戌",
+          "E": 1,
+          "I": 3,
+          "rank": 1
+        }
+      ],
+      "highest_rank_initials": [
+        "酉"
+      ],
+      "E_max_initials": [
+        "酉"
+      ],
+      "I_max_initials": [
+        "酉"
+      ],
+      "computed_trans_from_explicit_initial": "酉丑巳",
+      "jingwei_inherited": {
+        "initial": "酉",
+        "trans": "酉丑巳",
+        "source_lines": [
+          209,
+          210,
+          211,
+          212,
+          213
+        ],
+        "column": 9
+      },
+      "tanyuan_inherited": {
+        "initial": "酉",
+        "trans": "酉丑巳",
+        "classification": "涉害"
+      },
+      "explicit_count_matches_E": null,
+      "explicit_count_matches_I": null
+    },
+    {
+      "day": "庚辰",
+      "d": 2,
+      "section": "正文察微",
+      "initial": "申",
+      "explicit_trans": "申戌子",
+      "line": 61,
+      "shidian_lines": [
+        187,
+        189
+      ],
+      "upper": "申",
+      "lessons": [
+        "戌/庚",
+        "子/戌",
+        "午/辰",
+        "申/午"
+      ],
+      "candidates": [
+        {
+          "u": "子",
+          "l": "戌",
+          "start": "戌",
+          "path": "戌亥",
+          "hits": "戌",
+          "E": 0,
+          "I": 1,
+          "rank": 1
+        },
+        {
+          "u": "申",
+          "l": "午",
+          "start": "午",
+          "path": "午未",
+          "hits": "午丁",
+          "E": 1,
+          "I": 2,
+          "rank": 2
+        }
+      ],
+      "highest_rank_initials": [
+        "申"
+      ],
+      "E_max_initials": [
+        "申"
+      ],
+      "I_max_initials": [
+        "申"
+      ],
+      "computed_trans_from_explicit_initial": "申戌子",
+      "jingwei_inherited": {
+        "initial": "申",
+        "trans": "申戌子",
+        "source_lines": [
+          179,
+          180,
+          181,
+          182,
+          183
+        ],
+        "column": 11
+      },
+      "tanyuan_inherited": {
+        "initial": "申",
+        "trans": "申戌子",
+        "classification": "涉害"
+      },
+      "explicit_count_matches_E": null,
+      "explicit_count_matches_I": null
+    },
+    {
+      "day": "戊辰",
+      "d": 7,
+      "section": "正文复等",
+      "initial": "子",
+      "explicit_trans": "子未寅",
+      "line": 63,
+      "shidian_lines": [
+        191,
+        192
+      ],
+      "upper": "子",
+      "lessons": [
+        "子/戊",
+        "未/子",
+        "亥/辰",
+        "午/亥"
+      ],
+      "candidates": [
+        {
+          "u": "子",
+          "l": "戊",
+          "start": "巳",
+          "path": "巳午未申酉戌亥",
+          "hits": "戊未己戌",
+          "E": 3,
+          "I": 4,
+          "rank": 3
+        },
+        {
+          "u": "午",
+          "l": "亥",
+          "start": "亥",
+          "path": "亥子丑寅卯辰巳",
+          "hits": "亥壬子癸",
+          "E": 2,
+          "I": 4,
+          "rank": 3
+        }
+      ],
+      "highest_rank_initials": [
+        "子",
+        "午"
+      ],
+      "E_max_initials": [
+        "子"
+      ],
+      "I_max_initials": [
+        "子",
+        "午"
+      ],
+      "computed_trans_from_explicit_initial": "子未寅",
+      "jingwei_inherited": {
+        "initial": "子",
+        "trans": "子未寅",
+        "source_lines": [
+          59,
+          60,
+          61,
+          62,
+          63
+        ],
+        "column": 6
+      },
+      "tanyuan_inherited": {
+        "initial": "子",
+        "trans": "子未寅",
+        "classification": "复等"
+      },
+      "explicit_count_matches_E": null,
+      "explicit_count_matches_I": null
+    },
+    {
+      "day": "丁卯",
+      "d": 10,
+      "section": "按语古法深浅",
+      "initial": "亥",
+      "explicit_trans": null,
+      "line": 65,
+      "shidian_lines": [
+        194
+      ],
+      "explicit_depth": [
+        {
+          "upper": "丑",
+          "count": 1
+        },
+        {
+          "upper": "亥",
+          "count": 5
+        }
+      ],
+      "upper": "亥",
+      "lessons": [
+        "巳/丁",
+        "卯/巳",
+        "丑/卯",
+        "亥/丑"
+      ],
+      "candidates": [
+        {
+          "u": "丑",
+          "l": "卯",
+          "start": "卯",
+          "path": "卯辰巳午未申酉戌亥子",
+          "hits": "卯乙",
+          "E": 1,
+          "I": 2,
+          "rank": 2
+        },
+        {
+          "u": "亥",
+          "l": "丑",
+          "start": "丑",
+          "path": "丑寅卯辰巳午未申酉戌",
+          "hits": "丑辰戊未己戌",
+          "E": 5,
+          "I": 6,
+          "rank": 1
+        }
+      ],
+      "highest_rank_initials": [
+        "丑"
+      ],
+      "E_max_initials": [
+        "亥"
+      ],
+      "I_max_initials": [
+        "亥"
+      ],
+      "computed_trans_from_explicit_initial": "亥酉未",
+      "jingwei_inherited": {
+        "initial": "丑",
+        "trans": "丑亥酉",
+        "source_lines": [
+          49,
+          50,
+          51,
+          52,
+          53
+        ],
+        "column": 3
+      },
+      "tanyuan_inherited": {
+        "initial": "亥",
+        "trans": "亥酉未",
+        "classification": "涉害"
+      },
+      "explicit_count_matches_E": true,
+      "explicit_count_matches_I": false
+    }
+  ],
+  "limits": "四课、计数、经纬表值继承既有仓内研究；当前独立证据为粹言两电子载体及指南现代编校本页图。丁卯例支持此例排除起点计数的数值吻合，不能推出所有古法使用同一算法，也不能证明粹言正文实际采用丑；明确初传与推导三传分开。未取得原刻，未登记新的正式来源ID，待去重。"
+}
