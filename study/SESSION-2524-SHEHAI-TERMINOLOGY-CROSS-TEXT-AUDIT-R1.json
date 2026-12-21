@@ -1,0 +1,180 @@
+{
+  "schema": "DLR_SHEHAI_TERMINOLOGY_CROSS_TEXT_AUDIT_R1",
+  "basis_head": "9ea679c84915f2db2fe806a549e5b983c0f9b52d",
+  "accessed": "2026-12-21",
+  "witnesses": [
+    {
+      "work": "六壬大全（四库全书本）",
+      "section": "卷五 订讹、观月经、袖中金",
+      "url": "https://zh.wikisource.org/zh-hans/六壬大全_(四库全书本)/卷05",
+      "lines": [
+        239,
+        241,
+        242,
+        244,
+        245,
+        247,
+        248,
+        250,
+        251,
+        256
+      ],
+      "grade": "ONLINE_TEXT_TARGETED_READ",
+      "claims": [
+        "订讹：先历数深浅，俱深再孟仲，复等取刚日干上柔日支上",
+        "观月经先举例：甲午辰加日，辰午申",
+        "袖中金：无孟仲方取季；复等仍刚日干上柔日支上；末句又称季无取，保留语境张力"
+      ],
+      "limits": "汇编各引文分别处理；不可用四库卷五与其他卷七载体的相同录文计独立古本。"
+    },
+    {
+      "work": "六壬粹言",
+      "section": "卷一",
+      "url": "https://www.shidianguji.com/book/NCL06574A/chapter/1lytk81lo2b03",
+      "lines": [
+        177,
+        181,
+        183,
+        185,
+        187,
+        189,
+        191,
+        192,
+        194
+      ],
+      "grade": "ONLINE_TEXT_TARGETED_READ",
+      "claims": [
+        "正文先孟后仲；复等取时之先见",
+        "例戊辰子未寅；另列戊辰戊戌返吟",
+        "按语另述深浅历数为古法、时人不用"
+      ],
+      "literal_counts": {
+        "见机": 53,
+        "察微": 26,
+        "复等": 13
+      },
+      "limits": "13为当前电子字面；同段只明确三例，不据此认定原书13或3。"
+    },
+    {
+      "work": "六壬粹言",
+      "section": "辨非十则与毕法补谈电子载体",
+      "url": "https://libokang.com/zh-hans/classics/liuren/essential-words-on-liuren/",
+      "lines": [
+        234,
+        236,
+        302,
+        305,
+        308,
+        311
+      ],
+      "grade": "ONLINE_TEXT_TARGETED_READ",
+      "claims": [
+        "辨非十则第六认可古法历数与孟仲次序",
+        "复等明录三课；正文与按语并存"
+      ],
+      "literal_counts": {
+        "见机": 53,
+        "察微": 26,
+        "复等": 3
+      },
+      "limits": "电子载体底本关系未知，现代译注不算古文；不将电子字差认定刻本异文。"
+    },
+    {
+      "work": "大六壬指南",
+      "section": "卷一注释心印赋电子录文",
+      "url": "https://www.zhaosir.online/Books/BookChapterDetail.aspx?did=1782",
+      "lines": [
+        27,
+        33,
+        38,
+        40,
+        59
+      ],
+      "grade": "ONLINE_TEXT_TARGETED_READ",
+      "claims": [
+        "先取四孟上神、无则四仲",
+        "明确写明不以深浅为准的句子出现在电子载体解释段"
+      ],
+      "limits": "网页夹杂现代说明，L40归属待用户实体本或可靠影像核对；不直接归陈公献。"
+    },
+    {
+      "work": "大六壬寻源",
+      "section": "卷一占髓",
+      "url": "https://libokang.com/zh-hans/classics/liuren/seeking-the-sources-of-great-liuren-scroll-one/",
+      "lines": [
+        253,
+        259,
+        260
+      ],
+      "grade": "ONLINE_TEXT_TARGETED_READ",
+      "claims": [
+        "当前原文列受克深处、孟仲季及阳日干上阴日支上"
+      ],
+      "limits": "录文明显错行讹字，现代释文不代替原文；需核寻原/寻源题名与原叶，暂不定规则先后。"
+    }
+  ],
+  "counterexample": {
+    "key": "甲午/2",
+    "historical_source": "六壬大全四库本卷五L248",
+    "historical_claim": "申加午、辰加寅各一重，辰加日为先举，辰午申",
+    "stored_census": {
+      "day": "甲午",
+      "d": 2,
+      "u": "辰",
+      "dir": "下贼",
+      "four_lessons": [
+        "辰/甲",
+        "午/辰",
+        "申/午",
+        "戌/申"
+      ],
+      "candidates": [
+        {
+          "u": "辰",
+          "l": "甲",
+          "start": "寅",
+          "path": "寅卯",
+          "hits": "寅甲卯",
+          "E": 1,
+          "I": 3,
+          "rank": 3
+        },
+        {
+          "u": "申",
+          "l": "午",
+          "start": "午",
+          "path": "午未",
+          "hits": "午丁",
+          "E": 1,
+          "I": 2,
+          "rank": 2
+        }
+      ],
+      "kind": "涉害",
+      "finalists": [
+        "辰"
+      ],
+      "initial": "辰",
+      "trans": "辰午申",
+      "duplicate_upper": false
+    },
+    "stored_jingwei": {
+      "trans": "辰午申",
+      "source_lines": [
+        319,
+        320,
+        321,
+        322,
+        323
+      ],
+      "column": 11
+    },
+    "interpretation": {
+      "E_tie": true,
+      "I_tie": false,
+      "rank_tie": false,
+      "conclusion": "原文一重与本仓E口径数值相同，不证明其定义等价；I计数与层级均已区分候选，不能用该例证明先见为唯一决胜项。"
+    }
+  },
+  "limits": "五个电子载体均本轮实读目标段；不宣称原影或独立古本，不建立无证据的历史演进链。不新增台账ID，待去重。"
+}
