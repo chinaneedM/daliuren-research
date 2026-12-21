@@ -2,7 +2,7 @@
   "schema": "DLR_ZONGQIAN_TRANSCRIPTION_PILOT_R1",
   "source": "DLR-SRC-0674",
   "basis_head": "361b7acda0d719b967e9f5d03adca387a255468c",
-  "scope": "Prior research log initial readings only; no new image observation; no final historical transcription; candidate comparison is not a verified algorithm",
+  "scope": "Prior research log initial readings plus directly reobserved Jia-Wei and Jia-Zi cells; no final historical transcription; candidate comparison is not a verified algorithm",
   "raw_and_interpretation": [
     {
       "key": "甲寅",
@@ -313,17 +313,99 @@
           "basis": "INFERRED_COMPLEMENT"
         }
       ]
+    },
+    {
+      "key": "甲未",
+      "page": 6,
+      "leaf": "LEFT",
+      "witness": "DLR-WIT-5638",
+      "reading_status": "DIRECT_IMAGE_INITIAL_READ_PENDING_INDEPENDENT_RECHECK",
+      "groups": [
+        {
+          "id": "g1",
+          "trans": "子巳戌",
+          "label": "五甲",
+          "position": "RIGHT"
+        },
+        {
+          "id": "g2",
+          "trans": "寅未子",
+          "label": "辰",
+          "position": "LEFT"
+        }
+      ],
+      "assignments": [
+        {
+          "group": "g2",
+          "branches": [
+            "辰"
+          ],
+          "basis": "EXPLICIT_LABEL_INITIAL_READ"
+        },
+        {
+          "group": "g1",
+          "branches": [
+            "子",
+            "戌",
+            "申",
+            "午",
+            "寅"
+          ],
+          "basis": "INFERRED_COMPLEMENT"
+        }
+      ]
+    },
+    {
+      "key": "甲子",
+      "page": 6,
+      "leaf": "LEFT",
+      "witness": "DLR-WIT-5638",
+      "reading_status": "DIRECT_IMAGE_INITIAL_READ_PENDING_INDEPENDENT_RECHECK",
+      "groups": [
+        {
+          "id": "g1",
+          "trans": "午辰寅",
+          "label": "戌申",
+          "position": "RIGHT"
+        },
+        {
+          "id": "g2",
+          "trans": "戌申午",
+          "label": "四甲",
+          "position": "LEFT"
+        }
+      ],
+      "assignments": [
+        {
+          "group": "g1",
+          "branches": [
+            "戌",
+            "申"
+          ],
+          "basis": "EXPLICIT_LABEL_INITIAL_READ"
+        },
+        {
+          "group": "g2",
+          "branches": [
+            "子",
+            "午",
+            "辰",
+            "寅"
+          ],
+          "basis": "INFERRED_COMPLEMENT"
+        }
+      ]
     }
   ],
   "calculation": {
     "method": "ordinary candidate projection after 贼克 and 比用; not 涉害 final selection",
-    "cells": 15,
-    "potential_keys": 90,
-    "mapped": 13,
-    "explicit": 5,
-    "inferred": 8,
+    "cells": 17,
+    "potential_keys": 102,
+    "mapped": 25,
+    "explicit": 8,
+    "inferred": 17,
     "unresolved": 77,
-    "compatible": 13,
+    "compatible": 25,
     "calculated": [
       {
         "cell": "甲戌",
@@ -620,6 +702,280 @@
           "卯申丑"
         ],
         "compatible_with_candidates": true
+      },
+      {
+        "cell": "甲未",
+        "group": "g2",
+        "observed_trans": "寅未子",
+        "basis": "EXPLICIT_LABEL_INITIAL_READ",
+        "day": "甲辰",
+        "d": 5,
+        "four_lessons": [
+          "未/甲",
+          "子/未",
+          "酉/辰",
+          "寅/酉"
+        ],
+        "direction": "下贼",
+        "candidates": [
+          "子",
+          "寅"
+        ],
+        "ordinary_trans": [
+          "子巳戌",
+          "寅未子"
+        ],
+        "compatible_with_candidates": true
+      },
+      {
+        "cell": "甲未",
+        "group": "g1",
+        "observed_trans": "子巳戌",
+        "basis": "INFERRED_COMPLEMENT",
+        "day": "甲子",
+        "d": 5,
+        "four_lessons": [
+          "未/甲",
+          "子/未",
+          "巳/子",
+          "戌/巳"
+        ],
+        "direction": "下贼",
+        "candidates": [
+          "子"
+        ],
+        "ordinary_trans": [
+          "子巳戌"
+        ],
+        "compatible_with_candidates": true
+      },
+      {
+        "cell": "甲未",
+        "group": "g1",
+        "observed_trans": "子巳戌",
+        "basis": "INFERRED_COMPLEMENT",
+        "day": "甲戌",
+        "d": 5,
+        "four_lessons": [
+          "未/甲",
+          "子/未",
+          "卯/戌",
+          "申/卯"
+        ],
+        "direction": "下贼",
+        "candidates": [
+          "子"
+        ],
+        "ordinary_trans": [
+          "子巳戌"
+        ],
+        "compatible_with_candidates": true
+      },
+      {
+        "cell": "甲未",
+        "group": "g1",
+        "observed_trans": "子巳戌",
+        "basis": "INFERRED_COMPLEMENT",
+        "day": "甲申",
+        "d": 5,
+        "four_lessons": [
+          "未/甲",
+          "子/未",
+          "丑/申",
+          "午/丑"
+        ],
+        "direction": "下贼",
+        "candidates": [
+          "子"
+        ],
+        "ordinary_trans": [
+          "子巳戌"
+        ],
+        "compatible_with_candidates": true
+      },
+      {
+        "cell": "甲未",
+        "group": "g1",
+        "observed_trans": "子巳戌",
+        "basis": "INFERRED_COMPLEMENT",
+        "day": "甲午",
+        "d": 5,
+        "four_lessons": [
+          "未/甲",
+          "子/未",
+          "亥/午",
+          "辰/亥"
+        ],
+        "direction": "下贼",
+        "candidates": [
+          "子"
+        ],
+        "ordinary_trans": [
+          "子巳戌"
+        ],
+        "compatible_with_candidates": true
+      },
+      {
+        "cell": "甲未",
+        "group": "g1",
+        "observed_trans": "子巳戌",
+        "basis": "INFERRED_COMPLEMENT",
+        "day": "甲寅",
+        "d": 5,
+        "four_lessons": [
+          "未/甲",
+          "子/未",
+          "未/寅",
+          "子/未"
+        ],
+        "direction": "下贼",
+        "candidates": [
+          "子"
+        ],
+        "ordinary_trans": [
+          "子巳戌"
+        ],
+        "compatible_with_candidates": true
+      },
+      {
+        "cell": "甲子",
+        "group": "g1",
+        "observed_trans": "午辰寅",
+        "basis": "EXPLICIT_LABEL_INITIAL_READ",
+        "day": "甲戌",
+        "d": 10,
+        "four_lessons": [
+          "子/甲",
+          "戌/子",
+          "申/戌",
+          "午/申"
+        ],
+        "direction": "上克",
+        "candidates": [
+          "戌",
+          "午"
+        ],
+        "ordinary_trans": [
+          "戌申午",
+          "午辰寅"
+        ],
+        "compatible_with_candidates": true
+      },
+      {
+        "cell": "甲子",
+        "group": "g1",
+        "observed_trans": "午辰寅",
+        "basis": "EXPLICIT_LABEL_INITIAL_READ",
+        "day": "甲申",
+        "d": 10,
+        "four_lessons": [
+          "子/甲",
+          "戌/子",
+          "午/申",
+          "辰/午"
+        ],
+        "direction": "上克",
+        "candidates": [
+          "戌",
+          "午"
+        ],
+        "ordinary_trans": [
+          "戌申午",
+          "午辰寅"
+        ],
+        "compatible_with_candidates": true
+      },
+      {
+        "cell": "甲子",
+        "group": "g2",
+        "observed_trans": "戌申午",
+        "basis": "INFERRED_COMPLEMENT",
+        "day": "甲子",
+        "d": 10,
+        "four_lessons": [
+          "子/甲",
+          "戌/子",
+          "戌/子",
+          "申/戌"
+        ],
+        "direction": "上克",
+        "candidates": [
+          "戌"
+        ],
+        "ordinary_trans": [
+          "戌申午"
+        ],
+        "compatible_with_candidates": true
+      },
+      {
+        "cell": "甲子",
+        "group": "g2",
+        "observed_trans": "戌申午",
+        "basis": "INFERRED_COMPLEMENT",
+        "day": "甲午",
+        "d": 10,
+        "four_lessons": [
+          "子/甲",
+          "戌/子",
+          "辰/午",
+          "寅/辰"
+        ],
+        "direction": "上克",
+        "candidates": [
+          "戌",
+          "寅"
+        ],
+        "ordinary_trans": [
+          "戌申午",
+          "寅子戌"
+        ],
+        "compatible_with_candidates": true
+      },
+      {
+        "cell": "甲子",
+        "group": "g2",
+        "observed_trans": "戌申午",
+        "basis": "INFERRED_COMPLEMENT",
+        "day": "甲辰",
+        "d": 10,
+        "four_lessons": [
+          "子/甲",
+          "戌/子",
+          "寅/辰",
+          "子/寅"
+        ],
+        "direction": "上克",
+        "candidates": [
+          "戌",
+          "寅"
+        ],
+        "ordinary_trans": [
+          "戌申午",
+          "寅子戌"
+        ],
+        "compatible_with_candidates": true
+      },
+      {
+        "cell": "甲子",
+        "group": "g2",
+        "observed_trans": "戌申午",
+        "basis": "INFERRED_COMPLEMENT",
+        "day": "甲寅",
+        "d": 10,
+        "four_lessons": [
+          "子/甲",
+          "戌/子",
+          "子/寅",
+          "戌/子"
+        ],
+        "direction": "上克",
+        "candidates": [
+          "戌"
+        ],
+        "ordinary_trans": [
+          "戌申午"
+        ],
+        "compatible_with_candidates": true
       }
     ]
   },
@@ -666,6 +1022,42 @@
         "rejected": true,
         "reason": "invalid raw group"
       }
-    ]
+    ],
+    "extension": {
+      "basis_head": "01d86b8e68ae17b103b4d517c95cf3e60c10ea06",
+      "negative": [
+        {
+          "name": "wrong five-Jia count",
+          "rejected": true,
+          "reason": "count or stem label mismatch"
+        },
+        {
+          "name": "wrong label stem",
+          "rejected": true,
+          "reason": "count or stem label mismatch"
+        },
+        {
+          "name": "explicit day mislabeled",
+          "rejected": true,
+          "reason": "explicit label mismatch"
+        },
+        {
+          "name": "complement omitted day",
+          "rejected": true,
+          "reason": "invalid complement"
+        },
+        {
+          "name": "complement overlap",
+          "rejected": true,
+          "reason": "invalid complement"
+        },
+        {
+          "name": "duplicate explicit branch",
+          "rejected": true,
+          "reason": "invalid or overlapping day"
+        }
+      ],
+      "previous_raw_15_and_calculated_13_unchanged": true
+    }
   }
 }
