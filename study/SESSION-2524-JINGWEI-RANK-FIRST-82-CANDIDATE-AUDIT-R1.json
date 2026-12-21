@@ -1,0 +1,3915 @@
+{
+  "schema": "DLR_JINGWEI_RANK_FIRST_82_CANDIDATE_AUDIT_R1",
+  "basis_head": "6b317c90b0f15c189f3ac26b06bda9be8f526478",
+  "source": {
+    "rule_text": "https://lfglib.cn/text/yilib/208381.html",
+    "rule_lines": [
+      87,
+      107
+    ],
+    "parallel_text": "https://libokang.com/zh-hant/classics/liuren/the-warp-and-weft-of-liuren/",
+    "parallel_lines": [
+      194,
+      197
+    ],
+    "table": "https://wap.bjoshop.com/library/detail.asp?id=392364",
+    "accessed": "2026-12-21",
+    "current_targeted_reads": {
+      "乙卯/7": {
+        "trans": "戌巳子",
+        "lines": [
+          529,
+          530,
+          531,
+          532,
+          533
+        ],
+        "column": 6
+      },
+      "甲午/6": {
+        "trans": "申寅申",
+        "lines": [
+          319,
+          320,
+          321,
+          322,
+          323
+        ],
+        "column": 7
+      },
+      "戊辰/7": {
+        "trans": "子未寅",
+        "lines": [
+          59,
+          60,
+          61,
+          62,
+          63
+        ],
+        "column": 6
+      },
+      "戊辰/6": {
+        "trans": "巳亥巳",
+        "lines": [
+          59,
+          60,
+          61,
+          62,
+          63
+        ],
+        "column": 7
+      },
+      "戊戌/6": {
+        "trans": "巳亥巳",
+        "lines": [
+          359,
+          360,
+          361,
+          362,
+          363
+        ],
+        "column": 7
+      }
+    },
+    "source_grade": "ELECTRONIC_TEXT",
+    "independent_textual_lineage": "UNVERIFIED",
+    "original_image_verified": false
+  },
+  "scope": "76 ordinary and 6 fanyin multi-candidate cases inherited from Tanyuan census; rank-only conditional comparison, not a complete Jingwei algorithm. Candidate membership and lower palace rank inherited, not independently regenerated. Fanyin application is a test hypothesis.",
+  "rule": "Among the stored candidates retain highest lower-palace rank (孟 before 仲). All three ties remain set-valued; no interpretation of within-day first-seen rule imposed. No all-季 case in scope.",
+  "metrics": {
+    "ordinary": {
+      "n": 76,
+      "unique": 75,
+      "ambiguous": 1,
+      "compatible": 75,
+      "full_trans_compatible": 75,
+      "unique_match": 74
+    },
+    "fanyin": {
+      "n": 6,
+      "unique": 4,
+      "ambiguous": 2,
+      "compatible": 5,
+      "full_trans_compatible": 5,
+      "unique_match": 3
+    },
+    "all": {
+      "n": 82,
+      "unique": 79,
+      "ambiguous": 3,
+      "compatible": 80,
+      "full_trans_compatible": 80,
+      "unique_match": 77
+    }
+  },
+  "rows": [
+    {
+      "key": "丁卯/1",
+      "day": "丁卯",
+      "d": 1,
+      "u": "申",
+      "rank": 2,
+      "all_candidates": [
+        {
+          "u": "申",
+          "l": "丁",
+          "start": "未",
+          "rank": 1,
+          "I": 1
+        },
+        {
+          "u": "辰",
+          "l": "卯",
+          "start": "卯",
+          "rank": 2,
+          "I": 1
+        }
+      ],
+      "highest_rank_initials": [
+        "辰"
+      ],
+      "highest_rank_transmissions": [
+        "辰巳午"
+      ],
+      "unique": true,
+      "observed": "辰巳午",
+      "model": "辰巳午",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        49,
+        50,
+        51,
+        52,
+        53
+      ],
+      "column": 12
+    },
+    {
+      "key": "丁卯/4",
+      "day": "丁卯",
+      "d": 4,
+      "u": "亥",
+      "rank": 2,
+      "all_candidates": [
+        {
+          "u": "未",
+          "l": "卯",
+          "start": "卯",
+          "rank": 2,
+          "I": 2
+        },
+        {
+          "u": "亥",
+          "l": "未",
+          "start": "未",
+          "rank": 1,
+          "I": 3
+        }
+      ],
+      "highest_rank_initials": [
+        "未"
+      ],
+      "highest_rank_transmissions": [
+        "未亥卯"
+      ],
+      "unique": true,
+      "observed": "未亥卯",
+      "model": "亥卯未",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        49,
+        50,
+        51,
+        52,
+        53
+      ],
+      "column": 9
+    },
+    {
+      "key": "丁卯/10",
+      "day": "丁卯",
+      "d": 10,
+      "u": "巳",
+      "rank": 2,
+      "all_candidates": [
+        {
+          "u": "丑",
+          "l": "卯",
+          "start": "卯",
+          "rank": 2,
+          "I": 2
+        },
+        {
+          "u": "亥",
+          "l": "丑",
+          "start": "丑",
+          "rank": 1,
+          "I": 6
+        }
+      ],
+      "highest_rank_initials": [
+        "丑"
+      ],
+      "highest_rank_transmissions": [
+        "丑亥酉"
+      ],
+      "unique": true,
+      "observed": "丑亥酉",
+      "model": "亥酉未",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        49,
+        50,
+        51,
+        52,
+        53
+      ],
+      "column": 3
+    },
+    {
+      "key": "戊辰/7",
+      "day": "戊辰",
+      "d": 7,
+      "u": "子",
+      "rank": 3,
+      "all_candidates": [
+        {
+          "u": "子",
+          "l": "戊",
+          "start": "巳",
+          "rank": 3,
+          "I": 4
+        },
+        {
+          "u": "午",
+          "l": "亥",
+          "start": "亥",
+          "rank": 3,
+          "I": 4
+        }
+      ],
+      "highest_rank_initials": [
+        "子",
+        "午"
+      ],
+      "highest_rank_transmissions": [
+        "子未寅",
+        "午丑申"
+      ],
+      "unique": false,
+      "observed": "子未寅",
+      "model": "子未寅",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        59,
+        60,
+        61,
+        62,
+        63
+      ],
+      "column": 6
+    },
+    {
+      "key": "己巳/4",
+      "day": "己巳",
+      "d": 4,
+      "u": "亥",
+      "rank": 3,
+      "all_candidates": [
+        {
+          "u": "亥",
+          "l": "己",
+          "start": "未",
+          "rank": 1,
+          "I": 3
+        },
+        {
+          "u": "酉",
+          "l": "巳",
+          "start": "巳",
+          "rank": 3,
+          "I": 4
+        }
+      ],
+      "highest_rank_initials": [
+        "酉"
+      ],
+      "highest_rank_transmissions": [
+        "酉丑巳"
+      ],
+      "unique": true,
+      "observed": "酉丑巳",
+      "model": "酉丑巳",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        69,
+        70,
+        71,
+        72,
+        73
+      ],
+      "column": 9
+    },
+    {
+      "key": "己巳/7",
+      "day": "己巳",
+      "d": 7,
+      "u": "寅",
+      "rank": 3,
+      "all_candidates": [
+        {
+          "u": "酉",
+          "l": "寅",
+          "start": "寅",
+          "rank": 3,
+          "I": 4
+        },
+        {
+          "u": "未",
+          "l": "子",
+          "start": "子",
+          "rank": 2,
+          "I": 2
+        }
+      ],
+      "highest_rank_initials": [
+        "酉"
+      ],
+      "highest_rank_transmissions": [
+        "酉辰亥"
+      ],
+      "unique": true,
+      "observed": "酉辰亥",
+      "model": "酉辰亥",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        69,
+        70,
+        71,
+        72,
+        73
+      ],
+      "column": 6
+    },
+    {
+      "key": "庚午/2",
+      "day": "庚午",
+      "d": 2,
+      "u": "戌",
+      "rank": 2,
+      "all_candidates": [
+        {
+          "u": "子",
+          "l": "戌",
+          "start": "戌",
+          "rank": 1,
+          "I": 1
+        },
+        {
+          "u": "申",
+          "l": "午",
+          "start": "午",
+          "rank": 2,
+          "I": 2
+        }
+      ],
+      "highest_rank_initials": [
+        "申"
+      ],
+      "highest_rank_transmissions": [
+        "申戌子"
+      ],
+      "unique": true,
+      "observed": "申戌子",
+      "model": "申戌子",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        79,
+        80,
+        81,
+        82,
+        83
+      ],
+      "column": 11
+    },
+    {
+      "key": "庚午/4",
+      "day": "庚午",
+      "d": 4,
+      "u": "子",
+      "rank": 2,
+      "all_candidates": [
+        {
+          "u": "辰",
+          "l": "子",
+          "start": "子",
+          "rank": 2,
+          "I": 2
+        },
+        {
+          "u": "寅",
+          "l": "戌",
+          "start": "戌",
+          "rank": 1,
+          "I": 2
+        }
+      ],
+      "highest_rank_initials": [
+        "辰"
+      ],
+      "highest_rank_transmissions": [
+        "辰申子"
+      ],
+      "unique": true,
+      "observed": "辰申子",
+      "model": "辰申子",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        79,
+        80,
+        81,
+        82,
+        83
+      ],
+      "column": 9
+    },
+    {
+      "key": "庚午/8",
+      "day": "庚午",
+      "d": 8,
+      "u": "辰",
+      "rank": 3,
+      "all_candidates": [
+        {
+          "u": "子",
+          "l": "辰",
+          "start": "辰",
+          "rank": 1,
+          "I": 5
+        },
+        {
+          "u": "戌",
+          "l": "寅",
+          "start": "寅",
+          "rank": 3,
+          "I": 4
+        }
+      ],
+      "highest_rank_initials": [
+        "戌"
+      ],
+      "highest_rank_transmissions": [
+        "戌午寅"
+      ],
+      "unique": true,
+      "observed": "戌午寅",
+      "model": "子申辰",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        79,
+        80,
+        81,
+        82,
+        83
+      ],
+      "column": 5
+    },
+    {
+      "key": "庚午/10",
+      "day": "庚午",
+      "d": 10,
+      "u": "午",
+      "rank": 3,
+      "all_candidates": [
+        {
+          "u": "午",
+          "l": "庚",
+          "start": "申",
+          "rank": 3,
+          "I": 4
+        },
+        {
+          "u": "寅",
+          "l": "辰",
+          "start": "辰",
+          "rank": 1,
+          "I": 6
+        }
+      ],
+      "highest_rank_initials": [
+        "午"
+      ],
+      "highest_rank_transmissions": [
+        "午辰寅"
+      ],
+      "unique": true,
+      "observed": "午辰寅",
+      "model": "寅子戌",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        79,
+        80,
+        81,
+        82,
+        83
+      ],
+      "column": 3
+    },
+    {
+      "key": "辛未/5",
+      "day": "辛未",
+      "d": 5,
+      "u": "卯",
+      "rank": 2,
+      "all_candidates": [
+        {
+          "u": "卯",
+          "l": "辛",
+          "start": "戌",
+          "rank": 1,
+          "I": 1
+        },
+        {
+          "u": "巳",
+          "l": "子",
+          "start": "子",
+          "rank": 2,
+          "I": 2
+        }
+      ],
+      "highest_rank_initials": [
+        "巳"
+      ],
+      "highest_rank_transmissions": [
+        "巳戌卯"
+      ],
+      "unique": true,
+      "observed": "巳戌卯",
+      "model": "巳戌卯",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        89,
+        90,
+        91,
+        92,
+        93
+      ],
+      "column": 8
+    },
+    {
+      "key": "辛未/7",
+      "day": "辛未",
+      "d": 7,
+      "u": "巳",
+      "rank": 3,
+      "all_candidates": [
+        {
+          "u": "巳",
+          "l": "辛",
+          "start": "戌",
+          "rank": 1,
+          "I": 1
+        },
+        {
+          "u": "酉",
+          "l": "寅",
+          "start": "寅",
+          "rank": 3,
+          "I": 4
+        }
+      ],
+      "highest_rank_initials": [
+        "酉"
+      ],
+      "highest_rank_transmissions": [
+        "酉辰亥"
+      ],
+      "unique": true,
+      "observed": "酉辰亥",
+      "model": "酉辰亥",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        89,
+        90,
+        91,
+        92,
+        93
+      ],
+      "column": 6
+    },
+    {
+      "key": "壬申/7",
+      "day": "壬申",
+      "d": 7,
+      "u": "午",
+      "rank": 3,
+      "all_candidates": [
+        {
+          "u": "午",
+          "l": "壬",
+          "start": "亥",
+          "rank": 3,
+          "I": 4
+        },
+        {
+          "u": "戌",
+          "l": "卯",
+          "start": "卯",
+          "rank": 2,
+          "I": 2
+        }
+      ],
+      "highest_rank_initials": [
+        "午"
+      ],
+      "highest_rank_transmissions": [
+        "午丑申"
+      ],
+      "unique": true,
+      "observed": "午丑申",
+      "model": "午丑申",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        99,
+        100,
+        101,
+        102,
+        103
+      ],
+      "column": 6
+    },
+    {
+      "key": "癸酉/4",
+      "day": "癸酉",
+      "d": 4,
+      "u": "巳",
+      "rank": 3,
+      "all_candidates": [
+        {
+          "u": "巳",
+          "l": "癸",
+          "start": "丑",
+          "rank": 1,
+          "I": 1
+        },
+        {
+          "u": "酉",
+          "l": "巳",
+          "start": "巳",
+          "rank": 3,
+          "I": 4
+        }
+      ],
+      "highest_rank_initials": [
+        "酉"
+      ],
+      "highest_rank_transmissions": [
+        "酉丑巳"
+      ],
+      "unique": true,
+      "observed": "酉丑巳",
+      "model": "酉丑巳",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        109,
+        110,
+        111,
+        112,
+        113
+      ],
+      "column": 9
+    },
+    {
+      "key": "癸酉/7",
+      "day": "癸酉",
+      "d": 7,
+      "u": "申",
+      "rank": 3,
+      "all_candidates": [
+        {
+          "u": "卯",
+          "l": "申",
+          "start": "申",
+          "rank": 3,
+          "I": 4
+        },
+        {
+          "u": "亥",
+          "l": "辰",
+          "start": "辰",
+          "rank": 1,
+          "I": 5
+        }
+      ],
+      "highest_rank_initials": [
+        "卯"
+      ],
+      "highest_rank_transmissions": [
+        "卯戌巳"
+      ],
+      "unique": true,
+      "observed": "卯戌巳",
+      "model": "亥午丑",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        109,
+        110,
+        111,
+        112,
+        113
+      ],
+      "column": 6
+    },
+    {
+      "key": "癸酉/9",
+      "day": "癸酉",
+      "d": 9,
+      "u": "戌",
+      "rank": 2,
+      "all_candidates": [
+        {
+          "u": "戌",
+          "l": "癸",
+          "start": "丑",
+          "rank": 1,
+          "I": 1
+        },
+        {
+          "u": "午",
+          "l": "酉",
+          "start": "酉",
+          "rank": 2,
+          "I": 2
+        }
+      ],
+      "highest_rank_initials": [
+        "午"
+      ],
+      "highest_rank_transmissions": [
+        "午卯子"
+      ],
+      "unique": true,
+      "observed": "午卯子",
+      "model": "午卯子",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        109,
+        110,
+        111,
+        112,
+        113
+      ],
+      "column": 4
+    },
+    {
+      "key": "甲戌/2",
+      "day": "甲戌",
+      "d": 2,
+      "u": "辰",
+      "rank": 3,
+      "all_candidates": [
+        {
+          "u": "辰",
+          "l": "甲",
+          "start": "寅",
+          "rank": 3,
+          "I": 3
+        },
+        {
+          "u": "子",
+          "l": "戌",
+          "start": "戌",
+          "rank": 1,
+          "I": 1
+        }
+      ],
+      "highest_rank_initials": [
+        "辰"
+      ],
+      "highest_rank_transmissions": [
+        "辰午申"
+      ],
+      "unique": true,
+      "observed": "辰午申",
+      "model": "辰午申",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        119,
+        120,
+        121,
+        122,
+        123
+      ],
+      "column": 11
+    },
+    {
+      "key": "甲戌/10",
+      "day": "甲戌",
+      "d": 10,
+      "u": "子",
+      "rank": 3,
+      "all_candidates": [
+        {
+          "u": "戌",
+          "l": "子",
+          "start": "子",
+          "rank": 2,
+          "I": 2
+        },
+        {
+          "u": "午",
+          "l": "申",
+          "start": "申",
+          "rank": 3,
+          "I": 4
+        }
+      ],
+      "highest_rank_initials": [
+        "午"
+      ],
+      "highest_rank_transmissions": [
+        "午辰寅"
+      ],
+      "unique": true,
+      "observed": "午辰寅",
+      "model": "午辰寅",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        119,
+        120,
+        121,
+        122,
+        123
+      ],
+      "column": 3
+    },
+    {
+      "key": "乙亥/8",
+      "day": "乙亥",
+      "d": 8,
+      "u": "子",
+      "rank": 3,
+      "all_candidates": [
+        {
+          "u": "未",
+          "l": "亥",
+          "start": "亥",
+          "rank": 3,
+          "I": 4
+        },
+        {
+          "u": "卯",
+          "l": "未",
+          "start": "未",
+          "rank": 1,
+          "I": 4
+        }
+      ],
+      "highest_rank_initials": [
+        "未"
+      ],
+      "highest_rank_transmissions": [
+        "未卯亥"
+      ],
+      "unique": true,
+      "observed": "未卯亥",
+      "model": "未卯亥",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        129,
+        130,
+        131,
+        132,
+        133
+      ],
+      "column": 5
+    },
+    {
+      "key": "丙子/7",
+      "day": "丙子",
+      "d": 7,
+      "u": "子",
+      "rank": 3,
+      "all_candidates": [
+        {
+          "u": "子",
+          "l": "丙",
+          "start": "巳",
+          "rank": 3,
+          "I": 4
+        },
+        {
+          "u": "寅",
+          "l": "未",
+          "start": "未",
+          "rank": 1,
+          "I": 4
+        }
+      ],
+      "highest_rank_initials": [
+        "子"
+      ],
+      "highest_rank_transmissions": [
+        "子未寅"
+      ],
+      "unique": true,
+      "observed": "子未寅",
+      "model": "子未寅",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        139,
+        140,
+        141,
+        142,
+        143
+      ],
+      "column": 6
+    },
+    {
+      "key": "己卯/4",
+      "day": "己卯",
+      "d": 4,
+      "u": "亥",
+      "rank": 2,
+      "all_candidates": [
+        {
+          "u": "亥",
+          "l": "己",
+          "start": "未",
+          "rank": 1,
+          "I": 3
+        },
+        {
+          "u": "未",
+          "l": "卯",
+          "start": "卯",
+          "rank": 2,
+          "I": 2
+        },
+        {
+          "u": "亥",
+          "l": "未",
+          "start": "未",
+          "rank": 1,
+          "I": 3
+        }
+      ],
+      "highest_rank_initials": [
+        "未"
+      ],
+      "highest_rank_transmissions": [
+        "未亥卯"
+      ],
+      "unique": true,
+      "observed": "未亥卯",
+      "model": "亥卯未",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        169,
+        170,
+        171,
+        172,
+        173
+      ],
+      "column": 9
+    },
+    {
+      "key": "己卯/8",
+      "day": "己卯",
+      "d": 8,
+      "u": "卯",
+      "rank": 3,
+      "all_candidates": [
+        {
+          "u": "卯",
+          "l": "己",
+          "start": "未",
+          "rank": 1,
+          "I": 4
+        },
+        {
+          "u": "未",
+          "l": "亥",
+          "start": "亥",
+          "rank": 3,
+          "I": 4
+        }
+      ],
+      "highest_rank_initials": [
+        "未"
+      ],
+      "highest_rank_transmissions": [
+        "未卯亥"
+      ],
+      "unique": true,
+      "observed": "未卯亥",
+      "model": "未卯亥",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        169,
+        170,
+        171,
+        172,
+        173
+      ],
+      "column": 5
+    },
+    {
+      "key": "己卯/10",
+      "day": "己卯",
+      "d": 10,
+      "u": "巳",
+      "rank": 2,
+      "all_candidates": [
+        {
+          "u": "丑",
+          "l": "卯",
+          "start": "卯",
+          "rank": 2,
+          "I": 2
+        },
+        {
+          "u": "亥",
+          "l": "丑",
+          "start": "丑",
+          "rank": 1,
+          "I": 6
+        }
+      ],
+      "highest_rank_initials": [
+        "丑"
+      ],
+      "highest_rank_transmissions": [
+        "丑亥酉"
+      ],
+      "unique": true,
+      "observed": "丑亥酉",
+      "model": "亥酉未",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        169,
+        170,
+        171,
+        172,
+        173
+      ],
+      "column": 3
+    },
+    {
+      "key": "庚辰/2",
+      "day": "庚辰",
+      "d": 2,
+      "u": "戌",
+      "rank": 2,
+      "all_candidates": [
+        {
+          "u": "子",
+          "l": "戌",
+          "start": "戌",
+          "rank": 1,
+          "I": 1
+        },
+        {
+          "u": "申",
+          "l": "午",
+          "start": "午",
+          "rank": 2,
+          "I": 2
+        }
+      ],
+      "highest_rank_initials": [
+        "申"
+      ],
+      "highest_rank_transmissions": [
+        "申戌子"
+      ],
+      "unique": true,
+      "observed": "申戌子",
+      "model": "申戌子",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        179,
+        180,
+        181,
+        182,
+        183
+      ],
+      "column": 11
+    },
+    {
+      "key": "庚辰/7",
+      "day": "庚辰",
+      "d": 7,
+      "u": "卯",
+      "rank": 3,
+      "all_candidates": [
+        {
+          "u": "戌",
+          "l": "卯",
+          "start": "卯",
+          "rank": 2,
+          "I": 2
+        },
+        {
+          "u": "午",
+          "l": "亥",
+          "start": "亥",
+          "rank": 3,
+          "I": 4
+        }
+      ],
+      "highest_rank_initials": [
+        "午"
+      ],
+      "highest_rank_transmissions": [
+        "午丑申"
+      ],
+      "unique": true,
+      "observed": "午丑申",
+      "model": "午丑申",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        179,
+        180,
+        181,
+        182,
+        183
+      ],
+      "column": 6
+    },
+    {
+      "key": "庚辰/10",
+      "day": "庚辰",
+      "d": 10,
+      "u": "午",
+      "rank": 3,
+      "all_candidates": [
+        {
+          "u": "午",
+          "l": "庚",
+          "start": "申",
+          "rank": 3,
+          "I": 4
+        },
+        {
+          "u": "寅",
+          "l": "辰",
+          "start": "辰",
+          "rank": 1,
+          "I": 6
+        }
+      ],
+      "highest_rank_initials": [
+        "午"
+      ],
+      "highest_rank_transmissions": [
+        "午辰寅"
+      ],
+      "unique": true,
+      "observed": "午辰寅",
+      "model": "寅子戌",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        179,
+        180,
+        181,
+        182,
+        183
+      ],
+      "column": 3
+    },
+    {
+      "key": "辛巳/7",
+      "day": "辛巳",
+      "d": 7,
+      "u": "巳",
+      "rank": 2,
+      "all_candidates": [
+        {
+          "u": "巳",
+          "l": "辛",
+          "start": "戌",
+          "rank": 1,
+          "I": 1
+        },
+        {
+          "u": "未",
+          "l": "子",
+          "start": "子",
+          "rank": 2,
+          "I": 2
+        }
+      ],
+      "highest_rank_initials": [
+        "未"
+      ],
+      "highest_rank_transmissions": [
+        "未寅酉"
+      ],
+      "unique": true,
+      "observed": "未寅酉",
+      "model": "未寅酉",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        189,
+        190,
+        191,
+        192,
+        193
+      ],
+      "column": 6
+    },
+    {
+      "key": "癸未/4",
+      "day": "癸未",
+      "d": 4,
+      "u": "巳",
+      "rank": 3,
+      "all_candidates": [
+        {
+          "u": "巳",
+          "l": "癸",
+          "start": "丑",
+          "rank": 1,
+          "I": 1
+        },
+        {
+          "u": "酉",
+          "l": "巳",
+          "start": "巳",
+          "rank": 3,
+          "I": 4
+        },
+        {
+          "u": "亥",
+          "l": "未",
+          "start": "未",
+          "rank": 1,
+          "I": 3
+        }
+      ],
+      "highest_rank_initials": [
+        "酉"
+      ],
+      "highest_rank_transmissions": [
+        "酉丑巳"
+      ],
+      "unique": true,
+      "observed": "酉丑巳",
+      "model": "酉丑巳",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        209,
+        210,
+        211,
+        212,
+        213
+      ],
+      "column": 9
+    },
+    {
+      "key": "癸未/8",
+      "day": "癸未",
+      "d": 8,
+      "u": "酉",
+      "rank": 2,
+      "all_candidates": [
+        {
+          "u": "巳",
+          "l": "酉",
+          "start": "酉",
+          "rank": 2,
+          "I": 2
+        },
+        {
+          "u": "卯",
+          "l": "未",
+          "start": "未",
+          "rank": 1,
+          "I": 4
+        }
+      ],
+      "highest_rank_initials": [
+        "巳"
+      ],
+      "highest_rank_transmissions": [
+        "巳丑酉"
+      ],
+      "unique": true,
+      "observed": "巳丑酉",
+      "model": "卯亥未",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        209,
+        210,
+        211,
+        212,
+        213
+      ],
+      "column": 5
+    },
+    {
+      "key": "甲申/2",
+      "day": "甲申",
+      "d": 2,
+      "u": "辰",
+      "rank": 3,
+      "all_candidates": [
+        {
+          "u": "辰",
+          "l": "甲",
+          "start": "寅",
+          "rank": 3,
+          "I": 3
+        },
+        {
+          "u": "子",
+          "l": "戌",
+          "start": "戌",
+          "rank": 1,
+          "I": 1
+        }
+      ],
+      "highest_rank_initials": [
+        "辰"
+      ],
+      "highest_rank_transmissions": [
+        "辰午申"
+      ],
+      "unique": true,
+      "observed": "辰午申",
+      "model": "辰午申",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        219,
+        220,
+        221,
+        222,
+        223
+      ],
+      "column": 11
+    },
+    {
+      "key": "甲申/8",
+      "day": "甲申",
+      "d": 8,
+      "u": "戌",
+      "rank": 3,
+      "all_candidates": [
+        {
+          "u": "戌",
+          "l": "甲",
+          "start": "寅",
+          "rank": 3,
+          "I": 4
+        },
+        {
+          "u": "子",
+          "l": "辰",
+          "start": "辰",
+          "rank": 1,
+          "I": 5
+        }
+      ],
+      "highest_rank_initials": [
+        "戌"
+      ],
+      "highest_rank_transmissions": [
+        "戌午寅"
+      ],
+      "unique": true,
+      "observed": "戌午寅",
+      "model": "子申辰",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        219,
+        220,
+        221,
+        222,
+        223
+      ],
+      "column": 5
+    },
+    {
+      "key": "甲申/10",
+      "day": "甲申",
+      "d": 10,
+      "u": "子",
+      "rank": 3,
+      "all_candidates": [
+        {
+          "u": "戌",
+          "l": "子",
+          "start": "子",
+          "rank": 2,
+          "I": 2
+        },
+        {
+          "u": "午",
+          "l": "申",
+          "start": "申",
+          "rank": 3,
+          "I": 4
+        }
+      ],
+      "highest_rank_initials": [
+        "午"
+      ],
+      "highest_rank_transmissions": [
+        "午辰寅"
+      ],
+      "unique": true,
+      "observed": "午辰寅",
+      "model": "午辰寅",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        219,
+        220,
+        221,
+        222,
+        223
+      ],
+      "column": 3
+    },
+    {
+      "key": "丁亥/8",
+      "day": "丁亥",
+      "d": 8,
+      "u": "卯",
+      "rank": 3,
+      "all_candidates": [
+        {
+          "u": "未",
+          "l": "亥",
+          "start": "亥",
+          "rank": 3,
+          "I": 4
+        },
+        {
+          "u": "卯",
+          "l": "未",
+          "start": "未",
+          "rank": 1,
+          "I": 4
+        }
+      ],
+      "highest_rank_initials": [
+        "未"
+      ],
+      "highest_rank_transmissions": [
+        "未卯亥"
+      ],
+      "unique": true,
+      "observed": "未卯亥",
+      "model": "未卯亥",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        249,
+        250,
+        251,
+        252,
+        253
+      ],
+      "column": 5
+    },
+    {
+      "key": "戊子/9",
+      "day": "戊子",
+      "d": 9,
+      "u": "寅",
+      "rank": 3,
+      "all_candidates": [
+        {
+          "u": "寅",
+          "l": "戊",
+          "start": "巳",
+          "rank": 3,
+          "I": 5
+        },
+        {
+          "u": "午",
+          "l": "酉",
+          "start": "酉",
+          "rank": 2,
+          "I": 2
+        }
+      ],
+      "highest_rank_initials": [
+        "寅"
+      ],
+      "highest_rank_transmissions": [
+        "寅亥申"
+      ],
+      "unique": true,
+      "observed": "寅亥申",
+      "model": "寅亥申",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        259,
+        260,
+        261,
+        262,
+        263
+      ],
+      "column": 4
+    },
+    {
+      "key": "己丑/4",
+      "day": "己丑",
+      "d": 4,
+      "u": "亥",
+      "rank": 3,
+      "all_candidates": [
+        {
+          "u": "亥",
+          "l": "己",
+          "start": "未",
+          "rank": 1,
+          "I": 3
+        },
+        {
+          "u": "酉",
+          "l": "巳",
+          "start": "巳",
+          "rank": 3,
+          "I": 4
+        }
+      ],
+      "highest_rank_initials": [
+        "酉"
+      ],
+      "highest_rank_transmissions": [
+        "酉丑巳"
+      ],
+      "unique": true,
+      "observed": "酉丑巳",
+      "model": "酉丑巳",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        269,
+        270,
+        271,
+        272,
+        273
+      ],
+      "column": 9
+    },
+    {
+      "key": "己丑/8",
+      "day": "己丑",
+      "d": 8,
+      "u": "卯",
+      "rank": 2,
+      "all_candidates": [
+        {
+          "u": "卯",
+          "l": "己",
+          "start": "未",
+          "rank": 1,
+          "I": 4
+        },
+        {
+          "u": "巳",
+          "l": "酉",
+          "start": "酉",
+          "rank": 2,
+          "I": 2
+        }
+      ],
+      "highest_rank_initials": [
+        "巳"
+      ],
+      "highest_rank_transmissions": [
+        "巳丑酉"
+      ],
+      "unique": true,
+      "observed": "巳丑酉",
+      "model": "卯亥未",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        269,
+        270,
+        271,
+        272,
+        273
+      ],
+      "column": 5
+    },
+    {
+      "key": "庚寅/2",
+      "day": "庚寅",
+      "d": 2,
+      "u": "戌",
+      "rank": 3,
+      "all_candidates": [
+        {
+          "u": "子",
+          "l": "戌",
+          "start": "戌",
+          "rank": 1,
+          "I": 1
+        },
+        {
+          "u": "辰",
+          "l": "寅",
+          "start": "寅",
+          "rank": 3,
+          "I": 3
+        }
+      ],
+      "highest_rank_initials": [
+        "辰"
+      ],
+      "highest_rank_transmissions": [
+        "辰午申"
+      ],
+      "unique": true,
+      "observed": "辰午申",
+      "model": "辰午申",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        279,
+        280,
+        281,
+        282,
+        283
+      ],
+      "column": 11
+    },
+    {
+      "key": "庚寅/8",
+      "day": "庚寅",
+      "d": 8,
+      "u": "辰",
+      "rank": 3,
+      "all_candidates": [
+        {
+          "u": "子",
+          "l": "辰",
+          "start": "辰",
+          "rank": 1,
+          "I": 5
+        },
+        {
+          "u": "戌",
+          "l": "寅",
+          "start": "寅",
+          "rank": 3,
+          "I": 4
+        }
+      ],
+      "highest_rank_initials": [
+        "戌"
+      ],
+      "highest_rank_transmissions": [
+        "戌午寅"
+      ],
+      "unique": true,
+      "observed": "戌午寅",
+      "model": "子申辰",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": false,
+      "source_lines": [
+        279,
+        280,
+        281,
+        282,
+        283
+      ],
+      "column": 5
+    },
+    {
+      "key": "庚寅/10",
+      "day": "庚寅",
+      "d": 10,
+      "u": "午",
+      "rank": 3,
+      "all_candidates": [
+        {
+          "u": "午",
+          "l": "庚",
+          "start": "申",
+          "rank": 3,
+          "I": 4
+        },
+        {
+          "u": "戌",
+          "l": "子",
+          "start": "子",
+          "rank": 2,
+          "I": 2
+        }
+      ],
+      "highest_rank_initials": [
+        "午"
+      ],
+      "highest_rank_transmissions": [
+        "午辰寅"
+      ],
+      "unique": true,
+      "observed": "午辰寅",
+      "model": "午辰寅",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        279,
+        280,
+        281,
+        282,
+        283
+      ],
+      "column": 3
+    },
+    {
+      "key": "辛卯/4",
+      "day": "辛卯",
+      "d": 4,
+      "u": "寅",
+      "rank": 2,
+      "all_candidates": [
+        {
+          "u": "未",
+          "l": "卯",
+          "start": "卯",
+          "rank": 2,
+          "I": 2
+        },
+        {
+          "u": "亥",
+          "l": "未",
+          "start": "未",
+          "rank": 1,
+          "I": 3
+        }
+      ],
+      "highest_rank_initials": [
+        "未"
+      ],
+      "highest_rank_transmissions": [
+        "未亥卯"
+      ],
+      "unique": true,
+      "observed": "未亥卯",
+      "model": "亥卯未",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        289,
+        290,
+        291,
+        292,
+        293
+      ],
+      "column": 9
+    },
+    {
+      "key": "辛卯/10",
+      "day": "辛卯",
+      "d": 10,
+      "u": "申",
+      "rank": 2,
+      "all_candidates": [
+        {
+          "u": "丑",
+          "l": "卯",
+          "start": "卯",
+          "rank": 2,
+          "I": 2
+        },
+        {
+          "u": "亥",
+          "l": "丑",
+          "start": "丑",
+          "rank": 1,
+          "I": 6
+        }
+      ],
+      "highest_rank_initials": [
+        "丑"
+      ],
+      "highest_rank_transmissions": [
+        "丑亥酉"
+      ],
+      "unique": true,
+      "observed": "丑亥酉",
+      "model": "亥酉未",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        289,
+        290,
+        291,
+        292,
+        293
+      ],
+      "column": 3
+    },
+    {
+      "key": "癸巳/4",
+      "day": "癸巳",
+      "d": 4,
+      "u": "巳",
+      "rank": 3,
+      "all_candidates": [
+        {
+          "u": "巳",
+          "l": "癸",
+          "start": "丑",
+          "rank": 1,
+          "I": 1
+        },
+        {
+          "u": "酉",
+          "l": "巳",
+          "start": "巳",
+          "rank": 3,
+          "I": 4
+        }
+      ],
+      "highest_rank_initials": [
+        "酉"
+      ],
+      "highest_rank_transmissions": [
+        "酉丑巳"
+      ],
+      "unique": true,
+      "observed": "酉丑巳",
+      "model": "酉丑巳",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        309,
+        310,
+        311,
+        312,
+        313
+      ],
+      "column": 9
+    },
+    {
+      "key": "甲午/2",
+      "day": "甲午",
+      "d": 2,
+      "u": "辰",
+      "rank": 3,
+      "all_candidates": [
+        {
+          "u": "辰",
+          "l": "甲",
+          "start": "寅",
+          "rank": 3,
+          "I": 3
+        },
+        {
+          "u": "申",
+          "l": "午",
+          "start": "午",
+          "rank": 2,
+          "I": 2
+        }
+      ],
+      "highest_rank_initials": [
+        "辰"
+      ],
+      "highest_rank_transmissions": [
+        "辰午申"
+      ],
+      "unique": true,
+      "observed": "辰午申",
+      "model": "辰午申",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        319,
+        320,
+        321,
+        322,
+        323
+      ],
+      "column": 11
+    },
+    {
+      "key": "甲午/10",
+      "day": "甲午",
+      "d": 10,
+      "u": "子",
+      "rank": 2,
+      "all_candidates": [
+        {
+          "u": "戌",
+          "l": "子",
+          "start": "子",
+          "rank": 2,
+          "I": 2
+        },
+        {
+          "u": "寅",
+          "l": "辰",
+          "start": "辰",
+          "rank": 1,
+          "I": 6
+        }
+      ],
+      "highest_rank_initials": [
+        "戌"
+      ],
+      "highest_rank_transmissions": [
+        "戌申午"
+      ],
+      "unique": true,
+      "observed": "戌申午",
+      "model": "寅子戌",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        319,
+        320,
+        321,
+        322,
+        323
+      ],
+      "column": 3
+    },
+    {
+      "key": "丁酉/5",
+      "day": "丁酉",
+      "d": 5,
+      "u": "子",
+      "rank": 3,
+      "all_candidates": [
+        {
+          "u": "巳",
+          "l": "子",
+          "start": "子",
+          "rank": 2,
+          "I": 2
+        },
+        {
+          "u": "未",
+          "l": "寅",
+          "start": "寅",
+          "rank": 3,
+          "I": 4
+        }
+      ],
+      "highest_rank_initials": [
+        "未"
+      ],
+      "highest_rank_transmissions": [
+        "未子巳"
+      ],
+      "unique": true,
+      "observed": "未子巳",
+      "model": "未子巳",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": false,
+      "source_lines": [
+        349,
+        350,
+        351,
+        352,
+        353
+      ],
+      "column": 8
+    },
+    {
+      "key": "己亥/2",
+      "day": "己亥",
+      "d": 2,
+      "u": "酉",
+      "rank": 3,
+      "all_candidates": [
+        {
+          "u": "丑",
+          "l": "亥",
+          "start": "亥",
+          "rank": 3,
+          "I": 3
+        },
+        {
+          "u": "卯",
+          "l": "丑",
+          "start": "丑",
+          "rank": 1,
+          "I": 1
+        }
+      ],
+      "highest_rank_initials": [
+        "丑"
+      ],
+      "highest_rank_transmissions": [
+        "丑卯巳"
+      ],
+      "unique": true,
+      "observed": "丑卯巳",
+      "model": "丑卯巳",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        369,
+        370,
+        371,
+        372,
+        373
+      ],
+      "column": 11
+    },
+    {
+      "key": "己亥/4",
+      "day": "己亥",
+      "d": 4,
+      "u": "亥",
+      "rank": 2,
+      "all_candidates": [
+        {
+          "u": "亥",
+          "l": "己",
+          "start": "未",
+          "rank": 1,
+          "I": 3
+        },
+        {
+          "u": "未",
+          "l": "卯",
+          "start": "卯",
+          "rank": 2,
+          "I": 2
+        }
+      ],
+      "highest_rank_initials": [
+        "未"
+      ],
+      "highest_rank_transmissions": [
+        "未亥卯"
+      ],
+      "unique": true,
+      "observed": "未亥卯",
+      "model": "亥卯未",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        369,
+        370,
+        371,
+        372,
+        373
+      ],
+      "column": 9
+    },
+    {
+      "key": "己亥/8",
+      "day": "己亥",
+      "d": 8,
+      "u": "卯",
+      "rank": 3,
+      "all_candidates": [
+        {
+          "u": "卯",
+          "l": "己",
+          "start": "未",
+          "rank": 1,
+          "I": 4
+        },
+        {
+          "u": "未",
+          "l": "亥",
+          "start": "亥",
+          "rank": 3,
+          "I": 4
+        },
+        {
+          "u": "卯",
+          "l": "未",
+          "start": "未",
+          "rank": 1,
+          "I": 4
+        }
+      ],
+      "highest_rank_initials": [
+        "未"
+      ],
+      "highest_rank_transmissions": [
+        "未卯亥"
+      ],
+      "unique": true,
+      "observed": "未卯亥",
+      "model": "未卯亥",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        369,
+        370,
+        371,
+        372,
+        373
+      ],
+      "column": 5
+    },
+    {
+      "key": "庚子/2",
+      "day": "庚子",
+      "d": 2,
+      "u": "戌",
+      "rank": 3,
+      "all_candidates": [
+        {
+          "u": "子",
+          "l": "戌",
+          "start": "戌",
+          "rank": 1,
+          "I": 1
+        },
+        {
+          "u": "辰",
+          "l": "寅",
+          "start": "寅",
+          "rank": 3,
+          "I": 3
+        }
+      ],
+      "highest_rank_initials": [
+        "辰"
+      ],
+      "highest_rank_transmissions": [
+        "辰午申"
+      ],
+      "unique": true,
+      "observed": "辰午申",
+      "model": "辰午申",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        379,
+        380,
+        381,
+        382,
+        383
+      ],
+      "column": 11
+    },
+    {
+      "key": "庚子/10",
+      "day": "庚子",
+      "d": 10,
+      "u": "午",
+      "rank": 3,
+      "all_candidates": [
+        {
+          "u": "午",
+          "l": "庚",
+          "start": "申",
+          "rank": 3,
+          "I": 4
+        },
+        {
+          "u": "戌",
+          "l": "子",
+          "start": "子",
+          "rank": 2,
+          "I": 2
+        }
+      ],
+      "highest_rank_initials": [
+        "午"
+      ],
+      "highest_rank_transmissions": [
+        "午辰寅"
+      ],
+      "unique": true,
+      "observed": "午辰寅",
+      "model": "午辰寅",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        379,
+        380,
+        381,
+        382,
+        383
+      ],
+      "column": 3
+    },
+    {
+      "key": "癸卯/4",
+      "day": "癸卯",
+      "d": 4,
+      "u": "巳",
+      "rank": 3,
+      "all_candidates": [
+        {
+          "u": "巳",
+          "l": "癸",
+          "start": "丑",
+          "rank": 1,
+          "I": 1
+        },
+        {
+          "u": "酉",
+          "l": "巳",
+          "start": "巳",
+          "rank": 3,
+          "I": 4
+        },
+        {
+          "u": "未",
+          "l": "卯",
+          "start": "卯",
+          "rank": 2,
+          "I": 2
+        },
+        {
+          "u": "亥",
+          "l": "未",
+          "start": "未",
+          "rank": 1,
+          "I": 3
+        }
+      ],
+      "highest_rank_initials": [
+        "酉"
+      ],
+      "highest_rank_transmissions": [
+        "酉丑巳"
+      ],
+      "unique": true,
+      "observed": "酉丑巳",
+      "model": "酉丑巳",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        409,
+        410,
+        411,
+        412,
+        413
+      ],
+      "column": 9
+    },
+    {
+      "key": "癸卯/8",
+      "day": "癸卯",
+      "d": 8,
+      "u": "酉",
+      "rank": 3,
+      "all_candidates": [
+        {
+          "u": "巳",
+          "l": "酉",
+          "start": "酉",
+          "rank": 2,
+          "I": 2
+        },
+        {
+          "u": "未",
+          "l": "亥",
+          "start": "亥",
+          "rank": 3,
+          "I": 4
+        }
+      ],
+      "highest_rank_initials": [
+        "未"
+      ],
+      "highest_rank_transmissions": [
+        "未卯亥"
+      ],
+      "unique": true,
+      "observed": "未卯亥",
+      "model": "未卯亥",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        409,
+        410,
+        411,
+        412,
+        413
+      ],
+      "column": 5
+    },
+    {
+      "key": "癸卯/10",
+      "day": "癸卯",
+      "d": 10,
+      "u": "亥",
+      "rank": 2,
+      "all_candidates": [
+        {
+          "u": "丑",
+          "l": "卯",
+          "start": "卯",
+          "rank": 2,
+          "I": 2
+        },
+        {
+          "u": "亥",
+          "l": "丑",
+          "start": "丑",
+          "rank": 1,
+          "I": 6
+        }
+      ],
+      "highest_rank_initials": [
+        "丑"
+      ],
+      "highest_rank_transmissions": [
+        "丑亥酉"
+      ],
+      "unique": true,
+      "observed": "丑亥酉",
+      "model": "亥酉未",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        409,
+        410,
+        411,
+        412,
+        413
+      ],
+      "column": 3
+    },
+    {
+      "key": "甲辰/2",
+      "day": "甲辰",
+      "d": 2,
+      "u": "辰",
+      "rank": 3,
+      "all_candidates": [
+        {
+          "u": "辰",
+          "l": "甲",
+          "start": "寅",
+          "rank": 3,
+          "I": 3
+        },
+        {
+          "u": "申",
+          "l": "午",
+          "start": "午",
+          "rank": 2,
+          "I": 2
+        }
+      ],
+      "highest_rank_initials": [
+        "辰"
+      ],
+      "highest_rank_transmissions": [
+        "辰午申"
+      ],
+      "unique": true,
+      "observed": "辰午申",
+      "model": "辰午申",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        419,
+        420,
+        421,
+        422,
+        423
+      ],
+      "column": 11
+    },
+    {
+      "key": "甲辰/5",
+      "day": "甲辰",
+      "d": 5,
+      "u": "未",
+      "rank": 2,
+      "all_candidates": [
+        {
+          "u": "子",
+          "l": "未",
+          "start": "未",
+          "rank": 1,
+          "I": 3
+        },
+        {
+          "u": "寅",
+          "l": "酉",
+          "start": "酉",
+          "rank": 2,
+          "I": 2
+        }
+      ],
+      "highest_rank_initials": [
+        "寅"
+      ],
+      "highest_rank_transmissions": [
+        "寅未子"
+      ],
+      "unique": true,
+      "observed": "寅未子",
+      "model": "子巳戌",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        419,
+        420,
+        421,
+        422,
+        423
+      ],
+      "column": 8
+    },
+    {
+      "key": "甲辰/8",
+      "day": "甲辰",
+      "d": 8,
+      "u": "戌",
+      "rank": 3,
+      "all_candidates": [
+        {
+          "u": "戌",
+          "l": "甲",
+          "start": "寅",
+          "rank": 3,
+          "I": 4
+        },
+        {
+          "u": "子",
+          "l": "辰",
+          "start": "辰",
+          "rank": 1,
+          "I": 5
+        }
+      ],
+      "highest_rank_initials": [
+        "戌"
+      ],
+      "highest_rank_transmissions": [
+        "戌午寅"
+      ],
+      "unique": true,
+      "observed": "戌午寅",
+      "model": "子申辰",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        419,
+        420,
+        421,
+        422,
+        423
+      ],
+      "column": 5
+    },
+    {
+      "key": "甲辰/10",
+      "day": "甲辰",
+      "d": 10,
+      "u": "子",
+      "rank": 2,
+      "all_candidates": [
+        {
+          "u": "戌",
+          "l": "子",
+          "start": "子",
+          "rank": 2,
+          "I": 2
+        },
+        {
+          "u": "寅",
+          "l": "辰",
+          "start": "辰",
+          "rank": 1,
+          "I": 6
+        }
+      ],
+      "highest_rank_initials": [
+        "戌"
+      ],
+      "highest_rank_transmissions": [
+        "戌申午"
+      ],
+      "unique": true,
+      "observed": "戌申午",
+      "model": "寅子戌",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        419,
+        420,
+        421,
+        422,
+        423
+      ],
+      "column": 3
+    },
+    {
+      "key": "戊申/7",
+      "day": "戊申",
+      "d": 7,
+      "u": "子",
+      "rank": 3,
+      "all_candidates": [
+        {
+          "u": "子",
+          "l": "戊",
+          "start": "巳",
+          "rank": 3,
+          "I": 4
+        },
+        {
+          "u": "戌",
+          "l": "卯",
+          "start": "卯",
+          "rank": 2,
+          "I": 2
+        }
+      ],
+      "highest_rank_initials": [
+        "子"
+      ],
+      "highest_rank_transmissions": [
+        "子未寅"
+      ],
+      "unique": true,
+      "observed": "子未寅",
+      "model": "子未寅",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        459,
+        460,
+        461,
+        462,
+        463
+      ],
+      "column": 6
+    },
+    {
+      "key": "己酉/5",
+      "day": "己酉",
+      "d": 5,
+      "u": "子",
+      "rank": 3,
+      "all_candidates": [
+        {
+          "u": "巳",
+          "l": "子",
+          "start": "子",
+          "rank": 2,
+          "I": 2
+        },
+        {
+          "u": "未",
+          "l": "寅",
+          "start": "寅",
+          "rank": 3,
+          "I": 4
+        }
+      ],
+      "highest_rank_initials": [
+        "未"
+      ],
+      "highest_rank_transmissions": [
+        "未子巳"
+      ],
+      "unique": true,
+      "observed": "未子巳",
+      "model": "未子巳",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        469,
+        470,
+        471,
+        472,
+        473
+      ],
+      "column": 8
+    },
+    {
+      "key": "己酉/8",
+      "day": "己酉",
+      "d": 8,
+      "u": "卯",
+      "rank": 2,
+      "all_candidates": [
+        {
+          "u": "卯",
+          "l": "己",
+          "start": "未",
+          "rank": 1,
+          "I": 4
+        },
+        {
+          "u": "巳",
+          "l": "酉",
+          "start": "酉",
+          "rank": 2,
+          "I": 2
+        }
+      ],
+      "highest_rank_initials": [
+        "巳"
+      ],
+      "highest_rank_transmissions": [
+        "巳丑酉"
+      ],
+      "unique": true,
+      "observed": "巳丑酉",
+      "model": "卯亥未",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        469,
+        470,
+        471,
+        472,
+        473
+      ],
+      "column": 5
+    },
+    {
+      "key": "庚戌/4",
+      "day": "庚戌",
+      "d": 4,
+      "u": "子",
+      "rank": 2,
+      "all_candidates": [
+        {
+          "u": "辰",
+          "l": "子",
+          "start": "子",
+          "rank": 2,
+          "I": 2
+        },
+        {
+          "u": "寅",
+          "l": "戌",
+          "start": "戌",
+          "rank": 1,
+          "I": 2
+        }
+      ],
+      "highest_rank_initials": [
+        "辰"
+      ],
+      "highest_rank_transmissions": [
+        "辰申子"
+      ],
+      "unique": true,
+      "observed": "辰申子",
+      "model": "辰申子",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        479,
+        480,
+        481,
+        482,
+        483
+      ],
+      "column": 9
+    },
+    {
+      "key": "辛亥/2",
+      "day": "辛亥",
+      "d": 2,
+      "u": "子",
+      "rank": 3,
+      "all_candidates": [
+        {
+          "u": "丑",
+          "l": "亥",
+          "start": "亥",
+          "rank": 3,
+          "I": 3
+        },
+        {
+          "u": "卯",
+          "l": "丑",
+          "start": "丑",
+          "rank": 1,
+          "I": 1
+        }
+      ],
+      "highest_rank_initials": [
+        "丑"
+      ],
+      "highest_rank_transmissions": [
+        "丑卯巳"
+      ],
+      "unique": true,
+      "observed": "丑卯巳",
+      "model": "丑卯巳",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        489,
+        490,
+        491,
+        492,
+        493
+      ],
+      "column": 11
+    },
+    {
+      "key": "辛亥/8",
+      "day": "辛亥",
+      "d": 8,
+      "u": "午",
+      "rank": 3,
+      "all_candidates": [
+        {
+          "u": "未",
+          "l": "亥",
+          "start": "亥",
+          "rank": 3,
+          "I": 4
+        },
+        {
+          "u": "卯",
+          "l": "未",
+          "start": "未",
+          "rank": 1,
+          "I": 4
+        }
+      ],
+      "highest_rank_initials": [
+        "未"
+      ],
+      "highest_rank_transmissions": [
+        "未卯亥"
+      ],
+      "unique": true,
+      "observed": "未卯亥",
+      "model": "未卯亥",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        489,
+        490,
+        491,
+        492,
+        493
+      ],
+      "column": 5
+    },
+    {
+      "key": "壬子/8",
+      "day": "壬子",
+      "d": 8,
+      "u": "未",
+      "rank": 3,
+      "all_candidates": [
+        {
+          "u": "未",
+          "l": "壬",
+          "start": "亥",
+          "rank": 3,
+          "I": 4
+        },
+        {
+          "u": "卯",
+          "l": "未",
+          "start": "未",
+          "rank": 1,
+          "I": 4
+        }
+      ],
+      "highest_rank_initials": [
+        "未"
+      ],
+      "highest_rank_transmissions": [
+        "未卯亥"
+      ],
+      "unique": true,
+      "observed": "未卯亥",
+      "model": "未卯亥",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": false,
+      "source_lines": [
+        499,
+        500,
+        501,
+        502,
+        503
+      ],
+      "column": 5
+    },
+    {
+      "key": "癸丑/4",
+      "day": "癸丑",
+      "d": 4,
+      "u": "巳",
+      "rank": 3,
+      "all_candidates": [
+        {
+          "u": "巳",
+          "l": "癸",
+          "start": "丑",
+          "rank": 1,
+          "I": 1
+        },
+        {
+          "u": "酉",
+          "l": "巳",
+          "start": "巳",
+          "rank": 3,
+          "I": 4
+        }
+      ],
+      "highest_rank_initials": [
+        "酉"
+      ],
+      "highest_rank_transmissions": [
+        "酉丑巳"
+      ],
+      "unique": true,
+      "observed": "酉丑巳",
+      "model": "酉丑巳",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        509,
+        510,
+        511,
+        512,
+        513
+      ],
+      "column": 9
+    },
+    {
+      "key": "乙卯/3",
+      "day": "乙卯",
+      "d": 3,
+      "u": "未",
+      "rank": 2,
+      "all_candidates": [
+        {
+          "u": "未",
+          "l": "乙",
+          "start": "辰",
+          "rank": 1,
+          "I": 1
+        },
+        {
+          "u": "酉",
+          "l": "午",
+          "start": "午",
+          "rank": 2,
+          "I": 2
+        }
+      ],
+      "highest_rank_initials": [
+        "酉"
+      ],
+      "highest_rank_transmissions": [
+        "酉子卯"
+      ],
+      "unique": true,
+      "observed": "酉子卯",
+      "model": "酉子卯",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        529,
+        530,
+        531,
+        532,
+        533
+      ],
+      "column": 10
+    },
+    {
+      "key": "乙卯/4",
+      "day": "乙卯",
+      "d": 4,
+      "u": "申",
+      "rank": 2,
+      "all_candidates": [
+        {
+          "u": "未",
+          "l": "卯",
+          "start": "卯",
+          "rank": 2,
+          "I": 2
+        },
+        {
+          "u": "亥",
+          "l": "未",
+          "start": "未",
+          "rank": 1,
+          "I": 3
+        }
+      ],
+      "highest_rank_initials": [
+        "未"
+      ],
+      "highest_rank_transmissions": [
+        "未亥卯"
+      ],
+      "unique": true,
+      "observed": "未亥卯",
+      "model": "亥卯未",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        529,
+        530,
+        531,
+        532,
+        533
+      ],
+      "column": 9
+    },
+    {
+      "key": "乙卯/7",
+      "day": "乙卯",
+      "d": 7,
+      "u": "亥",
+      "rank": 3,
+      "all_candidates": [
+        {
+          "u": "午",
+          "l": "亥",
+          "start": "亥",
+          "rank": 3,
+          "I": 4
+        },
+        {
+          "u": "戌",
+          "l": "卯",
+          "start": "卯",
+          "rank": 2,
+          "I": 2
+        }
+      ],
+      "highest_rank_initials": [
+        "午"
+      ],
+      "highest_rank_transmissions": [
+        "午丑申"
+      ],
+      "unique": true,
+      "observed": "戌巳子",
+      "model": "午丑申",
+      "compatible": false,
+      "full_trans_compatible": false,
+      "lesson_match": true,
+      "source_lines": [
+        529,
+        530,
+        531,
+        532,
+        533
+      ],
+      "column": 6
+    },
+    {
+      "key": "乙卯/10",
+      "day": "乙卯",
+      "d": 10,
+      "u": "寅",
+      "rank": 2,
+      "all_candidates": [
+        {
+          "u": "丑",
+          "l": "卯",
+          "start": "卯",
+          "rank": 2,
+          "I": 2
+        },
+        {
+          "u": "亥",
+          "l": "丑",
+          "start": "丑",
+          "rank": 1,
+          "I": 6
+        }
+      ],
+      "highest_rank_initials": [
+        "丑"
+      ],
+      "highest_rank_transmissions": [
+        "丑亥酉"
+      ],
+      "unique": true,
+      "observed": "丑亥酉",
+      "model": "亥酉未",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        529,
+        530,
+        531,
+        532,
+        533
+      ],
+      "column": 3
+    },
+    {
+      "key": "丁巳/7",
+      "day": "丁巳",
+      "d": 7,
+      "u": "寅",
+      "rank": 3,
+      "all_candidates": [
+        {
+          "u": "酉",
+          "l": "寅",
+          "start": "寅",
+          "rank": 3,
+          "I": 4
+        },
+        {
+          "u": "未",
+          "l": "子",
+          "start": "子",
+          "rank": 2,
+          "I": 2
+        }
+      ],
+      "highest_rank_initials": [
+        "酉"
+      ],
+      "highest_rank_transmissions": [
+        "酉辰亥"
+      ],
+      "unique": true,
+      "observed": "酉辰亥",
+      "model": "酉辰亥",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        549,
+        550,
+        551,
+        552,
+        553
+      ],
+      "column": 6
+    },
+    {
+      "key": "辛酉/5",
+      "day": "辛酉",
+      "d": 5,
+      "u": "卯",
+      "rank": 3,
+      "all_candidates": [
+        {
+          "u": "卯",
+          "l": "辛",
+          "start": "戌",
+          "rank": 1,
+          "I": 1
+        },
+        {
+          "u": "未",
+          "l": "寅",
+          "start": "寅",
+          "rank": 3,
+          "I": 4
+        }
+      ],
+      "highest_rank_initials": [
+        "未"
+      ],
+      "highest_rank_transmissions": [
+        "未子巳"
+      ],
+      "unique": true,
+      "observed": "未子巳",
+      "model": "未子巳",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        589,
+        590,
+        591,
+        592,
+        593
+      ],
+      "column": 8
+    },
+    {
+      "key": "壬戌/5",
+      "day": "壬戌",
+      "d": 5,
+      "u": "辰",
+      "rank": 3,
+      "all_candidates": [
+        {
+          "u": "辰",
+          "l": "壬",
+          "start": "亥",
+          "rank": 3,
+          "I": 4
+        },
+        {
+          "u": "申",
+          "l": "卯",
+          "start": "卯",
+          "rank": 2,
+          "I": 2
+        }
+      ],
+      "highest_rank_initials": [
+        "辰"
+      ],
+      "highest_rank_transmissions": [
+        "辰酉寅"
+      ],
+      "unique": true,
+      "observed": "辰酉寅",
+      "model": "辰酉寅",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        599,
+        600,
+        601,
+        602,
+        603
+      ],
+      "column": 8
+    },
+    {
+      "key": "壬戌/8",
+      "day": "壬戌",
+      "d": 8,
+      "u": "未",
+      "rank": 3,
+      "all_candidates": [
+        {
+          "u": "未",
+          "l": "壬",
+          "start": "亥",
+          "rank": 3,
+          "I": 4
+        },
+        {
+          "u": "卯",
+          "l": "未",
+          "start": "未",
+          "rank": 1,
+          "I": 4
+        }
+      ],
+      "highest_rank_initials": [
+        "未"
+      ],
+      "highest_rank_transmissions": [
+        "未卯亥"
+      ],
+      "unique": true,
+      "observed": "未卯亥",
+      "model": "未卯亥",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        599,
+        600,
+        601,
+        602,
+        603
+      ],
+      "column": 5
+    },
+    {
+      "key": "癸亥/2",
+      "day": "癸亥",
+      "d": 2,
+      "u": "卯",
+      "rank": 3,
+      "all_candidates": [
+        {
+          "u": "丑",
+          "l": "亥",
+          "start": "亥",
+          "rank": 3,
+          "I": 3
+        },
+        {
+          "u": "卯",
+          "l": "丑",
+          "start": "丑",
+          "rank": 1,
+          "I": 1
+        }
+      ],
+      "highest_rank_initials": [
+        "丑"
+      ],
+      "highest_rank_transmissions": [
+        "丑卯巳"
+      ],
+      "unique": true,
+      "observed": "丑卯巳",
+      "model": "丑卯巳",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        609,
+        610,
+        611,
+        612,
+        613
+      ],
+      "column": 11
+    },
+    {
+      "key": "癸亥/4",
+      "day": "癸亥",
+      "d": 4,
+      "u": "巳",
+      "rank": 3,
+      "all_candidates": [
+        {
+          "u": "巳",
+          "l": "癸",
+          "start": "丑",
+          "rank": 1,
+          "I": 1
+        },
+        {
+          "u": "酉",
+          "l": "巳",
+          "start": "巳",
+          "rank": 3,
+          "I": 4
+        },
+        {
+          "u": "未",
+          "l": "卯",
+          "start": "卯",
+          "rank": 2,
+          "I": 2
+        }
+      ],
+      "highest_rank_initials": [
+        "酉"
+      ],
+      "highest_rank_transmissions": [
+        "酉丑巳"
+      ],
+      "unique": true,
+      "observed": "酉丑巳",
+      "model": "酉丑巳",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        609,
+        610,
+        611,
+        612,
+        613
+      ],
+      "column": 9
+    },
+    {
+      "key": "癸亥/8",
+      "day": "癸亥",
+      "d": 8,
+      "u": "酉",
+      "rank": 3,
+      "all_candidates": [
+        {
+          "u": "巳",
+          "l": "酉",
+          "start": "酉",
+          "rank": 2,
+          "I": 2
+        },
+        {
+          "u": "未",
+          "l": "亥",
+          "start": "亥",
+          "rank": 3,
+          "I": 4
+        },
+        {
+          "u": "卯",
+          "l": "未",
+          "start": "未",
+          "rank": 1,
+          "I": 4
+        }
+      ],
+      "highest_rank_initials": [
+        "未"
+      ],
+      "highest_rank_transmissions": [
+        "未卯亥"
+      ],
+      "unique": true,
+      "observed": "未卯亥",
+      "model": "未卯亥",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        609,
+        610,
+        611,
+        612,
+        613
+      ],
+      "column": 5
+    },
+    {
+      "key": "甲子/6",
+      "day": "甲子",
+      "d": 6,
+      "u": "申",
+      "rank": 3,
+      "all_candidates": [
+        {
+          "u": "寅",
+          "l": "申",
+          "start": "申",
+          "rank": 3,
+          "I": 4
+        },
+        {
+          "u": "午",
+          "l": "子",
+          "start": "子",
+          "rank": 2,
+          "I": 2
+        }
+      ],
+      "highest_rank_initials": [
+        "寅"
+      ],
+      "highest_rank_transmissions": [
+        "寅申寅"
+      ],
+      "unique": true,
+      "observed": "寅申寅",
+      "model": "寅申寅",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "column": 7
+    },
+    {
+      "key": "戊辰/6",
+      "day": "戊辰",
+      "d": 6,
+      "u": "亥",
+      "rank": 3,
+      "all_candidates": [
+        {
+          "u": "亥",
+          "l": "戊",
+          "start": "巳",
+          "rank": 3,
+          "I": 4
+        },
+        {
+          "u": "巳",
+          "l": "亥",
+          "start": "亥",
+          "rank": 3,
+          "I": 4
+        }
+      ],
+      "highest_rank_initials": [
+        "亥",
+        "巳"
+      ],
+      "highest_rank_transmissions": [
+        "亥巳亥",
+        "巳亥巳"
+      ],
+      "unique": false,
+      "observed": "巳亥巳",
+      "model": "亥巳亥",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        59,
+        60,
+        61,
+        62,
+        63
+      ],
+      "column": 7
+    },
+    {
+      "key": "庚午/6",
+      "day": "庚午",
+      "d": 6,
+      "u": "寅",
+      "rank": 3,
+      "all_candidates": [
+        {
+          "u": "寅",
+          "l": "庚",
+          "start": "申",
+          "rank": 3,
+          "I": 4
+        },
+        {
+          "u": "午",
+          "l": "子",
+          "start": "子",
+          "rank": 2,
+          "I": 2
+        }
+      ],
+      "highest_rank_initials": [
+        "寅"
+      ],
+      "highest_rank_transmissions": [
+        "寅申寅"
+      ],
+      "unique": true,
+      "observed": "寅申寅",
+      "model": "寅申寅",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        79,
+        80,
+        81,
+        82,
+        83
+      ],
+      "column": 7
+    },
+    {
+      "key": "甲午/6",
+      "day": "甲午",
+      "d": 6,
+      "u": "申",
+      "rank": 3,
+      "all_candidates": [
+        {
+          "u": "寅",
+          "l": "申",
+          "start": "申",
+          "rank": 3,
+          "I": 4
+        },
+        {
+          "u": "午",
+          "l": "子",
+          "start": "子",
+          "rank": 2,
+          "I": 2
+        }
+      ],
+      "highest_rank_initials": [
+        "寅"
+      ],
+      "highest_rank_transmissions": [
+        "寅申寅"
+      ],
+      "unique": true,
+      "observed": "申寅申",
+      "model": "寅申寅",
+      "compatible": false,
+      "full_trans_compatible": false,
+      "lesson_match": true,
+      "source_lines": [
+        319,
+        320,
+        321,
+        322,
+        323
+      ],
+      "column": 7
+    },
+    {
+      "key": "戊戌/6",
+      "day": "戊戌",
+      "d": 6,
+      "u": "亥",
+      "rank": 3,
+      "all_candidates": [
+        {
+          "u": "亥",
+          "l": "戊",
+          "start": "巳",
+          "rank": 3,
+          "I": 4
+        },
+        {
+          "u": "巳",
+          "l": "亥",
+          "start": "亥",
+          "rank": 3,
+          "I": 4
+        }
+      ],
+      "highest_rank_initials": [
+        "亥",
+        "巳"
+      ],
+      "highest_rank_transmissions": [
+        "亥巳亥",
+        "巳亥巳"
+      ],
+      "unique": false,
+      "observed": "巳亥巳",
+      "model": "亥巳亥",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": false,
+      "source_lines": [
+        359,
+        360,
+        361,
+        362,
+        363
+      ],
+      "column": 7
+    },
+    {
+      "key": "庚子/6",
+      "day": "庚子",
+      "d": 6,
+      "u": "寅",
+      "rank": 3,
+      "all_candidates": [
+        {
+          "u": "寅",
+          "l": "庚",
+          "start": "申",
+          "rank": 3,
+          "I": 4
+        },
+        {
+          "u": "午",
+          "l": "子",
+          "start": "子",
+          "rank": 2,
+          "I": 2
+        }
+      ],
+      "highest_rank_initials": [
+        "寅"
+      ],
+      "highest_rank_transmissions": [
+        "寅申寅"
+      ],
+      "unique": true,
+      "observed": "寅申寅",
+      "model": "寅申寅",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        379,
+        380,
+        381,
+        382,
+        383
+      ],
+      "column": 7
+    }
+  ],
+  "exceptions": [
+    {
+      "key": "乙卯/7",
+      "day": "乙卯",
+      "d": 7,
+      "u": "亥",
+      "rank": 3,
+      "all_candidates": [
+        {
+          "u": "午",
+          "l": "亥",
+          "start": "亥",
+          "rank": 3,
+          "I": 4
+        },
+        {
+          "u": "戌",
+          "l": "卯",
+          "start": "卯",
+          "rank": 2,
+          "I": 2
+        }
+      ],
+      "highest_rank_initials": [
+        "午"
+      ],
+      "highest_rank_transmissions": [
+        "午丑申"
+      ],
+      "unique": true,
+      "observed": "戌巳子",
+      "model": "午丑申",
+      "compatible": false,
+      "full_trans_compatible": false,
+      "lesson_match": true,
+      "source_lines": [
+        529,
+        530,
+        531,
+        532,
+        533
+      ],
+      "column": 6
+    },
+    {
+      "key": "甲午/6",
+      "day": "甲午",
+      "d": 6,
+      "u": "申",
+      "rank": 3,
+      "all_candidates": [
+        {
+          "u": "寅",
+          "l": "申",
+          "start": "申",
+          "rank": 3,
+          "I": 4
+        },
+        {
+          "u": "午",
+          "l": "子",
+          "start": "子",
+          "rank": 2,
+          "I": 2
+        }
+      ],
+      "highest_rank_initials": [
+        "寅"
+      ],
+      "highest_rank_transmissions": [
+        "寅申寅"
+      ],
+      "unique": true,
+      "observed": "申寅申",
+      "model": "寅申寅",
+      "compatible": false,
+      "full_trans_compatible": false,
+      "lesson_match": true,
+      "source_lines": [
+        319,
+        320,
+        321,
+        322,
+        323
+      ],
+      "column": 7
+    }
+  ],
+  "ties": [
+    {
+      "key": "戊辰/7",
+      "day": "戊辰",
+      "d": 7,
+      "u": "子",
+      "rank": 3,
+      "all_candidates": [
+        {
+          "u": "子",
+          "l": "戊",
+          "start": "巳",
+          "rank": 3,
+          "I": 4
+        },
+        {
+          "u": "午",
+          "l": "亥",
+          "start": "亥",
+          "rank": 3,
+          "I": 4
+        }
+      ],
+      "highest_rank_initials": [
+        "子",
+        "午"
+      ],
+      "highest_rank_transmissions": [
+        "子未寅",
+        "午丑申"
+      ],
+      "unique": false,
+      "observed": "子未寅",
+      "model": "子未寅",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        59,
+        60,
+        61,
+        62,
+        63
+      ],
+      "column": 6
+    },
+    {
+      "key": "戊辰/6",
+      "day": "戊辰",
+      "d": 6,
+      "u": "亥",
+      "rank": 3,
+      "all_candidates": [
+        {
+          "u": "亥",
+          "l": "戊",
+          "start": "巳",
+          "rank": 3,
+          "I": 4
+        },
+        {
+          "u": "巳",
+          "l": "亥",
+          "start": "亥",
+          "rank": 3,
+          "I": 4
+        }
+      ],
+      "highest_rank_initials": [
+        "亥",
+        "巳"
+      ],
+      "highest_rank_transmissions": [
+        "亥巳亥",
+        "巳亥巳"
+      ],
+      "unique": false,
+      "observed": "巳亥巳",
+      "model": "亥巳亥",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": true,
+      "source_lines": [
+        59,
+        60,
+        61,
+        62,
+        63
+      ],
+      "column": 7
+    },
+    {
+      "key": "戊戌/6",
+      "day": "戊戌",
+      "d": 6,
+      "u": "亥",
+      "rank": 3,
+      "all_candidates": [
+        {
+          "u": "亥",
+          "l": "戊",
+          "start": "巳",
+          "rank": 3,
+          "I": 4
+        },
+        {
+          "u": "巳",
+          "l": "亥",
+          "start": "亥",
+          "rank": 3,
+          "I": 4
+        }
+      ],
+      "highest_rank_initials": [
+        "亥",
+        "巳"
+      ],
+      "highest_rank_transmissions": [
+        "亥巳亥",
+        "巳亥巳"
+      ],
+      "unique": false,
+      "observed": "巳亥巳",
+      "model": "亥巳亥",
+      "compatible": true,
+      "full_trans_compatible": true,
+      "lesson_match": false,
+      "source_lines": [
+        359,
+        360,
+        361,
+        362,
+        363
+      ],
+      "column": 7
+    }
+  ],
+  "limits": "Compatibility with the electronic table is not historical original collation or predictive accuracy. 77 other keys were not newly read in this turn. Do not train or change the production algorithm from these observations."
+}
