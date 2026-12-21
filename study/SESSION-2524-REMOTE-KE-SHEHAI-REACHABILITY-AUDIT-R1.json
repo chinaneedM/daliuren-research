@@ -1,0 +1,5079 @@
+{
+  "schema": "DLR_REMOTE_KE_SHEHAI_REACHABILITY_AUDIT_R1",
+  "basis_head": "62c0985427a8bfe9424e6df1b66d771fe47eaae3",
+  "accessed": "2026-12-21",
+  "scope": "Regenerated 60 days ×12 offsets from explicit branch/stem element arrays and standard lodging. Exclude D0/D6 before ordinary remote rules; direct ke precedence, no-ke bazhuan exclusion, three upper gods, incoming before outgoing, distinct deity deduplication, same parity if available. Finite model reachability, not an assertion of every historical system.",
+  "sources": [
+    {
+      "url": "https://www.scribd.com/document/744420503/张鋐-大六壬说约",
+      "lines": [
+        81,
+        84,
+        87,
+        88,
+        118,
+        119,
+        162,
+        163,
+        164,
+        165,
+        166,
+        175,
+        176,
+        177,
+        179,
+        187,
+        189
+      ],
+      "grade": "CURRENT_DIRECT_ELECTRONIC_TEXT_READ",
+      "note": "寄宫五行及阴阳、遥克先克干、比后俱比俱不比依涉害、八专无克不取遥克；壬辰寅时巳将、壬申亥时寅将两例。"
+    },
+    {
+      "url": "https://zh.wikisource.org/wiki/六壬大全/7",
+      "lines": [
+        562,
+        588,
+        590,
+        593,
+        599,
+        601,
+        609,
+        615,
+        617,
+        619,
+        634
+      ],
+      "grade": "CURRENT_DIRECT_ELECTRONIC_TEXT_READ",
+      "note": "订讹遥克克多论比、涉害论深；观月经蒿矢俱比俱不比先举，与订讹表述不同，不强行调和。"
+    },
+    {
+      "url": "https://shuyuan.zhiming.life/read/大六壬指南/3",
+      "lines": [
+        41,
+        43
+      ],
+      "grade": "CURRENT_DIRECT_ELECTRONIC_TEXT_READ",
+      "note": "日干与二三四课上神、先神克干、二克比用，未在此段明列比后仍并列。网页含现代注，未核古本。"
+    }
+  ],
+  "metrics": {
+    "enumerated": 720,
+    "special": 120,
+    "direct": 494,
+    "no_direct": 106,
+    "remote": 65,
+    "incoming": 40,
+    "outgoing": 25,
+    "raw_multi_all": 19,
+    "distinct_multi": 11,
+    "unresolved": 0,
+    "bazhuan_remote_excluded": 7,
+    "raw_duplicate_only_all": 8,
+    "both_directions_all": 22,
+    "both_directions_eligible": 22,
+    "merged_unresolved": 11,
+    "merged_wrong": 4,
+    "old_candidate_match": 106,
+    "model_match": 65,
+    "table_match": 65
+  },
+  "multi": [
+    {
+      "key": "庚午/11",
+      "day": "庚午",
+      "d": 11,
+      "lessons": [
+        "未庚",
+        "午未",
+        "巳午",
+        "辰巳"
+      ],
+      "incoming": [
+        "午",
+        "巳"
+      ],
+      "outgoing": [],
+      "raw": [
+        "午",
+        "巳"
+      ],
+      "distinct": [
+        "午",
+        "巳"
+      ],
+      "after": [
+        "午"
+      ],
+      "merged_counterfactual": [
+        "午"
+      ],
+      "bazhuan": false,
+      "remote": true,
+      "old_kind": "嚆矢",
+      "old_candidates": [
+        "午"
+      ],
+      "old_agreement": true,
+      "computed_trans": "午巳辰",
+      "model": "午巳辰",
+      "table": "午巳辰",
+      "table_lines": [
+        79,
+        80,
+        81,
+        82,
+        83
+      ]
+    },
+    {
+      "key": "辛未/11",
+      "day": "辛未",
+      "d": 11,
+      "lessons": [
+        "酉辛",
+        "申酉",
+        "午未",
+        "巳午"
+      ],
+      "incoming": [
+        "午",
+        "巳"
+      ],
+      "outgoing": [],
+      "raw": [
+        "午",
+        "巳"
+      ],
+      "distinct": [
+        "午",
+        "巳"
+      ],
+      "after": [
+        "巳"
+      ],
+      "merged_counterfactual": [
+        "巳"
+      ],
+      "bazhuan": false,
+      "remote": true,
+      "old_kind": "嚆矢",
+      "old_candidates": [
+        "巳"
+      ],
+      "old_agreement": true,
+      "computed_trans": "巳辰卯",
+      "model": "巳辰卯",
+      "table": "巳辰卯",
+      "table_lines": [
+        89,
+        90,
+        91,
+        92,
+        93
+      ]
+    },
+    {
+      "key": "丙子/8",
+      "day": "丙子",
+      "d": 8,
+      "lessons": [
+        "丑丙",
+        "酉丑",
+        "申子",
+        "辰申"
+      ],
+      "incoming": [],
+      "outgoing": [
+        "酉",
+        "申"
+      ],
+      "raw": [
+        "酉",
+        "申"
+      ],
+      "distinct": [
+        "酉",
+        "申"
+      ],
+      "after": [
+        "申"
+      ],
+      "merged_counterfactual": [
+        "申"
+      ],
+      "bazhuan": false,
+      "remote": true,
+      "old_kind": "弹射",
+      "old_candidates": [
+        "申"
+      ],
+      "old_agreement": true,
+      "computed_trans": "申辰子",
+      "model": "申辰子",
+      "table": "申辰子",
+      "table_lines": [
+        139,
+        140,
+        141,
+        142,
+        143
+      ]
+    },
+    {
+      "key": "庚辰/1",
+      "day": "庚辰",
+      "d": 1,
+      "lessons": [
+        "酉庚",
+        "戌酉",
+        "巳辰",
+        "午巳"
+      ],
+      "incoming": [
+        "巳",
+        "午"
+      ],
+      "outgoing": [],
+      "raw": [
+        "巳",
+        "午"
+      ],
+      "distinct": [
+        "巳",
+        "午"
+      ],
+      "after": [
+        "午"
+      ],
+      "merged_counterfactual": [
+        "午"
+      ],
+      "bazhuan": false,
+      "remote": true,
+      "old_kind": "嚆矢",
+      "old_candidates": [
+        "午"
+      ],
+      "old_agreement": true,
+      "computed_trans": "午未申",
+      "model": "午未申",
+      "table": "午未申",
+      "table_lines": [
+        179,
+        180,
+        181,
+        182,
+        183
+      ]
+    },
+    {
+      "key": "癸未/11",
+      "day": "癸未",
+      "d": 11,
+      "lessons": [
+        "子癸",
+        "亥子",
+        "午未",
+        "巳午"
+      ],
+      "incoming": [],
+      "outgoing": [
+        "午",
+        "巳"
+      ],
+      "raw": [
+        "午",
+        "巳"
+      ],
+      "distinct": [
+        "午",
+        "巳"
+      ],
+      "after": [
+        "巳"
+      ],
+      "merged_counterfactual": [
+        "巳"
+      ],
+      "bazhuan": false,
+      "remote": true,
+      "old_kind": "弹射",
+      "old_candidates": [
+        "巳"
+      ],
+      "old_agreement": true,
+      "computed_trans": "巳辰卯",
+      "model": "巳辰卯",
+      "table": "巳辰卯",
+      "table_lines": [
+        209,
+        210,
+        211,
+        212,
+        213
+      ]
+    },
+    {
+      "key": "壬辰/3",
+      "day": "壬辰",
+      "d": 3,
+      "lessons": [
+        "寅壬",
+        "巳寅",
+        "未辰",
+        "戌未"
+      ],
+      "incoming": [
+        "未",
+        "戌"
+      ],
+      "outgoing": [
+        "巳"
+      ],
+      "raw": [
+        "未",
+        "戌"
+      ],
+      "distinct": [
+        "未",
+        "戌"
+      ],
+      "after": [
+        "戌"
+      ],
+      "merged_counterfactual": [
+        "戌"
+      ],
+      "bazhuan": false,
+      "remote": true,
+      "old_kind": "嚆矢",
+      "old_candidates": [
+        "戌"
+      ],
+      "old_agreement": true,
+      "computed_trans": "戌丑辰",
+      "model": "戌丑辰",
+      "table": "戌丑辰",
+      "table_lines": [
+        299,
+        300,
+        301,
+        302,
+        303
+      ]
+    },
+    {
+      "key": "乙未/1",
+      "day": "乙未",
+      "d": 1,
+      "lessons": [
+        "巳乙",
+        "午巳",
+        "申未",
+        "酉申"
+      ],
+      "incoming": [
+        "申",
+        "酉"
+      ],
+      "outgoing": [],
+      "raw": [
+        "申",
+        "酉"
+      ],
+      "distinct": [
+        "申",
+        "酉"
+      ],
+      "after": [
+        "酉"
+      ],
+      "merged_counterfactual": [
+        "酉"
+      ],
+      "bazhuan": false,
+      "remote": true,
+      "old_kind": "嚆矢",
+      "old_candidates": [
+        "酉"
+      ],
+      "old_agreement": true,
+      "computed_trans": "酉戌亥",
+      "model": "酉戌亥",
+      "table": "酉戌亥",
+      "table_lines": [
+        329,
+        330,
+        331,
+        332,
+        333
+      ]
+    },
+    {
+      "key": "乙巳/8",
+      "day": "乙巳",
+      "d": 8,
+      "lessons": [
+        "子乙",
+        "申子",
+        "丑巳",
+        "酉丑"
+      ],
+      "incoming": [
+        "申",
+        "酉"
+      ],
+      "outgoing": [
+        "丑"
+      ],
+      "raw": [
+        "申",
+        "酉"
+      ],
+      "distinct": [
+        "申",
+        "酉"
+      ],
+      "after": [
+        "酉"
+      ],
+      "merged_counterfactual": [
+        "酉",
+        "丑"
+      ],
+      "bazhuan": false,
+      "remote": true,
+      "old_kind": "嚆矢",
+      "old_candidates": [
+        "酉"
+      ],
+      "old_agreement": true,
+      "computed_trans": "酉巳丑",
+      "model": "酉巳丑",
+      "table": "酉巳丑",
+      "table_lines": [
+        429,
+        430,
+        431,
+        432,
+        433
+      ]
+    },
+    {
+      "key": "丙午/9",
+      "day": "丙午",
+      "d": 9,
+      "lessons": [
+        "寅丙",
+        "亥寅",
+        "卯午",
+        "子卯"
+      ],
+      "incoming": [
+        "亥",
+        "子"
+      ],
+      "outgoing": [],
+      "raw": [
+        "亥",
+        "子"
+      ],
+      "distinct": [
+        "亥",
+        "子"
+      ],
+      "after": [
+        "子"
+      ],
+      "merged_counterfactual": [
+        "子"
+      ],
+      "bazhuan": false,
+      "remote": true,
+      "old_kind": "嚆矢",
+      "old_candidates": [
+        "子"
+      ],
+      "old_agreement": true,
+      "computed_trans": "子酉午",
+      "model": "子酉午",
+      "table": "子酉午",
+      "table_lines": [
+        439,
+        440,
+        441,
+        442,
+        443
+      ]
+    },
+    {
+      "key": "壬子/3",
+      "day": "壬子",
+      "d": 3,
+      "lessons": [
+        "寅壬",
+        "巳寅",
+        "卯子",
+        "午卯"
+      ],
+      "incoming": [],
+      "outgoing": [
+        "巳",
+        "午"
+      ],
+      "raw": [
+        "巳",
+        "午"
+      ],
+      "distinct": [
+        "巳",
+        "午"
+      ],
+      "after": [
+        "午"
+      ],
+      "merged_counterfactual": [
+        "午"
+      ],
+      "bazhuan": false,
+      "remote": true,
+      "old_kind": "弹射",
+      "old_candidates": [
+        "午"
+      ],
+      "old_agreement": true,
+      "computed_trans": "午酉子",
+      "model": "午酉子",
+      "table": "午酉子",
+      "table_lines": [
+        499,
+        500,
+        501,
+        502,
+        503
+      ]
+    },
+    {
+      "key": "壬戌/3",
+      "day": "壬戌",
+      "d": 3,
+      "lessons": [
+        "寅壬",
+        "巳寅",
+        "丑戌",
+        "辰丑"
+      ],
+      "incoming": [
+        "丑",
+        "辰"
+      ],
+      "outgoing": [
+        "巳"
+      ],
+      "raw": [
+        "丑",
+        "辰"
+      ],
+      "distinct": [
+        "丑",
+        "辰"
+      ],
+      "after": [
+        "辰"
+      ],
+      "merged_counterfactual": [
+        "辰"
+      ],
+      "bazhuan": false,
+      "remote": true,
+      "old_kind": "嚆矢",
+      "old_candidates": [
+        "辰"
+      ],
+      "old_agreement": true,
+      "computed_trans": "辰未戌",
+      "model": "辰未戌",
+      "table": "辰未戌",
+      "table_lines": [
+        599,
+        600,
+        601,
+        602,
+        603
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "key": "丙寅/9",
+      "day": "丙寅",
+      "d": 9,
+      "lessons": [
+        "寅丙",
+        "亥寅",
+        "亥寅",
+        "申亥"
+      ],
+      "incoming": [
+        "亥",
+        "亥"
+      ],
+      "outgoing": [
+        "申"
+      ],
+      "raw": [
+        "亥",
+        "亥"
+      ],
+      "distinct": [
+        "亥"
+      ],
+      "after": [
+        "亥"
+      ],
+      "merged_counterfactual": [
+        "申"
+      ],
+      "bazhuan": false,
+      "remote": true,
+      "old_kind": "嚆矢",
+      "old_candidates": [
+        "亥"
+      ],
+      "old_agreement": true,
+      "computed_trans": "亥申巳",
+      "model": "亥申巳",
+      "table": "亥申巳",
+      "table_lines": [
+        39,
+        40,
+        41,
+        42,
+        43
+      ]
+    },
+    {
+      "key": "丁卯/9",
+      "day": "丁卯",
+      "d": 9,
+      "lessons": [
+        "辰丁",
+        "丑辰",
+        "子卯",
+        "酉子"
+      ],
+      "incoming": [
+        "子"
+      ],
+      "outgoing": [
+        "酉"
+      ],
+      "raw": [
+        "子"
+      ],
+      "distinct": [
+        "子"
+      ],
+      "after": [
+        "子"
+      ],
+      "merged_counterfactual": [
+        "酉"
+      ],
+      "bazhuan": false,
+      "remote": true,
+      "old_kind": "嚆矢",
+      "old_candidates": [
+        "子"
+      ],
+      "old_agreement": true,
+      "computed_trans": "子酉午",
+      "model": "子酉午",
+      "table": "子酉午",
+      "table_lines": [
+        49,
+        50,
+        51,
+        52,
+        53
+      ]
+    },
+    {
+      "key": "戊辰/1",
+      "day": "戊辰",
+      "d": 1,
+      "lessons": [
+        "午戊",
+        "未午",
+        "巳辰",
+        "午巳"
+      ],
+      "incoming": [],
+      "outgoing": [],
+      "raw": [],
+      "distinct": [],
+      "after": [],
+      "merged_counterfactual": [],
+      "bazhuan": false,
+      "remote": false,
+      "old_kind": "别责",
+      "old_candidates": [],
+      "old_agreement": true,
+      "computed_trans": null,
+      "model": "寅午午",
+      "table": "寅午午",
+      "table_lines": [
+        59,
+        60,
+        61,
+        62,
+        63
+      ]
+    },
+    {
+      "key": "戊辰/3",
+      "day": "戊辰",
+      "d": 3,
+      "lessons": [
+        "申戊",
+        "亥申",
+        "未辰",
+        "戌未"
+      ],
+      "incoming": [],
+      "outgoing": [
+        "亥"
+      ],
+      "raw": [
+        "亥"
+      ],
+      "distinct": [
+        "亥"
+      ],
+      "after": [
+        "亥"
+      ],
+      "merged_counterfactual": [
+        "亥"
+      ],
+      "bazhuan": false,
+      "remote": true,
+      "old_kind": "弹射",
+      "old_candidates": [
+        "亥"
+      ],
+      "old_agreement": true,
+      "computed_trans": "亥寅巳",
+      "model": "亥寅巳",
+      "table": "亥寅巳",
+      "table_lines": [
+        59,
+        60,
+        61,
+        62,
+        63
+      ]
+    },
+    {
+      "key": "戊辰/4",
+      "day": "戊辰",
+      "d": 4,
+      "lessons": [
+        "酉戊",
+        "丑酉",
+        "申辰",
+        "子申"
+      ],
+      "incoming": [],
+      "outgoing": [
+        "子"
+      ],
+      "raw": [
+        "子"
+      ],
+      "distinct": [
+        "子"
+      ],
+      "after": [
+        "子"
+      ],
+      "merged_counterfactual": [
+        "子"
+      ],
+      "bazhuan": false,
+      "remote": true,
+      "old_kind": "弹射",
+      "old_candidates": [
+        "子"
+      ],
+      "old_agreement": true,
+      "computed_trans": "子辰申",
+      "model": "子辰申",
+      "table": "子辰申",
+      "table_lines": [
+        59,
+        60,
+        61,
+        62,
+        63
+      ]
+    },
+    {
+      "key": "己巳/1",
+      "day": "己巳",
+      "d": 1,
+      "lessons": [
+        "申己",
+        "酉申",
+        "午巳",
+        "未午"
+      ],
+      "incoming": [],
+      "outgoing": [],
+      "raw": [],
+      "distinct": [],
+      "after": [],
+      "merged_counterfactual": [],
+      "bazhuan": false,
+      "remote": false,
+      "old_kind": "冬蛇掩目",
+      "old_candidates": [],
+      "old_agreement": true,
+      "computed_trans": null,
+      "model": "申申午",
+      "table": "申申午",
+      "table_lines": [
+        69,
+        70,
+        71,
+        72,
+        73
+      ]
+    },
+    {
+      "key": "己巳/2",
+      "day": "己巳",
+      "d": 2,
+      "lessons": [
+        "酉己",
+        "亥酉",
+        "未巳",
+        "酉未"
+      ],
+      "incoming": [],
+      "outgoing": [
+        "亥"
+      ],
+      "raw": [
+        "亥"
+      ],
+      "distinct": [
+        "亥"
+      ],
+      "after": [
+        "亥"
+      ],
+      "merged_counterfactual": [
+        "亥"
+      ],
+      "bazhuan": false,
+      "remote": true,
+      "old_kind": "弹射",
+      "old_candidates": [
+        "亥"
+      ],
+      "old_agreement": true,
+      "computed_trans": "亥丑卯",
+      "model": "亥丑卯",
+      "table": "亥丑卯",
+      "table_lines": [
+        69,
+        70,
+        71,
+        72,
+        73
+      ]
+    },
+    {
+      "key": "己巳/9",
+      "day": "己巳",
+      "d": 9,
+      "lessons": [
+        "辰己",
+        "丑辰",
+        "寅巳",
+        "亥寅"
+      ],
+      "incoming": [
+        "寅"
+      ],
+      "outgoing": [
+        "亥"
+      ],
+      "raw": [
+        "寅"
+      ],
+      "distinct": [
+        "寅"
+      ],
+      "after": [
+        "寅"
+      ],
+      "merged_counterfactual": [
+        "亥"
+      ],
+      "bazhuan": false,
+      "remote": true,
+      "old_kind": "嚆矢",
+      "old_candidates": [
+        "寅"
+      ],
+      "old_agreement": true,
+      "computed_trans": "寅亥申",
+      "model": "寅亥申",
+      "table": "寅亥申",
+      "table_lines": [
+        69,
+        70,
+        71,
+        72,
+        73
+      ]
+    },
+    {
+      "key": "庚午/1",
+      "day": "庚午",
+      "d": 1,
+      "lessons": [
+        "酉庚",
+        "戌酉",
+        "未午",
+        "申未"
+      ],
+      "incoming": [],
+      "outgoing": [],
+      "raw": [],
+      "distinct": [],
+      "after": [],
+      "merged_counterfactual": [],
+      "bazhuan": false,
+      "remote": false,
+      "old_kind": "虎视",
+      "old_candidates": [],
+      "old_agreement": true,
+      "computed_trans": null,
+      "model": "戌未酉",
+      "table": "戌未酉",
+      "table_lines": [
+        79,
+        80,
+        81,
+        82,
+        83
+      ]
+    },
+    {
+      "key": "庚午/11",
+      "day": "庚午",
+      "d": 11,
+      "lessons": [
+        "未庚",
+        "午未",
+        "巳午",
+        "辰巳"
+      ],
+      "incoming": [
+        "午",
+        "巳"
+      ],
+      "outgoing": [],
+      "raw": [
+        "午",
+        "巳"
+      ],
+      "distinct": [
+        "午",
+        "巳"
+      ],
+      "after": [
+        "午"
+      ],
+      "merged_counterfactual": [
+        "午"
+      ],
+      "bazhuan": false,
+      "remote": true,
+      "old_kind": "嚆矢",
+      "old_candidates": [
+        "午"
+      ],
+      "old_agreement": true,
+      "computed_trans": "午巳辰",
+      "model": "午巳辰",
+      "table": "午巳辰",
+      "table_lines": [
+        79,
+        80,
+        81,
+        82,
+        83
+      ]
+    },
+    {
+      "key": "辛未/1",
+      "day": "辛未",
+      "d": 1,
+      "lessons": [
+        "亥辛",
+        "子亥",
+        "申未",
+        "酉申"
+      ],
+      "incoming": [],
+      "outgoing": [],
+      "raw": [],
+      "distinct": [],
+      "after": [],
+      "merged_counterfactual": [],
+      "bazhuan": false,
+      "remote": false,
+      "old_kind": "冬蛇掩目",
+      "old_candidates": [],
+      "old_agreement": true,
+      "computed_trans": null,
+      "model": "申亥申",
+      "table": "申亥申",
+      "table_lines": [
+        89,
+        90,
+        91,
+        92,
+        93
+      ]
+    },
+    {
+      "key": "辛未/2",
+      "day": "辛未",
+      "d": 2,
+      "lessons": [
+        "子辛",
+        "寅子",
+        "酉未",
+        "亥酉"
+      ],
+      "incoming": [],
+      "outgoing": [
+        "寅"
+      ],
+      "raw": [
+        "寅"
+      ],
+      "distinct": [
+        "寅"
+      ],
+      "after": [
+        "寅"
+      ],
+      "merged_counterfactual": [
+        "寅"
+      ],
+      "bazhuan": false,
+      "remote": true,
+      "old_kind": "弹射",
+      "old_candidates": [
+        "寅"
+      ],
+      "old_agreement": true,
+      "computed_trans": "寅辰午",
+      "model": "寅辰午",
+      "table": "寅辰午",
+      "table_lines": [
+        89,
+        90,
+        91,
+        92,
+        93
+      ]
+    },
+    {
+      "key": "辛未/3",
+      "day": "辛未",
+      "d": 3,
+      "lessons": [
+        "丑辛",
+        "辰丑",
+        "戌未",
+        "丑戌"
+      ],
+      "incoming": [],
+      "outgoing": [],
+      "raw": [],
+      "distinct": [],
+      "after": [],
+      "merged_counterfactual": [],
+      "bazhuan": false,
+      "remote": false,
+      "old_kind": "别责",
+      "old_candidates": [],
+      "old_agreement": true,
+      "computed_trans": null,
+      "model": "亥丑丑",
+      "table": "亥丑丑",
+      "table_lines": [
+        89,
+        90,
+        91,
+        92,
+        93
+      ]
+    },
+    {
+      "key": "辛未/9",
+      "day": "辛未",
+      "d": 9,
+      "lessons": [
+        "未辛",
+        "辰未",
+        "辰未",
+        "丑辰"
+      ],
+      "incoming": [],
+      "outgoing": [],
+      "raw": [],
+      "distinct": [],
+      "after": [],
+      "merged_counterfactual": [],
+      "bazhuan": false,
+      "remote": false,
+      "old_kind": "别责",
+      "old_candidates": [],
+      "old_agreement": true,
+      "computed_trans": null,
+      "model": "亥未未",
+      "table": "亥未未",
+      "table_lines": [
+        89,
+        90,
+        91,
+        92,
+        93
+      ]
+    },
+    {
+      "key": "辛未/11",
+      "day": "辛未",
+      "d": 11,
+      "lessons": [
+        "酉辛",
+        "申酉",
+        "午未",
+        "巳午"
+      ],
+      "incoming": [
+        "午",
+        "巳"
+      ],
+      "outgoing": [],
+      "raw": [
+        "午",
+        "巳"
+      ],
+      "distinct": [
+        "午",
+        "巳"
+      ],
+      "after": [
+        "巳"
+      ],
+      "merged_counterfactual": [
+        "巳"
+      ],
+      "bazhuan": false,
+      "remote": true,
+      "old_kind": "嚆矢",
+      "old_candidates": [
+        "巳"
+      ],
+      "old_agreement": true,
+      "computed_trans": "巳辰卯",
+      "model": "巳辰卯",
+      "table": "巳辰卯",
+      "table_lines": [
+        89,
+        90,
+        91,
+        92,
+        93
+      ]
+    },
+    {
+      "key": "壬申/3",
+      "day": "壬申",
+      "d": 3,
+      "lessons": [
+        "寅壬",
+        "巳寅",
+        "亥申",
+        "寅亥"
+      ],
+      "incoming": [],
+      "outgoing": [
+        "巳"
+      ],
+      "raw": [
+        "巳"
+      ],
+      "distinct": [
+        "巳"
+      ],
+      "after": [
+        "巳"
+      ],
+      "merged_counterfactual": [
+        "巳"
+      ],
+      "bazhuan": false,
+      "remote": true,
+      "old_kind": "弹射",
+      "old_candidates": [
+        "巳"
+      ],
+      "old_agreement": true,
+      "computed_trans": "巳申亥",
+      "model": "巳申亥",
+      "table": "巳申亥",
+      "table_lines": [
+        99,
+        100,
+        101,
+        102,
+        103
+      ]
+    },
+    {
+      "key": "癸酉/10",
+      "day": "癸酉",
+      "d": 10,
+      "lessons": [
+        "亥癸",
+        "酉亥",
+        "未酉",
+        "巳未"
+      ],
+      "incoming": [
+        "未"
+      ],
+      "outgoing": [
+        "巳"
+      ],
+      "raw": [
+        "未"
+      ],
+      "distinct": [
+        "未"
+      ],
+      "after": [
+        "未"
+      ],
+      "merged_counterfactual": [
+        "未",
+        "巳"
+      ],
+      "bazhuan": false,
+      "remote": true,
+      "old_kind": "嚆矢",
+      "old_candidates": [
+        "未"
+      ],
+      "old_agreement": true,
+      "computed_trans": "未巳卯",
+      "model": "未巳卯",
+      "table": "未巳卯",
+      "table_lines": [
+        109,
+        110,
+        111,
+        112,
+        113
+      ]
+    },
+    {
+      "key": "癸酉/11",
+      "day": "癸酉",
+      "d": 11,
+      "lessons": [
+        "子癸",
+        "亥子",
+        "申酉",
+        "未申"
+      ],
+      "incoming": [
+        "未"
+      ],
+      "outgoing": [],
+      "raw": [
+        "未"
+      ],
+      "distinct": [
+        "未"
+      ],
+      "after": [
+        "未"
+      ],
+      "merged_counterfactual": [
+        "未"
+      ],
+      "bazhuan": false,
+      "remote": true,
+      "old_kind": "嚆矢",
+      "old_candidates": [
+        "未"
+      ],
+      "old_agreement": true,
+      "computed_trans": "未午巳",
+      "model": "未午巳",
+      "table": "未午巳",
+      "table_lines": [
+        109,
+        110,
+        111,
+        112,
+        113
+      ]
+    },
+    {
+      "key": "甲戌/9",
+      "day": "甲戌",
+      "d": 9,
+      "lessons": [
+        "亥甲",
+        "申亥",
+        "未戌",
+        "辰未"
+      ],
+      "incoming": [
+        "申"
+      ],
+      "outgoing": [
+        "未",
+        "辰"
+      ],
+      "raw": [
+        "申"
+      ],
+      "distinct": [
+        "申"
+      ],
+      "after": [
+        "申"
+      ],
+      "merged_counterfactual": [
+        "申",
+        "辰"
+      ],
+      "bazhuan": false,
+      "remote": true,
+      "old_kind": "嚆矢",
+      "old_candidates": [
+        "申"
+      ],
+      "old_agreement": true,
+      "computed_trans": "申巳寅",
+      "model": "申巳寅",
+      "table": "申巳寅",
+      "table_lines": [
+        119,
+        120,
+        121,
+        122,
+        123
+      ]
+    },
+    {
+      "key": "乙亥/10",
+      "day": "乙亥",
+      "d": 10,
+      "lessons": [
+        "寅乙",
+        "子寅",
+        "酉亥",
+        "未酉"
+      ],
+      "incoming": [
+        "酉"
+      ],
+      "outgoing": [
+        "未"
+      ],
+      "raw": [
+        "酉"
+      ],
+      "distinct": [
+        "酉"
+      ],
+      "after": [
+        "酉"
+      ],
+      "merged_counterfactual": [
+        "酉",
+        "未"
+      ],
+      "bazhuan": false,
+      "remote": true,
+      "old_kind": "嚆矢",
+      "old_candidates": [
+        "酉"
+      ],
+      "old_agreement": true,
+      "computed_trans": "酉未巳",
+      "model": "酉未巳",
+      "table": "酉未巳",
+      "table_lines": [
+        129,
+        130,
+        131,
+        132,
+        133
+      ]
+    },
+    {
+      "key": "丙子/8",
+      "day": "丙子",
+      "d": 8,
+      "lessons": [
+        "丑丙",
+        "酉丑",
+        "申子",
+        "辰申"
+      ],
+      "incoming": [],
+      "outgoing": [
+        "酉",
+        "申"
+      ],
+      "raw": [
+        "酉",
+        "申"
+      ],
+      "distinct": [
+        "酉",
+        "申"
+      ],
+      "after": [
+        "申"
+      ],
+      "merged_counterfactual": [
+        "申"
+      ],
+      "bazhuan": false,
+      "remote": true,
+      "old_kind": "弹射",
+      "old_candidates": [
+        "申"
+      ],
+      "old_agreement": true,
+      "computed_trans": "申辰子",
+      "model": "申辰子",
+      "table": "申辰子",
+      "table_lines": [
+        139,
+        140,
+        141,
+        142,
+        143
+      ]
+    },
+    {
+      "key": "丁丑/3",
+      "day": "丁丑",
+      "d": 3,
+      "lessons": [
+        "戌丁",
+        "丑戌",
+        "辰丑",
+        "未辰"
+      ],
+      "incoming": [],
+      "outgoing": [],
+      "raw": [],
+      "distinct": [],
+      "after": [],
+      "merged_counterfactual": [],
+      "bazhuan": false,
+      "remote": false,
+      "old_kind": "冬蛇掩目",
+      "old_candidates": [],
+      "old_agreement": true,
+      "computed_trans": null,
+      "model": "午戌辰",
+      "table": "午戌辰",
+      "table_lines": [
+        149,
+        150,
+        151,
+        152,
+        153
+      ]
+    },
+    {
+      "key": "丁丑/9",
+      "day": "丁丑",
+      "d": 9,
+      "lessons": [
+        "辰丁",
+        "丑辰",
+        "戌丑",
+        "未戌"
+      ],
+      "incoming": [],
+      "outgoing": [],
+      "raw": [],
+      "distinct": [],
+      "after": [],
+      "merged_counterfactual": [],
+      "bazhuan": false,
+      "remote": false,
+      "old_kind": "冬蛇掩目",
+      "old_candidates": [],
+      "old_agreement": true,
+      "computed_trans": null,
+      "model": "子辰戌",
+      "table": "子辰戌",
+      "table_lines": [
+        149,
+        150,
+        151,
+        152,
+        153
+      ]
+    },
+    {
+      "key": "戊寅/4",
+      "day": "戊寅",
+      "d": 4,
+      "lessons": [
+        "酉戊",
+        "丑酉",
+        "午寅",
+        "戌午"
+      ],
+      "incoming": [],
+      "outgoing": [],
+      "raw": [],
+      "distinct": [],
+      "after": [],
+      "merged_counterfactual": [],
+      "bazhuan": false,
+      "remote": false,
+      "old_kind": "虎视",
+      "old_candidates": [],
+      "old_agreement": true,
+      "computed_trans": null,
+      "model": "丑午酉",
+      "table": "丑午酉",
+      "table_lines": [
+        159,
+        160,
+        161,
+        162,
+        163
+      ]
+    },
+    {
+      "key": "己卯/2",
+      "day": "己卯",
+      "d": 2,
+      "lessons": [
+        "酉己",
+        "亥酉",
+        "巳卯",
+        "未巳"
+      ],
+      "incoming": [],
+      "outgoing": [
+        "亥"
+      ],
+      "raw": [
+        "亥"
+      ],
+      "distinct": [
+        "亥"
+      ],
+      "after": [
+        "亥"
+      ],
+      "merged_counterfactual": [
+        "亥"
+      ],
+      "bazhuan": false,
+      "remote": true,
+      "old_kind": "弹射",
+      "old_candidates": [
+        "亥"
+      ],
+      "old_agreement": true,
+      "computed_trans": "亥丑卯",
+      "model": "亥丑卯",
+      "table": "亥丑卯",
+      "table_lines": [
+        169,
+        170,
+        171,
+        172,
+        173
+      ]
+    },
+    {
+      "key": "己卯/9",
+      "day": "己卯",
+      "d": 9,
+      "lessons": [
+        "辰己",
+        "丑辰",
+        "子卯",
+        "酉子"
+      ],
+      "incoming": [],
+      "outgoing": [
+        "子"
+      ],
+      "raw": [
+        "子"
+      ],
+      "distinct": [
+        "子"
+      ],
+      "after": [
+        "子"
+      ],
+      "merged_counterfactual": [
+        "子"
+      ],
+      "bazhuan": false,
+      "remote": true,
+      "old_kind": "弹射",
+      "old_candidates": [
+        "子"
+      ],
+      "old_agreement": true,
+      "computed_trans": "子酉午",
+      "model": "子酉午",
+      "table": "子酉午",
+      "table_lines": [
+        169,
+        170,
+        171,
+        172,
+        173
+      ]
+    },
+    {
+      "key": "庚辰/1",
+      "day": "庚辰",
+      "d": 1,
+      "lessons": [
+        "酉庚",
+        "戌酉",
+        "巳辰",
+        "午巳"
+      ],
+      "incoming": [
+        "巳",
+        "午"
+      ],
+      "outgoing": [],
+      "raw": [
+        "巳",
+        "午"
+      ],
+      "distinct": [
+        "巳",
+        "午"
+      ],
+      "after": [
+        "午"
+      ],
+      "merged_counterfactual": [
+        "午"
+      ],
+      "bazhuan": false,
+      "remote": true,
+      "old_kind": "嚆矢",
+      "old_candidates": [
+        "午"
+      ],
+      "old_agreement": true,
+      "computed_trans": "午未申",
+      "model": "午未申",
+      "table": "午未申",
+      "table_lines": [
+        179,
+        180,
+        181,
+        182,
+        183
+      ]
+    },
+    {
+      "key": "庚辰/3",
+      "day": "庚辰",
+      "d": 3,
+      "lessons": [
+        "亥庚",
+        "寅亥",
+        "未辰",
+        "戌未"
+      ],
+      "incoming": [],
+      "outgoing": [
+        "寅"
+      ],
+      "raw": [
+        "寅"
+      ],
+      "distinct": [
+        "寅"
+      ],
+      "after": [
+        "寅"
+      ],
+      "merged_counterfactual": [
+        "寅"
+      ],
+      "bazhuan": false,
+      "remote": true,
+      "old_kind": "弹射",
+      "old_candidates": [
+        "寅"
+      ],
+      "old_agreement": true,
+      "computed_trans": "寅巳申",
+      "model": "寅巳申",
+      "table": "寅巳申",
+      "table_lines": [
+        179,
+        180,
+        181,
+        182,
+        183
+      ]
+    },
+    {
+      "key": "辛巳/1",
+      "day": "辛巳",
+      "d": 1,
+      "lessons": [
+        "亥辛",
+        "子亥",
+        "午巳",
+        "未午"
+      ],
+      "incoming": [
+        "午"
+      ],
+      "outgoing": [],
+      "raw": [
+        "午"
+      ],
+      "distinct": [
+        "午"
+      ],
+      "after": [
+        "午"
+      ],
+      "merged_counterfactual": [
+        "午"
+      ],
+      "bazhuan": false,
+      "remote": true,
+      "old_kind": "嚆矢",
+      "old_candidates": [
+        "午"
+      ],
+      "old_agreement": true,
+      "computed_trans": "午未申",
+      "model": "午未申",
+      "table": "午未申",
+      "table_lines": [
+        189,
+        190,
+        191,
+        192,
+        193
+      ]
+    },
+    {
+      "key": "辛巳/2",
+      "day": "辛巳",
+      "d": 2,
+      "lessons": [
+        "子辛",
+        "寅子",
+        "未巳",
+        "酉未"
+      ],
+      "incoming": [],
+      "outgoing": [
+        "寅"
+      ],
+      "raw": [
+        "寅"
+      ],
+      "distinct": [
+        "寅"
+      ],
+      "after": [
+        "寅"
+      ],
+      "merged_counterfactual": [
+        "寅"
+      ],
+      "bazhuan": false,
+      "remote": true,
+      "old_kind": "弹射",
+      "old_candidates": [
+        "寅"
+      ],
+      "old_agreement": true,
+      "computed_trans": "寅辰午",
+      "model": "寅辰午",
+      "table": "寅辰午",
+      "table_lines": [
+        189,
+        190,
+        191,
+        192,
+        193
+      ]
+    },
+    {
+      "key": "辛巳/9",
+      "day": "辛巳",
+      "d": 9,
+      "lessons": [
+        "未辛",
+        "辰未",
+        "寅巳",
+        "亥寅"
+      ],
+      "incoming": [],
+      "outgoing": [
+        "寅"
+      ],
+      "raw": [
+        "寅"
+      ],
+      "distinct": [
+        "寅"
+      ],
+      "after": [
+        "寅"
+      ],
+      "merged_counterfactual": [
+        "寅"
+      ],
+      "bazhuan": false,
+      "remote": true,
+      "old_kind": "弹射",
+      "old_candidates": [
+        "寅"
+      ],
+      "old_agreement": true,
+      "computed_trans": "寅亥申",
+      "model": "寅亥申",
+      "table": "寅亥申",
+      "table_lines": [
+        189,
+        190,
+        191,
+        192,
+        193
+      ]
+    },
+    {
+      "key": "癸未/1",
+      "day": "癸未",
+      "d": 1,
+      "lessons": [
+        "寅癸",
+        "卯寅",
+        "申未",
+        "酉申"
+      ],
+      "incoming": [],
+      "outgoing": [],
+      "raw": [],
+      "distinct": [],
+      "after": [],
+      "merged_counterfactual": [],
+      "bazhuan": false,
+      "remote": false,
+      "old_kind": "冬蛇掩目",
+      "old_candidates": [],
+      "old_agreement": true,
+      "computed_trans": null,
+      "model": "申寅申",
+      "table": "申寅申",
+      "table_lines": [
+        209,
+        210,
+        211,
+        212,
+        213
+      ]
+    },
+    {
+      "key": "癸未/2",
+      "day": "癸未",
+      "d": 2,
+      "lessons": [
+        "卯癸",
+        "巳卯",
+        "酉未",
+        "亥酉"
+      ],
+      "incoming": [],
+      "outgoing": [
+        "巳"
+      ],
+      "raw": [
+        "巳"
+      ],
+      "distinct": [
+        "巳"
+      ],
+      "after": [
+        "巳"
+      ],
+      "merged_counterfactual": [
+        "巳"
+      ],
+      "bazhuan": false,
+      "remote": true,
+      "old_kind": "弹射",
+      "old_candidates": [
+        "巳"
+      ],
+      "old_agreement": true,
+      "computed_trans": "巳未酉",
+      "model": "巳未酉",
+      "table": "巳未酉",
+      "table_lines": [
+        209,
+        210,
+        211,
+        212,
+        213
+      ]
+    },
+    {
+      "key": "癸未/10",
+      "day": "癸未",
+      "d": 10,
+      "lessons": [
+        "亥癸",
+        "酉亥",
+        "巳未",
+        "卯巳"
+      ],
+      "incoming": [],
+      "outgoing": [
+        "巳"
+      ],
+      "raw": [
+        "巳"
+      ],
+      "distinct": [
+        "巳"
+      ],
+      "after": [
+        "巳"
+      ],
+      "merged_counterfactual": [
+        "巳"
+      ],
+      "bazhuan": false,
+      "remote": true,
+      "old_kind": "弹射",
+      "old_candidates": [
+        "巳"
+      ],
+      "old_agreement": true,
+      "computed_trans": "巳卯丑",
+      "model": "巳卯丑",
+      "table": "巳卯丑",
+      "table_lines": [
+        209,
+        210,
+        211,
+        212,
+        213
+      ]
+    },
+    {
+      "key": "癸未/11",
+      "day": "癸未",
+      "d": 11,
+      "lessons": [
+        "子癸",
+        "亥子",
+        "午未",
+        "巳午"
+      ],
+      "incoming": [],
+      "outgoing": [
+        "午",
+        "巳"
+      ],
+      "raw": [
+        "午",
+        "巳"
+      ],
+      "distinct": [
+        "午",
+        "巳"
+      ],
+      "after": [
+        "巳"
+      ],
+      "merged_counterfactual": [
+        "巳"
+      ],
+      "bazhuan": false,
+      "remote": true,
+      "old_kind": "弹射",
+      "old_candidates": [
+        "巳"
+      ],
+      "old_agreement": true,
+      "computed_trans": "巳辰卯",
+      "model": "巳辰卯",
+      "table": "巳辰卯",
+      "table_lines": [
+        209,
+        210,
+        211,
+        212,
+        213
+      ]
+    },
+    {
+      "key": "乙酉/10",
+      "day": "乙酉",
+      "d": 10,
+      "lessons": [
+        "寅乙",
+        "子寅",
+        "未酉",
+        "巳未"
+      ],
+      "incoming": [],
+      "outgoing": [
+        "未"
+      ],
+      "raw": [
+        "未"
+      ],
+      "distinct": [
+        "未"
+      ],
+      "after": [
+        "未"
+      ],
+      "merged_counterfactual": [
+        "未"
+      ],
+      "bazhuan": false,
+      "remote": true,
+      "old_kind": "弹射",
+      "old_candidates": [
+        "未"
+      ],
+      "old_agreement": true,
+      "computed_trans": "未巳卯",
+      "model": "未巳卯",
+      "table": "未巳卯",
+      "table_lines": [
+        229,
+        230,
+        231,
+        232,
+        233
+      ]
+    },
+    {
+      "key": "乙酉/11",
+      "day": "乙酉",
+      "d": 11,
+      "lessons": [
+        "卯乙",
+        "寅卯",
+        "申酉",
+        "未申"
+      ],
+      "incoming": [
+        "申"
+      ],
+      "outgoing": [
+        "未"
+      ],
+      "raw": [
+        "申"
+      ],
+      "distinct": [
+        "申"
+      ],
+      "after": [
+        "申"
+      ],
+      "merged_counterfactual": [
+        "未"
+      ],
+      "bazhuan": false,
+      "remote": true,
+      "old_kind": "嚆矢",
+      "old_candidates": [
+        "申"
+      ],
+      "old_agreement": true,
+      "computed_trans": "申未午",
+      "model": "申未午",
+      "table": "申未午",
+      "table_lines": [
+        229,
+        230,
+        231,
+        232,
+        233
+      ]
+    },
+    {
+      "key": "丙戌/8",
+      "day": "丙戌",
+      "d": 8,
+      "lessons": [
+        "丑丙",
+        "酉丑",
+        "午戌",
+        "寅午"
+      ],
+      "incoming": [],
+      "outgoing": [
+        "酉"
+      ],
+      "raw": [
+        "酉"
+      ],
+      "distinct": [
+        "酉"
+      ],
+      "after": [
+        "酉"
+      ],
+      "merged_counterfactual": [
+        "酉"
+      ],
+      "bazhuan": false,
+      "remote": true,
+      "old_kind": "弹射",
+      "old_candidates": [
+        "酉"
+      ],
+      "old_agreement": true,
+      "computed_trans": "酉巳丑",
+      "model": "酉巳丑",
+      "table": "酉巳丑",
+      "table_lines": [
+        239,
+        240,
+        241,
+        242,
+        243
+      ]
+    },
+    {
+      "key": "丙戌/9",
+      "day": "丙戌",
+      "d": 9,
+      "lessons": [
+        "寅丙",
+        "亥寅",
+        "未戌",
+        "辰未"
+      ],
+      "incoming": [
+        "亥"
+      ],
+      "outgoing": [],
+      "raw": [
+        "亥"
+      ],
+      "distinct": [
+        "亥"
+      ],
+      "after": [
+        "亥"
+      ],
+      "merged_counterfactual": [
+        "亥"
+      ],
+      "bazhuan": false,
+      "remote": true,
+      "old_kind": "嚆矢",
+      "old_candidates": [
+        "亥"
+      ],
+      "old_agreement": true,
+      "computed_trans": "亥申巳",
+      "model": "亥申巳",
+      "table": "亥申巳",
+      "table_lines": [
+        239,
+        240,
+        241,
+        242,
+        243
+      ]
+    },
+    {
+      "key": "丁亥/3",
+      "day": "丁亥",
+      "d": 3,
+      "lessons": [
+        "戌丁",
+        "丑戌",
+        "寅亥",
+        "巳寅"
+      ],
+      "incoming": [],
+      "outgoing": [],
+      "raw": [],
+      "distinct": [],
+      "after": [],
+      "merged_counterfactual": [],
+      "bazhuan": false,
+      "remote": false,
+      "old_kind": "冬蛇掩目",
+      "old_candidates": [],
+      "old_agreement": true,
+      "computed_trans": null,
+      "model": "午戌寅",
+      "table": "午戌寅",
+      "table_lines": [
+        249,
+        250,
+        251,
+        252,
+        253
+      ]
+    },
+    {
+      "key": "丁亥/10",
+      "day": "丁亥",
+      "d": 10,
+      "lessons": [
+        "巳丁",
+        "卯巳",
+        "酉亥",
+        "未酉"
+      ],
+      "incoming": [],
+      "outgoing": [
+        "酉"
+      ],
+      "raw": [
+        "酉"
+      ],
+      "distinct": [
+        "酉"
+      ],
+      "after": [
+        "酉"
+      ],
+      "merged_counterfactual": [
+        "酉"
+      ],
+      "bazhuan": false,
+      "remote": true,
+      "old_kind": "弹射",
+      "old_candidates": [
+        "酉"
+      ],
+      "old_agreement": true,
+      "computed_trans": "酉未巳",
+      "model": "酉未巳",
+      "table": "酉未巳",
+      "table_lines": [
+        249,
+        250,
+        251,
+        252,
+        253
+      ]
+    },
+    {
+      "key": "戊子/3",
+      "day": "戊子",
+      "d": 3,
+      "lessons": [
+        "申戊",
+        "亥申",
+        "卯子",
+        "午卯"
+      ],
+      "incoming": [
+        "卯"
+      ],
+      "outgoing": [
+        "亥"
+      ],
+      "raw": [
+        "卯"
+      ],
+      "distinct": [
+        "卯"
+      ],
+      "after": [
+        "卯"
+      ],
+      "merged_counterfactual": [
+        "卯",
+        "亥"
+      ],
+      "bazhuan": false,
+      "remote": true,
+      "old_kind": "嚆矢",
+      "old_candidates": [
+        "卯"
+      ],
+      "old_agreement": true,
+      "computed_trans": "卯午酉",
+      "model": "卯午酉",
+      "table": "卯午酉",
+      "table_lines": [
+        259,
+        260,
+        261,
+        262,
+        263
+      ]
+    },
+    {
+      "key": "戊子/8",
+      "day": "戊子",
+      "d": 8,
+      "lessons": [
+        "丑戊",
+        "酉丑",
+        "申子",
+        "辰申"
+      ],
+      "incoming": [],
+      "outgoing": [],
+      "raw": [],
+      "distinct": [],
+      "after": [],
+      "merged_counterfactual": [],
+      "bazhuan": false,
+      "remote": false,
+      "old_kind": "虎视",
+      "old_candidates": [],
+      "old_agreement": true,
+      "computed_trans": null,
+      "model": "巳申丑",
+      "table": "巳申丑",
+      "table_lines": [
+        259,
+        260,
+        261,
+        262,
+        263
+      ]
+    },
+    {
+      "key": "己丑/3",
+      "day": "己丑",
+      "d": 3,
+      "lessons": [
+        "戌己",
+        "丑戌",
+        "辰丑",
+        "未辰"
+      ],
+      "incoming": [],
+      "outgoing": [],
+      "raw": [],
+      "distinct": [],
+      "after": [],
+      "merged_counterfactual": [],
+      "bazhuan": false,
+      "remote": false,
+      "old_kind": "冬蛇掩目",
+      "old_candidates": [],
+      "old_agreement": true,
+      "computed_trans": null,
+      "model": "午戌辰",
+      "table": "午戌辰",
+      "table_lines": [
+        269,
+        270,
+        271,
+        272,
+        273
+      ]
+    },
+    {
+      "key": "己丑/9",
+      "day": "己丑",
+      "d": 9,
+      "lessons": [
+        "辰己",
+        "丑辰",
+        "戌丑",
+        "未戌"
+      ],
+      "incoming": [],
+      "outgoing": [],
+      "raw": [],
+      "distinct": [],
+      "after": [],
+      "merged_counterfactual": [],
+      "bazhuan": false,
+      "remote": false,
+      "old_kind": "冬蛇掩目",
+      "old_candidates": [],
+      "old_agreement": true,
+      "computed_trans": null,
+      "model": "子辰戌",
+      "table": "子辰戌",
+      "table_lines": [
+        269,
+        270,
+        271,
+        272,
+        273
+      ]
+    },
+    {
+      "key": "辛卯/2",
+      "day": "辛卯",
+      "d": 2,
+      "lessons": [
+        "子辛",
+        "寅子",
+        "巳卯",
+        "未巳"
+      ],
+      "incoming": [
+        "巳"
+      ],
+      "outgoing": [
+        "寅"
+      ],
+      "raw": [
+        "巳"
+      ],
+      "distinct": [
+        "巳"
+      ],
+      "after": [
+        "巳"
+      ],
+      "merged_counterfactual": [
+        "巳"
+      ],
+      "bazhuan": false,
+      "remote": true,
+      "old_kind": "嚆矢",
+      "old_candidates": [
+        "巳"
+      ],
+      "old_agreement": true,
+      "computed_trans": "巳未酉",
+      "model": "巳未酉",
+      "table": "巳未酉",
+      "table_lines": [
+        289,
+        290,
+        291,
+        292,
+        293
+      ]
+    },
+    {
+      "key": "辛卯/9",
+      "day": "辛卯",
+      "d": 9,
+      "lessons": [
+        "未辛",
+        "辰未",
+        "子卯",
+        "酉子"
+      ],
+      "incoming": [],
+      "outgoing": [],
+      "raw": [],
+      "distinct": [],
+      "after": [],
+      "merged_counterfactual": [],
+      "bazhuan": false,
+      "remote": false,
+      "old_kind": "冬蛇掩目",
+      "old_candidates": [],
+      "old_agreement": true,
+      "computed_trans": null,
+      "model": "子未子",
+      "table": "子未子",
+      "table_lines": [
+        289,
+        290,
+        291,
+        292,
+        293
+      ]
+    },
+    {
+      "key": "壬辰/3",
+      "day": "壬辰",
+      "d": 3,
+      "lessons": [
+        "寅壬",
+        "巳寅",
+        "未辰",
+        "戌未"
+      ],
+      "incoming": [
+        "未",
+        "戌"
+      ],
+      "outgoing": [
+        "巳"
+      ],
+      "raw": [
+        "未",
+        "戌"
+      ],
+      "distinct": [
+        "未",
+        "戌"
+      ],
+      "after": [
+        "戌"
+      ],
+      "merged_counterfactual": [
+        "戌"
+      ],
+      "bazhuan": false,
+      "remote": true,
+      "old_kind": "嚆矢",
+      "old_candidates": [
+        "戌"
+      ],
+      "old_agreement": true,
+      "computed_trans": "戌丑辰",
+      "model": "戌丑辰",
+      "table": "戌丑辰",
+      "table_lines": [
+        299,
+        300,
+        301,
+        302,
+        303
+      ]
+    },
+    {
+      "key": "癸巳/1",
+      "day": "癸巳",
+      "d": 1,
+      "lessons": [
+        "寅癸",
+        "卯寅",
+        "午巳",
+        "未午"
+      ],
+      "incoming": [
+        "未"
+      ],
+      "outgoing": [
+        "午"
+      ],
+      "raw": [
+        "未"
+      ],
+      "distinct": [
+        "未"
+      ],
+      "after": [
+        "未"
+      ],
+      "merged_counterfactual": [
+        "未"
+      ],
+      "bazhuan": false,
+      "remote": true,
+      "old_kind": "嚆矢",
+      "old_candidates": [
+        "未"
+      ],
+      "old_agreement": true,
+      "computed_trans": "未申酉",
+      "model": "未申酉",
+      "table": "未申酉",
+      "table_lines": [
+        309,
+        310,
+        311,
+        312,
+        313
+      ]
+    },
+    {
+      "key": "癸巳/2",
+      "day": "癸巳",
+      "d": 2,
+      "lessons": [
+        "卯癸",
+        "巳卯",
+        "未巳",
+        "酉未"
+      ],
+      "incoming": [
+        "未"
+      ],
+      "outgoing": [
+        "巳"
+      ],
+      "raw": [
+        "未"
+      ],
+      "distinct": [
+        "未"
+      ],
+      "after": [
+        "未"
+      ],
+      "merged_counterfactual": [
+        "未",
+        "巳"
+      ],
+      "bazhuan": false,
+      "remote": true,
+      "old_kind": "嚆矢",
+      "old_candidates": [
+        "未"
+      ],
+      "old_agreement": true,
+      "computed_trans": "未酉亥",
+      "model": "未酉亥",
+      "table": "未酉亥",
+      "table_lines": [
+        309,
+        310,
+        311,
+        312,
+        313
+      ]
+    },
+    {
+      "key": "甲午/9",
+      "day": "甲午",
+      "d": 9,
+      "lessons": [
+        "亥甲",
+        "申亥",
+        "卯午",
+        "子卯"
+      ],
+      "incoming": [
+        "申"
+      ],
+      "outgoing": [],
+      "raw": [
+        "申"
+      ],
+      "distinct": [
+        "申"
+      ],
+      "after": [
+        "申"
+      ],
+      "merged_counterfactual": [
+        "申"
+      ],
+      "bazhuan": false,
+      "remote": true,
+      "old_kind": "嚆矢",
+      "old_candidates": [
+        "申"
+      ],
+      "old_agreement": true,
+      "computed_trans": "申巳寅",
+      "model": "申巳寅",
+      "table": "申巳寅",
+      "table_lines": [
+        319,
+        320,
+        321,
+        322,
+        323
+      ]
+    },
+    {
+      "key": "乙未/1",
+      "day": "乙未",
+      "d": 1,
+      "lessons": [
+        "巳乙",
+        "午巳",
+        "申未",
+        "酉申"
+      ],
+      "incoming": [
+        "申",
+        "酉"
+      ],
+      "outgoing": [],
+      "raw": [
+        "申",
+        "酉"
+      ],
+      "distinct": [
+        "申",
+        "酉"
+      ],
+      "after": [
+        "酉"
+      ],
+      "merged_counterfactual": [
+        "酉"
+      ],
+      "bazhuan": false,
+      "remote": true,
+      "old_kind": "嚆矢",
+      "old_candidates": [
+        "酉"
+      ],
+      "old_agreement": true,
+      "computed_trans": "酉戌亥",
+      "model": "酉戌亥",
+      "table": "酉戌亥",
+      "table_lines": [
+        329,
+        330,
+        331,
+        332,
+        333
+      ]
+    },
+    {
+      "key": "乙未/10",
+      "day": "乙未",
+      "d": 10,
+      "lessons": [
+        "寅乙",
+        "子寅",
+        "巳未",
+        "卯巳"
+      ],
+      "incoming": [],
+      "outgoing": [],
+      "raw": [],
+      "distinct": [],
+      "after": [],
+      "merged_counterfactual": [],
+      "bazhuan": false,
+      "remote": false,
+      "old_kind": "冬蛇掩目",
+      "old_candidates": [],
+      "old_agreement": true,
+      "computed_trans": null,
+      "model": "亥寅巳",
+      "table": "亥寅巳",
+      "table_lines": [
+        329,
+        330,
+        331,
+        332,
+        333
+      ]
+    },
+    {
+      "key": "乙未/11",
+      "day": "乙未",
+      "d": 11,
+      "lessons": [
+        "卯乙",
+        "寅卯",
+        "午未",
+        "巳午"
+      ],
+      "incoming": [],
+      "outgoing": [],
+      "raw": [],
+      "distinct": [],
+      "after": [],
+      "merged_counterfactual": [],
+      "bazhuan": false,
+      "remote": false,
+      "old_kind": "冬蛇掩目",
+      "old_candidates": [],
+      "old_agreement": true,
+      "computed_trans": null,
+      "model": "戌卯午",
+      "table": "戌卯午",
+      "table_lines": [
+        329,
+        330,
+        331,
+        332,
+        333
+      ]
+    },
+    {
+      "key": "丙申/1",
+      "day": "丙申",
+      "d": 1,
+      "lessons": [
+        "午丙",
+        "未午",
+        "酉申",
+        "戌酉"
+      ],
+      "incoming": [],
+      "outgoing": [
+        "酉"
+      ],
+      "raw": [
+        "酉"
+      ],
+      "distinct": [
+        "酉"
+      ],
+      "after": [
+        "酉"
+      ],
+      "merged_counterfactual": [
+        "酉"
+      ],
+      "bazhuan": false,
+      "remote": true,
+      "old_kind": "弹射",
+      "old_candidates": [
+        "酉"
+      ],
+      "old_agreement": true,
+      "computed_trans": "酉戌亥",
+      "model": "酉戌亥",
+      "table": "酉戌亥",
+      "table_lines": [
+        339,
+        340,
+        341,
+        342,
+        343
+      ]
+    },
+    {
+      "key": "丁酉/3",
+      "day": "丁酉",
+      "d": 3,
+      "lessons": [
+        "戌丁",
+        "丑戌",
+        "子酉",
+        "卯子"
+      ],
+      "incoming": [
+        "子"
+      ],
+      "outgoing": [],
+      "raw": [
+        "子"
+      ],
+      "distinct": [
+        "子"
+      ],
+      "after": [
+        "子"
+      ],
+      "merged_counterfactual": [
+        "子"
+      ],
+      "bazhuan": false,
+      "remote": true,
+      "old_kind": "嚆矢",
+      "old_candidates": [
+        "子"
+      ],
+      "old_agreement": true,
+      "computed_trans": "子卯午",
+      "model": "子卯午",
+      "table": "子卯午",
+      "table_lines": [
+        349,
+        350,
+        351,
+        352,
+        353
+      ]
+    },
+    {
+      "key": "丁酉/10",
+      "day": "丁酉",
+      "d": 10,
+      "lessons": [
+        "巳丁",
+        "卯巳",
+        "未酉",
+        "巳未"
+      ],
+      "incoming": [],
+      "outgoing": [],
+      "raw": [],
+      "distinct": [],
+      "after": [],
+      "merged_counterfactual": [],
+      "bazhuan": false,
+      "remote": false,
+      "old_kind": "别责",
+      "old_candidates": [],
+      "old_agreement": true,
+      "computed_trans": null,
+      "model": "丑巳巳",
+      "table": "丑巳巳",
+      "table_lines": [
+        349,
+        350,
+        351,
+        352,
+        353
+      ]
+    },
+    {
+      "key": "丁酉/11",
+      "day": "丁酉",
+      "d": 11,
+      "lessons": [
+        "午丁",
+        "巳午",
+        "申酉",
+        "未申"
+      ],
+      "incoming": [],
+      "outgoing": [
+        "申"
+      ],
+      "raw": [
+        "申"
+      ],
+      "distinct": [
+        "申"
+      ],
+      "after": [
+        "申"
+      ],
+      "merged_counterfactual": [
+        "申"
+      ],
+      "bazhuan": false,
+      "remote": true,
+      "old_kind": "弹射",
+      "old_candidates": [
+        "申"
+      ],
+      "old_agreement": true,
+      "computed_trans": "申未午",
+      "model": "申未午",
+      "table": "申未午",
+      "table_lines": [
+        349,
+        350,
+        351,
+        352,
+        353
+      ]
+    },
+    {
+      "key": "戊戌/3",
+      "day": "戊戌",
+      "d": 3,
+      "lessons": [
+        "申戊",
+        "亥申",
+        "丑戌",
+        "辰丑"
+      ],
+      "incoming": [],
+      "outgoing": [
+        "亥"
+      ],
+      "raw": [
+        "亥"
+      ],
+      "distinct": [
+        "亥"
+      ],
+      "after": [
+        "亥"
+      ],
+      "merged_counterfactual": [
+        "亥"
+      ],
+      "bazhuan": false,
+      "remote": true,
+      "old_kind": "弹射",
+      "old_candidates": [
+        "亥"
+      ],
+      "old_agreement": true,
+      "computed_trans": "亥寅巳",
+      "model": "亥寅巳",
+      "table": "亥寅巳",
+      "table_lines": [
+        359,
+        360,
+        361,
+        362,
+        363
+      ]
+    },
+    {
+      "key": "戊戌/8",
+      "day": "戊戌",
+      "d": 8,
+      "lessons": [
+        "丑戊",
+        "酉丑",
+        "午戌",
+        "寅午"
+      ],
+      "incoming": [
+        "寅"
+      ],
+      "outgoing": [],
+      "raw": [
+        "寅"
+      ],
+      "distinct": [
+        "寅"
+      ],
+      "after": [
+        "寅"
+      ],
+      "merged_counterfactual": [
+        "寅"
+      ],
+      "bazhuan": false,
+      "remote": true,
+      "old_kind": "嚆矢",
+      "old_candidates": [
+        "寅"
+      ],
+      "old_agreement": true,
+      "computed_trans": "寅戌午",
+      "model": "寅戌午",
+      "table": "寅戌午",
+      "table_lines": [
+        359,
+        360,
+        361,
+        362,
+        363
+      ]
+    },
+    {
+      "key": "己亥/3",
+      "day": "己亥",
+      "d": 3,
+      "lessons": [
+        "戌己",
+        "丑戌",
+        "寅亥",
+        "巳寅"
+      ],
+      "incoming": [
+        "寅"
+      ],
+      "outgoing": [],
+      "raw": [
+        "寅"
+      ],
+      "distinct": [
+        "寅"
+      ],
+      "after": [
+        "寅"
+      ],
+      "merged_counterfactual": [
+        "寅"
+      ],
+      "bazhuan": false,
+      "remote": true,
+      "old_kind": "嚆矢",
+      "old_candidates": [
+        "寅"
+      ],
+      "old_agreement": true,
+      "computed_trans": "寅巳申",
+      "model": "寅巳申",
+      "table": "寅巳申",
+      "table_lines": [
+        369,
+        370,
+        371,
+        372,
+        373
+      ]
+    },
+    {
+      "key": "己亥/10",
+      "day": "己亥",
+      "d": 10,
+      "lessons": [
+        "巳己",
+        "卯巳",
+        "酉亥",
+        "未酉"
+      ],
+      "incoming": [
+        "卯"
+      ],
+      "outgoing": [],
+      "raw": [
+        "卯"
+      ],
+      "distinct": [
+        "卯"
+      ],
+      "after": [
+        "卯"
+      ],
+      "merged_counterfactual": [
+        "卯"
+      ],
+      "bazhuan": false,
+      "remote": true,
+      "old_kind": "嚆矢",
+      "old_candidates": [
+        "卯"
+      ],
+      "old_agreement": true,
+      "computed_trans": "卯丑亥",
+      "model": "卯丑亥",
+      "table": "卯丑亥",
+      "table_lines": [
+        369,
+        370,
+        371,
+        372,
+        373
+      ]
+    },
+    {
+      "key": "庚子/3",
+      "day": "庚子",
+      "d": 3,
+      "lessons": [
+        "亥庚",
+        "寅亥",
+        "卯子",
+        "午卯"
+      ],
+      "incoming": [
+        "午"
+      ],
+      "outgoing": [
+        "寅",
+        "卯"
+      ],
+      "raw": [
+        "午"
+      ],
+      "distinct": [
+        "午"
+      ],
+      "after": [
+        "午"
+      ],
+      "merged_counterfactual": [
+        "午",
+        "寅"
+      ],
+      "bazhuan": false,
+      "remote": true,
+      "old_kind": "嚆矢",
+      "old_candidates": [
+        "午"
+      ],
+      "old_agreement": true,
+      "computed_trans": "午酉子",
+      "model": "午酉子",
+      "table": "午酉子",
+      "table_lines": [
+        379,
+        380,
+        381,
+        382,
+        383
+      ]
+    },
+    {
+      "key": "辛丑/3",
+      "day": "辛丑",
+      "d": 3,
+      "lessons": [
+        "丑辛",
+        "辰丑",
+        "辰丑",
+        "未辰"
+      ],
+      "incoming": [],
+      "outgoing": [],
+      "raw": [],
+      "distinct": [],
+      "after": [],
+      "merged_counterfactual": [],
+      "bazhuan": false,
+      "remote": false,
+      "old_kind": "别责",
+      "old_candidates": [],
+      "old_agreement": true,
+      "computed_trans": null,
+      "model": "巳丑丑",
+      "table": "巳丑丑",
+      "table_lines": [
+        389,
+        390,
+        391,
+        392,
+        393
+      ]
+    },
+    {
+      "key": "辛丑/9",
+      "day": "辛丑",
+      "d": 9,
+      "lessons": [
+        "未辛",
+        "辰未",
+        "戌丑",
+        "未戌"
+      ],
+      "incoming": [],
+      "outgoing": [],
+      "raw": [],
+      "distinct": [],
+      "after": [],
+      "merged_counterfactual": [],
+      "bazhuan": false,
+      "remote": false,
+      "old_kind": "别责",
+      "old_candidates": [],
+      "old_agreement": true,
+      "computed_trans": null,
+      "model": "巳未未",
+      "table": "巳未未",
+      "table_lines": [
+        389,
+        390,
+        391,
+        392,
+        393
+      ]
+    },
+    {
+      "key": "癸卯/2",
+      "day": "癸卯",
+      "d": 2,
+      "lessons": [
+        "卯癸",
+        "巳卯",
+        "巳卯",
+        "未巳"
+      ],
+      "incoming": [
+        "未"
+      ],
+      "outgoing": [
+        "巳",
+        "巳"
+      ],
+      "raw": [
+        "未"
+      ],
+      "distinct": [
+        "未"
+      ],
+      "after": [
+        "未"
+      ],
+      "merged_counterfactual": [
+        "未",
+        "巳"
+      ],
+      "bazhuan": false,
+      "remote": true,
+      "old_kind": "嚆矢",
+      "old_candidates": [
+        "未"
+      ],
+      "old_agreement": true,
+      "computed_trans": "未酉亥",
+      "model": "未酉亥",
+      "table": "未酉亥",
+      "table_lines": [
+        409,
+        410,
+        411,
+        412,
+        413
+      ]
+    },
+    {
+      "key": "甲辰/4",
+      "day": "甲辰",
+      "d": 4,
+      "lessons": [
+        "午甲",
+        "戌午",
+        "申辰",
+        "子申"
+      ],
+      "incoming": [
+        "申"
+      ],
+      "outgoing": [
+        "戌"
+      ],
+      "raw": [
+        "申"
+      ],
+      "distinct": [
+        "申"
+      ],
+      "after": [
+        "申"
+      ],
+      "merged_counterfactual": [
+        "申",
+        "戌"
+      ],
+      "bazhuan": false,
+      "remote": true,
+      "old_kind": "嚆矢",
+      "old_candidates": [
+        "申"
+      ],
+      "old_agreement": true,
+      "computed_trans": "申子辰",
+      "model": "申子辰",
+      "table": "申子辰",
+      "table_lines": [
+        419,
+        420,
+        421,
+        422,
+        423
+      ]
+    },
+    {
+      "key": "甲辰/9",
+      "day": "甲辰",
+      "d": 9,
+      "lessons": [
+        "亥甲",
+        "申亥",
+        "丑辰",
+        "戌丑"
+      ],
+      "incoming": [
+        "申"
+      ],
+      "outgoing": [
+        "丑",
+        "戌"
+      ],
+      "raw": [
+        "申"
+      ],
+      "distinct": [
+        "申"
+      ],
+      "after": [
+        "申"
+      ],
+      "merged_counterfactual": [
+        "申",
+        "戌"
+      ],
+      "bazhuan": false,
+      "remote": true,
+      "old_kind": "嚆矢",
+      "old_candidates": [
+        "申"
+      ],
+      "old_agreement": true,
+      "computed_trans": "申巳寅",
+      "model": "申巳寅",
+      "table": "申巳寅",
+      "table_lines": [
+        419,
+        420,
+        421,
+        422,
+        423
+      ]
+    },
+    {
+      "key": "乙巳/1",
+      "day": "乙巳",
+      "d": 1,
+      "lessons": [
+        "巳乙",
+        "午巳",
+        "午巳",
+        "未午"
+      ],
+      "incoming": [],
+      "outgoing": [
+        "未"
+      ],
+      "raw": [
+        "未"
+      ],
+      "distinct": [
+        "未"
+      ],
+      "after": [
+        "未"
+      ],
+      "merged_counterfactual": [
+        "未"
+      ],
+      "bazhuan": false,
+      "remote": true,
+      "old_kind": "弹射",
+      "old_candidates": [
+        "未"
+      ],
+      "old_agreement": true,
+      "computed_trans": "未申酉",
+      "model": "未申酉",
+      "table": "未申酉",
+      "table_lines": [
+        429,
+        430,
+        431,
+        432,
+        433
+      ]
+    },
+    {
+      "key": "乙巳/8",
+      "day": "乙巳",
+      "d": 8,
+      "lessons": [
+        "子乙",
+        "申子",
+        "丑巳",
+        "酉丑"
+      ],
+      "incoming": [
+        "申",
+        "酉"
+      ],
+      "outgoing": [
+        "丑"
+      ],
+      "raw": [
+        "申",
+        "酉"
+      ],
+      "distinct": [
+        "申",
+        "酉"
+      ],
+      "after": [
+        "酉"
+      ],
+      "merged_counterfactual": [
+        "酉",
+        "丑"
+      ],
+      "bazhuan": false,
+      "remote": true,
+      "old_kind": "嚆矢",
+      "old_candidates": [
+        "酉"
+      ],
+      "old_agreement": true,
+      "computed_trans": "酉巳丑",
+      "model": "酉巳丑",
+      "table": "酉巳丑",
+      "table_lines": [
+        429,
+        430,
+        431,
+        432,
+        433
+      ]
+    },
+    {
+      "key": "丙午/1",
+      "day": "丙午",
+      "d": 1,
+      "lessons": [
+        "午丙",
+        "未午",
+        "未午",
+        "申未"
+      ],
+      "incoming": [],
+      "outgoing": [
+        "申"
+      ],
+      "raw": [
+        "申"
+      ],
+      "distinct": [
+        "申"
+      ],
+      "after": [
+        "申"
+      ],
+      "merged_counterfactual": [
+        "申"
+      ],
+      "bazhuan": false,
+      "remote": true,
+      "old_kind": "弹射",
+      "old_candidates": [
+        "申"
+      ],
+      "old_agreement": true,
+      "computed_trans": "申酉戌",
+      "model": "申酉戌",
+      "table": "申酉戌",
+      "table_lines": [
+        439,
+        440,
+        441,
+        442,
+        443
+      ]
+    },
+    {
+      "key": "丙午/9",
+      "day": "丙午",
+      "d": 9,
+      "lessons": [
+        "寅丙",
+        "亥寅",
+        "卯午",
+        "子卯"
+      ],
+      "incoming": [
+        "亥",
+        "子"
+      ],
+      "outgoing": [],
+      "raw": [
+        "亥",
+        "子"
+      ],
+      "distinct": [
+        "亥",
+        "子"
+      ],
+      "after": [
+        "子"
+      ],
+      "merged_counterfactual": [
+        "子"
+      ],
+      "bazhuan": false,
+      "remote": true,
+      "old_kind": "嚆矢",
+      "old_candidates": [
+        "子"
+      ],
+      "old_agreement": true,
+      "computed_trans": "子酉午",
+      "model": "子酉午",
+      "table": "子酉午",
+      "table_lines": [
+        439,
+        440,
+        441,
+        442,
+        443
+      ]
+    },
+    {
+      "key": "丁未/3",
+      "day": "丁未",
+      "d": 3,
+      "lessons": [
+        "戌丁",
+        "丑戌",
+        "戌未",
+        "丑戌"
+      ],
+      "incoming": [],
+      "outgoing": [],
+      "raw": [],
+      "distinct": [],
+      "after": [],
+      "merged_counterfactual": [],
+      "bazhuan": true,
+      "remote": false,
+      "old_kind": "八专",
+      "old_candidates": [],
+      "old_agreement": true,
+      "computed_trans": null,
+      "model": "亥戌戌",
+      "table": "亥戌戌",
+      "table_lines": [
+        449,
+        450,
+        451,
+        452,
+        453
+      ]
+    },
+    {
+      "key": "丁未/9",
+      "day": "丁未",
+      "d": 9,
+      "lessons": [
+        "辰丁",
+        "丑辰",
+        "辰未",
+        "丑辰"
+      ],
+      "incoming": [],
+      "outgoing": [],
+      "raw": [],
+      "distinct": [],
+      "after": [],
+      "merged_counterfactual": [],
+      "bazhuan": true,
+      "remote": false,
+      "old_kind": "八专",
+      "old_candidates": [],
+      "old_agreement": true,
+      "computed_trans": null,
+      "model": "亥辰辰",
+      "table": "亥辰辰",
+      "table_lines": [
+        449,
+        450,
+        451,
+        452,
+        453
+      ]
+    },
+    {
+      "key": "丁未/10",
+      "day": "丁未",
+      "d": 10,
+      "lessons": [
+        "巳丁",
+        "卯巳",
+        "巳未",
+        "卯巳"
+      ],
+      "incoming": [],
+      "outgoing": [],
+      "raw": [],
+      "distinct": [],
+      "after": [],
+      "merged_counterfactual": [],
+      "bazhuan": true,
+      "remote": false,
+      "old_kind": "八专",
+      "old_candidates": [],
+      "old_agreement": true,
+      "computed_trans": null,
+      "model": "丑巳巳",
+      "table": "丑巳巳",
+      "table_lines": [
+        449,
+        450,
+        451,
+        452,
+        453
+      ]
+    },
+    {
+      "key": "丁未/11",
+      "day": "丁未",
+      "d": 11,
+      "lessons": [
+        "午丁",
+        "巳午",
+        "午未",
+        "巳午"
+      ],
+      "incoming": [],
+      "outgoing": [],
+      "raw": [],
+      "distinct": [],
+      "after": [],
+      "merged_counterfactual": [],
+      "bazhuan": true,
+      "remote": false,
+      "old_kind": "八专",
+      "old_candidates": [],
+      "old_agreement": true,
+      "computed_trans": null,
+      "model": "卯午午",
+      "table": "卯午午",
+      "table_lines": [
+        449,
+        450,
+        451,
+        452,
+        453
+      ]
+    },
+    {
+      "key": "戊申/1",
+      "day": "戊申",
+      "d": 1,
+      "lessons": [
+        "午戊",
+        "未午",
+        "酉申",
+        "戌酉"
+      ],
+      "incoming": [],
+      "outgoing": [],
+      "raw": [],
+      "distinct": [],
+      "after": [],
+      "merged_counterfactual": [],
+      "bazhuan": false,
+      "remote": false,
+      "old_kind": "虎视",
+      "old_candidates": [],
+      "old_agreement": true,
+      "computed_trans": null,
+      "model": "戌酉午",
+      "table": "戌酉午",
+      "table_lines": [
+        459,
+        460,
+        461,
+        462,
+        463
+      ]
+    },
+    {
+      "key": "戊申/3",
+      "day": "戊申",
+      "d": 3,
+      "lessons": [
+        "申戊",
+        "亥申",
+        "亥申",
+        "寅亥"
+      ],
+      "incoming": [
+        "寅"
+      ],
+      "outgoing": [
+        "亥",
+        "亥"
+      ],
+      "raw": [
+        "寅"
+      ],
+      "distinct": [
+        "寅"
+      ],
+      "after": [
+        "寅"
+      ],
+      "merged_counterfactual": [
+        "寅"
+      ],
+      "bazhuan": false,
+      "remote": true,
+      "old_kind": "嚆矢",
+      "old_candidates": [
+        "寅"
+      ],
+      "old_agreement": true,
+      "computed_trans": "寅巳申",
+      "model": "寅巳申",
+      "table": "寅巳申",
+      "table_lines": [
+        459,
+        460,
+        461,
+        462,
+        463
+      ]
+    },
+    {
+      "key": "己酉/3",
+      "day": "己酉",
+      "d": 3,
+      "lessons": [
+        "戌己",
+        "丑戌",
+        "子酉",
+        "卯子"
+      ],
+      "incoming": [
+        "卯"
+      ],
+      "outgoing": [
+        "子"
+      ],
+      "raw": [
+        "卯"
+      ],
+      "distinct": [
+        "卯"
+      ],
+      "after": [
+        "卯"
+      ],
+      "merged_counterfactual": [
+        "卯"
+      ],
+      "bazhuan": false,
+      "remote": true,
+      "old_kind": "嚆矢",
+      "old_candidates": [
+        "卯"
+      ],
+      "old_agreement": true,
+      "computed_trans": "卯午酉",
+      "model": "卯午酉",
+      "table": "卯午酉",
+      "table_lines": [
+        469,
+        470,
+        471,
+        472,
+        473
+      ]
+    },
+    {
+      "key": "己酉/10",
+      "day": "己酉",
+      "d": 10,
+      "lessons": [
+        "巳己",
+        "卯巳",
+        "未酉",
+        "巳未"
+      ],
+      "incoming": [
+        "卯"
+      ],
+      "outgoing": [],
+      "raw": [
+        "卯"
+      ],
+      "distinct": [
+        "卯"
+      ],
+      "after": [
+        "卯"
+      ],
+      "merged_counterfactual": [
+        "卯"
+      ],
+      "bazhuan": false,
+      "remote": true,
+      "old_kind": "嚆矢",
+      "old_candidates": [
+        "卯"
+      ],
+      "old_agreement": true,
+      "computed_trans": "卯丑亥",
+      "model": "卯丑亥",
+      "table": "卯丑亥",
+      "table_lines": [
+        469,
+        470,
+        471,
+        472,
+        473
+      ]
+    },
+    {
+      "key": "己酉/11",
+      "day": "己酉",
+      "d": 11,
+      "lessons": [
+        "午己",
+        "巳午",
+        "申酉",
+        "未申"
+      ],
+      "incoming": [],
+      "outgoing": [],
+      "raw": [],
+      "distinct": [],
+      "after": [],
+      "merged_counterfactual": [],
+      "bazhuan": false,
+      "remote": false,
+      "old_kind": "冬蛇掩目",
+      "old_candidates": [],
+      "old_agreement": true,
+      "computed_trans": null,
+      "model": "戌午申",
+      "table": "戌午申",
+      "table_lines": [
+        469,
+        470,
+        471,
+        472,
+        473
+      ]
+    },
+    {
+      "key": "庚戌/3",
+      "day": "庚戌",
+      "d": 3,
+      "lessons": [
+        "亥庚",
+        "寅亥",
+        "丑戌",
+        "辰丑"
+      ],
+      "incoming": [],
+      "outgoing": [
+        "寅"
+      ],
+      "raw": [
+        "寅"
+      ],
+      "distinct": [
+        "寅"
+      ],
+      "after": [
+        "寅"
+      ],
+      "merged_counterfactual": [
+        "寅"
+      ],
+      "bazhuan": false,
+      "remote": true,
+      "old_kind": "弹射",
+      "old_candidates": [
+        "寅"
+      ],
+      "old_agreement": true,
+      "computed_trans": "寅巳申",
+      "model": "寅巳申",
+      "table": "寅巳申",
+      "table_lines": [
+        479,
+        480,
+        481,
+        482,
+        483
+      ]
+    },
+    {
+      "key": "庚戌/11",
+      "day": "庚戌",
+      "d": 11,
+      "lessons": [
+        "未庚",
+        "午未",
+        "酉戌",
+        "申酉"
+      ],
+      "incoming": [
+        "午"
+      ],
+      "outgoing": [],
+      "raw": [
+        "午"
+      ],
+      "distinct": [
+        "午"
+      ],
+      "after": [
+        "午"
+      ],
+      "merged_counterfactual": [
+        "午"
+      ],
+      "bazhuan": false,
+      "remote": true,
+      "old_kind": "嚆矢",
+      "old_candidates": [
+        "午"
+      ],
+      "old_agreement": true,
+      "computed_trans": "午巳辰",
+      "model": "午巳辰",
+      "table": "午巳辰",
+      "table_lines": [
+        479,
+        480,
+        481,
+        482,
+        483
+      ]
+    },
+    {
+      "key": "辛亥/3",
+      "day": "辛亥",
+      "d": 3,
+      "lessons": [
+        "丑辛",
+        "辰丑",
+        "寅亥",
+        "巳寅"
+      ],
+      "incoming": [
+        "巳"
+      ],
+      "outgoing": [
+        "寅"
+      ],
+      "raw": [
+        "巳"
+      ],
+      "distinct": [
+        "巳"
+      ],
+      "after": [
+        "巳"
+      ],
+      "merged_counterfactual": [
+        "巳"
+      ],
+      "bazhuan": false,
+      "remote": true,
+      "old_kind": "嚆矢",
+      "old_candidates": [
+        "巳"
+      ],
+      "old_agreement": true,
+      "computed_trans": "巳申亥",
+      "model": "巳申亥",
+      "table": "巳申亥",
+      "table_lines": [
+        489,
+        490,
+        491,
+        492,
+        493
+      ]
+    },
+    {
+      "key": "壬子/3",
+      "day": "壬子",
+      "d": 3,
+      "lessons": [
+        "寅壬",
+        "巳寅",
+        "卯子",
+        "午卯"
+      ],
+      "incoming": [],
+      "outgoing": [
+        "巳",
+        "午"
+      ],
+      "raw": [
+        "巳",
+        "午"
+      ],
+      "distinct": [
+        "巳",
+        "午"
+      ],
+      "after": [
+        "午"
+      ],
+      "merged_counterfactual": [
+        "午"
+      ],
+      "bazhuan": false,
+      "remote": true,
+      "old_kind": "弹射",
+      "old_candidates": [
+        "午"
+      ],
+      "old_agreement": true,
+      "computed_trans": "午酉子",
+      "model": "午酉子",
+      "table": "午酉子",
+      "table_lines": [
+        499,
+        500,
+        501,
+        502,
+        503
+      ]
+    },
+    {
+      "key": "甲寅/4",
+      "day": "甲寅",
+      "d": 4,
+      "lessons": [
+        "午甲",
+        "戌午",
+        "午寅",
+        "戌午"
+      ],
+      "incoming": [],
+      "outgoing": [
+        "戌",
+        "戌"
+      ],
+      "raw": [
+        "戌",
+        "戌"
+      ],
+      "distinct": [
+        "戌"
+      ],
+      "after": [
+        "戌"
+      ],
+      "merged_counterfactual": [
+        "戌"
+      ],
+      "bazhuan": true,
+      "remote": false,
+      "old_kind": "八专",
+      "old_candidates": [
+        "戌"
+      ],
+      "old_agreement": true,
+      "computed_trans": null,
+      "model": "申午午",
+      "table": "申午午",
+      "table_lines": [
+        519,
+        520,
+        521,
+        522,
+        523
+      ]
+    },
+    {
+      "key": "甲寅/9",
+      "day": "甲寅",
+      "d": 9,
+      "lessons": [
+        "亥甲",
+        "申亥",
+        "亥寅",
+        "申亥"
+      ],
+      "incoming": [
+        "申",
+        "申"
+      ],
+      "outgoing": [],
+      "raw": [
+        "申",
+        "申"
+      ],
+      "distinct": [
+        "申"
+      ],
+      "after": [
+        "申"
+      ],
+      "merged_counterfactual": [
+        "申"
+      ],
+      "bazhuan": true,
+      "remote": false,
+      "old_kind": "八专",
+      "old_candidates": [
+        "申"
+      ],
+      "old_agreement": true,
+      "computed_trans": null,
+      "model": "丑亥亥",
+      "table": "丑亥亥",
+      "table_lines": [
+        519,
+        520,
+        521,
+        522,
+        523
+      ]
+    },
+    {
+      "key": "丙辰/1",
+      "day": "丙辰",
+      "d": 1,
+      "lessons": [
+        "午丙",
+        "未午",
+        "巳辰",
+        "午巳"
+      ],
+      "incoming": [],
+      "outgoing": [],
+      "raw": [],
+      "distinct": [],
+      "after": [],
+      "merged_counterfactual": [],
+      "bazhuan": false,
+      "remote": false,
+      "old_kind": "别责",
+      "old_candidates": [],
+      "old_agreement": true,
+      "computed_trans": null,
+      "model": "亥午午",
+      "table": "亥午午",
+      "table_lines": [
+        539,
+        540,
+        541,
+        542,
+        543
+      ]
+    },
+    {
+      "key": "丙辰/9",
+      "day": "丙辰",
+      "d": 9,
+      "lessons": [
+        "寅丙",
+        "亥寅",
+        "丑辰",
+        "戌丑"
+      ],
+      "incoming": [
+        "亥"
+      ],
+      "outgoing": [],
+      "raw": [
+        "亥"
+      ],
+      "distinct": [
+        "亥"
+      ],
+      "after": [
+        "亥"
+      ],
+      "merged_counterfactual": [
+        "亥"
+      ],
+      "bazhuan": false,
+      "remote": true,
+      "old_kind": "嚆矢",
+      "old_candidates": [
+        "亥"
+      ],
+      "old_agreement": true,
+      "computed_trans": "亥申巳",
+      "model": "亥申巳",
+      "table": "亥申巳",
+      "table_lines": [
+        539,
+        540,
+        541,
+        542,
+        543
+      ]
+    },
+    {
+      "key": "丁巳/8",
+      "day": "丁巳",
+      "d": 8,
+      "lessons": [
+        "卯丁",
+        "亥卯",
+        "丑巳",
+        "酉丑"
+      ],
+      "incoming": [
+        "亥"
+      ],
+      "outgoing": [
+        "酉"
+      ],
+      "raw": [
+        "亥"
+      ],
+      "distinct": [
+        "亥"
+      ],
+      "after": [
+        "亥"
+      ],
+      "merged_counterfactual": [
+        "亥",
+        "酉"
+      ],
+      "bazhuan": false,
+      "remote": true,
+      "old_kind": "嚆矢",
+      "old_candidates": [
+        "亥"
+      ],
+      "old_agreement": true,
+      "computed_trans": "亥未卯",
+      "model": "亥未卯",
+      "table": "亥未卯",
+      "table_lines": [
+        549,
+        550,
+        551,
+        552,
+        553
+      ]
+    },
+    {
+      "key": "丁巳/9",
+      "day": "丁巳",
+      "d": 9,
+      "lessons": [
+        "辰丁",
+        "丑辰",
+        "寅巳",
+        "亥寅"
+      ],
+      "incoming": [
+        "亥"
+      ],
+      "outgoing": [],
+      "raw": [
+        "亥"
+      ],
+      "distinct": [
+        "亥"
+      ],
+      "after": [
+        "亥"
+      ],
+      "merged_counterfactual": [
+        "亥"
+      ],
+      "bazhuan": false,
+      "remote": true,
+      "old_kind": "嚆矢",
+      "old_candidates": [
+        "亥"
+      ],
+      "old_agreement": true,
+      "computed_trans": "亥申巳",
+      "model": "亥申巳",
+      "table": "亥申巳",
+      "table_lines": [
+        549,
+        550,
+        551,
+        552,
+        553
+      ]
+    },
+    {
+      "key": "戊午/1",
+      "day": "戊午",
+      "d": 1,
+      "lessons": [
+        "午戊",
+        "未午",
+        "未午",
+        "申未"
+      ],
+      "incoming": [],
+      "outgoing": [],
+      "raw": [],
+      "distinct": [],
+      "after": [],
+      "merged_counterfactual": [],
+      "bazhuan": false,
+      "remote": false,
+      "old_kind": "别责",
+      "old_candidates": [],
+      "old_agreement": true,
+      "computed_trans": null,
+      "model": "寅午午",
+      "table": "寅午午",
+      "table_lines": [
+        559,
+        560,
+        561,
+        562,
+        563
+      ]
+    },
+    {
+      "key": "己未/1",
+      "day": "己未",
+      "d": 1,
+      "lessons": [
+        "申己",
+        "酉申",
+        "申未",
+        "酉申"
+      ],
+      "incoming": [],
+      "outgoing": [],
+      "raw": [],
+      "distinct": [],
+      "after": [],
+      "merged_counterfactual": [],
+      "bazhuan": true,
+      "remote": false,
+      "old_kind": "八专",
+      "old_candidates": [],
+      "old_agreement": true,
+      "computed_trans": null,
+      "model": "未申申",
+      "table": "未申申",
+      "table_lines": [
+        569,
+        570,
+        571,
+        572,
+        573
+      ]
+    },
+    {
+      "key": "己未/2",
+      "day": "己未",
+      "d": 2,
+      "lessons": [
+        "酉己",
+        "亥酉",
+        "酉未",
+        "亥酉"
+      ],
+      "incoming": [],
+      "outgoing": [
+        "亥",
+        "亥"
+      ],
+      "raw": [
+        "亥",
+        "亥"
+      ],
+      "distinct": [
+        "亥"
+      ],
+      "after": [
+        "亥"
+      ],
+      "merged_counterfactual": [
+        "亥"
+      ],
+      "bazhuan": true,
+      "remote": false,
+      "old_kind": "八专",
+      "old_candidates": [
+        "亥"
+      ],
+      "old_agreement": true,
+      "computed_trans": null,
+      "model": "酉酉酉",
+      "table": "酉酉酉",
+      "table_lines": [
+        569,
+        570,
+        571,
+        572,
+        573
+      ]
+    },
+    {
+      "key": "己未/3",
+      "day": "己未",
+      "d": 3,
+      "lessons": [
+        "戌己",
+        "丑戌",
+        "戌未",
+        "丑戌"
+      ],
+      "incoming": [],
+      "outgoing": [],
+      "raw": [],
+      "distinct": [],
+      "after": [],
+      "merged_counterfactual": [],
+      "bazhuan": true,
+      "remote": false,
+      "old_kind": "八专",
+      "old_candidates": [],
+      "old_agreement": true,
+      "computed_trans": null,
+      "model": "亥戌戌",
+      "table": "亥戌戌",
+      "table_lines": [
+        569,
+        570,
+        571,
+        572,
+        573
+      ]
+    },
+    {
+      "key": "己未/9",
+      "day": "己未",
+      "d": 9,
+      "lessons": [
+        "辰己",
+        "丑辰",
+        "辰未",
+        "丑辰"
+      ],
+      "incoming": [],
+      "outgoing": [],
+      "raw": [],
+      "distinct": [],
+      "after": [],
+      "merged_counterfactual": [],
+      "bazhuan": true,
+      "remote": false,
+      "old_kind": "八专",
+      "old_candidates": [],
+      "old_agreement": true,
+      "computed_trans": null,
+      "model": "亥辰辰",
+      "table": "亥辰辰",
+      "table_lines": [
+        569,
+        570,
+        571,
+        572,
+        573
+      ]
+    },
+    {
+      "key": "己未/10",
+      "day": "己未",
+      "d": 10,
+      "lessons": [
+        "巳己",
+        "卯巳",
+        "巳未",
+        "卯巳"
+      ],
+      "incoming": [
+        "卯",
+        "卯"
+      ],
+      "outgoing": [],
+      "raw": [
+        "卯",
+        "卯"
+      ],
+      "distinct": [
+        "卯"
+      ],
+      "after": [
+        "卯"
+      ],
+      "merged_counterfactual": [
+        "卯"
+      ],
+      "bazhuan": true,
+      "remote": false,
+      "old_kind": "八专",
+      "old_candidates": [
+        "卯"
+      ],
+      "old_agreement": true,
+      "computed_trans": null,
+      "model": "丑巳巳",
+      "table": "丑巳巳",
+      "table_lines": [
+        569,
+        570,
+        571,
+        572,
+        573
+      ]
+    },
+    {
+      "key": "己未/11",
+      "day": "己未",
+      "d": 11,
+      "lessons": [
+        "午己",
+        "巳午",
+        "午未",
+        "巳午"
+      ],
+      "incoming": [],
+      "outgoing": [],
+      "raw": [],
+      "distinct": [],
+      "after": [],
+      "merged_counterfactual": [],
+      "bazhuan": true,
+      "remote": false,
+      "old_kind": "八专",
+      "old_candidates": [],
+      "old_agreement": true,
+      "computed_trans": null,
+      "model": "卯午午",
+      "table": "卯午午",
+      "table_lines": [
+        569,
+        570,
+        571,
+        572,
+        573
+      ]
+    },
+    {
+      "key": "庚申/1",
+      "day": "庚申",
+      "d": 1,
+      "lessons": [
+        "酉庚",
+        "戌酉",
+        "酉申",
+        "戌酉"
+      ],
+      "incoming": [],
+      "outgoing": [],
+      "raw": [],
+      "distinct": [],
+      "after": [],
+      "merged_counterfactual": [],
+      "bazhuan": true,
+      "remote": false,
+      "old_kind": "八专",
+      "old_candidates": [],
+      "old_agreement": true,
+      "computed_trans": null,
+      "model": "亥酉酉",
+      "table": "亥酉酉",
+      "table_lines": [
+        579,
+        580,
+        581,
+        582,
+        583
+      ]
+    },
+    {
+      "key": "庚申/3",
+      "day": "庚申",
+      "d": 3,
+      "lessons": [
+        "亥庚",
+        "寅亥",
+        "亥申",
+        "寅亥"
+      ],
+      "incoming": [],
+      "outgoing": [
+        "寅",
+        "寅"
+      ],
+      "raw": [
+        "寅",
+        "寅"
+      ],
+      "distinct": [
+        "寅"
+      ],
+      "after": [
+        "寅"
+      ],
+      "merged_counterfactual": [
+        "寅"
+      ],
+      "bazhuan": true,
+      "remote": false,
+      "old_kind": "八专",
+      "old_candidates": [
+        "寅"
+      ],
+      "old_agreement": true,
+      "computed_trans": null,
+      "model": "丑亥亥",
+      "table": "丑亥亥",
+      "table_lines": [
+        579,
+        580,
+        581,
+        582,
+        583
+      ]
+    },
+    {
+      "key": "庚申/5",
+      "day": "庚申",
+      "d": 5,
+      "lessons": [
+        "丑庚",
+        "午丑",
+        "丑申",
+        "午丑"
+      ],
+      "incoming": [
+        "午",
+        "午"
+      ],
+      "outgoing": [],
+      "raw": [
+        "午",
+        "午"
+      ],
+      "distinct": [
+        "午"
+      ],
+      "after": [
+        "午"
+      ],
+      "merged_counterfactual": [
+        "午"
+      ],
+      "bazhuan": true,
+      "remote": false,
+      "old_kind": "八专",
+      "old_candidates": [
+        "午"
+      ],
+      "old_agreement": true,
+      "computed_trans": null,
+      "model": "卯丑丑",
+      "table": "卯丑丑",
+      "table_lines": [
+        579,
+        580,
+        581,
+        582,
+        583
+      ]
+    },
+    {
+      "key": "庚申/11",
+      "day": "庚申",
+      "d": 11,
+      "lessons": [
+        "未庚",
+        "午未",
+        "未申",
+        "午未"
+      ],
+      "incoming": [
+        "午",
+        "午"
+      ],
+      "outgoing": [],
+      "raw": [
+        "午",
+        "午"
+      ],
+      "distinct": [
+        "午"
+      ],
+      "after": [
+        "午"
+      ],
+      "merged_counterfactual": [
+        "午"
+      ],
+      "bazhuan": true,
+      "remote": false,
+      "old_kind": "八专",
+      "old_candidates": [
+        "午"
+      ],
+      "old_agreement": true,
+      "computed_trans": null,
+      "model": "酉未未",
+      "table": "酉未未",
+      "table_lines": [
+        579,
+        580,
+        581,
+        582,
+        583
+      ]
+    },
+    {
+      "key": "辛酉/3",
+      "day": "辛酉",
+      "d": 3,
+      "lessons": [
+        "丑辛",
+        "辰丑",
+        "子酉",
+        "卯子"
+      ],
+      "incoming": [],
+      "outgoing": [
+        "卯"
+      ],
+      "raw": [
+        "卯"
+      ],
+      "distinct": [
+        "卯"
+      ],
+      "after": [
+        "卯"
+      ],
+      "merged_counterfactual": [
+        "卯"
+      ],
+      "bazhuan": false,
+      "remote": true,
+      "old_kind": "弹射",
+      "old_candidates": [
+        "卯"
+      ],
+      "old_agreement": true,
+      "computed_trans": "卯午酉",
+      "model": "卯午酉",
+      "table": "卯午酉",
+      "table_lines": [
+        589,
+        590,
+        591,
+        592,
+        593
+      ]
+    },
+    {
+      "key": "辛酉/11",
+      "day": "辛酉",
+      "d": 11,
+      "lessons": [
+        "酉辛",
+        "申酉",
+        "申酉",
+        "未申"
+      ],
+      "incoming": [],
+      "outgoing": [],
+      "raw": [],
+      "distinct": [],
+      "after": [],
+      "merged_counterfactual": [],
+      "bazhuan": false,
+      "remote": false,
+      "old_kind": "别责",
+      "old_candidates": [],
+      "old_agreement": true,
+      "computed_trans": null,
+      "model": "丑酉酉",
+      "table": "丑酉酉",
+      "table_lines": [
+        589,
+        590,
+        591,
+        592,
+        593
+      ]
+    },
+    {
+      "key": "壬戌/3",
+      "day": "壬戌",
+      "d": 3,
+      "lessons": [
+        "寅壬",
+        "巳寅",
+        "丑戌",
+        "辰丑"
+      ],
+      "incoming": [
+        "丑",
+        "辰"
+      ],
+      "outgoing": [
+        "巳"
+      ],
+      "raw": [
+        "丑",
+        "辰"
+      ],
+      "distinct": [
+        "丑",
+        "辰"
+      ],
+      "after": [
+        "辰"
+      ],
+      "merged_counterfactual": [
+        "辰"
+      ],
+      "bazhuan": false,
+      "remote": true,
+      "old_kind": "嚆矢",
+      "old_candidates": [
+        "辰"
+      ],
+      "old_agreement": true,
+      "computed_trans": "辰未戌",
+      "model": "辰未戌",
+      "table": "辰未戌",
+      "table_lines": [
+        599,
+        600,
+        601,
+        602,
+        603
+      ]
+    },
+    {
+      "key": "癸亥/10",
+      "day": "癸亥",
+      "d": 10,
+      "lessons": [
+        "亥癸",
+        "酉亥",
+        "酉亥",
+        "未酉"
+      ],
+      "incoming": [
+        "未"
+      ],
+      "outgoing": [],
+      "raw": [
+        "未"
+      ],
+      "distinct": [
+        "未"
+      ],
+      "after": [
+        "未"
+      ],
+      "merged_counterfactual": [
+        "未"
+      ],
+      "bazhuan": false,
+      "remote": true,
+      "old_kind": "嚆矢",
+      "old_candidates": [
+        "未"
+      ],
+      "old_agreement": true,
+      "computed_trans": "未巳卯",
+      "model": "未巳卯",
+      "table": "未巳卯",
+      "table_lines": [
+        609,
+        610,
+        611,
+        612,
+        613
+      ]
+    }
+  ],
+  "explicit_shuoyue_examples": [
+    {
+      "key": "壬辰/3",
+      "observed_initial": "戌",
+      "source_line": 165,
+      "row": {
+        "key": "壬辰/3",
+        "day": "壬辰",
+        "d": 3,
+        "lessons": [
+          "寅壬",
+          "巳寅",
+          "未辰",
+          "戌未"
+        ],
+        "incoming": [
+          "未",
+          "戌"
+        ],
+        "outgoing": [
+          "巳"
+        ],
+        "raw": [
+          "未",
+          "戌"
+        ],
+        "distinct": [
+          "未",
+          "戌"
+        ],
+        "after": [
+          "戌"
+        ],
+        "merged_counterfactual": [
+          "戌"
+        ],
+        "bazhuan": false,
+        "remote": true,
+        "old_kind": "嚆矢",
+        "old_candidates": [
+          "戌"
+        ],
+        "old_agreement": true,
+        "computed_trans": "戌丑辰",
+        "model": "戌丑辰",
+        "table": "戌丑辰",
+        "table_lines": [
+          299,
+          300,
+          301,
+          302,
+          303
+        ]
+      }
+    },
+    {
+      "key": "壬申/3",
+      "observed_initial": "巳",
+      "source_line": 166,
+      "row": {
+        "key": "壬申/3",
+        "day": "壬申",
+        "d": 3,
+        "lessons": [
+          "寅壬",
+          "巳寅",
+          "亥申",
+          "寅亥"
+        ],
+        "incoming": [],
+        "outgoing": [
+          "巳"
+        ],
+        "raw": [
+          "巳"
+        ],
+        "distinct": [
+          "巳"
+        ],
+        "after": [
+          "巳"
+        ],
+        "merged_counterfactual": [
+          "巳"
+        ],
+        "bazhuan": false,
+        "remote": true,
+        "old_kind": "弹射",
+        "old_candidates": [
+          "巳"
+        ],
+        "old_agreement": true,
+        "computed_trans": "巳申亥",
+        "model": "巳申亥",
+        "table": "巳申亥",
+        "table_lines": [
+          99,
+          100,
+          101,
+          102,
+          103
+        ]
+      }
+    }
+  ],
+  "limits": "No original image; older text statements preserved although branch not reachable under tested assumptions. Cannot infer historical redundancy, author intent, or all alternative four-lesson systems. Prior table and old model are inherited electronic evidence, not prediction validation."
+}
