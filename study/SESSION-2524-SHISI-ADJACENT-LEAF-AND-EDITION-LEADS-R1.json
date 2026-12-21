@@ -1,0 +1,369 @@
+{
+  "schema": "DLR_SHISI_ADJACENT_LEAF_AND_EDITION_LEADS_R1",
+  "basis_head": "1fd4db1506c03d1e81a9d6076c81ea6597fa1098",
+  "accessed": "2026-12-21",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:NLC416-12jh005342-45285_六壬眎斯.pdf",
+      "grade": "CATALOG_METADATA_READ",
+      "lines": [
+        107,
+        124,
+        126,
+        181,
+        198,
+        202
+      ],
+      "note": "明确Publication date民国十四年[1925]，不只是分类标签；此为数字对象著录而非实读刊记。46,39页，102数字页。"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/NLC416-12jh005342-45285_%E5%85%AD%E5%A3%AC%E7%9C%8E%E6%96%AF.pdf#page=26",
+      "grade": "PAGE_IMAGE_25_PLUS_PDF_TEXT_LAYER",
+      "actual_screenshot_zero_based": [
+        25
+      ],
+      "failed_screenshots_zero_based": [
+        24,
+        26,
+        27
+      ],
+      "failed_thumbnail_pages_one_based": [
+        25,
+        27
+      ],
+      "lines": [
+        317,
+        321,
+        325,
+        329,
+        337,
+        341,
+        343,
+        345,
+        349,
+        358,
+        370,
+        378
+      ],
+      "note": "本轮从有#page=26的检索结果实际打开PDF文本层14521行，直接母URL不可访问。文本层错字重行，未读到的相邻页只能作初步检索，不算原影。"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:CNTS-00109637808_六壬眎斯.pdf",
+      "grade": "CATALOG_PLUS_COVER_IMAGE",
+      "lines": [
+        107,
+        125,
+        126,
+        127,
+        136,
+        137,
+        139
+      ],
+      "note": "108数字页，1册54张，著录笔写本，题名据序，原本藏British Library；描述同时记乾隆41年乙未(1775)仲冬刊本，年号纪年互相矛盾：1775乙未为乾隆40年，41年为1776丙申。不确定所指是底本刊年还是其他信息。封面实际读取题课传；未读取序、涉害原叶，母PDF、2/3页预览均失败。"
+    },
+    {
+      "url": "https://ostasien.digitale-sammlungen.de/search?q=1787&searchType=publishingYear",
+      "grade": "SEARCH_RESULT_ONLY",
+      "note": "巴伐利亚馆站检索返回Liu ren shi si，叶悔亭，含DFG-Viewer及Download提示；实际打开结果错误页，尚无已核书目ID或可读影像。"
+    }
+  ],
+  "examples": [
+    {
+      "key": "庚子/10",
+      "counts": {
+        "午": 4,
+        "戌": 2
+      },
+      "grade": "PAGE_IMAGE_AND_ADJACENT_TEXT_LAYER",
+      "lines": [
+        317,
+        337,
+        339,
+        341,
+        342,
+        343,
+        344,
+        345
+      ],
+      "observed_initial": "午",
+      "note": "第14印页图实读午庚、戌子及四/二；前页文本层L317明录庚子日、申将，时字自动抽取作戊，依D10应为戌，未见前页图，不校定原字。",
+      "candidates": [
+        {
+          "u": "午",
+          "l": "庚",
+          "start": "申",
+          "E": 2,
+          "I": 4,
+          "IT": 4,
+          "rank": 3,
+          "printed_count": 4
+        },
+        {
+          "u": "戌",
+          "l": "子",
+          "start": "子",
+          "E": 1,
+          "I": 2,
+          "IT": 2,
+          "rank": 2,
+          "printed_count": 2
+        }
+      ]
+    },
+    {
+      "key": "丁卯/10",
+      "counts": {
+        "丑": null,
+        "亥": 6
+      },
+      "grade": "ADJACENT_TEXT_LAYER_ONLY",
+      "lines": [
+        321,
+        322,
+        323,
+        324,
+        325,
+        328,
+        329
+      ],
+      "observed_initial": null,
+      "note": "L321明示丁卯丑时亥将；L325列卯与辰寄乙，故可推丑2重但原总数不清；L329明六重，初传字抽取作五土，不能定原字。",
+      "candidates": [
+        {
+          "u": "丑",
+          "l": "卯",
+          "start": "卯",
+          "E": 1,
+          "I": 2,
+          "IT": 2,
+          "rank": 2,
+          "printed_count": null
+        },
+        {
+          "u": "亥",
+          "l": "丑",
+          "start": "丑",
+          "E": 5,
+          "I": 6,
+          "IT": 6,
+          "rank": 1,
+          "printed_count": 6
+        }
+      ]
+    },
+    {
+      "key": "丙子/7",
+      "counts": {
+        "子": 4,
+        "寅": 4
+      },
+      "grade": "ADJACENT_TEXT_LAYER_ONLY",
+      "lines": [
+        349,
+        358
+      ],
+      "observed_initial": "子",
+      "note": "第14印页底起丙子亥将辰时（页图）；后页文本层L358列四/四并以子临巳孟优先，目标后页未见影像。",
+      "candidates": [
+        {
+          "u": "子",
+          "l": "丙",
+          "start": "巳",
+          "E": 2,
+          "I": 4,
+          "IT": 4,
+          "rank": 3,
+          "printed_count": 4
+        },
+        {
+          "u": "寅",
+          "l": "未",
+          "start": "未",
+          "E": 2,
+          "I": 4,
+          "IT": 4,
+          "rank": 1,
+          "printed_count": 4
+        }
+      ]
+    }
+  ],
+  "endpoint_targets": {
+    "source": "SESSION-2524-SHEHAI-12-COUNT-CONVENTION-AUDIT-R1.json",
+    "count": 10,
+    "rows": [
+      {
+        "key": "丁卯/1",
+        "u": "辰",
+        "l": "卯",
+        "dir": "下贼",
+        "endpoint": {
+          "palace": "辰",
+          "branchHit": false,
+          "stemHits": [
+            "乙"
+          ],
+          "atStart": false,
+          "atEnd": true
+        },
+        "E_without": 0,
+        "E_with": 1
+      },
+      {
+        "key": "甲戌/2",
+        "u": "辰",
+        "l": "甲",
+        "dir": "下贼",
+        "endpoint": {
+          "palace": "辰",
+          "branchHit": false,
+          "stemHits": [
+            "乙"
+          ],
+          "atStart": false,
+          "atEnd": true
+        },
+        "E_without": 1,
+        "E_with": 2
+      },
+      {
+        "key": "甲申/2",
+        "u": "辰",
+        "l": "甲",
+        "dir": "下贼",
+        "endpoint": {
+          "palace": "辰",
+          "branchHit": false,
+          "stemHits": [
+            "乙"
+          ],
+          "atStart": false,
+          "atEnd": true
+        },
+        "E_without": 1,
+        "E_with": 2
+      },
+      {
+        "key": "庚寅/2",
+        "u": "辰",
+        "l": "寅",
+        "dir": "下贼",
+        "endpoint": {
+          "palace": "辰",
+          "branchHit": false,
+          "stemHits": [
+            "乙"
+          ],
+          "atStart": false,
+          "atEnd": true
+        },
+        "E_without": 1,
+        "E_with": 2
+      },
+      {
+        "key": "甲午/2",
+        "u": "辰",
+        "l": "甲",
+        "dir": "下贼",
+        "endpoint": {
+          "palace": "辰",
+          "branchHit": false,
+          "stemHits": [
+            "乙"
+          ],
+          "atStart": false,
+          "atEnd": true
+        },
+        "E_without": 1,
+        "E_with": 2
+      },
+      {
+        "key": "己亥/2",
+        "u": "丑",
+        "l": "亥",
+        "dir": "上克",
+        "endpoint": {
+          "palace": "丑",
+          "branchHit": false,
+          "stemHits": [
+            "癸"
+          ],
+          "atStart": false,
+          "atEnd": true
+        },
+        "E_without": 1,
+        "E_with": 2
+      },
+      {
+        "key": "庚子/2",
+        "u": "辰",
+        "l": "寅",
+        "dir": "下贼",
+        "endpoint": {
+          "palace": "辰",
+          "branchHit": false,
+          "stemHits": [
+            "乙"
+          ],
+          "atStart": false,
+          "atEnd": true
+        },
+        "E_without": 1,
+        "E_with": 2
+      },
+      {
+        "key": "甲辰/2",
+        "u": "辰",
+        "l": "甲",
+        "dir": "下贼",
+        "endpoint": {
+          "palace": "辰",
+          "branchHit": false,
+          "stemHits": [
+            "乙"
+          ],
+          "atStart": false,
+          "atEnd": true
+        },
+        "E_without": 1,
+        "E_with": 2
+      },
+      {
+        "key": "辛亥/2",
+        "u": "丑",
+        "l": "亥",
+        "dir": "上克",
+        "endpoint": {
+          "palace": "丑",
+          "branchHit": false,
+          "stemHits": [
+            "癸"
+          ],
+          "atStart": false,
+          "atEnd": true
+        },
+        "E_without": 1,
+        "E_with": 2
+      },
+      {
+        "key": "癸亥/2",
+        "u": "丑",
+        "l": "亥",
+        "dir": "上克",
+        "endpoint": {
+          "palace": "丑",
+          "branchHit": false,
+          "stemHits": [
+            "癸"
+          ],
+          "atStart": false,
+          "atEnd": true
+        },
+        "E_without": 1,
+        "E_with": 2
+      }
+    ],
+    "criterion": "原文明载候选重数且终宫寄干有克，方能区分终点纳入。三例均无此能力。"
+  },
+  "limits": "只有民国本第14页及韩国数字本封面新读取图像。其他均文本层或目录；不从错字自动补古文，不把韩国著录刊年矛盾裁决为版本结论，不推历史传承。未赋正式台账ID待去重。"
+}
