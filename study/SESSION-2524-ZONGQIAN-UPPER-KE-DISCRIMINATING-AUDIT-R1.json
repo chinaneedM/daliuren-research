@@ -1,0 +1,378 @@
+{
+  "schema": "DLR_ZONGQIAN_UPPER_KE_DISCRIMINATING_AUDIT_R1",
+  "basis_head": "da0857e1c71d7dd1c78c7f41747e0cd610ef853d",
+  "scope": "Enumerated ordinary d≠0,6 charts, with no down-ke, multiple comparable up-ke candidates after 贼克/比用; only cases where E-then-rank and rank-then-E each select unique different initial. No tie/unresolved cases or historical independence claims.",
+  "considered": 600,
+  "upperMulti": 33,
+  "discriminating": 7,
+  "prior_pilot": 2,
+  "additional": 5,
+  "results": [
+    {
+      "day": "庚午",
+      "d": 10,
+      "u": "午",
+      "four_lessons": [
+        "午/庚",
+        "辰/午",
+        "辰/午",
+        "寅/辰"
+      ],
+      "rows": [
+        {
+          "u": "午",
+          "l": "庚",
+          "start": "申",
+          "path": "申酉戌亥子丑寅卯辰巳",
+          "hits": "申庚酉辛",
+          "E": 2,
+          "I": 4,
+          "rank": 3
+        },
+        {
+          "u": "寅",
+          "l": "辰",
+          "start": "辰",
+          "path": "辰巳午未申酉戌亥子丑",
+          "hits": "辰戊未己戌丑",
+          "E": 5,
+          "I": 6,
+          "rank": 1
+        }
+      ],
+      "E_then_rank": [
+        "寅"
+      ],
+      "rank_then_E": [
+        "午"
+      ],
+      "witness": {
+        "volume": 734,
+        "lines": "351–362",
+        "url": "https://zh.wikisource.org/zh-hant/欽定古今圖書集成/博物彙編/藝術典/第734卷",
+        "observed_initial": "午",
+        "observed_lower": "申",
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "prior_pilot": false,
+      "E_match": false,
+      "rank_match": true
+    },
+    {
+      "day": "庚辰",
+      "d": 10,
+      "u": "午",
+      "four_lessons": [
+        "午/庚",
+        "辰/午",
+        "寅/辰",
+        "子/寅"
+      ],
+      "rows": [
+        {
+          "u": "午",
+          "l": "庚",
+          "start": "申",
+          "path": "申酉戌亥子丑寅卯辰巳",
+          "hits": "申庚酉辛",
+          "E": 2,
+          "I": 4,
+          "rank": 3
+        },
+        {
+          "u": "寅",
+          "l": "辰",
+          "start": "辰",
+          "path": "辰巳午未申酉戌亥子丑",
+          "hits": "辰戊未己戌丑",
+          "E": 5,
+          "I": 6,
+          "rank": 1
+        }
+      ],
+      "E_then_rank": [
+        "寅"
+      ],
+      "rank_then_E": [
+        "午"
+      ],
+      "witness": {
+        "volume": 736,
+        "lines": "337–349",
+        "url": "https://zh.wikisource.org/zh-hant/欽定古今圖書集成/博物彙編/藝術典/第736卷",
+        "observed_initial": "午",
+        "observed_lower": "申",
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "prior_pilot": false,
+      "E_match": false,
+      "rank_match": true
+    },
+    {
+      "day": "癸未",
+      "d": 8,
+      "u": "酉",
+      "four_lessons": [
+        "酉/癸",
+        "巳/酉",
+        "卯/未",
+        "亥/卯"
+      ],
+      "rows": [
+        {
+          "u": "巳",
+          "l": "酉",
+          "start": "酉",
+          "path": "酉戌亥子丑寅卯辰",
+          "hits": "酉辛",
+          "E": 1,
+          "I": 2,
+          "rank": 2
+        },
+        {
+          "u": "卯",
+          "l": "未",
+          "start": "未",
+          "path": "未申酉戌亥子丑寅",
+          "hits": "未己戌丑",
+          "E": 2,
+          "I": 4,
+          "rank": 1
+        }
+      ],
+      "E_then_rank": [
+        "卯"
+      ],
+      "rank_then_E": [
+        "巳"
+      ],
+      "witness": {
+        "volume": 736,
+        "lines": "877–888",
+        "url": "https://zh.wikisource.org/zh-hant/欽定古今圖書集成/博物彙編/藝術典/第736卷",
+        "observed_initial": "巳",
+        "observed_lower": "酉",
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "prior_pilot": false,
+      "E_match": false,
+      "rank_match": true
+    },
+    {
+      "day": "己丑",
+      "d": 8,
+      "u": "卯",
+      "four_lessons": [
+        "卯/己",
+        "亥/卯",
+        "酉/丑",
+        "巳/酉"
+      ],
+      "rows": [
+        {
+          "u": "卯",
+          "l": "己",
+          "start": "未",
+          "path": "未申酉戌亥子丑寅",
+          "hits": "未己戌丑",
+          "E": 2,
+          "I": 4,
+          "rank": 1
+        },
+        {
+          "u": "巳",
+          "l": "酉",
+          "start": "酉",
+          "path": "酉戌亥子丑寅卯辰",
+          "hits": "酉辛",
+          "E": 1,
+          "I": 2,
+          "rank": 2
+        }
+      ],
+      "E_then_rank": [
+        "卯"
+      ],
+      "rank_then_E": [
+        "巳"
+      ],
+      "witness": {
+        "volume": 738,
+        "lines": "190–201",
+        "url": "https://zh.wikisource.org/zh-hant/欽定古今圖書集成/博物彙編/藝術典/第738卷",
+        "observed_initial": "巳",
+        "observed_lower": "酉",
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "prior_pilot": false,
+      "E_match": false,
+      "rank_match": true
+    },
+    {
+      "day": "甲午",
+      "d": 10,
+      "u": "子",
+      "four_lessons": [
+        "子/甲",
+        "戌/子",
+        "辰/午",
+        "寅/辰"
+      ],
+      "rows": [
+        {
+          "u": "戌",
+          "l": "子",
+          "start": "子",
+          "path": "子丑寅卯辰巳午未申酉",
+          "hits": "子癸",
+          "E": 1,
+          "I": 2,
+          "rank": 2
+        },
+        {
+          "u": "寅",
+          "l": "辰",
+          "start": "辰",
+          "path": "辰巳午未申酉戌亥子丑",
+          "hits": "辰戊未己戌丑",
+          "E": 5,
+          "I": 6,
+          "rank": 1
+        }
+      ],
+      "E_then_rank": [
+        "寅"
+      ],
+      "rank_then_E": [
+        "戌"
+      ],
+      "witness": {
+        "volume": 739,
+        "lines": "171–182",
+        "url": "https://zh.wikisource.org/zh-hant/欽定古今圖書集成/博物彙編/藝術典/第739卷",
+        "observed_initial": "戌",
+        "observed_lower": "子",
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "prior_pilot": true,
+      "E_match": false,
+      "rank_match": true
+    },
+    {
+      "day": "甲辰",
+      "d": 10,
+      "u": "子",
+      "four_lessons": [
+        "子/甲",
+        "戌/子",
+        "寅/辰",
+        "子/寅"
+      ],
+      "rows": [
+        {
+          "u": "戌",
+          "l": "子",
+          "start": "子",
+          "path": "子丑寅卯辰巳午未申酉",
+          "hits": "子癸",
+          "E": 1,
+          "I": 2,
+          "rank": 2
+        },
+        {
+          "u": "寅",
+          "l": "辰",
+          "start": "辰",
+          "path": "辰巳午未申酉戌亥子丑",
+          "hits": "辰戊未己戌丑",
+          "E": 5,
+          "I": 6,
+          "rank": 1
+        }
+      ],
+      "E_then_rank": [
+        "寅"
+      ],
+      "rank_then_E": [
+        "戌"
+      ],
+      "witness": {
+        "volume": 741,
+        "lines": "171–182",
+        "url": "https://zh.wikisource.org/zh-hant/欽定古今圖書集成/博物彙編/藝術典/第741卷",
+        "observed_initial": "戌",
+        "observed_lower": "子",
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "prior_pilot": true,
+      "E_match": false,
+      "rank_match": true
+    },
+    {
+      "day": "己酉",
+      "d": 8,
+      "u": "卯",
+      "four_lessons": [
+        "卯/己",
+        "亥/卯",
+        "巳/酉",
+        "丑/巳"
+      ],
+      "rows": [
+        {
+          "u": "卯",
+          "l": "己",
+          "start": "未",
+          "path": "未申酉戌亥子丑寅",
+          "hits": "未己戌丑",
+          "E": 2,
+          "I": 4,
+          "rank": 1
+        },
+        {
+          "u": "巳",
+          "l": "酉",
+          "start": "酉",
+          "path": "酉戌亥子丑寅卯辰",
+          "hits": "酉辛",
+          "E": 1,
+          "I": 2,
+          "rank": 2
+        }
+      ],
+      "E_then_rank": [
+        "卯"
+      ],
+      "rank_then_E": [
+        "巳"
+      ],
+      "witness": {
+        "volume": 742,
+        "lines": "189–201",
+        "url": "https://zh.wikisource.org/zh-hant/欽定古今圖書集成/博物彙編/藝術典/第742卷",
+        "observed_initial": "巳",
+        "observed_lower": "酉",
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "prior_pilot": false,
+      "E_match": false,
+      "rank_match": true
+    }
+  ],
+  "image_recheck": {
+    "source": "DLR-SRC-0674",
+    "witness": "DLR-WIT-5638",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Shanghai_%E5%85%AD%E5%A3%AC%E5%A4%A7%E5%85%A8%E5%85%AB%E5%8D%B7.pdf/page6-1280px-Shanghai_%E5%85%AD%E5%A3%AC%E5%A4%A7%E5%85%A8%E5%85%AB%E5%8D%B7.pdf.jpg",
+    "reading": "Re-observed five-Jia / 辰 in 甲未, four-Jia / 戌申 in 甲子; same resolution, not independent second reader."
+  },
+  "lower_countercheck": {
+    "day": "甲辰",
+    "d": 5,
+    "u": "未",
+    "volume": 741,
+    "lines": "235–247",
+    "observed_initial": "寅",
+    "observed_lower": "酉",
+    "grade": "ONLINE_TEXT_TARGETED_READ"
+  }
+}
