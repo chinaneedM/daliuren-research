@@ -1,0 +1,400 @@
+{
+  "schema": "DLR_RENZHAN_RENZI_ADJACENT_TIANJIANG_WITNESS_AUDIT_R1",
+  "basis_head": "ed023f6f249bc3a8bbe5804c374326271cea1915",
+  "accessed": "2026-12-21",
+  "scope": "Six consecutive Renzi cases from volume five, not a representative random sample. Compare explicitly printed transmission generals and selected explicitly stated prose general assignments, not reconstructed whole chart accuracy. Inherited fixed 卯申昼酉寅夜 noble model. No original scan.",
+  "sources": [
+    {
+      "url": "https://www.qiwentop.com/yizang/shu-shu/ren-zhan-hui-xuan/5/",
+      "grade": "DIRECT_ELECTRONIC_TEXT_READ",
+      "lines": [
+        1309,
+        1313,
+        1315,
+        1317,
+        1325,
+        1331,
+        1333,
+        1335,
+        1338,
+        1340,
+        1346,
+        1348,
+        1350,
+        1353,
+        1355,
+        1359,
+        1361,
+        1363,
+        1368,
+        1370,
+        1376,
+        1378,
+        1380,
+        1384,
+        1386,
+        1392,
+        1394,
+        1396,
+        1399
+      ]
+    },
+    {
+      "url": "https://libokang.com/zh-hans/classics/liuren/a-collected-selection-of-ren-divinations/",
+      "grade": "DIRECT_ELECTRONIC_TEXT_READ",
+      "lines": [
+        6281,
+        6285,
+        6286,
+        6288,
+        6292,
+        6296,
+        6297,
+        6299
+      ],
+      "note": "Same graph/prose conflict, modern annotation explicitly notes it; not an independent ancient witness."
+    },
+    {
+      "url": "https://www.001h.cn/dianji/壬占汇选/第6段/",
+      "grade": "SEARCH_RETURN_TEXT_AND_FIND",
+      "lines": [
+        1020
+      ],
+      "note": "Search returned the same target and adjacent case; find located target, not full leaf. Lineage unknown."
+    },
+    {
+      "url": "https://wap.bjoshop.com/library/detail.asp?id=392118",
+      "grade": "DIRECT_ELECTRONIC_TEXT_READ",
+      "lines": [
+        245
+      ],
+      "note": "疾病篇 explicitly states 夜将午乘天后 with same day, stem upper and three transmissions. Internal parallel, not new independent divination."
+    },
+    {
+      "url": "https://www.scribd.com/document/744420503/",
+      "grade": "DIRECT_ELECTRONIC_TEXT_READ",
+      "lines": [
+        1857
+      ],
+      "note": "Same explicit night-general clause in other Shuoyue electronic carrier."
+    },
+    {
+      "url": "https://www.guoxuedashi.com/shumu/gj-1752262zx.html",
+      "grade": "SEARCH_RETURN_CATALOG_ONLY_DIRECT_ACCESS_FAILED",
+      "note": "上海图书馆同名六卷，万历32年稿本，作者空。1604 metadata is incompatible with identifying it as the received Qing compilation without further evidence. Do not equate."
+    },
+    {
+      "url": "https://ctext.org/wiki.pl?if=gb&res=667498",
+      "grade": "SEARCH_RETURN_METADATA_ONLY_DIRECT_ACCESS_FAILED",
+      "note": "Author 程树勋, base edition field 暂缺."
+    },
+    {
+      "url": "https://book.kongfz.com/470003/5846708370/",
+      "grade": "SEARCH_RETURN_RETAIL_METADATA",
+      "note": "2013华龄肖岱宗点校 ISBN9787516902394, no target page."
+    }
+  ],
+  "metrics": {
+    "rows": 6,
+    "diagram_fixed": 1,
+    "diagram_either": 6,
+    "narrative_rows": 5,
+    "narrative_fixed": 2,
+    "diagram_prose_disjoint": 1
+  },
+  "rows": [
+    {
+      "label": "奉御笔再占",
+      "time": "戌",
+      "gen": "卯",
+      "trans": "巳戌卯",
+      "jiang": [
+        "阴",
+        "龙",
+        "贵"
+      ],
+      "narrative": {},
+      "lines": [
+        1309,
+        1313,
+        1315,
+        1317,
+        1323
+      ],
+      "day": "壬子",
+      "d": 5,
+      "fixed": "night",
+      "day_model": {
+        "noble": "卯",
+        "earth": "戌",
+        "direction": "逆",
+        "trans_jiang": [
+          "阴",
+          "龙",
+          "贵"
+        ],
+        "diagram_match": true,
+        "narrative_match": null
+      },
+      "night_model": {
+        "noble": "巳",
+        "earth": "子",
+        "direction": "顺",
+        "trans_jiang": [
+          "贵",
+          "龙",
+          "阴"
+        ],
+        "diagram_match": false,
+        "narrative_match": null
+      }
+    },
+    {
+      "label": "盖判院占前程",
+      "time": "子",
+      "gen": "未",
+      "trans": "午丑申",
+      "jiang": [
+        "玄",
+        "朱",
+        "虎"
+      ],
+      "narrative": {
+        "午": "玄",
+        "丑": "朱",
+        "申": "虎",
+        "未": "常"
+      },
+      "lines": [
+        1325,
+        1331,
+        1333,
+        1335,
+        1338
+      ],
+      "day": "壬子",
+      "d": 7,
+      "fixed": "night",
+      "day_model": {
+        "noble": "卯",
+        "earth": "申",
+        "direction": "逆",
+        "trans_jiang": [
+          "玄",
+          "朱",
+          "虎"
+        ],
+        "diagram_match": true,
+        "narrative_match": true
+      },
+      "night_model": {
+        "noble": "巳",
+        "earth": "戌",
+        "direction": "逆",
+        "trans_jiang": [
+          "后",
+          "勾",
+          "玄"
+        ],
+        "diagram_match": false,
+        "narrative_match": false
+      }
+    },
+    {
+      "label": "未命人占流年",
+      "time": "申",
+      "gen": "卯",
+      "trans": "午丑申",
+      "jiang": [
+        "玄",
+        "朱",
+        "虎"
+      ],
+      "narrative": {
+        "午": "玄",
+        "申": "虎"
+      },
+      "lines": [
+        1340,
+        1346,
+        1348,
+        1350,
+        1353
+      ],
+      "day": "壬子",
+      "d": 7,
+      "fixed": "day",
+      "day_model": {
+        "noble": "卯",
+        "earth": "申",
+        "direction": "逆",
+        "trans_jiang": [
+          "玄",
+          "朱",
+          "虎"
+        ],
+        "diagram_match": true,
+        "narrative_match": true
+      },
+      "night_model": {
+        "noble": "巳",
+        "earth": "戌",
+        "direction": "逆",
+        "trans_jiang": [
+          "后",
+          "勾",
+          "玄"
+        ],
+        "diagram_match": false,
+        "narrative_match": false
+      }
+    },
+    {
+      "label": "占妻病",
+      "time": "酉",
+      "gen": "午",
+      "trans": "午卯子",
+      "jiang": [
+        "玄",
+        "贵",
+        "合"
+      ],
+      "narrative": {
+        "午": "后",
+        "巳": "贵"
+      },
+      "lines": [
+        1355,
+        1359,
+        1361,
+        1363,
+        1368
+      ],
+      "day": "壬子",
+      "d": 9,
+      "fixed": "night",
+      "day_model": {
+        "noble": "卯",
+        "earth": "午",
+        "direction": "逆",
+        "trans_jiang": [
+          "玄",
+          "贵",
+          "合"
+        ],
+        "diagram_match": true,
+        "narrative_match": false
+      },
+      "night_model": {
+        "noble": "巳",
+        "earth": "申",
+        "direction": "逆",
+        "trans_jiang": [
+          "后",
+          "朱",
+          "龙"
+        ],
+        "diagram_match": false,
+        "narrative_match": true
+      }
+    },
+    {
+      "label": "占求酒",
+      "time": "亥",
+      "gen": "申",
+      "trans": "午卯子",
+      "jiang": [
+        "玄",
+        "贵",
+        "合"
+      ],
+      "narrative": {
+        "酉": "空"
+      },
+      "lines": [
+        1370,
+        1376,
+        1378,
+        1380,
+        1384
+      ],
+      "day": "壬子",
+      "d": 9,
+      "fixed": "night",
+      "day_model": {
+        "noble": "卯",
+        "earth": "午",
+        "direction": "逆",
+        "trans_jiang": [
+          "玄",
+          "贵",
+          "合"
+        ],
+        "diagram_match": true,
+        "narrative_match": true
+      },
+      "night_model": {
+        "noble": "巳",
+        "earth": "申",
+        "direction": "逆",
+        "trans_jiang": [
+          "后",
+          "朱",
+          "龙"
+        ],
+        "diagram_match": false,
+        "narrative_match": false
+      }
+    },
+    {
+      "label": "王德卿占宅",
+      "time": "卯",
+      "gen": "卯",
+      "trans": "亥子卯",
+      "jiang": [
+        "空",
+        "龙",
+        "朱"
+      ],
+      "narrative": {
+        "卯": "朱"
+      },
+      "lines": [
+        1386,
+        1392,
+        1394,
+        1396,
+        1399
+      ],
+      "day": "壬子",
+      "d": 0,
+      "fixed": "day",
+      "day_model": {
+        "noble": "卯",
+        "earth": "卯",
+        "direction": "顺",
+        "trans_jiang": [
+          "常",
+          "玄",
+          "贵"
+        ],
+        "diagram_match": false,
+        "narrative_match": false
+      },
+      "night_model": {
+        "noble": "巳",
+        "earth": "巳",
+        "direction": "逆",
+        "trans_jiang": [
+          "空",
+          "龙",
+          "朱"
+        ],
+        "diagram_match": true,
+        "narrative_match": true
+      }
+    }
+  ],
+  "interpretation": "Shuoyue explicitly identifies night general and supports the narrative reconstruction for wife illness. Adjacent cases show internally consistent non-fixed assignments too; cannot uniformly classify all as diagram errors. D7 two different hours share one chart; D9 wife illness and wine case share chart despite distinct prose. This is evidence for source-level differences, not proof of copying mechanism. D0 卯 is boundary sensitive. Original source of each diagram unknown.",
+  "limits": "No new original image, no independent version established, no new shehai target. One narrative row has no explicit branch-general claim and is excluded. No clinical/prediction validation. No formal algorithm change."
+}
