@@ -1,0 +1,3088 @@
+{
+  "schema": "DLR_SHISI_IMAGE_AND_RANK_REFERENCE_AUDIT_R1",
+  "basis_head": "25154940079a55078b6a146ce0017df0909403eb",
+  "accessed": "2026-12-21",
+  "scope": "82 inherited candidate sets; rank only, highest tier retained, no tie breaking. Independently vary upper deity versus lower palace. Compare to inherited Jingwei electronic table, not historical original or actual divination.",
+  "metrics": {
+    "all": {
+      "n": 82,
+      "upperMatch": 25,
+      "lowerMatch": 80,
+      "different": 55,
+      "disjoint": 55,
+      "onlyUpper": 0,
+      "onlyLower": 55,
+      "bothMatch": 25,
+      "neither": 2
+    },
+    "ordinary": {
+      "n": 76,
+      "upperMatch": 20,
+      "lowerMatch": 75,
+      "different": 55,
+      "disjoint": 55,
+      "onlyUpper": 0,
+      "onlyLower": 55,
+      "bothMatch": 20,
+      "neither": 1
+    },
+    "fanyin": {
+      "n": 6,
+      "upperMatch": 5,
+      "lowerMatch": 5,
+      "different": 0,
+      "disjoint": 0,
+      "onlyUpper": 0,
+      "onlyLower": 0,
+      "bothMatch": 5,
+      "neither": 1
+    }
+  },
+  "rows": [
+    {
+      "key": "丁卯/1",
+      "day": "丁卯",
+      "d": 1,
+      "observed": "辰",
+      "model": "辰",
+      "upper": [
+        "申"
+      ],
+      "lower": [
+        "辰"
+      ],
+      "upperMatch": false,
+      "lowerMatch": true,
+      "different": true,
+      "disjoint": true,
+      "candidates": [
+        {
+          "u": "申",
+          "l": "丁",
+          "start": "未",
+          "rank": 1,
+          "I": 1,
+          "upper_rank": 3
+        },
+        {
+          "u": "辰",
+          "l": "卯",
+          "start": "卯",
+          "rank": 2,
+          "I": 1,
+          "upper_rank": 1
+        }
+      ]
+    },
+    {
+      "key": "丁卯/4",
+      "day": "丁卯",
+      "d": 4,
+      "observed": "未",
+      "model": "亥",
+      "upper": [
+        "亥"
+      ],
+      "lower": [
+        "未"
+      ],
+      "upperMatch": false,
+      "lowerMatch": true,
+      "different": true,
+      "disjoint": true,
+      "candidates": [
+        {
+          "u": "未",
+          "l": "卯",
+          "start": "卯",
+          "rank": 2,
+          "I": 2,
+          "upper_rank": 1
+        },
+        {
+          "u": "亥",
+          "l": "未",
+          "start": "未",
+          "rank": 1,
+          "I": 3,
+          "upper_rank": 3
+        }
+      ]
+    },
+    {
+      "key": "丁卯/10",
+      "day": "丁卯",
+      "d": 10,
+      "observed": "丑",
+      "model": "亥",
+      "upper": [
+        "亥"
+      ],
+      "lower": [
+        "丑"
+      ],
+      "upperMatch": false,
+      "lowerMatch": true,
+      "different": true,
+      "disjoint": true,
+      "candidates": [
+        {
+          "u": "丑",
+          "l": "卯",
+          "start": "卯",
+          "rank": 2,
+          "I": 2,
+          "upper_rank": 1
+        },
+        {
+          "u": "亥",
+          "l": "丑",
+          "start": "丑",
+          "rank": 1,
+          "I": 6,
+          "upper_rank": 3
+        }
+      ]
+    },
+    {
+      "key": "戊辰/7",
+      "day": "戊辰",
+      "d": 7,
+      "observed": "子",
+      "model": "子",
+      "upper": [
+        "午",
+        "子"
+      ],
+      "lower": [
+        "午",
+        "子"
+      ],
+      "upperMatch": true,
+      "lowerMatch": true,
+      "different": false,
+      "disjoint": false,
+      "candidates": [
+        {
+          "u": "子",
+          "l": "戊",
+          "start": "巳",
+          "rank": 3,
+          "I": 4,
+          "upper_rank": 2
+        },
+        {
+          "u": "午",
+          "l": "亥",
+          "start": "亥",
+          "rank": 3,
+          "I": 4,
+          "upper_rank": 2
+        }
+      ]
+    },
+    {
+      "key": "己巳/4",
+      "day": "己巳",
+      "d": 4,
+      "observed": "酉",
+      "model": "酉",
+      "upper": [
+        "亥"
+      ],
+      "lower": [
+        "酉"
+      ],
+      "upperMatch": false,
+      "lowerMatch": true,
+      "different": true,
+      "disjoint": true,
+      "candidates": [
+        {
+          "u": "亥",
+          "l": "己",
+          "start": "未",
+          "rank": 1,
+          "I": 3,
+          "upper_rank": 3
+        },
+        {
+          "u": "酉",
+          "l": "巳",
+          "start": "巳",
+          "rank": 3,
+          "I": 4,
+          "upper_rank": 2
+        }
+      ]
+    },
+    {
+      "key": "己巳/7",
+      "day": "己巳",
+      "d": 7,
+      "observed": "酉",
+      "model": "酉",
+      "upper": [
+        "酉"
+      ],
+      "lower": [
+        "酉"
+      ],
+      "upperMatch": true,
+      "lowerMatch": true,
+      "different": false,
+      "disjoint": false,
+      "candidates": [
+        {
+          "u": "酉",
+          "l": "寅",
+          "start": "寅",
+          "rank": 3,
+          "I": 4,
+          "upper_rank": 2
+        },
+        {
+          "u": "未",
+          "l": "子",
+          "start": "子",
+          "rank": 2,
+          "I": 2,
+          "upper_rank": 1
+        }
+      ]
+    },
+    {
+      "key": "庚午/2",
+      "day": "庚午",
+      "d": 2,
+      "observed": "申",
+      "model": "申",
+      "upper": [
+        "申"
+      ],
+      "lower": [
+        "申"
+      ],
+      "upperMatch": true,
+      "lowerMatch": true,
+      "different": false,
+      "disjoint": false,
+      "candidates": [
+        {
+          "u": "子",
+          "l": "戌",
+          "start": "戌",
+          "rank": 1,
+          "I": 1,
+          "upper_rank": 2
+        },
+        {
+          "u": "申",
+          "l": "午",
+          "start": "午",
+          "rank": 2,
+          "I": 2,
+          "upper_rank": 3
+        }
+      ]
+    },
+    {
+      "key": "庚午/4",
+      "day": "庚午",
+      "d": 4,
+      "observed": "辰",
+      "model": "辰",
+      "upper": [
+        "寅"
+      ],
+      "lower": [
+        "辰"
+      ],
+      "upperMatch": false,
+      "lowerMatch": true,
+      "different": true,
+      "disjoint": true,
+      "candidates": [
+        {
+          "u": "辰",
+          "l": "子",
+          "start": "子",
+          "rank": 2,
+          "I": 2,
+          "upper_rank": 1
+        },
+        {
+          "u": "寅",
+          "l": "戌",
+          "start": "戌",
+          "rank": 1,
+          "I": 2,
+          "upper_rank": 3
+        }
+      ]
+    },
+    {
+      "key": "庚午/8",
+      "day": "庚午",
+      "d": 8,
+      "observed": "戌",
+      "model": "子",
+      "upper": [
+        "子"
+      ],
+      "lower": [
+        "戌"
+      ],
+      "upperMatch": false,
+      "lowerMatch": true,
+      "different": true,
+      "disjoint": true,
+      "candidates": [
+        {
+          "u": "子",
+          "l": "辰",
+          "start": "辰",
+          "rank": 1,
+          "I": 5,
+          "upper_rank": 2
+        },
+        {
+          "u": "戌",
+          "l": "寅",
+          "start": "寅",
+          "rank": 3,
+          "I": 4,
+          "upper_rank": 1
+        }
+      ]
+    },
+    {
+      "key": "庚午/10",
+      "day": "庚午",
+      "d": 10,
+      "observed": "午",
+      "model": "寅",
+      "upper": [
+        "寅"
+      ],
+      "lower": [
+        "午"
+      ],
+      "upperMatch": false,
+      "lowerMatch": true,
+      "different": true,
+      "disjoint": true,
+      "candidates": [
+        {
+          "u": "午",
+          "l": "庚",
+          "start": "申",
+          "rank": 3,
+          "I": 4,
+          "upper_rank": 2
+        },
+        {
+          "u": "寅",
+          "l": "辰",
+          "start": "辰",
+          "rank": 1,
+          "I": 6,
+          "upper_rank": 3
+        }
+      ]
+    },
+    {
+      "key": "辛未/5",
+      "day": "辛未",
+      "d": 5,
+      "observed": "巳",
+      "model": "巳",
+      "upper": [
+        "巳"
+      ],
+      "lower": [
+        "巳"
+      ],
+      "upperMatch": true,
+      "lowerMatch": true,
+      "different": false,
+      "disjoint": false,
+      "candidates": [
+        {
+          "u": "卯",
+          "l": "辛",
+          "start": "戌",
+          "rank": 1,
+          "I": 1,
+          "upper_rank": 2
+        },
+        {
+          "u": "巳",
+          "l": "子",
+          "start": "子",
+          "rank": 2,
+          "I": 2,
+          "upper_rank": 3
+        }
+      ]
+    },
+    {
+      "key": "辛未/7",
+      "day": "辛未",
+      "d": 7,
+      "observed": "酉",
+      "model": "酉",
+      "upper": [
+        "巳"
+      ],
+      "lower": [
+        "酉"
+      ],
+      "upperMatch": false,
+      "lowerMatch": true,
+      "different": true,
+      "disjoint": true,
+      "candidates": [
+        {
+          "u": "巳",
+          "l": "辛",
+          "start": "戌",
+          "rank": 1,
+          "I": 1,
+          "upper_rank": 3
+        },
+        {
+          "u": "酉",
+          "l": "寅",
+          "start": "寅",
+          "rank": 3,
+          "I": 4,
+          "upper_rank": 2
+        }
+      ]
+    },
+    {
+      "key": "壬申/7",
+      "day": "壬申",
+      "d": 7,
+      "observed": "午",
+      "model": "午",
+      "upper": [
+        "午"
+      ],
+      "lower": [
+        "午"
+      ],
+      "upperMatch": true,
+      "lowerMatch": true,
+      "different": false,
+      "disjoint": false,
+      "candidates": [
+        {
+          "u": "午",
+          "l": "壬",
+          "start": "亥",
+          "rank": 3,
+          "I": 4,
+          "upper_rank": 2
+        },
+        {
+          "u": "戌",
+          "l": "卯",
+          "start": "卯",
+          "rank": 2,
+          "I": 2,
+          "upper_rank": 1
+        }
+      ]
+    },
+    {
+      "key": "癸酉/4",
+      "day": "癸酉",
+      "d": 4,
+      "observed": "酉",
+      "model": "酉",
+      "upper": [
+        "巳"
+      ],
+      "lower": [
+        "酉"
+      ],
+      "upperMatch": false,
+      "lowerMatch": true,
+      "different": true,
+      "disjoint": true,
+      "candidates": [
+        {
+          "u": "巳",
+          "l": "癸",
+          "start": "丑",
+          "rank": 1,
+          "I": 1,
+          "upper_rank": 3
+        },
+        {
+          "u": "酉",
+          "l": "巳",
+          "start": "巳",
+          "rank": 3,
+          "I": 4,
+          "upper_rank": 2
+        }
+      ]
+    },
+    {
+      "key": "癸酉/7",
+      "day": "癸酉",
+      "d": 7,
+      "observed": "卯",
+      "model": "亥",
+      "upper": [
+        "亥"
+      ],
+      "lower": [
+        "卯"
+      ],
+      "upperMatch": false,
+      "lowerMatch": true,
+      "different": true,
+      "disjoint": true,
+      "candidates": [
+        {
+          "u": "卯",
+          "l": "申",
+          "start": "申",
+          "rank": 3,
+          "I": 4,
+          "upper_rank": 2
+        },
+        {
+          "u": "亥",
+          "l": "辰",
+          "start": "辰",
+          "rank": 1,
+          "I": 5,
+          "upper_rank": 3
+        }
+      ]
+    },
+    {
+      "key": "癸酉/9",
+      "day": "癸酉",
+      "d": 9,
+      "observed": "午",
+      "model": "午",
+      "upper": [
+        "午"
+      ],
+      "lower": [
+        "午"
+      ],
+      "upperMatch": true,
+      "lowerMatch": true,
+      "different": false,
+      "disjoint": false,
+      "candidates": [
+        {
+          "u": "戌",
+          "l": "癸",
+          "start": "丑",
+          "rank": 1,
+          "I": 1,
+          "upper_rank": 1
+        },
+        {
+          "u": "午",
+          "l": "酉",
+          "start": "酉",
+          "rank": 2,
+          "I": 2,
+          "upper_rank": 2
+        }
+      ]
+    },
+    {
+      "key": "甲戌/2",
+      "day": "甲戌",
+      "d": 2,
+      "observed": "辰",
+      "model": "辰",
+      "upper": [
+        "子"
+      ],
+      "lower": [
+        "辰"
+      ],
+      "upperMatch": false,
+      "lowerMatch": true,
+      "different": true,
+      "disjoint": true,
+      "candidates": [
+        {
+          "u": "辰",
+          "l": "甲",
+          "start": "寅",
+          "rank": 3,
+          "I": 3,
+          "upper_rank": 1
+        },
+        {
+          "u": "子",
+          "l": "戌",
+          "start": "戌",
+          "rank": 1,
+          "I": 1,
+          "upper_rank": 2
+        }
+      ]
+    },
+    {
+      "key": "甲戌/10",
+      "day": "甲戌",
+      "d": 10,
+      "observed": "午",
+      "model": "午",
+      "upper": [
+        "午"
+      ],
+      "lower": [
+        "午"
+      ],
+      "upperMatch": true,
+      "lowerMatch": true,
+      "different": false,
+      "disjoint": false,
+      "candidates": [
+        {
+          "u": "戌",
+          "l": "子",
+          "start": "子",
+          "rank": 2,
+          "I": 2,
+          "upper_rank": 1
+        },
+        {
+          "u": "午",
+          "l": "申",
+          "start": "申",
+          "rank": 3,
+          "I": 4,
+          "upper_rank": 2
+        }
+      ]
+    },
+    {
+      "key": "乙亥/8",
+      "day": "乙亥",
+      "d": 8,
+      "observed": "未",
+      "model": "未",
+      "upper": [
+        "卯"
+      ],
+      "lower": [
+        "未"
+      ],
+      "upperMatch": false,
+      "lowerMatch": true,
+      "different": true,
+      "disjoint": true,
+      "candidates": [
+        {
+          "u": "未",
+          "l": "亥",
+          "start": "亥",
+          "rank": 3,
+          "I": 4,
+          "upper_rank": 1
+        },
+        {
+          "u": "卯",
+          "l": "未",
+          "start": "未",
+          "rank": 1,
+          "I": 4,
+          "upper_rank": 2
+        }
+      ]
+    },
+    {
+      "key": "丙子/7",
+      "day": "丙子",
+      "d": 7,
+      "observed": "子",
+      "model": "子",
+      "upper": [
+        "寅"
+      ],
+      "lower": [
+        "子"
+      ],
+      "upperMatch": false,
+      "lowerMatch": true,
+      "different": true,
+      "disjoint": true,
+      "candidates": [
+        {
+          "u": "子",
+          "l": "丙",
+          "start": "巳",
+          "rank": 3,
+          "I": 4,
+          "upper_rank": 2
+        },
+        {
+          "u": "寅",
+          "l": "未",
+          "start": "未",
+          "rank": 1,
+          "I": 4,
+          "upper_rank": 3
+        }
+      ]
+    },
+    {
+      "key": "己卯/4",
+      "day": "己卯",
+      "d": 4,
+      "observed": "未",
+      "model": "亥",
+      "upper": [
+        "亥"
+      ],
+      "lower": [
+        "未"
+      ],
+      "upperMatch": false,
+      "lowerMatch": true,
+      "different": true,
+      "disjoint": true,
+      "candidates": [
+        {
+          "u": "亥",
+          "l": "己",
+          "start": "未",
+          "rank": 1,
+          "I": 3,
+          "upper_rank": 3
+        },
+        {
+          "u": "未",
+          "l": "卯",
+          "start": "卯",
+          "rank": 2,
+          "I": 2,
+          "upper_rank": 1
+        },
+        {
+          "u": "亥",
+          "l": "未",
+          "start": "未",
+          "rank": 1,
+          "I": 3,
+          "upper_rank": 3
+        }
+      ]
+    },
+    {
+      "key": "己卯/8",
+      "day": "己卯",
+      "d": 8,
+      "observed": "未",
+      "model": "未",
+      "upper": [
+        "卯"
+      ],
+      "lower": [
+        "未"
+      ],
+      "upperMatch": false,
+      "lowerMatch": true,
+      "different": true,
+      "disjoint": true,
+      "candidates": [
+        {
+          "u": "卯",
+          "l": "己",
+          "start": "未",
+          "rank": 1,
+          "I": 4,
+          "upper_rank": 2
+        },
+        {
+          "u": "未",
+          "l": "亥",
+          "start": "亥",
+          "rank": 3,
+          "I": 4,
+          "upper_rank": 1
+        }
+      ]
+    },
+    {
+      "key": "己卯/10",
+      "day": "己卯",
+      "d": 10,
+      "observed": "丑",
+      "model": "亥",
+      "upper": [
+        "亥"
+      ],
+      "lower": [
+        "丑"
+      ],
+      "upperMatch": false,
+      "lowerMatch": true,
+      "different": true,
+      "disjoint": true,
+      "candidates": [
+        {
+          "u": "丑",
+          "l": "卯",
+          "start": "卯",
+          "rank": 2,
+          "I": 2,
+          "upper_rank": 1
+        },
+        {
+          "u": "亥",
+          "l": "丑",
+          "start": "丑",
+          "rank": 1,
+          "I": 6,
+          "upper_rank": 3
+        }
+      ]
+    },
+    {
+      "key": "庚辰/2",
+      "day": "庚辰",
+      "d": 2,
+      "observed": "申",
+      "model": "申",
+      "upper": [
+        "申"
+      ],
+      "lower": [
+        "申"
+      ],
+      "upperMatch": true,
+      "lowerMatch": true,
+      "different": false,
+      "disjoint": false,
+      "candidates": [
+        {
+          "u": "子",
+          "l": "戌",
+          "start": "戌",
+          "rank": 1,
+          "I": 1,
+          "upper_rank": 2
+        },
+        {
+          "u": "申",
+          "l": "午",
+          "start": "午",
+          "rank": 2,
+          "I": 2,
+          "upper_rank": 3
+        }
+      ]
+    },
+    {
+      "key": "庚辰/7",
+      "day": "庚辰",
+      "d": 7,
+      "observed": "午",
+      "model": "午",
+      "upper": [
+        "午"
+      ],
+      "lower": [
+        "午"
+      ],
+      "upperMatch": true,
+      "lowerMatch": true,
+      "different": false,
+      "disjoint": false,
+      "candidates": [
+        {
+          "u": "戌",
+          "l": "卯",
+          "start": "卯",
+          "rank": 2,
+          "I": 2,
+          "upper_rank": 1
+        },
+        {
+          "u": "午",
+          "l": "亥",
+          "start": "亥",
+          "rank": 3,
+          "I": 4,
+          "upper_rank": 2
+        }
+      ]
+    },
+    {
+      "key": "庚辰/10",
+      "day": "庚辰",
+      "d": 10,
+      "observed": "午",
+      "model": "寅",
+      "upper": [
+        "寅"
+      ],
+      "lower": [
+        "午"
+      ],
+      "upperMatch": false,
+      "lowerMatch": true,
+      "different": true,
+      "disjoint": true,
+      "candidates": [
+        {
+          "u": "午",
+          "l": "庚",
+          "start": "申",
+          "rank": 3,
+          "I": 4,
+          "upper_rank": 2
+        },
+        {
+          "u": "寅",
+          "l": "辰",
+          "start": "辰",
+          "rank": 1,
+          "I": 6,
+          "upper_rank": 3
+        }
+      ]
+    },
+    {
+      "key": "辛巳/7",
+      "day": "辛巳",
+      "d": 7,
+      "observed": "未",
+      "model": "未",
+      "upper": [
+        "巳"
+      ],
+      "lower": [
+        "未"
+      ],
+      "upperMatch": false,
+      "lowerMatch": true,
+      "different": true,
+      "disjoint": true,
+      "candidates": [
+        {
+          "u": "巳",
+          "l": "辛",
+          "start": "戌",
+          "rank": 1,
+          "I": 1,
+          "upper_rank": 3
+        },
+        {
+          "u": "未",
+          "l": "子",
+          "start": "子",
+          "rank": 2,
+          "I": 2,
+          "upper_rank": 1
+        }
+      ]
+    },
+    {
+      "key": "癸未/4",
+      "day": "癸未",
+      "d": 4,
+      "observed": "酉",
+      "model": "酉",
+      "upper": [
+        "亥",
+        "巳"
+      ],
+      "lower": [
+        "酉"
+      ],
+      "upperMatch": false,
+      "lowerMatch": true,
+      "different": true,
+      "disjoint": true,
+      "candidates": [
+        {
+          "u": "巳",
+          "l": "癸",
+          "start": "丑",
+          "rank": 1,
+          "I": 1,
+          "upper_rank": 3
+        },
+        {
+          "u": "酉",
+          "l": "巳",
+          "start": "巳",
+          "rank": 3,
+          "I": 4,
+          "upper_rank": 2
+        },
+        {
+          "u": "亥",
+          "l": "未",
+          "start": "未",
+          "rank": 1,
+          "I": 3,
+          "upper_rank": 3
+        }
+      ]
+    },
+    {
+      "key": "癸未/8",
+      "day": "癸未",
+      "d": 8,
+      "observed": "巳",
+      "model": "卯",
+      "upper": [
+        "巳"
+      ],
+      "lower": [
+        "巳"
+      ],
+      "upperMatch": true,
+      "lowerMatch": true,
+      "different": false,
+      "disjoint": false,
+      "candidates": [
+        {
+          "u": "巳",
+          "l": "酉",
+          "start": "酉",
+          "rank": 2,
+          "I": 2,
+          "upper_rank": 3
+        },
+        {
+          "u": "卯",
+          "l": "未",
+          "start": "未",
+          "rank": 1,
+          "I": 4,
+          "upper_rank": 2
+        }
+      ]
+    },
+    {
+      "key": "甲申/2",
+      "day": "甲申",
+      "d": 2,
+      "observed": "辰",
+      "model": "辰",
+      "upper": [
+        "子"
+      ],
+      "lower": [
+        "辰"
+      ],
+      "upperMatch": false,
+      "lowerMatch": true,
+      "different": true,
+      "disjoint": true,
+      "candidates": [
+        {
+          "u": "辰",
+          "l": "甲",
+          "start": "寅",
+          "rank": 3,
+          "I": 3,
+          "upper_rank": 1
+        },
+        {
+          "u": "子",
+          "l": "戌",
+          "start": "戌",
+          "rank": 1,
+          "I": 1,
+          "upper_rank": 2
+        }
+      ]
+    },
+    {
+      "key": "甲申/8",
+      "day": "甲申",
+      "d": 8,
+      "observed": "戌",
+      "model": "子",
+      "upper": [
+        "子"
+      ],
+      "lower": [
+        "戌"
+      ],
+      "upperMatch": false,
+      "lowerMatch": true,
+      "different": true,
+      "disjoint": true,
+      "candidates": [
+        {
+          "u": "戌",
+          "l": "甲",
+          "start": "寅",
+          "rank": 3,
+          "I": 4,
+          "upper_rank": 1
+        },
+        {
+          "u": "子",
+          "l": "辰",
+          "start": "辰",
+          "rank": 1,
+          "I": 5,
+          "upper_rank": 2
+        }
+      ]
+    },
+    {
+      "key": "甲申/10",
+      "day": "甲申",
+      "d": 10,
+      "observed": "午",
+      "model": "午",
+      "upper": [
+        "午"
+      ],
+      "lower": [
+        "午"
+      ],
+      "upperMatch": true,
+      "lowerMatch": true,
+      "different": false,
+      "disjoint": false,
+      "candidates": [
+        {
+          "u": "戌",
+          "l": "子",
+          "start": "子",
+          "rank": 2,
+          "I": 2,
+          "upper_rank": 1
+        },
+        {
+          "u": "午",
+          "l": "申",
+          "start": "申",
+          "rank": 3,
+          "I": 4,
+          "upper_rank": 2
+        }
+      ]
+    },
+    {
+      "key": "丁亥/8",
+      "day": "丁亥",
+      "d": 8,
+      "observed": "未",
+      "model": "未",
+      "upper": [
+        "卯"
+      ],
+      "lower": [
+        "未"
+      ],
+      "upperMatch": false,
+      "lowerMatch": true,
+      "different": true,
+      "disjoint": true,
+      "candidates": [
+        {
+          "u": "未",
+          "l": "亥",
+          "start": "亥",
+          "rank": 3,
+          "I": 4,
+          "upper_rank": 1
+        },
+        {
+          "u": "卯",
+          "l": "未",
+          "start": "未",
+          "rank": 1,
+          "I": 4,
+          "upper_rank": 2
+        }
+      ]
+    },
+    {
+      "key": "戊子/9",
+      "day": "戊子",
+      "d": 9,
+      "observed": "寅",
+      "model": "寅",
+      "upper": [
+        "寅"
+      ],
+      "lower": [
+        "寅"
+      ],
+      "upperMatch": true,
+      "lowerMatch": true,
+      "different": false,
+      "disjoint": false,
+      "candidates": [
+        {
+          "u": "寅",
+          "l": "戊",
+          "start": "巳",
+          "rank": 3,
+          "I": 5,
+          "upper_rank": 3
+        },
+        {
+          "u": "午",
+          "l": "酉",
+          "start": "酉",
+          "rank": 2,
+          "I": 2,
+          "upper_rank": 2
+        }
+      ]
+    },
+    {
+      "key": "己丑/4",
+      "day": "己丑",
+      "d": 4,
+      "observed": "酉",
+      "model": "酉",
+      "upper": [
+        "亥"
+      ],
+      "lower": [
+        "酉"
+      ],
+      "upperMatch": false,
+      "lowerMatch": true,
+      "different": true,
+      "disjoint": true,
+      "candidates": [
+        {
+          "u": "亥",
+          "l": "己",
+          "start": "未",
+          "rank": 1,
+          "I": 3,
+          "upper_rank": 3
+        },
+        {
+          "u": "酉",
+          "l": "巳",
+          "start": "巳",
+          "rank": 3,
+          "I": 4,
+          "upper_rank": 2
+        }
+      ]
+    },
+    {
+      "key": "己丑/8",
+      "day": "己丑",
+      "d": 8,
+      "observed": "巳",
+      "model": "卯",
+      "upper": [
+        "巳"
+      ],
+      "lower": [
+        "巳"
+      ],
+      "upperMatch": true,
+      "lowerMatch": true,
+      "different": false,
+      "disjoint": false,
+      "candidates": [
+        {
+          "u": "卯",
+          "l": "己",
+          "start": "未",
+          "rank": 1,
+          "I": 4,
+          "upper_rank": 2
+        },
+        {
+          "u": "巳",
+          "l": "酉",
+          "start": "酉",
+          "rank": 2,
+          "I": 2,
+          "upper_rank": 3
+        }
+      ]
+    },
+    {
+      "key": "庚寅/2",
+      "day": "庚寅",
+      "d": 2,
+      "observed": "辰",
+      "model": "辰",
+      "upper": [
+        "子"
+      ],
+      "lower": [
+        "辰"
+      ],
+      "upperMatch": false,
+      "lowerMatch": true,
+      "different": true,
+      "disjoint": true,
+      "candidates": [
+        {
+          "u": "子",
+          "l": "戌",
+          "start": "戌",
+          "rank": 1,
+          "I": 1,
+          "upper_rank": 2
+        },
+        {
+          "u": "辰",
+          "l": "寅",
+          "start": "寅",
+          "rank": 3,
+          "I": 3,
+          "upper_rank": 1
+        }
+      ]
+    },
+    {
+      "key": "庚寅/8",
+      "day": "庚寅",
+      "d": 8,
+      "observed": "戌",
+      "model": "子",
+      "upper": [
+        "子"
+      ],
+      "lower": [
+        "戌"
+      ],
+      "upperMatch": false,
+      "lowerMatch": true,
+      "different": true,
+      "disjoint": true,
+      "candidates": [
+        {
+          "u": "子",
+          "l": "辰",
+          "start": "辰",
+          "rank": 1,
+          "I": 5,
+          "upper_rank": 2
+        },
+        {
+          "u": "戌",
+          "l": "寅",
+          "start": "寅",
+          "rank": 3,
+          "I": 4,
+          "upper_rank": 1
+        }
+      ]
+    },
+    {
+      "key": "庚寅/10",
+      "day": "庚寅",
+      "d": 10,
+      "observed": "午",
+      "model": "午",
+      "upper": [
+        "午"
+      ],
+      "lower": [
+        "午"
+      ],
+      "upperMatch": true,
+      "lowerMatch": true,
+      "different": false,
+      "disjoint": false,
+      "candidates": [
+        {
+          "u": "午",
+          "l": "庚",
+          "start": "申",
+          "rank": 3,
+          "I": 4,
+          "upper_rank": 2
+        },
+        {
+          "u": "戌",
+          "l": "子",
+          "start": "子",
+          "rank": 2,
+          "I": 2,
+          "upper_rank": 1
+        }
+      ]
+    },
+    {
+      "key": "辛卯/4",
+      "day": "辛卯",
+      "d": 4,
+      "observed": "未",
+      "model": "亥",
+      "upper": [
+        "亥"
+      ],
+      "lower": [
+        "未"
+      ],
+      "upperMatch": false,
+      "lowerMatch": true,
+      "different": true,
+      "disjoint": true,
+      "candidates": [
+        {
+          "u": "未",
+          "l": "卯",
+          "start": "卯",
+          "rank": 2,
+          "I": 2,
+          "upper_rank": 1
+        },
+        {
+          "u": "亥",
+          "l": "未",
+          "start": "未",
+          "rank": 1,
+          "I": 3,
+          "upper_rank": 3
+        }
+      ]
+    },
+    {
+      "key": "辛卯/10",
+      "day": "辛卯",
+      "d": 10,
+      "observed": "丑",
+      "model": "亥",
+      "upper": [
+        "亥"
+      ],
+      "lower": [
+        "丑"
+      ],
+      "upperMatch": false,
+      "lowerMatch": true,
+      "different": true,
+      "disjoint": true,
+      "candidates": [
+        {
+          "u": "丑",
+          "l": "卯",
+          "start": "卯",
+          "rank": 2,
+          "I": 2,
+          "upper_rank": 1
+        },
+        {
+          "u": "亥",
+          "l": "丑",
+          "start": "丑",
+          "rank": 1,
+          "I": 6,
+          "upper_rank": 3
+        }
+      ]
+    },
+    {
+      "key": "癸巳/4",
+      "day": "癸巳",
+      "d": 4,
+      "observed": "酉",
+      "model": "酉",
+      "upper": [
+        "巳"
+      ],
+      "lower": [
+        "酉"
+      ],
+      "upperMatch": false,
+      "lowerMatch": true,
+      "different": true,
+      "disjoint": true,
+      "candidates": [
+        {
+          "u": "巳",
+          "l": "癸",
+          "start": "丑",
+          "rank": 1,
+          "I": 1,
+          "upper_rank": 3
+        },
+        {
+          "u": "酉",
+          "l": "巳",
+          "start": "巳",
+          "rank": 3,
+          "I": 4,
+          "upper_rank": 2
+        }
+      ]
+    },
+    {
+      "key": "甲午/2",
+      "day": "甲午",
+      "d": 2,
+      "observed": "辰",
+      "model": "辰",
+      "upper": [
+        "申"
+      ],
+      "lower": [
+        "辰"
+      ],
+      "upperMatch": false,
+      "lowerMatch": true,
+      "different": true,
+      "disjoint": true,
+      "candidates": [
+        {
+          "u": "辰",
+          "l": "甲",
+          "start": "寅",
+          "rank": 3,
+          "I": 3,
+          "upper_rank": 1
+        },
+        {
+          "u": "申",
+          "l": "午",
+          "start": "午",
+          "rank": 2,
+          "I": 2,
+          "upper_rank": 3
+        }
+      ]
+    },
+    {
+      "key": "甲午/10",
+      "day": "甲午",
+      "d": 10,
+      "observed": "戌",
+      "model": "寅",
+      "upper": [
+        "寅"
+      ],
+      "lower": [
+        "戌"
+      ],
+      "upperMatch": false,
+      "lowerMatch": true,
+      "different": true,
+      "disjoint": true,
+      "candidates": [
+        {
+          "u": "戌",
+          "l": "子",
+          "start": "子",
+          "rank": 2,
+          "I": 2,
+          "upper_rank": 1
+        },
+        {
+          "u": "寅",
+          "l": "辰",
+          "start": "辰",
+          "rank": 1,
+          "I": 6,
+          "upper_rank": 3
+        }
+      ]
+    },
+    {
+      "key": "丁酉/5",
+      "day": "丁酉",
+      "d": 5,
+      "observed": "未",
+      "model": "未",
+      "upper": [
+        "巳"
+      ],
+      "lower": [
+        "未"
+      ],
+      "upperMatch": false,
+      "lowerMatch": true,
+      "different": true,
+      "disjoint": true,
+      "candidates": [
+        {
+          "u": "巳",
+          "l": "子",
+          "start": "子",
+          "rank": 2,
+          "I": 2,
+          "upper_rank": 3
+        },
+        {
+          "u": "未",
+          "l": "寅",
+          "start": "寅",
+          "rank": 3,
+          "I": 4,
+          "upper_rank": 1
+        }
+      ]
+    },
+    {
+      "key": "己亥/2",
+      "day": "己亥",
+      "d": 2,
+      "observed": "丑",
+      "model": "丑",
+      "upper": [
+        "卯"
+      ],
+      "lower": [
+        "丑"
+      ],
+      "upperMatch": false,
+      "lowerMatch": true,
+      "different": true,
+      "disjoint": true,
+      "candidates": [
+        {
+          "u": "丑",
+          "l": "亥",
+          "start": "亥",
+          "rank": 3,
+          "I": 3,
+          "upper_rank": 1
+        },
+        {
+          "u": "卯",
+          "l": "丑",
+          "start": "丑",
+          "rank": 1,
+          "I": 1,
+          "upper_rank": 2
+        }
+      ]
+    },
+    {
+      "key": "己亥/4",
+      "day": "己亥",
+      "d": 4,
+      "observed": "未",
+      "model": "亥",
+      "upper": [
+        "亥"
+      ],
+      "lower": [
+        "未"
+      ],
+      "upperMatch": false,
+      "lowerMatch": true,
+      "different": true,
+      "disjoint": true,
+      "candidates": [
+        {
+          "u": "亥",
+          "l": "己",
+          "start": "未",
+          "rank": 1,
+          "I": 3,
+          "upper_rank": 3
+        },
+        {
+          "u": "未",
+          "l": "卯",
+          "start": "卯",
+          "rank": 2,
+          "I": 2,
+          "upper_rank": 1
+        }
+      ]
+    },
+    {
+      "key": "己亥/8",
+      "day": "己亥",
+      "d": 8,
+      "observed": "未",
+      "model": "未",
+      "upper": [
+        "卯"
+      ],
+      "lower": [
+        "未"
+      ],
+      "upperMatch": false,
+      "lowerMatch": true,
+      "different": true,
+      "disjoint": true,
+      "candidates": [
+        {
+          "u": "卯",
+          "l": "己",
+          "start": "未",
+          "rank": 1,
+          "I": 4,
+          "upper_rank": 2
+        },
+        {
+          "u": "未",
+          "l": "亥",
+          "start": "亥",
+          "rank": 3,
+          "I": 4,
+          "upper_rank": 1
+        },
+        {
+          "u": "卯",
+          "l": "未",
+          "start": "未",
+          "rank": 1,
+          "I": 4,
+          "upper_rank": 2
+        }
+      ]
+    },
+    {
+      "key": "庚子/2",
+      "day": "庚子",
+      "d": 2,
+      "observed": "辰",
+      "model": "辰",
+      "upper": [
+        "子"
+      ],
+      "lower": [
+        "辰"
+      ],
+      "upperMatch": false,
+      "lowerMatch": true,
+      "different": true,
+      "disjoint": true,
+      "candidates": [
+        {
+          "u": "子",
+          "l": "戌",
+          "start": "戌",
+          "rank": 1,
+          "I": 1,
+          "upper_rank": 2
+        },
+        {
+          "u": "辰",
+          "l": "寅",
+          "start": "寅",
+          "rank": 3,
+          "I": 3,
+          "upper_rank": 1
+        }
+      ]
+    },
+    {
+      "key": "庚子/10",
+      "day": "庚子",
+      "d": 10,
+      "observed": "午",
+      "model": "午",
+      "upper": [
+        "午"
+      ],
+      "lower": [
+        "午"
+      ],
+      "upperMatch": true,
+      "lowerMatch": true,
+      "different": false,
+      "disjoint": false,
+      "candidates": [
+        {
+          "u": "午",
+          "l": "庚",
+          "start": "申",
+          "rank": 3,
+          "I": 4,
+          "upper_rank": 2
+        },
+        {
+          "u": "戌",
+          "l": "子",
+          "start": "子",
+          "rank": 2,
+          "I": 2,
+          "upper_rank": 1
+        }
+      ]
+    },
+    {
+      "key": "癸卯/4",
+      "day": "癸卯",
+      "d": 4,
+      "observed": "酉",
+      "model": "酉",
+      "upper": [
+        "亥",
+        "巳"
+      ],
+      "lower": [
+        "酉"
+      ],
+      "upperMatch": false,
+      "lowerMatch": true,
+      "different": true,
+      "disjoint": true,
+      "candidates": [
+        {
+          "u": "巳",
+          "l": "癸",
+          "start": "丑",
+          "rank": 1,
+          "I": 1,
+          "upper_rank": 3
+        },
+        {
+          "u": "酉",
+          "l": "巳",
+          "start": "巳",
+          "rank": 3,
+          "I": 4,
+          "upper_rank": 2
+        },
+        {
+          "u": "未",
+          "l": "卯",
+          "start": "卯",
+          "rank": 2,
+          "I": 2,
+          "upper_rank": 1
+        },
+        {
+          "u": "亥",
+          "l": "未",
+          "start": "未",
+          "rank": 1,
+          "I": 3,
+          "upper_rank": 3
+        }
+      ]
+    },
+    {
+      "key": "癸卯/8",
+      "day": "癸卯",
+      "d": 8,
+      "observed": "未",
+      "model": "未",
+      "upper": [
+        "巳"
+      ],
+      "lower": [
+        "未"
+      ],
+      "upperMatch": false,
+      "lowerMatch": true,
+      "different": true,
+      "disjoint": true,
+      "candidates": [
+        {
+          "u": "巳",
+          "l": "酉",
+          "start": "酉",
+          "rank": 2,
+          "I": 2,
+          "upper_rank": 3
+        },
+        {
+          "u": "未",
+          "l": "亥",
+          "start": "亥",
+          "rank": 3,
+          "I": 4,
+          "upper_rank": 1
+        }
+      ]
+    },
+    {
+      "key": "癸卯/10",
+      "day": "癸卯",
+      "d": 10,
+      "observed": "丑",
+      "model": "亥",
+      "upper": [
+        "亥"
+      ],
+      "lower": [
+        "丑"
+      ],
+      "upperMatch": false,
+      "lowerMatch": true,
+      "different": true,
+      "disjoint": true,
+      "candidates": [
+        {
+          "u": "丑",
+          "l": "卯",
+          "start": "卯",
+          "rank": 2,
+          "I": 2,
+          "upper_rank": 1
+        },
+        {
+          "u": "亥",
+          "l": "丑",
+          "start": "丑",
+          "rank": 1,
+          "I": 6,
+          "upper_rank": 3
+        }
+      ]
+    },
+    {
+      "key": "甲辰/2",
+      "day": "甲辰",
+      "d": 2,
+      "observed": "辰",
+      "model": "辰",
+      "upper": [
+        "申"
+      ],
+      "lower": [
+        "辰"
+      ],
+      "upperMatch": false,
+      "lowerMatch": true,
+      "different": true,
+      "disjoint": true,
+      "candidates": [
+        {
+          "u": "辰",
+          "l": "甲",
+          "start": "寅",
+          "rank": 3,
+          "I": 3,
+          "upper_rank": 1
+        },
+        {
+          "u": "申",
+          "l": "午",
+          "start": "午",
+          "rank": 2,
+          "I": 2,
+          "upper_rank": 3
+        }
+      ]
+    },
+    {
+      "key": "甲辰/5",
+      "day": "甲辰",
+      "d": 5,
+      "observed": "寅",
+      "model": "子",
+      "upper": [
+        "寅"
+      ],
+      "lower": [
+        "寅"
+      ],
+      "upperMatch": true,
+      "lowerMatch": true,
+      "different": false,
+      "disjoint": false,
+      "candidates": [
+        {
+          "u": "子",
+          "l": "未",
+          "start": "未",
+          "rank": 1,
+          "I": 3,
+          "upper_rank": 2
+        },
+        {
+          "u": "寅",
+          "l": "酉",
+          "start": "酉",
+          "rank": 2,
+          "I": 2,
+          "upper_rank": 3
+        }
+      ]
+    },
+    {
+      "key": "甲辰/8",
+      "day": "甲辰",
+      "d": 8,
+      "observed": "戌",
+      "model": "子",
+      "upper": [
+        "子"
+      ],
+      "lower": [
+        "戌"
+      ],
+      "upperMatch": false,
+      "lowerMatch": true,
+      "different": true,
+      "disjoint": true,
+      "candidates": [
+        {
+          "u": "戌",
+          "l": "甲",
+          "start": "寅",
+          "rank": 3,
+          "I": 4,
+          "upper_rank": 1
+        },
+        {
+          "u": "子",
+          "l": "辰",
+          "start": "辰",
+          "rank": 1,
+          "I": 5,
+          "upper_rank": 2
+        }
+      ]
+    },
+    {
+      "key": "甲辰/10",
+      "day": "甲辰",
+      "d": 10,
+      "observed": "戌",
+      "model": "寅",
+      "upper": [
+        "寅"
+      ],
+      "lower": [
+        "戌"
+      ],
+      "upperMatch": false,
+      "lowerMatch": true,
+      "different": true,
+      "disjoint": true,
+      "candidates": [
+        {
+          "u": "戌",
+          "l": "子",
+          "start": "子",
+          "rank": 2,
+          "I": 2,
+          "upper_rank": 1
+        },
+        {
+          "u": "寅",
+          "l": "辰",
+          "start": "辰",
+          "rank": 1,
+          "I": 6,
+          "upper_rank": 3
+        }
+      ]
+    },
+    {
+      "key": "戊申/7",
+      "day": "戊申",
+      "d": 7,
+      "observed": "子",
+      "model": "子",
+      "upper": [
+        "子"
+      ],
+      "lower": [
+        "子"
+      ],
+      "upperMatch": true,
+      "lowerMatch": true,
+      "different": false,
+      "disjoint": false,
+      "candidates": [
+        {
+          "u": "子",
+          "l": "戊",
+          "start": "巳",
+          "rank": 3,
+          "I": 4,
+          "upper_rank": 2
+        },
+        {
+          "u": "戌",
+          "l": "卯",
+          "start": "卯",
+          "rank": 2,
+          "I": 2,
+          "upper_rank": 1
+        }
+      ]
+    },
+    {
+      "key": "己酉/5",
+      "day": "己酉",
+      "d": 5,
+      "observed": "未",
+      "model": "未",
+      "upper": [
+        "巳"
+      ],
+      "lower": [
+        "未"
+      ],
+      "upperMatch": false,
+      "lowerMatch": true,
+      "different": true,
+      "disjoint": true,
+      "candidates": [
+        {
+          "u": "巳",
+          "l": "子",
+          "start": "子",
+          "rank": 2,
+          "I": 2,
+          "upper_rank": 3
+        },
+        {
+          "u": "未",
+          "l": "寅",
+          "start": "寅",
+          "rank": 3,
+          "I": 4,
+          "upper_rank": 1
+        }
+      ]
+    },
+    {
+      "key": "己酉/8",
+      "day": "己酉",
+      "d": 8,
+      "observed": "巳",
+      "model": "卯",
+      "upper": [
+        "巳"
+      ],
+      "lower": [
+        "巳"
+      ],
+      "upperMatch": true,
+      "lowerMatch": true,
+      "different": false,
+      "disjoint": false,
+      "candidates": [
+        {
+          "u": "卯",
+          "l": "己",
+          "start": "未",
+          "rank": 1,
+          "I": 4,
+          "upper_rank": 2
+        },
+        {
+          "u": "巳",
+          "l": "酉",
+          "start": "酉",
+          "rank": 2,
+          "I": 2,
+          "upper_rank": 3
+        }
+      ]
+    },
+    {
+      "key": "庚戌/4",
+      "day": "庚戌",
+      "d": 4,
+      "observed": "辰",
+      "model": "辰",
+      "upper": [
+        "寅"
+      ],
+      "lower": [
+        "辰"
+      ],
+      "upperMatch": false,
+      "lowerMatch": true,
+      "different": true,
+      "disjoint": true,
+      "candidates": [
+        {
+          "u": "辰",
+          "l": "子",
+          "start": "子",
+          "rank": 2,
+          "I": 2,
+          "upper_rank": 1
+        },
+        {
+          "u": "寅",
+          "l": "戌",
+          "start": "戌",
+          "rank": 1,
+          "I": 2,
+          "upper_rank": 3
+        }
+      ]
+    },
+    {
+      "key": "辛亥/2",
+      "day": "辛亥",
+      "d": 2,
+      "observed": "丑",
+      "model": "丑",
+      "upper": [
+        "卯"
+      ],
+      "lower": [
+        "丑"
+      ],
+      "upperMatch": false,
+      "lowerMatch": true,
+      "different": true,
+      "disjoint": true,
+      "candidates": [
+        {
+          "u": "丑",
+          "l": "亥",
+          "start": "亥",
+          "rank": 3,
+          "I": 3,
+          "upper_rank": 1
+        },
+        {
+          "u": "卯",
+          "l": "丑",
+          "start": "丑",
+          "rank": 1,
+          "I": 1,
+          "upper_rank": 2
+        }
+      ]
+    },
+    {
+      "key": "辛亥/8",
+      "day": "辛亥",
+      "d": 8,
+      "observed": "未",
+      "model": "未",
+      "upper": [
+        "卯"
+      ],
+      "lower": [
+        "未"
+      ],
+      "upperMatch": false,
+      "lowerMatch": true,
+      "different": true,
+      "disjoint": true,
+      "candidates": [
+        {
+          "u": "未",
+          "l": "亥",
+          "start": "亥",
+          "rank": 3,
+          "I": 4,
+          "upper_rank": 1
+        },
+        {
+          "u": "卯",
+          "l": "未",
+          "start": "未",
+          "rank": 1,
+          "I": 4,
+          "upper_rank": 2
+        }
+      ]
+    },
+    {
+      "key": "壬子/8",
+      "day": "壬子",
+      "d": 8,
+      "observed": "未",
+      "model": "未",
+      "upper": [
+        "卯"
+      ],
+      "lower": [
+        "未"
+      ],
+      "upperMatch": false,
+      "lowerMatch": true,
+      "different": true,
+      "disjoint": true,
+      "candidates": [
+        {
+          "u": "未",
+          "l": "壬",
+          "start": "亥",
+          "rank": 3,
+          "I": 4,
+          "upper_rank": 1
+        },
+        {
+          "u": "卯",
+          "l": "未",
+          "start": "未",
+          "rank": 1,
+          "I": 4,
+          "upper_rank": 2
+        }
+      ]
+    },
+    {
+      "key": "癸丑/4",
+      "day": "癸丑",
+      "d": 4,
+      "observed": "酉",
+      "model": "酉",
+      "upper": [
+        "巳"
+      ],
+      "lower": [
+        "酉"
+      ],
+      "upperMatch": false,
+      "lowerMatch": true,
+      "different": true,
+      "disjoint": true,
+      "candidates": [
+        {
+          "u": "巳",
+          "l": "癸",
+          "start": "丑",
+          "rank": 1,
+          "I": 1,
+          "upper_rank": 3
+        },
+        {
+          "u": "酉",
+          "l": "巳",
+          "start": "巳",
+          "rank": 3,
+          "I": 4,
+          "upper_rank": 2
+        }
+      ]
+    },
+    {
+      "key": "乙卯/3",
+      "day": "乙卯",
+      "d": 3,
+      "observed": "酉",
+      "model": "酉",
+      "upper": [
+        "酉"
+      ],
+      "lower": [
+        "酉"
+      ],
+      "upperMatch": true,
+      "lowerMatch": true,
+      "different": false,
+      "disjoint": false,
+      "candidates": [
+        {
+          "u": "未",
+          "l": "乙",
+          "start": "辰",
+          "rank": 1,
+          "I": 1,
+          "upper_rank": 1
+        },
+        {
+          "u": "酉",
+          "l": "午",
+          "start": "午",
+          "rank": 2,
+          "I": 2,
+          "upper_rank": 2
+        }
+      ]
+    },
+    {
+      "key": "乙卯/4",
+      "day": "乙卯",
+      "d": 4,
+      "observed": "未",
+      "model": "亥",
+      "upper": [
+        "亥"
+      ],
+      "lower": [
+        "未"
+      ],
+      "upperMatch": false,
+      "lowerMatch": true,
+      "different": true,
+      "disjoint": true,
+      "candidates": [
+        {
+          "u": "未",
+          "l": "卯",
+          "start": "卯",
+          "rank": 2,
+          "I": 2,
+          "upper_rank": 1
+        },
+        {
+          "u": "亥",
+          "l": "未",
+          "start": "未",
+          "rank": 1,
+          "I": 3,
+          "upper_rank": 3
+        }
+      ]
+    },
+    {
+      "key": "乙卯/7",
+      "day": "乙卯",
+      "d": 7,
+      "observed": "戌",
+      "model": "午",
+      "upper": [
+        "午"
+      ],
+      "lower": [
+        "午"
+      ],
+      "upperMatch": false,
+      "lowerMatch": false,
+      "different": false,
+      "disjoint": false,
+      "candidates": [
+        {
+          "u": "午",
+          "l": "亥",
+          "start": "亥",
+          "rank": 3,
+          "I": 4,
+          "upper_rank": 2
+        },
+        {
+          "u": "戌",
+          "l": "卯",
+          "start": "卯",
+          "rank": 2,
+          "I": 2,
+          "upper_rank": 1
+        }
+      ]
+    },
+    {
+      "key": "乙卯/10",
+      "day": "乙卯",
+      "d": 10,
+      "observed": "丑",
+      "model": "亥",
+      "upper": [
+        "亥"
+      ],
+      "lower": [
+        "丑"
+      ],
+      "upperMatch": false,
+      "lowerMatch": true,
+      "different": true,
+      "disjoint": true,
+      "candidates": [
+        {
+          "u": "丑",
+          "l": "卯",
+          "start": "卯",
+          "rank": 2,
+          "I": 2,
+          "upper_rank": 1
+        },
+        {
+          "u": "亥",
+          "l": "丑",
+          "start": "丑",
+          "rank": 1,
+          "I": 6,
+          "upper_rank": 3
+        }
+      ]
+    },
+    {
+      "key": "丁巳/7",
+      "day": "丁巳",
+      "d": 7,
+      "observed": "酉",
+      "model": "酉",
+      "upper": [
+        "酉"
+      ],
+      "lower": [
+        "酉"
+      ],
+      "upperMatch": true,
+      "lowerMatch": true,
+      "different": false,
+      "disjoint": false,
+      "candidates": [
+        {
+          "u": "酉",
+          "l": "寅",
+          "start": "寅",
+          "rank": 3,
+          "I": 4,
+          "upper_rank": 2
+        },
+        {
+          "u": "未",
+          "l": "子",
+          "start": "子",
+          "rank": 2,
+          "I": 2,
+          "upper_rank": 1
+        }
+      ]
+    },
+    {
+      "key": "辛酉/5",
+      "day": "辛酉",
+      "d": 5,
+      "observed": "未",
+      "model": "未",
+      "upper": [
+        "卯"
+      ],
+      "lower": [
+        "未"
+      ],
+      "upperMatch": false,
+      "lowerMatch": true,
+      "different": true,
+      "disjoint": true,
+      "candidates": [
+        {
+          "u": "卯",
+          "l": "辛",
+          "start": "戌",
+          "rank": 1,
+          "I": 1,
+          "upper_rank": 2
+        },
+        {
+          "u": "未",
+          "l": "寅",
+          "start": "寅",
+          "rank": 3,
+          "I": 4,
+          "upper_rank": 1
+        }
+      ]
+    },
+    {
+      "key": "壬戌/5",
+      "day": "壬戌",
+      "d": 5,
+      "observed": "辰",
+      "model": "辰",
+      "upper": [
+        "申"
+      ],
+      "lower": [
+        "辰"
+      ],
+      "upperMatch": false,
+      "lowerMatch": true,
+      "different": true,
+      "disjoint": true,
+      "candidates": [
+        {
+          "u": "辰",
+          "l": "壬",
+          "start": "亥",
+          "rank": 3,
+          "I": 4,
+          "upper_rank": 1
+        },
+        {
+          "u": "申",
+          "l": "卯",
+          "start": "卯",
+          "rank": 2,
+          "I": 2,
+          "upper_rank": 3
+        }
+      ]
+    },
+    {
+      "key": "壬戌/8",
+      "day": "壬戌",
+      "d": 8,
+      "observed": "未",
+      "model": "未",
+      "upper": [
+        "卯"
+      ],
+      "lower": [
+        "未"
+      ],
+      "upperMatch": false,
+      "lowerMatch": true,
+      "different": true,
+      "disjoint": true,
+      "candidates": [
+        {
+          "u": "未",
+          "l": "壬",
+          "start": "亥",
+          "rank": 3,
+          "I": 4,
+          "upper_rank": 1
+        },
+        {
+          "u": "卯",
+          "l": "未",
+          "start": "未",
+          "rank": 1,
+          "I": 4,
+          "upper_rank": 2
+        }
+      ]
+    },
+    {
+      "key": "癸亥/2",
+      "day": "癸亥",
+      "d": 2,
+      "observed": "丑",
+      "model": "丑",
+      "upper": [
+        "卯"
+      ],
+      "lower": [
+        "丑"
+      ],
+      "upperMatch": false,
+      "lowerMatch": true,
+      "different": true,
+      "disjoint": true,
+      "candidates": [
+        {
+          "u": "丑",
+          "l": "亥",
+          "start": "亥",
+          "rank": 3,
+          "I": 3,
+          "upper_rank": 1
+        },
+        {
+          "u": "卯",
+          "l": "丑",
+          "start": "丑",
+          "rank": 1,
+          "I": 1,
+          "upper_rank": 2
+        }
+      ]
+    },
+    {
+      "key": "癸亥/4",
+      "day": "癸亥",
+      "d": 4,
+      "observed": "酉",
+      "model": "酉",
+      "upper": [
+        "巳"
+      ],
+      "lower": [
+        "酉"
+      ],
+      "upperMatch": false,
+      "lowerMatch": true,
+      "different": true,
+      "disjoint": true,
+      "candidates": [
+        {
+          "u": "巳",
+          "l": "癸",
+          "start": "丑",
+          "rank": 1,
+          "I": 1,
+          "upper_rank": 3
+        },
+        {
+          "u": "酉",
+          "l": "巳",
+          "start": "巳",
+          "rank": 3,
+          "I": 4,
+          "upper_rank": 2
+        },
+        {
+          "u": "未",
+          "l": "卯",
+          "start": "卯",
+          "rank": 2,
+          "I": 2,
+          "upper_rank": 1
+        }
+      ]
+    },
+    {
+      "key": "癸亥/8",
+      "day": "癸亥",
+      "d": 8,
+      "observed": "未",
+      "model": "未",
+      "upper": [
+        "巳"
+      ],
+      "lower": [
+        "未"
+      ],
+      "upperMatch": false,
+      "lowerMatch": true,
+      "different": true,
+      "disjoint": true,
+      "candidates": [
+        {
+          "u": "巳",
+          "l": "酉",
+          "start": "酉",
+          "rank": 2,
+          "I": 2,
+          "upper_rank": 3
+        },
+        {
+          "u": "未",
+          "l": "亥",
+          "start": "亥",
+          "rank": 3,
+          "I": 4,
+          "upper_rank": 1
+        },
+        {
+          "u": "卯",
+          "l": "未",
+          "start": "未",
+          "rank": 1,
+          "I": 4,
+          "upper_rank": 2
+        }
+      ]
+    },
+    {
+      "key": "甲子/6",
+      "day": "甲子",
+      "d": 6,
+      "observed": "寅",
+      "model": "寅",
+      "upper": [
+        "寅"
+      ],
+      "lower": [
+        "寅"
+      ],
+      "upperMatch": true,
+      "lowerMatch": true,
+      "different": false,
+      "disjoint": false,
+      "candidates": [
+        {
+          "u": "寅",
+          "l": "申",
+          "start": "申",
+          "rank": 3,
+          "I": 4,
+          "upper_rank": 3
+        },
+        {
+          "u": "午",
+          "l": "子",
+          "start": "子",
+          "rank": 2,
+          "I": 2,
+          "upper_rank": 2
+        }
+      ]
+    },
+    {
+      "key": "戊辰/6",
+      "day": "戊辰",
+      "d": 6,
+      "observed": "巳",
+      "model": "亥",
+      "upper": [
+        "亥",
+        "巳"
+      ],
+      "lower": [
+        "亥",
+        "巳"
+      ],
+      "upperMatch": true,
+      "lowerMatch": true,
+      "different": false,
+      "disjoint": false,
+      "candidates": [
+        {
+          "u": "亥",
+          "l": "戊",
+          "start": "巳",
+          "rank": 3,
+          "I": 4,
+          "upper_rank": 3
+        },
+        {
+          "u": "巳",
+          "l": "亥",
+          "start": "亥",
+          "rank": 3,
+          "I": 4,
+          "upper_rank": 3
+        }
+      ]
+    },
+    {
+      "key": "庚午/6",
+      "day": "庚午",
+      "d": 6,
+      "observed": "寅",
+      "model": "寅",
+      "upper": [
+        "寅"
+      ],
+      "lower": [
+        "寅"
+      ],
+      "upperMatch": true,
+      "lowerMatch": true,
+      "different": false,
+      "disjoint": false,
+      "candidates": [
+        {
+          "u": "寅",
+          "l": "庚",
+          "start": "申",
+          "rank": 3,
+          "I": 4,
+          "upper_rank": 3
+        },
+        {
+          "u": "午",
+          "l": "子",
+          "start": "子",
+          "rank": 2,
+          "I": 2,
+          "upper_rank": 2
+        }
+      ]
+    },
+    {
+      "key": "甲午/6",
+      "day": "甲午",
+      "d": 6,
+      "observed": "申",
+      "model": "寅",
+      "upper": [
+        "寅"
+      ],
+      "lower": [
+        "寅"
+      ],
+      "upperMatch": false,
+      "lowerMatch": false,
+      "different": false,
+      "disjoint": false,
+      "candidates": [
+        {
+          "u": "寅",
+          "l": "申",
+          "start": "申",
+          "rank": 3,
+          "I": 4,
+          "upper_rank": 3
+        },
+        {
+          "u": "午",
+          "l": "子",
+          "start": "子",
+          "rank": 2,
+          "I": 2,
+          "upper_rank": 2
+        }
+      ]
+    },
+    {
+      "key": "戊戌/6",
+      "day": "戊戌",
+      "d": 6,
+      "observed": "巳",
+      "model": "亥",
+      "upper": [
+        "亥",
+        "巳"
+      ],
+      "lower": [
+        "亥",
+        "巳"
+      ],
+      "upperMatch": true,
+      "lowerMatch": true,
+      "different": false,
+      "disjoint": false,
+      "candidates": [
+        {
+          "u": "亥",
+          "l": "戊",
+          "start": "巳",
+          "rank": 3,
+          "I": 4,
+          "upper_rank": 3
+        },
+        {
+          "u": "巳",
+          "l": "亥",
+          "start": "亥",
+          "rank": 3,
+          "I": 4,
+          "upper_rank": 3
+        }
+      ]
+    },
+    {
+      "key": "庚子/6",
+      "day": "庚子",
+      "d": 6,
+      "observed": "寅",
+      "model": "寅",
+      "upper": [
+        "寅"
+      ],
+      "lower": [
+        "寅"
+      ],
+      "upperMatch": true,
+      "lowerMatch": true,
+      "different": false,
+      "disjoint": false,
+      "candidates": [
+        {
+          "u": "寅",
+          "l": "庚",
+          "start": "申",
+          "rank": 3,
+          "I": 4,
+          "upper_rank": 3
+        },
+        {
+          "u": "午",
+          "l": "子",
+          "start": "子",
+          "rank": 2,
+          "I": 2,
+          "upper_rank": 2
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.qiwentop.com/yizang/shu-shu/liu-ren-ling-jue-jing/1/",
+      "lines": [
+        296,
+        300
+      ],
+      "grade": "ONLINE_TEXT_TARGETED_READ",
+      "note": "明确地盘孟仲季、捷法及引六壬示斯。"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:NLC416-12jh005342-45285_六壬眎斯.pdf",
+      "grade": "CATALOG_METADATA_READ",
+      "lines": [
+        237,
+        325,
+        326
+      ],
+      "note": "国家图书馆民国图书102页；秦慎安校勘、文明书局发行据描述；Commons归类1925，实际版权或刊记未核。"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/NLC416-12jh005342-45285_%E5%85%AD%E5%A3%AC%E7%9C%8E%E6%96%AF.pdf",
+      "grade": "EDITION_SCAN_VISUAL_TARGET_LEAF",
+      "pages_read_zero_based": [
+        0,
+        2,
+        4,
+        6,
+        10,
+        15,
+        20,
+        25,
+        28
+      ],
+      "pages_failed_zero_based": [
+        24,
+        26,
+        27,
+        101
+      ],
+      "note": "封面上海文明书局印行；第14印页明确两候选重数4/2。目录卷上有四课三传起例及宗门九课；全一册与清本四卷分别著录。"
+    },
+    {
+      "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?HasImage=&SourceID=1&item=97eccd3d0141451fab3a4f0411d38393fDc3MTk40.xmcr6HJOAmFuCE9XmhDSD_1m7LIA_z9EErU4iAkxzVM_&page=79231&sourceWhereString=&whereString=IChOVUxMSUYoRGF0ZV9DcmVhdGVkLCAnICcpIGlzIE5VTEwgYW5kIE5VTExJRihEb2N1bWVudF9ZZWFyLCAnICcpIGlzIE5VTEwgKSA1.uQrV5XxqrHh4fOCXMwOuuzssvPVRwJbumFyT4mFEUCA_",
+      "grade": "OFFICIAL_UNION_CATALOG",
+      "lines": [
+        34,
+        37,
+        41,
+        42,
+        44,
+        46
+      ],
+      "note": "叶悔亭辑、1787、四卷三册、德国巴伐利亚邦立图书馆；未读原本。"
+    },
+    {
+      "url": "https://www.guoxuedashi.com/shumu/gj-1385757af.html",
+      "grade": "SECONDARY_SEARCH_LEAD",
+      "note": "辽宁省图书馆乾隆40年1775刻本四卷二册，未核官方馆目。"
+    }
+  ],
+  "example": {
+    "key": "庚子/10",
+    "key_basis": "页25承上文，见庚阳日、一课午庚、三课戌子；D=10由午临申及戌临子推出。前页未成功读取，日期为结构推定。",
+    "printed_page": 14,
+    "pdf_zero_based": 25,
+    "observed_counts": [
+      {
+        "upper": "午",
+        "start": "申",
+        "count": 4,
+        "hits": [
+          "申",
+          "庚",
+          "酉",
+          "辛"
+        ]
+      },
+      {
+        "upper": "戌",
+        "start": "子",
+        "count": 2,
+        "hits": [
+          "子",
+          "癸"
+        ]
+      }
+    ],
+    "observed_initial": "午",
+    "computed_trans": "午辰寅",
+    "trans_note": "本页明示初传午；中末传为按D10推导，非本页明载。",
+    "baseline": [
+      {
+        "u": "午",
+        "l": "庚",
+        "start": "申",
+        "E": 2,
+        "I": 4
+      },
+      {
+        "u": "戌",
+        "l": "子",
+        "start": "子",
+        "E": 1,
+        "I": 2
+      }
+    ],
+    "interpretation": "同一庚子课在大全订讹电子本明载2/1，此眎斯印本明确4/2，均取午；支持计入起点、支干分计，但本例不能区分终点。"
+  },
+  "negative_results": "神枢涉害搜索未取得可定位独立原文；不以相关书名或引文代替。清刻与民国印本文本关系未核。",
+  "limits": "本轮实际读民国印本目标页，不将其文字回推至1775或1787；1925为Commons分类，刊记未核。未新增来源台账ID，待去重。地盘比较非独立候选重建。"
+}
