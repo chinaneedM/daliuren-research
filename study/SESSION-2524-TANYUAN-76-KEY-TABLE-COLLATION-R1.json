@@ -1,0 +1,1301 @@
+{
+  "schema": "DLR_TANYUAN_76_KEY_TABLE_COLLATION_R1",
+  "basis_head": "45e38a6ec1b9b2c248407333541796ebd11cb9e9",
+  "source": {
+    "online_text": "https://www.yiology.mobi/books/卜/大六壬/大六壬探原/",
+    "pdf": "https://upload.wikimedia.org/wikipedia/commons/6/63/NLC416-12jh003129-43598_%E5%A4%A7%E5%85%AD%E5%A3%AC%E6%8E%A2%E5%8E%9F.pdf",
+    "accessed": "2026-12-21",
+    "grade": "MIXED_ONLINE_TEXT_AND_TARGETED_IMAGE",
+    "image_screens": [
+      45,
+      47,
+      48,
+      51,
+      52,
+      53
+    ],
+    "note": "75 online-text target rows, 1 image-only target row; original scans only spot checked; line numbers as returned in this access; not independent full original-page transcription"
+  },
+  "scope": "Forward comparison of the 76 computed candidates only; no exhaustive reverse census of all 720 table entries; no final claim of author counting error.",
+  "printed_summary_counts": {
+    "涉害": 63,
+    "见机": 9,
+    "察微": 2,
+    "复等": 1
+  },
+  "observed_candidate_counts": {
+    "涉害": 64,
+    "见机": 9,
+    "察微": 2,
+    "复等": 1
+  },
+  "computed_counts": {
+    "涉害": 63,
+    "见机": 9,
+    "察微": 3,
+    "复等": 1
+  },
+  "metrics": {
+    "keys": 76,
+    "online_text": 75,
+    "image_only": 1,
+    "trans_match": 76,
+    "label_match": 75
+  },
+  "mismatches": [
+    {
+      "day": "丁卯",
+      "u": "申",
+      "d": 1,
+      "observed_trans": "辰巳午",
+      "observed_label": "涉害",
+      "normalized_label": "涉害",
+      "location": {
+        "line": 648,
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "computed_trans": "辰巳午",
+      "computed_label": "察微",
+      "trans_match": true,
+      "label_match": false
+    }
+  ],
+  "rows": [
+    {
+      "day": "丁卯",
+      "u": "申",
+      "d": 1,
+      "observed_trans": "辰巳午",
+      "observed_label": "涉害",
+      "normalized_label": "涉害",
+      "location": {
+        "line": 648,
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "computed_trans": "辰巳午",
+      "computed_label": "察微",
+      "trans_match": true,
+      "label_match": false
+    },
+    {
+      "day": "丁卯",
+      "u": "亥",
+      "d": 4,
+      "observed_trans": "亥卯未",
+      "observed_label": "改正涉害",
+      "normalized_label": "涉害",
+      "location": {
+        "line": 650,
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "computed_trans": "亥卯未",
+      "computed_label": "涉害",
+      "trans_match": true,
+      "label_match": true
+    },
+    {
+      "day": "丁卯",
+      "u": "巳",
+      "d": 10,
+      "observed_trans": "亥酉未",
+      "observed_label": "改正涉害",
+      "normalized_label": "涉害",
+      "location": {
+        "line": 644,
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "computed_trans": "亥酉未",
+      "computed_label": "涉害",
+      "trans_match": true,
+      "label_match": true
+    },
+    {
+      "day": "戊辰",
+      "u": "子",
+      "d": 7,
+      "observed_trans": "子未寅",
+      "observed_label": "缀瑕",
+      "normalized_label": "复等",
+      "location": {
+        "line": 654,
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "computed_trans": "子未寅",
+      "computed_label": "复等",
+      "trans_match": true,
+      "label_match": true
+    },
+    {
+      "day": "己巳",
+      "u": "亥",
+      "d": 4,
+      "observed_trans": "酉丑巳",
+      "observed_label": "涉害",
+      "normalized_label": "涉害",
+      "location": {
+        "line": 677,
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "computed_trans": "酉丑巳",
+      "computed_label": "涉害",
+      "trans_match": true,
+      "label_match": true
+    },
+    {
+      "day": "己巳",
+      "u": "寅",
+      "d": 7,
+      "observed_trans": "酉辰亥",
+      "observed_label": "涉害",
+      "normalized_label": "涉害",
+      "location": {
+        "line": 669,
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "computed_trans": "酉辰亥",
+      "computed_label": "涉害",
+      "trans_match": true,
+      "label_match": true
+    },
+    {
+      "day": "庚午",
+      "u": "戌",
+      "d": 2,
+      "observed_trans": "申戌子",
+      "observed_label": "涉害",
+      "normalized_label": "涉害",
+      "location": {
+        "line": 691,
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "computed_trans": "申戌子",
+      "computed_label": "涉害",
+      "trans_match": true,
+      "label_match": true
+    },
+    {
+      "day": "庚午",
+      "u": "子",
+      "d": 4,
+      "observed_trans": "辰申子",
+      "observed_label": "察微",
+      "normalized_label": "察微",
+      "location": {
+        "line": 681,
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "computed_trans": "辰申子",
+      "computed_label": "察微",
+      "trans_match": true,
+      "label_match": true
+    },
+    {
+      "day": "庚午",
+      "u": "辰",
+      "d": 8,
+      "observed_trans": "子申辰",
+      "observed_label": "改正涉害",
+      "normalized_label": "涉害",
+      "location": {
+        "line": 685,
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "computed_trans": "子申辰",
+      "computed_label": "涉害",
+      "trans_match": true,
+      "label_match": true
+    },
+    {
+      "day": "庚午",
+      "u": "午",
+      "d": 10,
+      "observed_trans": "寅子戌",
+      "observed_label": "改正涉害",
+      "normalized_label": "涉害",
+      "location": {
+        "line": 687,
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "computed_trans": "寅子戌",
+      "computed_label": "涉害",
+      "trans_match": true,
+      "label_match": true
+    },
+    {
+      "day": "辛未",
+      "u": "卯",
+      "d": 5,
+      "observed_trans": "巳戌卯",
+      "observed_label": "涉害",
+      "normalized_label": "涉害",
+      "location": {
+        "line": 696,
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "computed_trans": "巳戌卯",
+      "computed_label": "涉害",
+      "trans_match": true,
+      "label_match": true
+    },
+    {
+      "day": "辛未",
+      "u": "巳",
+      "d": 7,
+      "observed_trans": "酉辰亥",
+      "observed_label": "涉害",
+      "normalized_label": "涉害",
+      "location": {
+        "line": 698,
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "computed_trans": "酉辰亥",
+      "computed_label": "涉害",
+      "trans_match": true,
+      "label_match": true
+    },
+    {
+      "day": "壬申",
+      "u": "午",
+      "d": 7,
+      "observed_trans": "午丑申",
+      "observed_label": "涉害",
+      "normalized_label": "涉害",
+      "location": {
+        "line": 714,
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "computed_trans": "午丑申",
+      "computed_label": "涉害",
+      "trans_match": true,
+      "label_match": true
+    },
+    {
+      "day": "癸酉",
+      "u": "巳",
+      "d": 4,
+      "observed_trans": "酉丑巳",
+      "observed_label": "涉害",
+      "normalized_label": "涉害",
+      "location": {
+        "line": 726,
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "computed_trans": "酉丑巳",
+      "computed_label": "涉害",
+      "trans_match": true,
+      "label_match": true
+    },
+    {
+      "day": "癸酉",
+      "u": "申",
+      "d": 7,
+      "observed_trans": "亥午丑",
+      "observed_label": "改正涉害",
+      "normalized_label": "涉害",
+      "location": {
+        "line": 730,
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "computed_trans": "亥午丑",
+      "computed_label": "涉害",
+      "trans_match": true,
+      "label_match": true
+    },
+    {
+      "day": "癸酉",
+      "u": "戌",
+      "d": 9,
+      "observed_trans": "午卯子",
+      "observed_label": "涉害",
+      "normalized_label": "涉害",
+      "location": {
+        "line": 731,
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "computed_trans": "午卯子",
+      "computed_label": "涉害",
+      "trans_match": true,
+      "label_match": true
+    },
+    {
+      "day": "甲戌",
+      "u": "辰",
+      "d": 2,
+      "observed_trans": "辰午申",
+      "observed_label": "涉害",
+      "normalized_label": "涉害",
+      "location": {
+        "line": 739,
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "computed_trans": "辰午申",
+      "computed_label": "涉害",
+      "trans_match": true,
+      "label_match": true
+    },
+    {
+      "day": "甲戌",
+      "u": "子",
+      "d": 10,
+      "observed_trans": "午辰寅",
+      "observed_label": "涉害",
+      "normalized_label": "涉害",
+      "location": {
+        "line": 735,
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "computed_trans": "午辰寅",
+      "computed_label": "涉害",
+      "trans_match": true,
+      "label_match": true
+    },
+    {
+      "day": "乙亥",
+      "u": "子",
+      "d": 8,
+      "observed_trans": "未卯亥",
+      "observed_label": "见机",
+      "normalized_label": "见机",
+      "location": {
+        "line": 749,
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "computed_trans": "未卯亥",
+      "computed_label": "见机",
+      "trans_match": true,
+      "label_match": true
+    },
+    {
+      "day": "丙子",
+      "u": "子",
+      "d": 7,
+      "observed_trans": "子未寅",
+      "observed_label": "见机",
+      "normalized_label": "见机",
+      "location": {
+        "line": 763,
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "computed_trans": "子未寅",
+      "computed_label": "见机",
+      "trans_match": true,
+      "label_match": true
+    },
+    {
+      "day": "己卯",
+      "u": "亥",
+      "d": 4,
+      "observed_trans": "亥卯未",
+      "observed_label": "改正涉害",
+      "normalized_label": "涉害",
+      "location": {
+        "line": 813,
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "computed_trans": "亥卯未",
+      "computed_label": "涉害",
+      "trans_match": true,
+      "label_match": true
+    },
+    {
+      "day": "己卯",
+      "u": "卯",
+      "d": 8,
+      "observed_trans": "未卯亥",
+      "observed_label": "见机",
+      "normalized_label": "见机",
+      "location": {
+        "line": 806,
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "computed_trans": "未卯亥",
+      "computed_label": "见机",
+      "trans_match": true,
+      "label_match": true
+    },
+    {
+      "day": "己卯",
+      "u": "巳",
+      "d": 10,
+      "observed_trans": "亥酉未",
+      "observed_label": "改正涉害",
+      "normalized_label": "涉害",
+      "location": {
+        "line": 808,
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "computed_trans": "亥酉未",
+      "computed_label": "涉害",
+      "trans_match": true,
+      "label_match": true
+    },
+    {
+      "day": "庚辰",
+      "u": "戌",
+      "d": 2,
+      "observed_trans": "申戌子",
+      "observed_label": "涉害",
+      "normalized_label": "涉害",
+      "location": {
+        "line": 827,
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "computed_trans": "申戌子",
+      "computed_label": "涉害",
+      "trans_match": true,
+      "label_match": true
+    },
+    {
+      "day": "庚辰",
+      "u": "卯",
+      "d": 7,
+      "observed_trans": "午丑申",
+      "observed_label": "涉害",
+      "normalized_label": "涉害",
+      "location": {
+        "line": 819,
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "computed_trans": "午丑申",
+      "computed_label": "涉害",
+      "trans_match": true,
+      "label_match": true
+    },
+    {
+      "day": "庚辰",
+      "u": "午",
+      "d": 10,
+      "observed_trans": "寅子戌",
+      "observed_label": "改正涉害",
+      "normalized_label": "涉害",
+      "location": {
+        "line": 823,
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "computed_trans": "寅子戌",
+      "computed_label": "涉害",
+      "trans_match": true,
+      "label_match": true
+    },
+    {
+      "day": "辛巳",
+      "u": "巳",
+      "d": 7,
+      "observed_trans": "未寅酉",
+      "observed_label": "涉害",
+      "normalized_label": "涉害",
+      "location": {
+        "line": 835,
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "computed_trans": "未寅酉",
+      "computed_label": "涉害",
+      "trans_match": true,
+      "label_match": true
+    },
+    {
+      "day": "癸未",
+      "u": "巳",
+      "d": 4,
+      "observed_trans": "酉丑巳",
+      "observed_label": "涉害",
+      "normalized_label": "涉害",
+      "location": {
+        "line": 862,
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "computed_trans": "酉丑巳",
+      "computed_label": "涉害",
+      "trans_match": true,
+      "label_match": true
+    },
+    {
+      "day": "癸未",
+      "u": "酉",
+      "d": 8,
+      "observed_trans": "卯亥未",
+      "observed_label": "改正涉害",
+      "normalized_label": "涉害",
+      "location": {
+        "line": 866,
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "computed_trans": "卯亥未",
+      "computed_label": "涉害",
+      "trans_match": true,
+      "label_match": true
+    },
+    {
+      "day": "甲申",
+      "u": "辰",
+      "d": 2,
+      "observed_trans": "辰午申",
+      "observed_label": "涉害",
+      "normalized_label": "涉害",
+      "location": {
+        "line": 876,
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "computed_trans": "辰午申",
+      "computed_label": "涉害",
+      "trans_match": true,
+      "label_match": true
+    },
+    {
+      "day": "甲申",
+      "u": "戌",
+      "d": 8,
+      "observed_trans": "子申辰",
+      "observed_label": "改正涉害",
+      "normalized_label": "涉害",
+      "location": {
+        "line": 882,
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "computed_trans": "子申辰",
+      "computed_label": "涉害",
+      "trans_match": true,
+      "label_match": true
+    },
+    {
+      "day": "甲申",
+      "u": "子",
+      "d": 10,
+      "observed_trans": "午辰寅",
+      "observed_label": "涉害",
+      "normalized_label": "涉害",
+      "location": {
+        "line": 872,
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "computed_trans": "午辰寅",
+      "computed_label": "涉害",
+      "trans_match": true,
+      "label_match": true
+    },
+    {
+      "day": "丁亥",
+      "u": "卯",
+      "d": 8,
+      "observed_trans": "未卯亥",
+      "observed_label": "见机",
+      "normalized_label": "见机",
+      "location": {
+        "printed_page": 36,
+        "pdf_zero_based": 53,
+        "grade": "DIRECT_IMAGE_OBSERVED"
+      },
+      "computed_trans": "未卯亥",
+      "computed_label": "见机",
+      "trans_match": true,
+      "label_match": true
+    },
+    {
+      "day": "戊子",
+      "u": "寅",
+      "d": 9,
+      "observed_trans": "寅亥申",
+      "observed_label": "涉害",
+      "normalized_label": "涉害",
+      "location": {
+        "line": 928,
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "computed_trans": "寅亥申",
+      "computed_label": "涉害",
+      "trans_match": true,
+      "label_match": true
+    },
+    {
+      "day": "己丑",
+      "u": "亥",
+      "d": 4,
+      "observed_trans": "酉丑巳",
+      "observed_label": "涉害",
+      "normalized_label": "涉害",
+      "location": {
+        "line": 950,
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "computed_trans": "酉丑巳",
+      "computed_label": "涉害",
+      "trans_match": true,
+      "label_match": true
+    },
+    {
+      "day": "己丑",
+      "u": "卯",
+      "d": 8,
+      "observed_trans": "卯亥未",
+      "observed_label": "改正涉害",
+      "normalized_label": "涉害",
+      "location": {
+        "line": 942,
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "computed_trans": "卯亥未",
+      "computed_label": "涉害",
+      "trans_match": true,
+      "label_match": true
+    },
+    {
+      "day": "庚寅",
+      "u": "戌",
+      "d": 2,
+      "observed_trans": "辰午申",
+      "observed_label": "涉害",
+      "normalized_label": "涉害",
+      "location": {
+        "line": 963,
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "computed_trans": "辰午申",
+      "computed_label": "涉害",
+      "trans_match": true,
+      "label_match": true
+    },
+    {
+      "day": "庚寅",
+      "u": "辰",
+      "d": 8,
+      "observed_trans": "子申辰",
+      "observed_label": "改正涉害",
+      "normalized_label": "涉害",
+      "location": {
+        "line": 958,
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "computed_trans": "子申辰",
+      "computed_label": "涉害",
+      "trans_match": true,
+      "label_match": true
+    },
+    {
+      "day": "庚寅",
+      "u": "午",
+      "d": 10,
+      "observed_trans": "午辰寅",
+      "observed_label": "涉害",
+      "normalized_label": "涉害",
+      "location": {
+        "line": 960,
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "computed_trans": "午辰寅",
+      "computed_label": "涉害",
+      "trans_match": true,
+      "label_match": true
+    },
+    {
+      "day": "辛卯",
+      "u": "寅",
+      "d": 4,
+      "observed_trans": "亥卯未",
+      "observed_label": "改正涉害",
+      "normalized_label": "涉害",
+      "location": {
+        "line": 969,
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "computed_trans": "亥卯未",
+      "computed_label": "涉害",
+      "trans_match": true,
+      "label_match": true
+    },
+    {
+      "day": "辛卯",
+      "u": "申",
+      "d": 10,
+      "observed_trans": "亥酉未",
+      "observed_label": "改正涉害",
+      "normalized_label": "涉害",
+      "location": {
+        "line": 975,
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "computed_trans": "亥酉未",
+      "computed_label": "涉害",
+      "trans_match": true,
+      "label_match": true
+    },
+    {
+      "day": "癸巳",
+      "u": "巳",
+      "d": 4,
+      "observed_trans": "酉丑巳",
+      "observed_label": "涉害",
+      "normalized_label": "涉害",
+      "location": {
+        "line": 999,
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "computed_trans": "酉丑巳",
+      "computed_label": "涉害",
+      "trans_match": true,
+      "label_match": true
+    },
+    {
+      "day": "甲午",
+      "u": "辰",
+      "d": 2,
+      "observed_trans": "辰午申",
+      "observed_label": "涉害",
+      "normalized_label": "涉害",
+      "location": {
+        "line": 1012,
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "computed_trans": "辰午申",
+      "computed_label": "涉害",
+      "trans_match": true,
+      "label_match": true
+    },
+    {
+      "day": "甲午",
+      "u": "子",
+      "d": 10,
+      "observed_trans": "寅子戌",
+      "observed_label": "改正涉害",
+      "normalized_label": "涉害",
+      "location": {
+        "line": 1008,
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "computed_trans": "寅子戌",
+      "computed_label": "涉害",
+      "trans_match": true,
+      "label_match": true
+    },
+    {
+      "day": "丁酉",
+      "u": "子",
+      "d": 5,
+      "observed_trans": "未子巳",
+      "observed_label": "涉害",
+      "normalized_label": "涉害",
+      "location": {
+        "line": 1049,
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "computed_trans": "未子巳",
+      "computed_label": "涉害",
+      "trans_match": true,
+      "label_match": true
+    },
+    {
+      "day": "己亥",
+      "u": "酉",
+      "d": 2,
+      "observed_trans": "丑卯巳",
+      "observed_label": "涉害",
+      "normalized_label": "涉害",
+      "location": {
+        "line": 1084,
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "computed_trans": "丑卯巳",
+      "computed_label": "涉害",
+      "trans_match": true,
+      "label_match": true
+    },
+    {
+      "day": "己亥",
+      "u": "亥",
+      "d": 4,
+      "observed_trans": "亥卯未",
+      "observed_label": "改正涉害",
+      "normalized_label": "涉害",
+      "location": {
+        "line": 1086,
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "computed_trans": "亥卯未",
+      "computed_label": "涉害",
+      "trans_match": true,
+      "label_match": true
+    },
+    {
+      "day": "己亥",
+      "u": "卯",
+      "d": 8,
+      "observed_trans": "未卯亥",
+      "observed_label": "见机",
+      "normalized_label": "见机",
+      "location": {
+        "line": 1079,
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "computed_trans": "未卯亥",
+      "computed_label": "见机",
+      "trans_match": true,
+      "label_match": true
+    },
+    {
+      "day": "庚子",
+      "u": "戌",
+      "d": 2,
+      "observed_trans": "辰午申",
+      "observed_label": "涉害",
+      "normalized_label": "涉害",
+      "location": {
+        "line": 1100,
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "computed_trans": "辰午申",
+      "computed_label": "涉害",
+      "trans_match": true,
+      "label_match": true
+    },
+    {
+      "day": "庚子",
+      "u": "午",
+      "d": 10,
+      "observed_trans": "午辰寅",
+      "observed_label": "涉害",
+      "normalized_label": "涉害",
+      "location": {
+        "line": 1096,
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "computed_trans": "午辰寅",
+      "computed_label": "涉害",
+      "trans_match": true,
+      "label_match": true
+    },
+    {
+      "day": "癸卯",
+      "u": "巳",
+      "d": 4,
+      "observed_trans": "酉丑巳",
+      "observed_label": "涉害",
+      "normalized_label": "涉害",
+      "location": {
+        "line": 1135,
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "computed_trans": "酉丑巳",
+      "computed_label": "涉害",
+      "trans_match": true,
+      "label_match": true
+    },
+    {
+      "day": "癸卯",
+      "u": "酉",
+      "d": 8,
+      "observed_trans": "未卯亥",
+      "observed_label": "涉害",
+      "normalized_label": "涉害",
+      "location": {
+        "line": 1139,
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "computed_trans": "未卯亥",
+      "computed_label": "涉害",
+      "trans_match": true,
+      "label_match": true
+    },
+    {
+      "day": "癸卯",
+      "u": "亥",
+      "d": 10,
+      "observed_trans": "亥酉未",
+      "observed_label": "改正涉害",
+      "normalized_label": "涉害",
+      "location": {
+        "line": 1141,
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "computed_trans": "亥酉未",
+      "computed_label": "涉害",
+      "trans_match": true,
+      "label_match": true
+    },
+    {
+      "day": "甲辰",
+      "u": "辰",
+      "d": 2,
+      "observed_trans": "辰午申",
+      "observed_label": "涉害",
+      "normalized_label": "涉害",
+      "location": {
+        "line": 1149,
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "computed_trans": "辰午申",
+      "computed_label": "涉害",
+      "trans_match": true,
+      "label_match": true
+    },
+    {
+      "day": "甲辰",
+      "u": "未",
+      "d": 5,
+      "observed_trans": "子巳戌",
+      "observed_label": "改正涉害",
+      "normalized_label": "涉害",
+      "location": {
+        "line": 1151,
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "computed_trans": "子巳戌",
+      "computed_label": "涉害",
+      "trans_match": true,
+      "label_match": true
+    },
+    {
+      "day": "甲辰",
+      "u": "戌",
+      "d": 8,
+      "observed_trans": "子申辰",
+      "observed_label": "改正涉害",
+      "normalized_label": "涉害",
+      "location": {
+        "line": 1155,
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "computed_trans": "子申辰",
+      "computed_label": "涉害",
+      "trans_match": true,
+      "label_match": true
+    },
+    {
+      "day": "甲辰",
+      "u": "子",
+      "d": 10,
+      "observed_trans": "寅子戌",
+      "observed_label": "改正涉害",
+      "normalized_label": "涉害",
+      "location": {
+        "line": 1145,
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "computed_trans": "寅子戌",
+      "computed_label": "涉害",
+      "trans_match": true,
+      "label_match": true
+    },
+    {
+      "day": "戊申",
+      "u": "子",
+      "d": 7,
+      "observed_trans": "子未寅",
+      "observed_label": "涉害",
+      "normalized_label": "涉害",
+      "location": {
+        "line": 1199,
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "computed_trans": "子未寅",
+      "computed_label": "涉害",
+      "trans_match": true,
+      "label_match": true
+    },
+    {
+      "day": "己酉",
+      "u": "子",
+      "d": 5,
+      "observed_trans": "未子巳",
+      "observed_label": "涉害",
+      "normalized_label": "涉害",
+      "location": {
+        "line": 1213,
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "computed_trans": "未子巳",
+      "computed_label": "涉害",
+      "trans_match": true,
+      "label_match": true
+    },
+    {
+      "day": "己酉",
+      "u": "卯",
+      "d": 8,
+      "observed_trans": "卯亥未",
+      "observed_label": "改正涉害",
+      "normalized_label": "涉害",
+      "location": {
+        "line": 1215,
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "computed_trans": "卯亥未",
+      "computed_label": "涉害",
+      "trans_match": true,
+      "label_match": true
+    },
+    {
+      "day": "庚戌",
+      "u": "子",
+      "d": 4,
+      "observed_trans": "辰申子",
+      "observed_label": "察微",
+      "normalized_label": "察微",
+      "location": {
+        "line": 1227,
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "computed_trans": "辰申子",
+      "computed_label": "察微",
+      "trans_match": true,
+      "label_match": true
+    },
+    {
+      "day": "辛亥",
+      "u": "子",
+      "d": 2,
+      "observed_trans": "丑卯巳",
+      "observed_label": "涉害",
+      "normalized_label": "涉害",
+      "location": {
+        "line": 1240,
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "computed_trans": "丑卯巳",
+      "computed_label": "涉害",
+      "trans_match": true,
+      "label_match": true
+    },
+    {
+      "day": "辛亥",
+      "u": "午",
+      "d": 8,
+      "observed_trans": "未卯亥",
+      "observed_label": "见机",
+      "normalized_label": "见机",
+      "location": {
+        "line": 1246,
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "computed_trans": "未卯亥",
+      "computed_label": "见机",
+      "trans_match": true,
+      "label_match": true
+    },
+    {
+      "day": "壬子",
+      "u": "未",
+      "d": 8,
+      "observed_trans": "未卯亥",
+      "observed_label": "见机",
+      "normalized_label": "见机",
+      "location": {
+        "line": 1260,
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "computed_trans": "未卯亥",
+      "computed_label": "见机",
+      "trans_match": true,
+      "label_match": true
+    },
+    {
+      "day": "癸丑",
+      "u": "巳",
+      "d": 4,
+      "observed_trans": "酉丑巳",
+      "observed_label": "涉害",
+      "normalized_label": "涉害",
+      "location": {
+        "line": 1272,
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "computed_trans": "酉丑巳",
+      "computed_label": "涉害",
+      "trans_match": true,
+      "label_match": true
+    },
+    {
+      "day": "乙卯",
+      "u": "未",
+      "d": 3,
+      "observed_trans": "酉子卯",
+      "observed_label": "涉害",
+      "normalized_label": "涉害",
+      "location": {
+        "line": 1301,
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "computed_trans": "酉子卯",
+      "computed_label": "涉害",
+      "trans_match": true,
+      "label_match": true
+    },
+    {
+      "day": "乙卯",
+      "u": "申",
+      "d": 4,
+      "observed_trans": "亥卯未",
+      "observed_label": "改正涉害",
+      "normalized_label": "涉害",
+      "location": {
+        "line": 1303,
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "computed_trans": "亥卯未",
+      "computed_label": "涉害",
+      "trans_match": true,
+      "label_match": true
+    },
+    {
+      "day": "乙卯",
+      "u": "亥",
+      "d": 7,
+      "observed_trans": "午丑申",
+      "observed_label": "改正涉害",
+      "normalized_label": "涉害",
+      "location": {
+        "line": 1305,
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "computed_trans": "午丑申",
+      "computed_label": "涉害",
+      "trans_match": true,
+      "label_match": true
+    },
+    {
+      "day": "乙卯",
+      "u": "寅",
+      "d": 10,
+      "observed_trans": "亥酉未",
+      "observed_label": "改正涉害",
+      "normalized_label": "涉害",
+      "location": {
+        "line": 1297,
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "computed_trans": "亥酉未",
+      "computed_label": "涉害",
+      "trans_match": true,
+      "label_match": true
+    },
+    {
+      "day": "丁巳",
+      "u": "寅",
+      "d": 7,
+      "observed_trans": "酉辰亥",
+      "observed_label": "涉害",
+      "normalized_label": "涉害",
+      "location": {
+        "line": 1324,
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "computed_trans": "酉辰亥",
+      "computed_label": "涉害",
+      "trans_match": true,
+      "label_match": true
+    },
+    {
+      "day": "辛酉",
+      "u": "卯",
+      "d": 5,
+      "observed_trans": "未子巳",
+      "observed_label": "涉害",
+      "normalized_label": "涉害",
+      "location": {
+        "line": 1379,
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "computed_trans": "未子巳",
+      "computed_label": "涉害",
+      "trans_match": true,
+      "label_match": true
+    },
+    {
+      "day": "壬戌",
+      "u": "辰",
+      "d": 5,
+      "observed_trans": "辰酉寅",
+      "observed_label": "涉害",
+      "normalized_label": "涉害",
+      "location": {
+        "line": 1394,
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "computed_trans": "辰酉寅",
+      "computed_label": "涉害",
+      "trans_match": true,
+      "label_match": true
+    },
+    {
+      "day": "壬戌",
+      "u": "未",
+      "d": 8,
+      "observed_trans": "未卯亥",
+      "observed_label": "见机",
+      "normalized_label": "见机",
+      "location": {
+        "line": 1396,
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "computed_trans": "未卯亥",
+      "computed_label": "见机",
+      "trans_match": true,
+      "label_match": true
+    },
+    {
+      "day": "癸亥",
+      "u": "卯",
+      "d": 2,
+      "observed_trans": "丑卯巳",
+      "observed_label": "涉害",
+      "normalized_label": "涉害",
+      "location": {
+        "line": 1406,
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "computed_trans": "丑卯巳",
+      "computed_label": "涉害",
+      "trans_match": true,
+      "label_match": true
+    },
+    {
+      "day": "癸亥",
+      "u": "巳",
+      "d": 4,
+      "observed_trans": "酉丑巳",
+      "observed_label": "涉害",
+      "normalized_label": "涉害",
+      "location": {
+        "line": 1408,
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "computed_trans": "酉丑巳",
+      "computed_label": "涉害",
+      "trans_match": true,
+      "label_match": true
+    },
+    {
+      "day": "癸亥",
+      "u": "酉",
+      "d": 8,
+      "observed_trans": "未卯亥",
+      "observed_label": "见机",
+      "normalized_label": "见机",
+      "location": {
+        "line": 1412,
+        "grade": "ONLINE_TEXT_TARGETED_READ"
+      },
+      "computed_trans": "未卯亥",
+      "computed_label": "见机",
+      "trans_match": true,
+      "label_match": true
+    }
+  ],
+  "source_anomalies": [
+    {
+      "day": "丁亥",
+      "u": "卯",
+      "online_lines": "911–923; 子丑 row duplicated at 913,915; 寅卯 absent",
+      "image": "printed p36 pdf zero-based53",
+      "observed": "未卯亥，见机"
+    },
+    {
+      "day": "丁卯",
+      "u": "申",
+      "online_line": 648,
+      "image": "printed p30 pdf zero-based47",
+      "observed": "辰巳午，涉害"
+    },
+    {
+      "note": "Other duplicate lines (丁卯644/646, 甲申877/880, 戊申1199/1201) not counted twice. Table source lacks some rows; not suitable for reverse census without original supplementation."
+    }
+  ]
+}
