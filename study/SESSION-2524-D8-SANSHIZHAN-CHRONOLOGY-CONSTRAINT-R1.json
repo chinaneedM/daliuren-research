@@ -1,0 +1,103 @@
+{
+  "schema": "DLR_D8_SANSHIZHAN_CHRONOLOGY_CONSTRAINT_R1",
+  "basis_head": "74444df43b9e25a63fb5ba62ef64613e06890e09",
+  "accessed": "2026-12-21",
+  "sources": [
+    {
+      "url": "https://www.shidianguji.com/zh/book/CADAL02092201/chapter/1lb2n9lnq6gpb",
+      "grade": "CURRENT_DIRECT_ELECTRONIC_TEXT_READ",
+      "lines": [
+        89,
+        91,
+        102
+      ],
+      "finding": "卷五L89明确六壬兵機三十占法标题，其后有编号篇题。搜索三十占法註解及註解未命中；不据未命中判原本无注。仅登记篇章书目，不录应用条文。"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Harvard_drs_54077502_登壇必究_v.21.pdf",
+      "grade": "CURRENT_SAME_SET_CATALOG_METADATA_READ",
+      "lines": [
+        122,
+        123,
+        127,
+        130,
+        132,
+        150,
+        151,
+        156
+      ],
+      "finding": "同一DRS54077502第21数字册描述整套书的万历1599–1620范围、1599序、42册及馆目编号。仅整套馆目复核，不能将日期直接赋给第五册某叶。第五册描述和Harvard curiosity直接打开失败。第五册三十占及注解篇题仅承接上一轮存档，不称本轮重新实见。"
+    },
+    {
+      "url": "https://ci.nii.ac.jp/ncid/BB15744862",
+      "grade": "CURRENT_DIRECT_CATALOG_READ",
+      "lines": [
+        154,
+        156,
+        158,
+        159,
+        160,
+        164,
+        166
+      ],
+      "finding": "本衙藏板、1599张朝瑞序、第五册六壬、10行20字、20.6×13.3cm、32册；具体印年未定，不与Harvard 42册合并。待全台账查重。"
+    },
+    {
+      "url": "https://libokang.com/zh-hans/classics/liuren/the-mind-mirror-of-great-liuren/",
+      "grade": "CURRENT_DIRECT_ELECTRONIC_TEXT_READ",
+      "lines": [
+        2099,
+        2101
+      ],
+      "finding": "郑体功转述吕汉枫，崇正间查之炜撰、据心镜自注；现代译文另层。未见查氏序原件。"
+    },
+    {
+      "url": "https://www.shidianguji.com/book/SK0000A/chapter/1kgsnqwe0r31e",
+      "grade": "CURRENT_DIRECT_ELECTRONIC_TEXT_READ",
+      "lines": [
+        6,
+        8,
+        10
+      ],
+      "finding": "六壬兵占二卷不著编辑名氏，明人所刊；百炼金等合为一卷，另五十篇为一卷。"
+    },
+    {
+      "url": "https://zh.wikisource.org/zh-hant/四庫全書總目提要/卷111",
+      "grade": "CURRENT_DIRECT_ELECTRONIC_TEXT_READ",
+      "lines": [
+        90,
+        214,
+        330,
+        334,
+        398,
+        402
+      ],
+      "finding": "术数类存目二附录，励守谦家藏本；军帐赋独立一卷亦明确为收入兵占的别行本，表明独立流通与汇编收录可同时成立。不能把军帐赋的关系自动赋给百炼金。"
+    }
+  ],
+  "chronology": {
+    "reported_chongzhen": [
+      1628,
+      1644
+    ],
+    "harvard_catalog_range": [
+      1599,
+      1620
+    ],
+    "conditional_latest_gap_years": 8,
+    "status": "CONDITIONAL_CHRONOLOGICAL_TENSION_NOT_PROVEN_CONTRADICTION",
+    "conditions": [
+      "第五册目标叶与同套馆目刊年确实相属",
+      "非后配、补刻或后印混入",
+      "三十占标题和正文与查氏所称文本有实质对应"
+    ],
+    "hypotheses": [
+      "查氏为后注或改编者，早期同题文本先存",
+      "同题异本或后世题名合并",
+      "整套年代不能覆盖特定目标叶",
+      "传述归名或年代有误"
+    ],
+    "interpretation": "当前只有篇题电子录文和目录级年代，不排除任何假设，不确认创作年代或著者。"
+  },
+  "limits": "无新原影、无独立百炼金原本、未取得查氏序。本轮未分析新PDF，仅查电子文本与目录；不录兵占应用。不赋源ID，待全链查重；不修改正式状态、算法及历史NEXT。"
+}
