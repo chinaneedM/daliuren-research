@@ -1,0 +1,234 @@
+{
+  "schema": "DLR_SHEHAI_ENDPOINT_DISCRIMINATOR_R1",
+  "basis_head": "a2d50da9e179073c67eb067622e5c53a3ca4f862",
+  "accessed": "2026-12-21",
+  "sources": [
+    {
+      "url": "https://zh.wikisource.org/zh-hans/欽定古今圖書集成/博物彙編/藝術典/第724卷",
+      "retrieved_variant": "钦定古今图书集成/博物汇编/艺术典/第724卷",
+      "lines": [
+        484,
+        501,
+        505
+      ],
+      "grade": "CURRENT_ELECTRONIC_TEXT_READ",
+      "note": "订讹两例，观月经两例；新增至评分集的是后者四候选数字，非本轮首次发现课例。"
+    },
+    {
+      "url": "https://zh.wikisource.org/zh-hans/六壬大全/7",
+      "line": 440,
+      "grade": "CURRENT_ELECTRONIC_TEXT_FIND_AND_SEARCH_SNIPPET",
+      "note": "甲午明确辰归本家辰位而只历卯木一重。底本关系未知，不将重出记载算独立计数。"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:CNTS-00109637808_六壬眎斯.pdf",
+      "lines": [
+        125,
+        126,
+        127,
+        136,
+        137,
+        139
+      ],
+      "grade": "CURRENT_CATALOG_READ",
+      "note": "重复确认韩国著录笔写本、原藏British Library及乾隆41年乙未(1775)矛盾；未再读图。"
+    },
+    {
+      "url": "https://ostasien.digitale-sammlungen.de/search?q=1787&searchType=publishingYear",
+      "grade": "SEARCH_RESULT_AND_ACCESS_DENIED",
+      "note": "结果摘要有叶悔亭，实际打开Access Denied；无目标原影。"
+    }
+  ],
+  "inherited": {
+    "count_paths": "SESSION-2524-SHEHAI-12-COUNT-CONVENTION-AUDIT-R1.json",
+    "shisi": "SESSION-2524-SHISI-ADJACENT-LEAF-AND-EDITION-LEADS-R1.json",
+    "tanyuan": "SESSION-2524-TANYUAN-1946-SHEHAI-24-IMAGE-AUDIT-R1.json"
+  },
+  "classic": [
+    {
+      "key": "庚子/10",
+      "u": "午",
+      "l": "庚",
+      "count": 2
+    },
+    {
+      "key": "庚子/10",
+      "u": "戌",
+      "l": "子",
+      "count": 1
+    },
+    {
+      "key": "丁卯/10",
+      "u": "丑",
+      "l": "卯",
+      "count": 1
+    },
+    {
+      "key": "丁卯/10",
+      "u": "亥",
+      "l": "丑",
+      "count": 5
+    },
+    {
+      "key": "甲辰/8",
+      "u": "戌",
+      "l": "甲",
+      "count": 2
+    },
+    {
+      "key": "甲辰/8",
+      "u": "子",
+      "l": "辰",
+      "count": 4
+    },
+    {
+      "key": "甲午/2",
+      "u": "辰",
+      "l": "甲",
+      "count": 1
+    },
+    {
+      "key": "甲午/2",
+      "u": "申",
+      "l": "午",
+      "count": 1
+    }
+  ],
+  "shisi": [
+    {
+      "key": "庚子/10",
+      "u": "午",
+      "l": "庚",
+      "count": 4
+    },
+    {
+      "key": "庚子/10",
+      "u": "戌",
+      "l": "子",
+      "count": 2
+    }
+  ],
+  "scores": [
+    {
+      "id": "EX_branch_stem",
+      "classic8": 8,
+      "tanyuan48": 0,
+      "shisi_image2": 0
+    },
+    {
+      "id": "EX_branch_only",
+      "classic8": 1,
+      "tanyuan48": 0,
+      "shisi_image2": 0
+    },
+    {
+      "id": "EX_palace_any",
+      "classic8": 6,
+      "tanyuan48": 0,
+      "shisi_image2": 0
+    },
+    {
+      "id": "ET_branch_stem",
+      "classic8": 7,
+      "tanyuan48": 0,
+      "shisi_image2": 0
+    },
+    {
+      "id": "ET_branch_only",
+      "classic8": 1,
+      "tanyuan48": 0,
+      "shisi_image2": 0
+    },
+    {
+      "id": "ET_palace_any",
+      "classic8": 5,
+      "tanyuan48": 0,
+      "shisi_image2": 0
+    },
+    {
+      "id": "IX_branch_stem",
+      "classic8": 0,
+      "tanyuan48": 48,
+      "shisi_image2": 2
+    },
+    {
+      "id": "IX_branch_only",
+      "classic8": 5,
+      "tanyuan48": 0,
+      "shisi_image2": 0
+    },
+    {
+      "id": "IX_palace_any",
+      "classic8": 2,
+      "tanyuan48": 17,
+      "shisi_image2": 1
+    },
+    {
+      "id": "IT_branch_stem",
+      "classic8": 0,
+      "tanyuan48": 48,
+      "shisi_image2": 2
+    },
+    {
+      "id": "IT_branch_only",
+      "classic8": 5,
+      "tanyuan48": 0,
+      "shisi_image2": 0
+    },
+    {
+      "id": "IT_palace_any",
+      "classic8": 2,
+      "tanyuan48": 17,
+      "shisi_image2": 1
+    }
+  ],
+  "discriminator": {
+    "key": "甲午/2",
+    "u": "辰",
+    "l": "甲",
+    "count": 1,
+    "counts": {
+      "EX_branch_stem": 1,
+      "EX_branch_only": 1,
+      "EX_palace_any": 1,
+      "ET_branch_stem": 2,
+      "ET_branch_only": 1,
+      "ET_palace_any": 2,
+      "IX_branch_stem": 3,
+      "IX_branch_only": 2,
+      "IX_palace_any": 2,
+      "IT_branch_stem": 4,
+      "IT_branch_only": 2,
+      "IT_palace_any": 3
+    },
+    "path": [
+      {
+        "palace": "寅",
+        "branchHit": true,
+        "stemHits": [
+          "甲"
+        ],
+        "atStart": true,
+        "atEnd": false
+      },
+      {
+        "palace": "卯",
+        "branchHit": true,
+        "stemHits": [],
+        "atStart": false,
+        "atEnd": false
+      },
+      {
+        "palace": "辰",
+        "branchHit": false,
+        "stemHits": [
+          "乙"
+        ],
+        "atStart": false,
+        "atEnd": true
+      }
+    ],
+    "interpretation": "对支干分计、排起点的竞争模型而言，终点乙木若计入，辰候选从1变2，破坏原文1/1及复等。故该段文字支持排起终点。不能外推I传统；该段非原刻本图。"
+  },
+  "limits": "上次研究已记录《观月经》两例，本轮扩入计数口径评分并明确终点判别。8项数来自4课例，不是8个独立文献；48项袁氏旧影像记录及眎斯2项沿用，并未重新看图。起终点为条件解释，未裁定全书、历史先后或正式算法。"
+}
