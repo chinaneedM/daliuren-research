@@ -1,0 +1,1387 @@
+{
+  "schema": "DLR_JINGWEI_720_DIFFERENCE_INDEX_R1",
+  "basis_head": "7fc6d5867a82163402abd15c40e7eaddbf32250c",
+  "metrics": {
+    "keys": 720,
+    "unique_keys": 720,
+    "trans_differences": 33,
+    "lesson_anomalies": 26,
+    "overlap": 4,
+    "union": 55,
+    "shehai_crosswalk_exact": 24,
+    "residual": 9,
+    "residual_current_web_matches": 9
+  },
+  "source": {
+    "table": "https://wap.bjoshop.com/library/detail.asp?id=392364",
+    "rules": "https://lfglib.cn/text/yilib/208381.html",
+    "rule_line": 87,
+    "accessed": "2026-12-21",
+    "scope": "Actual current web opens for all nine residual transmission keys; prior 720 rows and 24 original-image records used as inherited data, not newly reread in full."
+  },
+  "batch_paths": [
+    "study/SESSION-2524-JINGWEI-JIAZI-XUN-120-TEXT-AUDIT-R1.json",
+    "study/SESSION-2524-JINGWEI-JIAXU-XUN-120-TEXT-AUDIT-R1.json",
+    "study/SESSION-2524-JINGWEI-JIASHEN-XUN-120-TEXT-AUDIT-R1.json",
+    "study/SESSION-2524-JINGWEI-JIAWU-XUN-120-TEXT-AUDIT-R1.json",
+    "study/SESSION-2524-JINGWEI-JIACHEN-XUN-120-TEXT-AUDIT-R1.json",
+    "study/SESSION-2524-JINGWEI-JIAYIN-XUN-120-TEXT-AUDIT-R1.json"
+  ],
+  "crosswalk": [
+    {
+      "key": "丁卯/10",
+      "day": "丁卯",
+      "d": 10,
+      "u": "巳",
+      "source_lines": [
+        49,
+        50,
+        51,
+        52,
+        53
+      ],
+      "column": 3,
+      "observed": "丑亥酉",
+      "model": "亥酉未",
+      "prior_alt": "丑亥酉",
+      "prior_heading": "亥酉未",
+      "prior_image_page": 16,
+      "prior_text": "丑亥酉",
+      "all_values_match": true,
+      "original_reverified_this_turn": false
+    },
+    {
+      "key": "丁卯/4",
+      "day": "丁卯",
+      "d": 4,
+      "u": "亥",
+      "source_lines": [
+        49,
+        50,
+        51,
+        52,
+        53
+      ],
+      "column": 9,
+      "observed": "未亥卯",
+      "model": "亥卯未",
+      "prior_alt": "未亥卯",
+      "prior_heading": "亥卯未",
+      "prior_image_page": 16,
+      "prior_text": "未亥卯",
+      "all_values_match": true,
+      "original_reverified_this_turn": false
+    },
+    {
+      "key": "庚午/10",
+      "day": "庚午",
+      "d": 10,
+      "u": "午",
+      "source_lines": [
+        79,
+        80,
+        81,
+        82,
+        83
+      ],
+      "column": 3,
+      "observed": "午辰寅",
+      "model": "寅子戌",
+      "prior_alt": "午辰寅",
+      "prior_heading": "寅子戌",
+      "prior_image_page": 16,
+      "prior_text": "午辰寅",
+      "all_values_match": true,
+      "original_reverified_this_turn": false
+    },
+    {
+      "key": "庚午/8",
+      "day": "庚午",
+      "d": 8,
+      "u": "辰",
+      "source_lines": [
+        79,
+        80,
+        81,
+        82,
+        83
+      ],
+      "column": 5,
+      "observed": "戌午寅",
+      "model": "子申辰",
+      "prior_alt": "戌午寅",
+      "prior_heading": "子申辰",
+      "prior_image_page": 16,
+      "prior_text": "戌午寅",
+      "all_values_match": true,
+      "original_reverified_this_turn": false
+    },
+    {
+      "key": "癸酉/7",
+      "day": "癸酉",
+      "d": 7,
+      "u": "申",
+      "source_lines": [
+        109,
+        110,
+        111,
+        112,
+        113
+      ],
+      "column": 6,
+      "observed": "卯戌巳",
+      "model": "亥午丑",
+      "prior_alt": "卯戌巳",
+      "prior_heading": "亥午丑",
+      "prior_image_page": 16,
+      "prior_text": "卯戌巳",
+      "all_values_match": true,
+      "original_reverified_this_turn": false
+    },
+    {
+      "key": "己卯/10",
+      "day": "己卯",
+      "d": 10,
+      "u": "巳",
+      "source_lines": [
+        169,
+        170,
+        171,
+        172,
+        173
+      ],
+      "column": 3,
+      "observed": "丑亥酉",
+      "model": "亥酉未",
+      "prior_alt": "丑亥酉",
+      "prior_heading": "亥酉未",
+      "prior_image_page": 16,
+      "prior_text": "丑亥酉",
+      "all_values_match": true,
+      "original_reverified_this_turn": false
+    },
+    {
+      "key": "己卯/4",
+      "day": "己卯",
+      "d": 4,
+      "u": "亥",
+      "source_lines": [
+        169,
+        170,
+        171,
+        172,
+        173
+      ],
+      "column": 9,
+      "observed": "未亥卯",
+      "model": "亥卯未",
+      "prior_alt": "未亥卯",
+      "prior_heading": "亥卯未",
+      "prior_image_page": 16,
+      "prior_text": "未亥卯",
+      "all_values_match": true,
+      "original_reverified_this_turn": false
+    },
+    {
+      "key": "庚辰/10",
+      "day": "庚辰",
+      "d": 10,
+      "u": "午",
+      "source_lines": [
+        179,
+        180,
+        181,
+        182,
+        183
+      ],
+      "column": 3,
+      "observed": "午辰寅",
+      "model": "寅子戌",
+      "prior_alt": "午辰寅",
+      "prior_heading": "寅子戌",
+      "prior_image_page": 16,
+      "prior_text": "午辰寅",
+      "all_values_match": true,
+      "original_reverified_this_turn": false
+    },
+    {
+      "key": "癸未/8",
+      "day": "癸未",
+      "d": 8,
+      "u": "酉",
+      "source_lines": [
+        209,
+        210,
+        211,
+        212,
+        213
+      ],
+      "column": 5,
+      "observed": "巳丑酉",
+      "model": "卯亥未",
+      "prior_alt": "巳丑酉",
+      "prior_heading": "卯亥未",
+      "prior_image_page": 16,
+      "prior_text": "巳丑酉",
+      "all_values_match": true,
+      "original_reverified_this_turn": false
+    },
+    {
+      "key": "甲申/8",
+      "day": "甲申",
+      "d": 8,
+      "u": "戌",
+      "source_lines": [
+        219,
+        220,
+        221,
+        222,
+        223
+      ],
+      "column": 5,
+      "observed": "戌午寅",
+      "model": "子申辰",
+      "prior_alt": "戌午寅",
+      "prior_heading": "子申辰",
+      "prior_image_page": 15,
+      "prior_text": "戌午寅",
+      "all_values_match": true,
+      "original_reverified_this_turn": false
+    },
+    {
+      "key": "己丑/8",
+      "day": "己丑",
+      "d": 8,
+      "u": "卯",
+      "source_lines": [
+        269,
+        270,
+        271,
+        272,
+        273
+      ],
+      "column": 5,
+      "observed": "巳丑酉",
+      "model": "卯亥未",
+      "prior_alt": "巳丑酉",
+      "prior_heading": "卯亥未",
+      "prior_image_page": 16,
+      "prior_text": "巳丑酉",
+      "all_values_match": true,
+      "original_reverified_this_turn": false
+    },
+    {
+      "key": "庚寅/8",
+      "day": "庚寅",
+      "d": 8,
+      "u": "辰",
+      "source_lines": [
+        279,
+        280,
+        281,
+        282,
+        283
+      ],
+      "column": 5,
+      "observed": "戌午寅",
+      "model": "子申辰",
+      "prior_alt": "戌午寅",
+      "prior_heading": "子申辰",
+      "prior_image_page": 16,
+      "prior_text": "戌午寅",
+      "all_values_match": true,
+      "original_reverified_this_turn": false
+    },
+    {
+      "key": "辛卯/10",
+      "day": "辛卯",
+      "d": 10,
+      "u": "申",
+      "source_lines": [
+        289,
+        290,
+        291,
+        292,
+        293
+      ],
+      "column": 3,
+      "observed": "丑亥酉",
+      "model": "亥酉未",
+      "prior_alt": "丑亥酉",
+      "prior_heading": "亥酉未",
+      "prior_image_page": 16,
+      "prior_text": "丑亥酉",
+      "all_values_match": true,
+      "original_reverified_this_turn": false
+    },
+    {
+      "key": "辛卯/4",
+      "day": "辛卯",
+      "d": 4,
+      "u": "寅",
+      "source_lines": [
+        289,
+        290,
+        291,
+        292,
+        293
+      ],
+      "column": 9,
+      "observed": "未亥卯",
+      "model": "亥卯未",
+      "prior_alt": "未亥卯",
+      "prior_heading": "亥卯未",
+      "prior_image_page": 16,
+      "prior_text": "未亥卯",
+      "all_values_match": true,
+      "original_reverified_this_turn": false
+    },
+    {
+      "key": "甲午/10",
+      "day": "甲午",
+      "d": 10,
+      "u": "子",
+      "source_lines": [
+        319,
+        320,
+        321,
+        322,
+        323
+      ],
+      "column": 3,
+      "observed": "戌申午",
+      "model": "寅子戌",
+      "prior_alt": "戌申午",
+      "prior_heading": "寅子戌",
+      "prior_image_page": 15,
+      "prior_text": "戌申午",
+      "all_values_match": true,
+      "original_reverified_this_turn": false
+    },
+    {
+      "key": "己亥/4",
+      "day": "己亥",
+      "d": 4,
+      "u": "亥",
+      "source_lines": [
+        369,
+        370,
+        371,
+        372,
+        373
+      ],
+      "column": 9,
+      "observed": "未亥卯",
+      "model": "亥卯未",
+      "prior_alt": "未亥卯",
+      "prior_heading": "亥卯未",
+      "prior_image_page": 16,
+      "prior_text": "未亥卯",
+      "all_values_match": true,
+      "original_reverified_this_turn": false
+    },
+    {
+      "key": "癸卯/10",
+      "day": "癸卯",
+      "d": 10,
+      "u": "亥",
+      "source_lines": [
+        409,
+        410,
+        411,
+        412,
+        413
+      ],
+      "column": 3,
+      "observed": "丑亥酉",
+      "model": "亥酉未",
+      "prior_alt": "丑亥酉",
+      "prior_heading": "亥酉未",
+      "prior_image_page": 16,
+      "prior_text": "丑亥酉",
+      "all_values_match": true,
+      "original_reverified_this_turn": false
+    },
+    {
+      "key": "甲辰/10",
+      "day": "甲辰",
+      "d": 10,
+      "u": "子",
+      "source_lines": [
+        419,
+        420,
+        421,
+        422,
+        423
+      ],
+      "column": 3,
+      "observed": "戌申午",
+      "model": "寅子戌",
+      "prior_alt": "戌申午",
+      "prior_heading": "寅子戌",
+      "prior_image_page": 15,
+      "prior_text": "戌申午",
+      "all_values_match": true,
+      "original_reverified_this_turn": false
+    },
+    {
+      "key": "甲辰/8",
+      "day": "甲辰",
+      "d": 8,
+      "u": "戌",
+      "source_lines": [
+        419,
+        420,
+        421,
+        422,
+        423
+      ],
+      "column": 5,
+      "observed": "戌午寅",
+      "model": "子申辰",
+      "prior_alt": "戌午寅",
+      "prior_heading": "子申辰",
+      "prior_image_page": 15,
+      "prior_text": "戌午寅",
+      "all_values_match": true,
+      "original_reverified_this_turn": false
+    },
+    {
+      "key": "甲辰/5",
+      "day": "甲辰",
+      "d": 5,
+      "u": "未",
+      "source_lines": [
+        419,
+        420,
+        421,
+        422,
+        423
+      ],
+      "column": 8,
+      "observed": "寅未子",
+      "model": "子巳戌",
+      "prior_alt": "寅未子",
+      "prior_heading": "子巳戌",
+      "prior_image_page": 15,
+      "prior_text": "寅未子",
+      "all_values_match": true,
+      "original_reverified_this_turn": false
+    },
+    {
+      "key": "己酉/8",
+      "day": "己酉",
+      "d": 8,
+      "u": "卯",
+      "source_lines": [
+        469,
+        470,
+        471,
+        472,
+        473
+      ],
+      "column": 5,
+      "observed": "巳丑酉",
+      "model": "卯亥未",
+      "prior_alt": "巳丑酉",
+      "prior_heading": "卯亥未",
+      "prior_image_page": 16,
+      "prior_text": "巳丑酉",
+      "all_values_match": true,
+      "original_reverified_this_turn": false
+    },
+    {
+      "key": "乙卯/10",
+      "day": "乙卯",
+      "d": 10,
+      "u": "寅",
+      "source_lines": [
+        529,
+        530,
+        531,
+        532,
+        533
+      ],
+      "column": 3,
+      "observed": "丑亥酉",
+      "model": "亥酉未",
+      "prior_alt": "丑亥酉",
+      "prior_heading": "亥酉未",
+      "prior_image_page": 15,
+      "prior_text": "丑亥酉",
+      "all_values_match": true,
+      "original_reverified_this_turn": false
+    },
+    {
+      "key": "乙卯/7",
+      "day": "乙卯",
+      "d": 7,
+      "u": "亥",
+      "source_lines": [
+        529,
+        530,
+        531,
+        532,
+        533
+      ],
+      "column": 6,
+      "observed": "戌巳子",
+      "model": "午丑申",
+      "prior_alt": "戌巳子",
+      "prior_heading": "午丑申",
+      "prior_image_page": 15,
+      "prior_text": "戌巳子",
+      "all_values_match": true,
+      "original_reverified_this_turn": false
+    },
+    {
+      "key": "乙卯/4",
+      "day": "乙卯",
+      "d": 4,
+      "u": "申",
+      "source_lines": [
+        529,
+        530,
+        531,
+        532,
+        533
+      ],
+      "column": 9,
+      "observed": "未亥卯",
+      "model": "亥卯未",
+      "prior_alt": "未亥卯",
+      "prior_heading": "亥卯未",
+      "prior_image_page": 15,
+      "prior_text": "未亥卯",
+      "all_values_match": true,
+      "original_reverified_this_turn": false
+    }
+  ],
+  "residual": [
+    {
+      "key": "乙丑/0",
+      "day": "乙丑",
+      "d": 0,
+      "u": "辰",
+      "source_lines": [
+        29,
+        30,
+        31,
+        32,
+        33
+      ],
+      "column": 1,
+      "observed": "辰丑辰",
+      "model": "辰丑戌",
+      "model_class": "杜传",
+      "lesson_match": true,
+      "current_web_trans": "辰丑辰",
+      "current_web_match": true,
+      "ordinary_recurrence_match": false,
+      "model_candidates": null,
+      "model_scores": null,
+      "category": "FUYIN_EXPLICIT_RULE_TABLE_CONFLICT",
+      "status": "HYPOTHESIS_ONLY_ORIGINAL_UNVERIFIED"
+    },
+    {
+      "key": "戊辰/6",
+      "day": "戊辰",
+      "d": 6,
+      "u": "亥",
+      "source_lines": [
+        59,
+        60,
+        61,
+        62,
+        63
+      ],
+      "column": 7,
+      "observed": "巳亥巳",
+      "model": "亥巳亥",
+      "model_class": "无依",
+      "lesson_match": true,
+      "current_web_trans": "巳亥巳",
+      "current_web_match": true,
+      "ordinary_recurrence_match": true,
+      "model_candidates": [
+        "亥",
+        "巳"
+      ],
+      "model_scores": [
+        {
+          "a": "亥",
+          "l": "戊",
+          "start": "巳",
+          "path": "巳午未申酉戌",
+          "I": 4,
+          "rank": 3
+        },
+        {
+          "a": "巳",
+          "l": "亥",
+          "start": "亥",
+          "path": "亥子丑寅卯辰",
+          "I": 4,
+          "rank": 3
+        }
+      ],
+      "category": "FANYIN_EQUAL_SCORE_ALTERNATE_CANDIDATE",
+      "status": "HYPOTHESIS_ONLY_ORIGINAL_UNVERIFIED"
+    },
+    {
+      "key": "甲戌/7",
+      "day": "甲戌",
+      "d": 7,
+      "u": "酉",
+      "source_lines": [
+        119,
+        120,
+        121,
+        122,
+        123
+      ],
+      "column": 6,
+      "observed": "子子寅",
+      "model": "子未寅",
+      "model_class": "知一",
+      "lesson_match": true,
+      "current_web_trans": "子子寅",
+      "current_web_match": true,
+      "ordinary_recurrence_match": false,
+      "model_candidates": [
+        "子"
+      ],
+      "model_scores": null,
+      "category": "ORDINARY_SAME_INITIAL_RECURRENCE_BREAK",
+      "status": "HYPOTHESIS_ONLY_ORIGINAL_UNVERIFIED"
+    },
+    {
+      "key": "乙酉/7",
+      "day": "乙酉",
+      "d": 7,
+      "u": "亥",
+      "source_lines": [
+        229,
+        230,
+        231,
+        232,
+        233
+      ],
+      "column": 6,
+      "observed": "午丑申",
+      "model": "亥午丑",
+      "model_class": "比用",
+      "lesson_match": true,
+      "current_web_trans": "午丑申",
+      "current_web_match": true,
+      "ordinary_recurrence_match": true,
+      "model_candidates": [
+        "亥"
+      ],
+      "model_scores": null,
+      "category": "ORDINARY_INITIAL_OUTSIDE_FINAL_CANDIDATE",
+      "status": "HYPOTHESIS_ONLY_ORIGINAL_UNVERIFIED"
+    },
+    {
+      "key": "壬辰/5",
+      "day": "壬辰",
+      "d": 5,
+      "u": "辰",
+      "source_lines": [
+        299,
+        300,
+        301,
+        302,
+        303
+      ],
+      "column": 8,
+      "observed": "酉寅未",
+      "model": "寅未子",
+      "model_class": "重审",
+      "lesson_match": false,
+      "current_web_trans": "酉寅未",
+      "current_web_match": true,
+      "ordinary_recurrence_match": true,
+      "model_candidates": [
+        "寅"
+      ],
+      "model_scores": null,
+      "category": "ORDINARY_INITIAL_OUTSIDE_FINAL_CANDIDATE",
+      "status": "HYPOTHESIS_ONLY_ORIGINAL_UNVERIFIED"
+    },
+    {
+      "key": "甲午/6",
+      "day": "甲午",
+      "d": 6,
+      "u": "申",
+      "source_lines": [
+        319,
+        320,
+        321,
+        322,
+        323
+      ],
+      "column": 7,
+      "observed": "申寅申",
+      "model": "寅申寅",
+      "model_class": "无依",
+      "lesson_match": true,
+      "current_web_trans": "申寅申",
+      "current_web_match": true,
+      "ordinary_recurrence_match": true,
+      "model_candidates": [
+        "寅",
+        "午"
+      ],
+      "model_scores": [
+        {
+          "a": "寅",
+          "l": "申",
+          "start": "申",
+          "path": "申酉戌亥子丑",
+          "I": 4,
+          "rank": 3
+        },
+        {
+          "a": "午",
+          "l": "子",
+          "start": "子",
+          "path": "子丑寅卯辰巳",
+          "I": 2,
+          "rank": 2
+        }
+      ],
+      "category": "FANYIN_INITIAL_OUTSIDE_CANDIDATES",
+      "status": "HYPOTHESIS_ONLY_ORIGINAL_UNVERIFIED"
+    },
+    {
+      "key": "乙未/9",
+      "day": "乙未",
+      "d": 9,
+      "u": "丑",
+      "source_lines": [
+        329,
+        330,
+        331,
+        332,
+        333
+      ],
+      "column": 4,
+      "observed": "丑未未",
+      "model": "丑戌未",
+      "model_class": "始入",
+      "lesson_match": false,
+      "current_web_trans": "丑未未",
+      "current_web_match": true,
+      "ordinary_recurrence_match": false,
+      "model_candidates": [
+        "丑"
+      ],
+      "model_scores": null,
+      "category": "ORDINARY_SAME_INITIAL_RECURRENCE_BREAK",
+      "status": "HYPOTHESIS_ONLY_ORIGINAL_UNVERIFIED"
+    },
+    {
+      "key": "戊戌/6",
+      "day": "戊戌",
+      "d": 6,
+      "u": "亥",
+      "source_lines": [
+        359,
+        360,
+        361,
+        362,
+        363
+      ],
+      "column": 7,
+      "observed": "巳亥巳",
+      "model": "亥巳亥",
+      "model_class": "无依",
+      "lesson_match": false,
+      "current_web_trans": "巳亥巳",
+      "current_web_match": true,
+      "ordinary_recurrence_match": true,
+      "model_candidates": [
+        "亥",
+        "巳"
+      ],
+      "model_scores": [
+        {
+          "a": "亥",
+          "l": "戊",
+          "start": "巳",
+          "path": "巳午未申酉戌",
+          "I": 4,
+          "rank": 3
+        },
+        {
+          "a": "巳",
+          "l": "亥",
+          "start": "亥",
+          "path": "亥子丑寅卯辰",
+          "I": 4,
+          "rank": 3
+        }
+      ],
+      "category": "FANYIN_EQUAL_SCORE_ALTERNATE_CANDIDATE",
+      "status": "HYPOTHESIS_ONLY_ORIGINAL_UNVERIFIED"
+    },
+    {
+      "key": "己亥/1",
+      "day": "己亥",
+      "d": 1,
+      "u": "申",
+      "source_lines": [
+        369,
+        370,
+        371,
+        372,
+        373
+      ],
+      "column": 12,
+      "observed": "丑寅寅",
+      "model": "丑寅卯",
+      "model_class": "元首",
+      "lesson_match": true,
+      "current_web_trans": "丑寅寅",
+      "current_web_match": true,
+      "ordinary_recurrence_match": false,
+      "model_candidates": [
+        "丑"
+      ],
+      "model_scores": null,
+      "category": "ORDINARY_SAME_INITIAL_RECURRENCE_BREAK",
+      "status": "HYPOTHESIS_ONLY_ORIGINAL_UNVERIFIED"
+    }
+  ],
+  "lesson_anomalies": [
+    {
+      "key": "甲子/3",
+      "day": "甲子",
+      "d": 3,
+      "u": "巳",
+      "source_lines": [
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "column": 10,
+      "observed_top": "午卯申巳",
+      "observed_bottom": "卯午巳甲",
+      "expected_top": "午卯申巳",
+      "expected_bottom": "卯子巳甲",
+      "trans_difference": false,
+      "status": "INHERITED_ELECTRONIC_RECORD_NOT_ORIGINAL_COLLATION"
+    },
+    {
+      "key": "乙丑/10",
+      "day": "乙丑",
+      "d": 10,
+      "u": "寅",
+      "source_lines": [
+        29,
+        30,
+        31,
+        32,
+        33
+      ],
+      "column": 3,
+      "observed_top": "酉亥辰寅",
+      "observed_bottom": "亥丑寅乙",
+      "expected_top": "酉亥子寅",
+      "expected_bottom": "亥丑寅乙",
+      "trans_difference": false,
+      "status": "INHERITED_ELECTRONIC_RECORD_NOT_ORIGINAL_COLLATION"
+    },
+    {
+      "key": "壬午/0",
+      "day": "壬午",
+      "d": 0,
+      "u": "亥",
+      "source_lines": [
+        199,
+        200,
+        201,
+        202,
+        203
+      ],
+      "column": 1,
+      "observed_top": "午午亥亥",
+      "observed_bottom": "午亥亥壬",
+      "expected_top": "午午亥亥",
+      "expected_bottom": "午午亥壬",
+      "trans_difference": false,
+      "status": "INHERITED_ELECTRONIC_RECORD_NOT_ORIGINAL_COLLATION"
+    },
+    {
+      "key": "乙酉/9",
+      "day": "乙酉",
+      "d": 9,
+      "u": "丑",
+      "source_lines": [
+        229,
+        230,
+        231,
+        232,
+        233
+      ],
+      "column": 4,
+      "observed_top": "卯午戌丑",
+      "observed_bottom": "午酉辰乙",
+      "expected_top": "卯午戌丑",
+      "expected_bottom": "午酉丑乙",
+      "trans_difference": false,
+      "status": "INHERITED_ELECTRONIC_RECORD_NOT_ORIGINAL_COLLATION"
+    },
+    {
+      "key": "戊子/0",
+      "day": "戊子",
+      "d": 0,
+      "u": "巳",
+      "source_lines": [
+        259,
+        260,
+        261,
+        262,
+        263
+      ],
+      "column": 1,
+      "observed_top": "子子巳巳",
+      "observed_bottom": "子子巳丙",
+      "expected_top": "子子巳巳",
+      "expected_bottom": "子子巳戊",
+      "trans_difference": false,
+      "status": "INHERITED_ELECTRONIC_RECORD_NOT_ORIGINAL_COLLATION"
+    },
+    {
+      "key": "己丑/11",
+      "day": "己丑",
+      "d": 11,
+      "u": "午",
+      "source_lines": [
+        269,
+        270,
+        271,
+        272,
+        273
+      ],
+      "column": 2,
+      "observed_top": "亥子巳午",
+      "observed_bottom": "子丑午巳",
+      "expected_top": "亥子巳午",
+      "expected_bottom": "子丑午己",
+      "trans_difference": false,
+      "status": "INHERITED_ELECTRONIC_RECORD_NOT_ORIGINAL_COLLATION"
+    },
+    {
+      "key": "庚寅/8",
+      "day": "庚寅",
+      "d": 8,
+      "u": "辰",
+      "source_lines": [
+        279,
+        280,
+        281,
+        282,
+        283
+      ],
+      "column": 5,
+      "observed_top": "午戌子辰",
+      "observed_bottom": "辰寅辰庚",
+      "expected_top": "午戌子辰",
+      "expected_bottom": "戌寅辰庚",
+      "trans_difference": true,
+      "status": "INHERITED_ELECTRONIC_RECORD_NOT_ORIGINAL_COLLATION"
+    },
+    {
+      "key": "庚寅/6",
+      "day": "庚寅",
+      "d": 6,
+      "u": "寅",
+      "source_lines": [
+        279,
+        280,
+        281,
+        282,
+        283
+      ],
+      "column": 7,
+      "observed_top": "寅申申寅",
+      "observed_bottom": "寅申寅庚",
+      "expected_top": "寅申申寅",
+      "expected_bottom": "申寅寅庚",
+      "trans_difference": false,
+      "status": "INHERITED_ELECTRONIC_RECORD_NOT_ORIGINAL_COLLATION"
+    },
+    {
+      "key": "壬辰/5",
+      "day": "壬辰",
+      "d": 5,
+      "u": "辰",
+      "source_lines": [
+        299,
+        300,
+        301,
+        302,
+        303
+      ],
+      "column": 8,
+      "observed_top": "子寅酉辰",
+      "observed_bottom": "酉辰辰壬",
+      "expected_top": "寅酉酉辰",
+      "expected_bottom": "酉辰辰壬",
+      "trans_difference": true,
+      "status": "INHERITED_ELECTRONIC_RECORD_NOT_ORIGINAL_COLLATION"
+    },
+    {
+      "key": "乙未/9",
+      "day": "乙未",
+      "d": 9,
+      "u": "丑",
+      "source_lines": [
+        329,
+        330,
+        331,
+        332,
+        333
+      ],
+      "column": 4,
+      "observed_top": "丑辰戌丑",
+      "observed_bottom": "戌未丑乙",
+      "expected_top": "丑辰戌丑",
+      "expected_bottom": "辰未丑乙",
+      "trans_difference": true,
+      "status": "INHERITED_ELECTRONIC_RECORD_NOT_ORIGINAL_COLLATION"
+    },
+    {
+      "key": "丁酉/9",
+      "day": "丁酉",
+      "d": 9,
+      "u": "辰",
+      "source_lines": [
+        349,
+        350,
+        351,
+        352,
+        353
+      ],
+      "column": 4,
+      "observed_top": "卯午丑辰",
+      "observed_bottom": "午酉辰己",
+      "expected_top": "卯午丑辰",
+      "expected_bottom": "午酉辰丁",
+      "trans_difference": false,
+      "status": "INHERITED_ELECTRONIC_RECORD_NOT_ORIGINAL_COLLATION"
+    },
+    {
+      "key": "丁酉/5",
+      "day": "丁酉",
+      "d": 5,
+      "u": "子",
+      "source_lines": [
+        349,
+        350,
+        351,
+        352,
+        353
+      ],
+      "column": 8,
+      "observed_top": "未寅巳子",
+      "observed_bottom": "寅酉子己",
+      "expected_top": "未寅巳子",
+      "expected_bottom": "寅酉子丁",
+      "trans_difference": false,
+      "status": "INHERITED_ELECTRONIC_RECORD_NOT_ORIGINAL_COLLATION"
+    },
+    {
+      "key": "戊戌/10",
+      "day": "戊戌",
+      "d": 10,
+      "u": "卯",
+      "source_lines": [
+        359,
+        360,
+        361,
+        362,
+        363
+      ],
+      "column": 3,
+      "observed_top": "午申丑卯",
+      "observed_bottom": "申戌辰戊",
+      "expected_top": "午申丑卯",
+      "expected_bottom": "申戌卯戊",
+      "trans_difference": false,
+      "status": "INHERITED_ELECTRONIC_RECORD_NOT_ORIGINAL_COLLATION"
+    },
+    {
+      "key": "戊戌/6",
+      "day": "戊戌",
+      "d": 6,
+      "u": "亥",
+      "source_lines": [
+        359,
+        360,
+        361,
+        362,
+        363
+      ],
+      "column": 7,
+      "observed_top": "戌辰巳亥",
+      "observed_bottom": "辰戌亥巳",
+      "expected_top": "戌辰巳亥",
+      "expected_bottom": "辰戌亥戊",
+      "trans_difference": true,
+      "status": "INHERITED_ELECTRONIC_RECORD_NOT_ORIGINAL_COLLATION"
+    },
+    {
+      "key": "庚子/0",
+      "day": "庚子",
+      "d": 0,
+      "u": "申",
+      "source_lines": [
+        379,
+        380,
+        381,
+        382,
+        383
+      ],
+      "column": 1,
+      "observed_top": "子子申申",
+      "observed_bottom": "子子庚庚",
+      "expected_top": "子子申申",
+      "expected_bottom": "子子申庚",
+      "trans_difference": false,
+      "status": "INHERITED_ELECTRONIC_RECORD_NOT_ORIGINAL_COLLATION"
+    },
+    {
+      "key": "庚子/5",
+      "day": "庚子",
+      "d": 5,
+      "u": "丑",
+      "source_lines": [
+        379,
+        380,
+        381,
+        382,
+        383
+      ],
+      "column": 8,
+      "observed_top": "戌巳午丑",
+      "observed_bottom": "戌子丑庚",
+      "expected_top": "戌巳午丑",
+      "expected_bottom": "巳子丑庚",
+      "trans_difference": false,
+      "status": "INHERITED_ELECTRONIC_RECORD_NOT_ORIGINAL_COLLATION"
+    },
+    {
+      "key": "辛丑/4",
+      "day": "辛丑",
+      "d": 4,
+      "u": "寅",
+      "source_lines": [
+        389,
+        390,
+        391,
+        392,
+        393
+      ],
+      "column": 9,
+      "observed_top": "酉巳午寅",
+      "observed_bottom": "巳丑卯辛",
+      "expected_top": "酉巳午寅",
+      "expected_bottom": "巳丑寅辛",
+      "trans_difference": false,
+      "status": "INHERITED_ELECTRONIC_RECORD_NOT_ORIGINAL_COLLATION"
+    },
+    {
+      "key": "甲辰/6",
+      "day": "甲辰",
+      "d": 6,
+      "u": "申",
+      "source_lines": [
+        419,
+        420,
+        421,
+        422,
+        423
+      ],
+      "column": 7,
+      "observed_top": "辰戌寅申",
+      "observed_bottom": "戌辰申寅",
+      "expected_top": "辰戌寅申",
+      "expected_bottom": "戌辰申甲",
+      "trans_difference": false,
+      "status": "INHERITED_ELECTRONIC_RECORD_NOT_ORIGINAL_COLLATION"
+    },
+    {
+      "key": "乙巳/5",
+      "day": "乙巳",
+      "d": 5,
+      "u": "酉",
+      "source_lines": [
+        429,
+        430,
+        431,
+        432,
+        433
+      ],
+      "column": 8,
+      "observed_top": "卯戌定酉",
+      "observed_bottom": "戌巳戌乙",
+      "expected_top": "卯戌寅酉",
+      "expected_bottom": "戌巳酉乙",
+      "trans_difference": false,
+      "status": "INHERITED_ELECTRONIC_RECORD_NOT_ORIGINAL_COLLATION"
+    },
+    {
+      "key": "丁未/11",
+      "day": "丁未",
+      "d": 11,
+      "u": "午",
+      "source_lines": [
+        449,
+        450,
+        451,
+        452,
+        453
+      ],
+      "column": 2,
+      "observed_top": "巳午巳午",
+      "observed_bottom": "巳午巳丁",
+      "expected_top": "巳午巳午",
+      "expected_bottom": "午未午丁",
+      "trans_difference": false,
+      "status": "INHERITED_ELECTRONIC_RECORD_NOT_ORIGINAL_COLLATION"
+    },
+    {
+      "key": "辛亥/10",
+      "day": "辛亥",
+      "d": 10,
+      "u": "申",
+      "source_lines": [
+        489,
+        490,
+        491,
+        492,
+        493
+      ],
+      "column": 3,
+      "observed_top": "未酉午申",
+      "observed_bottom": "酉亥申庚",
+      "expected_top": "未酉午申",
+      "expected_bottom": "酉亥申辛",
+      "trans_difference": false,
+      "status": "INHERITED_ELECTRONIC_RECORD_NOT_ORIGINAL_COLLATION"
+    },
+    {
+      "key": "壬子/8",
+      "day": "壬子",
+      "d": 8,
+      "u": "未",
+      "source_lines": [
+        499,
+        500,
+        501,
+        502,
+        503
+      ],
+      "column": 5,
+      "observed_top": "辰申卯亥",
+      "observed_bottom": "申子未壬",
+      "expected_top": "辰申卯未",
+      "expected_bottom": "申子未壬",
+      "trans_difference": false,
+      "status": "INHERITED_ELECTRONIC_RECORD_NOT_ORIGINAL_COLLATION"
+    },
+    {
+      "key": "丙辰/11",
+      "day": "丙辰",
+      "d": 11,
+      "u": "辰",
+      "source_lines": [
+        539,
+        540,
+        541,
+        542,
+        543
+      ],
+      "column": 2,
+      "observed_top": "寅卯卯辰",
+      "observed_bottom": "卯寅辰丙",
+      "expected_top": "寅卯卯辰",
+      "expected_bottom": "卯辰辰丙",
+      "trans_difference": false,
+      "status": "INHERITED_ELECTRONIC_RECORD_NOT_ORIGINAL_COLLATION"
+    },
+    {
+      "key": "丁巳/5",
+      "day": "丁巳",
+      "d": 5,
+      "u": "子",
+      "source_lines": [
+        549,
+        550,
+        551,
+        552,
+        553
+      ],
+      "column": 8,
+      "observed_top": "卯戌巳子",
+      "observed_bottom": "戌亥子丁",
+      "expected_top": "卯戌巳子",
+      "expected_bottom": "戌巳子丁",
+      "trans_difference": false,
+      "status": "INHERITED_ELECTRONIC_RECORD_NOT_ORIGINAL_COLLATION"
+    },
+    {
+      "key": "戊午/11",
+      "day": "戊午",
+      "d": 11,
+      "u": "辰",
+      "source_lines": [
+        559,
+        560,
+        561,
+        562,
+        563
+      ],
+      "column": 2,
+      "observed_top": "辰巳卯辰",
+      "observed_bottom": "巳午辰丙",
+      "expected_top": "辰巳卯辰",
+      "expected_bottom": "巳午辰戊",
+      "trans_difference": false,
+      "status": "INHERITED_ELECTRONIC_RECORD_NOT_ORIGINAL_COLLATION"
+    },
+    {
+      "key": "癸亥/9",
+      "day": "癸亥",
+      "d": 9,
+      "u": "戌",
+      "source_lines": [
+        609,
+        610,
+        611,
+        612,
+        613
+      ],
+      "column": 4,
+      "observed_top": "巳申未辰",
+      "observed_bottom": "申亥戌癸",
+      "expected_top": "巳申未戌",
+      "expected_bottom": "申亥戌癸",
+      "trans_difference": false,
+      "status": "INHERITED_ELECTRONIC_RECORD_NOT_ORIGINAL_COLLATION"
+    }
+  ],
+  "rule_conflict": {
+    "key": "乙丑/0",
+    "table": "辰丑辰",
+    "rule": "辰丑戌",
+    "model": "辰丑戌",
+    "status": "CURRENT_ELECTRONIC_WITNESSES_DISAGREE_ORIGINAL_UNVERIFIED"
+  },
+  "limits": "Five ordinary keys include three recurrence breaks and two out-of-final-candidate initials. Three fanyin keys include two equal-score alternative candidates and one noncandidate. One fuyin key has explicit rule/table conflict. No inference of original misprint or software rule change; classification labels are research-model labels."
+}
