@@ -1,0 +1,671 @@
+{
+  "schema": "DLR_SHUOYUE_MISCELLANY_20_CASE_PILOT_R1",
+  "basis_head": "12cbe3011a738e2233cc406d8232aee004c8bfea",
+  "accessed": "2026-12-21",
+  "scope": "Bounded manual sample from selected read windows of 卷末杂说, not exhaustive. Explicit day/time/month-general and initial or transmissions required; same key repeated excluded. Include explicit mistaken month-general as used. Compare inherited table and models, not clinical or predictive outcomes.",
+  "sources": [
+    {
+      "url": "https://wap.bjoshop.com/library/detail.asp?id=392118",
+      "grade": "CURRENT_TARGETED_ELECTRONIC_TEXT_READ",
+      "lines": [
+        103,
+        104,
+        105,
+        108,
+        157,
+        195,
+        207,
+        248,
+        249,
+        251,
+        252,
+        256,
+        297,
+        301,
+        358,
+        361,
+        364
+      ]
+    },
+    {
+      "url": "https://www.scribd.com/document/744420503/张鋐-大六壬说约",
+      "grade": "CURRENT_TARGETED_ELECTRONIC_TEXT_AND_SEARCH",
+      "lines": [
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159,
+        160,
+        161,
+        1561,
+        1789,
+        1867,
+        937
+      ],
+      "note": "L1789 and adjacent passage confirm same 乙卯 anomaly, no independent lineage established. L937丙子 is not D7."
+    }
+  ],
+  "metrics": {
+    "sample": 20,
+    "full": 16,
+    "initial_only": 4,
+    "prior_model_compatible": 18,
+    "jingwei_compatible": 19,
+    "multi": 3,
+    "baseline": 2,
+    "hypothesis": 3,
+    "new_discriminating_keys": 0
+  },
+  "rows": [
+    {
+      "key": "壬寅/9",
+      "day": "壬寅",
+      "time": "戌",
+      "gen": "未",
+      "d": 9,
+      "obs": "巳寅亥",
+      "observation_scope": "FULL_TRANSMISSIONS",
+      "line": 103,
+      "baseline_match": null,
+      "hypothesis_match": null,
+      "model": "巳寅亥",
+      "jingwei": "巳寅亥",
+      "model_class": "元首",
+      "model_match": true,
+      "jingwei_match": true,
+      "lessons": [
+        "申壬",
+        "巳申",
+        "亥寅",
+        "申亥"
+      ],
+      "down_raw": [],
+      "up_raw": [
+        "巳申"
+      ],
+      "notes": ""
+    },
+    {
+      "key": "甲申/5",
+      "day": "甲申",
+      "time": "午",
+      "gen": "亥",
+      "d": 5,
+      "obs": "子巳戌",
+      "observation_scope": "FULL_TRANSMISSIONS",
+      "line": 104,
+      "baseline_match": null,
+      "hypothesis_match": null,
+      "model": "子巳戌",
+      "jingwei": "子巳戌",
+      "model_class": "比用",
+      "model_match": true,
+      "jingwei_match": true,
+      "lessons": [
+        "未甲",
+        "子未",
+        "丑申",
+        "午丑"
+      ],
+      "down_raw": [
+        "未甲",
+        "子未"
+      ],
+      "up_raw": [],
+      "notes": ""
+    },
+    {
+      "key": "丁巳/1",
+      "day": "丁巳",
+      "time": "申",
+      "gen": "酉",
+      "d": 1,
+      "obs": "申酉戌",
+      "observation_scope": "FULL_TRANSMISSIONS",
+      "line": 105,
+      "baseline_match": null,
+      "hypothesis_match": null,
+      "model": "申酉戌",
+      "jingwei": "申酉戌",
+      "model_class": "始入",
+      "model_match": true,
+      "jingwei_match": true,
+      "lessons": [
+        "申丁",
+        "酉申",
+        "午巳",
+        "未午"
+      ],
+      "down_raw": [
+        "申丁"
+      ],
+      "up_raw": [],
+      "notes": ""
+    },
+    {
+      "key": "壬子/9",
+      "day": "壬子",
+      "time": "酉",
+      "gen": "午",
+      "d": 9,
+      "obs": "午卯子",
+      "observation_scope": "FULL_TRANSMISSIONS",
+      "line": 105,
+      "baseline_match": null,
+      "hypothesis_match": null,
+      "model": "午卯子",
+      "jingwei": "午卯子",
+      "model_class": "知一",
+      "model_match": true,
+      "jingwei_match": true,
+      "lessons": [
+        "申壬",
+        "巳申",
+        "酉子",
+        "午酉"
+      ],
+      "down_raw": [],
+      "up_raw": [
+        "巳申",
+        "午酉"
+      ],
+      "notes": ""
+    },
+    {
+      "key": "己巳/7",
+      "day": "己巳",
+      "time": "亥",
+      "gen": "午",
+      "d": 7,
+      "obs": "酉辰亥",
+      "observation_scope": "FULL_TRANSMISSIONS",
+      "line": 108,
+      "baseline": [
+        "酉"
+      ],
+      "hypothesis": [
+        "酉"
+      ],
+      "baseline_match": true,
+      "hypothesis_match": true,
+      "model": "酉辰亥",
+      "jingwei": "酉辰亥",
+      "model_class": "涉害",
+      "model_match": true,
+      "jingwei_match": true,
+      "lessons": [
+        "寅己",
+        "酉寅",
+        "子巳",
+        "未子"
+      ],
+      "down_raw": [],
+      "up_raw": [
+        "寅己",
+        "酉寅",
+        "子巳",
+        "未子"
+      ],
+      "notes": ""
+    },
+    {
+      "key": "乙亥/0",
+      "day": "乙亥",
+      "time": "卯",
+      "gen": "卯",
+      "d": 0,
+      "obs": "辰亥巳",
+      "observation_scope": "FULL_TRANSMISSIONS",
+      "line": 157,
+      "baseline_match": null,
+      "hypothesis_match": null,
+      "model": "辰亥巳",
+      "jingwei": "辰亥巳",
+      "model_class": "杜传",
+      "model_match": true,
+      "jingwei_match": true,
+      "notes": ""
+    },
+    {
+      "key": "丁巳/8",
+      "day": "丁巳",
+      "time": "子",
+      "gen": "申",
+      "d": 8,
+      "obs": "亥未卯",
+      "observation_scope": "FULL_TRANSMISSIONS",
+      "line": 195,
+      "baseline_match": null,
+      "hypothesis_match": null,
+      "model": "亥未卯",
+      "jingwei": "亥未卯",
+      "model_class": "嚆矢",
+      "model_match": true,
+      "jingwei_match": true,
+      "lessons": [
+        "卯丁",
+        "亥卯",
+        "丑巳",
+        "酉丑"
+      ],
+      "down_raw": [],
+      "up_raw": [],
+      "notes": ""
+    },
+    {
+      "key": "乙卯/1",
+      "day": "乙卯",
+      "time": "巳",
+      "gen": "午",
+      "d": 1,
+      "obs": "寅卯辰",
+      "observation_scope": "FULL_TRANSMISSIONS",
+      "line": 207,
+      "baseline_match": null,
+      "hypothesis_match": null,
+      "model": "辰巳午",
+      "jingwei": "辰巳午",
+      "model_class": "始入",
+      "model_match": false,
+      "jingwei_match": false,
+      "lessons": [
+        "巳乙",
+        "午巳",
+        "辰卯",
+        "巳辰"
+      ],
+      "down_raw": [
+        "辰卯"
+      ],
+      "up_raw": [],
+      "notes": ""
+    },
+    {
+      "key": "丙辰/7",
+      "day": "丙辰",
+      "time": "卯",
+      "gen": "戌",
+      "d": 7,
+      "obs": "午",
+      "observation_scope": "INITIAL_ONLY",
+      "line": 248,
+      "baseline_match": null,
+      "hypothesis_match": null,
+      "model": "午丑申",
+      "jingwei": "午丑申",
+      "model_class": "比用",
+      "model_match": true,
+      "jingwei_match": true,
+      "lessons": [
+        "子丙",
+        "未子",
+        "亥辰",
+        "午亥"
+      ],
+      "down_raw": [
+        "亥辰",
+        "午亥"
+      ],
+      "up_raw": [
+        "子丙",
+        "未子"
+      ],
+      "notes": ""
+    },
+    {
+      "key": "乙卯/5",
+      "day": "乙卯",
+      "time": "巳",
+      "gen": "戌",
+      "d": 5,
+      "obs": "寅",
+      "observation_scope": "INITIAL_ONLY",
+      "line": 249,
+      "baseline_match": null,
+      "hypothesis_match": null,
+      "model": "寅未子",
+      "jingwei": "寅未子",
+      "model_class": "重审",
+      "model_match": true,
+      "jingwei_match": true,
+      "lessons": [
+        "酉乙",
+        "寅酉",
+        "申卯",
+        "丑申"
+      ],
+      "down_raw": [
+        "寅酉"
+      ],
+      "up_raw": [
+        "酉乙",
+        "申卯"
+      ],
+      "notes": ""
+    },
+    {
+      "key": "甲辰/5",
+      "day": "甲辰",
+      "time": "巳",
+      "gen": "戌",
+      "d": 5,
+      "obs": "寅",
+      "observation_scope": "INITIAL_ONLY",
+      "line": 251,
+      "baseline": [
+        "子"
+      ],
+      "hypothesis": [
+        "寅"
+      ],
+      "baseline_match": false,
+      "hypothesis_match": true,
+      "model": "子巳戌",
+      "jingwei": "寅未子",
+      "model_class": "涉害",
+      "model_match": false,
+      "jingwei_match": true,
+      "lessons": [
+        "未甲",
+        "子未",
+        "酉辰",
+        "寅酉"
+      ],
+      "down_raw": [
+        "未甲",
+        "子未",
+        "寅酉"
+      ],
+      "up_raw": [],
+      "notes": "Previously validated; not new holdout."
+    },
+    {
+      "key": "己酉/11",
+      "day": "己酉",
+      "time": "丑",
+      "gen": "子",
+      "d": 11,
+      "obs": "戌午申",
+      "observation_scope": "FULL_TRANSMISSIONS",
+      "line": 252,
+      "baseline_match": null,
+      "hypothesis_match": null,
+      "model": "戌午申",
+      "jingwei": "戌午申",
+      "model_class": "冬蛇掩目",
+      "model_match": true,
+      "jingwei_match": true,
+      "lessons": [
+        "午己",
+        "巳午",
+        "申酉",
+        "未申"
+      ],
+      "down_raw": [],
+      "up_raw": [],
+      "notes": ""
+    },
+    {
+      "key": "庚寅/4",
+      "day": "庚寅",
+      "time": "辰",
+      "gen": "申",
+      "d": 4,
+      "obs": "辰申子",
+      "observation_scope": "FULL_TRANSMISSIONS",
+      "line": 256,
+      "baseline_match": null,
+      "hypothesis_match": null,
+      "model": "辰申子",
+      "jingwei": "辰申子",
+      "model_class": "元首",
+      "model_match": true,
+      "jingwei_match": true,
+      "lessons": [
+        "子庚",
+        "辰子",
+        "午寅",
+        "戌午"
+      ],
+      "down_raw": [],
+      "up_raw": [
+        "辰子"
+      ],
+      "notes": ""
+    },
+    {
+      "key": "辛亥/2",
+      "day": "辛亥",
+      "time": "卯",
+      "gen": "巳",
+      "d": 2,
+      "obs": "丑卯巳",
+      "observation_scope": "FULL_TRANSMISSIONS",
+      "line": 297,
+      "baseline": [
+        "丑"
+      ],
+      "hypothesis": [
+        "丑"
+      ],
+      "baseline_match": true,
+      "hypothesis_match": true,
+      "model": "丑卯巳",
+      "jingwei": "丑卯巳",
+      "model_class": "涉害",
+      "model_match": true,
+      "jingwei_match": true,
+      "lessons": [
+        "子辛",
+        "寅子",
+        "丑亥",
+        "卯丑"
+      ],
+      "down_raw": [],
+      "up_raw": [
+        "丑亥",
+        "卯丑"
+      ],
+      "notes": "Endpoint-sensitive candidate 丑 but only transmission, no count; cannot determine endpoint."
+    },
+    {
+      "key": "丙午/1",
+      "day": "丙午",
+      "time": "寅",
+      "gen": "卯",
+      "d": 1,
+      "obs": "申酉戌",
+      "observation_scope": "FULL_TRANSMISSIONS",
+      "line": 297,
+      "baseline_match": null,
+      "hypothesis_match": null,
+      "model": "申酉戌",
+      "jingwei": "申酉戌",
+      "model_class": "弹射",
+      "model_match": true,
+      "jingwei_match": true,
+      "lessons": [
+        "午丙",
+        "未午",
+        "未午",
+        "申未"
+      ],
+      "down_raw": [],
+      "up_raw": [],
+      "notes": ""
+    },
+    {
+      "key": "癸丑/6",
+      "day": "癸丑",
+      "time": "申",
+      "gen": "寅",
+      "d": 6,
+      "obs": "未丑未",
+      "observation_scope": "FULL_TRANSMISSIONS",
+      "line": 301,
+      "baseline_match": null,
+      "hypothesis_match": null,
+      "model": "未丑未",
+      "jingwei": "未丑未",
+      "model_class": "无依",
+      "model_match": true,
+      "jingwei_match": true,
+      "notes": ""
+    },
+    {
+      "key": "甲寅/1",
+      "day": "甲寅",
+      "time": "丑",
+      "gen": "寅",
+      "d": 1,
+      "obs": "辰巳午",
+      "observation_scope": "FULL_TRANSMISSIONS",
+      "line": 301,
+      "baseline_match": null,
+      "hypothesis_match": null,
+      "model": "辰巳午",
+      "jingwei": "辰巳午",
+      "model_class": "重审",
+      "model_match": true,
+      "jingwei_match": true,
+      "lessons": [
+        "卯甲",
+        "辰卯",
+        "卯寅",
+        "辰卯"
+      ],
+      "down_raw": [
+        "辰卯",
+        "辰卯"
+      ],
+      "up_raw": [],
+      "notes": ""
+    },
+    {
+      "key": "戊寅/2",
+      "day": "戊寅",
+      "time": "寅",
+      "gen": "辰",
+      "d": 2,
+      "obs": "辰午申",
+      "observation_scope": "FULL_TRANSMISSIONS",
+      "line": 358,
+      "baseline_match": null,
+      "hypothesis_match": null,
+      "model": "辰午申",
+      "jingwei": "辰午申",
+      "model_class": "始入",
+      "model_match": true,
+      "jingwei_match": true,
+      "lessons": [
+        "未戊",
+        "酉未",
+        "辰寅",
+        "午辰"
+      ],
+      "down_raw": [
+        "辰寅"
+      ],
+      "up_raw": [],
+      "notes": ""
+    },
+    {
+      "key": "甲戌/1",
+      "day": "甲戌",
+      "time": "未",
+      "gen": "申",
+      "d": 1,
+      "obs": "辰巳午",
+      "observation_scope": "FULL_TRANSMISSIONS",
+      "line": 361,
+      "baseline_match": null,
+      "hypothesis_match": null,
+      "model": "辰巳午",
+      "jingwei": "辰巳午",
+      "model_class": "比用",
+      "model_match": true,
+      "jingwei_match": true,
+      "lessons": [
+        "卯甲",
+        "辰卯",
+        "亥戌",
+        "子亥"
+      ],
+      "down_raw": [
+        "辰卯",
+        "亥戌"
+      ],
+      "up_raw": [],
+      "notes": ""
+    },
+    {
+      "key": "戊子/8",
+      "day": "戊子",
+      "time": "辰",
+      "gen": "子",
+      "d": 8,
+      "obs": "巳",
+      "observation_scope": "INITIAL_ONLY",
+      "line": 364,
+      "baseline_match": null,
+      "hypothesis_match": null,
+      "model": "巳申丑",
+      "jingwei": "巳申丑",
+      "model_class": "虎视",
+      "model_match": true,
+      "jingwei_match": true,
+      "lessons": [
+        "丑戊",
+        "酉丑",
+        "申子",
+        "辰申"
+      ],
+      "down_raw": [],
+      "up_raw": [],
+      "notes": "Text explicitly says wrong 子将 used; use actual stated input, not intended 亥将."
+    }
+  ],
+  "anomalies": [
+    {
+      "key": "乙卯/1",
+      "obs": "寅卯辰",
+      "model": "辰巳午",
+      "jingwei": "辰巳午",
+      "lessons": [
+        "巳乙",
+        "午巳",
+        "辰卯",
+        "巳辰"
+      ],
+      "down_raw": [
+        "辰卯"
+      ],
+      "up_raw": [],
+      "interpretation": "Non-shehai. Unique lower ke candidate 辰; stated 寅 outside four upper gods. Source date and transmissions jointly inconsistent with inherited four-lesson rule, duplicated in two electronic witnesses. No correction without edition image."
+    },
+    {
+      "key": "甲辰/5",
+      "obs": "寅",
+      "model": "子巳戌",
+      "jingwei": "寅未子",
+      "lessons": [
+        "未甲",
+        "子未",
+        "酉辰",
+        "寅酉"
+      ],
+      "down_raw": [
+        "未甲",
+        "子未",
+        "寅酉"
+      ],
+      "up_raw": [],
+      "interpretation": "Already known hidden stem hypothesis comparison."
+    }
+  ],
+  "limits": "20 entries are not random or complete. Three multi-candidate examples, one previously known discriminator, two nondiscriminators. No fresh 申戊 discriminator or original image. No proof of independent transmission. No production algorithm changes."
+}
