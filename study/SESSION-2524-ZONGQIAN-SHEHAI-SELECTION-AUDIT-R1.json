@@ -1,0 +1,803 @@
+{
+  "schema": "DLR_ZONGQIAN_SHEHAI_SELECTION_AUDIT_R1",
+  "basis_head": "36f9c146dfc173f7fb477bfaa4cb1d8db980468b",
+  "pilot": "study/SESSION-2524-ZONGQIAN-TRANSCRIPTION-PILOT-R1.json",
+  "scope": "25 provisional mapped rows; 10 multiple-candidate rows tested; 15 single-candidate rows excluded; no new image observation, no final historical transcription, no predictive validation",
+  "anchor_source": {
+    "url": "https://www.shidianguji.com/book/SK1599/chapter/1m1g2evjvn123",
+    "location": "订讹 L7",
+    "grade": "ONLINE_TEXT_TARGETED_READ",
+    "note": "Existing work, no new witness ID; up/down direction counts independently checked against quoted examples"
+  },
+  "methods": {
+    "E": [
+      "E"
+    ],
+    "I": [
+      "I"
+    ],
+    "E_then_rank": [
+      "E",
+      "season_rank"
+    ],
+    "I_then_rank": [
+      "I",
+      "season_rank"
+    ],
+    "rank_then_E": [
+      "season_rank",
+      "E"
+    ],
+    "rank_then_I": [
+      "season_rank",
+      "I"
+    ]
+  },
+  "anchors": [
+    {
+      "day": "庚子",
+      "dir": "上克",
+      "recorded_counts": [
+        2,
+        1
+      ],
+      "rows": [
+        {
+          "u": "午",
+          "l": "庚",
+          "start": "申",
+          "path": "申酉戌亥子丑寅卯辰巳",
+          "hits": "申庚酉辛",
+          "E": 2,
+          "I": 4,
+          "season_rank": 3
+        },
+        {
+          "u": "戌",
+          "l": "子",
+          "start": "子",
+          "path": "子丑寅卯辰巳午未申酉",
+          "hits": "子癸",
+          "E": 1,
+          "I": 2,
+          "season_rank": 2
+        }
+      ]
+    },
+    {
+      "day": "丁卯",
+      "dir": "下贼",
+      "recorded_counts": [
+        1,
+        5
+      ],
+      "rows": [
+        {
+          "u": "丑",
+          "l": "卯",
+          "start": "卯",
+          "path": "卯辰巳午未申酉戌亥子",
+          "hits": "卯乙",
+          "E": 1,
+          "I": 2,
+          "season_rank": 2
+        },
+        {
+          "u": "亥",
+          "l": "丑",
+          "start": "丑",
+          "path": "丑寅卯辰巳午未申酉戌",
+          "hits": "丑辰戊未己戌",
+          "E": 5,
+          "I": 6,
+          "season_rank": 1
+        }
+      ]
+    }
+  ],
+  "metrics": {
+    "E": {
+      "UNIQUE_MATCH": 7,
+      "TIED_CONTAINS": 1,
+      "MISMATCH": 2
+    },
+    "I": {
+      "UNIQUE_MATCH": 7,
+      "TIED_CONTAINS": 0,
+      "MISMATCH": 3
+    },
+    "E_then_rank": {
+      "UNIQUE_MATCH": 8,
+      "TIED_CONTAINS": 0,
+      "MISMATCH": 2
+    },
+    "I_then_rank": {
+      "UNIQUE_MATCH": 7,
+      "TIED_CONTAINS": 0,
+      "MISMATCH": 3
+    },
+    "rank_then_E": {
+      "UNIQUE_MATCH": 7,
+      "TIED_CONTAINS": 0,
+      "MISMATCH": 3
+    },
+    "rank_then_I": {
+      "UNIQUE_MATCH": 7,
+      "TIED_CONTAINS": 0,
+      "MISMATCH": 3
+    }
+  },
+  "results": [
+    {
+      "day": "甲申",
+      "cell": "甲戌",
+      "dir": "下贼",
+      "observed": "子申辰",
+      "basis": "EXPLICIT_LABEL_INITIAL_READ",
+      "rows": [
+        {
+          "u": "戌",
+          "l": "甲",
+          "start": "寅",
+          "path": "寅卯辰巳午未申酉",
+          "hits": "寅甲卯乙",
+          "E": 2,
+          "I": 4,
+          "season_rank": 3
+        },
+        {
+          "u": "子",
+          "l": "辰",
+          "start": "辰",
+          "path": "辰巳午未申酉戌亥",
+          "hits": "辰戊未己戌",
+          "E": 4,
+          "I": 5,
+          "season_rank": 1
+        }
+      ],
+      "predictions": {
+        "E": {
+          "candidates": [
+            "子"
+          ],
+          "classification": "UNIQUE_MATCH"
+        },
+        "I": {
+          "candidates": [
+            "子"
+          ],
+          "classification": "UNIQUE_MATCH"
+        },
+        "E_then_rank": {
+          "candidates": [
+            "子"
+          ],
+          "classification": "UNIQUE_MATCH"
+        },
+        "I_then_rank": {
+          "candidates": [
+            "子"
+          ],
+          "classification": "UNIQUE_MATCH"
+        },
+        "rank_then_E": {
+          "candidates": [
+            "戌"
+          ],
+          "classification": "MISMATCH"
+        },
+        "rank_then_I": {
+          "candidates": [
+            "戌"
+          ],
+          "classification": "MISMATCH"
+        }
+      }
+    },
+    {
+      "day": "甲辰",
+      "cell": "甲戌",
+      "dir": "下贼",
+      "observed": "子申辰",
+      "basis": "EXPLICIT_LABEL_INITIAL_READ",
+      "rows": [
+        {
+          "u": "戌",
+          "l": "甲",
+          "start": "寅",
+          "path": "寅卯辰巳午未申酉",
+          "hits": "寅甲卯乙",
+          "E": 2,
+          "I": 4,
+          "season_rank": 3
+        },
+        {
+          "u": "子",
+          "l": "辰",
+          "start": "辰",
+          "path": "辰巳午未申酉戌亥",
+          "hits": "辰戊未己戌",
+          "E": 4,
+          "I": 5,
+          "season_rank": 1
+        }
+      ],
+      "predictions": {
+        "E": {
+          "candidates": [
+            "子"
+          ],
+          "classification": "UNIQUE_MATCH"
+        },
+        "I": {
+          "candidates": [
+            "子"
+          ],
+          "classification": "UNIQUE_MATCH"
+        },
+        "E_then_rank": {
+          "candidates": [
+            "子"
+          ],
+          "classification": "UNIQUE_MATCH"
+        },
+        "I_then_rank": {
+          "candidates": [
+            "子"
+          ],
+          "classification": "UNIQUE_MATCH"
+        },
+        "rank_then_E": {
+          "candidates": [
+            "戌"
+          ],
+          "classification": "MISMATCH"
+        },
+        "rank_then_I": {
+          "candidates": [
+            "戌"
+          ],
+          "classification": "MISMATCH"
+        }
+      }
+    },
+    {
+      "day": "丁卯",
+      "cell": "丁巳",
+      "dir": "下贼",
+      "observed": "亥酉未",
+      "basis": "EXPLICIT_LABEL_INITIAL_READ",
+      "rows": [
+        {
+          "u": "丑",
+          "l": "卯",
+          "start": "卯",
+          "path": "卯辰巳午未申酉戌亥子",
+          "hits": "卯乙",
+          "E": 1,
+          "I": 2,
+          "season_rank": 2
+        },
+        {
+          "u": "亥",
+          "l": "丑",
+          "start": "丑",
+          "path": "丑寅卯辰巳午未申酉戌",
+          "hits": "丑辰戊未己戌",
+          "E": 5,
+          "I": 6,
+          "season_rank": 1
+        }
+      ],
+      "predictions": {
+        "E": {
+          "candidates": [
+            "亥"
+          ],
+          "classification": "UNIQUE_MATCH"
+        },
+        "I": {
+          "candidates": [
+            "亥"
+          ],
+          "classification": "UNIQUE_MATCH"
+        },
+        "E_then_rank": {
+          "candidates": [
+            "亥"
+          ],
+          "classification": "UNIQUE_MATCH"
+        },
+        "I_then_rank": {
+          "candidates": [
+            "亥"
+          ],
+          "classification": "UNIQUE_MATCH"
+        },
+        "rank_then_E": {
+          "candidates": [
+            "丑"
+          ],
+          "classification": "MISMATCH"
+        },
+        "rank_then_I": {
+          "candidates": [
+            "丑"
+          ],
+          "classification": "MISMATCH"
+        }
+      }
+    },
+    {
+      "day": "辛未",
+      "cell": "辛卯",
+      "dir": "下贼",
+      "observed": "巳戌卯",
+      "basis": "EXPLICIT_LABEL_INITIAL_READ",
+      "rows": [
+        {
+          "u": "卯",
+          "l": "辛",
+          "start": "戌",
+          "path": "戌亥子丑寅",
+          "hits": "辛",
+          "E": 0,
+          "I": 1,
+          "season_rank": 1
+        },
+        {
+          "u": "巳",
+          "l": "子",
+          "start": "子",
+          "path": "子丑寅卯辰",
+          "hits": "子癸",
+          "E": 1,
+          "I": 2,
+          "season_rank": 2
+        }
+      ],
+      "predictions": {
+        "E": {
+          "candidates": [
+            "巳"
+          ],
+          "classification": "UNIQUE_MATCH"
+        },
+        "I": {
+          "candidates": [
+            "巳"
+          ],
+          "classification": "UNIQUE_MATCH"
+        },
+        "E_then_rank": {
+          "candidates": [
+            "巳"
+          ],
+          "classification": "UNIQUE_MATCH"
+        },
+        "I_then_rank": {
+          "candidates": [
+            "巳"
+          ],
+          "classification": "UNIQUE_MATCH"
+        },
+        "rank_then_E": {
+          "candidates": [
+            "巳"
+          ],
+          "classification": "UNIQUE_MATCH"
+        },
+        "rank_then_I": {
+          "candidates": [
+            "巳"
+          ],
+          "classification": "UNIQUE_MATCH"
+        }
+      }
+    },
+    {
+      "day": "辛酉",
+      "cell": "辛卯",
+      "dir": "下贼",
+      "observed": "未子巳",
+      "basis": "EXPLICIT_LABEL_INITIAL_READ",
+      "rows": [
+        {
+          "u": "卯",
+          "l": "辛",
+          "start": "戌",
+          "path": "戌亥子丑寅",
+          "hits": "辛",
+          "E": 0,
+          "I": 1,
+          "season_rank": 1
+        },
+        {
+          "u": "未",
+          "l": "寅",
+          "start": "寅",
+          "path": "寅卯辰巳午",
+          "hits": "寅甲卯乙",
+          "E": 2,
+          "I": 4,
+          "season_rank": 3
+        }
+      ],
+      "predictions": {
+        "E": {
+          "candidates": [
+            "未"
+          ],
+          "classification": "UNIQUE_MATCH"
+        },
+        "I": {
+          "candidates": [
+            "未"
+          ],
+          "classification": "UNIQUE_MATCH"
+        },
+        "E_then_rank": {
+          "candidates": [
+            "未"
+          ],
+          "classification": "UNIQUE_MATCH"
+        },
+        "I_then_rank": {
+          "candidates": [
+            "未"
+          ],
+          "classification": "UNIQUE_MATCH"
+        },
+        "rank_then_E": {
+          "candidates": [
+            "未"
+          ],
+          "classification": "UNIQUE_MATCH"
+        },
+        "rank_then_I": {
+          "candidates": [
+            "未"
+          ],
+          "classification": "UNIQUE_MATCH"
+        }
+      }
+    },
+    {
+      "day": "甲辰",
+      "cell": "甲未",
+      "dir": "下贼",
+      "observed": "寅未子",
+      "basis": "EXPLICIT_LABEL_INITIAL_READ",
+      "rows": [
+        {
+          "u": "子",
+          "l": "未",
+          "start": "未",
+          "path": "未申酉戌亥",
+          "hits": "未己戌",
+          "E": 1,
+          "I": 3,
+          "season_rank": 1
+        },
+        {
+          "u": "寅",
+          "l": "酉",
+          "start": "酉",
+          "path": "酉戌亥子丑",
+          "hits": "酉辛",
+          "E": 1,
+          "I": 2,
+          "season_rank": 2
+        }
+      ],
+      "predictions": {
+        "E": {
+          "candidates": [
+            "子",
+            "寅"
+          ],
+          "classification": "TIED_CONTAINS"
+        },
+        "I": {
+          "candidates": [
+            "子"
+          ],
+          "classification": "MISMATCH"
+        },
+        "E_then_rank": {
+          "candidates": [
+            "寅"
+          ],
+          "classification": "UNIQUE_MATCH"
+        },
+        "I_then_rank": {
+          "candidates": [
+            "子"
+          ],
+          "classification": "MISMATCH"
+        },
+        "rank_then_E": {
+          "candidates": [
+            "寅"
+          ],
+          "classification": "UNIQUE_MATCH"
+        },
+        "rank_then_I": {
+          "candidates": [
+            "寅"
+          ],
+          "classification": "UNIQUE_MATCH"
+        }
+      }
+    },
+    {
+      "day": "甲戌",
+      "cell": "甲子",
+      "dir": "上克",
+      "observed": "午辰寅",
+      "basis": "EXPLICIT_LABEL_INITIAL_READ",
+      "rows": [
+        {
+          "u": "戌",
+          "l": "子",
+          "start": "子",
+          "path": "子丑寅卯辰巳午未申酉",
+          "hits": "子癸",
+          "E": 1,
+          "I": 2,
+          "season_rank": 2
+        },
+        {
+          "u": "午",
+          "l": "申",
+          "start": "申",
+          "path": "申酉戌亥子丑寅卯辰巳",
+          "hits": "申庚酉辛",
+          "E": 2,
+          "I": 4,
+          "season_rank": 3
+        }
+      ],
+      "predictions": {
+        "E": {
+          "candidates": [
+            "午"
+          ],
+          "classification": "UNIQUE_MATCH"
+        },
+        "I": {
+          "candidates": [
+            "午"
+          ],
+          "classification": "UNIQUE_MATCH"
+        },
+        "E_then_rank": {
+          "candidates": [
+            "午"
+          ],
+          "classification": "UNIQUE_MATCH"
+        },
+        "I_then_rank": {
+          "candidates": [
+            "午"
+          ],
+          "classification": "UNIQUE_MATCH"
+        },
+        "rank_then_E": {
+          "candidates": [
+            "午"
+          ],
+          "classification": "UNIQUE_MATCH"
+        },
+        "rank_then_I": {
+          "candidates": [
+            "午"
+          ],
+          "classification": "UNIQUE_MATCH"
+        }
+      }
+    },
+    {
+      "day": "甲申",
+      "cell": "甲子",
+      "dir": "上克",
+      "observed": "午辰寅",
+      "basis": "EXPLICIT_LABEL_INITIAL_READ",
+      "rows": [
+        {
+          "u": "戌",
+          "l": "子",
+          "start": "子",
+          "path": "子丑寅卯辰巳午未申酉",
+          "hits": "子癸",
+          "E": 1,
+          "I": 2,
+          "season_rank": 2
+        },
+        {
+          "u": "午",
+          "l": "申",
+          "start": "申",
+          "path": "申酉戌亥子丑寅卯辰巳",
+          "hits": "申庚酉辛",
+          "E": 2,
+          "I": 4,
+          "season_rank": 3
+        }
+      ],
+      "predictions": {
+        "E": {
+          "candidates": [
+            "午"
+          ],
+          "classification": "UNIQUE_MATCH"
+        },
+        "I": {
+          "candidates": [
+            "午"
+          ],
+          "classification": "UNIQUE_MATCH"
+        },
+        "E_then_rank": {
+          "candidates": [
+            "午"
+          ],
+          "classification": "UNIQUE_MATCH"
+        },
+        "I_then_rank": {
+          "candidates": [
+            "午"
+          ],
+          "classification": "UNIQUE_MATCH"
+        },
+        "rank_then_E": {
+          "candidates": [
+            "午"
+          ],
+          "classification": "UNIQUE_MATCH"
+        },
+        "rank_then_I": {
+          "candidates": [
+            "午"
+          ],
+          "classification": "UNIQUE_MATCH"
+        }
+      }
+    },
+    {
+      "day": "甲午",
+      "cell": "甲子",
+      "dir": "上克",
+      "observed": "戌申午",
+      "basis": "INFERRED_COMPLEMENT",
+      "rows": [
+        {
+          "u": "戌",
+          "l": "子",
+          "start": "子",
+          "path": "子丑寅卯辰巳午未申酉",
+          "hits": "子癸",
+          "E": 1,
+          "I": 2,
+          "season_rank": 2
+        },
+        {
+          "u": "寅",
+          "l": "辰",
+          "start": "辰",
+          "path": "辰巳午未申酉戌亥子丑",
+          "hits": "辰戊未己戌丑",
+          "E": 5,
+          "I": 6,
+          "season_rank": 1
+        }
+      ],
+      "predictions": {
+        "E": {
+          "candidates": [
+            "寅"
+          ],
+          "classification": "MISMATCH"
+        },
+        "I": {
+          "candidates": [
+            "寅"
+          ],
+          "classification": "MISMATCH"
+        },
+        "E_then_rank": {
+          "candidates": [
+            "寅"
+          ],
+          "classification": "MISMATCH"
+        },
+        "I_then_rank": {
+          "candidates": [
+            "寅"
+          ],
+          "classification": "MISMATCH"
+        },
+        "rank_then_E": {
+          "candidates": [
+            "戌"
+          ],
+          "classification": "UNIQUE_MATCH"
+        },
+        "rank_then_I": {
+          "candidates": [
+            "戌"
+          ],
+          "classification": "UNIQUE_MATCH"
+        }
+      }
+    },
+    {
+      "day": "甲辰",
+      "cell": "甲子",
+      "dir": "上克",
+      "observed": "戌申午",
+      "basis": "INFERRED_COMPLEMENT",
+      "rows": [
+        {
+          "u": "戌",
+          "l": "子",
+          "start": "子",
+          "path": "子丑寅卯辰巳午未申酉",
+          "hits": "子癸",
+          "E": 1,
+          "I": 2,
+          "season_rank": 2
+        },
+        {
+          "u": "寅",
+          "l": "辰",
+          "start": "辰",
+          "path": "辰巳午未申酉戌亥子丑",
+          "hits": "辰戊未己戌丑",
+          "E": 5,
+          "I": 6,
+          "season_rank": 1
+        }
+      ],
+      "predictions": {
+        "E": {
+          "candidates": [
+            "寅"
+          ],
+          "classification": "MISMATCH"
+        },
+        "I": {
+          "candidates": [
+            "寅"
+          ],
+          "classification": "MISMATCH"
+        },
+        "E_then_rank": {
+          "candidates": [
+            "寅"
+          ],
+          "classification": "MISMATCH"
+        },
+        "I_then_rank": {
+          "candidates": [
+            "寅"
+          ],
+          "classification": "MISMATCH"
+        },
+        "rank_then_E": {
+          "candidates": [
+            "戌"
+          ],
+          "classification": "UNIQUE_MATCH"
+        },
+        "rank_then_I": {
+          "candidates": [
+            "戌"
+          ],
+          "classification": "UNIQUE_MATCH"
+        }
+      }
+    }
+  ]
+}
