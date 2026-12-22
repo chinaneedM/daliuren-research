@@ -1,0 +1,479 @@
+{
+  "schema": "DALIUREN-INDIRECT-QUOTATION-ATTRIBUTION-SAFETY-AUDIT-R1",
+  "date": "2026-12-22",
+  "basis": {
+    "head": "212a176b0989fa387758098b4f7f23201ddcb971",
+    "tree": "a9518c1eaea46ea67b845f4fa253c0bffe2319fa",
+    "accepted_run": 51002553613,
+    "foundation_job": 157458902895,
+    "source_count": 677,
+    "witness_count": 5650,
+    "bindings": 69,
+    "open": 189
+  },
+  "input": {
+    "path": "study/SESSION-2524-D8-INDIRECT-QUOTATION-PROVENANCE-GRAPH-R1.json",
+    "blob": "bc45fd67c3964d8b08131c56a28b639e256308c6",
+    "scope": "本轮仅独立复算已入仓关系数据，不重开外部网页、不确认旧报告原文转录、不新增古籍见证。"
+  },
+  "metrics": {
+    "anchors": 22,
+    "distinct_action_tuples": 51,
+    "distinct_anchor_source_pairs": 47,
+    "multi_action_anchor_source_pairs": 4,
+    "named_excerpt_records": 17,
+    "named_excerpt_anchors": 13,
+    "cooccurring_label_pairs": 18,
+    "closure_pairs": 36,
+    "closure_extra_pairs": 18,
+    "explicit_source_to_source_lineage_edges_in_input": 0
+  },
+  "by_source_label": {
+    "R": {
+      "anchor_lines": [
+        1454,
+        1463,
+        1472,
+        1475,
+        1477,
+        1773,
+        1781,
+        1783,
+        1787,
+        1789,
+        1791,
+        1793,
+        1825,
+        1955,
+        2001,
+        2007
+      ],
+      "explicit_excerpt_lines": [
+        1472,
+        1475,
+        1477,
+        1773,
+        1781,
+        1783,
+        1789,
+        1791,
+        1793,
+        1825,
+        2001,
+        2007
+      ],
+      "action_counts": {
+        "reported_parallel": 3,
+        "joint_emendation": 1,
+        "named_excerpt": 12,
+        "reported_variant": 1,
+        "supplement_annotation": 1
+      },
+      "other_relation_lines": [
+        1454,
+        1463,
+        1783,
+        1787,
+        1955
+      ]
+    },
+    "H": {
+      "anchor_lines": [
+        1454,
+        1463,
+        1472,
+        1778,
+        1781,
+        1783,
+        1787,
+        1789,
+        1791,
+        1793,
+        1949,
+        1951,
+        1955,
+        1965,
+        2005
+      ],
+      "explicit_excerpt_lines": [],
+      "action_counts": {
+        "reported_parallel": 5,
+        "joint_emendation": 1,
+        "annotation_label": 10
+      },
+      "other_relation_lines": [
+        1454,
+        1463,
+        1472,
+        1778,
+        1781,
+        1783,
+        1787,
+        1789,
+        1791,
+        1793,
+        1949,
+        1951,
+        1955,
+        1965,
+        2005
+      ]
+    },
+    "J": {
+      "anchor_lines": [
+        1778,
+        1825
+      ],
+      "explicit_excerpt_lines": [
+        1825
+      ],
+      "action_counts": {
+        "emend_verse": 1,
+        "supplement_annotation": 1,
+        "named_excerpt": 1
+      },
+      "other_relation_lines": [
+        1778
+      ]
+    },
+    "T": {
+      "anchor_lines": [
+        1787,
+        1942,
+        1965,
+        2007
+      ],
+      "explicit_excerpt_lines": [],
+      "action_counts": {
+        "reported_variant": 2,
+        "emend_verse": 2
+      },
+      "other_relation_lines": [
+        1787,
+        1942,
+        1965,
+        2007
+      ]
+    },
+    "L": {
+      "anchor_lines": [
+        1787,
+        1789,
+        1791,
+        1825
+      ],
+      "explicit_excerpt_lines": [
+        1789,
+        1791
+      ],
+      "action_counts": {
+        "editorial_comparison": 1,
+        "named_excerpt": 2,
+        "editorial_attribution": 1
+      },
+      "other_relation_lines": [
+        1787,
+        1825
+      ]
+    },
+    "X": {
+      "anchor_lines": [
+        1825
+      ],
+      "explicit_excerpt_lines": [
+        1825
+      ],
+      "action_counts": {
+        "named_excerpt": 1
+      },
+      "other_relation_lines": []
+    },
+    "P": {
+      "anchor_lines": [
+        1942,
+        2005
+      ],
+      "explicit_excerpt_lines": [],
+      "action_counts": {
+        "supplement_annotation": 2
+      },
+      "other_relation_lines": [
+        1942,
+        2005
+      ]
+    },
+    "O": {
+      "anchor_lines": [
+        1942,
+        2007
+      ],
+      "explicit_excerpt_lines": [],
+      "action_counts": {
+        "reported_variant": 2
+      },
+      "other_relation_lines": [
+        1942,
+        2007
+      ]
+    },
+    "D": {
+      "anchor_lines": [
+        1951
+      ],
+      "explicit_excerpt_lines": [
+        1951
+      ],
+      "action_counts": {
+        "named_excerpt": 1
+      },
+      "other_relation_lines": []
+    }
+  },
+  "multi_action_pairs": [
+    {
+      "line": 1778,
+      "source": "J",
+      "actions": [
+        "emend_verse",
+        "supplement_annotation"
+      ]
+    },
+    {
+      "line": 1783,
+      "source": "H",
+      "actions": [
+        "annotation_label",
+        "reported_parallel"
+      ]
+    },
+    {
+      "line": 1783,
+      "source": "R",
+      "actions": [
+        "named_excerpt",
+        "reported_parallel"
+      ]
+    },
+    {
+      "line": 1955,
+      "source": "R",
+      "actions": [
+        "supplement_annotation",
+        "reported_parallel"
+      ]
+    }
+  ],
+  "cooccurrence": {
+    "definition": "同一定位至少出现两个不同来源标签，无方向、无传承含义。仅研究导航。",
+    "pairs": {
+      "H+R": [
+        1454,
+        1463,
+        1472,
+        1781,
+        1783,
+        1787,
+        1789,
+        1791,
+        1793,
+        1955
+      ],
+      "H+J": [
+        1778
+      ],
+      "H+L": [
+        1787,
+        1789,
+        1791
+      ],
+      "H+T": [
+        1787,
+        1965
+      ],
+      "L+R": [
+        1787,
+        1789,
+        1791,
+        1825
+      ],
+      "L+T": [
+        1787
+      ],
+      "R+T": [
+        1787,
+        2007
+      ],
+      "J+L": [
+        1825
+      ],
+      "J+R": [
+        1825
+      ],
+      "J+X": [
+        1825
+      ],
+      "L+X": [
+        1825
+      ],
+      "R+X": [
+        1825
+      ],
+      "O+P": [
+        1942
+      ],
+      "O+T": [
+        1942,
+        2007
+      ],
+      "P+T": [
+        1942
+      ],
+      "D+H": [
+        1951
+      ],
+      "H+P": [
+        2005
+      ],
+      "O+R": [
+        2007
+      ]
+    },
+    "components": [
+      [
+        "D",
+        "H",
+        "J",
+        "L",
+        "O",
+        "P",
+        "R",
+        "T",
+        "X"
+      ]
+    ],
+    "unsafe_transitive_closure_extra_pairs": [
+      "D+J",
+      "D+L",
+      "D+O",
+      "D+P",
+      "D+R",
+      "D+T",
+      "D+X",
+      "H+O",
+      "H+X",
+      "J+O",
+      "J+P",
+      "J+T",
+      "L+O",
+      "L+P",
+      "O+X",
+      "P+R",
+      "P+X",
+      "T+X"
+    ],
+    "example": "D（斗罡占）与T（通神集）未在同一位置共现，经H标签可达，不能据此构造传承或引用关系。"
+  },
+  "attribution_counterfactuals": {
+    "merge_huan_into_tongshen": {
+      "description": "错误地把所有郇注或郇应清注本标签直接归入通神集",
+      "original_T_anchor_lines": [
+        1787,
+        1942,
+        1965,
+        2007
+      ],
+      "H_anchor_lines": [
+        1454,
+        1463,
+        1472,
+        1778,
+        1781,
+        1783,
+        1787,
+        1789,
+        1791,
+        1793,
+        1949,
+        1951,
+        1955,
+        1965,
+        2005
+      ],
+      "overlap": [
+        1787,
+        1965
+      ],
+      "unsafe_union_anchor_lines": [
+        1454,
+        1463,
+        1472,
+        1778,
+        1781,
+        1783,
+        1787,
+        1789,
+        1791,
+        1793,
+        1942,
+        1949,
+        1951,
+        1955,
+        1965,
+        2005,
+        2007
+      ],
+      "extra_T_anchor_lines": [
+        1454,
+        1463,
+        1472,
+        1778,
+        1781,
+        1783,
+        1789,
+        1791,
+        1793,
+        1949,
+        1951,
+        1955,
+        2005
+      ],
+      "original_count": 4,
+      "unsafe_count": 17,
+      "extra_count": 13
+    },
+    "count_all_rushi_as_named_excerpt": {
+      "description": "错误地把所有入式来源关系都当明名节引",
+      "all_anchor_count": 16,
+      "named_excerpt_anchor_count": 12,
+      "non_excerpt_only_anchor_lines": [
+        1454,
+        1463,
+        1787,
+        1955
+      ]
+    },
+    "tongshen_current_index": {
+      "anchor_count": 4,
+      "named_excerpt_anchor_count": 0,
+      "limits": "按现有分类，四处为异文报告或歌诀校改，并非没有可研究的残文；只是不应自动计作明名节引。"
+    }
+  },
+  "reconstruction_readiness": {
+    "stage": "LOCATOR_ONLY_NOT_TRANSCRIPTION",
+    "missing_fields": [
+      "稳定载体版本或对应古籍页码",
+      "可核逐字引文文本",
+      "逐条引文起止边界",
+      "原版版面和圈隔信息",
+      "各引书独立底本或可审查传承证据"
+    ],
+    "rule": "保留位置、标签、编辑动作三元组；同文、共现与引书标签不生成书籍谱系边。辑佚时按实际节引边界审核，未经核实的文本留空，不以现代白话补足。",
+    "next_priority": "优先从R的12处明名节引锚点选取一小组实际可达原文核查边界；T的四处按异文报告/校改分立，若原文不可得则转其他D8既定义务。"
+  },
+  "limits": [
+    "此审计只检查仓内数据及错误推断的反事实，不证明图中51项外部引文的真实准确性。",
+    "17条明名节引关系覆盖13个定位；不是17条已逐字录全的亡书残文。",
+    "9种标签不是9种独立古籍，连通分量不等于传承谱系；原图未记录来源之间的有向传承边，不能以其无环证明实际历史无环。",
+    "未改变原始关系数据、正式台账、权威NEXT、189 OPEN/P0、第三书、案例预注册或软件冻结；SESSION-2524仍开放。"
+  ]
+}
