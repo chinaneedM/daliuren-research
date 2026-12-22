@@ -1,0 +1,552 @@
+{
+  "schema": "DALIUREN-INDIRECT-QUOTATION-PROVENANCE-R1",
+  "date": "2026-12-22",
+  "basis": {
+    "head": "e828aa340702dd5be9c1f4f2feb2200d075bcd82",
+    "tree": "70dd4cfd4616677edfe8f0ea84ca3b106ad5edd5",
+    "accepted_run": 51001690010,
+    "foundation_job": 157456074509,
+    "source_count": 677,
+    "witness_count": 5650,
+    "bindings": 69,
+    "open": 189
+  },
+  "prior": {
+    "path": "study/SESSION-2524-D8-RUSHI-TONGSHEN-INDIRECT-QUOTATION-AUDIT-R1.md",
+    "blob": "3b9c93b7f01e1da54372aeefb712bc1b6b68cf3d"
+  },
+  "carrier": {
+    "url": "https://libokang.com/zh-hant/classics/liuren/the-mind-mirror-of-great-liuren/",
+    "description": "本轮实际打开及定向定位网页的古文层；行号绑定本次网页呈现，不是原叶编号。现代译文不算原文证据。",
+    "editorial_context_lines": [
+      269,
+      272,
+      275,
+      325,
+      333,
+      335
+    ],
+    "scope": "有界选取；未获独立古籍扫描，未确认网页底本或稳定版本。"
+  },
+  "nodes": {
+    "R": "徐华胥《六壬入式》（引书标签）",
+    "T": "《通神集》（引书标签，非独立原本确认）",
+    "H": "郇注／郇应清注本（编校层标签，具体书名不自动确定）",
+    "P": "程鹏南本（校者所述版本）",
+    "L": "《龙首经》（引书标签）",
+    "J": "《六壬集要》／《集要》（原录称谓分别保留）",
+    "X": "《消息赋注》（引书标签）",
+    "D": "《斗罡占》（引书标签）",
+    "O": "他本／诸本（未明确版本身份）"
+  },
+  "relation_types": {
+    "named_excerpt": "现存整理本明示书名的节引",
+    "reported_parallel": "校者称相同或相近，非独立逐字核对",
+    "joint_emendation": "多源参校补正",
+    "annotation_label": "只见注文标签，未定具体原书",
+    "reported_variant": "校者报告异文",
+    "editorial_comparison": "校者使用另一引书作比较",
+    "editorial_attribution": "校者提出文本来源关系，非作者自证",
+    "emend_verse": "据所指本修改或补正歌诀",
+    "supplement_annotation": "据所指本补入或补正注"
+  },
+  "records": [
+    {
+      "line": 1454,
+      "section": "产育门",
+      "label": "郑按",
+      "status": "PRIOR_ANCHOR_RECHECKED_CURRENT_E_TEXT",
+      "relations": [
+        {
+          "source_label_id": "R",
+          "relation": "reported_parallel",
+          "assertion_scope": "EDITORIAL_TEXT_REPORT_NOT_ORIGINAL_WITNESS"
+        },
+        {
+          "source_label_id": "H",
+          "relation": "reported_parallel",
+          "assertion_scope": "EDITORIAL_TEXT_REPORT_NOT_ORIGINAL_WITNESS"
+        }
+      ],
+      "note": "并校时节附增句，增句的单一来源未定"
+    },
+    {
+      "line": 1463,
+      "section": "产妇所向吉凶方",
+      "label": "原注、郑氏校语",
+      "status": "PRIOR_ANCHOR_RECHECKED_CURRENT_E_TEXT",
+      "relations": [
+        {
+          "source_label_id": "R",
+          "relation": "joint_emendation",
+          "assertion_scope": "EDITORIAL_TEXT_REPORT_NOT_ORIGINAL_WITNESS"
+        },
+        {
+          "source_label_id": "H",
+          "relation": "joint_emendation",
+          "assertion_scope": "EDITORIAL_TEXT_REPORT_NOT_ORIGINAL_WITNESS"
+        }
+      ],
+      "note": "明确说明原注参校补正，非原注无条件原貌"
+    },
+    {
+      "line": 1472,
+      "section": "占种田",
+      "label": "郇注、又按入式引语",
+      "status": "ADDED_TO_THIS_INDEX_CURRENT_E_TEXT",
+      "relations": [
+        {
+          "source_label_id": "H",
+          "relation": "annotation_label",
+          "assertion_scope": "EDITORIAL_TEXT_REPORT_NOT_ORIGINAL_WITNESS"
+        },
+        {
+          "source_label_id": "R",
+          "relation": "named_excerpt",
+          "assertion_scope": "EDITORIAL_TEXT_REPORT_NOT_ORIGINAL_WITNESS"
+        }
+      ],
+      "note": "分类原文与附引分开，不把网页白话校正当原字"
+    },
+    {
+      "line": 1475,
+      "section": "占种田",
+      "label": "入式引语",
+      "status": "PRIOR_ANCHOR_RECHECKED_CURRENT_E_TEXT",
+      "relations": [
+        {
+          "source_label_id": "R",
+          "relation": "named_excerpt",
+          "assertion_scope": "EDITORIAL_TEXT_REPORT_NOT_ORIGINAL_WITNESS"
+        }
+      ],
+      "note": "两次引语同一行；五组支类覆盖差异沿用前轮，不填补漏项"
+    },
+    {
+      "line": 1477,
+      "section": "占种田",
+      "label": "又按入式引语",
+      "status": "ADDED_TO_THIS_INDEX_CURRENT_E_TEXT",
+      "relations": [
+        {
+          "source_label_id": "R",
+          "relation": "named_excerpt",
+          "assertion_scope": "EDITORIAL_TEXT_REPORT_NOT_ORIGINAL_WITNESS"
+        }
+      ],
+      "note": "另段引语，录文疑字不擅改"
+    },
+    {
+      "line": 1773,
+      "section": "尊卑胜负",
+      "label": "入式引语",
+      "status": "ADDED_TO_THIS_INDEX_CURRENT_E_TEXT",
+      "relations": [
+        {
+          "source_label_id": "R",
+          "relation": "named_excerpt",
+          "assertion_scope": "EDITORIAL_TEXT_REPORT_NOT_ORIGINAL_WITNESS"
+        }
+      ],
+      "note": "单独标引，未见入式独立底本"
+    },
+    {
+      "line": 1778,
+      "section": "占忧繫出狱否",
+      "label": "郑据集要补正、郇注",
+      "status": "ADDED_TO_THIS_INDEX_CURRENT_E_TEXT",
+      "relations": [
+        {
+          "source_label_id": "J",
+          "relation": "emend_verse",
+          "assertion_scope": "EDITORIAL_TEXT_REPORT_NOT_ORIGINAL_WITNESS"
+        },
+        {
+          "source_label_id": "J",
+          "relation": "supplement_annotation",
+          "assertion_scope": "EDITORIAL_TEXT_REPORT_NOT_ORIGINAL_WITNESS"
+        },
+        {
+          "source_label_id": "H",
+          "relation": "annotation_label",
+          "assertion_scope": "EDITORIAL_TEXT_REPORT_NOT_ORIGINAL_WITNESS"
+        }
+      ],
+      "note": "同一引书既补歌句又补小注，仍分两个动作"
+    },
+    {
+      "line": 1781,
+      "section": "占忧繫出狱否",
+      "label": "郇注、入式引语",
+      "status": "PRIOR_ANCHOR_RECHECKED_CURRENT_E_TEXT",
+      "relations": [
+        {
+          "source_label_id": "H",
+          "relation": "annotation_label",
+          "assertion_scope": "EDITORIAL_TEXT_REPORT_NOT_ORIGINAL_WITNESS"
+        },
+        {
+          "source_label_id": "R",
+          "relation": "named_excerpt",
+          "assertion_scope": "EDITORIAL_TEXT_REPORT_NOT_ORIGINAL_WITNESS"
+        }
+      ],
+      "note": "相邻的两个来源标签不能跨段继承"
+    },
+    {
+      "line": 1783,
+      "section": "占忧繫出狱否",
+      "label": "郇注、入式引语",
+      "status": "PRIOR_ANCHOR_RECHECKED_CURRENT_E_TEXT",
+      "relations": [
+        {
+          "source_label_id": "R",
+          "relation": "named_excerpt",
+          "assertion_scope": "EDITORIAL_TEXT_REPORT_NOT_ORIGINAL_WITNESS"
+        },
+        {
+          "source_label_id": "H",
+          "relation": "annotation_label",
+          "assertion_scope": "EDITORIAL_TEXT_REPORT_NOT_ORIGINAL_WITNESS"
+        },
+        {
+          "source_label_id": "R",
+          "relation": "reported_parallel",
+          "assertion_scope": "EDITORIAL_TEXT_REPORT_NOT_ORIGINAL_WITNESS"
+        },
+        {
+          "source_label_id": "H",
+          "relation": "reported_parallel",
+          "assertion_scope": "EDITORIAL_TEXT_REPORT_NOT_ORIGINAL_WITNESS"
+        }
+      ],
+      "note": "明确并引处与分别引述处分开"
+    },
+    {
+      "line": 1787,
+      "section": "占罪轻重",
+      "label": "伟堂按、郇注",
+      "status": "PRIOR_ANCHOR_RECHECKED_CURRENT_E_TEXT",
+      "relations": [
+        {
+          "source_label_id": "R",
+          "relation": "reported_variant",
+          "assertion_scope": "EDITORIAL_TEXT_REPORT_NOT_ORIGINAL_WITNESS"
+        },
+        {
+          "source_label_id": "T",
+          "relation": "reported_variant",
+          "assertion_scope": "EDITORIAL_TEXT_REPORT_NOT_ORIGINAL_WITNESS"
+        },
+        {
+          "source_label_id": "L",
+          "relation": "editorial_comparison",
+          "assertion_scope": "EDITORIAL_TEXT_REPORT_NOT_ORIGINAL_WITNESS"
+        },
+        {
+          "source_label_id": "H",
+          "relation": "annotation_label",
+          "assertion_scope": "EDITORIAL_TEXT_REPORT_NOT_ORIGINAL_WITNESS"
+        }
+      ],
+      "note": "系日/系处为既有专题重核"
+    },
+    {
+      "line": 1789,
+      "section": "占罪轻重",
+      "label": "伟堂按、郇注、入式引语",
+      "status": "PRIOR_ANCHOR_RECHECKED_CURRENT_E_TEXT",
+      "relations": [
+        {
+          "source_label_id": "L",
+          "relation": "named_excerpt",
+          "assertion_scope": "EDITORIAL_TEXT_REPORT_NOT_ORIGINAL_WITNESS"
+        },
+        {
+          "source_label_id": "R",
+          "relation": "named_excerpt",
+          "assertion_scope": "EDITORIAL_TEXT_REPORT_NOT_ORIGINAL_WITNESS"
+        },
+        {
+          "source_label_id": "H",
+          "relation": "reported_parallel",
+          "assertion_scope": "EDITORIAL_TEXT_REPORT_NOT_ORIGINAL_WITNESS"
+        }
+      ],
+      "note": "郇注略同不等逐字一致；另有龙道经字样，身份暂未归一"
+    },
+    {
+      "line": 1791,
+      "section": "占罪轻重",
+      "label": "龙首经、入式、郇注",
+      "status": "ADDED_TO_THIS_INDEX_CURRENT_E_TEXT",
+      "relations": [
+        {
+          "source_label_id": "L",
+          "relation": "named_excerpt",
+          "assertion_scope": "EDITORIAL_TEXT_REPORT_NOT_ORIGINAL_WITNESS"
+        },
+        {
+          "source_label_id": "R",
+          "relation": "named_excerpt",
+          "assertion_scope": "EDITORIAL_TEXT_REPORT_NOT_ORIGINAL_WITNESS"
+        },
+        {
+          "source_label_id": "H",
+          "relation": "reported_parallel",
+          "assertion_scope": "EDITORIAL_TEXT_REPORT_NOT_ORIGINAL_WITNESS"
+        }
+      ],
+      "note": "明确的同文报告不能证明共同原本"
+    },
+    {
+      "line": 1793,
+      "section": "占罪轻重",
+      "label": "郇注、入式引语",
+      "status": "ADDED_TO_THIS_INDEX_CURRENT_E_TEXT",
+      "relations": [
+        {
+          "source_label_id": "H",
+          "relation": "annotation_label",
+          "assertion_scope": "EDITORIAL_TEXT_REPORT_NOT_ORIGINAL_WITNESS"
+        },
+        {
+          "source_label_id": "R",
+          "relation": "named_excerpt",
+          "assertion_scope": "EDITORIAL_TEXT_REPORT_NOT_ORIGINAL_WITNESS"
+        }
+      ],
+      "note": "两个引文层分别索引，不转作司法建议"
+    },
+    {
+      "line": 1825,
+      "section": "病占相关段",
+      "label": "伟堂按及明名引语",
+      "status": "PRIOR_ANCHOR_RECHECKED_CURRENT_E_TEXT",
+      "relations": [
+        {
+          "source_label_id": "J",
+          "relation": "named_excerpt",
+          "assertion_scope": "EDITORIAL_TEXT_REPORT_NOT_ORIGINAL_WITNESS"
+        },
+        {
+          "source_label_id": "X",
+          "relation": "named_excerpt",
+          "assertion_scope": "EDITORIAL_TEXT_REPORT_NOT_ORIGINAL_WITNESS"
+        },
+        {
+          "source_label_id": "R",
+          "relation": "named_excerpt",
+          "assertion_scope": "EDITORIAL_TEXT_REPORT_NOT_ORIGINAL_WITNESS"
+        },
+        {
+          "source_label_id": "L",
+          "relation": "editorial_attribution",
+          "assertion_scope": "EDITORIAL_TEXT_REPORT_NOT_ORIGINAL_WITNESS"
+        }
+      ],
+      "note": "元辰释义有不同层次；校者存疑保留，不认定任何占病结论"
+    },
+    {
+      "line": 1942,
+      "section": "占水涨退否",
+      "label": "据通神集改、原注补入",
+      "status": "PRIOR_ANCHOR_RECHECKED_CURRENT_E_TEXT",
+      "relations": [
+        {
+          "source_label_id": "T",
+          "relation": "emend_verse",
+          "assertion_scope": "EDITORIAL_TEXT_REPORT_NOT_ORIGINAL_WITNESS"
+        },
+        {
+          "source_label_id": "P",
+          "relation": "supplement_annotation",
+          "assertion_scope": "EDITORIAL_TEXT_REPORT_NOT_ORIGINAL_WITNESS"
+        },
+        {
+          "source_label_id": "O",
+          "relation": "reported_variant",
+          "assertion_scope": "EDITORIAL_TEXT_REPORT_NOT_ORIGINAL_WITNESS"
+        }
+      ],
+      "note": "歌句与原注为不同来源"
+    },
+    {
+      "line": 1949,
+      "section": "访人见否",
+      "label": "郇注",
+      "status": "PRIOR_ANCHOR_RECHECKED_CURRENT_E_TEXT",
+      "relations": [
+        {
+          "source_label_id": "H",
+          "relation": "annotation_label",
+          "assertion_scope": "EDITORIAL_TEXT_REPORT_NOT_ORIGINAL_WITNESS"
+        }
+      ],
+      "note": "只有注层标签，不据以认定通神集来源"
+    },
+    {
+      "line": 1951,
+      "section": "访人见否",
+      "label": "斗罡占、郇注",
+      "status": "ADDED_TO_THIS_INDEX_CURRENT_E_TEXT",
+      "relations": [
+        {
+          "source_label_id": "D",
+          "relation": "named_excerpt",
+          "assertion_scope": "EDITORIAL_TEXT_REPORT_NOT_ORIGINAL_WITNESS"
+        },
+        {
+          "source_label_id": "H",
+          "relation": "annotation_label",
+          "assertion_scope": "EDITORIAL_TEXT_REPORT_NOT_ORIGINAL_WITNESS"
+        }
+      ],
+      "note": "新增独立题名标签，未证现存同名书身份"
+    },
+    {
+      "line": 1955,
+      "section": "期人来会",
+      "label": "原注补入、郇注同",
+      "status": "PRIOR_ANCHOR_RECHECKED_CURRENT_E_TEXT",
+      "relations": [
+        {
+          "source_label_id": "R",
+          "relation": "supplement_annotation",
+          "assertion_scope": "EDITORIAL_TEXT_REPORT_NOT_ORIGINAL_WITNESS"
+        },
+        {
+          "source_label_id": "R",
+          "relation": "reported_parallel",
+          "assertion_scope": "EDITORIAL_TEXT_REPORT_NOT_ORIGINAL_WITNESS"
+        },
+        {
+          "source_label_id": "H",
+          "relation": "reported_parallel",
+          "assertion_scope": "EDITORIAL_TEXT_REPORT_NOT_ORIGINAL_WITNESS"
+        }
+      ],
+      "note": "补入与同文报告是不同动作"
+    },
+    {
+      "line": 1965,
+      "section": "占主人善恶",
+      "label": "通神集作、郇注、伟堂按",
+      "status": "PRIOR_ANCHOR_RECHECKED_CURRENT_E_TEXT",
+      "relations": [
+        {
+          "source_label_id": "T",
+          "relation": "reported_variant",
+          "assertion_scope": "EDITORIAL_TEXT_REPORT_NOT_ORIGINAL_WITNESS"
+        },
+        {
+          "source_label_id": "H",
+          "relation": "annotation_label",
+          "assertion_scope": "EDITORIAL_TEXT_REPORT_NOT_ORIGINAL_WITNESS"
+        }
+      ],
+      "note": "篇首异文与邻近注语分别保存；不强校疑字"
+    },
+    {
+      "line": 2001,
+      "section": "杂课门相关段",
+      "label": "入式引语",
+      "status": "ADDED_TO_THIS_INDEX_CURRENT_E_TEXT",
+      "relations": [
+        {
+          "source_label_id": "R",
+          "relation": "named_excerpt",
+          "assertion_scope": "EDITORIAL_TEXT_REPORT_NOT_ORIGINAL_WITNESS"
+        }
+      ],
+      "note": "单独节引，未见独立底本"
+    },
+    {
+      "line": 2005,
+      "section": "占博戏",
+      "label": "原注补入、郇注",
+      "status": "ADDED_TO_THIS_INDEX_CURRENT_E_TEXT",
+      "relations": [
+        {
+          "source_label_id": "P",
+          "relation": "supplement_annotation",
+          "assertion_scope": "EDITORIAL_TEXT_REPORT_NOT_ORIGINAL_WITNESS"
+        },
+        {
+          "source_label_id": "H",
+          "relation": "annotation_label",
+          "assertion_scope": "EDITORIAL_TEXT_REPORT_NOT_ORIGINAL_WITNESS"
+        }
+      ],
+      "note": "只记录编辑动作，不验证占断"
+    },
+    {
+      "line": 2007,
+      "section": "占博戏",
+      "label": "据通神集改正、他本、入式引语",
+      "status": "ADDED_TO_THIS_INDEX_CURRENT_E_TEXT",
+      "relations": [
+        {
+          "source_label_id": "T",
+          "relation": "emend_verse",
+          "assertion_scope": "EDITORIAL_TEXT_REPORT_NOT_ORIGINAL_WITNESS"
+        },
+        {
+          "source_label_id": "O",
+          "relation": "reported_variant",
+          "assertion_scope": "EDITORIAL_TEXT_REPORT_NOT_ORIGINAL_WITNESS"
+        },
+        {
+          "source_label_id": "R",
+          "relation": "named_excerpt",
+          "assertion_scope": "EDITORIAL_TEXT_REPORT_NOT_ORIGINAL_WITNESS"
+        }
+      ],
+      "note": "四句改正与他本六句的范围差异单列，入式节引不合并"
+    }
+  ],
+  "metrics": {
+    "anchors": 22,
+    "inherited_rechecked": 12,
+    "new_to_index": 10,
+    "relation_records": 51,
+    "relation_counts": {
+      "reported_parallel": 8,
+      "joint_emendation": 2,
+      "annotation_label": 10,
+      "named_excerpt": 17,
+      "emend_verse": 3,
+      "supplement_annotation": 4,
+      "reported_variant": 5,
+      "editorial_comparison": 1,
+      "editorial_attribution": 1
+    },
+    "source_label_counts": {
+      "R": 18,
+      "H": 16,
+      "J": 3,
+      "T": 4,
+      "L": 4,
+      "X": 1,
+      "P": 2,
+      "O": 2,
+      "D": 1
+    },
+    "distinct_source_labels": 9,
+    "anchors_with_multiple_relation_records": 17,
+    "anchors_with_multiple_source_labels": 17
+  },
+  "checks": {
+    "unique_anchors": true,
+    "valid_relation_ids": true,
+    "separate_emendation_and_supplementation": true,
+    "no_automatic_tongshen_attribution_from_huan_label": true
+  },
+  "limits": [
+    "来源节点是现存文本所报告的引书、版本或注层标签，不等于九部已确认的实体古籍。",
+    "关系数按每个定位、来源标签、编辑动作组合计，不能当作独立引文次数、作者人数或历史谱系证实。",
+    "所选22处均为本轮实际取得的电子正文；不称全书普查、不升级为原影。",
+    "未确定全部节引边界，不制作亡书全文，不开展占验或生产算法修改。",
+    "正式台账未新增；历史NEXT、189 OPEN/P0、第三书、案例预注册及软件冻结维持，SESSION-2524仍开放。"
+  ]
+}
