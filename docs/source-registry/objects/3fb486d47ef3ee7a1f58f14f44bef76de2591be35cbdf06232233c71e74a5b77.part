@@ -1,0 +1,264 @@
+{
+  "previous_chain": "d2c888968f818db98e64c1f4c9385981fea997999b367e6293623a814c2c0733",
+  "updated_on": "2026-12-22",
+  "entries": [],
+  "external_witnesses": [],
+  "corrections": [
+    {
+      "table": "entries",
+      "id": "DLR-SRC-0024",
+      "before": {
+        "id": "DLR-SRC-0024",
+        "work_title": "大六壬探原（NLC 188页扫描本，篇属待核）",
+        "author_attribution": "扫描封面仅题《大六壬探原》；作者/版本/篇章归属未核",
+        "user_holds_physical": false,
+        "user_edition": "NLC_188P_SCAN_NLC416-12jh005312-44906; PART_UNIDENTIFIED",
+        "source_class": "NLC_SCAN_PART_AND_EDITION_UNIDENTIFIED",
+        "online_location": "https://upload.wikimedia.org/wikipedia/commons/7/73/NLC416-12jh005312-44906_%E5%A4%A7%E5%85%AD%E5%A3%AC%E6%8E%A2%E5%8E%9F.pdf",
+        "digital_status": "SELECTED_PAGES_ONLY",
+        "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
+        "full_text_stored": false,
+        "notes": "2026-12-11 从SRC-0005分拆。实际截图封面页0–1只见书名，不能据与158页扫描同名便认作同篇、同版或独立版本。"
+      },
+      "after": {
+        "id": "DLR-SRC-0024",
+        "work_title": "大六壬探原（NLC 188页扫描本，1946年五月五版）",
+        "author_attribution": "原书刊记明确袁树珊编著，润德书局发行及印刷",
+        "user_holds_physical": false,
+        "user_edition": "NLC_188P_SCAN_NLC416-12jh005312-44906; 1946-05_FIFTH_EDITION; 卷上推演篇等，未全本逐叶验收",
+        "source_class": "HISTORICAL_SCAN_LOCATOR",
+        "online_location": "https://upload.wikimedia.org/wikipedia/commons/7/73/NLC416-12jh005312-44906_%E5%A4%A7%E5%85%AD%E5%A3%AC%E6%8E%A2%E5%8E%9F.pdf",
+        "digital_status": "TARGETED_PRINT_PAGE_IMAGES_READABLE_NOT_FULLY_VERIFIED",
+        "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
+        "full_text_stored": false,
+        "notes": "2026-12-11 从SRC-0005分拆。实际截图封面页0–1只见书名，不能据与158页扫描同名便认作同篇、同版或独立版本。\n2026-12-22 SESSION-2524：复核零基43印17卷上推演篇涉害见机三传、零基186刊记（民国三十五年五月五版，袁树珊编著，润德书局发行印刷，上海千顷堂书局经售，五版2000册）。旧WIT3666已有同刊记记录，WIT3763已有同订正段；不重复赋号。158页本SRC0023的具体刊年、与五版关系仍待核。未逐叶校验或改变著作权状态。"
+      },
+      "reason": "旧来源身份字段未随既有刊记证据更新；重新实际核对原书刊记及卷上推演篇题署，明确五版著录。",
+      "evidence": "https://upload.wikimedia.org/wikipedia/commons/7/73/NLC416-12jh005312-44906_%E5%A4%A7%E5%85%AD%E5%A3%AC%E6%8E%A2%E5%8E%9F.pdf#page=187；https://upload.wikimedia.org/wikipedia/commons/7/73/NLC416-12jh005312-44906_%E5%A4%A7%E5%85%AD%E5%A3%AC%E6%8E%A2%E5%8E%9F.pdf#page=44；既有DLR-WIT-3666、DLR-WIT-3763"
+    },
+    {
+      "table": "external_witnesses",
+      "id": "DLR-WIT-3650",
+      "before": {
+        "id": "DLR-WIT-3650",
+        "related_source": "DLR-SRC-0023",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/NLC416-12jh005312-44906_%E5%A4%A7%E5%85%AD%E5%A3%AC%E6%8E%A2%E5%8E%9F.pdf",
+        "provider": "国家图书馆藏本数字扫描／Wikimedia Commons",
+        "evidence_grade": "DIGITAL_IMAGE",
+        "accessed_date": "2026-12-11",
+        "facts_checked": "零基40–43、60、73：印14–17、34、47；26课正文与夹注、乙卯/己丑己酉取亥讹文、丁卯表标涉害、乙卯表标改正涉害。",
+        "limits": "未核完整书、版权页及原始版次；不同载体不等于独立传承。",
+        "rights": "LINK_AND_ORIGINAL_SUMMARY_ONLY"
+      },
+      "after": {
+        "id": "DLR-WIT-3650",
+        "related_source": "DLR-SRC-0024",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/NLC416-12jh005312-44906_%E5%A4%A7%E5%85%AD%E5%A3%AC%E6%8E%A2%E5%8E%9F.pdf",
+        "provider": "国家图书馆藏本数字扫描／Wikimedia Commons",
+        "evidence_grade": "DIGITAL_IMAGE",
+        "accessed_date": "2026-12-11",
+        "facts_checked": "零基40–43、60、73：印14–17、34、47；26课正文与夹注、乙卯/己丑己酉取亥讹文、丁卯表标涉害、乙卯表标改正涉害。",
+        "limits": "未核完整书、版权页及原始版次；不同载体不等于独立传承。",
+        "rights": "LINK_AND_ORIGINAL_SUMMARY_ONLY"
+      },
+      "reason": "纠正物理藏本关联：记录URL明确为44906（188页），不是SRC0023的43598（158页）；保留原事实、限制、访问日、证据等级与编号。",
+      "evidence": "SRC0024原有扫描定位 https://upload.wikimedia.org/wikipedia/commons/7/73/NLC416-12jh005312-44906_%E5%A4%A7%E5%85%AD%E5%A3%AC%E6%8E%A2%E5%8E%9F.pdf；本轮实际复核同文件零基43及186，WIT3763已正确关联SRC0024。"
+    },
+    {
+      "table": "external_witnesses",
+      "id": "DLR-WIT-3654",
+      "before": {
+        "id": "DLR-WIT-3654",
+        "related_source": "DLR-SRC-0023",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/NLC416-12jh005312-44906_%E5%A4%A7%E5%85%AD%E5%A3%AC%E6%8E%A2%E5%8E%9F.pdf",
+        "provider": "国家图书馆藏本数字扫描／Wikimedia Commons",
+        "evidence_grade": "DIGITAL_IMAGE",
+        "accessed_date": "2026-12-11",
+        "facts_checked": "实际截图零基57–75（印31–49）；自述普通课汇总、17页涉害类表格首遍目读计数、13同深课标名定向对照。",
+        "limits": "与WIT3650同一载体；未完成全720逐格复算、全部普通类别逐ID审计或第二载体复核；比用首遍读数待核。",
+        "rights": "LINK_AND_ORIGINAL_SUMMARY_ONLY"
+      },
+      "after": {
+        "id": "DLR-WIT-3654",
+        "related_source": "DLR-SRC-0024",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/NLC416-12jh005312-44906_%E5%A4%A7%E5%85%AD%E5%A3%AC%E6%8E%A2%E5%8E%9F.pdf",
+        "provider": "国家图书馆藏本数字扫描／Wikimedia Commons",
+        "evidence_grade": "DIGITAL_IMAGE",
+        "accessed_date": "2026-12-11",
+        "facts_checked": "实际截图零基57–75（印31–49）；自述普通课汇总、17页涉害类表格首遍目读计数、13同深课标名定向对照。",
+        "limits": "与WIT3650同一载体；未完成全720逐格复算、全部普通类别逐ID审计或第二载体复核；比用首遍读数待核。",
+        "rights": "LINK_AND_ORIGINAL_SUMMARY_ONLY"
+      },
+      "reason": "纠正物理藏本关联：记录URL明确为44906（188页），不是SRC0023的43598（158页）；保留原事实、限制、访问日、证据等级与编号。",
+      "evidence": "SRC0024原有扫描定位 https://upload.wikimedia.org/wikipedia/commons/7/73/NLC416-12jh005312-44906_%E5%A4%A7%E5%85%AD%E5%A3%AC%E6%8E%A2%E5%8E%9F.pdf；本轮实际复核同文件零基43及186，WIT3763已正确关联SRC0024。"
+    },
+    {
+      "table": "external_witnesses",
+      "id": "DLR-WIT-3656",
+      "before": {
+        "id": "DLR-WIT-3656",
+        "related_source": "DLR-SRC-0023",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/NLC416-12jh005312-44906_%E5%A4%A7%E5%85%AD%E5%A3%AC%E6%8E%A2%E5%8E%9F.pdf",
+        "provider": "国家图书馆藏本数字扫描／Wikimedia Commons",
+        "evidence_grade": "DIGITAL_IMAGE",
+        "accessed_date": "2026-12-11",
+        "facts_checked": "零基59–75、印33–49；全720格比用及涉害类逐ID，52/76；印48辛酉申酉标题互置。\nSESSION-2106：1946五版印35、37、38、41、43、44、46、49八个目标页，含九目标；另开印40上下文。八普通格七同寻原，甲辰未子巳戌异于寻原寅未子；甲午返吟寅申寅。非全书新增核查。\nSESSION-2107：五版同一载体印35/37/43四中性目标格标改正涉害同I/E，不重复计载体。\nSESSION-2108：五版印38/39/45三键均卯亥未、标改正涉害；印34/42/49三个中性反例均同P/I/E；印33编者明载24涉害课受克深者为用及与经纬等不同。印44为定位误开，不计目标。",
+        "limits": "同WIT3650/3654载体；仅两目标类，不等于全部主类及三传已验。",
+        "rights": "LINK_AND_ORIGINAL_SUMMARY_ONLY"
+      },
+      "after": {
+        "id": "DLR-WIT-3656",
+        "related_source": "DLR-SRC-0024",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/NLC416-12jh005312-44906_%E5%A4%A7%E5%85%AD%E5%A3%AC%E6%8E%A2%E5%8E%9F.pdf",
+        "provider": "国家图书馆藏本数字扫描／Wikimedia Commons",
+        "evidence_grade": "DIGITAL_IMAGE",
+        "accessed_date": "2026-12-11",
+        "facts_checked": "零基59–75、印33–49；全720格比用及涉害类逐ID，52/76；印48辛酉申酉标题互置。\nSESSION-2106：1946五版印35、37、38、41、43、44、46、49八个目标页，含九目标；另开印40上下文。八普通格七同寻原，甲辰未子巳戌异于寻原寅未子；甲午返吟寅申寅。非全书新增核查。\nSESSION-2107：五版同一载体印35/37/43四中性目标格标改正涉害同I/E，不重复计载体。\nSESSION-2108：五版印38/39/45三键均卯亥未、标改正涉害；印34/42/49三个中性反例均同P/I/E；印33编者明载24涉害课受克深者为用及与经纬等不同。印44为定位误开，不计目标。",
+        "limits": "同WIT3650/3654载体；仅两目标类，不等于全部主类及三传已验。",
+        "rights": "LINK_AND_ORIGINAL_SUMMARY_ONLY"
+      },
+      "reason": "纠正物理藏本关联：记录URL明确为44906（188页），不是SRC0023的43598（158页）；保留原事实、限制、访问日、证据等级与编号。",
+      "evidence": "SRC0024原有扫描定位 https://upload.wikimedia.org/wikipedia/commons/7/73/NLC416-12jh005312-44906_%E5%A4%A7%E5%85%AD%E5%A3%AC%E6%8E%A2%E5%8E%9F.pdf；本轮实际复核同文件零基43及186，WIT3763已正确关联SRC0024。"
+    },
+    {
+      "table": "external_witnesses",
+      "id": "DLR-WIT-3658",
+      "before": {
+        "id": "DLR-WIT-3658",
+        "related_source": "DLR-SRC-0023",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/NLC416-12jh005312-44906_%E5%A4%A7%E5%85%AD%E5%A3%AC%E6%8E%A2%E5%8E%9F.pdf",
+        "provider": "国家图书馆藏本数字扫描／Wikimedia Commons",
+        "evidence_grade": "DIGITAL_IMAGE",
+        "accessed_date": "2026-12-11",
+        "facts_checked": "188页本印22–24（零基48–50）别责原例辛酉丑酉酉及柔日异法；印33/34/36/37/41/45/46/48核14同上神重复贼课重审及三传。",
+        "limits": "同WIT3656载体，仅目标格核验；其余主类全域、版次待核。",
+        "rights": "LINK_AND_ORIGINAL_SUMMARY_ONLY"
+      },
+      "after": {
+        "id": "DLR-WIT-3658",
+        "related_source": "DLR-SRC-0024",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/NLC416-12jh005312-44906_%E5%A4%A7%E5%85%AD%E5%A3%AC%E6%8E%A2%E5%8E%9F.pdf",
+        "provider": "国家图书馆藏本数字扫描／Wikimedia Commons",
+        "evidence_grade": "DIGITAL_IMAGE",
+        "accessed_date": "2026-12-11",
+        "facts_checked": "188页本印22–24（零基48–50）别责原例辛酉丑酉酉及柔日异法；印33/34/36/37/41/45/46/48核14同上神重复贼课重审及三传。",
+        "limits": "同WIT3656载体，仅目标格核验；其余主类全域、版次待核。",
+        "rights": "LINK_AND_ORIGINAL_SUMMARY_ONLY"
+      },
+      "reason": "纠正物理藏本关联：记录URL明确为44906（188页），不是SRC0023的43598（158页）；保留原事实、限制、访问日、证据等级与编号。",
+      "evidence": "SRC0024原有扫描定位 https://upload.wikimedia.org/wikipedia/commons/7/73/NLC416-12jh005312-44906_%E5%A4%A7%E5%85%AD%E5%A3%AC%E6%8E%A2%E5%8E%9F.pdf；本轮实际复核同文件零基43及186，WIT3763已正确关联SRC0024。"
+    },
+    {
+      "table": "external_witnesses",
+      "id": "DLR-WIT-3660",
+      "before": {
+        "id": "DLR-WIT-3660",
+        "related_source": "DLR-SRC-0023",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/NLC416-12jh005312-44906_%E5%A4%A7%E5%85%AD%E5%A3%AC%E6%8E%A2%E5%8E%9F.pdf",
+        "provider": "国家图书馆藏本数字扫描／Wikimedia Commons",
+        "evidence_grade": "DIGITAL_IMAGE",
+        "accessed_date": "2026-12-12",
+        "facts_checked": "188页本印23及33–48实际重开；9别责目标格三传、辛酉错题、15重复上克元首目标格三传，柔日取前三合支原文。",
+        "limits": "同WIT3656载体；非全表720格核验，具体版次及异法来源待核。",
+        "rights": "LINK_AND_ORIGINAL_SUMMARY_ONLY"
+      },
+      "after": {
+        "id": "DLR-WIT-3660",
+        "related_source": "DLR-SRC-0024",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/NLC416-12jh005312-44906_%E5%A4%A7%E5%85%AD%E5%A3%AC%E6%8E%A2%E5%8E%9F.pdf",
+        "provider": "国家图书馆藏本数字扫描／Wikimedia Commons",
+        "evidence_grade": "DIGITAL_IMAGE",
+        "accessed_date": "2026-12-12",
+        "facts_checked": "188页本印23及33–48实际重开；9别责目标格三传、辛酉错题、15重复上克元首目标格三传，柔日取前三合支原文。",
+        "limits": "同WIT3656载体；非全表720格核验，具体版次及异法来源待核。",
+        "rights": "LINK_AND_ORIGINAL_SUMMARY_ONLY"
+      },
+      "reason": "纠正物理藏本关联：记录URL明确为44906（188页），不是SRC0023的43598（158页）；保留原事实、限制、访问日、证据等级与编号。",
+      "evidence": "SRC0024原有扫描定位 https://upload.wikimedia.org/wikipedia/commons/7/73/NLC416-12jh005312-44906_%E5%A4%A7%E5%85%AD%E5%A3%AC%E6%8E%A2%E5%8E%9F.pdf；本轮实际复核同文件零基43及186，WIT3763已正确关联SRC0024。"
+    },
+    {
+      "table": "external_witnesses",
+      "id": "DLR-WIT-3662",
+      "before": {
+        "id": "DLR-WIT-3662",
+        "related_source": "DLR-SRC-0023",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/NLC416-12jh005312-44906_%E5%A4%A7%E5%85%AD%E5%A3%AC%E6%8E%A2%E5%8E%9F.pdf",
+        "provider": "国家图书馆藏本数字扫描／Wikimedia Commons",
+        "evidence_grade": "DIGITAL_IMAGE",
+        "accessed_date": "2026-12-12",
+        "facts_checked": "188页本零基61–74（印35–48）和39–41（印13–15），剩余20重复优先候选目标格实际标签及三传，六涉害三模型对照及己卯亥判别。",
+        "limits": "同WIT3656载体；仅目标格核验，前29承接档案；158页本未重开，不计独立传承或效验。",
+        "rights": "LINK_AND_ORIGINAL_SUMMARY_ONLY"
+      },
+      "after": {
+        "id": "DLR-WIT-3662",
+        "related_source": "DLR-SRC-0024",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/NLC416-12jh005312-44906_%E5%A4%A7%E5%85%AD%E5%A3%AC%E6%8E%A2%E5%8E%9F.pdf",
+        "provider": "国家图书馆藏本数字扫描／Wikimedia Commons",
+        "evidence_grade": "DIGITAL_IMAGE",
+        "accessed_date": "2026-12-12",
+        "facts_checked": "188页本零基61–74（印35–48）和39–41（印13–15），剩余20重复优先候选目标格实际标签及三传，六涉害三模型对照及己卯亥判别。",
+        "limits": "同WIT3656载体；仅目标格核验，前29承接档案；158页本未重开，不计独立传承或效验。",
+        "rights": "LINK_AND_ORIGINAL_SUMMARY_ONLY"
+      },
+      "reason": "纠正物理藏本关联：记录URL明确为44906（188页），不是SRC0023的43598（158页）；保留原事实、限制、访问日、证据等级与编号。",
+      "evidence": "SRC0024原有扫描定位 https://upload.wikimedia.org/wikipedia/commons/7/73/NLC416-12jh005312-44906_%E5%A4%A7%E5%85%AD%E5%A3%AC%E6%8E%A2%E5%8E%9F.pdf；本轮实际复核同文件零基43及186，WIT3763已正确关联SRC0024。"
+    },
+    {
+      "table": "external_witnesses",
+      "id": "DLR-WIT-3664",
+      "before": {
+        "id": "DLR-WIT-3664",
+        "related_source": "DLR-SRC-0023",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/NLC416-12jh005312-44906_%E5%A4%A7%E5%85%AD%E5%A3%AC%E6%8E%A2%E5%8E%9F.pdf",
+        "provider": "国家图书馆藏本数字扫描／Wikimedia Commons",
+        "evidence_grade": "DIGITAL_IMAGE",
+        "accessed_date": "2026-12-12",
+        "facts_checked": "188页本零基57–59（印31–33）实际重开，提要重审、元首条件与甲子辰、甲子子实际表标签/三传核对。",
+        "limits": "同WIT3656载体；原例与提要差异不裁作者动机或所有流派。",
+        "rights": "LINK_AND_ORIGINAL_SUMMARY_ONLY"
+      },
+      "after": {
+        "id": "DLR-WIT-3664",
+        "related_source": "DLR-SRC-0024",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/NLC416-12jh005312-44906_%E5%A4%A7%E5%85%AD%E5%A3%AC%E6%8E%A2%E5%8E%9F.pdf",
+        "provider": "国家图书馆藏本数字扫描／Wikimedia Commons",
+        "evidence_grade": "DIGITAL_IMAGE",
+        "accessed_date": "2026-12-12",
+        "facts_checked": "188页本零基57–59（印31–33）实际重开，提要重审、元首条件与甲子辰、甲子子实际表标签/三传核对。",
+        "limits": "同WIT3656载体；原例与提要差异不裁作者动机或所有流派。",
+        "rights": "LINK_AND_ORIGINAL_SUMMARY_ONLY"
+      },
+      "reason": "纠正物理藏本关联：记录URL明确为44906（188页），不是SRC0023的43598（158页）；保留原事实、限制、访问日、证据等级与编号。",
+      "evidence": "SRC0024原有扫描定位 https://upload.wikimedia.org/wikipedia/commons/7/73/NLC416-12jh005312-44906_%E5%A4%A7%E5%85%AD%E5%A3%AC%E6%8E%A2%E5%8E%9F.pdf；本轮实际复核同文件零基43及186，WIT3763已正确关联SRC0024。"
+    },
+    {
+      "table": "external_witnesses",
+      "id": "DLR-WIT-3666",
+      "before": {
+        "id": "DLR-WIT-3666",
+        "related_source": "DLR-SRC-0023",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/NLC416-12jh005312-44906_%E5%A4%A7%E5%85%AD%E5%A3%AC%E6%8E%A2%E5%8E%9F.pdf",
+        "provider": "国家图书馆藏本数字扫描／Wikimedia Commons",
+        "evidence_grade": "DIGITAL_IMAGE",
+        "accessed_date": "2026-12-12",
+        "facts_checked": "188页本实见零基63–64（印37–38）庚辰至癸未48格；零基1–3题页、书名及征求知音，186刊记民国三十五年五月五版、润德书局发行印刷、上海千顷堂书局经售、五版2000册，187封底。目录1946与实见刊记相符。；SESSION-2098实际重见零基18印15参考书目，尹希吉《六壬捷录余义》一卷抄本、指南康熙朝刊本、大全康熙甲申刊本；同一载体不新增计数。\nSESSION-2106：与3656同一1946五版载体；八普通目标及甲午返吟交叉校验，不重复计作独立见证。\nSESSION-2107：五版同一载体印35/37/43四中性目标格标改正涉害同I/E，不重复计载体。\nSESSION-2108：与3656同一五版载体，印33/34/38/39/42/45/49重核，不重复计版本。",
+        "limits": "沿WIT3656同载体，非新独立历史来源；只对该扫描本绑定刊记，不据此推断158页本版次、早期改版关系或完整字节验收。",
+        "rights": "LINK_AND_ORIGINAL_SUMMARY_ONLY"
+      },
+      "after": {
+        "id": "DLR-WIT-3666",
+        "related_source": "DLR-SRC-0024",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/NLC416-12jh005312-44906_%E5%A4%A7%E5%85%AD%E5%A3%AC%E6%8E%A2%E5%8E%9F.pdf",
+        "provider": "国家图书馆藏本数字扫描／Wikimedia Commons",
+        "evidence_grade": "DIGITAL_IMAGE",
+        "accessed_date": "2026-12-12",
+        "facts_checked": "188页本实见零基63–64（印37–38）庚辰至癸未48格；零基1–3题页、书名及征求知音，186刊记民国三十五年五月五版、润德书局发行印刷、上海千顷堂书局经售、五版2000册，187封底。目录1946与实见刊记相符。；SESSION-2098实际重见零基18印15参考书目，尹希吉《六壬捷录余义》一卷抄本、指南康熙朝刊本、大全康熙甲申刊本；同一载体不新增计数。\nSESSION-2106：与3656同一1946五版载体；八普通目标及甲午返吟交叉校验，不重复计作独立见证。\nSESSION-2107：五版同一载体印35/37/43四中性目标格标改正涉害同I/E，不重复计载体。\nSESSION-2108：与3656同一五版载体，印33/34/38/39/42/45/49重核，不重复计版本。",
+        "limits": "沿WIT3656同载体，非新独立历史来源；只对该扫描本绑定刊记，不据此推断158页本版次、早期改版关系或完整字节验收。",
+        "rights": "LINK_AND_ORIGINAL_SUMMARY_ONLY"
+      },
+      "reason": "纠正物理藏本关联：记录URL明确为44906（188页），不是SRC0023的43598（158页）；保留原事实、限制、访问日、证据等级与编号。",
+      "evidence": "SRC0024原有扫描定位 https://upload.wikimedia.org/wikipedia/commons/7/73/NLC416-12jh005312-44906_%E5%A4%A7%E5%85%AD%E5%A3%AC%E6%8E%A2%E5%8E%9F.pdf；本轮实际复核同文件零基43及186，WIT3763已正确关联SRC0024。"
+    }
+  ]
+}
