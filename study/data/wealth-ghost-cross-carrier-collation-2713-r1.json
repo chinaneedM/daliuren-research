@@ -1,0 +1,1678 @@
+{
+  "schema": "DALIUREN-WEALTH-GHOST-CROSS-CARRIER-COLLATION-2713-R1",
+  "session": "SESSION-2713",
+  "date": "2026-12-26",
+  "started_local_date": "2026-12-25",
+  "base_commit": "dcf9df426ef32b73898cb2f382feb7afa22d73b4",
+  "scope": {
+    "carriers_compared": 3,
+    "newly_fetched_public_html_snapshots": 2,
+    "new_source_text_blocks": 7,
+    "website_attribution_blocks": 1,
+    "modern_translation_blocks_in_B_target": 3,
+    "stored_excluded_translation_samples": 1,
+    "literal_comparison_rows": 10,
+    "alignment_checks": 3,
+    "semantic_controls": 12,
+    "condition_scopes": 5,
+    "numerically_distinct_new_candidates": 1,
+    "reused_prior_case_results": 1,
+    "new_day_void_calculations": 0,
+    "new_five_element_edges": 0,
+    "other_two_examples_recomputed": false,
+    "new_sources": 0,
+    "new_thematic_witnesses": 2,
+    "new_independent_physical_versions": 0,
+    "new_original_images": 0,
+    "full_charts": 0,
+    "transmission_selections": 0,
+    "production_changes": 0,
+    "efficacy_tests": 0
+  },
+  "carriers": {
+    "A_SHIDIAN": {
+      "source_id": "DLR-SRC-0007",
+      "witness_id": "DLR-WIT-5672",
+      "kind": "REUSED_PINNED_PRIOR_CARRIER",
+      "url": "https://www.shidianguji.com/zh/book/NCL06574A/chapter/1mjycluwkr3t5",
+      "platform_volume_label": "六壬粹言卷三",
+      "electronic_line_range": [
+        466,
+        495
+      ],
+      "snapshot_origin_session": "SESSION-2708",
+      "direct_topic_review_session": "SESSION-2712",
+      "ref_file": "study/data/wealth-ghost-text-and-computability-2712-r1.json",
+      "ref_sha256": "9310b0a333afe8d316b8c1076ae3481365158bc1fa4b31fc5a8dc119f49aac60",
+      "html_sha256": "f7033a341f403d1a5570a1010e1726ddb6580663a68d4b0fffa4b1e43846bd84",
+      "reopened_web_or_original_image_this_package": false,
+      "layer_boundary": "Route text and static display remain distinct within one carrier; neither is a newly collated original image."
+    },
+    "B_LIBOKANG": {
+      "source_id": "DLR-SRC-0007",
+      "witness_id": "DLR-WIT-5673",
+      "kind": "CURRENT_PUBLIC_TEXT_WITH_SEPARATE_MODERN_TRANSLATION",
+      "requested_legacy_url": "https://www.mingyisidao.cn/classics/liuren/%E5%85%AD%E5%A3%AC%E7%B2%B9%E8%A8%80/",
+      "url": "https://libokang.com/zh-hans/classics/liuren/essential-words-on-liuren/",
+      "current_redirect_observed": true,
+      "redirect_observation_scope": "This package only; old witness URLs and historical access facts are unchanged; no HTTP status-code chain claimed.",
+      "platform_volume_label": "卷五·毕法补谈四 吉神",
+      "web_target_lines": [
+        951,
+        955,
+        958
+      ],
+      "source_selector": "p.o",
+      "excluded_translation_selector": "p.t",
+      "snapshot": {
+        "utf8_bytes": 731024,
+        "sha256": "dccd2ce66a302e4dfd7eacb029075a14ebe7d5addeddd30527d09bb3007501ef",
+        "status": 200
+      },
+      "accessed_local_date": "2026-12-26",
+      "physical_edition_identified": false,
+      "literal_corpus_name_search": {
+        "term": "NiuTrans/Classical-Modern",
+        "matches_in_pinned_html": 0,
+        "scope": "Exact literal in this HTML only; does not prove absence of corpus use."
+      }
+    },
+    "C_001H": {
+      "source_id": "DLR-SRC-0007",
+      "witness_id": "DLR-WIT-5674",
+      "kind": "CURRENT_PUBLIC_TEXT_WITH_UNRESOLVED_CORPUS_ATTRIBUTION",
+      "url": "https://www.001h.cn/dianji/六壬粹言/卷五-毕法补谈四-吉神/",
+      "platform_volume_label": "卷五-毕法补谈四-吉神",
+      "web_target_window": "L127–131 in root retrieval; independent retrieval locators may differ by one line",
+      "source_selector": "p[data-py] in the target original-text section",
+      "data_py_boundary": "Machine pinyin attribute is not a separate text witness or proof of the original reading.",
+      "snapshot": {
+        "utf8_bytes": 74911,
+        "sha256": "6debc8f77e4bcb422d21016bac4f48e3bfc45654305b90944b25a051c0d2a2a0",
+        "status": 200
+      },
+      "accessed_local_date": "2026-12-26",
+      "physical_edition_identified": false,
+      "self_declared_corpus": "NiuTrans/Classical-Modern",
+      "attribution_status": "WEBSITE_STATEMENT; THIS_BOOK_FILE_NOT_LINKED_BY_BOUNDED_DIRECTORY_CHECK"
+    }
+  },
+  "source_windows": {
+    "extraction_rule": "HTMLParser(convert_charrefs=True); concatenate p/h1/h2/h3 text nodes, br as LF. Preserve DOM text and separate strip-only text; no character, punctuation or order normalization.",
+    "blocks": [
+      {
+        "id": "B_GENERAL",
+        "carrier_id": "B_LIBOKANG",
+        "kind": "SOURCE_TEXT",
+        "p_ordinal_1based": 395,
+        "selector_evidence": {
+          "class": "o",
+          "has_data_py_attribute": false
+        },
+        "dom_text_utf8_sha256": "37efcfd83239c431460bb593f6ac6fec36ce6551bbbae2b7c28b7b6bcc471809",
+        "trimmed_text_utf8_sha256": "37efcfd83239c431460bb593f6ac6fec36ce6551bbbae2b7c28b7b6bcc471809",
+        "dom_codepoints": 46,
+        "trimmed_codepoints": 46,
+        "full_text_not_committed": true
+      },
+      {
+        "id": "B_WEALTH_GHOST",
+        "carrier_id": "B_LIBOKANG",
+        "kind": "SOURCE_TEXT",
+        "p_ordinal_1based": 397,
+        "selector_evidence": {
+          "class": "o",
+          "has_data_py_attribute": false
+        },
+        "dom_text_utf8_sha256": "90ef0501d893f0bcdb57e3ead6fef4b6d762a30af2a9bd614a24d5372d798a9b",
+        "trimmed_text_utf8_sha256": "90ef0501d893f0bcdb57e3ead6fef4b6d762a30af2a9bd614a24d5372d798a9b",
+        "dom_codepoints": 105,
+        "trimmed_codepoints": 105,
+        "full_text_not_committed": true
+      },
+      {
+        "id": "B_GHOST_WEALTH",
+        "carrier_id": "B_LIBOKANG",
+        "kind": "SOURCE_TEXT",
+        "p_ordinal_1based": 399,
+        "selector_evidence": {
+          "class": "o",
+          "has_data_py_attribute": false
+        },
+        "dom_text_utf8_sha256": "6c702214a4abffda71cd428b96e338b09c2e48675c86822707b9be641fb0bdd7",
+        "trimmed_text_utf8_sha256": "6c702214a4abffda71cd428b96e338b09c2e48675c86822707b9be641fb0bdd7",
+        "dom_codepoints": 86,
+        "trimmed_codepoints": 86,
+        "full_text_not_committed": true
+      },
+      {
+        "id": "C_HEADING",
+        "carrier_id": "C_001H",
+        "kind": "SOURCE_TEXT",
+        "p_ordinal_1based": 57,
+        "selector_evidence": {
+          "class": null,
+          "has_data_py_attribute": true
+        },
+        "dom_text_utf8_sha256": "2df38f331ebdd2f86f8c70e1a6ecd726cca66dffd2f90d1d45627a27052f2684",
+        "trimmed_text_utf8_sha256": "7ea6bbb4c00e5ee4f36d5df9e44f05ab8468255ae1779bff983352d4b9e9fbe2",
+        "dom_codepoints": 9,
+        "trimmed_codepoints": 8,
+        "full_text_not_committed": true
+      },
+      {
+        "id": "C_GENERAL",
+        "carrier_id": "C_001H",
+        "kind": "SOURCE_TEXT",
+        "p_ordinal_1based": 58,
+        "selector_evidence": {
+          "class": null,
+          "has_data_py_attribute": true
+        },
+        "dom_text_utf8_sha256": "142fd1f5a11cd1d58f09d23121750ee98e3d74df1f64d789c6fcedae63005b40",
+        "trimmed_text_utf8_sha256": "c5173ca06f22758bfb39ce8c9e486fd37f224380f92923e663af64380176c7cc",
+        "dom_codepoints": 39,
+        "trimmed_codepoints": 38,
+        "full_text_not_committed": true
+      },
+      {
+        "id": "C_WEALTH_GHOST",
+        "carrier_id": "C_001H",
+        "kind": "SOURCE_TEXT",
+        "p_ordinal_1based": 59,
+        "selector_evidence": {
+          "class": null,
+          "has_data_py_attribute": true
+        },
+        "dom_text_utf8_sha256": "f85bbb0c206550389d53d74f0d1a74c348554169b452c4c2c66e8ce15724b62b",
+        "trimmed_text_utf8_sha256": "90ef0501d893f0bcdb57e3ead6fef4b6d762a30af2a9bd614a24d5372d798a9b",
+        "dom_codepoints": 106,
+        "trimmed_codepoints": 105,
+        "full_text_not_committed": true
+      },
+      {
+        "id": "C_GHOST_WEALTH",
+        "carrier_id": "C_001H",
+        "kind": "SOURCE_TEXT",
+        "p_ordinal_1based": 60,
+        "selector_evidence": {
+          "class": null,
+          "has_data_py_attribute": true
+        },
+        "dom_text_utf8_sha256": "f62e02bf47f9796e6c8798b46e651c9559ebd2ada2663399100de7813422ba45",
+        "trimmed_text_utf8_sha256": "6c702214a4abffda71cd428b96e338b09c2e48675c86822707b9be641fb0bdd7",
+        "dom_codepoints": 87,
+        "trimmed_codepoints": 86,
+        "full_text_not_committed": true
+      },
+      {
+        "id": "B_TRANSLATION_SAMPLE",
+        "carrier_id": "B_LIBOKANG",
+        "kind": "MODERN_TRANSLATION_EXCLUDED",
+        "p_ordinal_1based": 400,
+        "selector_evidence": {
+          "class": "t",
+          "has_data_py_attribute": false
+        },
+        "dom_text_utf8_sha256": "c2ef724329cd41bfc3b652342b31e913d936c40fe81971efe1fad028aaf367f9",
+        "trimmed_text_utf8_sha256": "c2ef724329cd41bfc3b652342b31e913d936c40fe81971efe1fad028aaf367f9",
+        "dom_codepoints": 135,
+        "trimmed_codepoints": 135,
+        "full_text_not_committed": true
+      },
+      {
+        "id": "C_CORPUS_ATTRIBUTION",
+        "carrier_id": "C_001H",
+        "kind": "WEBSITE_PROVENANCE_STATEMENT",
+        "p_ordinal_1based": 67,
+        "selector_evidence": {
+          "class": "yw-hint",
+          "has_data_py_attribute": false
+        },
+        "dom_text_utf8_sha256": "92526486589291a25976557a121f233188d78cbf1cd18e5c4fff2425be463194",
+        "trimmed_text_utf8_sha256": "b2513ea46610eb9bbc84fb21fa83553c528534a2ea4bac5a28d8069d28c86198",
+        "dom_codepoints": 120,
+        "trimmed_codepoints": 118,
+        "full_text_not_committed": true
+      }
+    ],
+    "alignments": [
+      {
+        "id": "ALIGN-WEALTH-GHOST",
+        "left_blocks": [
+          "B_WEALTH_GHOST"
+        ],
+        "right_blocks": [
+          "C_WEALTH_GHOST"
+        ],
+        "operation": "Strip paragraph boundary whitespace only",
+        "equal_after_declared_operation": true
+      },
+      {
+        "id": "ALIGN-GHOST-WEALTH",
+        "left_blocks": [
+          "B_GHOST_WEALTH"
+        ],
+        "right_blocks": [
+          "C_GHOST_WEALTH"
+        ],
+        "operation": "Strip paragraph boundary whitespace only",
+        "equal_after_declared_operation": true
+      },
+      {
+        "id": "ALIGN-GENERAL",
+        "left_blocks": [
+          "B_GENERAL"
+        ],
+        "right_blocks": [
+          "C_HEADING",
+          "C_GENERAL"
+        ],
+        "operation": "Strip each block then explicitly concatenate C heading and following paragraph with no inserted characters",
+        "equal_after_declared_operation": true
+      }
+    ],
+    "normalization_limits": "Only boundary strip and the one explicitly recorded heading join; no spelling, punctuation, traditional/simplified, order or source-layer repair.",
+    "excluded_modern_paragraph_ordinals": [
+      396,
+      398,
+      400
+    ]
+  },
+  "evidence_inputs": {
+    "2712_data": {
+      "path": "study/data/wealth-ghost-text-and-computability-2712-r1.json",
+      "sha256": "9310b0a333afe8d316b8c1076ae3481365158bc1fa4b31fc5a8dc119f49aac60"
+    },
+    "snapshot_block": {
+      "resolver": "Use source_windows.blocks ID with its pinned carrier HTML, paragraph ordinal, selector and text hashes; span offsets are Unicode codepoints in trimmed DOM text."
+    }
+  },
+  "literal_comparison_rows": [
+    {
+      "id": "COLLATION-2713-01",
+      "field": "辛亥原序",
+      "A": "未亥卯",
+      "B": "未卯亥",
+      "C": "未卯亥",
+      "potential_model_input_difference": true,
+      "source_refs": {
+        "A": {
+          "input": "2712_data",
+          "electronic_line_ids": [
+            "475"
+          ]
+        },
+        "B": {
+          "input": "snapshot_block",
+          "block_id": "B_WEALTH_GHOST"
+        },
+        "C": {
+          "input": "snapshot_block",
+          "block_id": "C_WEALTH_GHOST"
+        }
+      }
+    },
+    {
+      "id": "COLLATION-2713-02",
+      "field": "辛亥例原序后财字",
+      "A": "三传未亥卯为财",
+      "B": "三传未卯亥",
+      "C": "三传未卯亥",
+      "limit": "B/C格定义仍有三传作财；此处词面省略不直接构成否定。",
+      "source_refs": {
+        "A": {
+          "input": "2712_data",
+          "electronic_line_ids": [
+            "475"
+          ]
+        },
+        "B": {
+          "input": "snapshot_block",
+          "block_id": "B_WEALTH_GHOST"
+        },
+        "C": {
+          "input": "snapshot_block",
+          "block_id": "C_WEALTH_GHOST"
+        }
+      }
+    },
+    {
+      "id": "COLLATION-2713-03",
+      "field": "乙亥例术语",
+      "A": "三传丑戌未",
+      "B": "三专丑戌未",
+      "C": "三专丑戌未",
+      "limit": "专不修传，不据此另立三专课。",
+      "source_refs": {
+        "A": {
+          "input": "2712_data",
+          "electronic_line_ids": [
+            "477"
+          ]
+        },
+        "B": {
+          "input": "snapshot_block",
+          "block_id": "B_WEALTH_GHOST"
+        },
+        "C": {
+          "input": "snapshot_block",
+          "block_id": "C_WEALTH_GHOST"
+        }
+      }
+    },
+    {
+      "id": "COLLATION-2713-04",
+      "field": "前例受伤对象附近",
+      "A": "曰干乙亥日。",
+      "B": "伤其日干。乙亥日",
+      "C": "伤其日干。乙亥日",
+      "limit": "只列局部字串，不将A句读按B/C回写。",
+      "source_refs": {
+        "A": {
+          "input": "2712_data",
+          "electronic_line_ids": [
+            "475",
+            "476"
+          ]
+        },
+        "B": {
+          "input": "snapshot_block",
+          "block_id": "B_WEALTH_GHOST"
+        },
+        "C": {
+          "input": "snapshot_block",
+          "block_id": "C_WEALTH_GHOST"
+        }
+      }
+    },
+    {
+      "id": "COLLATION-2713-05",
+      "field": "总说数词",
+      "A": "有二合作",
+      "B": "有二合作鬼",
+      "C": "有二合作鬼",
+      "limit": "A后续鬼位于type2，三者二字均不改三。",
+      "source_refs": {
+        "A": {
+          "input": "2712_data",
+          "electronic_line_ids": [
+            "467",
+            "468"
+          ]
+        },
+        "B": {
+          "input": "snapshot_block",
+          "block_id": "B_GENERAL"
+        },
+        "C": {
+          "input": "snapshot_block",
+          "block_id": "C_GENERAL"
+        }
+      }
+    },
+    {
+      "id": "COLLATION-2713-06",
+      "field": "总说方向与为字",
+      "A": "独存一字为财者，分列扵左",
+      "B": "独存一字财者。分列于后。",
+      "C": "独存一字财者。分列于后。",
+      "limit": "为字有无、扵/于及左/后分别保存；不以今排版裁古本空间关系。",
+      "source_refs": {
+        "A": {
+          "input": "2712_data",
+          "electronic_line_ids": [
+            "469"
+          ]
+        },
+        "B": {
+          "input": "snapshot_block",
+          "block_id": "B_GENERAL"
+        },
+        "C": {
+          "input": "snapshot_block",
+          "block_id": "C_GENERAL"
+        }
+      }
+    },
+    {
+      "id": "COLLATION-2713-07",
+      "field": "财生鬼格标题",
+      "A": [
+        "传。",
+        "财生鬼格"
+      ],
+      "B": "传财生鬼格。",
+      "C": "传财生鬼格。",
+      "limit": "A分行标点不无标记合并。",
+      "source_refs": {
+        "A": {
+          "input": "2712_data",
+          "electronic_line_ids": [
+            "470",
+            "471"
+          ]
+        },
+        "B": {
+          "input": "snapshot_block",
+          "block_id": "B_WEALTH_GHOST"
+        },
+        "C": {
+          "input": "snapshot_block",
+          "block_id": "C_WEALTH_GHOST"
+        }
+      }
+    },
+    {
+      "id": "COLLATION-2713-08",
+      "field": "前组祸字前动词",
+      "A": "而至祸",
+      "B": "而致祸",
+      "C": "而致祸",
+      "limit": "字面差异保存，不据至/致差别另造因果效验主张。",
+      "source_refs": {
+        "A": {
+          "input": "2712_data",
+          "electronic_line_ids": [
+            "483"
+          ]
+        },
+        "B": {
+          "input": "snapshot_block",
+          "block_id": "B_WEALTH_GHOST"
+        },
+        "C": {
+          "input": "snapshot_block",
+          "block_id": "C_WEALTH_GHOST"
+        }
+      }
+    },
+    {
+      "id": "COLLATION-2713-09",
+      "field": "初末空字",
+      "A": "初末空䧟",
+      "B": "初末空陷",
+      "C": "初末空陷",
+      "limit": "A静态显示已为陷；数据层差异不自动成为古本异文。",
+      "source_refs": {
+        "A": {
+          "input": "2712_data",
+          "electronic_line_ids": [
+            "492"
+          ]
+        },
+        "B": {
+          "input": "snapshot_block",
+          "block_id": "B_GHOST_WEALTH"
+        },
+        "C": {
+          "input": "snapshot_block",
+          "block_id": "C_GHOST_WEALTH"
+        }
+      }
+    },
+    {
+      "id": "COLLATION-2713-10",
+      "field": "后组年命条件",
+      "A": [
+        "如占人年命又乘",
+        "曰：",
+        "鬼，即有祸发，不为財也。"
+      ],
+      "B": "如占人年命上又乘日鬼，即有祸发，不为财也。",
+      "C": "如占人年命上又乘日鬼，即有祸发，不为财也。",
+      "limit": "上、日鬼及曰：身份分别比较；不据B/C静默补A。",
+      "source_refs": {
+        "A": {
+          "input": "2712_data",
+          "electronic_line_ids": [
+            "493",
+            "494",
+            "495"
+          ]
+        },
+        "B": {
+          "input": "snapshot_block",
+          "block_id": "B_GHOST_WEALTH"
+        },
+        "C": {
+          "input": "snapshot_block",
+          "block_id": "C_GHOST_WEALTH"
+        }
+      }
+    }
+  ],
+  "semantic_controls": [
+    {
+      "id": "LOCAL-2713-C01",
+      "title": "平台卷次与原书版本身份分层",
+      "source_refs": [],
+      "inherited_semantic_categories": [
+        "K12",
+        "K14"
+      ],
+      "allowed_conclusion": "A平台所标卷三与B/C所标卷五作为各载体结构分别保存；B/C的本窗电子录文可实际比较。",
+      "disallowed_upgrades": [
+        "由卷三/卷五差异直接建立早晚、修订、删增或传承谱系。",
+        "把网站p.o类名直接当目标古本原影或作者手定正文证据。"
+      ],
+      "structural_agreement_settles_textual_meaning": false,
+      "unresolved": "实体底本、版本身份及各电子载体的独立性未定。"
+    },
+    {
+      "id": "LOCAL-2713-C02",
+      "title": "同文比较只strip且总说拼接须明示",
+      "source_refs": [
+        {
+          "evidence_layer": "FIXED_ELECTRONIC_ORIGINAL_SECTION_NOT_FACSIMILE",
+          "input": "snapshot_block",
+          "block_id": "B_WEALTH_GHOST"
+        },
+        {
+          "evidence_layer": "FIXED_ELECTRONIC_ORIGINAL_SECTION_NOT_FACSIMILE",
+          "input": "snapshot_block",
+          "block_id": "C_WEALTH_GHOST"
+        },
+        {
+          "evidence_layer": "FIXED_ELECTRONIC_ORIGINAL_SECTION_NOT_FACSIMILE",
+          "input": "snapshot_block",
+          "block_id": "B_GHOST_WEALTH"
+        },
+        {
+          "evidence_layer": "FIXED_ELECTRONIC_ORIGINAL_SECTION_NOT_FACSIMILE",
+          "input": "snapshot_block",
+          "block_id": "C_GHOST_WEALTH"
+        },
+        {
+          "evidence_layer": "FIXED_ELECTRONIC_ORIGINAL_SECTION_NOT_FACSIMILE",
+          "input": "snapshot_block",
+          "block_id": "B_GENERAL"
+        },
+        {
+          "evidence_layer": "FIXED_ELECTRONIC_ORIGINAL_SECTION_NOT_FACSIMILE",
+          "input": "snapshot_block",
+          "block_id": "C_GENERAL"
+        },
+        {
+          "evidence_layer": "FIXED_ELECTRONIC_ORIGINAL_SECTION_NOT_FACSIMILE",
+          "input": "snapshot_block",
+          "block_id": "C_HEADING"
+        }
+      ],
+      "inherited_semantic_categories": [
+        "K12"
+      ],
+      "allowed_conclusion": "B/C两格的trimmed_text分别完全同文；C标题p57与总说p58逐段strip后按原序相接，才与B总说p395相等。未作改字、标点归一或次序调整。",
+      "disallowed_upgrades": [
+        "声称两个HTML完整相同、DOM分段相同或无需拼接即可逐段同文。",
+        "在以后对照中静默删除内部空白或改字后继续称原字串精确相同。"
+      ],
+      "structural_agreement_settles_textual_meaning": false
+    },
+    {
+      "id": "LOCAL-2713-C03",
+      "title": "来源自述与文字相合不证明独立底本",
+      "source_refs": [
+        {
+          "input": "snapshot_block",
+          "block_id": "C_CORPUS_ATTRIBUTION"
+        }
+      ],
+      "inherited_semantic_categories": [
+        "K12",
+        "K14"
+      ],
+      "allowed_conclusion": "001h本页明确自述取自NiuTrans/Classical-Modern；B固定HTML中不区分大小写检索NiuTrans字串为零命中。",
+      "disallowed_upgrades": [
+        "由B零命中断言B没有使用该语料。",
+        "由两段同文断言二者独立古本、确定同版，或证明相互直接抄录方向。",
+        "将本次同字串比较另记为新的独立原文见证。"
+      ],
+      "structural_agreement_settles_textual_meaning": false,
+      "unresolved": "B来源关系、两网站底本关系与传播方向保持未知。"
+    },
+    {
+      "id": "LOCAL-2713-C04",
+      "title": "辛亥原序与明示为财的词面差异",
+      "source_refs": [
+        {
+          "input": "2712_data",
+          "pointer": "/source_evidence/locators/lines/7",
+          "line_id": "473"
+        },
+        {
+          "input": "2712_data",
+          "pointer": "/source_evidence/locators/lines/8",
+          "line_id": "474"
+        },
+        {
+          "input": "2712_data",
+          "pointer": "/source_evidence/locators/lines/9",
+          "line_id": "475"
+        },
+        {
+          "evidence_layer": "FIXED_ELECTRONIC_ORIGINAL_SECTION_NOT_FACSIMILE",
+          "input": "snapshot_block",
+          "block_id": "B_WEALTH_GHOST"
+        },
+        {
+          "evidence_layer": "FIXED_ELECTRONIC_ORIGINAL_SECTION_NOT_FACSIMILE",
+          "input": "snapshot_block",
+          "block_id": "C_WEALTH_GHOST"
+        }
+      ],
+      "inherited_semantic_categories": [
+        "K04",
+        "K08",
+        "K12",
+        "K14"
+      ],
+      "allowed_conclusion": "A原列未亥卯，且后接为财；B/C原列未卯亥，该例的这一位置没有为财二字，但格定义仍有三传作财。各自保留。",
+      "disallowed_upgrades": [
+        "拿B/C顺序覆盖A，或把B/C缺少这处为财解释成原文否定财关系。",
+        "因某顺序可适配旧模型而宣布另一电子读法必误。",
+        "A旧结果只复用；不得把B/C新序的条件相容解释成已重算、修复或关闭A冲突。"
+      ],
+      "structural_agreement_settles_textual_meaning": false
+    },
+    {
+      "id": "LOCAL-2713-C05",
+      "title": "乙亥日期、三专与曰干分别处理",
+      "source_refs": [
+        {
+          "input": "2712_data",
+          "pointer": "/source_evidence/locators/lines/9",
+          "line_id": "475"
+        },
+        {
+          "input": "2712_data",
+          "pointer": "/source_evidence/locators/lines/10",
+          "line_id": "476"
+        },
+        {
+          "input": "2712_data",
+          "pointer": "/source_evidence/locators/lines/11",
+          "line_id": "477"
+        },
+        {
+          "input": "2712_data",
+          "pointer": "/source_evidence/locators/lines/12",
+          "line_id": "478"
+        },
+        {
+          "input": "2712_data",
+          "pointer": "/source_evidence/locators/lines/13",
+          "line_id": "479"
+        },
+        {
+          "input": "2712_data",
+          "pointer": "/source_evidence/locators/lines/15",
+          "line_id": "481"
+        },
+        {
+          "input": "2712_data",
+          "pointer": "/source_evidence/locators/lines/16",
+          "line_id": "482"
+        },
+        {
+          "input": "2712_data",
+          "pointer": "/source_evidence/locators/lines/17",
+          "line_id": "483"
+        },
+        {
+          "evidence_layer": "FIXED_ELECTRONIC_ORIGINAL_SECTION_NOT_FACSIMILE",
+          "input": "snapshot_block",
+          "block_id": "B_WEALTH_GHOST"
+        },
+        {
+          "evidence_layer": "FIXED_ELECTRONIC_ORIGINAL_SECTION_NOT_FACSIMILE",
+          "input": "snapshot_block",
+          "block_id": "C_WEALTH_GHOST"
+        }
+      ],
+      "inherited_semantic_categories": [
+        "K04",
+        "K10",
+        "K12",
+        "K13"
+      ],
+      "allowed_conclusion": "B/C明列乙亥日三专丑戌未，并两处写日干；A476含乙亥日字串但前半为曰干，A477为三传丑戌未。B/C为第二例日期候选提供跨电子载体支持，不改A原记录。",
+      "disallowed_upgrades": [
+        "静默把B/C三专改为三传，或当作已成立的三专课技术定义。",
+        "把B/C日干反写成A原字已校。",
+        "把跨电子同读升级为乙亥纸本日期或A特殊行版式已核。"
+      ],
+      "structural_agreement_settles_textual_meaning": false
+    },
+    {
+      "id": "LOCAL-2713-C06",
+      "title": "二合作与标题连接不按常识修正",
+      "source_refs": [
+        {
+          "input": "2712_data",
+          "pointer": "/source_evidence/locators/lines/0",
+          "line_id": "466"
+        },
+        {
+          "input": "2712_data",
+          "pointer": "/source_evidence/locators/lines/1",
+          "line_id": "467"
+        },
+        {
+          "input": "2712_data",
+          "pointer": "/source_evidence/locators/lines/2",
+          "line_id": "468"
+        },
+        {
+          "input": "2712_data",
+          "pointer": "/source_evidence/locators/lines/3",
+          "line_id": "469"
+        },
+        {
+          "input": "2712_data",
+          "pointer": "/source_evidence/locators/lines/4",
+          "line_id": "470"
+        },
+        {
+          "input": "2712_data",
+          "pointer": "/source_evidence/locators/lines/5",
+          "line_id": "471"
+        },
+        {
+          "evidence_layer": "FIXED_ELECTRONIC_ORIGINAL_SECTION_NOT_FACSIMILE",
+          "input": "snapshot_block",
+          "block_id": "B_GENERAL"
+        },
+        {
+          "evidence_layer": "FIXED_ELECTRONIC_ORIGINAL_SECTION_NOT_FACSIMILE",
+          "input": "snapshot_block",
+          "block_id": "C_GENERAL"
+        },
+        {
+          "evidence_layer": "FIXED_ELECTRONIC_ORIGINAL_SECTION_NOT_FACSIMILE",
+          "input": "snapshot_block",
+          "block_id": "B_WEALTH_GHOST"
+        },
+        {
+          "evidence_layer": "FIXED_ELECTRONIC_ORIGINAL_SECTION_NOT_FACSIMILE",
+          "input": "snapshot_block",
+          "block_id": "C_WEALTH_GHOST"
+        }
+      ],
+      "inherited_semantic_categories": [
+        "K02",
+        "K10",
+        "K12"
+      ],
+      "allowed_conclusion": "三处都保留二合作相关字串；B/C为连续传财生鬼格，A为独立传。后接财生鬼格。总说独存一字财者、分列于后与A独存一字为财者、分列扵左等差异按电子字串登记。",
+      "disallowed_upgrades": [
+        "因熟悉三合而把二合作改为三合作。",
+        "把A传。无标记并入后行标题，冒作原书已校。",
+        "由电子同读或标点差别直接裁定作者原意。"
+      ],
+      "structural_agreement_settles_textual_meaning": false
+    },
+    {
+      "id": "LOCAL-2713-C07",
+      "title": "空字、两课与整体成员不合并",
+      "source_refs": [
+        {
+          "input": "2712_data",
+          "pointer": "/source_evidence/locators/lines/22",
+          "line_id": "488"
+        },
+        {
+          "input": "2712_data",
+          "pointer": "/source_evidence/locators/lines/23",
+          "line_id": "489"
+        },
+        {
+          "input": "2712_data",
+          "pointer": "/source_evidence/locators/lines/26",
+          "line_id": "492"
+        },
+        {
+          "evidence_layer": "FIXED_ELECTRONIC_ORIGINAL_SECTION_NOT_FACSIMILE",
+          "input": "snapshot_block",
+          "block_id": "B_GHOST_WEALTH"
+        },
+        {
+          "evidence_layer": "FIXED_ELECTRONIC_ORIGINAL_SECTION_NOT_FACSIMILE",
+          "input": "snapshot_block",
+          "block_id": "C_GHOST_WEALTH"
+        }
+      ],
+      "inherited_semantic_categories": [
+        "K02",
+        "K05",
+        "K08",
+        "K10",
+        "K13"
+      ],
+      "allowed_conclusion": "B/C原文称两课俱空、初末空陷、中申为财；A路由原字空䧟另存，且其同载体静态显示已有空陷记录。共同句式支持本窗局部对照。",
+      "disallowed_upgrades": [
+        "将空䧟/空陷层间差异登记成两独立古本异文。",
+        "把两课在全书中固定为初末两传，或把空陷定义成唯一旬空/落空口径。",
+        "由三传作鬼推出每个成员都是鬼，或由独存财推出收益已经实现。"
+      ],
+      "structural_agreement_settles_textual_meaning": false
+    },
+    {
+      "id": "LOCAL-2713-C08",
+      "title": "现代白话独立排除不污染原文",
+      "source_refs": [
+        {
+          "input": "snapshot_block",
+          "block_id": "B_TRANSLATION_SAMPLE"
+        },
+        {
+          "input": "2712_data",
+          "pointer": "/verification/comparison_projection/records/2/edges/3"
+        }
+      ],
+      "inherited_semantic_categories": [
+        "K06",
+        "K08",
+        "K12"
+      ],
+      "allowed_conclusion": "B的p.t把初子与末辰都解释为丙火官鬼；末辰解释与2712已保存CY-2712-03-E04的丙火生辰土模型边不符。仅登记为被排除现代解释，不重新计算。",
+      "disallowed_upgrades": [
+        "将p.t的逐支释义补进p.o的三传作鬼。",
+        "据现代白话错误宣布B的p.o原文或古本有同样错误。",
+        "把这条现代解释另计为古文原文见证。"
+      ],
+      "structural_agreement_settles_textual_meaning": false
+    },
+    {
+      "id": "LOCAL-2713-C09",
+      "title": "以上二例及年命制鬼仍限前组",
+      "source_refs": [
+        {
+          "input": "2712_data",
+          "pointer": "/source_evidence/locators/lines/17",
+          "line_id": "483"
+        },
+        {
+          "input": "2712_data",
+          "pointer": "/source_evidence/locators/lines/18",
+          "line_id": "484"
+        },
+        {
+          "input": "2712_data",
+          "pointer": "/source_evidence/locators/lines/19",
+          "line_id": "485"
+        },
+        {
+          "input": "2712_data",
+          "pointer": "/source_evidence/locators/lines/20",
+          "line_id": "486"
+        },
+        {
+          "input": "2712_data",
+          "pointer": "/source_evidence/locators/lines/21",
+          "line_id": "487"
+        },
+        {
+          "evidence_layer": "FIXED_ELECTRONIC_ORIGINAL_SECTION_NOT_FACSIMILE",
+          "input": "snapshot_block",
+          "block_id": "B_WEALTH_GHOST"
+        },
+        {
+          "evidence_layer": "FIXED_ELECTRONIC_ORIGINAL_SECTION_NOT_FACSIMILE",
+          "input": "snapshot_block",
+          "block_id": "C_WEALTH_GHOST"
+        }
+      ],
+      "inherited_semantic_categories": [
+        "K01",
+        "K11",
+        "K13"
+      ],
+      "allowed_conclusion": "B/C以上二例位于辛亥、乙亥两例之后；年命上制鬼及方得无咎位于同一财生鬼段。与A此前的局部回指判断相容。",
+      "disallowed_upgrades": [
+        "把以上二例包括后出的丙申。",
+        "把要/方自动编成充分必要条件或规定年与命必须同时满足。",
+        "把原例未给年命上神转成有救或无救已满足。"
+      ],
+      "structural_agreement_settles_textual_meaning": false,
+      "unresolved": "B/C在之神、无咎之后使用句号，仅为电子句读；不由此判原作者逻辑结构已定。"
+    },
+    {
+      "id": "LOCAL-2713-C10",
+      "title": "纳粟求官不因句点独立而解除条件",
+      "source_refs": [
+        {
+          "input": "2712_data",
+          "pointer": "/source_evidence/locators/lines/21",
+          "line_id": "487"
+        },
+        {
+          "evidence_layer": "FIXED_ELECTRONIC_ORIGINAL_SECTION_NOT_FACSIMILE",
+          "input": "snapshot_block",
+          "block_id": "B_WEALTH_GHOST"
+        },
+        {
+          "evidence_layer": "FIXED_ELECTRONIC_ORIGINAL_SECTION_NOT_FACSIMILE",
+          "input": "snapshot_block",
+          "block_id": "C_WEALTH_GHOST"
+        }
+      ],
+      "inherited_semantic_categories": [
+        "K01",
+        "K02",
+        "K11"
+      ],
+      "allowed_conclusion": "B/C保留惟纳粟求官为宜，作为前组讨论中的完整复合题目评价；A也保存该复合题目。",
+      "disallowed_upgrades": [
+        "拆成所有求官或所有纳粟皆宜。",
+        "因它单成一句就确定豁免年命制鬼。",
+        "因处同一段就强制确定与年命制鬼同时为必要条件。"
+      ],
+      "structural_agreement_settles_textual_meaning": false,
+      "unresolved": "共同条件、独立例外或不同评价层的关系仍未裁定。"
+    },
+    {
+      "id": "LOCAL-2713-C11",
+      "title": "B/C日鬼明文不回填A或统一定义",
+      "source_refs": [
+        {
+          "input": "2712_data",
+          "pointer": "/source_evidence/locators/lines/27",
+          "line_id": "493"
+        },
+        {
+          "input": "2712_data",
+          "pointer": "/source_evidence/locators/lines/28",
+          "line_id": "494"
+        },
+        {
+          "input": "2712_data",
+          "pointer": "/source_evidence/locators/lines/29",
+          "line_id": "495"
+        },
+        {
+          "evidence_layer": "FIXED_ELECTRONIC_ORIGINAL_SECTION_NOT_FACSIMILE",
+          "input": "snapshot_block",
+          "block_id": "B_GHOST_WEALTH"
+        },
+        {
+          "evidence_layer": "FIXED_ELECTRONIC_ORIGINAL_SECTION_NOT_FACSIMILE",
+          "input": "snapshot_block",
+          "block_id": "C_GHOST_WEALTH"
+        }
+      ],
+      "inherited_semantic_categories": [
+        "K01",
+        "K05",
+        "K10",
+        "K12"
+      ],
+      "allowed_conclusion": "B/C明确作年命上又乘日鬼；A仍为年命又乘、type2曰：、鬼的分行记录。新载体直接证明自身使用日鬼一词及年命上位置。",
+      "disallowed_upgrades": [
+        "删除A494或改曰为日，宣称A原字无疑。",
+        "据日鬼一词自动套探原日鬼表、固定阴阳筛选或全书唯一鬼定义。",
+        "把B/C又乘日鬼的如条件当作丙申实例已给年命事实。"
+      ],
+      "structural_agreement_settles_textual_meaning": false,
+      "unresolved": "A特殊行身份及原刻字形未核；日鬼在该句的细分定义本窗没有给出。"
+    },
+    {
+      "id": "LOCAL-2713-C12",
+      "title": "让步、条件后件与否定作用分层",
+      "source_refs": [
+        {
+          "input": "2712_data",
+          "pointer": "/source_evidence/locators/lines/26",
+          "line_id": "492"
+        },
+        {
+          "input": "2712_data",
+          "pointer": "/source_evidence/locators/lines/27",
+          "line_id": "493"
+        },
+        {
+          "input": "2712_data",
+          "pointer": "/source_evidence/locators/lines/28",
+          "line_id": "494"
+        },
+        {
+          "input": "2712_data",
+          "pointer": "/source_evidence/locators/lines/29",
+          "line_id": "495"
+        },
+        {
+          "evidence_layer": "FIXED_ELECTRONIC_ORIGINAL_SECTION_NOT_FACSIMILE",
+          "input": "snapshot_block",
+          "block_id": "B_GHOST_WEALTH"
+        },
+        {
+          "evidence_layer": "FIXED_ELECTRONIC_ORIGINAL_SECTION_NOT_FACSIMILE",
+          "input": "snapshot_block",
+          "block_id": "C_GHOST_WEALTH"
+        }
+      ],
+      "inherited_semantic_categories": [
+        "K03",
+        "K06",
+        "K07",
+        "K11"
+      ],
+      "allowed_conclusion": "B/C保留纵得之亦不安稳与如年命上又乘日鬼的后续条件，不为财也在该条件后件内；与前句中申为财分别保存。",
+      "disallowed_upgrades": [
+        "将纵得之登记为已得财现实结果。",
+        "删去如条件后推出全格或所有空财一律不为财。",
+        "由不为财撤销原文中申为财或改写五行方向。",
+        "由条件未报或未成立反推必无祸、必得财。"
+      ],
+      "structural_agreement_settles_textual_meaning": false
+    }
+  ],
+  "condition_scopes": [
+    {
+      "id": "LOCAL-2713-S1",
+      "source_anchor": "以上二例",
+      "source_refs": [
+        {
+          "unicode_codepoint_start": 67,
+          "unicode_codepoint_end_exclusive": 71,
+          "input": "snapshot_block",
+          "block_id": "B_WEALTH_GHOST",
+          "text_representation": "TRIMMED_DOM_TEXT"
+        },
+        {
+          "unicode_codepoint_start": 67,
+          "unicode_codepoint_end_exclusive": 71,
+          "input": "snapshot_block",
+          "block_id": "C_WEALTH_GHOST",
+          "text_representation": "TRIMMED_DOM_TEXT"
+        }
+      ],
+      "safe_scope": "前两条财生鬼例",
+      "actual_satisfaction": "NOT_AN_INSTANCE_CONDITION",
+      "remaining_limit": "第二例在B/C明确乙亥日，但三专字串不修；A候选证据等级独立保留。"
+    },
+    {
+      "id": "LOCAL-2713-S2",
+      "source_anchor": "要占人年命上有制鬼之神。方得无咎。",
+      "source_refs": [
+        {
+          "unicode_codepoint_start": 80,
+          "unicode_codepoint_end_exclusive": 97,
+          "input": "snapshot_block",
+          "block_id": "B_WEALTH_GHOST",
+          "text_representation": "TRIMMED_DOM_TEXT"
+        },
+        {
+          "unicode_codepoint_start": 80,
+          "unicode_codepoint_end_exclusive": 97,
+          "input": "snapshot_block",
+          "block_id": "C_WEALTH_GHOST",
+          "text_representation": "TRIMMED_DOM_TEXT"
+        }
+      ],
+      "safe_scope": "前组年命制鬼条件式语气",
+      "actual_satisfaction": "NOT_REPORTED",
+      "remaining_limit": "句号不证明必要充分条件，也不证明纳粟题目是否仍须此条件。"
+    },
+    {
+      "id": "LOCAL-2713-S3",
+      "source_anchor": "惟纳粟求官为宜。",
+      "source_refs": [
+        {
+          "unicode_codepoint_start": 97,
+          "unicode_codepoint_end_exclusive": 105,
+          "input": "snapshot_block",
+          "block_id": "B_WEALTH_GHOST",
+          "text_representation": "TRIMMED_DOM_TEXT"
+        },
+        {
+          "unicode_codepoint_start": 97,
+          "unicode_codepoint_end_exclusive": 105,
+          "input": "snapshot_block",
+          "block_id": "C_WEALTH_GHOST",
+          "text_representation": "TRIMMED_DOM_TEXT"
+        }
+      ],
+      "safe_scope": "前组复合题目限定评价",
+      "actual_satisfaction": "NOT_REPORTED",
+      "remaining_limit": "共同条件、例外或评价层关系保持未定。"
+    },
+    {
+      "id": "LOCAL-2713-S4",
+      "source_anchor": "纵得之亦不安稳",
+      "source_refs": [
+        {
+          "unicode_codepoint_start": 57,
+          "unicode_codepoint_end_exclusive": 64,
+          "input": "snapshot_block",
+          "block_id": "B_GHOST_WEALTH",
+          "text_representation": "TRIMMED_DOM_TEXT"
+        },
+        {
+          "unicode_codepoint_start": 57,
+          "unicode_codepoint_end_exclusive": 64,
+          "input": "snapshot_block",
+          "block_id": "C_GHOST_WEALTH",
+          "text_representation": "TRIMMED_DOM_TEXT"
+        }
+      ],
+      "safe_scope": "丙申讨论中的让步结构",
+      "actual_satisfaction": "NOT_REPORTED",
+      "remaining_limit": "不当作真实已获财或危险已验证。"
+    },
+    {
+      "id": "LOCAL-2713-S5",
+      "source_anchor": "如占人年命上又乘日鬼，即有祸发，不为财也。",
+      "source_refs": [
+        {
+          "unicode_codepoint_start": 65,
+          "unicode_codepoint_end_exclusive": 86,
+          "input": "snapshot_block",
+          "block_id": "B_GHOST_WEALTH",
+          "text_representation": "TRIMMED_DOM_TEXT"
+        },
+        {
+          "unicode_codepoint_start": 65,
+          "unicode_codepoint_end_exclusive": 86,
+          "input": "snapshot_block",
+          "block_id": "C_GHOST_WEALTH",
+          "text_representation": "TRIMMED_DOM_TEXT"
+        }
+      ],
+      "safe_scope": "后组年命上又乘日鬼条件",
+      "actual_satisfaction": "NOT_REPORTED",
+      "remaining_limit": "B/C日鬼明文只支持其自身录文；A曰：不修；不为财不反改前文原称。"
+    }
+  ],
+  "excluded_modern_interpretation": {
+    "source_ref": {
+      "input": "snapshot_block",
+      "block_id": "B_TRANSLATION_SAMPLE"
+    },
+    "original_section_used_for_comparison": "B p.o",
+    "excluded_section": "B p.t 400",
+    "short_anchor": "初传子与末传辰都是丙火的官鬼",
+    "existing_model_counter_reference": {
+      "input": "2712_data",
+      "pointer": "/verification/comparison_projection/records/2/edges/3",
+      "edge_id": "CY-2712-03-E04",
+      "recorded_relation": "GENERATES",
+      "recorded_elements": [
+        "火",
+        "土"
+      ]
+    },
+    "conclusion": "该现代逐支解释与既存2712声明模型不符；不用于补p.o或A，不新增原文见证，不重算。"
+  },
+  "corpus_source_chain_check": {
+    "repo": "NiuTrans/Classical-Modern",
+    "directories": [
+      {
+        "directory": "古文原文",
+        "tree_sha": "036ca09a0acbc1cfab7b7b4445b2c253f8d796b6",
+        "truncated": false,
+        "entries": 327,
+        "title_matches": [],
+        "subdirectory_count": 327
+      },
+      {
+        "directory": "双语数据",
+        "tree_sha": "bbb2e7618b1007da0b4d03cad4713d1cb58c5537",
+        "truncated": false,
+        "entries": 97,
+        "title_matches": [],
+        "subdirectory_count": 97
+      }
+    ],
+    "query_terms": [
+      "六壬",
+      "粹言",
+      "萃言"
+    ],
+    "scope": "Only immediate entry names of the two pinned trees; child contents and history were not searched",
+    "claim": "No matching directory title found in this bounded check; website source attribution not independently linked to this book"
+  },
+  "deduplication": {
+    "legacy_mingyi_url_witnesses": [
+      "DLR-WIT-0497",
+      "DLR-WIT-0608"
+    ],
+    "current_libokang_url_witnesses": [
+      "DLR-WIT-1083",
+      "DLR-WIT-2696",
+      "DLR-WIT-2700",
+      "DLR-WIT-2703",
+      "DLR-WIT-3862"
+    ],
+    "current_001h_url_formal_witnesses_before_package": 0,
+    "related_source_only_filter_not_used": true,
+    "prior_001h_reading": "SESSION-2672 already read the Bing-Shen window; its return-debt window at L139 is a separate topic.",
+    "decision": "Two precise electronic-topic witnesses for the current carrier windows; no new SRC, no third witness for the redirect, no claim of first discovery or independent ancient edition.",
+    "old_urls_and_old_access_facts_rewritten": false,
+    "unproven_relations": [
+      "B/C digital independence",
+      "B/C shared exact source revision",
+      "physical common ancestor",
+      "relative priority of A versus B/C"
+    ]
+  },
+  "comparison_input": {
+    "schema": "DALIUREN-CROSS-CARRIER-ORDER-CHECK-INPUT-2713-R1",
+    "baseline": {
+      "path": "study/data/wealth-ghost-text-and-computability-2712-r1.json",
+      "sha256": "9310b0a333afe8d316b8c1076ae3481365158bc1fa4b31fc5a8dc119f49aac60",
+      "record_pointer": "/verification/comparison_projection/records/0",
+      "record_id": "CY-2712-01",
+      "reuse": [
+        "day",
+        "normal_void_branches",
+        "source_order",
+        "conditional_plate",
+        "transmission_branch_void"
+      ],
+      "prior_result_is_not_modified": true
+    },
+    "branch_order": [
+      "子",
+      "丑",
+      "寅",
+      "卯",
+      "辰",
+      "巳",
+      "午",
+      "未",
+      "申",
+      "酉",
+      "戌",
+      "亥"
+    ],
+    "new_candidate": {
+      "id": "XINHAI-LIBOKANG-001H-2713",
+      "carrier_ids": [
+        "B_LIBOKANG",
+        "C_001H"
+      ],
+      "day": "辛亥",
+      "source_order": [
+        "未",
+        "卯",
+        "亥"
+      ],
+      "given_upper": "午",
+      "declared_stem_lodging": "戌",
+      "source_blocks": [
+        "B_WEALTH_GHOST",
+        "C_WEALTH_GHOST"
+      ]
+    },
+    "model_scope": {
+      "plate_rule": "H(x)=(x+D) mod12; I(x)=(x-D) mod12",
+      "sequence_interpretation": "Conditional middle=H(first), final=H(middle), without transmission selection or authorial adjudication",
+      "void_branches_origin": "REUSED_PINNED_2712_DAY_RESULT; no new xunkong calculation",
+      "relation_edges_recomputed": 0,
+      "other_two_examples_recomputed": false,
+      "full_charts": 0,
+      "physical_version_adjudication": false,
+      "original_text_repaired": false
+    }
+  },
+  "verification": {
+    "status": "PASS_WITHIN_PINNED_ELECTRONIC_AND_ONE_CANDIDATE_MODEL_SCOPE",
+    "comparison_projection": {
+      "schema": "DALIUREN-CROSS-CARRIER-ORDER-CHECK-2713-R1",
+      "prior_reused": {
+        "id": "CY-2712-01",
+        "day": "辛亥",
+        "source_order": [
+          "未",
+          "亥",
+          "卯"
+        ],
+        "normal_void_branches": [
+          "寅",
+          "卯"
+        ],
+        "transmission_branch_void": [
+          false,
+          false,
+          true
+        ],
+        "conditional_plate": {
+          "successive_deltas": [
+            4,
+            4
+          ],
+          "position_delta": 8,
+          "compatible": false,
+          "delta": null,
+          "candidate_seats": null,
+          "seat_void": null,
+          "void_codes": null
+        }
+      },
+      "new_candidate": {
+        "id": "XINHAI-LIBOKANG-001H-2713",
+        "day": "辛亥",
+        "source_order": [
+          "未",
+          "卯",
+          "亥"
+        ],
+        "normal_void_branches": [
+          "寅",
+          "卯"
+        ],
+        "transmission_branch_void": [
+          false,
+          true,
+          false
+        ],
+        "conditional_plate": {
+          "successive_deltas": [
+            8,
+            8
+          ],
+          "position_delta": 8,
+          "compatible": true,
+          "delta": 8,
+          "candidate_seats": [
+            "亥",
+            "未",
+            "卯"
+          ],
+          "seat_void": [
+            false,
+            false,
+            true
+          ],
+          "void_codes": [
+            0,
+            1,
+            2
+          ]
+        }
+      },
+      "comparisons": {
+        "source_order_differs": true,
+        "member_set_equal": true,
+        "prior_conflict_kept": true,
+        "candidate_constraints_agree": true,
+        "branch_void_stage_assignment_changed": true
+      }
+    },
+    "projection_fields": [
+      "schema",
+      "prior_reused",
+      "new_candidate",
+      "comparisons"
+    ],
+    "common_projection_equal": true,
+    "raw_stdout_equality_claimed": false,
+    "implementations": {
+      "python": {
+        "validator_path": "study/research/cross-carrier-order-2713-r1.py",
+        "validator_sha256": "219352ae67e50281f5e238caf17894ccc01b22e134e541da8587cde9c7302c62",
+        "actual_output": {
+          "schema": "DALIUREN-CROSS-CARRIER-ORDER-CHECK-2713-R1",
+          "prior_reused": {
+            "id": "CY-2712-01",
+            "day": "辛亥",
+            "source_order": [
+              "未",
+              "亥",
+              "卯"
+            ],
+            "normal_void_branches": [
+              "寅",
+              "卯"
+            ],
+            "transmission_branch_void": [
+              false,
+              false,
+              true
+            ],
+            "conditional_plate": {
+              "successive_deltas": [
+                4,
+                4
+              ],
+              "position_delta": 8,
+              "compatible": false,
+              "delta": null,
+              "candidate_seats": null,
+              "seat_void": null,
+              "void_codes": null
+            }
+          },
+          "new_candidate": {
+            "id": "XINHAI-LIBOKANG-001H-2713",
+            "day": "辛亥",
+            "source_order": [
+              "未",
+              "卯",
+              "亥"
+            ],
+            "normal_void_branches": [
+              "寅",
+              "卯"
+            ],
+            "transmission_branch_void": [
+              false,
+              true,
+              false
+            ],
+            "conditional_plate": {
+              "successive_deltas": [
+                8,
+                8
+              ],
+              "position_delta": 8,
+              "compatible": true,
+              "delta": 8,
+              "candidate_seats": [
+                "亥",
+                "未",
+                "卯"
+              ],
+              "seat_void": [
+                false,
+                false,
+                true
+              ],
+              "void_codes": [
+                0,
+                1,
+                2
+              ]
+            }
+          },
+          "comparisons": {
+            "source_order_differs": true,
+            "member_set_equal": true,
+            "prior_conflict_kept": true,
+            "candidate_constraints_agree": true,
+            "branch_void_stage_assignment_changed": true
+          }
+        },
+        "stdout_sha256": "6af6b9cd033fe07d030ffae1ec8c3149a6bda12fe4eaa677653e0a51364b7747"
+      },
+      "javascript": {
+        "validator_path": "study/research/cross-carrier-order-2713-r1.mjs",
+        "validator_sha256": "5bb7cebb2f430763093e105535152a15637144392dc6a6843f57e90afc30fea3",
+        "actual_output": {
+          "schema": "DALIUREN-CROSS-CARRIER-ORDER-CHECK-2713-R1",
+          "prior_reused": {
+            "id": "CY-2712-01",
+            "day": "辛亥",
+            "source_order": [
+              "未",
+              "亥",
+              "卯"
+            ],
+            "normal_void_branches": [
+              "寅",
+              "卯"
+            ],
+            "transmission_branch_void": [
+              false,
+              false,
+              true
+            ],
+            "conditional_plate": {
+              "successive_deltas": [
+                4,
+                4
+              ],
+              "position_delta": 8,
+              "compatible": false,
+              "delta": null,
+              "candidate_seats": null,
+              "seat_void": null,
+              "void_codes": null
+            }
+          },
+          "new_candidate": {
+            "id": "XINHAI-LIBOKANG-001H-2713",
+            "day": "辛亥",
+            "source_order": [
+              "未",
+              "卯",
+              "亥"
+            ],
+            "normal_void_branches": [
+              "寅",
+              "卯"
+            ],
+            "transmission_branch_void": [
+              false,
+              true,
+              false
+            ],
+            "conditional_plate": {
+              "successive_deltas": [
+                8,
+                8
+              ],
+              "position_delta": 8,
+              "compatible": true,
+              "delta": 8,
+              "candidate_seats": [
+                "亥",
+                "未",
+                "卯"
+              ],
+              "seat_void": [
+                false,
+                false,
+                true
+              ],
+              "void_codes": [
+                0,
+                1,
+                2
+              ]
+            }
+          },
+          "comparisons": {
+            "source_order_differs": true,
+            "member_set_equal": true,
+            "prior_conflict_kept": true,
+            "candidate_constraints_agree": true,
+            "branch_void_stage_assignment_changed": true
+          },
+          "diagnostics": {
+            "baseline_relative_path": "study/data/wealth-ghost-text-and-computability-2712-r1.json",
+            "baseline_sha256_verified": "9310b0a333afe8d316b8c1076ae3481365158bc1fa4b31fc5a8dc119f49aac60",
+            "baseline_record_pointer": "/verification/comparison_projection/records/0",
+            "prior_result_recomputed": false,
+            "normal_xunkong_recomputed": false,
+            "new_source_orders_computed": 1,
+            "carriers_sharing_new_order": [
+              "B_LIBOKANG",
+              "C_001H"
+            ],
+            "relation_edges_recomputed": 0,
+            "other_examples_recomputed": 0,
+            "full_charts_constructed": 0,
+            "transmissions_selected": 0,
+            "production_imports": 0,
+            "original_source_order_repaired": false,
+            "source_term_equivalence_proved": false,
+            "physical_version_adjudicated": false,
+            "scope": "Only the supplied changed order under the declared fixed-translation and succession model; old results remain pinned, and agreement does not establish textual priority or authorial transmission rules."
+          }
+        },
+        "stdout_sha256": "29082b3cf09f59996019bbebfde623bb1b7e7cde219d97250b0e2f0de6bbd642"
+      }
+    },
+    "independence": "Independent JavaScript read the declared input and pinned 2712 result, but not root Python or its output.",
+    "source_review": {
+      "root_parser": "Python HTMLParser",
+      "independent_parser": "lxml.html",
+      "matched_original_blocks": 7,
+      "exact_trimmed_same_paragraphs": 2,
+      "explicit_heading_join_matches": 1,
+      "B_modern_translation_paragraphs_excluded": 3
+    },
+    "limits": "One compatible conditional input is not a critical edition, an original-character decision, a bookwide void definition or an efficacy result.",
+    "evidence_reference_check": {
+      "references_checked": 103,
+      "all_inputs_declared": true,
+      "all_targets_resolved": true
+    },
+    "repository_ci": "Separate exact-head CI and actual foundation-log receipt are required."
+  },
+  "independent_review": {
+    "source_window_review": "PASS_WITHIN_FIXED_HTML_SCOPE",
+    "semantic_controls_recorded": 12,
+    "final_bundle_and_report_review": "PASS_WITHIN_SCOPE_AFTER_TARGETED_REMEDIATION",
+    "new_original_image_reviews": 0,
+    "reviews": [
+      {
+        "role": "TEXT_PRESERVATION_AND_SOURCE_INDEPENDENCE",
+        "status": "PASS_WITHIN_SCOPE",
+        "required_corrections": [],
+        "coverage": [
+          "7 original blocks plus 1 provenance block and 1 excluded translation sample",
+          "DOM versus trimmed and explicitly joined text operations",
+          "10 literal differences, carrier identities and redirect limits",
+          "2/5/0 prior-witness deduplication and bounded corpus-directory search"
+        ],
+        "excludes": [
+          "Numerical rerun",
+          "Repository CI",
+          "New original-image review"
+        ]
+      },
+      {
+        "role": "CONDITIONAL_SCOPE_AND_REFERENCE_BINDINGS",
+        "status": "PASS_WITHIN_SCOPE",
+        "coverage": [
+          "10 literal rows, 12 controls, 5 condition scopes",
+          "All 3 modern translations excluded, with only 1 sample stored",
+          "One new candidate only; prior void and conflict directly reused",
+          "No source repair or version priority inferred from compatibility"
+        ],
+        "closed_issues": [
+          {
+            "issue": "33 A references still pointed to the temporary raw-row array",
+            "fix": "All references now resolve to pinned 2712_data electronic-line locators with matching line IDs",
+            "targeted_reread_confirmed": true
+          },
+          {
+            "issue": "C04 retained preliminary read-only wording",
+            "fix": "A prior result is reused; B/C compatibility does not recalculate, repair or close A conflict",
+            "targeted_reread_confirmed": true
+          }
+        ],
+        "excludes": [
+          "Source pedigree adjudication",
+          "Original-image review",
+          "Actual efficacy"
+        ]
+      }
+    ]
+  },
+  "rights": "只存必要短字串、精确定位、哈希、差异和研究结果；两份完整HTML、整段连续古文及现代白话全文不入库。",
+  "review_status": "COMPLETE_WITHIN_CROSS_CARRIER_TEXT_AND_DECLARED_MODEL_SCOPE"
+}
