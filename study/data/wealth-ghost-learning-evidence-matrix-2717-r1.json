@@ -1,0 +1,2905 @@
+{
+  "schema": "DALIUREN-WEALTH-GHOST-LEARNING-SYNTHESIS-2717-R1",
+  "session": 2717,
+  "date": "2026-12-26",
+  "baseline_commit": "99191c5d5862556c5b8f9bfc6098a0a2dc821495",
+  "report_path": "study/SESSION-2717-D8-WEALTH-GHOST-LEARNING-SYNTHESIS-R1.md",
+  "scope": "Synthesis of the five already accepted packages, with separate electronic facts, conditional model results and unresolved readings; no new source acquisition or numerical research.",
+  "prior_inputs": {
+    "s2712": {
+      "path": "study/data/wealth-ghost-text-and-computability-2712-r1.json",
+      "kind": "json",
+      "sha256": "9310b0a333afe8d316b8c1076ae3481365158bc1fa4b31fc5a8dc119f49aac60"
+    },
+    "r2712": {
+      "path": "study/SESSION-2712-D8-WEALTH-GHOST-TEXT-LAYERS-AND-COMPUTABILITY-R1.md",
+      "kind": "markdown",
+      "sha256": "8e9522651dbdaebfe7e8ecb643abe59947e82cdae4f5c836adbe8dadb37caf5c"
+    },
+    "s2713": {
+      "path": "study/data/wealth-ghost-cross-carrier-collation-2713-r1.json",
+      "kind": "json",
+      "sha256": "f0b653ad5378753baa89ec3c356dd39b4f8a6c4f5a502373efb88d22c33552f0"
+    },
+    "r2713": {
+      "path": "study/SESSION-2713-D8-CROSS-CARRIER-ORDER-AND-SOURCE-INDEPENDENCE-R1.md",
+      "kind": "markdown",
+      "sha256": "49b2886c3cf91e0e49ce289c6e8d4838dfc6ded0053d1aff4805cbbe88a763b3"
+    },
+    "s2714": {
+      "path": "study/data/wealth-ghost-cross-section-role-audit-2714-r1.json",
+      "kind": "json",
+      "sha256": "8deadbec84d823e4990799a3522a758fc18b8b3b28d038f8b9befde7496a0124"
+    },
+    "r2714": {
+      "path": "study/SESSION-2714-D8-GHOST-WEALTH-REPRISE-AND-STAGE-ROLE-AUDIT-R1.md",
+      "kind": "markdown",
+      "sha256": "26fe66e71010c5bff7c1a48492c0a3a8143706ce5654cd362ffad5c7ed3d55ef"
+    },
+    "s2715": {
+      "path": "study/data/zhinan-verse-layer-and-input-boundary-2715-r1.json",
+      "kind": "json",
+      "sha256": "3b64e91052dcbee9ebcbcdeafe76c5599e79008bdbd584fc70f19ed2ba3c0b89"
+    },
+    "r2715": {
+      "path": "study/SESSION-2715-D8-ZHINAN-VERSE-LAYERS-AND-INPUT-ADMISSION-R1.md",
+      "kind": "markdown",
+      "sha256": "32fb6d5a7527f21ac0c522973c93bb24555a0a3332e47044c53a3db79ffaf20e"
+    },
+    "s2716": {
+      "path": "study/data/cuiyan-volume10-alignment-and-reuse-2716-r1.json",
+      "kind": "json",
+      "sha256": "0a37f785e9979273f3d51c7724d66725b0768f3cbc0094c04cb1130a0509e8ea"
+    },
+    "r2716": {
+      "path": "study/SESSION-2716-D8-CUIYAN-VOLUME10-ALIGNMENT-AND-REUSE-R1.md",
+      "kind": "markdown",
+      "sha256": "d12abcd010a77a7469ac12b04a029b615d8571ef69dbc3c4d0ef8d17b6aa7ae8"
+    }
+  },
+  "reference_catalog": {
+    "E001": {
+      "input": "s2713",
+      "pointer": "/carriers",
+      "value_sha256": "f1802fe7dd99bfb1df777d67143bee32ff06dc46f7b82a08fa111f1a3b3d8ad7"
+    },
+    "E002": {
+      "input": "s2714",
+      "pointer": "/source_evidence/platform_section",
+      "value_sha256": "68c2644306e63647db31be9ac1e78b02eca2a60938d1fe9d881f5fec88d38703"
+    },
+    "E003": {
+      "input": "s2715",
+      "pointer": "/source_evidence/zhinan/page_title",
+      "value_sha256": "5a727be9ec23d450f1e2aa65d09549021c4a4c69decbd72c0b87a8840a66981e"
+    },
+    "E004": {
+      "input": "s2716",
+      "pointer": "/navigation_chain/labels_prove_author_or_edition",
+      "value_sha256": "fcbcf165908dd18a9e49f7ff27810176db8e9f63b4352213741664245224f8aa"
+    },
+    "E005": {
+      "input": "s2712",
+      "pointer": "/source_evidence/locators/line_type_counts",
+      "value_sha256": "467e275a1452b2083598ebacccabd487d85db35423df26ac97afdf4b02b0357e"
+    },
+    "E006": {
+      "input": "s2712",
+      "pointer": "/text_reading_findings/0",
+      "value_sha256": "73ba7e158713848a2dad8d28ec04df9f7cfa56c2307517eef660b90c60e39fe1"
+    },
+    "E007": {
+      "input": "s2712",
+      "pointer": "/text_reading_findings/1",
+      "value_sha256": "b6189f7734259a672b48fb81f7886925074a76ba0ee550b21d105de4390dd239"
+    },
+    "E008": {
+      "input": "s2712",
+      "pointer": "/text_reading_findings/4",
+      "value_sha256": "3d3ad460119bc54f0ca10ca3ff39cc527e27d987d58f71aed73b45159027927f"
+    },
+    "E009": {
+      "input": "s2712",
+      "pointer": "/text_reading_findings/7",
+      "value_sha256": "651cea5d230d3411a7bbd00c17539d3795102d4b82558f450adf26546fa893c8"
+    },
+    "E010": {
+      "input": "s2712",
+      "pointer": "/source_evidence/original_character_and_layout_review",
+      "value_sha256": "a7b5cb23a861a7c264ab16326a19ebdb2db8c83e030c6a6c0e4d146c78ac2e91"
+    },
+    "E011": {
+      "input": "s2713",
+      "pointer": "/literal_comparison_rows/0",
+      "value_sha256": "fa02217c48dffa8b7000fbc507bf2f715024a73d47e9665a8b03bcbfb9e3d075"
+    },
+    "E012": {
+      "input": "s2712",
+      "pointer": "/research_records/0/transmissions",
+      "value_sha256": "24fff712f3c26997dbb865ecc2fae314c226ec595a473e67d7a71a394501ecbd"
+    },
+    "E013": {
+      "input": "s2713",
+      "pointer": "/comparison_input/new_candidate",
+      "value_sha256": "0be2809e8ac76818042139292f3c8fce2353ffe040f288514351b214a2457a1b"
+    },
+    "E014": {
+      "input": "s2712",
+      "pointer": "/source_evidence/locators/lines/10",
+      "value_sha256": "6b528e67adc6dcc1410f2e6500cedfac06f7efdc60d2c93676e1923876170b5a"
+    },
+    "E015": {
+      "input": "s2712",
+      "pointer": "/research_records/1/day_reading",
+      "value_sha256": "ade00e3288c6f896b3ea5551cb836489078227f6c04d0b8dfac68e0364e00eb6"
+    },
+    "E016": {
+      "input": "s2713",
+      "pointer": "/literal_comparison_rows/2",
+      "value_sha256": "3da33602a5d1e3f382671c1001ba64dab0b9070a8435a26b74adbc5677b12146"
+    },
+    "E017": {
+      "input": "s2713",
+      "pointer": "/literal_comparison_rows/3",
+      "value_sha256": "867a464f37381fea1ff6d7a70b4de4d0648a9c5c1c8c4a99506a965243ace80f"
+    },
+    "E018": {
+      "input": "s2713",
+      "pointer": "/source_windows/alignments",
+      "value_sha256": "ddfa24053b5a799af521f6be4bdf7bfab6d807959ad1f8bf3bd4d50e43164d04"
+    },
+    "E019": {
+      "input": "s2713",
+      "pointer": "/source_windows/normalization_limits",
+      "value_sha256": "c6098960cc12a35592505bbfe73653b3db418be8a3dfff8f44c9ab3f8e6dfb83"
+    },
+    "E020": {
+      "input": "s2713",
+      "pointer": "/source_windows/blocks",
+      "value_sha256": "f590fe0d09647b79e4f67ef681674dc354e80aaccd4f1a2b616d29c97c92a2d2"
+    },
+    "E021": {
+      "input": "s2714",
+      "pointer": "/source_case_comparisons/0",
+      "value_sha256": "292ea8ccbb39b67430c99355f58f4fbb687b12ca1c08c4efd19e1451c80d94e9"
+    },
+    "E022": {
+      "input": "s2716",
+      "pointer": "/carrier_input_mappings/0/identity",
+      "value_sha256": "13e9b1568fc65f771ba446f29eb32aa940a71388c88dc27faa4abfabbe96a475"
+    },
+    "E023": {
+      "input": "s2716",
+      "pointer": "/semantic_controls/3",
+      "value_sha256": "589844c8477bdb8274c26d3773b88b273df1e5517f04ab65910bb6fab8d7e517"
+    },
+    "E024": {
+      "input": "s2714",
+      "pointer": "/source_case_comparisons/1",
+      "value_sha256": "0e89997b7b533cc81210c38486ba1b1ad3ecc242c919dd0141903b0a878a7759"
+    },
+    "E025": {
+      "input": "s2714",
+      "pointer": "/source_case_comparisons/2",
+      "value_sha256": "40dcec5429e29d9b5e8cb7b4844dc8336128203a697436c5d5491fa40160eb3c"
+    },
+    "E026": {
+      "input": "s2716",
+      "pointer": "/semantic_controls/10",
+      "value_sha256": "9648efafcb8dc92051b6ac32952996de80ec53569caaf020445b0976639af0ee"
+    },
+    "E027": {
+      "input": "s2713",
+      "pointer": "/condition_scopes",
+      "value_sha256": "f117d44e7031ab4de79c3d638f4057bc49006ccca05c79c2c73ca46b1d5eb1e9"
+    },
+    "E028": {
+      "input": "s2714",
+      "pointer": "/condition_scopes",
+      "value_sha256": "117c2c11ff4a9384e34508fbc0ca93611a13ff9349414730db608147bdfa1127"
+    },
+    "E029": {
+      "input": "s2716",
+      "pointer": "/semantic_controls/9",
+      "value_sha256": "4c46d82ad00100cab16dfa38974942c6c8717d54064936b68718dad1a83de604"
+    },
+    "E030": {
+      "input": "s2713",
+      "pointer": "/source_windows/excluded_modern_paragraph_ordinals",
+      "value_sha256": "1a7076433d4eaa643b4666798359949b20c5a74626f79132f083fe6b6a7aa5e3"
+    },
+    "E031": {
+      "input": "s2714",
+      "pointer": "/modern_exclusion",
+      "value_sha256": "24d211dbc83c75b34eeb5c7916505330f817f39b9a5932f74893ffbb0e86271b"
+    },
+    "E032": {
+      "input": "s2716",
+      "pointer": "/layer_controls",
+      "value_sha256": "7818181d69d8af91567227e6dc3bced624a984a610b9d98c8607ec9199deaebb"
+    },
+    "E033": {
+      "input": "s2715",
+      "pointer": "/source_evidence/zhinan/inert_payload_check",
+      "value_sha256": "8f7b02c18a8b031c355f4af8f81412c7974ab87d962cac2894284af9e266b8f6"
+    },
+    "E034": {
+      "input": "s2715",
+      "pointer": "/source_evidence/zhinan/excluded_site_credit",
+      "value_sha256": "7fb89b79a66e549c30d9230278c432e2c5c39e0399f9bec7e1806902cb8f646a"
+    },
+    "E035": {
+      "input": "s2713",
+      "pointer": "/corpus_source_chain_check",
+      "value_sha256": "0cceed0e76d8da917903c54f059bd1ea502dfefd26d7f0852b79ebbdd60ab854"
+    },
+    "E036": {
+      "input": "s2713",
+      "pointer": "/carriers/C_001H/attribution_status",
+      "value_sha256": "aac86fda54015f55ad0a37e47b108574419ea6a52087b81c717b5c7245474ecf"
+    },
+    "E037": {
+      "input": "s2713",
+      "pointer": "/carriers/B_LIBOKANG/redirect_observation_scope",
+      "value_sha256": "96805e1a65348c0d3609648baf52285da7b546740d5d269fbe1b3eb05d15acb2"
+    },
+    "E038": {
+      "input": "s2716",
+      "pointer": "/layer_controls/niutrans_is_site_self_report_only",
+      "value_sha256": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b"
+    },
+    "E039": {
+      "input": "s2715",
+      "pointer": "/verse_comparison",
+      "value_sha256": "d2071aed9d5baa892f5b86decdee058414c83327ebfdffa959e84e3885bb266f"
+    },
+    "E040": {
+      "input": "s2716",
+      "pointer": "/semantic_controls/7",
+      "value_sha256": "ff6cf0e449980b4adcbf2917dbdf22de1595f7a31f70c77914e823deb678dacf"
+    },
+    "E041": {
+      "input": "s2716",
+      "pointer": "/semantic_controls/8",
+      "value_sha256": "210d4382120471ecd304592ffbddbea3497d1a76064ba5be719a21531944d523"
+    },
+    "E042": {
+      "input": "s2715",
+      "pointer": "/input_admission",
+      "value_sha256": "d0e35e415a0edbd2d2987729323d6ac8db54456b943a1b9ab45156f6e417dc0c"
+    },
+    "E043": {
+      "input": "s2715",
+      "pointer": "/deduplication/target_prior_records",
+      "value_sha256": "6effc9bc1c7798ca068705bbac9955f2fa7acf043ed0fe1ab015c45a12f7212b"
+    },
+    "E044": {
+      "input": "s2715",
+      "pointer": "/deduplication/website_change_or_book_omission_proved",
+      "value_sha256": "fcbcf165908dd18a9e49f7ff27810176db8e9f63b4352213741664245224f8aa"
+    },
+    "E045": {
+      "input": "s2715",
+      "pointer": "/semantic_controls/10",
+      "value_sha256": "7b4593b3dfb70ab2bdd86f4176271d45b34826795e47bd3aa358d5aad617c2f3"
+    },
+    "E046": {
+      "input": "s2716",
+      "pointer": "/navigation_chain",
+      "value_sha256": "557caecae9eef9c38a2ca7092da353a08a418f99cb7f8964c78a2a2c24089375"
+    },
+    "E047": {
+      "input": "s2716",
+      "pointer": "/alignment",
+      "value_sha256": "7d95f5d9d1bdf788fb40b7a3035d0c235a98bebc02b332f9c92d739e5018f097"
+    },
+    "E048": {
+      "input": "s2716",
+      "pointer": "/carrier_input_mappings",
+      "value_sha256": "6fd68ec474ceecd8b44c220cee736fadc0551dd4ba488508786776fd34441e45"
+    },
+    "E049": {
+      "input": "s2716",
+      "pointer": "/new_numerical_inputs",
+      "value_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "E050": {
+      "input": "s2712",
+      "pointer": "/research_records/2/fields/source_void_statement",
+      "value_sha256": "bb9ab3189c6429d19a61fb5da358228d28776b4be77bea849f851709a029ab93"
+    },
+    "E051": {
+      "input": "s2712",
+      "pointer": "/source_evidence/display_data_layer_differences/1",
+      "value_sha256": "0c7bd58205a56f6c832c72cd740b8e7a33b62bee3e44619ff42ead85f12180fe"
+    },
+    "E052": {
+      "input": "s2716",
+      "pointer": "/semantic_controls/4",
+      "value_sha256": "32e4ae8029e2c747634183a864fed94804be733f24c16f3acd338ea8b083892a"
+    },
+    "E053": {
+      "input": "s2716",
+      "pointer": "/semantic_controls/5",
+      "value_sha256": "0de6ee9d962f2500bb89f089afc254961b29608c6ef74a0ce7aff22f33fab438"
+    },
+    "E054": {
+      "input": "r2712",
+      "section": "### 4.1 三种财鬼结构不能混成同一层",
+      "value_sha256": "9521f2f9daa99bf6bc9bb7bd623d0b2b347093013214404e4ada245b45ae48b7"
+    },
+    "E055": {
+      "input": "s2713",
+      "pointer": "/source_windows/blocks/1",
+      "value_sha256": "0484454809cb13c423d8d294e03247d5d5bdc00f3edfe11b48aae0ddddecf82b"
+    },
+    "E056": {
+      "input": "s2712",
+      "pointer": "/verification/comparison_projection/records/0/edges",
+      "value_sha256": "8f283d7cfe6fe61296949ee5fbd7d640107e826905a533ab56cc09a8cb096ad0"
+    },
+    "E057": {
+      "input": "s2712",
+      "pointer": "/verification/comparison_projection/records/1/edges",
+      "value_sha256": "6efba69727b3e1ca281e89cb0fdd39faa3453ebfdda3a984e69308f12ef1a981"
+    },
+    "E058": {
+      "input": "s2713",
+      "pointer": "/semantic_controls/6",
+      "value_sha256": "9285de22d079644e14f19847a16b631a66152198addaeea51ebfa8781e650597"
+    },
+    "E059": {
+      "input": "s2712",
+      "pointer": "/verification/comparison_projection/records/2",
+      "value_sha256": "decb5deb9e4644efcceabf1b4daac10e882d23773626e9953b20e361b38cb118"
+    },
+    "E060": {
+      "input": "s2714",
+      "pointer": "/semantic_controls/5",
+      "value_sha256": "89b94d0e325f53e7ed699464d7d32db23db08a129fff66922963b83e57c75cc7"
+    },
+    "E061": {
+      "input": "s2712",
+      "pointer": "/research_records/1/reference_scope",
+      "value_sha256": "da5c2a219abde2181409fe2bc7cf0338cdf94697342cd8f44ddfda1d4cdd13f8"
+    },
+    "E062": {
+      "input": "s2712",
+      "pointer": "/verification/comparison_projection/records/1/edges/6",
+      "value_sha256": "9be3436925fc9299b468132f65aefe9a2dbc882f70cdc70b272c76a005e1c439"
+    },
+    "E063": {
+      "input": "s2712",
+      "pointer": "/verification/comparison_projection/records/1/edges/7",
+      "value_sha256": "de564f5bfaa6e8475138e6463b1e4a4b439b26291245c74d551e9ad71c28c2ae"
+    },
+    "E064": {
+      "input": "s2713",
+      "pointer": "/semantic_controls/10",
+      "value_sha256": "636de05c1a82ffd6f9bd3e6796d00cf060ca4ed99c4b7938ef50a4fdc2f05aa7"
+    },
+    "E065": {
+      "input": "s2712",
+      "pointer": "/research_records/0/source_upper",
+      "value_sha256": "a15215c81d3f8b4768e3222ffe70d2d0dfc8686f64e22e44116fc4a9707e49be"
+    },
+    "E066": {
+      "input": "s2712",
+      "pointer": "/research_records/1/source_upper",
+      "value_sha256": "e4d7e01b185650a0218a8cdaf5eaad8e713fddbbba74a0bbe4dca0f65774e0e1"
+    },
+    "E067": {
+      "input": "s2712",
+      "pointer": "/research_records/1/fields/actual_nianming_condition",
+      "value_sha256": "2ad6117b33685e753e8d301a50743d0b23030dc0e3ae6b17ef488c36c7beffbb"
+    },
+    "E068": {
+      "input": "s2714",
+      "pointer": "/semantic_controls/3",
+      "value_sha256": "40c6c36fd05cf1e1e023af1d6ebabab862f04588daf276ab50a5f85fb591633e"
+    },
+    "E069": {
+      "input": "s2712",
+      "pointer": "/computation_input/conventions/sanhe_sets",
+      "value_sha256": "4149e35d198f70209248daac2c31b59c89c77536c78fb49874263ef68dcefeae"
+    },
+    "E070": {
+      "input": "s2712",
+      "pointer": "/verification/comparison_projection/records/0/set_classification",
+      "value_sha256": "a18fd66535d23e421ee3cb84a8140c0ccd7fe137e37a92eb841bb21edbbb722f"
+    },
+    "E071": {
+      "input": "s2712",
+      "pointer": "/verification/comparison_projection/records/1/set_classification",
+      "value_sha256": "2f8ca7e4863f284785b8c5d7bc7438a7a771313e144df9c9f525724ba1448900"
+    },
+    "E072": {
+      "input": "s2712",
+      "pointer": "/verification/comparison_projection/records/2/edges",
+      "value_sha256": "4a061150f2d1f2f39001e62160661928d57071aa07ebd863c5d490860748e5fb"
+    },
+    "E073": {
+      "input": "s2712",
+      "pointer": "/research_records/2/source_void_mapping_status",
+      "value_sha256": "515ddfca28d5ad9b247d4ac157662654d5cfd97145fe6cb6fc4286cf9b0c26ca"
+    },
+    "E074": {
+      "input": "s2713",
+      "pointer": "/literal_comparison_rows/8",
+      "value_sha256": "72a5e7fa0522bf18028128320a48e0dee06d527133b174a66777c79a860bbcf8"
+    },
+    "E075": {
+      "input": "s2712",
+      "pointer": "/computation_input/conventions/normal_xunkong",
+      "value_sha256": "77c800aa13711cea7eed52aea8859bc740cab7053cf05c29990bfaba74279524"
+    },
+    "E076": {
+      "input": "s2712",
+      "pointer": "/research_records/2/fields/normal_xunkong",
+      "value_sha256": "484f3f9d52adcfcfbd65f0f042147a5cf449b6118c814c87b44d5f4e8250726f"
+    },
+    "E077": {
+      "input": "s2712",
+      "pointer": "/research_records/2/fields/transmission_branch_void",
+      "value_sha256": "da82dc9e0325b64cec9b2777a71ce944823653ff6fa86f496ac2e8ef314895d8"
+    },
+    "E078": {
+      "input": "s2712",
+      "pointer": "/computation_input/conventions/conditional_plate_model",
+      "value_sha256": "64c6856be6ff5516331f9133af8becc7f639a73fbc5c17e817bb5b8c093176c4"
+    },
+    "E079": {
+      "input": "s2712",
+      "pointer": "/computation_input/conventions/seat_permission",
+      "value_sha256": "f2179fb69a188cdc3484a147af2f41f9732c286367baa667b249e8cc261a50ce"
+    },
+    "E080": {
+      "input": "s2712",
+      "pointer": "/research_records/0/fields/candidate_seats",
+      "value_sha256": "90d5381a89e927261eb5d945dbdac07287f09560147dd8f896b2118e06641875"
+    },
+    "E081": {
+      "input": "s2714",
+      "pointer": "/comparison_input/model_scope/void_code",
+      "value_sha256": "a3f1bba668558bd6009af5af0f9590058b5eda169c84fee7e7b248ac02c4b6f3"
+    },
+    "E082": {
+      "input": "s2714",
+      "pointer": "/verification/comparison_projection/prior_reused",
+      "value_sha256": "a5b143e7b15a93e6e55310c6a721919c040c1ef03f0fc590afffa4b8a5aba3df"
+    },
+    "E083": {
+      "input": "s2714",
+      "pointer": "/verification/comparison_projection/new_candidates",
+      "value_sha256": "c21fb0a6881d917a1e91b4d6c254373c19062ed51e3666b49ec9f7ded28767a6"
+    },
+    "E084": {
+      "input": "r2714",
+      "section": "## 三、只检查两个真正变化的输入",
+      "value_sha256": "6abab13f89a589e83d55fabdc7c7e3040640e899a2d8f30d408c68cdc3160327"
+    },
+    "E085": {
+      "input": "s2712",
+      "pointer": "/condition_scopes/1",
+      "value_sha256": "90b3550fee762e98e5415f7b80c554b38cba478206bec28d69fe555f16f65f3e"
+    },
+    "E086": {
+      "input": "s2713",
+      "pointer": "/condition_scopes/1",
+      "value_sha256": "2d5e8ec907911225b7e944827ba287f4a985720969a0152c4009c44a716239ae"
+    },
+    "E087": {
+      "input": "s2713",
+      "pointer": "/semantic_controls/8",
+      "value_sha256": "56f18416decc7a10d8858e7ffcc62888b8ec73f760ba248bd1898557aa264a5a"
+    },
+    "E088": {
+      "input": "s2713",
+      "pointer": "/literal_comparison_rows/9",
+      "value_sha256": "fe22b1823e741744508c107af9c8dfa709c86012740b004b21b7e6cc2e70143f"
+    },
+    "E089": {
+      "input": "s2713",
+      "pointer": "/condition_scopes/4",
+      "value_sha256": "12b39b3a61ed55b0df81ec242c890a1a90b048d831a5f0fcae16b460da8a5ff1"
+    },
+    "E090": {
+      "input": "s2714",
+      "pointer": "/condition_scopes/1",
+      "value_sha256": "907405f606b35227d259cbb4654a83418312a36685f021fe66c2002dbef3f5ea"
+    },
+    "E091": {
+      "input": "s2712",
+      "pointer": "/condition_scopes/2",
+      "value_sha256": "9a9ac641016b0531060ca1dc510cbe515fe4c20ce074e5ce0c8977e899669e60"
+    },
+    "E092": {
+      "input": "s2713",
+      "pointer": "/condition_scopes/2",
+      "value_sha256": "f8d2269f7b2cca8770dab5223a5997c227fc4548a264c6cdec371848bc360fb0"
+    },
+    "E093": {
+      "input": "s2713",
+      "pointer": "/semantic_controls/9",
+      "value_sha256": "b2e6217564ef74706e2f327448449ea87cf009971b213291cef0c401d8768301"
+    },
+    "E094": {
+      "input": "s2713",
+      "pointer": "/condition_scopes/3",
+      "value_sha256": "928cfa0296c3365336b9af2f5795cec000900bb366596926f02907bc9bfa3095"
+    },
+    "E095": {
+      "input": "s2714",
+      "pointer": "/semantic_controls/7",
+      "value_sha256": "7fabb785dc2162ed1c2dd6bdcac6afc6d4ebc45895fb501463b204043e6e9061"
+    },
+    "E096": {
+      "input": "s2715",
+      "pointer": "/semantic_controls/3",
+      "value_sha256": "11219d710f6d01be81bc1b9999705f69c46804fd2b9f80ec696e52d8bd238fcd"
+    },
+    "E097": {
+      "input": "s2715",
+      "pointer": "/semantic_controls/4",
+      "value_sha256": "efe0e79d52295fe51d2cb3b736f2eea222f7dd405aca7d5dc5cd2e2df6b3a8a4"
+    },
+    "E098": {
+      "input": "s2713",
+      "pointer": "/semantic_controls/11",
+      "value_sha256": "786193a19d8e36ca33d2701974b75795691a78abea1adaacd6745137e32413e3"
+    },
+    "E099": {
+      "input": "s2715",
+      "pointer": "/semantic_controls/6",
+      "value_sha256": "07b425d2444a9d672712ab7d80b5808d76a885f4b513fbb1fb9e9b82583d0747"
+    },
+    "E100": {
+      "input": "s2715",
+      "pointer": "/semantic_controls/1",
+      "value_sha256": "f0336a9e997667bda12a7f71aeb75f28114e59060a232cc16ea4bd1c2da4d97c"
+    },
+    "E101": {
+      "input": "s2715",
+      "pointer": "/semantic_controls/11",
+      "value_sha256": "6516b21fd913fa4f60f26c5030db4e1c309d0b74d93c92b3cde11c43e8d5ba43"
+    },
+    "E102": {
+      "input": "s2712",
+      "pointer": "/verification/comparison_projection/records/0/day",
+      "value_sha256": "3336a7e1d1226a69f0e6b9236afdbe0aa7a9fc5b7a8c64ad80d236d4da0f075f"
+    },
+    "E103": {
+      "input": "s2712",
+      "pointer": "/verification/comparison_projection/records/0/source_order",
+      "value_sha256": "134c3219e834b0a70890508bae84dc0b0f78e39948f97bf305240b99a71965b0"
+    },
+    "E104": {
+      "input": "s2712",
+      "pointer": "/verification/comparison_projection/records/0/normal_void_branches",
+      "value_sha256": "2346a94337aa7969f13be49bdc35fceb4e100ea562a55963626b468fe5d86102"
+    },
+    "E105": {
+      "input": "s2712",
+      "pointer": "/verification/comparison_projection/records/0/transmission_branch_void",
+      "value_sha256": "790335b54e2a46c5907b92dd7fe42d6d6690baf2008fad51ba3a645a31501623"
+    },
+    "E106": {
+      "input": "s2712",
+      "pointer": "/verification/comparison_projection/records/0/conditional_plate",
+      "value_sha256": "83407ad9182ffb47244f9e86c79fbfbe33a86f71aa3f5442babeaf9dd5417871"
+    },
+    "E107": {
+      "input": "s2712",
+      "pointer": "/computation_input/records/0/upper_constraint/branch",
+      "value_sha256": "847ae1d7d25f08ba6f82bab1c387e8318d2c8250689a713936c3a4c09deafd25"
+    },
+    "E108": {
+      "input": "s2712",
+      "pointer": "/computation_input/records/0",
+      "value_sha256": "fae7a94020c9e309434d7d9cfd4829999198df87a493bd28056ec82563d9ddbd"
+    },
+    "E109": {
+      "input": "s2712",
+      "pointer": "/verification/comparison_projection/records/0",
+      "value_sha256": "0b86531608240a36efc273856f470f6ab088c7b32558d757e1cbb17c71a5dc70"
+    },
+    "E110": {
+      "input": "s2713",
+      "pointer": "/verification/comparison_projection/new_candidate/day",
+      "value_sha256": "3336a7e1d1226a69f0e6b9236afdbe0aa7a9fc5b7a8c64ad80d236d4da0f075f"
+    },
+    "E111": {
+      "input": "s2713",
+      "pointer": "/verification/comparison_projection/new_candidate/source_order",
+      "value_sha256": "b7b56d944fe1157da1c74a14eefd2d9358f88f554a0b13164ebdc5b548cfce10"
+    },
+    "E112": {
+      "input": "s2713",
+      "pointer": "/verification/comparison_projection/new_candidate/normal_void_branches",
+      "value_sha256": "2346a94337aa7969f13be49bdc35fceb4e100ea562a55963626b468fe5d86102"
+    },
+    "E113": {
+      "input": "s2713",
+      "pointer": "/verification/comparison_projection/new_candidate/transmission_branch_void",
+      "value_sha256": "e152bffc57f8fed275785f19690496f07c796ae2d594b49375ea40f518da5667"
+    },
+    "E114": {
+      "input": "s2713",
+      "pointer": "/verification/comparison_projection/new_candidate/conditional_plate",
+      "value_sha256": "e325e2a183367da09325c5cc568d811bd57dd25ea5ee33c37ec9b1b484c1fd2a"
+    },
+    "E115": {
+      "input": "s2713",
+      "pointer": "/comparison_input/new_candidate/given_upper",
+      "value_sha256": "847ae1d7d25f08ba6f82bab1c387e8318d2c8250689a713936c3a4c09deafd25"
+    },
+    "E116": {
+      "input": "s2713",
+      "pointer": "/verification/comparison_projection/new_candidate",
+      "value_sha256": "a5ffe682c26d426056dce755e6ebda47919113ee7afece3425819b2715fea281"
+    },
+    "E117": {
+      "input": "s2712",
+      "pointer": "/verification/comparison_projection/records/1/day",
+      "value_sha256": "fbee12d2a846f72824c875421e13c453fa2ed492996b762bbb56d14c4c2df8a4"
+    },
+    "E118": {
+      "input": "s2712",
+      "pointer": "/verification/comparison_projection/records/1/source_order",
+      "value_sha256": "ecfd5fe65142f7e248d161e02dd684bf25f8e0d74dcff2447eabc4b0eb074c63"
+    },
+    "E119": {
+      "input": "s2712",
+      "pointer": "/verification/comparison_projection/records/1/normal_void_branches",
+      "value_sha256": "eca2a84fd991ad706ba3437d7f9f7b983f660accbab6efee98a75a0461058da9"
+    },
+    "E120": {
+      "input": "s2712",
+      "pointer": "/verification/comparison_projection/records/1/transmission_branch_void",
+      "value_sha256": "1b2008461df8f2170b3ceeeaf888c58a3c9bdcdd803c96b42cbfa16ee61801c6"
+    },
+    "E121": {
+      "input": "s2712",
+      "pointer": "/verification/comparison_projection/records/1/conditional_plate",
+      "value_sha256": "26917dc9137f79307a8a3754e9402bc374813f7eff184de3f0790a0ecb045538"
+    },
+    "E122": {
+      "input": "s2712",
+      "pointer": "/computation_input/records/1/upper_constraint/branch",
+      "value_sha256": "d879d6695333739b005b533c63d48e6de9205103d00e6e14fffa4721d955b44c"
+    },
+    "E123": {
+      "input": "s2712",
+      "pointer": "/computation_input/records/1",
+      "value_sha256": "7c257a2f716dabe71f1307cec2e756d53caed055052a54771b6f2585124e1f27"
+    },
+    "E124": {
+      "input": "s2712",
+      "pointer": "/verification/comparison_projection/records/1",
+      "value_sha256": "1ee676f62dd0555d2c172ae3d4fb13e34a09052abaa6da4a1781906d29f1b895"
+    },
+    "E125": {
+      "input": "s2712",
+      "pointer": "/verification/comparison_projection/records/2/day",
+      "value_sha256": "bee11beaabe8828c300966d13539171f4c7bd132e51797a9551f02d7fa0036e0"
+    },
+    "E126": {
+      "input": "s2712",
+      "pointer": "/verification/comparison_projection/records/2/source_order",
+      "value_sha256": "eb5a5cc252422d3c1ac7643d73f0a12005fb40eed86a036a0e358d92b426f5a1"
+    },
+    "E127": {
+      "input": "s2712",
+      "pointer": "/verification/comparison_projection/records/2/normal_void_branches",
+      "value_sha256": "35eb73a92e18487050fd807dce3b09438ef9ba886fa2129bc80d556d0afb103e"
+    },
+    "E128": {
+      "input": "s2712",
+      "pointer": "/verification/comparison_projection/records/2/transmission_branch_void",
+      "value_sha256": "790335b54e2a46c5907b92dd7fe42d6d6690baf2008fad51ba3a645a31501623"
+    },
+    "E129": {
+      "input": "s2712",
+      "pointer": "/verification/comparison_projection/records/2/conditional_plate",
+      "value_sha256": "6f7c1d3c4765202681b416d83fc912f02cbfdd8b1d1bb57315852fdc826b54c2"
+    },
+    "E130": {
+      "input": "s2712",
+      "pointer": "/computation_input/records/2/upper_constraint",
+      "value_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+    },
+    "E131": {
+      "input": "s2712",
+      "pointer": "/computation_input/records/2",
+      "value_sha256": "c221d8b6dbab0e0c57405bdb2289623627dd6a22431f404c639bddb18e78e41e"
+    },
+    "E132": {
+      "input": "s2714",
+      "pointer": "/verification/comparison_projection/new_candidates/0/day",
+      "value_sha256": "bee11beaabe8828c300966d13539171f4c7bd132e51797a9551f02d7fa0036e0"
+    },
+    "E133": {
+      "input": "s2714",
+      "pointer": "/verification/comparison_projection/new_candidates/0/source_order",
+      "value_sha256": "0a148f73309c6cb05859ece136d819a51962d226a683da40afe6852e063ec4b7"
+    },
+    "E134": {
+      "input": "s2714",
+      "pointer": "/verification/comparison_projection/new_candidates/0/normal_void_branches",
+      "value_sha256": "35eb73a92e18487050fd807dce3b09438ef9ba886fa2129bc80d556d0afb103e"
+    },
+    "E135": {
+      "input": "s2714",
+      "pointer": "/verification/comparison_projection/new_candidates/0/transmission_branch_void",
+      "value_sha256": "e152bffc57f8fed275785f19690496f07c796ae2d594b49375ea40f518da5667"
+    },
+    "E136": {
+      "input": "s2714",
+      "pointer": "/verification/comparison_projection/new_candidates/0/conditional_plate",
+      "value_sha256": "e49a26b35f30a65c575be8c3b9905c2b17a2ab7d29a656ea5d68bd94712a7c9f"
+    },
+    "E137": {
+      "input": "s2714",
+      "pointer": "/comparison_input/new_candidates/0/given_upper",
+      "value_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+    },
+    "E138": {
+      "input": "s2714",
+      "pointer": "/verification/comparison_projection/new_candidates/0/literal_middle_check",
+      "value_sha256": "666789e950a6cf741d4a21a0d9190e60924c28e8512db78c8a582cd6aa5052dc"
+    },
+    "E139": {
+      "input": "s2714",
+      "pointer": "/comparison_input/new_candidates/0",
+      "value_sha256": "1487902bd7c3c891eac5842273c1d4e56fdcf720c433c1ae88dc6191068b7aa4"
+    },
+    "E140": {
+      "input": "s2714",
+      "pointer": "/verification/comparison_projection/new_candidates/0",
+      "value_sha256": "1a30ee9562f555463041d0f6bee399de6b273ea443699a2186dcb879b7328296"
+    },
+    "E141": {
+      "input": "s2714",
+      "pointer": "/verification/comparison_projection/new_candidates/1/day",
+      "value_sha256": "ae22d6ff00ab825e4697fe290ee89c7767f35e2655ae13037bb68a9d118888bf"
+    },
+    "E142": {
+      "input": "s2714",
+      "pointer": "/verification/comparison_projection/new_candidates/1/source_order",
+      "value_sha256": "0b2d2ce458837c83d6b2e610b78a910fc9de6bbbe58e81f47306e0826a7b6c45"
+    },
+    "E143": {
+      "input": "s2714",
+      "pointer": "/verification/comparison_projection/new_candidates/1/normal_void_branches",
+      "value_sha256": "ff9f7abb2c8ef6794aa39b1b953561b95737ef28d09361c06d4c2eafc0bc99d6"
+    },
+    "E144": {
+      "input": "s2714",
+      "pointer": "/verification/comparison_projection/new_candidates/1/transmission_branch_void",
+      "value_sha256": "e152bffc57f8fed275785f19690496f07c796ae2d594b49375ea40f518da5667"
+    },
+    "E145": {
+      "input": "s2714",
+      "pointer": "/verification/comparison_projection/new_candidates/1/conditional_plate",
+      "value_sha256": "1a390556b6eb9b3075f1580446275e07109a4efb6024a687640a97c12e7ffa5d"
+    },
+    "E146": {
+      "input": "s2714",
+      "pointer": "/comparison_input/new_candidates/1/given_upper",
+      "value_sha256": "847ae1d7d25f08ba6f82bab1c387e8318d2c8250689a713936c3a4c09deafd25"
+    },
+    "E147": {
+      "input": "s2714",
+      "pointer": "/verification/comparison_projection/new_candidates/1/literal_middle_check",
+      "value_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+    },
+    "E148": {
+      "input": "s2714",
+      "pointer": "/comparison_input/new_candidates/1",
+      "value_sha256": "f76f8fa4dd7048333b9e72d2d64405902ee9627c92f9e57b58501386117d9167"
+    },
+    "E149": {
+      "input": "s2714",
+      "pointer": "/verification/comparison_projection/new_candidates/1",
+      "value_sha256": "547b6bed7104943acc69141e51ad06e5cf97296bc2801bd47395aad31c94b670"
+    },
+    "E150": {
+      "input": "s2712",
+      "pointer": "/computation_input/conventions",
+      "value_sha256": "655ed2e7ac4f14189a821cb61a3404796f77b936463a8d0b93acd20709596c4d"
+    },
+    "E151": {
+      "input": "s2714",
+      "pointer": "/comparison_input/model_scope",
+      "value_sha256": "5b4011fe96eae0e2afb60b8f4c0e7b13139cebcf5fe1b1152efbb85e4076020e"
+    },
+    "E152": {
+      "input": "s2714",
+      "pointer": "/relation_reuse_by_branch",
+      "value_sha256": "9e217cd47f1dda392beee764a45570da53b6788f254adf6e06b6aebf72e8fe6d"
+    },
+    "E153": {
+      "input": "s2712",
+      "pointer": "/condition_scopes/0",
+      "value_sha256": "fe2c0cae8e2a616ee0e0b67006eb96759a2e27ad10c42cedf4759159909d33bc"
+    },
+    "E154": {
+      "input": "s2712",
+      "pointer": "/condition_scopes/3",
+      "value_sha256": "04960608618a2daeaf6cf613c6b574468e15c84ea5ed19e73a70f1033230bc41"
+    },
+    "E155": {
+      "input": "s2712",
+      "pointer": "/condition_scopes/4",
+      "value_sha256": "1d17a89beaaffc507d0bddc15fb343e9f82688e558c828ab2e292c57d7e823d5"
+    },
+    "E156": {
+      "input": "s2713",
+      "pointer": "/condition_scopes/0",
+      "value_sha256": "4beba824f4f072ae007c53d6ff0621a0d3c350f56967b76bfd4f681888278605"
+    },
+    "E157": {
+      "input": "s2714",
+      "pointer": "/condition_scopes/0",
+      "value_sha256": "586522a4210a0e249c18da81af5d6acaafb00f91f9ca6ffee67f1bde09c8cfd8"
+    },
+    "E158": {
+      "input": "s2712",
+      "pointer": "/verification/comparison_projection/records/0/edges/0",
+      "value_sha256": "699b9b60f3a114f3900a2f52c6ddcfdacb48120eeb33479788dc695f27fb3a0a"
+    },
+    "E159": {
+      "input": "s2712",
+      "pointer": "/verification/comparison_projection/records/0/edges/1",
+      "value_sha256": "06357d28af68bdcb4e82a3513d6429913c86119fa8c9e89dabd0ed1583fed9e6"
+    },
+    "E160": {
+      "input": "s2712",
+      "pointer": "/verification/comparison_projection/records/0/edges/2",
+      "value_sha256": "f79cc4e31fb7a6e62382832f94e67c6997747b39eb32accd4c9bac16ee44b687"
+    },
+    "E161": {
+      "input": "s2712",
+      "pointer": "/verification/comparison_projection/records/1/edges/0",
+      "value_sha256": "e99a7fe38b1d546db69d1fdfc5b469150bba2ba1388167b975359ae689f9ad58"
+    },
+    "E162": {
+      "input": "s2712",
+      "pointer": "/verification/comparison_projection/records/2/set_classification",
+      "value_sha256": "7f0f4f1aa3f6acbc6c1a6c8d54b3417d2cf89d29739211f0ed4f87d8c06c1513"
+    },
+    "E163": {
+      "input": "s2712",
+      "pointer": "/verification/comparison_projection/records/2/edges/0",
+      "value_sha256": "0aaba9e0e47e6b835840f4495f7cb4bc2b87349bc371000c716e9d9984c68d4b"
+    },
+    "E164": {
+      "input": "s2712",
+      "pointer": "/verification/comparison_projection/records/2/edges/2",
+      "value_sha256": "3ce9fa7229f2c0be4ae9e59337a88ab0d776ecd7cf913d570ede47e1b85aa04a"
+    },
+    "E165": {
+      "input": "s2712",
+      "pointer": "/research_records",
+      "value_sha256": "1fccdae35e0d06e953a858c233dd81e6e4e9e953f5b8b8c269fe64e2e1dbac49"
+    },
+    "E166": {
+      "input": "s2714",
+      "pointer": "/comparison_input/new_candidates",
+      "value_sha256": "a3633ea33ce3b31bb6bf36a5e758fbce614684455981915d16b64a3769f23a13"
+    },
+    "E167": {
+      "input": "s2715",
+      "pointer": "/input_admission/new_target_numeric_records",
+      "value_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "E168": {
+      "input": "s2712",
+      "pointer": "/verification/comparison_projection/records",
+      "value_sha256": "a69dbae637f02284a7b580602f46848f450e8babb0b52b2308c4b689614ecdf5"
+    },
+    "E169": {
+      "input": "s2713",
+      "pointer": "/verification/comparison_projection",
+      "value_sha256": "1fdcb54c8cc7be21acfe841ac381a8264cada8b4e5c98d0b0ac33c6aba311bea"
+    },
+    "E170": {
+      "input": "s2714",
+      "pointer": "/verification/comparison_projection",
+      "value_sha256": "298300f5fd1eb690789768e07f4ff813cefa6e9037ca21046ef7179632988488"
+    },
+    "E171": {
+      "input": "s2714",
+      "pointer": "/source_case_comparisons",
+      "value_sha256": "0179631f4b2fca34eb1fc1333c0d8b5dad7f52e82f856db20f6911f032efa2b0"
+    },
+    "E172": {
+      "input": "s2712",
+      "pointer": "/condition_scopes",
+      "value_sha256": "b1e2a150396dff4f5866f0b1aa01f35653cfcc8f404de2e85f6b1b6ea3c8cf34"
+    },
+    "E173": {
+      "input": "s2716",
+      "pointer": "/next_package",
+      "value_sha256": "f43c6f304fe6b82f0b3f4e6ff6ad73a098cf9f066b4b7c44770921fbec3ae698"
+    },
+    "E174": {
+      "input": "s2716",
+      "pointer": "/historical_constraints",
+      "value_sha256": "0ed37706086f62bbc75329cd8a96977e3c2f7c9b3abc45b9a325c3a0307ef342"
+    },
+    "E175": {
+      "input": "s2716",
+      "pointer": "/remaining_uncertainties",
+      "value_sha256": "2f887d542696f3e2ff69f0f1d10bd6304c55d2288f8f592fc7c77ad642bd6a5c"
+    },
+    "E176": {
+      "input": "s2715",
+      "pointer": "/unchanged_open_readings",
+      "value_sha256": "1e2147798ee7d6bf3b2a3123a31e4db8783e71dfe07b96a433e620e35119f4c6"
+    },
+    "E177": {
+      "input": "s2712",
+      "pointer": "/verification/comparison_projection/derived_controls/case_3_not_all_members_day_ghost",
+      "value_sha256": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b"
+    },
+    "E178": {
+      "input": "s2713",
+      "pointer": "/semantic_controls/3",
+      "value_sha256": "cbf2b0a179f467964ae99c3efc357f5745561ce649675390f1fe5d751b21b630"
+    },
+    "E179": {
+      "input": "s2712",
+      "pointer": "/research_records/1/fields/upper_branch_void",
+      "value_sha256": "cbad8ed199cad65498a70aeb5a6f0a1e73d7061cf9f5847028fd724d74495ea7"
+    },
+    "E180": {
+      "input": "r2712",
+      "section": "### 4.3 本支旬空与坐地旬空分别记录",
+      "value_sha256": "eef99a95d8c5ee3d0e37b2bf2be632b3747ae12968e5c17b188697fe33e498f5"
+    },
+    "E181": {
+      "input": "s2715",
+      "pointer": "/semantic_controls/5",
+      "value_sha256": "9a4f60f9079ea38c6c6dd9ed711f205fd55365bff9a47779c72927cafc9d8c82"
+    },
+    "E182": {
+      "input": "s2713",
+      "pointer": "/semantic_controls/2",
+      "value_sha256": "787102044630bbbd6d7dcba8f980c3838cc2f3e0fd08ecb130630591efac3c48"
+    },
+    "E183": {
+      "input": "s2712",
+      "pointer": "/verification/comparison_projection/records/0/conditional_plate/compatible",
+      "value_sha256": "fcbcf165908dd18a9e49f7ff27810176db8e9f63b4352213741664245224f8aa"
+    },
+    "E184": {
+      "input": "s2712",
+      "pointer": "/verification/comparison_projection/records/0/conditional_plate/candidate_seats",
+      "value_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+    },
+    "E185": {
+      "input": "s2714",
+      "pointer": "/verification/comparison_projection/new_candidates/0/literal_middle_check/matches",
+      "value_sha256": "fcbcf165908dd18a9e49f7ff27810176db8e9f63b4352213741664245224f8aa"
+    },
+    "E186": {
+      "input": "s2714",
+      "pointer": "/verification/comparison_projection/comparisons/bing_new_both_ends_some_model_void",
+      "value_sha256": "fcbcf165908dd18a9e49f7ff27810176db8e9f63b4352213741664245224f8aa"
+    },
+    "E187": {
+      "input": "s2714",
+      "pointer": "/verification/comparison_projection/comparisons/bing_new_middle_model_solid",
+      "value_sha256": "fcbcf165908dd18a9e49f7ff27810176db8e9f63b4352213741664245224f8aa"
+    },
+    "E188": {
+      "input": "s2714",
+      "pointer": "/verification/comparison_projection/comparisons/older_xinhai_conflict_preserved",
+      "value_sha256": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b"
+    },
+    "E189": {
+      "input": "s2716",
+      "pointer": "/alignment/strict_trim_join_equal",
+      "value_sha256": "fcbcf165908dd18a9e49f7ff27810176db8e9f63b4352213741664245224f8aa"
+    },
+    "E190": {
+      "input": "s2716",
+      "pointer": "/alignment/equal_after_explicit_single_deletion",
+      "value_sha256": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b"
+    },
+    "E191": {
+      "input": "s2714",
+      "pointer": "/adjacent_material",
+      "value_sha256": "ba2b3d8a64104fd269dc6e002b69d7f49994fd20c6930a6207f373896bdf48f6"
+    },
+    "E192": {
+      "input": "s2716",
+      "pointer": "/source_windows/target_core_scope",
+      "value_sha256": "0598248e5b5b9e9009034eacdadd2bd86d79b565be1a69b34a6d3f47e874501a"
+    },
+    "E193": {
+      "input": "s2716",
+      "pointer": "/source_windows/excluded_following_topic",
+      "value_sha256": "9adfac02e456951a9997298ed22b71741fdb66934d05cab7ba3abe3634569b92"
+    }
+  },
+  "three_levels": {
+    "electronic_fact": "固定电子载体中的已记录文字、层次、字段和限定比较；局部句读候选明确标示。",
+    "conditional_model": "在已声明的参照、三支集合关联、通常旬空及固定平移候选约定下，引用既存结果。",
+    "unresolved": "原刻、作者原意、来源链、事件身份、完整条件及现实效验仍需相应证据。"
+  },
+  "evidence_matrix": [
+    {
+      "id": "F01",
+      "level": "electronic_fact",
+      "topic": "载体、篇章与证据等级",
+      "observed_fact": "识典本窗平台标卷三；Libokang与001h吉神窗标卷五，求财复述标卷十；知命书院指南页另属指南来源。五包实际成果是电子录文、显示层和定位的核对，平台卷题不能直接换算纸本卷叶。",
+      "not_established": [
+        "不能将三网站数目计成独立古本数。",
+        "不能由书名、卷题或目录作者标签确定原作者、底本或传承关系。"
+      ],
+      "evidence_refs": [
+        "E001",
+        "E002",
+        "E003",
+        "E004"
+      ]
+    },
+    {
+      "id": "F02",
+      "level": "electronic_fact",
+      "topic": "识典原路由与网页抽取分层",
+      "observed_fact": "识典466—495有30条电子记录：20条type1、9条type2、1条type3。468的鬼两课、494的曰：及480空content/pagePass均须按记录身份保留；普通网页未显示的字不能称原书缺文。",
+      "not_established": [
+        "type2不自动等于作者原注、旁批或正文。",
+        "pagePass不证明已见纸叶、缺页或原书空白。",
+        "不得无标记把独立传。与下一行合成已校原题。"
+      ],
+      "evidence_refs": [
+        "E005",
+        "E006",
+        "E007",
+        "E008",
+        "E009",
+        "E010"
+      ]
+    },
+    {
+      "id": "F03",
+      "level": "electronic_fact",
+      "topic": "辛亥原序按载体分别保存",
+      "observed_fact": "同一吉神主题的辛亥列序，识典为未亥卯，Libokang与001h为未卯亥；这是已记录的电子读数差异。B/C同序只构成共同输入，不替代A旧记录。",
+      "not_established": [
+        "不得以条件模型相容、旧代理012或多数网站同文倒改识典原序。",
+        "源列三支集合相同不等于阶段次序相同。"
+      ],
+      "evidence_refs": [
+        "E011",
+        "E012",
+        "E013"
+      ]
+    },
+    {
+      "id": "F04",
+      "level": "electronic_fact",
+      "topic": "乙亥日期候选与三专原字",
+      "observed_fact": "识典476类型2保存曰干乙亥日。，据此准入乙亥电子候选；B/C连续正文另有乙亥日，且将该例引词写为三专丑戌未。各载体读数与识典候选等级分别保留。",
+      "not_established": [
+        "不能据B/C较连贯的文本把A曰改日、重作句读或提升为纸本已校。",
+        "三专不得静默改三传，也不据这一字串另立三专课。"
+      ],
+      "evidence_refs": [
+        "E014",
+        "E015",
+        "E016",
+        "E017"
+      ]
+    },
+    {
+      "id": "F05",
+      "level": "electronic_fact",
+      "topic": "卷五同文的具体比较操作",
+      "observed_fact": "卷五吉神两格正文，B的p397/p399与C的p59/p60只去各段首尾空白后分别相等；总说须将C题句p57与正文p58显式拼接，才与B的p395相等。",
+      "not_established": [
+        "不能称两页原始字节相同。",
+        "不能抹去C题句独立成段、段尾空白与原DOM摘要差异。",
+        "同文不证明数字来源独立、共同祖本或抄录方向。"
+      ],
+      "evidence_refs": [
+        "E018",
+        "E019",
+        "E020"
+      ]
+    },
+    {
+      "id": "F06",
+      "level": "electronic_fact",
+      "topic": "丙申对应复述保留阶段张力",
+      "observed_fact": "吉神窗丙申列子申辰，求财窗列子辰申，两处仍名指中传申金。若将求财原列顺读为初中末，中项为辰；001h卷十也保留同一列序与称谓。",
+      "not_established": [
+        "只能标对应复述及未决阶段冲突，不能合并为已经证实的同一历史实占。",
+        "不能据此选择改列序、改中传称谓，或归罪于特定作者、底本、抄手或OCR层。"
+      ],
+      "evidence_refs": [
+        "E021",
+        "E022",
+        "E023"
+      ]
+    },
+    {
+      "id": "F07",
+      "level": "electronic_fact",
+      "topic": "辛亥与辛未保持两个源记录",
+      "observed_fact": "Libokang吉神窗辛亥为未卯亥、干上之午，001h卷五有同序支持；Libokang求财窗辛未为卯亥未、干上午。识典辛亥的未亥卯另存。乙亥在所核求财前两说明中未见直接对应。",
+      "not_established": [
+        "不得把辛未校成辛亥或按相同模型码认同一课式。",
+        "乙亥的局部未对应不等于作者删例或全书无例。"
+      ],
+      "evidence_refs": [
+        "E024",
+        "E025",
+        "E026",
+        "E011",
+        "E012",
+        "E013"
+      ]
+    },
+    {
+      "id": "F08",
+      "level": "electronic_fact",
+      "topic": "回指、年命和题目条件保留局部辖域",
+      "observed_fact": "按当前电子语段的就近回指读法，“以上二例”承接辛亥、乙亥。年命制鬼、纳粟求官、丙申后组年命乘日鬼分别保存局部语境；求财短述未重说这些条件，记录为未展开。",
+      "not_established": [
+        "不把以上二例改绑求财丙申、辛未。",
+        "实例年命条件未报告，不能选择有救/无救或已乘日鬼分支。",
+        "纳粟求官仍是复合题目；与制鬼条件的共同前提、例外或评价层关系未定。",
+        "条件未重述不证明取消，也不能无标记自动继承。"
+      ],
+      "evidence_refs": [
+        "E027",
+        "E028",
+        "E029",
+        "E026"
+      ]
+    },
+    {
+      "id": "F09",
+      "level": "electronic_fact",
+      "topic": "原文区、现代解释与网站辅助层分开",
+      "observed_fact": "Libokang的p.t现代译文不进入p.o源文比较；现代译文自称原注也不改变层次。001h的data-py为机器拼音，隐藏注解标签及全站白话进度不证明本章已有配对译文。指南同页84段章文的DOM/载荷副本和另1段网站署记须分账。",
+      "not_established": [
+        "现代译文不能校改原列、补齐特殊行或充作新的古籍见证。",
+        "机器拼音、同页序列化副本、网站署记不增加独立来源或版本。",
+        "源文区标签只证明电子呈现，未确定古籍作者层。"
+      ],
+      "evidence_refs": [
+        "E030",
+        "E031",
+        "E032",
+        "E033",
+        "E034"
+      ]
+    },
+    {
+      "id": "F10",
+      "level": "electronic_fact",
+      "topic": "网站来源自述和历史跳转的限度",
+      "observed_fact": "001h自称取自NiuTrans/Classical-Modern；2713只查过两个固定树的一级目录名称，未定位同书条目，未确认具体书文件。旧明易入口转至Libokang是2713当次观察，旧URL和旧访问事实保留。",
+      "not_established": [
+        "不能把目录名未命中写成语料库不存在本书。",
+        "不能把网站自述写成已核上游书文件、共同修订版或独立转录。",
+        "不能推定历次访问均跳转，或补造HTTP状态码链。"
+      ],
+      "evidence_refs": [
+        "E035",
+        "E036",
+        "E037",
+        "E038"
+      ]
+    },
+    {
+      "id": "F11",
+      "level": "electronic_fact",
+      "topic": "急求、墓字和所得稳定性分别说明",
+      "observed_fact": "指南须急求、粹言墓图谋、求财即得亦不安稳、吉神纵得之亦不安稳分别保留。行动时机与所得稳定性是不同比较维度；墓字及其句法仍待核。",
+      "not_established": [
+        "不得以形近或意义选择把墓改莫、暮或其他字。",
+        "逻辑上可以并存不等于已经证实作者有意调和，也不构成同一源例的相反效验。",
+        "让步/条件措辞不证明实际已经得财或发生灾祸；急求原因和期限不能自行补入。"
+      ],
+      "evidence_refs": [
+        "E039",
+        "E040",
+        "E041"
+      ]
+    },
+    {
+      "id": "F12",
+      "level": "electronic_fact",
+      "topic": "指南导航预期不等于已载目标例",
+      "observed_fact": "指南/24本窗提供歌诀和甲戌、乙巳增补例，未提供所要对照的丙申、辛未两说明。WIT2201只承诺相关歌诀/节界；WIT0818的两增补例不能移接为粹言两例。整页三处辛未串是别例时名或盘项。",
+      "not_established": [
+        "不能据当前目标未见断言网页删改、旧登记错误、整页无案例或全书缺文。",
+        "不能移用增补例人物、断验，或把辛未时/盘项当辛未日输入。",
+        "相邻艰难括注的初中空陷不转移给鬼财险出句。"
+      ],
+      "evidence_refs": [
+        "E042",
+        "E043",
+        "E044",
+        "E045"
+      ]
+    },
+    {
+      "id": "F13",
+      "level": "electronic_fact",
+      "topic": "卷十实链与单一内部空格对齐",
+      "observed_fact": "2716实际经目录进入001h卷十；目标全页p42/p43分别去外侧空白后无分隔拼接为213字符，旧Libokang全页p881为212字符。唯有明示删去拼接串[90,91)的U+0020后才相等，两个源记录不合并。",
+      "not_established": [
+        "不能称trim后全同、两页全文相同或源文已被修订。",
+        "新URL与八项文字字段相合不产生新的数值输入或独立古本。",
+        "未报告的上神是null状态，不能解释为明确没有上神。"
+      ],
+      "evidence_refs": [
+        "E046",
+        "E047",
+        "E048",
+        "E049"
+      ]
+    },
+    {
+      "id": "F14",
+      "level": "electronic_fact",
+      "topic": "空陷原称、坐标与对象层分别记",
+      "observed_fact": "识典原路由“初末空䧟”与同载体静态“空陷”分层；所核求财载体也明载“初末空陷”。源文分别给出整体作鬼和中传申金为财的称谓；其坐标、对象层及相互解释另见模型与待证层。",
+      "not_established": [
+        "同载体䧟/陷差异不直接登记为古本异文。",
+        "原报空陷不能直接等于某个模型空码已相符，更不能由局部候选定义全书空陷。",
+        "整体作鬼不能推出三支逐一皆鬼，也不证明实际合化、取用成立或现实效验。"
+      ],
+      "evidence_refs": [
+        "E050",
+        "E051",
+        "E052",
+        "E053"
+      ]
+    }
+  ],
+  "reused_models": [
+    {
+      "id": "M01",
+      "variant_id": "V-XINHAI-A",
+      "label": "识典吉神窗",
+      "upper_reporting": "干上午",
+      "reading_limit": "列序约束4、4与位置约束8冲突；座位相关值不输出。",
+      "prior_input_ref": "E108",
+      "prior_result_ref": "E109",
+      "view_fields": {
+        "day": "E102",
+        "source_order": "E103",
+        "normal_void_branches": "E104",
+        "transmission_branch_void": "E105",
+        "conditional_plate": "E106",
+        "given_upper_branch": "E107"
+      },
+      "saved_view": {
+        "day": "辛亥",
+        "source_order": [
+          "未",
+          "亥",
+          "卯"
+        ],
+        "normal_void_branches": [
+          "寅",
+          "卯"
+        ],
+        "transmission_branch_void": [
+          false,
+          false,
+          true
+        ],
+        "conditional_plate": {
+          "successive_deltas": [
+            4,
+            4
+          ],
+          "position_delta": 8,
+          "compatible": false,
+          "delta": null,
+          "candidate_seats": null,
+          "seat_void": null,
+          "void_codes": null
+        },
+        "given_upper_branch": "午"
+      },
+      "complete_chart": false,
+      "historical_event_identity_verified": false,
+      "new_numerical_case": false
+    },
+    {
+      "id": "M02",
+      "variant_id": "V-XINHAI-BC",
+      "label": "Libokang／001h吉神窗",
+      "upper_reporting": "干上午",
+      "reading_limit": "同组支的另一原序；不能倒改识典输入。",
+      "prior_input_ref": "E013",
+      "prior_result_ref": "E116",
+      "view_fields": {
+        "day": "E110",
+        "source_order": "E111",
+        "normal_void_branches": "E112",
+        "transmission_branch_void": "E113",
+        "conditional_plate": "E114",
+        "given_upper_branch": "E115"
+      },
+      "saved_view": {
+        "day": "辛亥",
+        "source_order": [
+          "未",
+          "卯",
+          "亥"
+        ],
+        "normal_void_branches": [
+          "寅",
+          "卯"
+        ],
+        "transmission_branch_void": [
+          false,
+          true,
+          false
+        ],
+        "conditional_plate": {
+          "successive_deltas": [
+            8,
+            8
+          ],
+          "position_delta": 8,
+          "compatible": true,
+          "delta": 8,
+          "candidate_seats": [
+            "亥",
+            "未",
+            "卯"
+          ],
+          "seat_void": [
+            false,
+            false,
+            true
+          ],
+          "void_codes": [
+            0,
+            1,
+            2
+          ]
+        },
+        "given_upper_branch": "午"
+      },
+      "complete_chart": false,
+      "historical_event_identity_verified": false,
+      "new_numerical_case": false
+    },
+    {
+      "id": "M03",
+      "variant_id": "V-YIHAI",
+      "label": "识典日期候选；两站另有明确乙亥电子读数",
+      "upper_reporting": "支上申",
+      "reading_limit": "A日期证据等级不由B/C回写；支上申自身旬空，取用后果未决。",
+      "prior_input_ref": "E123",
+      "prior_result_ref": "E124",
+      "view_fields": {
+        "day": "E117",
+        "source_order": "E118",
+        "normal_void_branches": "E119",
+        "transmission_branch_void": "E120",
+        "conditional_plate": "E121",
+        "given_upper_branch": "E122"
+      },
+      "saved_view": {
+        "day": "乙亥",
+        "source_order": [
+          "丑",
+          "戌",
+          "未"
+        ],
+        "normal_void_branches": [
+          "申",
+          "酉"
+        ],
+        "transmission_branch_void": [
+          false,
+          false,
+          false
+        ],
+        "conditional_plate": {
+          "successive_deltas": [
+            9,
+            9
+          ],
+          "position_delta": 9,
+          "compatible": true,
+          "delta": 9,
+          "candidate_seats": [
+            "辰",
+            "丑",
+            "戌"
+          ],
+          "seat_void": [
+            false,
+            false,
+            false
+          ],
+          "void_codes": [
+            0,
+            0,
+            0
+          ]
+        },
+        "given_upper_branch": "申"
+      },
+      "complete_chart": false,
+      "historical_event_identity_verified": false,
+      "new_numerical_case": false
+    },
+    {
+      "id": "M04",
+      "variant_id": "V-BINGSHEN-JISHEN",
+      "label": "吉神窗",
+      "upper_reporting": "本段未报告",
+      "reading_limit": "201只为局部条件解释；未定义全书空陷。",
+      "prior_input_ref": "E131",
+      "prior_result_ref": "E059",
+      "view_fields": {
+        "day": "E125",
+        "source_order": "E126",
+        "normal_void_branches": "E127",
+        "transmission_branch_void": "E128",
+        "conditional_plate": "E129",
+        "given_upper_branch": "E130"
+      },
+      "saved_view": {
+        "day": "丙申",
+        "source_order": [
+          "子",
+          "申",
+          "辰"
+        ],
+        "normal_void_branches": [
+          "辰",
+          "巳"
+        ],
+        "transmission_branch_void": [
+          false,
+          false,
+          true
+        ],
+        "conditional_plate": {
+          "successive_deltas": [
+            8,
+            8
+          ],
+          "position_delta": null,
+          "compatible": true,
+          "delta": 8,
+          "candidate_seats": [
+            "辰",
+            "子",
+            "申"
+          ],
+          "seat_void": [
+            true,
+            false,
+            false
+          ],
+          "void_codes": [
+            2,
+            0,
+            1
+          ]
+        },
+        "given_upper_branch": null
+      },
+      "complete_chart": false,
+      "historical_event_identity_verified": false,
+      "new_numerical_case": false
+    },
+    {
+      "id": "M05",
+      "variant_id": "V-BINGSHEN-QIUCAI",
+      "label": "求财窗",
+      "upper_reporting": "本段未报告",
+      "reading_limit": "列中辰而另称中申；两端空与中间实两项模型判项均false。",
+      "prior_input_ref": "E139",
+      "prior_result_ref": "E140",
+      "view_fields": {
+        "day": "E132",
+        "source_order": "E133",
+        "normal_void_branches": "E134",
+        "transmission_branch_void": "E135",
+        "conditional_plate": "E136",
+        "given_upper_branch": "E137",
+        "literal_middle_check": "E138"
+      },
+      "saved_view": {
+        "day": "丙申",
+        "source_order": [
+          "子",
+          "辰",
+          "申"
+        ],
+        "normal_void_branches": [
+          "辰",
+          "巳"
+        ],
+        "transmission_branch_void": [
+          false,
+          true,
+          false
+        ],
+        "conditional_plate": {
+          "successive_deltas": [
+            4,
+            4
+          ],
+          "position_delta": null,
+          "compatible": true,
+          "delta": 4,
+          "candidate_seats": [
+            "申",
+            "子",
+            "辰"
+          ],
+          "seat_void": [
+            false,
+            false,
+            true
+          ],
+          "void_codes": [
+            0,
+            1,
+            2
+          ]
+        },
+        "given_upper_branch": null,
+        "literal_middle_check": {
+          "declared": "申",
+          "listed_middle": "辰",
+          "matches": false
+        }
+      },
+      "complete_chart": false,
+      "historical_event_identity_verified": false,
+      "new_numerical_case": false
+    },
+    {
+      "id": "M06",
+      "variant_id": "V-XINWEI-QIUCAI",
+      "label": "求财窗",
+      "upper_reporting": "干上午",
+      "reading_limit": "无单称中支检查；与辛亥同码不等于同例。",
+      "prior_input_ref": "E148",
+      "prior_result_ref": "E149",
+      "view_fields": {
+        "day": "E141",
+        "source_order": "E142",
+        "normal_void_branches": "E143",
+        "transmission_branch_void": "E144",
+        "conditional_plate": "E145",
+        "given_upper_branch": "E146",
+        "literal_middle_check": "E147"
+      },
+      "saved_view": {
+        "day": "辛未",
+        "source_order": [
+          "卯",
+          "亥",
+          "未"
+        ],
+        "normal_void_branches": [
+          "戌",
+          "亥"
+        ],
+        "transmission_branch_void": [
+          false,
+          true,
+          false
+        ],
+        "conditional_plate": {
+          "successive_deltas": [
+            8,
+            8
+          ],
+          "position_delta": 8,
+          "compatible": true,
+          "delta": 8,
+          "candidate_seats": [
+            "未",
+            "卯",
+            "亥"
+          ],
+          "seat_void": [
+            false,
+            false,
+            true
+          ],
+          "void_codes": [
+            0,
+            1,
+            2
+          ]
+        },
+        "given_upper_branch": "午",
+        "literal_middle_check": null
+      },
+      "complete_chart": false,
+      "historical_event_identity_verified": false,
+      "new_numerical_case": false
+    }
+  ],
+  "model_convention_refs": [
+    "E150",
+    "E151"
+  ],
+  "reused_relation_refs": {
+    "edge_sets": [
+      "E056",
+      "E057",
+      "E072"
+    ],
+    "stage_rebindings": "E152",
+    "stage_rule": "按支解析既有关系，再绑定新阶段；不把旧第二传的关系直接贴给新第二传。"
+  },
+  "native_condition_refs": [
+    "E153",
+    "E085",
+    "E091",
+    "E154",
+    "E155",
+    "E156",
+    "E086",
+    "E092",
+    "E094",
+    "E089",
+    "E157",
+    "E090"
+  ],
+  "teaching_controls": [
+    {
+      "id": "T01",
+      "level": "conditional_model",
+      "layer_tags": "L1+L2",
+      "term": "传财生鬼",
+      "local_reading": "先识别被原文称为财的三传对象，再看它所生的干上或支上之鬼，以及鬼与日干的关系。辛例和乙例提供两种位置配置。",
+      "boundary": "是本窗角色关系的阅读骨架；不能凭格名就跳到具体占人的既定祸福。",
+      "evidence_refs": [
+        "E054",
+        "E055",
+        "E056",
+        "E057"
+      ]
+    },
+    {
+      "id": "T02",
+      "level": "conditional_model",
+      "layer_tags": "L1+L2",
+      "term": "传鬼化财",
+      "local_reading": "旧丙申窗一方面把三传整体称作鬼，另一方面称中传申金为财，并陈述初末空陷；整体与成员谓词应分别记录。",
+      "boundary": "化字本身不证明五行转化、已经取得财物或取用已获实效；新求财原序另有中位冲突。",
+      "evidence_refs": [
+        "E058",
+        "E059",
+        "E060",
+        "E021"
+      ]
+    },
+    {
+      "id": "T03",
+      "level": "conditional_model",
+      "layer_tags": "L1+L2",
+      "term": "财、鬼与参照对象",
+      "local_reading": "本专题的关系模型以日干为主要参照；同一支相对日干和日支可以出现不同关系。源文原称与模型标签要分别标示。",
+      "boundary": "不增添阴阳筛选、官鬼细分或其他书的日鬼表，不把局部参照扩成全书词典。",
+      "evidence_refs": [
+        "E061",
+        "E062",
+        "E063",
+        "E064"
+      ]
+    },
+    {
+      "id": "T04",
+      "level": "conditional_model",
+      "layer_tags": "L1+L2",
+      "term": "干上、支上",
+      "local_reading": "在本窗中它们标明上神所在位置：辛例为干上午，乙例为支上申；位置不能替代关系计算的参照对象。",
+      "boundary": "支上申不等于以日支为唯一参照；年命上也不能自动借用日干或日支的上神。",
+      "evidence_refs": [
+        "E065",
+        "E066",
+        "E062",
+        "E063",
+        "E067"
+      ]
+    },
+    {
+      "id": "T05",
+      "level": "electronic_fact",
+      "layer_tags": "L1",
+      "term": "三传原序与阶段名指",
+      "local_reading": "原列字串按来源保存；把原列解释为初中末是声明的阶段读法，另称中传申也单独保存。",
+      "boundary": "不能用另称中传申覆盖子辰申的中项辰，亦不能把成员相同视为原序相同。",
+      "evidence_refs": [
+        "E021",
+        "E068",
+        "E023"
+      ]
+    },
+    {
+      "id": "T06",
+      "level": "conditional_model",
+      "layer_tags": "L2",
+      "term": "整体关联与逐支属性",
+      "local_reading": "通常三合集合的元素关联、同本气集合与各支关系是三个不同对象层。辛例集合关联木而逐支关系不同；乙例丑戌未同属土但不是已声明四组三合之一。",
+      "boundary": "不把集合关联写成已实际合化，不造三合土局，不把整体作财或作鬼下分为每支皆财或皆鬼。",
+      "evidence_refs": [
+        "E069",
+        "E070",
+        "E071",
+        "E072",
+        "E054"
+      ]
+    },
+    {
+      "id": "T07",
+      "level": "electronic_fact",
+      "layer_tags": "L1",
+      "term": "初末空䧟／初末空陷",
+      "local_reading": "识典数据层报告初末空䧟，静态显示及其他电子窗口可见空陷；来源所报与后续模型坐标解释分别记。",
+      "boundary": "不把显示层差异立成两个古本异文，不用某一局部模型码定义全书空陷，也不将两课一律等同初末两传。",
+      "evidence_refs": [
+        "E050",
+        "E073",
+        "E074",
+        "E058"
+      ]
+    },
+    {
+      "id": "T08",
+      "level": "conditional_model",
+      "layer_tags": "L2",
+      "term": "通常旬空与本支旬空",
+      "local_reading": "通常旬空是按已给干支日、在声明的六十甲子约定下得到的结果；本支旬空检查给定各支自身是否属于该日空支。",
+      "boundary": "它是旧模型派生值，不能回填为源文明载；乙亥结果仍带特殊行日期候选的证据限制。",
+      "evidence_refs": [
+        "E075",
+        "E015",
+        "E076",
+        "E077"
+      ]
+    },
+    {
+      "id": "T09",
+      "level": "conditional_model",
+      "layer_tags": "L2",
+      "term": "候选坐地与坐地旬空",
+      "local_reading": "旧模型先声明固定平移与连续上神解释，再检查原序和已给位置约束是否相容；相容后才记录候选坐地及其空态。",
+      "boundary": "不是完整排课；若约束冲突就保留null，不靠换序、补字或取另一来源强求唯一盘。",
+      "evidence_refs": [
+        "E078",
+        "E079",
+        "E080"
+      ]
+    },
+    {
+      "id": "T10",
+      "level": "conditional_model",
+      "layer_tags": "L2",
+      "term": "000、012、201等研究码",
+      "local_reading": "旧研究把本支空标记与两倍坐地空标记相加，作为阶段诊断符号；这些码必须随日、具体支、原序与候选坐地读取。",
+      "boundary": "不是古文原称。辛亥与辛未同为012不证明同一课；旧丙申201不能沿阶段编号搬到新原序。",
+      "evidence_refs": [
+        "E081",
+        "E082",
+        "E083",
+        "E084"
+      ]
+    },
+    {
+      "id": "T11",
+      "level": "electronic_fact",
+      "layer_tags": "L1",
+      "term": "年命上制鬼",
+      "local_reading": "前组年命制鬼及方得无咎作为条件式陈述保留；具体例子的年命及上神未报告。",
+      "boundary": "不编码成年与命必须同时满足，不把要、方当已证充分必要条件，也不替实例选有救或无救。",
+      "evidence_refs": [
+        "E085",
+        "E086",
+        "E087"
+      ]
+    },
+    {
+      "id": "T12",
+      "level": "electronic_fact",
+      "layer_tags": "L1",
+      "term": "年命上又乘日鬼",
+      "local_reading": "B/C吉神窗明确有该后组条件；识典仍保留年命又乘、类型2曰：、鬼的分行记录。",
+      "boundary": "新载体明文不能回写识典原字；条件未报告不等于条件为假，也不等于实例已经带鬼。",
+      "evidence_refs": [
+        "E088",
+        "E089",
+        "E064",
+        "E090"
+      ]
+    },
+    {
+      "id": "T13",
+      "level": "unresolved",
+      "layer_tags": "L1+L3",
+      "term": "纳粟求官",
+      "local_reading": "作为前组中的完整复合题目保存，其与年命制鬼的逻辑关系仍未定。",
+      "boundary": "不拆成所有求官皆宜或所有纳粟皆宜，不因句号就定例外，也不因同段就定二条件必须同时成立。",
+      "evidence_refs": [
+        "E091",
+        "E092",
+        "E093"
+      ]
+    },
+    {
+      "id": "T14",
+      "level": "electronic_fact",
+      "layer_tags": "L1",
+      "term": "险得、即得、纵得",
+      "local_reading": "危险中出财是本段评价图景；即得与纵得的原词、条件或让步用法分别保留。",
+      "boundary": "不据这些句式声称实际已经获财、发生危险或效验已证。",
+      "evidence_refs": [
+        "E094",
+        "E095",
+        "E039",
+        "E041"
+      ]
+    },
+    {
+      "id": "T15",
+      "level": "electronic_fact",
+      "layer_tags": "L1",
+      "term": "须急求",
+      "local_reading": "指南目标歌诀有行动紧迫性的措辞，但该六段歌诀窗口没有本轮所需的丙申、辛未日与三传释例。",
+      "boundary": "不把粹言两例补成指南句子的明载实例，不推保证安全获利，也不凭急求修墓字。",
+      "evidence_refs": [
+        "E039",
+        "E042",
+        "E096",
+        "E097"
+      ]
+    },
+    {
+      "id": "T16",
+      "level": "electronic_fact",
+      "layer_tags": "L1",
+      "term": "不安稳与不为财",
+      "local_reading": "不安稳保留为条件性获财的稳定性评价；吉神窗的不为财位于年命又乘日鬼的条件后件，与前句中申为财分层。",
+      "boundary": "后件否定不撤销原称或五行边；未给条件不能反推必得财或必无祸。",
+      "evidence_refs": [
+        "E098",
+        "E089",
+        "E097",
+        "E099"
+      ]
+    },
+    {
+      "id": "T17",
+      "level": "unresolved",
+      "layer_tags": "L1+L3",
+      "term": "电子层、注解层与原影",
+      "local_reading": "平台lineType、p.o、p.t、data-py及增补标签是实际记录层次；须先辨识当前证据来自哪一层。",
+      "boundary": "类型2不自动等于原注，现代译文不补原文，机器拼音和同页载荷不增独立见证，网站来源自述不等于具体底本已核。",
+      "evidence_refs": [
+        "E010",
+        "E030",
+        "E100",
+        "E101",
+        "E032"
+      ]
+    }
+  ],
+  "role_scenes": [
+    {
+      "id": "R01",
+      "title": "辛干财生鬼：先看完整关系链",
+      "teaching_content": "在辛例中，原文的财对象与干上午不是同一对象。既存模型分别记录辛金克木集合、木集合生午火、午火克辛金；三条边不可缩成财直接克日干。",
+      "scope": "角色示意采用2712辛亥记录的既存关系；不表达未亥卯或未卯亥的传序，不选择正确原序。",
+      "nodes": [
+        {
+          "id": "day",
+          "label": "日干辛金",
+          "refs": [
+            "E158"
+          ]
+        },
+        {
+          "id": "group",
+          "label": "三支集合的木关联",
+          "refs": [
+            "E070"
+          ]
+        },
+        {
+          "id": "upper",
+          "label": "干上午火",
+          "refs": [
+            "E065"
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "day",
+          "to": "group",
+          "label": "克：相对日干的财关系",
+          "refs": [
+            "E158"
+          ]
+        },
+        {
+          "from": "group",
+          "to": "upper",
+          "label": "生",
+          "refs": [
+            "E159"
+          ]
+        },
+        {
+          "from": "upper",
+          "to": "day",
+          "label": "克",
+          "refs": [
+            "E160"
+          ]
+        }
+      ],
+      "limit": "整体关联不意味着未、亥、卯逐支皆财；不据链条判具体占人已经遭祸。",
+      "evidence_refs": [
+        "E054",
+        "E056"
+      ]
+    },
+    {
+      "id": "R02",
+      "title": "乙亥位置反例：支上不决定参照",
+      "teaching_content": "既存模型中，丑戌未三个土支分别受乙木所克、分别生支上申金；申金对日干乙木为克，对日支亥水却为生。先说清相对谁，再说何关系。",
+      "scope": "沿用识典乙亥电子候选的证据等级；B/C明载乙亥不回写A类型2身份。",
+      "nodes": [
+        {
+          "id": "day",
+          "label": "日干乙木",
+          "refs": [
+            "E161"
+          ]
+        },
+        {
+          "id": "earth",
+          "label": "丑戌未：三个同本气土支",
+          "refs": [
+            "E071"
+          ]
+        },
+        {
+          "id": "upper",
+          "label": "支上申金",
+          "refs": [
+            "E066"
+          ]
+        },
+        {
+          "id": "branch",
+          "label": "日支亥水",
+          "refs": [
+            "E063"
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "day",
+          "to": "earth",
+          "label": "分别克各土支；非新增合局",
+          "refs": [
+            "E057"
+          ]
+        },
+        {
+          "from": "earth",
+          "to": "upper",
+          "label": "三个土支分别生申金",
+          "refs": [
+            "E057"
+          ]
+        },
+        {
+          "from": "upper",
+          "to": "day",
+          "label": "克日干",
+          "refs": [
+            "E062"
+          ]
+        },
+        {
+          "from": "upper",
+          "to": "branch",
+          "label": "生日支",
+          "refs": [
+            "E063"
+          ]
+        }
+      ],
+      "limit": "图中汇总节点只为阅读三个逐支关系，不把丑戌未立作三合土局；申本支旬空后的取用作用仍未定。",
+      "evidence_refs": [
+        "E015",
+        "E066",
+        "E057"
+      ]
+    },
+    {
+      "id": "R03",
+      "title": "旧丙申鬼化财：整体与成员可以并列记述",
+      "teaching_content": "对旧吉神子申辰记录，模型保存水集合克丙火，同时保存丙火克申金。源文整体作鬼与中申为财属于不同对象层；空陷陈述还须另行核对坐标。",
+      "scope": "本图仅用于旧吉神子申辰，不用图示消除求财子辰申与称中申的冲突。",
+      "nodes": [
+        {
+          "id": "group",
+          "label": "三支集合的水关联",
+          "refs": [
+            "E162"
+          ]
+        },
+        {
+          "id": "day",
+          "label": "日干丙火",
+          "refs": [
+            "E163"
+          ]
+        },
+        {
+          "id": "member",
+          "label": "成员申金；旧原序中项",
+          "refs": [
+            "E126",
+            "E164"
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "group",
+          "to": "day",
+          "label": "克：集合关系",
+          "refs": [
+            "E163"
+          ]
+        },
+        {
+          "from": "day",
+          "to": "member",
+          "label": "克：申金相对丙火为财",
+          "refs": [
+            "E164"
+          ]
+        }
+      ],
+      "limit": "图不表示五行发生转化，不证明空陷通义、实际得财或稳定获利。",
+      "evidence_refs": [
+        "E059",
+        "E050",
+        "E060"
+      ]
+    }
+  ],
+  "learning_order": [
+    {
+      "id": "L01",
+      "title": "先建立四个日名、六条输入变体表",
+      "instruction": "从六条既存结果读取日、原序、已给上神及来源身份；另列乙亥候选等级。不要先挑顺眼的序，也不把同文复见当新例。",
+      "reader_output": "六行输入对照表；注明不是六张完整课或六次历史实占。",
+      "evidence_refs": [
+        "E165",
+        "E013",
+        "E166",
+        "E167",
+        "E049"
+      ]
+    },
+    {
+      "id": "L02",
+      "title": "把源文角色、位置与条件报告拆开",
+      "instruction": "标出财对象、鬼对象、日干参照、干上/支上、年命上；实际未给上神或年命的地方写未报告，不填无。",
+      "reader_output": "角色与位置表，另列源报、未报及候选状态。",
+      "evidence_refs": [
+        "E165",
+        "E027",
+        "E048"
+      ]
+    },
+    {
+      "id": "L03",
+      "title": "读既存有向关系，分别画整体与成员",
+      "instruction": "依已声明模型读取R01—R03；先标谁生谁、谁克谁，再比较整体关联与各支。用乙亥检验位置不等于参照。",
+      "reader_output": "三个有限角色图；每条边附旧结果指针，图不代表传序或效验。",
+      "evidence_refs": [
+        "E150",
+        "E168",
+        "E054"
+      ]
+    },
+    {
+      "id": "L04",
+      "title": "分开源文空陷、本支旬空与候选坐地旬空",
+      "instruction": "先读源报，再读通常旬空约定与条件盘面门槛；对辛亥冲突保留null。只引用已存空态，不重新构造完整课盘。",
+      "reader_output": "按坐标列示的空态表，保留null及证据等级。",
+      "evidence_refs": [
+        "E050",
+        "E150",
+        "E168",
+        "E169"
+      ]
+    },
+    {
+      "id": "L05",
+      "title": "比较改序后哪些字段可以复用",
+      "instruction": "以丙申两序比较阶段与名指中传；按支重绑旧关系，不按旧阶段编号复制。再比较辛亥、辛未同码而不同空支。",
+      "reader_output": "差异清单：原序、阶段、日支、旬空、角色冲突各自分列。",
+      "evidence_refs": [
+        "E152",
+        "E170",
+        "E171"
+      ]
+    },
+    {
+      "id": "L06",
+      "title": "给条件、回指和否定划范围",
+      "instruction": "将以上二例限定在前组；保存年命制鬼、纳粟求官、后组年命乘日鬼及否定后件，不选实际未给条件的分支。",
+      "reader_output": "条件范围表；未知逻辑关系标未定，不编码为执行规则。",
+      "evidence_refs": [
+        "E172",
+        "E027",
+        "E098",
+        "E026"
+      ]
+    },
+    {
+      "id": "L07",
+      "title": "比较行动、危险与稳定性措辞",
+      "instruction": "并排保存须急求、墓图谋、即得、纵得及不安稳；说明指南目标没有相应日与原序，不以歌诀给粹言例增补前提。",
+      "reader_output": "措辞维度表；不写已证调和、相反效验或实际结果。",
+      "evidence_refs": [
+        "E039",
+        "E042",
+        "E040",
+        "E041"
+      ]
+    },
+    {
+      "id": "L08",
+      "title": "用三层结论完成一页学习记录",
+      "instruction": "每项结论注明电子事实、声明模型或待原刻/新材料；引用既有定位和结果，复查是否把未报告写成无、相容写成原文正确、同文写成独立底本。",
+      "reader_output": "可读说明、逐项证据表和未决问题表；不新增预测或重复见证。",
+      "evidence_refs": [
+        "E173",
+        "E174",
+        "E175",
+        "E176"
+      ]
+    }
+  ],
+  "practice_questions": [
+    {
+      "id": "P01",
+      "question": "三传作财或作鬼，是否三个成员都同一关系？",
+      "answer_boundary": "检查集合层与逐支边。辛例、丙例均给出不能下分的实例；乙例三个土支逐支为财不能反向证明所有集合也如此。",
+      "evidence_refs": [
+        "E168",
+        "E177"
+      ]
+    },
+    {
+      "id": "P02",
+      "question": "支上申为何可克乙而生亥？",
+      "answer_boundary": "支上是位置；乙与亥是两个参照对象。先写出关系两端，再读取旧模型边。",
+      "evidence_refs": [
+        "E062",
+        "E063"
+      ]
+    },
+    {
+      "id": "P03",
+      "question": "初末空陷是否已经说明两端本支均旬空？",
+      "answer_boundary": "没有。旧丙申源文已报空陷，但既存模型201分别涉及坐地空和本支空；两课与初末两传也不能在全书中画等号。",
+      "evidence_refs": [
+        "E050",
+        "E059",
+        "E058"
+      ]
+    },
+    {
+      "id": "P04",
+      "question": "能否用相容的辛亥序覆盖另一序？",
+      "answer_boundary": "不能。D4/D8冲突是声明模型对某输入的结果；另一原序相容不证明前者原刻必误。",
+      "evidence_refs": [
+        "E169",
+        "E178"
+      ]
+    },
+    {
+      "id": "P05",
+      "question": "子辰申既称中传申，应改哪一处？",
+      "answer_boundary": "本包不选择。先记录按列序中项为辰、另称申的张力，再保存模型结果；原刻及文本传递层仍待证。",
+      "evidence_refs": [
+        "E021",
+        "E138",
+        "E175"
+      ]
+    },
+    {
+      "id": "P06",
+      "question": "申空还能否称克乙？是否据此可判无害？",
+      "answer_boundary": "旧模型的元素关系与支旬空状态可同时为真；文本如何处理空鬼取用未明，不能推出必无害或必有害。",
+      "evidence_refs": [
+        "E179",
+        "E062",
+        "E180"
+      ]
+    },
+    {
+      "id": "P07",
+      "question": "年命制鬼与纳粟求官是AND、OR还是例外？",
+      "answer_boundary": "现有电子句读不足以选择这种逻辑编码；保留复合题目、所属前组及实际条件未报告。",
+      "evidence_refs": [
+        "E085",
+        "E091",
+        "E093"
+      ]
+    },
+    {
+      "id": "P08",
+      "question": "不为财是否否定前文中申为财？",
+      "answer_boundary": "它位于后组年命乘日鬼的条件后件，不能脱离条件改写前句原称或五行方向，也不能由条件未报反推必然无祸。",
+      "evidence_refs": [
+        "E089",
+        "E098"
+      ]
+    },
+    {
+      "id": "P09",
+      "question": "须急求与即得不安稳是否互相矛盾？",
+      "answer_boundary": "行动紧迫性与所得稳定性是不同维度，不能直接当同例相反效验；也不能因此证明作者有意调和。墓图谋仍按原录未定。",
+      "evidence_refs": [
+        "E039",
+        "E097",
+        "E181"
+      ]
+    },
+    {
+      "id": "P10",
+      "question": "两个网站同文，是否提高到两个独立古本？",
+      "answer_boundary": "不能。必须区分载体、同文操作、来源自述和物理底本。2716的分段与内部空格还表明严格相合须先声明处理。",
+      "evidence_refs": [
+        "E182",
+        "E047",
+        "E032",
+        "E175"
+      ]
+    }
+  ],
+  "unresolved_items": [
+    {
+      "id": "U01",
+      "level": "unresolved",
+      "question": "原刻字形、特殊行层次与句读",
+      "status": "PRESERVED_NOT_ADJUDICATED",
+      "needed_evidence": "需对应原刻或可核版影，才能处理曰／日、三专／三传、二合等字与层次；电子类型不能代替版面。",
+      "evidence_refs": [
+        "E010",
+        "E175",
+        "E005",
+        "E006",
+        "E007",
+        "E008",
+        "E009",
+        "E014",
+        "E015",
+        "E016",
+        "E017"
+      ]
+    },
+    {
+      "id": "U02",
+      "level": "unresolved",
+      "question": "辛亥两序的文字优先级与源列含义",
+      "status": "PRESERVED_NOT_ADJUDICATED",
+      "needed_evidence": "需可定位底本、异本或明确传法说明；模型4／8冲突不能决定改哪条原录。",
+      "evidence_refs": [
+        "E011",
+        "E021",
+        "E012",
+        "E013"
+      ]
+    },
+    {
+      "id": "U03",
+      "level": "unresolved",
+      "question": "丙申阶段称谓及空态解释",
+      "status": "PRESERVED_NOT_ADJUDICATED",
+      "needed_evidence": "需新原刻或明确释义证据；保留列中辰／称中申，以及新模型两端空、中间实的false。",
+      "evidence_refs": [
+        "E011",
+        "E021",
+        "E022",
+        "E023",
+        "E050",
+        "E051",
+        "E052",
+        "E053",
+        "E185",
+        "E186",
+        "E187"
+      ]
+    },
+    {
+      "id": "U04",
+      "level": "unresolved",
+      "question": "空䧟／空陷及两课俱空的统一释义",
+      "status": "PRESERVED_NOT_ADJUDICATED",
+      "needed_evidence": "需要跨节明确用例及对应盘面约束；目前局部代理量不足以建立全书统一词义。",
+      "evidence_refs": [
+        "E073",
+        "E151",
+        "E050",
+        "E051",
+        "E052",
+        "E053"
+      ]
+    },
+    {
+      "id": "U05",
+      "level": "unresolved",
+      "question": "年命、纳粟求官与跨节承接",
+      "status": "PRESERVED_NOT_ADJUDICATED",
+      "needed_evidence": "需明确句读、条件连接及具体年命字段；不擅设AND／OR，也不从省略推继承或取消。",
+      "evidence_refs": [
+        "E092",
+        "E028",
+        "E027",
+        "E029",
+        "E026"
+      ]
+    },
+    {
+      "id": "U06",
+      "level": "unresolved",
+      "question": "墓字、急求依据与期限",
+      "status": "PRESERVED_NOT_ADJUDICATED",
+      "needed_evidence": "需原刻或明确校释；当前歌诀没有给出急求期限或专门空亡转换规则。",
+      "evidence_refs": [
+        "E039",
+        "E040",
+        "E041"
+      ]
+    },
+    {
+      "id": "U07",
+      "level": "unresolved",
+      "question": "底本、数字来源链与事件身份",
+      "status": "PRESERVED_NOT_ADJUDICATED",
+      "needed_evidence": "需具体语料文件、版本题记或可核转录链；同文或同模型码均不能完成身份认定。",
+      "evidence_refs": [
+        "E001",
+        "E171",
+        "E175",
+        "E002",
+        "E003",
+        "E004",
+        "E035",
+        "E036",
+        "E037",
+        "E038",
+        "E046",
+        "E047",
+        "E048",
+        "E049"
+      ]
+    },
+    {
+      "id": "U08",
+      "level": "unresolved",
+      "question": "完整课式、实际条件与断验",
+      "status": "PRESERVED_NOT_ADJUDICATED",
+      "needed_evidence": "需完整课式、占事及年命、时点、过程和结果材料；现有研究未作效验验收。",
+      "evidence_refs": [
+        "E165",
+        "E151",
+        "E027",
+        "E028",
+        "E029",
+        "E026",
+        "E042",
+        "E043",
+        "E044",
+        "E045"
+      ]
+    }
+  ],
+  "retained_checks": [
+    {
+      "id": "XINHAI_A_INCOMPATIBLE",
+      "ref": "E183",
+      "expected": false
+    },
+    {
+      "id": "XINHAI_A_SEATS_WITHHELD",
+      "ref": "E184",
+      "expected": null
+    },
+    {
+      "id": "BINGSHEN_LITERAL_MIDDLE_MISMATCH",
+      "ref": "E185",
+      "expected": false
+    },
+    {
+      "id": "BINGSHEN_NEW_ENDS_CHECK",
+      "ref": "E186",
+      "expected": false
+    },
+    {
+      "id": "BINGSHEN_NEW_MIDDLE_CHECK",
+      "ref": "E187",
+      "expected": false
+    },
+    {
+      "id": "XINWEI_MIDDLE_NOT_SEPARATELY_REPORTED",
+      "ref": "E147",
+      "expected": null
+    },
+    {
+      "id": "XINHAI_CONFLICT_STILL_PRESERVED",
+      "ref": "E188",
+      "expected": true
+    },
+    {
+      "id": "VOLUME10_STRICT_JOIN_NOT_EQUAL",
+      "ref": "E189",
+      "expected": false
+    },
+    {
+      "id": "VOLUME10_DECLARED_SPACE_DELETION_EQUAL",
+      "ref": "E190",
+      "expected": true
+    }
+  ],
+  "scope_controls": {
+    "source_sessions": [
+      2712,
+      2713,
+      2714,
+      2715,
+      2716
+    ],
+    "new_source_entries": 0,
+    "new_registry_witnesses": 0,
+    "new_numerical_inputs": [],
+    "numeric_operations": {
+      "day_void": 0,
+      "element_edges": 0,
+      "conditional_plates": 0,
+      "full_charts": 0
+    },
+    "complete_charts_created": 0,
+    "historical_events_verified": 0,
+    "source_order_repaired": false,
+    "source_identities_merged": false,
+    "old_programs_executed": false,
+    "external_source_pages_refetched": false,
+    "source_count_preserved": 678,
+    "witness_count_preserved": 5677,
+    "open_p0_preserved": 189,
+    "historical_frontier": "SESSION-2523/2524",
+    "third_book_and_production_freezes_preserved": true
+  },
+  "independent_review_inputs": {
+    "source_facts": {
+      "path": "source-fact-matrix-2717.json",
+      "sha256": "0b926fbab78f47d2bc5d3e703cd4e09abd55662512e0727794d1a2405ef80d9d"
+    },
+    "model_reuse": {
+      "path": "model-reuse-map-2717.json",
+      "sha256": "920ac829cc4f253d1242901234e50a5f95cc72d68bfac500e477864c32b56abc"
+    },
+    "teaching_boundaries": {
+      "path": "teaching-boundaries-2717.json",
+      "sha256": "f18034555cfaaaf1ec95cab1ab4e2d956b13a1000b92a0b32683e252781bd0fe"
+    }
+  },
+  "next_package": {
+    "topic": "粹言卷十绝财说明：原称、位置参照与输入准入",
+    "entry": "复用2716固定001h卷十p43，起于已存零基码点77的绝财也结；复用2713固定Libokang p881作同段电子比较。",
+    "endpoint": "新核说明止于下一并列财法财爻入墓之前；终点须实际核源段后固定，不先猜字符区间或纸叶号。",
+    "tasks": [
+      "固定新子窗口的原词、句读、左右边界和两载体分段；保留也/了等候选字面问题，不据意义校字。",
+      "分别记录所给日干组或日期、财支、上下位置、绝乡参照及论断条件；先决定源字段能否准入，不补成完整课盘。",
+      "复用旧指南全节研读作为去重背景，保持另书歌诀与粹言此说明身份分开。",
+      "仅对真正新增且足够明确的输入追加必要检查；材料不足则形成可复核的未定表。",
+      "验收到短段证据表、参照与条件边界、必要输入检查或明确不准入、独立审阅、去重处置及同提交验收。"
+    ],
+    "reuse_completed_work": [
+      "目录实链与完整快照",
+      "财鬼前两例对齐及旧结果",
+      "指南求财全节研读"
+    ],
+    "excluded_expansion": [
+      "财爻入墓与初财末克后续论法",
+      "无新入口的原影或语料目录失败路径"
+    ]
+  },
+  "next_scope_deduplication": {
+    "scope": "BOUNDED_LOCAL_EXISTING_RECORD_SEARCH_ONLY",
+    "baseline_commit": "99191c5d5862556c5b8f9bfc6098a0a2dc821495",
+    "conclusion": "本次有界检索未检出粹言卷十绝财也结具体说明的专门完整验收；已有指南求财全节读过绝财主题，且粹言该整段已固定摘要并明确划作前包排除区，不能称首次发现原句或材料。",
+    "already_covered": [
+      {
+        "scope": "指南求财全节及原印/录文比较",
+        "sessions": [
+          644,
+          645,
+          655,
+          944
+        ],
+        "limit": "已涉及绝财词目和财务角色/作用域；不等于粹言该定义及相邻日干组说明已完成专题核读。"
+      },
+      {
+        "scope": "粹言Libokang全页p881整体定位及完整段摘要",
+        "session": 2714,
+        "witness": "DLR-WIT-5675",
+        "json_pointer": "/adjacent_material",
+        "limit": "绝财、财爻入墓、初财末克列为相邻材料，numerical_admission=false。"
+      },
+      {
+        "scope": "001h卷十全页p43整体定位与旧p881对齐",
+        "session": 2716,
+        "witness": "DLR-WIT-5677",
+        "json_pointers": [
+          "/source_windows/target_core_scope",
+          "/source_windows/excluded_following_topic"
+        ],
+        "limit": "仅[0,77)两财鬼例为目标；绝财也结起点77，明确未准入其后主题及新数字输入。"
+      }
+    ],
+    "evidence_files": [
+      {
+        "path": "study/SESSION-0644-GUIDE-VOL3-OFFICIAL-REVIEW-AND-P15-WEALTH-R1.md",
+        "sha256": "95967426b7f7e459a29ec3e688dfecb5427d7cfadd08d97613af6f38903d08a5"
+      },
+      {
+        "path": "study/SESSION-0645-GUIDE-VOL3-WEALTH-REVIEW-AND-PP15-16-TRADE-R1.md",
+        "sha256": "4a009473d40d31fc830676793ea7dd78d5008855b25bbf2cca1c7d434a5e619f"
+      },
+      {
+        "path": "study/SESSION-0655-GUIDE-VOL3-SECOND-CYCLE-PP13-16-SOCIAL-DOMAINS-R1.md",
+        "sha256": "51e0412a4af95c32e1cde8f02aa0f68721c337b11346282e64c4bf5b97579517"
+      },
+      {
+        "path": "study/SESSION-0944-GUIDE-WHOLE-BOOK-ORIGINAL-REVIEW-VOL3-PP13-16-R1.md",
+        "sha256": "8a8a58b1c72a3eceb8a5afa3bb6c1a4abd404dbbd4df288dfb0691f17cb09fda"
+      },
+      {
+        "path": "study/data/wealth-ghost-cross-section-role-audit-2714-r1.json",
+        "sha256": "8deadbec84d823e4990799a3522a758fc18b8b3b28d038f8b9befde7496a0124"
+      },
+      {
+        "path": "study/data/cuiyan-volume10-alignment-and-reuse-2716-r1.json",
+        "sha256": "0a37f785e9979273f3d51c7724d66725b0768f3cbc0094c04cb1130a0509e8ea"
+      }
+    ],
+    "evidence_refs": [
+      "E191",
+      "E192",
+      "E193"
+    ]
+  },
+  "verification": {
+    "reference_projection": {
+      "schema": "DALIUREN-WEALTH-GHOST-SYNTHESIS-REFERENCE-CHECK-2717-R1",
+      "pinned_input_files": 10,
+      "next_scope_evidence_files": 6,
+      "unique_reference_targets": 193,
+      "reference_uses_checked": 353,
+      "all_reference_targets_resolved": true,
+      "source_fact_rows": 14,
+      "teaching_controls": 17,
+      "unresolved_items": 8,
+      "input_variants_reused": 6,
+      "day_names": 4,
+      "old_relation_edges_indexed": 18,
+      "old_stage_rebindings_indexed": 6,
+      "model_projection": [
+        {
+          "id": "M01",
+          "old_result_id": "CY-2712-01",
+          "old_result_sha256": "0b86531608240a36efc273856f470f6ab088c7b32558d757e1cbb17c71a5dc70",
+          "view": {
+            "day": "辛亥",
+            "source_order": [
+              "未",
+              "亥",
+              "卯"
+            ],
+            "normal_void_branches": [
+              "寅",
+              "卯"
+            ],
+            "transmission_branch_void": [
+              false,
+              false,
+              true
+            ],
+            "conditional_plate": {
+              "successive_deltas": [
+                4,
+                4
+              ],
+              "position_delta": 8,
+              "compatible": false,
+              "delta": null,
+              "candidate_seats": null,
+              "seat_void": null,
+              "void_codes": null
+            },
+            "given_upper_branch": "午"
+          }
+        },
+        {
+          "id": "M02",
+          "old_result_id": "XINHAI-LIBOKANG-001H-2713",
+          "old_result_sha256": "a5ffe682c26d426056dce755e6ebda47919113ee7afece3425819b2715fea281",
+          "view": {
+            "day": "辛亥",
+            "source_order": [
+              "未",
+              "卯",
+              "亥"
+            ],
+            "normal_void_branches": [
+              "寅",
+              "卯"
+            ],
+            "transmission_branch_void": [
+              false,
+              true,
+              false
+            ],
+            "conditional_plate": {
+              "successive_deltas": [
+                8,
+                8
+              ],
+              "position_delta": 8,
+              "compatible": true,
+              "delta": 8,
+              "candidate_seats": [
+                "亥",
+                "未",
+                "卯"
+              ],
+              "seat_void": [
+                false,
+                false,
+                true
+              ],
+              "void_codes": [
+                0,
+                1,
+                2
+              ]
+            },
+            "given_upper_branch": "午"
+          }
+        },
+        {
+          "id": "M03",
+          "old_result_id": "CY-2712-02",
+          "old_result_sha256": "1ee676f62dd0555d2c172ae3d4fb13e34a09052abaa6da4a1781906d29f1b895",
+          "view": {
+            "day": "乙亥",
+            "source_order": [
+              "丑",
+              "戌",
+              "未"
+            ],
+            "normal_void_branches": [
+              "申",
+              "酉"
+            ],
+            "transmission_branch_void": [
+              false,
+              false,
+              false
+            ],
+            "conditional_plate": {
+              "successive_deltas": [
+                9,
+                9
+              ],
+              "position_delta": 9,
+              "compatible": true,
+              "delta": 9,
+              "candidate_seats": [
+                "辰",
+                "丑",
+                "戌"
+              ],
+              "seat_void": [
+                false,
+                false,
+                false
+              ],
+              "void_codes": [
+                0,
+                0,
+                0
+              ]
+            },
+            "given_upper_branch": "申"
+          }
+        },
+        {
+          "id": "M04",
+          "old_result_id": "CY-2712-03",
+          "old_result_sha256": "decb5deb9e4644efcceabf1b4daac10e882d23773626e9953b20e361b38cb118",
+          "view": {
+            "day": "丙申",
+            "source_order": [
+              "子",
+              "申",
+              "辰"
+            ],
+            "normal_void_branches": [
+              "辰",
+              "巳"
+            ],
+            "transmission_branch_void": [
+              false,
+              false,
+              true
+            ],
+            "conditional_plate": {
+              "successive_deltas": [
+                8,
+                8
+              ],
+              "position_delta": null,
+              "compatible": true,
+              "delta": 8,
+              "candidate_seats": [
+                "辰",
+                "子",
+                "申"
+              ],
+              "seat_void": [
+                true,
+                false,
+                false
+              ],
+              "void_codes": [
+                2,
+                0,
+                1
+              ]
+            },
+            "given_upper_branch": null
+          }
+        },
+        {
+          "id": "M05",
+          "old_result_id": "CY-2714-BINGSHEN",
+          "old_result_sha256": "1a30ee9562f555463041d0f6bee399de6b273ea443699a2186dcb879b7328296",
+          "view": {
+            "day": "丙申",
+            "source_order": [
+              "子",
+              "辰",
+              "申"
+            ],
+            "normal_void_branches": [
+              "辰",
+              "巳"
+            ],
+            "transmission_branch_void": [
+              false,
+              true,
+              false
+            ],
+            "conditional_plate": {
+              "successive_deltas": [
+                4,
+                4
+              ],
+              "position_delta": null,
+              "compatible": true,
+              "delta": 4,
+              "candidate_seats": [
+                "申",
+                "子",
+                "辰"
+              ],
+              "seat_void": [
+                false,
+                false,
+                true
+              ],
+              "void_codes": [
+                0,
+                1,
+                2
+              ]
+            },
+            "given_upper_branch": null,
+            "literal_middle_check": {
+              "declared": "申",
+              "listed_middle": "辰",
+              "matches": false
+            }
+          }
+        },
+        {
+          "id": "M06",
+          "old_result_id": "CY-2714-XINWEI",
+          "old_result_sha256": "547b6bed7104943acc69141e51ad06e5cf97296bc2801bd47395aad31c94b670",
+          "view": {
+            "day": "辛未",
+            "source_order": [
+              "卯",
+              "亥",
+              "未"
+            ],
+            "normal_void_branches": [
+              "戌",
+              "亥"
+            ],
+            "transmission_branch_void": [
+              false,
+              true,
+              false
+            ],
+            "conditional_plate": {
+              "successive_deltas": [
+                8,
+                8
+              ],
+              "position_delta": 8,
+              "compatible": true,
+              "delta": 8,
+              "candidate_seats": [
+                "未",
+                "卯",
+                "亥"
+              ],
+              "seat_void": [
+                false,
+                false,
+                true
+              ],
+              "void_codes": [
+                0,
+                1,
+                2
+              ]
+            },
+            "given_upper_branch": "午",
+            "literal_middle_check": null
+          }
+        }
+      ],
+      "new_numeric_operations": 0,
+      "new_registry_witnesses": 0,
+      "report_claim_ids_present": true,
+      "textual_readings_or_predictive_efficacy_proved": false
+    }
+  }
+}
