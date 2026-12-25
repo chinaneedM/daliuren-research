@@ -1,0 +1,203 @@
+{
+  "schema": "DALIUREN-GHOST-LABEL-SCOPE-CONTROLS-2708-R1",
+  "date": "2026-12-25",
+  "source_file": "study/data/ghost-labels-and-topic-scopes-2708-r1.json",
+  "source_file_sha256": "48d447c287ef1ff6befe75b0aa24bdadb7c12133307d299236100558b2cf0392",
+  "scope": "语义删条件/越层控制，非真实占例、非自动吉凶分类、非新增工程单元测试。",
+  "control_count": 11,
+  "controls": [
+    {
+      "id": "SEM-2708-01",
+      "source_refs": [
+        "TY-C03"
+      ],
+      "change": "只保留主体，替换题目",
+      "input": {
+        "chart_has_ghost": "REPORTED",
+        "role": "官人",
+        "topic": "疾病"
+      },
+      "expected_evidence_status": "NOT_AN_EXPLICIT_ROLE_TOPIC_PAIR_CLASS_EXTENSION_UNDECIDED",
+      "allowed_conclusion": "不能仅凭官人身份援引原列官人占官禄；是否属于之类另待证。",
+      "disallowed_upgrade": "官人所占皆最宜"
+    },
+    {
+      "id": "SEM-2708-02",
+      "source_refs": [
+        "TY-C03"
+      ],
+      "change": "只给题目，不给主体",
+      "input": {
+        "chart_has_ghost": "REPORTED",
+        "role": null,
+        "topic": "官禄"
+      },
+      "expected_evidence_status": "ROLE_NOT_REPORTED",
+      "allowed_conclusion": "原列主体题目配对证据不全，不能补出官人身份。",
+      "disallowed_upgrade": "题目相同即完整命中原列配对"
+    },
+    {
+      "id": "SEM-2708-03",
+      "source_refs": [
+        "TY-C03"
+      ],
+      "change": "删除课中有鬼的背景",
+      "input": {
+        "chart_has_ghost": null,
+        "role": "官人",
+        "topic": "官禄"
+      },
+      "expected_evidence_status": "RELATION_CONTEXT_NOT_REPORTED",
+      "allowed_conclusion": "不能把本条评价改成该身份占该题目的普遍结论。",
+      "disallowed_upgrade": "官人占官禄在任何课中均最宜"
+    },
+    {
+      "id": "SEM-2708-04",
+      "source_refs": [
+        "TY-C02",
+        "TY-C03"
+      ],
+      "change": "有鬼但未给所临位置",
+      "input": {
+        "chart_has_ghost": "REPORTED",
+        "ghost_location": null
+      },
+      "expected_evidence_status": "LOCATION_CLAUSE_NOT_ESTABLISHED",
+      "allowed_conclusion": "不能确认若临所列位置的提示已满足；也不把整张位置表变成后句三类例外的全称必要条件。",
+      "disallowed_upgrade": "课中有鬼就必有官讼，或所有位置必须同时满足"
+    },
+    {
+      "id": "SEM-2708-05",
+      "source_refs": [
+        "TY-C03"
+      ],
+      "change": "把之类改成封闭枚举",
+      "input": {
+        "role_topic_class": "UNREVIEWED_ANALOGY"
+      },
+      "expected_evidence_status": "OPEN_CLASS_MEMBERSHIP_UNDECIDED",
+      "allowed_conclusion": "未列明且未审查的类比保留未判，不能自动归入余或自动增补为适宜类。",
+      "disallowed_upgrade": "不在三组名单等于原文已判大忌"
+    },
+    {
+      "id": "SEM-2708-06",
+      "source_refs": [
+        "TY-C04"
+      ],
+      "change": "删去不得谓，只摘内部官不肆虐",
+      "input": {
+        "retained_fragment": "官不肆虐",
+        "outer_negation_removed": true
+      },
+      "expected_evidence_status": "DECONTEXTUALIZED_REJECTED_SAYING",
+      "allowed_conclusion": "保留原句外层否定与复合说法的层级，不能当作者独立肯定；也不简单翻成官必肆虐。",
+      "disallowed_upgrade": "官这一名称保证无害"
+    },
+    {
+      "id": "SEM-2708-07",
+      "source_refs": [
+        "CY-L536",
+        "CY-L537",
+        "CY-2708-01",
+        "CY-2708-02"
+      ],
+      "change": "把救神资料未给改成确定无救",
+      "input": {
+        "rescue_information": "NOT_REPORTED"
+      },
+      "expected_evidence_status": "ABSENCE_OF_REPORT_IS_NOT_REPORTED_ABSENCE",
+      "allowed_conclusion": "两例只给干支上神，不能据此选取无生我之神的称谓分支。",
+      "disallowed_upgrade": "缺字段自动按无救处理"
+    },
+    {
+      "id": "SEM-2708-08",
+      "source_refs": [
+        "CY-L558",
+        "CY-2708-01",
+        "CY-2708-02"
+      ],
+      "change": "由两种参照算得相同，宣称参照已裁定",
+      "input": {
+        "day_stem_and_branch_same_element_and_polarity": true,
+        "all_four_relation_results_equal": true
+      },
+      "expected_evidence_status": "REFERENCE_UNDERDETERMINED",
+      "allowed_conclusion": "戊辰、丙午两例的干支属性分别相同，不能区分统一取日干与各取所临干支。",
+      "disallowed_upgrade": "结果吻合证明唯一参照对象"
+    },
+    {
+      "id": "SEM-2708-09",
+      "source_refs": [
+        "CY-L538"
+      ],
+      "change": "把正文抽取未见当全部文本无此句，或把类型2定为原书旁注",
+      "input": {
+        "static_extraction_has_old_saying": false,
+        "public_router_record_present": true,
+        "line_type": 2
+      },
+      "expected_evidence_status": "PRESENT_BUT_UNATTRIBUTED_CORRUPT_ELECTRONIC_RECORD",
+      "allowed_conclusion": "保存公开数据层的疑损记录，版式身份、原字和旧说立场仍未定；不以静态未显示抹去它。",
+      "disallowed_upgrade": "全章没有阴阳官鬼文字，或此句已证明作者赞同/反对旧说"
+    },
+    {
+      "id": "SEM-2708-10",
+      "source_refs": [
+        "CY-L536",
+        "CY-L537",
+        "CY-L2129",
+        "TY-C02",
+        "TY-C07"
+      ],
+      "change": "把同章六处参照升级为明示回指、排他范围或跨书同一列表",
+      "input": {
+        "same_chapter_enumeration": [
+          "初",
+          "终",
+          "干",
+          "支",
+          "年",
+          "命"
+        ],
+        "explicit_cross_reference_seen": false,
+        "priority_wording": "大为要紧"
+      },
+      "expected_evidence_status": "SAME_CHAPTER_REFERENCE_CANDIDATE_WITH_SCOPE_LIMITS",
+      "allowed_conclusion": "可用同章六处作解释参照，但不补十件疑损、不直接换成探原列表，也不将重点变成只许这些位置。",
+      "disallowed_upgrade": "六处已被跨书统一，或其他位置一律不用"
+    },
+    {
+      "id": "SEM-2708-11",
+      "source_refs": [
+        "CY-L558",
+        "CY-2708-01",
+        "CY-2708-02"
+      ],
+      "change": "把本格两例的称谓扩成图7全部逐干分配",
+      "input": {
+        "source_case_count": 2,
+        "position_relation_count": 4,
+        "explicit_link_to_figure7": false
+      },
+      "expected_evidence_status": "CONTEXTUAL_USAGE_SUPPORT_NOT_COMPLETE_TABLE_ADJUDICATION",
+      "allowed_conclusion": "新例支持该段称鬼包含异阴阳克制，给宽义成组解释增添同书用例支持；不能回填整张图7或统一全书/跨书定义。",
+      "disallowed_upgrade": "图7每干对应全组支已由原作者明确裁定"
+    }
+  ],
+  "review_state": "PASS",
+  "automated_prediction_output": false,
+  "independent_review_method": "并行代理分别审阅源文与公开数据层、探原原影条件、语义控制与四处关系；不声称外部学术同行评议。",
+  "independent_review_scopes": {
+    "source_and_public_data_layer": "PASS",
+    "tanyuan_image_and_scope": "PASS",
+    "semantic_controls_and_four_relations": "PASS"
+  },
+  "structural_validation": {
+    "source_digest": "PASS",
+    "source_reference_ids": "PASS",
+    "image_and_special_line_hashes": "PASS",
+    "source_cases": 2,
+    "position_relations": 4,
+    "semantic_controls": 11
+  }
+}

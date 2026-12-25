@@ -1,0 +1,507 @@
+{
+  "schema": "DALIUREN-GHOST-LABELS-AND-TOPIC-SCOPES-2708-R1",
+  "date": "2026-12-25",
+  "scope": {
+    "new_sources": 0,
+    "new_image_pages": 0,
+    "new_bounded_electronic_windows": 1,
+    "root_image_reread_pages": [
+      22
+    ],
+    "independent_image_context_pages": [
+      21,
+      22
+    ],
+    "full_120_pair_enumeration_repeated": false,
+    "production_engine_changed": false,
+    "prediction_efficacy_verified": false
+  },
+  "evidence": {
+    "tanyuan": {
+      "source_id": "DLR-SRC-0024",
+      "existing_witness": "DLR-WIT-5658",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/NLC416-12jh005312-44906_大六壬探原.pdf",
+      "carrier_page_count": 188,
+      "volume": "卷下",
+      "target_printed_page": 22,
+      "images": [
+        {
+          "pdf_zero_index": 107,
+          "reader_page": 108,
+          "printed_page": 21,
+          "sha256": "830a6634a527797e3a86b2f5eaaccaabe8f6a46d7e7e4c85d00d00a89b2e4271",
+          "bytes": 125604,
+          "role": "论鬼开头定义",
+          "root_read_this_package": false,
+          "independent_read_this_package": true,
+          "prior_verified_package": "SESSION-2707"
+        },
+        {
+          "pdf_zero_index": 108,
+          "reader_page": 109,
+          "printed_page": 22,
+          "sha256": "813008ff5a9c004cd3fdf8096af382758b846d4f0cd283cc3d20970085a3ba0a",
+          "bytes": 135307,
+          "role": "论鬼续文和按语",
+          "root_read_this_package": true,
+          "independent_read_this_package": true,
+          "prior_verified_package": "SESSION-2707"
+        }
+      ],
+      "column_convention": "只把按语从按字开始的竖列，自右向左编号A1—A7；非书上原列号。",
+      "transcription_level": "简体规范转写，标点为整理；枝、伤食及神/将原顺序保留。",
+      "cross_column_anchors": [
+        {
+          "boundary": "A1/A2",
+          "before": "尤当",
+          "after": "以官讼论"
+        },
+        {
+          "boundary": "A2/A3",
+          "before": "士",
+          "after": "人占科名"
+        },
+        {
+          "boundary": "A3/A4",
+          "before": "肆虐",
+          "after": "也"
+        },
+        {
+          "boundary": "A4/A5",
+          "before": "我生者",
+          "after": "为伤食"
+        },
+        {
+          "boundary": "A5/A6",
+          "before": "占时",
+          "after": "本命"
+        },
+        {
+          "boundary": "A6/A7",
+          "before": "无遁情",
+          "after": "矣"
+        }
+      ]
+    },
+    "cuiyan": {
+      "source_id": "DLR-SRC-0007",
+      "new_witness": "DLR-WIT-5669",
+      "canonical_url": "https://www.shidianguji.com/zh/book/NCL06574A/chapter/1mjycluwkr3t5",
+      "book_id": "NCL06574A",
+      "chapter_id": "1mjycluwkr3t5",
+      "evidence_grade": "ELECTRONIC_TEXT_AND_PUBLIC_ROUTER_DATA_NOT_TARGET_FACSIMILE",
+      "web_extraction_windows": [
+        "L200–205",
+        "L828–831"
+      ],
+      "existing_related_windows": [
+        {
+          "witness": "DLR-WIT-5659",
+          "scope": "同章L9–34德与鬼德，旧窗参照"
+        },
+        {
+          "witness": "DLR-WIT-5552",
+          "scope": "同章L815–831年命与六处，旧窗参照"
+        }
+      ],
+      "same_chapter_witnesses_before_this_package": 13,
+      "dedup_method": "按URL中的bookId/chapterId去重识别，含有/无zh两种公开URL；当前规范URL逐字匹配仅6条。",
+      "public_html_http_status": 200,
+      "public_html_sha256": "f7033a341f403d1a5570a1010e1726ddb6580663a68d4b0fffa4b1e43846bd84",
+      "public_html_bytes": 1066882,
+      "chapter_navigation": {
+        "displayed_name": "六壬粹言卷三",
+        "start_display_page": 135,
+        "end_display_page": 257
+      },
+      "electronic_locators": [
+        {
+          "anchor": "六处有生我之神以化之",
+          "paragraph_id": "7650797707728601114",
+          "paragraph_start_page_id": "7620761744462250024",
+          "paragraph_end_page_id": "7620761744462266408",
+          "electronic_line_id": "536",
+          "electronic_line_utf8_sha256": "eb11555aa8c8081f7082f6402c91058eecd5f1386c652861e6f365209944f3f1"
+        },
+        {
+          "anchor": "六处无生我之神",
+          "paragraph_id": "7650797707728601114",
+          "paragraph_start_page_id": "7620761744462250024",
+          "paragraph_end_page_id": "7620761744462266408",
+          "electronic_line_id": "537",
+          "electronic_line_utf8_sha256": "0e0ecdc176ca78b6852dc55bb402bb06c1f0074908aa6c49c86e2469f28865da"
+        },
+        {
+          "anchor": "旧说阳克阴干",
+          "paragraph_id": "7650797707728601114",
+          "paragraph_start_page_id": "7620761744462250024",
+          "paragraph_end_page_id": "7620761744462266408",
+          "electronic_line_id": "538",
+          "electronic_line_utf8_sha256": "bfcc0613cacc42bbeccd7fddd900d4b216530fb33c424eb798b1c2dae55824c9"
+        },
+        {
+          "anchor": "戊辰日干上卯",
+          "paragraph_id": "7629748799649251337",
+          "paragraph_start_page_id": "7620761744462266408",
+          "paragraph_end_page_id": "7620761744462266408",
+          "electronic_line_id": "558",
+          "electronic_line_utf8_sha256": "3ace7247397cd5844158f8eddc91648b7b6cacc5528ed08d7cf1a75e14ab8270"
+        },
+        {
+          "anchor": "初终、干支、年命六处",
+          "paragraph_id": "7650797710936866867",
+          "paragraph_start_page_id": "7620761744466329640",
+          "paragraph_end_page_id": "7620761744466346024",
+          "electronic_line_id": "2129",
+          "electronic_line_utf8_sha256": "816c88ab1ded61f944b6a6c219b49d441a5fbba82087b82feab4a8e44c5b266b"
+        }
+      ],
+      "paper_folio": null,
+      "target_original_image_obtained": false,
+      "metadata_scope": "显示页、pageId与电子lineId均不等于已验纸叶号；只解析公开HTML的JSON，不执行页面脚本；原HTML、签名图片URL和整章文本不入库。"
+    }
+  },
+  "cuiyan_claims": {
+    "five_element_groups": [
+      {
+        "day_stems": [
+          "甲",
+          "乙"
+        ],
+        "overcoming_element": "金"
+      },
+      {
+        "day_stems": [
+          "丙",
+          "丁"
+        ],
+        "overcoming_element": "水"
+      },
+      {
+        "day_stems": [
+          "戊",
+          "己"
+        ],
+        "overcoming_element": "木"
+      },
+      {
+        "day_stems": [
+          "庚",
+          "辛"
+        ],
+        "overcoming_element": "火"
+      },
+      {
+        "day_stems": [
+          "壬",
+          "癸"
+        ],
+        "overcoming_element": "土"
+      }
+    ],
+    "contextual_labels": [
+      {
+        "electronic_line_id": "536",
+        "context": "课见鬼贼",
+        "condition": "六处有生我之神以化之",
+        "source_label": "官"
+      },
+      {
+        "electronic_line_id": "537",
+        "context": "课见鬼贼",
+        "condition": "六处无生我之神",
+        "source_label": "鬼"
+      }
+    ],
+    "condition_data_states": [
+      "EXPLICITLY_REPORTED_PRESENT",
+      "EXPLICITLY_REPORTED_ABSENT",
+      "NOT_REPORTED"
+    ],
+    "missing_data_rule": "这两个称谓条件是源文陈述；源例没有交代救神时记NOT_REPORTED，不能默认满足无救分支。",
+    "six_places_reference": {
+      "existing_witness": "DLR-WIT-5552",
+      "web_line": "L831",
+      "electronic_line_id": "2129",
+      "literal_groups": [
+        "初终",
+        "干支",
+        "年命"
+      ],
+      "literal_six_terms": [
+        "初",
+        "终",
+        "干",
+        "支",
+        "年",
+        "命"
+      ],
+      "binding_to_lines_536_537": "SAME_CHAPTER_SUPPORTED_CANDIDATE_NOT_EXPLICIT_CROSS_REFERENCE",
+      "priority_wording_not_exclusive_domain": true,
+      "preceding_ten_items_text_has_corruption": true,
+      "no_silent_repair": [
+        "不补写十件疑损录文",
+        "不自行加入中传",
+        "不以探原位置列项替换",
+        "不把大为要紧改为只许六处"
+      ]
+    },
+    "special_line_candidate": {
+      "paragraph_id": "7650797707728601114",
+      "electronic_line_id": "538",
+      "line_type": 2,
+      "logic_sentence_id": "0",
+      "margin_note_id_list": null,
+      "raw_text": "旧说阳克阴干，阴克阳干，日官克阳干，阴克阴干，曰鬼当未的囗阳。",
+      "raw_text_sha256": "bfcc0613cacc42bbeccd7fddd900d4b216530fb33c424eb798b1c2dae55824c9",
+      "observed_layer": "PUBLIC_ROUTER_DATA",
+      "static_html_body_exact_old_saying_match": false,
+      "neighboring_body_text_present": true,
+      "web_extraction_L203_contains_this_line": false,
+      "interactive_browser_display_tested": false,
+      "source_layout_class": "UNKNOWN",
+      "author_or_note_writer": "UNKNOWN",
+      "stance_toward_old_saying": "UNDETERMINED_FROM_CORRUPT_TEXT",
+      "silent_character_corrections_applied": false,
+      "limit": "只能确定lineType=2与邻行1不同。不能直接称原书旁注、小字、删文或正文；数值类型、零句ID和空marginNoteIdList不决定其原书身份。"
+    },
+    "negative_evidence_revision": "只能说常规正文抽取未显示该阴阳旧说句；不能说本章所有文本均无阴阳官鬼相关文字。",
+    "other_uncertain_reading": {
+      "displayed_text": "早日見亥",
+      "normalized_to_ding": false,
+      "original_image_checked": false
+    },
+    "figure7_binding": "新段为成组广义读法增加同书具体用语支持，但没有明示图7逐干配支规则；图7作者意图仍UNADJUDICATED。"
+  },
+  "tanyuan_commentary": {
+    "clauses": [
+      {
+        "id": "TY-C01",
+        "columns": "A1",
+        "normalized_text": "按：克我者为鬼，又为官杀，固如上说。",
+        "layer": "关系命名"
+      },
+      {
+        "id": "TY-C02",
+        "columns": "A1–A2",
+        "normalized_text": "若临干、枝、三传、占时、本命者，尤当以官讼论。",
+        "layer": "位置与解释提示"
+      },
+      {
+        "id": "TY-C03",
+        "columns": "A2–A3",
+        "normalized_text": "课中有鬼，惟官人占官禄、士人占科名、妇人占夫之类最宜；余皆大忌。",
+        "layer": "主体题目配对与开放类属"
+      },
+      {
+        "id": "TY-C04",
+        "columns": "A3–A4",
+        "normalized_text": "不得谓鬼可为祟，官不肆虐也。",
+        "layer": "外层否定包住后续复合说法"
+      },
+      {
+        "id": "TY-C05",
+        "columns": "A4",
+        "normalized_text": "至于我克者为财星，以财帛论；生我者为印绶，以扶助论。",
+        "layer": "关系原称与解释用途"
+      },
+      {
+        "id": "TY-C06",
+        "columns": "A4–A5",
+        "normalized_text": "我生者为伤食，以脱耗论；与我同类者为比劫，以破财论。",
+        "layer": "关系原称与解释用途"
+      },
+      {
+        "id": "TY-C07",
+        "columns": "A5–A6",
+        "normalized_text": "均以干、枝、课、传、占时、本命所见者为主。",
+        "layer": "所见位置和参照范围"
+      },
+      {
+        "id": "TY-C08",
+        "columns": "A6–A7",
+        "normalized_text": "若再〔鉴？〕别其所乘何神、所临何将，则吉凶更无遁情矣。",
+        "layer": "进一步辨别神将，字形保留疑读"
+      }
+    ],
+    "printed_term_correction": {
+      "source_word": "科名",
+      "prior_navigation_paraphrase": "功名",
+      "scope": "只把原文转写核准为科名；不把既有概括误记为原字。"
+    },
+    "location_terms_in_C02": [
+      "干",
+      "枝",
+      "三传",
+      "占时",
+      "本命"
+    ],
+    "expanded_location_count": null,
+    "all_positions_simultaneously_required": false,
+    "location_list_inherited_as_necessary_conditions_of_C03": false,
+    "explicit_role_topic_pairs": [
+      {
+        "role": "官人",
+        "topic": "官禄"
+      },
+      {
+        "role": "士人",
+        "topic": "科名"
+      },
+      {
+        "role": "妇人",
+        "topic": "夫"
+      }
+    ],
+    "open_class_marker": "之类",
+    "class_extension_criteria_given_here": false,
+    "other_cases_as_boolean_complement_of_three_pairs": false,
+    "source_assessments": {
+      "listed_class": "最宜",
+      "remaining_cases_in_this_discussion": "大忌",
+      "status": "TRADITIONAL_TEXT_ASSESSMENT_NOT_EMPIRICAL_OUTCOME"
+    },
+    "negation_scope": {
+      "source_outer_operator": "不得谓",
+      "embedded_saying": "鬼可为祟，官不肆虐",
+      "modern_brackets_editorial": true,
+      "embedded_official_harmless_clause_is_author_affirmation": false,
+      "opposite_universal_claims_licensed": false,
+      "exact_truth_function_imposed": false
+    },
+    "relation_terms": [
+      {
+        "relation": "我克",
+        "source_label": "财星",
+        "source_use": "财帛"
+      },
+      {
+        "relation": "生我",
+        "source_label": "印绶",
+        "source_use": "扶助"
+      },
+      {
+        "relation": "我生",
+        "source_label": "伤食",
+        "source_use": "脱耗"
+      },
+      {
+        "relation": "同类",
+        "source_label": "比劫",
+        "source_use": "破财"
+      }
+    ],
+    "further_discrimination": {
+      "first": "所乘何神",
+      "second": "所临何将",
+      "action_character": "〔鉴？〕",
+      "exact_variant_confirmed": false,
+      "field_direction_or_weight_formula_given_here": false
+    },
+    "definition_boundary": "印21同阴阳释鬼与印22按语的关系概括分别保存；固如上说不自行裁定两层已合并。",
+    "clauses_are_selected_excerpts": true,
+    "clause_selection_scope": "八个选句，不含背景解释等全部按语内容；不能称完整按语转写。"
+  },
+  "cases": [
+    {
+      "id": "CY-2708-01",
+      "source_web_line": "L205",
+      "source_paragraph_id": "7629748799649251337",
+      "source_context_label": "干支乘鬼格",
+      "day_stem": "戊",
+      "day_branch": "辰",
+      "stem_upper": "卯",
+      "branch_upper": "寅",
+      "initial_middle_final_transmissions": null,
+      "rescue_information": "NOT_REPORTED",
+      "eligible_use": "PROVISIONAL_ELECTRONIC_SYMBOL_RELATION_CONTROL_NOT_FULL_CHART"
+    },
+    {
+      "id": "CY-2708-02",
+      "source_web_line": "L205",
+      "source_paragraph_id": "7629748799649251337",
+      "source_context_label": "干支乘鬼格",
+      "day_stem": "丙",
+      "day_branch": "午",
+      "stem_upper": "亥",
+      "branch_upper": "子",
+      "initial_middle_final_transmissions": null,
+      "rescue_information": "NOT_REPORTED",
+      "eligible_use": "PROVISIONAL_ELECTRONIC_SYMBOL_RELATION_CONTROL_NOT_FULL_CHART"
+    }
+  ],
+  "preserved_boundaries": [
+    "无目标原影，不以公开电子文字裁纸本原字或版次",
+    "不生成三传、年命、救神或现实吉凶",
+    "不把同章用语统一成全书或跨书唯一鬼定义",
+    "辛亥日/月与人名、1820候选纪年、乾？及旁注、B第二影与C印次保留",
+    "旧NEXT及189 OPEN/P0、第三书和生产冻结保持"
+  ],
+  "case_relation_audit": {
+    "source_case_count": 2,
+    "position_relation_count": 4,
+    "same_polarity_count": 2,
+    "opposite_polarity_count": 2,
+    "both_reference_results_equal": true,
+    "reference_intent": "UNDERDETERMINED_SAME_ATTRIBUTES_IN_GIVEN_CASES",
+    "method": "根代理只选取SESSION-2707已验结果中的4行，并核对所临参照的属性；独立审阅者按两源例重新核四处，不重跑120对。",
+    "rows": [
+      {
+        "case_id": "CY-2708-01",
+        "position": "干上",
+        "upper": "卯",
+        "upper_element": "木",
+        "upper_polarity": "阴",
+        "uniform_reference": "戊",
+        "local_reference": "戊",
+        "reference_element": "土",
+        "reference_polarity": "阳",
+        "overcomes_under_both_references": true,
+        "same_polarity_under_both_references": false,
+        "reference_choice_distinguished": false
+      },
+      {
+        "case_id": "CY-2708-01",
+        "position": "支上",
+        "upper": "寅",
+        "upper_element": "木",
+        "upper_polarity": "阳",
+        "uniform_reference": "戊",
+        "local_reference": "辰",
+        "reference_element": "土",
+        "reference_polarity": "阳",
+        "overcomes_under_both_references": true,
+        "same_polarity_under_both_references": true,
+        "reference_choice_distinguished": false
+      },
+      {
+        "case_id": "CY-2708-02",
+        "position": "干上",
+        "upper": "亥",
+        "upper_element": "水",
+        "upper_polarity": "阴",
+        "uniform_reference": "丙",
+        "local_reference": "丙",
+        "reference_element": "火",
+        "reference_polarity": "阳",
+        "overcomes_under_both_references": true,
+        "same_polarity_under_both_references": false,
+        "reference_choice_distinguished": false
+      },
+      {
+        "case_id": "CY-2708-02",
+        "position": "支上",
+        "upper": "子",
+        "upper_element": "水",
+        "upper_polarity": "阳",
+        "uniform_reference": "丙",
+        "local_reference": "午",
+        "reference_element": "火",
+        "reference_polarity": "阳",
+        "overcomes_under_both_references": true,
+        "same_polarity_under_both_references": true,
+        "reference_choice_distinguished": false
+      }
+    ]
+  }
+}
