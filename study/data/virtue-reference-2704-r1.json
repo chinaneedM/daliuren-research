@@ -1,0 +1,609 @@
+{
+  "schema": "DALIUREN-VIRTUE-REFERENCE-2704-R1",
+  "scope": "SOURCE_BOUND_REFERENCES_NOT_UNIVERSAL_NAMING_OR_DEQING_CLASSIFICATION",
+  "table_status": {
+    "A": "188_PAGE_TANYUAN_PRINT_VISUALLY_VERIFIED",
+    "B": "158_PAGE_TANYUAN_CANDIDATE_SECOND_IMAGE_REVIEW_PENDING",
+    "C": "USER_SUPPLIED_JINZHEN_P67_PRINT_RECHECKED_EDITION_UNCONFIRMED"
+  },
+  "reference_types": {
+    "heaven_virtue_second_month_print": {
+      "symbol": "坤",
+      "symbol_type": "TRIGRAM",
+      "paired_branch": "申"
+    },
+    "heaven_virtue_ninth_month_print": {
+      "symbol": "丙",
+      "symbol_type": "STEM",
+      "paired_branch": "巳"
+    },
+    "month_virtue_ninth_month_print": {
+      "symbol": "丙",
+      "symbol_type": "STEM",
+      "paired_branch": "巳"
+    },
+    "pairing_limit": "The printed pair is not automatically the xun-dun annotation of that branch."
+  },
+  "strict_ghost_definition": "NODE_OVERCOMES_DAY_AND_SAME_POLARITY; from the 188-page print opening of Lun Gui.",
+  "opposite_polarity_label_limit": "Not automatically named Guan; the inspected passage does not supply that complementary formula.",
+  "printed_daily_ghost_table_limit": "Literal listed pairs, not asserted to exhaust every overcoming branch.",
+  "day_virtue_rows": [
+    {
+      "profile": "A",
+      "stem": "甲",
+      "virtue": "寅",
+      "relation_to_stem": "SAME",
+      "overcomes_day": false,
+      "same_polarity": true,
+      "strict_same_polarity_ghost": false,
+      "opposite_polarity_overcoming": false
+    },
+    {
+      "profile": "A",
+      "stem": "乙",
+      "virtue": "申",
+      "relation_to_stem": "OVERCOMES_DAY",
+      "overcomes_day": true,
+      "same_polarity": false,
+      "strict_same_polarity_ghost": false,
+      "opposite_polarity_overcoming": true
+    },
+    {
+      "profile": "A",
+      "stem": "丙",
+      "virtue": "巳",
+      "relation_to_stem": "SAME",
+      "overcomes_day": false,
+      "same_polarity": false,
+      "strict_same_polarity_ghost": false,
+      "opposite_polarity_overcoming": false
+    },
+    {
+      "profile": "A",
+      "stem": "丁",
+      "virtue": "亥",
+      "relation_to_stem": "OVERCOMES_DAY",
+      "overcomes_day": true,
+      "same_polarity": true,
+      "strict_same_polarity_ghost": true,
+      "opposite_polarity_overcoming": false
+    },
+    {
+      "profile": "A",
+      "stem": "戊",
+      "virtue": "巳",
+      "relation_to_stem": "GENERATES_DAY",
+      "overcomes_day": false,
+      "same_polarity": false,
+      "strict_same_polarity_ghost": false,
+      "opposite_polarity_overcoming": false
+    },
+    {
+      "profile": "A",
+      "stem": "己",
+      "virtue": "寅",
+      "relation_to_stem": "OVERCOMES_DAY",
+      "overcomes_day": true,
+      "same_polarity": false,
+      "strict_same_polarity_ghost": false,
+      "opposite_polarity_overcoming": true
+    },
+    {
+      "profile": "A",
+      "stem": "庚",
+      "virtue": "申",
+      "relation_to_stem": "SAME",
+      "overcomes_day": false,
+      "same_polarity": true,
+      "strict_same_polarity_ghost": false,
+      "opposite_polarity_overcoming": false
+    },
+    {
+      "profile": "A",
+      "stem": "辛",
+      "virtue": "巳",
+      "relation_to_stem": "OVERCOMES_DAY",
+      "overcomes_day": true,
+      "same_polarity": true,
+      "strict_same_polarity_ghost": true,
+      "opposite_polarity_overcoming": false
+    },
+    {
+      "profile": "A",
+      "stem": "壬",
+      "virtue": "亥",
+      "relation_to_stem": "SAME",
+      "overcomes_day": false,
+      "same_polarity": false,
+      "strict_same_polarity_ghost": false,
+      "opposite_polarity_overcoming": false
+    },
+    {
+      "profile": "A",
+      "stem": "癸",
+      "virtue": "巳",
+      "relation_to_stem": "DAY_OVERCOMES",
+      "overcomes_day": false,
+      "same_polarity": true,
+      "strict_same_polarity_ghost": false,
+      "opposite_polarity_overcoming": false
+    },
+    {
+      "profile": "B",
+      "stem": "甲",
+      "virtue": "寅",
+      "relation_to_stem": "SAME",
+      "overcomes_day": false,
+      "same_polarity": true,
+      "strict_same_polarity_ghost": false,
+      "opposite_polarity_overcoming": false
+    },
+    {
+      "profile": "B",
+      "stem": "乙",
+      "virtue": "申",
+      "relation_to_stem": "OVERCOMES_DAY",
+      "overcomes_day": true,
+      "same_polarity": false,
+      "strict_same_polarity_ghost": false,
+      "opposite_polarity_overcoming": true
+    },
+    {
+      "profile": "B",
+      "stem": "丙",
+      "virtue": "戌",
+      "relation_to_stem": "DAY_GENERATES",
+      "overcomes_day": false,
+      "same_polarity": true,
+      "strict_same_polarity_ghost": false,
+      "opposite_polarity_overcoming": false
+    },
+    {
+      "profile": "B",
+      "stem": "丁",
+      "virtue": "亥",
+      "relation_to_stem": "OVERCOMES_DAY",
+      "overcomes_day": true,
+      "same_polarity": true,
+      "strict_same_polarity_ghost": true,
+      "opposite_polarity_overcoming": false
+    },
+    {
+      "profile": "B",
+      "stem": "戊",
+      "virtue": "巳",
+      "relation_to_stem": "GENERATES_DAY",
+      "overcomes_day": false,
+      "same_polarity": false,
+      "strict_same_polarity_ghost": false,
+      "opposite_polarity_overcoming": false
+    },
+    {
+      "profile": "B",
+      "stem": "己",
+      "virtue": "寅",
+      "relation_to_stem": "OVERCOMES_DAY",
+      "overcomes_day": true,
+      "same_polarity": false,
+      "strict_same_polarity_ghost": false,
+      "opposite_polarity_overcoming": true
+    },
+    {
+      "profile": "B",
+      "stem": "庚",
+      "virtue": "申",
+      "relation_to_stem": "SAME",
+      "overcomes_day": false,
+      "same_polarity": true,
+      "strict_same_polarity_ghost": false,
+      "opposite_polarity_overcoming": false
+    },
+    {
+      "profile": "B",
+      "stem": "辛",
+      "virtue": "戌",
+      "relation_to_stem": "GENERATES_DAY",
+      "overcomes_day": false,
+      "same_polarity": false,
+      "strict_same_polarity_ghost": false,
+      "opposite_polarity_overcoming": false
+    },
+    {
+      "profile": "B",
+      "stem": "壬",
+      "virtue": "亥",
+      "relation_to_stem": "SAME",
+      "overcomes_day": false,
+      "same_polarity": false,
+      "strict_same_polarity_ghost": false,
+      "opposite_polarity_overcoming": false
+    },
+    {
+      "profile": "B",
+      "stem": "癸",
+      "virtue": "巳",
+      "relation_to_stem": "DAY_OVERCOMES",
+      "overcomes_day": false,
+      "same_polarity": true,
+      "strict_same_polarity_ghost": false,
+      "opposite_polarity_overcoming": false
+    },
+    {
+      "profile": "C",
+      "stem": "甲",
+      "virtue": "寅",
+      "relation_to_stem": "SAME",
+      "overcomes_day": false,
+      "same_polarity": true,
+      "strict_same_polarity_ghost": false,
+      "opposite_polarity_overcoming": false
+    },
+    {
+      "profile": "C",
+      "stem": "乙",
+      "virtue": "申",
+      "relation_to_stem": "OVERCOMES_DAY",
+      "overcomes_day": true,
+      "same_polarity": false,
+      "strict_same_polarity_ghost": false,
+      "opposite_polarity_overcoming": true
+    },
+    {
+      "profile": "C",
+      "stem": "丙",
+      "virtue": "巳",
+      "relation_to_stem": "SAME",
+      "overcomes_day": false,
+      "same_polarity": false,
+      "strict_same_polarity_ghost": false,
+      "opposite_polarity_overcoming": false
+    },
+    {
+      "profile": "C",
+      "stem": "丁",
+      "virtue": "亥",
+      "relation_to_stem": "OVERCOMES_DAY",
+      "overcomes_day": true,
+      "same_polarity": true,
+      "strict_same_polarity_ghost": true,
+      "opposite_polarity_overcoming": false
+    },
+    {
+      "profile": "C",
+      "stem": "戊",
+      "virtue": "巳",
+      "relation_to_stem": "GENERATES_DAY",
+      "overcomes_day": false,
+      "same_polarity": false,
+      "strict_same_polarity_ghost": false,
+      "opposite_polarity_overcoming": false
+    },
+    {
+      "profile": "C",
+      "stem": "己",
+      "virtue": "亥",
+      "relation_to_stem": "DAY_OVERCOMES",
+      "overcomes_day": false,
+      "same_polarity": true,
+      "strict_same_polarity_ghost": false,
+      "opposite_polarity_overcoming": false
+    },
+    {
+      "profile": "C",
+      "stem": "庚",
+      "virtue": "申",
+      "relation_to_stem": "SAME",
+      "overcomes_day": false,
+      "same_polarity": true,
+      "strict_same_polarity_ghost": false,
+      "opposite_polarity_overcoming": false
+    },
+    {
+      "profile": "C",
+      "stem": "辛",
+      "virtue": "戌",
+      "relation_to_stem": "GENERATES_DAY",
+      "overcomes_day": false,
+      "same_polarity": false,
+      "strict_same_polarity_ghost": false,
+      "opposite_polarity_overcoming": false
+    },
+    {
+      "profile": "C",
+      "stem": "壬",
+      "virtue": "亥",
+      "relation_to_stem": "SAME",
+      "overcomes_day": false,
+      "same_polarity": false,
+      "strict_same_polarity_ghost": false,
+      "opposite_polarity_overcoming": false
+    },
+    {
+      "profile": "C",
+      "stem": "癸",
+      "virtue": "巳",
+      "relation_to_stem": "DAY_OVERCOMES",
+      "overcomes_day": false,
+      "same_polarity": true,
+      "strict_same_polarity_ghost": false,
+      "opposite_polarity_overcoming": false
+    }
+  ],
+  "summary_by_profile": {
+    "A": {
+      "overcomes_day": [
+        "乙",
+        "丁",
+        "己",
+        "辛"
+      ],
+      "strict_same_polarity_ghost": [
+        "丁",
+        "辛"
+      ],
+      "opposite_polarity_overcoming": [
+        "乙",
+        "己"
+      ]
+    },
+    "B": {
+      "overcomes_day": [
+        "乙",
+        "丁",
+        "己"
+      ],
+      "strict_same_polarity_ghost": [
+        "丁"
+      ],
+      "opposite_polarity_overcoming": [
+        "乙",
+        "己"
+      ]
+    },
+    "C": {
+      "overcomes_day": [
+        "乙",
+        "丁"
+      ],
+      "strict_same_polarity_ghost": [
+        "丁"
+      ],
+      "opposite_polarity_overcoming": [
+        "乙"
+      ]
+    }
+  },
+  "printed_daily_ghost_comparison": [
+    {
+      "day_stem": "甲",
+      "day_virtue_188_print": "寅",
+      "listed_ghost_stem": "庚",
+      "listed_ghost_branch": "申",
+      "listed_branch_equals_day_virtue": false
+    },
+    {
+      "day_stem": "乙",
+      "day_virtue_188_print": "申",
+      "listed_ghost_stem": "辛",
+      "listed_ghost_branch": "酉",
+      "listed_branch_equals_day_virtue": false
+    },
+    {
+      "day_stem": "丙",
+      "day_virtue_188_print": "巳",
+      "listed_ghost_stem": "壬",
+      "listed_ghost_branch": "子",
+      "listed_branch_equals_day_virtue": false
+    },
+    {
+      "day_stem": "丁",
+      "day_virtue_188_print": "亥",
+      "listed_ghost_stem": "癸",
+      "listed_ghost_branch": "亥",
+      "listed_branch_equals_day_virtue": true
+    },
+    {
+      "day_stem": "戊",
+      "day_virtue_188_print": "巳",
+      "listed_ghost_stem": "甲",
+      "listed_ghost_branch": "寅",
+      "listed_branch_equals_day_virtue": false
+    },
+    {
+      "day_stem": "己",
+      "day_virtue_188_print": "寅",
+      "listed_ghost_stem": "乙",
+      "listed_ghost_branch": "卯",
+      "listed_branch_equals_day_virtue": false
+    },
+    {
+      "day_stem": "庚",
+      "day_virtue_188_print": "申",
+      "listed_ghost_stem": "丙",
+      "listed_ghost_branch": "午",
+      "listed_branch_equals_day_virtue": false
+    },
+    {
+      "day_stem": "辛",
+      "day_virtue_188_print": "巳",
+      "listed_ghost_stem": "丁",
+      "listed_ghost_branch": "巳",
+      "listed_branch_equals_day_virtue": true
+    },
+    {
+      "day_stem": "壬",
+      "day_virtue_188_print": "亥",
+      "listed_ghost_stem": "戊",
+      "listed_ghost_branch": "辰",
+      "listed_branch_equals_day_virtue": false
+    },
+    {
+      "day_stem": "癸",
+      "day_virtue_188_print": "巳",
+      "listed_ghost_stem": "己",
+      "listed_ghost_branch": "未",
+      "listed_branch_equals_day_virtue": false
+    }
+  ],
+  "wuzi_control": {
+    "day": "戊子",
+    "day_index": 24,
+    "month_number": 9,
+    "delta": 5,
+    "xun": "甲申",
+    "xun_start_day_index": 20,
+    "xun_dun_by_branch": {
+      "子": "戊",
+      "丑": "己",
+      "寅": "庚",
+      "卯": "辛",
+      "辰": "壬",
+      "巳": "癸",
+      "午": null,
+      "未": null,
+      "申": "甲",
+      "酉": "乙",
+      "戌": "丙",
+      "亥": "丁"
+    },
+    "void_branches": [
+      "午",
+      "未"
+    ],
+    "four_lessons": [
+      {
+        "number": 1,
+        "lower": "戊",
+        "upper": "戌",
+        "xun_dun_stem": "丙",
+        "xun_dun_annotation": "丙戌"
+      },
+      {
+        "number": 2,
+        "lower": "戌",
+        "upper": "卯",
+        "xun_dun_stem": "辛",
+        "xun_dun_annotation": "辛卯"
+      },
+      {
+        "number": 3,
+        "lower": "子",
+        "upper": "巳",
+        "xun_dun_stem": "癸",
+        "xun_dun_annotation": "癸巳"
+      },
+      {
+        "number": 4,
+        "lower": "巳",
+        "upper": "戌",
+        "xun_dun_stem": "丙",
+        "xun_dun_annotation": "丙戌"
+      }
+    ],
+    "transmissions_given": "巳戌卯",
+    "transmission_selection_computed": false,
+    "transmission_rows": [
+      {
+        "stage": "INITIAL",
+        "branch": "巳",
+        "xun_dun_stem": "癸",
+        "xun_dun_annotation": "癸巳"
+      },
+      {
+        "stage": "MIDDLE",
+        "branch": "戌",
+        "xun_dun_stem": "丙",
+        "xun_dun_annotation": "丙戌"
+      },
+      {
+        "stage": "FINAL",
+        "branch": "卯",
+        "xun_dun_stem": "辛",
+        "xun_dun_annotation": "辛卯"
+      }
+    ],
+    "stem_upper": "丙戌",
+    "branch_upper": "癸巳",
+    "tian_de_stem": "丙",
+    "yue_de_stem": "丙",
+    "monthly_virtue_input_status": "SOURCE_SUPPLIED_NINTH_MONTH_BING_NOT_A_CALENDAR_DERIVATION",
+    "reference_interpretations": [
+      {
+        "interpretation": "XUN_DUN_CARRIER",
+        "reference_stem": "丙",
+        "selected_branch": "戌",
+        "seat": "巳",
+        "xun_dun_stem_at_selected_branch": "丙",
+        "xun_dun_annotation": "丙戌",
+        "on_day_stem": true,
+        "on_day_branch": false,
+        "in_four_lessons": true,
+        "lesson_numbers": [
+          1,
+          4
+        ],
+        "in_transmissions": true,
+        "transmission_stages": [
+          "MIDDLE"
+        ]
+      },
+      {
+        "interpretation": "STEM_LODGING",
+        "reference_stem": "丙",
+        "selected_branch": "巳",
+        "seat": "子",
+        "xun_dun_stem_at_selected_branch": "癸",
+        "xun_dun_annotation": "癸巳",
+        "on_day_stem": false,
+        "on_day_branch": true,
+        "in_four_lessons": true,
+        "lesson_numbers": [
+          3
+        ],
+        "in_transmissions": true,
+        "transmission_stages": [
+          "INITIAL"
+        ]
+      }
+    ],
+    "scope_limit": "Both placements occur in this case. Its Deqing label alone cannot identify a universal placement rule."
+  },
+  "named_example_condition_controls": [
+    {
+      "source_named_example": "CUIYAN_GUI_DE",
+      "day": "乙酉",
+      "given_initial": "申",
+      "seat": "酉",
+      "delta": 11,
+      "transmission_selection_computed": false,
+      "initial_equals_profile_A_virtue": true,
+      "initial_overcomes_day": true,
+      "initial_same_polarity_ghost": false,
+      "seat_overcomes_day": true,
+      "virtue_initial_and_two_overcomings": true,
+      "strict_ghost_initial_and_seat_overcoming": false
+    },
+    {
+      "source_named_example": "CUIYAN_GUI_DE",
+      "day": "辛未",
+      "given_initial": "巳",
+      "seat": "午",
+      "delta": 11,
+      "transmission_selection_computed": false,
+      "initial_equals_profile_A_virtue": true,
+      "initial_overcomes_day": true,
+      "initial_same_polarity_ghost": true,
+      "seat_overcomes_day": true,
+      "virtue_initial_and_two_overcomings": true,
+      "strict_ghost_initial_and_seat_overcoming": true
+    }
+  ],
+  "independent_verification": {
+    "result": "PASS",
+    "day_virtue_rows": 30,
+    "day_virtue_fields": 240,
+    "wuzi_compared_top_level_fields": 18,
+    "wuzi_compared_leaf_values": 84,
+    "independent_implementation": "study/research/virtue-reference-2704-r1.mjs"
+  }
+}

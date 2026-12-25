@@ -4,6 +4,7 @@ import {createHash} from 'node:crypto';
 import {execFileSync} from 'node:child_process';
 import {readFileSync} from 'node:fs';
 import {loadPinned} from './registry_pinned_replay.mjs';
+import {decodeReceipt} from './recovery_receipt_transport.mjs';
 
 const STATE = 'docs/PROJECT-CURRENT-STATE-R1.json';
 const ISSUES = 'docs/OPEN-QUESTIONS-R1.json';
@@ -32,8 +33,8 @@ const read = path => {
 };
 const state = JSON.parse(decode(read(STATE)));
 const opened = JSON.parse(decode(read(ISSUES))).entries.filter(x => x.status==='OPEN');
-const full = JSON.parse(readFileSync(fullPath,'utf8'));
-const compact = JSON.parse(readFileSync(compactPath,'utf8'));
+const full = decodeReceipt(readFileSync(fullPath),head);
+const compact = decodeReceipt(readFileSync(compactPath),head);
 const done = /^(?:SESSION|STUDY)-(\d+)(?:[-_]|$)/.exec(state.last_completed_work_unit);
 const sessions = state.current_work_files.filter(p=>done && p.startsWith('study/SESSION-'+done[1]+'-'));
 if (done) assert.ok(sessions.length);

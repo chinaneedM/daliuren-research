@@ -5,14 +5,17 @@ import hashlib
 import json
 import re
 import subprocess
+import sys
 from pathlib import Path
 
 if __package__:
     from .context_location_ref_r3 import load_location, load_pinned_location
     from .registry_compat import load_workspace, load_pinned
+    from .recovery_receipt_transport import encode_receipt
 else:
     from context_location_ref_r3 import load_location, load_pinned_location
     from registry_compat import load_workspace, load_pinned
+    from recovery_receipt_transport import encode_receipt
 
 ROOT = Path(__file__).resolve().parents[1]
 REQUIRED = [
@@ -262,9 +265,8 @@ def resume(head, compact=False):
         plan["next_action_projection"] = next_projection
     if compact:
         plan = compact_recovery_plan(plan)
-    raw = (json.dumps(plan, ensure_ascii=False, separators=(",", ":")) + "\n").encode("utf-8")
-    assert len(raw) <= 12000, "Resume output exceeds budget; read the same blobs in bounded pages"
-    print(raw.decode(), end="")
+    raw = encode_receipt(plan)
+    sys.stdout.buffer.write(raw)
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()

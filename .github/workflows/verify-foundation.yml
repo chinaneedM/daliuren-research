@@ -20,9 +20,10 @@ jobs:
         run: python scripts/registry_consumer_audit.py --head "$GITHUB_SHA"
       - name: Verify compatible source registry dual-runtime replay (read-only)
         run: python scripts/registry_transition.py --head "$GITHUB_SHA"
-      - name: Emit exact-head bounded recovery receipt
+      - name: Emit exact-head bounded recovery receipts (page R2 when needed)
         run: |
           set -o pipefail
+          # R2 may be ordered JSONL frames; both readers reassemble before all original checks.
           python scripts/verify_project_state.py --resume-head "$GITHUB_SHA" | tee "$RUNNER_TEMP/context-r2.json"
           python scripts/verify_project_state.py --resume-head "$GITHUB_SHA" --compact | tee "$RUNNER_TEMP/context-r3.json"
           node scripts/verify_recovery_receipts_r3.mjs "$GITHUB_SHA" "$RUNNER_TEMP/context-r2.json" "$RUNNER_TEMP/context-r3.json"
