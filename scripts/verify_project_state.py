@@ -30,7 +30,8 @@ STUDY_METHOD = "docs/JOINT-STUDY-METHOD-R1.md"
 ENTRY = "docs/PROJECT-CONTINUITY-PROTOCOL-R1.md"
 POLICY = "docs/PROJECT-CONTINUITY-PROTOCOL-R1-FULL-20261214.md"
 POLICY_BLOB = "e8e66a4762ebbe4ae179053e6af60f646afece1f"
-GOVERNANCE = {POLICY, "docs/CROSS-PROJECT-CONTEXT-GOVERNANCE-R3.md",
+GOVERNANCE = {POLICY, "docs/PROJECT-WORK-PACKAGE-EXECUTION-R1.md",
+              "docs/CROSS-PROJECT-CONTEXT-GOVERNANCE-R3.md",
               "docs/CONTEXT-ARCHIVE-R3-PILOT.md", "docs/continuity/review-r3.jsonl",
               "docs/continuity/checkpoint-r3.json"}
 
