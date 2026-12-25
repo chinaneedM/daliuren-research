@@ -1,0 +1,73 @@
+{
+  "previous_chain": "4d1233eb53fb13427125d30a551d6adc939f4c89d8c119b7324247d65c709290",
+  "updated_on": "2026-12-25",
+  "entries": [],
+  "external_witnesses": [
+    {
+      "id": "DLR-WIT-5655",
+      "related_source": "DLR-SRC-0027",
+      "url": "https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_482_(1700-1725).djvu/34",
+      "provider": "Wikisource／Commons 图书集成扫描",
+      "evidence_grade": "TARGETED_PAGE_IMAGE_VISUALLY_CHECKED",
+      "accessed_date": "2026-12-25",
+      "facts_checked": [
+        "艺术典741卷《大六壬立成大全钤》，482册数字34页，索引17R，中栏乙巳八局；并行核读及主审实际目验。",
+        "课图寅未子，正文发用寅加酉、昼将三传夹克，并关联乙丑八局。",
+        "与2702已核艺术典723三日限定分层对照；乙巳计算及录文已在2658保存，本轮仅原影层补证。"
+      ],
+      "limits": "不是御定六壬直指的完整原叶；17R为数字索引映射；未核物理刊印身份或传承独立性。未获得该例可确认的占时题注，不能从单个戌字添加戌时输入。",
+      "rights": "LINK_AND_ORIGINAL_SUMMARY_ONLY"
+    },
+    {
+      "id": "DLR-WIT-5656",
+      "related_source": "DLR-SRC-0027",
+      "url": "https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_480_(1700-1725).djvu/97",
+      "provider": "Wikisource／Commons 图书集成扫描",
+      "evidence_grade": "TARGETED_PAGE_IMAGE_VISUALLY_CHECKED",
+      "accessed_date": "2026-12-25",
+      "facts_checked": [
+        "艺术典726《大六壬类集·课经集·德庆课》，480册数字97页；并行核读及主审实际目验。",
+        "日干德表为寅申巳亥巳寅申巳亥巳，支德为子起巳顺行十二辰；有发用、年命、乘将等复合条件，以及德空、外战、夹克限制。",
+        "原影例戊子日戌时卯将，巳加子发用，课图巳戌卯；网页录文时支作戊，与原影分开记录。",
+        "巳兼戊日干德、子日支德而从支上发用；本例干上戌，不能把双德分别临干支当成本篇德庆必要条件。"
+      ],
+      "limits": "属于图书集成引文见证，不是四库大全卷六的目标原刻；没有由此补造年命、季节或所有德庆必要充分条件，不据传统断语证明现实占验。",
+      "rights": "LINK_AND_ORIGINAL_SUMMARY_ONLY"
+    }
+  ],
+  "corrections": [
+    {
+      "table": "external_witnesses",
+      "id": "DLR-WIT-3632",
+      "before": {
+        "id": "DLR-WIT-3632",
+        "related_source": "DLR-SRC-0003",
+        "url": "https://www.shidianguji.com/zh/book/SDZJ0728/chapter/1kve3i46ghovc",
+        "provider": "识典古籍",
+        "evidence_grade": "DIGITAL_TRANSCRIPTION",
+        "accessed_date": "2026-12-11",
+        "facts_checked": "癸酉第六卯四亥五，评注主亥而课文中传戌。",
+        "limits": "turn608776view2 L12–18，图链接失败。",
+        "rights": "LINK_AND_ORIGINAL_SUMMARY_ONLY"
+      },
+      "after": {
+        "id": "DLR-WIT-3632",
+        "related_source": "DLR-SRC-0003",
+        "url": "https://www.shidianguji.com/zh/book/SDZJ0728/chapter/1kve3i46ghovc",
+        "provider": "识典古籍",
+        "evidence_grade": "DIGITAL_TRANSCRIPTION_WITH_TWO_PARTIAL_PLATE_IMAGES",
+        "accessed_date": "2026-12-25",
+        "facts_checked": [
+          "癸酉第六卯四亥五，评注主亥而课文中传戌。",
+          "2026-12-25该公开章第1嵌图实际取得：三传卯戌巳，四课申／癸、卯／申、辰／酉、亥／辰；第2嵌图为十二宫盘。并行核读和主审本地目验一致。",
+          "两图资源定位1kveh478cj5t3/1-717_734_2Wl7rpnA.webp与1kveh478cjig7/1-713_1236_1Nq62gVa.webp；均为局部图，不当作两张完整原叶。",
+          "同章电子正文宜亥句及非是评语本轮重开，但两图不覆盖该段；非是／之说差异仍只记电子录文层。"
+        ],
+        "limits": "历史观察（2026-12-11）：turn608776view2 L12–18，图链接失败。 2026-12-25新增两局部盘图已核，完整叶码及物理底本未绑定；宜亥／非是正文仍缺完整原叶。图像链接带有效期，固定章节与资源标识；不把局部图成功扩展成全章原刻已核。",
+        "rights": "LINK_AND_ORIGINAL_SUMMARY_ONLY"
+      },
+      "reason": "同一公开章节本轮新增实际可见的两张局部盘图；保留原来失败及电子录文状态，不新建重复章节见证。",
+      "evidence": "study/SESSION-2703-D8-PRINT-CONTROLS-AND-DUAL-VIRTUE-SCOPE-R1.md；https://www.shidianguji.com/zh/book/SDZJ0728/chapter/1kve3i46ghovc；公开资源1kveh478cj5t3与1kveh478cjig7由实际图像响应保存后主审目验。"
+    }
+  ]
+}
