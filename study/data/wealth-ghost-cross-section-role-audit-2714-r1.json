@@ -1,0 +1,1778 @@
+{
+  "schema": "DALIUREN-WEALTH-GHOST-CROSS-SECTION-ROLE-AUDIT-2714-R1",
+  "session": 2714,
+  "date": "2026-12-26",
+  "base_commit": "340b1b35c60bea6f0a60f0b1b9de956d76c1ab7d",
+  "scope": "Same fixed electronic carrier, two target explanations in the wealth-seeking section versus the prior auspicious-spirits window. Literal roles, restricted new inputs and provenance boundaries only.",
+  "source_evidence": {
+    "url": "https://libokang.com/zh-hans/classics/liuren/essential-words-on-liuren/",
+    "snapshot": {
+      "source_session": 2713,
+      "sha256": "dccd2ce66a302e4dfd7eacb029075a14ebe7d5addeddd30527d09bb3007501ef",
+      "utf8_bytes": 731024,
+      "reused": true
+    },
+    "live_read": {
+      "date": "2026-12-26",
+      "web_line": 1857,
+      "target_trimmed_sha256": "5c99c7fbe80bf436346f3dbe0c35481b326eb784eea2649d5db050b529843037",
+      "target_equal_to_retained_snapshot": true,
+      "full_live_html_hash_claimed": false
+    },
+    "platform_section": [
+      "卷十·指南汇笺二",
+      "求财第六"
+    ],
+    "heading_proves_textual_lineage": false,
+    "snapshot_or_full_paragraphs_committed": false,
+    "primary_source_images_checked": false
+  },
+  "evidence_inputs": {
+    "snapshot": {
+      "kind": "HASH_PINNED_HTML_BLOCKS"
+    },
+    "s2712": {
+      "kind": "PINNED_PRIOR_JSON",
+      "path": "study/data/wealth-ghost-text-and-computability-2712-r1.json",
+      "sha256": "9310b0a333afe8d316b8c1076ae3481365158bc1fa4b31fc5a8dc119f49aac60"
+    },
+    "s2713": {
+      "kind": "PINNED_PRIOR_JSON",
+      "path": "study/data/wealth-ghost-cross-carrier-collation-2713-r1.json",
+      "sha256": "f0b653ad5378753baa89ec3c356dd39b4f8a6c4f5a502373efb88d22c33552f0"
+    }
+  },
+  "source_windows": {
+    "blocks": {
+      "JISHEN_WEALTH_GHOST": {
+        "element_tag": "p",
+        "paragraph_ordinal": 397,
+        "class": "o",
+        "selector": "p.o",
+        "web_line": 955,
+        "layer": "ORIGINAL_ELECTRONIC",
+        "raw_text_sha256": "90ef0501d893f0bcdb57e3ead6fef4b6d762a30af2a9bd614a24d5372d798a9b",
+        "trimmed_text_sha256": "90ef0501d893f0bcdb57e3ead6fef4b6d762a30af2a9bd614a24d5372d798a9b",
+        "trimmed_codepoints": 105,
+        "anchors": [
+          {
+            "id": "OLD_XIN_ORDER",
+            "span": [
+              22,
+              30
+            ],
+            "sha256": "81cc783d79788ba81ba9a03c996d32549c57d5cdfd4f458e86088ac5dcaf0197"
+          },
+          {
+            "id": "OLD_WEALTH_CONDITION",
+            "span": [
+              80,
+              91
+            ],
+            "sha256": "1ef51d0b85ab355c362218f48979cc29ed98f8fbadfd340d3b08b826f346f5ad"
+          },
+          {
+            "id": "OLD_GRAIN_CONDITION",
+            "span": [
+              97,
+              104
+            ],
+            "sha256": "973343e4a32b9c3820d713b004891e889e2317bad890a89fa66ffeaab76ae4e9"
+          }
+        ]
+      },
+      "JISHEN_GHOST_WEALTH": {
+        "element_tag": "p",
+        "paragraph_ordinal": 399,
+        "class": "o",
+        "selector": "p.o",
+        "web_line": 958,
+        "layer": "ORIGINAL_ELECTRONIC",
+        "raw_text_sha256": "6c702214a4abffda71cd428b96e338b09c2e48675c86822707b9be641fb0bdd7",
+        "trimmed_text_sha256": "6c702214a4abffda71cd428b96e338b09c2e48675c86822707b9be641fb0bdd7",
+        "trimmed_codepoints": 86,
+        "anchors": [
+          {
+            "id": "OLD_BING_ORDER",
+            "span": [
+              26,
+              34
+            ],
+            "sha256": "b4e0efc35a8d5baf4c419ee19dd13eca3f18a9f9bf380de542414873c7e25aa0"
+          },
+          {
+            "id": "OLD_BING_ROLE",
+            "span": [
+              35,
+              48
+            ],
+            "sha256": "f71ca0734f2310f3479949fc39c619234f0eb805600bb073b49292e566f58ceb"
+          },
+          {
+            "id": "OLD_BING_CONDITION",
+            "span": [
+              65,
+              75
+            ],
+            "sha256": "afa2b8c18c8429d514627754189715c9b990f7011826c7c1ff7f1fedaea8e6c7"
+          }
+        ]
+      },
+      "QIUCAI_PRECEDING": {
+        "element_tag": "p",
+        "paragraph_ordinal": 879,
+        "class": "o",
+        "selector": "p.o",
+        "web_line": 1854,
+        "layer": "ORIGINAL_ELECTRONIC",
+        "raw_text_sha256": "40eb344c1a186f7cc9096c4bd4709d2589ebd15bd11d0891f303b99cf98eceea",
+        "trimmed_text_sha256": "40eb344c1a186f7cc9096c4bd4709d2589ebd15bd11d0891f303b99cf98eceea",
+        "trimmed_codepoints": 131,
+        "anchors": []
+      },
+      "QIUCAI_TARGET": {
+        "element_tag": "p",
+        "paragraph_ordinal": 881,
+        "class": "o",
+        "selector": "p.o",
+        "web_line": 1857,
+        "layer": "ORIGINAL_ELECTRONIC",
+        "raw_text_sha256": "5c99c7fbe80bf436346f3dbe0c35481b326eb784eea2649d5db050b529843037",
+        "trimmed_text_sha256": "5c99c7fbe80bf436346f3dbe0c35481b326eb784eea2649d5db050b529843037",
+        "trimmed_codepoints": 212,
+        "anchors": [
+          {
+            "id": "NEW_BING_ORDER",
+            "span": [
+              38,
+              46
+            ],
+            "sha256": "69b45e5dce0bb7df5373263c5ec65fe7480b260961c8a7abb25ba4492a2cfdc8"
+          },
+          {
+            "id": "NEW_BING_ROLE",
+            "span": [
+              49,
+              62
+            ],
+            "sha256": "f71ca0734f2310f3479949fc39c619234f0eb805600bb073b49292e566f58ceb"
+          },
+          {
+            "id": "NEW_BING_RISK",
+            "span": [
+              69,
+              84
+            ],
+            "sha256": "320f073d5d92534a14853f009f23c7102b9b478f23c0a30180fdf22d60d29fe0"
+          },
+          {
+            "id": "NEW_XIN_ORDER",
+            "span": [
+              91,
+              103
+            ],
+            "sha256": "b28cc93340af602274a11243ac4a1f2d11164b89a973e7da0b00a5a99de6e200"
+          },
+          {
+            "id": "ADJACENT_BOUNDARY",
+            "span": [
+              108,
+              120
+            ],
+            "sha256": "de208fb4df1a25490f22ef282942a034f5d76405a0733e4d9f6848e4be8d99e0"
+          }
+        ]
+      },
+      "QIUCAI_MODERN_EXCLUDED": {
+        "element_tag": "p",
+        "paragraph_ordinal": 882,
+        "class": "t",
+        "selector": "p.t",
+        "web_line": 1858,
+        "layer": "MODERN_EXCLUDED",
+        "raw_text_sha256": "cba0799304fa0dab12fa06bb242189ba20d2ba7f675c742d0976fd495e63df53",
+        "trimmed_text_sha256": "cba0799304fa0dab12fa06bb242189ba20d2ba7f675c742d0976fd495e63df53",
+        "trimmed_codepoints": 361,
+        "anchors": [
+          {
+            "id": "MODERN_MEMBER_CLAIM",
+            "span": [
+              96,
+              104
+            ],
+            "sha256": "c5b71d24cbc0b127b17527ad0ba3c7df8f04616ce79335b8a9e1c8d7dd65a704"
+          }
+        ]
+      },
+      "QIUCAI_FOLLOWING": {
+        "element_tag": "p",
+        "paragraph_ordinal": 883,
+        "class": "o",
+        "selector": "p.o",
+        "web_line": 1860,
+        "layer": "ORIGINAL_ELECTRONIC",
+        "raw_text_sha256": "b432e537160e2301cddb7acfacf190be9218ee1f050fff8257bf1efacd027dd9",
+        "trimmed_text_sha256": "b432e537160e2301cddb7acfacf190be9218ee1f050fff8257bf1efacd027dd9",
+        "trimmed_codepoints": 133,
+        "anchors": []
+      },
+      "VOLUME_HEADING": {
+        "element_tag": "h2",
+        "h2_ordinal": 145,
+        "html_id": "卷十指南汇笺二",
+        "class": null,
+        "selector": "h2#卷十指南汇笺二",
+        "layer": "PLATFORM_HEADING",
+        "raw_text_sha256": "bbda05a5080cfb31b64dc73d82abc72afcc442293ee86d38c35a0f029b9c81e0",
+        "trimmed_text_sha256": "bbda05a5080cfb31b64dc73d82abc72afcc442293ee86d38c35a0f029b9c81e0",
+        "trimmed_codepoints": 8,
+        "label": "卷十·指南汇笺二",
+        "anchors": []
+      },
+      "TOPIC_HEADING": {
+        "element_tag": "h2",
+        "h2_ordinal": 147,
+        "html_id": "求财第六",
+        "class": null,
+        "selector": "h2#求财第六",
+        "layer": "PLATFORM_HEADING",
+        "raw_text_sha256": "501e918bd5cdf900ece325fee8301f77cced9e850458288133d0989252176179",
+        "trimmed_text_sha256": "501e918bd5cdf900ece325fee8301f77cced9e850458288133d0989252176179",
+        "trimmed_codepoints": 4,
+        "label": "求财第六",
+        "anchors": []
+      }
+    },
+    "core_original_blocks": [
+      "JISHEN_WEALTH_GHOST",
+      "JISHEN_GHOST_WEALTH",
+      "QIUCAI_TARGET"
+    ],
+    "context_only_original_blocks": [
+      "QIUCAI_PRECEDING",
+      "QIUCAI_FOLLOWING"
+    ],
+    "excluded_modern_paragraph_ordinals": [
+      882
+    ],
+    "normalization": "Only outer strip for block alignment; original spelling, order, punctuation and printed role claims remain separate.",
+    "other_translations_used_as_evidence": false
+  },
+  "source_case_comparisons": [
+    {
+      "id": "CROSS-2714-BINGSHEN",
+      "classification": "CORRESPONDING_RETELLING_WITH_UNRESOLVED_STAGE_CONFLICT",
+      "old_day": "丙申",
+      "new_day": "丙申",
+      "old_order": [
+        "子",
+        "申",
+        "辰"
+      ],
+      "new_order": [
+        "子",
+        "辰",
+        "申"
+      ],
+      "named_middle_in_both": "申",
+      "new_listed_middle": "辰",
+      "new_listed_last": "申",
+      "list_reading_condition": "Treat the printed three-branch list as initial, middle, final in that order.",
+      "same_historical_event_proved": false,
+      "records_merged": false,
+      "evidence_refs": [
+        {
+          "input": "snapshot",
+          "block_id": "JISHEN_GHOST_WEALTH",
+          "span": [
+            26,
+            34
+          ]
+        },
+        {
+          "input": "snapshot",
+          "block_id": "QIUCAI_TARGET",
+          "span": [
+            38,
+            46
+          ]
+        },
+        {
+          "input": "snapshot",
+          "block_id": "JISHEN_GHOST_WEALTH",
+          "span": [
+            35,
+            48
+          ]
+        },
+        {
+          "input": "snapshot",
+          "block_id": "QIUCAI_TARGET",
+          "span": [
+            49,
+            62
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CROSS-2714-XIN",
+      "classification": "RELATED_RULE_WITH_DIFFERENT_DAY_AND_ORDER",
+      "old_day": "辛亥",
+      "new_day": "辛未",
+      "old_order": [
+        "未",
+        "卯",
+        "亥"
+      ],
+      "new_order": [
+        "卯",
+        "亥",
+        "未"
+      ],
+      "shared_upper": "午",
+      "date_corrected": false,
+      "records_merged": false,
+      "evidence_refs": [
+        {
+          "input": "snapshot",
+          "block_id": "JISHEN_WEALTH_GHOST",
+          "span": [
+            22,
+            30
+          ]
+        },
+        {
+          "input": "snapshot",
+          "block_id": "QIUCAI_TARGET",
+          "span": [
+            91,
+            103
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CROSS-2714-YIHAI",
+      "classification": "NO_DIRECT_COUNTERPART_IN_THE_TWO_REVIEWED_QIUCAI_EXPLANATIONS",
+      "day": "乙亥",
+      "old_order": [
+        "丑",
+        "戌",
+        "未"
+      ],
+      "whole_book_absence_claimed": false,
+      "authorial_deletion_claimed": false,
+      "evidence_refs": [
+        {
+          "input": "snapshot",
+          "block_id": "JISHEN_WEALTH_GHOST"
+        },
+        {
+          "input": "snapshot",
+          "block_id": "QIUCAI_TARGET"
+        }
+      ]
+    }
+  ],
+  "condition_scopes": [
+    {
+      "id": "COND-2714-01",
+      "topic": "财生鬼制鬼及纳粟条件",
+      "status": "OLD_CONDITIONS_NOT_RESTATED_IN_REVIEWED_NEW_EXPLANATION",
+      "automatic_inheritance": false,
+      "cancellation_inferred": false,
+      "evidence_refs": [
+        {
+          "input": "snapshot",
+          "block_id": "JISHEN_WEALTH_GHOST",
+          "span": [
+            80,
+            91
+          ]
+        },
+        {
+          "input": "snapshot",
+          "block_id": "JISHEN_WEALTH_GHOST",
+          "span": [
+            97,
+            104
+          ]
+        },
+        {
+          "input": "snapshot",
+          "block_id": "QIUCAI_TARGET",
+          "span": [
+            91,
+            103
+          ]
+        }
+      ]
+    },
+    {
+      "id": "COND-2714-02",
+      "topic": "鬼化财年命乘日鬼条件",
+      "status": "NEW_EXPLANATION_ENDS_WITH_UNSTEADY_GAIN_WORDING",
+      "condition_assumed_present": false,
+      "condition_assumed_absent": false,
+      "evidence_refs": [
+        {
+          "input": "snapshot",
+          "block_id": "JISHEN_GHOST_WEALTH",
+          "span": [
+            65,
+            75
+          ]
+        },
+        {
+          "input": "snapshot",
+          "block_id": "QIUCAI_TARGET",
+          "span": [
+            69,
+            84
+          ]
+        }
+      ]
+    }
+  ],
+  "semantic_controls": [
+    {
+      "id": "LOCAL-2714-S01",
+      "title": "窗口与章题只提供局部语境",
+      "allowed_conclusion": "新窗是全页第881个p节点，class=o；前置平台卷题为卷十·指南汇笺二、专题为求财第六。旧窗是卷五吉神。只比较同一固定电子载体内的不同段落。",
+      "disallowed_upgrades": [
+        "把同书另段当独立古本见证。",
+        "由求财章题补出每例真实问占人、实际日期或已发生求财事件。",
+        "把章题、p.o样式直接视为原刻作者自注身份或纸叶证据。"
+      ],
+      "structural_comparison_settles_original_reading": false,
+      "evidence_refs": [
+        {
+          "input": "snapshot",
+          "block_id": "VOLUME_HEADING"
+        },
+        {
+          "input": "snapshot",
+          "block_id": "TOPIC_HEADING"
+        },
+        {
+          "input": "snapshot",
+          "block_id": "QIUCAI_TARGET"
+        }
+      ]
+    },
+    {
+      "id": "LOCAL-2714-S02",
+      "title": "p.o与p.t及原注字样分层",
+      "allowed_conclusion": "第881段为网站p.o，第882段为现代p.t；p.t中的原注字样属于该现代解释本身，不独立证明p.o文本的作者层次。",
+      "disallowed_upgrades": [
+        "把p.t扩写补入p.o。",
+        "据译文原注二字裁定原刻正文/注释身份。",
+        "用现代解释平整新窗内部角色冲突。"
+      ],
+      "structural_comparison_settles_original_reading": false,
+      "evidence_refs": [
+        {
+          "input": "snapshot",
+          "block_id": "QIUCAI_TARGET"
+        },
+        {
+          "input": "snapshot",
+          "block_id": "QIUCAI_MODERN_EXCLUDED"
+        }
+      ]
+    },
+    {
+      "id": "LOCAL-2714-S03",
+      "title": "丙申可对应复述但完整记录不得合并",
+      "allowed_conclusion": "两处同名丙申日、同组三支字串且共同称中申金为财、传鬼化财与险中出财，可认对应复述；有序传列并不相同。",
+      "disallowed_upgrades": [
+        "把两处合成一条无冲突的完整源例。",
+        "称其为已验证的同一历史实占事件。",
+        "仅因同日同组三支而沿用旧阶段字段或旧空态码。"
+      ],
+      "structural_comparison_settles_original_reading": false,
+      "evidence_refs": [
+        {
+          "input": "snapshot",
+          "block_id": "JISHEN_GHOST_WEALTH"
+        },
+        {
+          "input": "snapshot",
+          "block_id": "QIUCAI_TARGET"
+        }
+      ]
+    },
+    {
+      "id": "LOCAL-2714-S04",
+      "title": "传列中位与名指中传不一致须并存",
+      "allowed_conclusion": "若按初中末顺序读取子辰申，中项字为辰；同段却名指中传申金。两种文字记录在这一读法下不相容，此为文本位置比较。",
+      "disallowed_upgrades": [
+        "将子辰申改成子申辰，或将中传改末传。",
+        "把矛盾自动归咎作者、OCR或某一版本。",
+        "用数值相容性选择哪几个原字应当保留。"
+      ],
+      "structural_comparison_settles_original_reading": false,
+      "remaining_uncertainty": "尚不能据本窗裁定原列本意是阶段序列、列组表达、传法差异还是电子录文问题。",
+      "evidence_refs": [
+        {
+          "input": "snapshot",
+          "block_id": "QIUCAI_TARGET"
+        },
+        {
+          "input": "snapshot",
+          "block_id": "QIUCAI_TARGET"
+        }
+      ]
+    },
+    {
+      "id": "LOCAL-2714-S05",
+      "title": "初末空陷不能在冲突角色之间静默转接",
+      "allowed_conclusion": "两处有相同的初末空陷、中申为财措辞；新窗中的阶段绑定须连同S04冲突保存。",
+      "disallowed_upgrades": [
+        "将旧子申辰记录的201直接赋给新子辰申列。",
+        "把初末空陷统一为初末均旬空或均落空。",
+        "先把申按新名单记末空，再无说明把它当独存中财。",
+        "认为原文报告空陷就已完成模型空坐标判定。"
+      ],
+      "structural_comparison_settles_original_reading": false,
+      "evidence_refs": [
+        {
+          "input": "snapshot",
+          "block_id": "JISHEN_GHOST_WEALTH"
+        },
+        {
+          "input": "snapshot",
+          "block_id": "QIUCAI_TARGET"
+        }
+      ]
+    },
+    {
+      "id": "LOCAL-2714-S06",
+      "title": "作鬼与财的对象层级不得下放",
+      "allowed_conclusion": "三传作鬼与名指申金为财分别作为源文谓词保存；整体层与成员层不能被一个标签覆盖。",
+      "disallowed_upgrades": [
+        "据作鬼字样推出三支逐个皆鬼。",
+        "因称传鬼化财就认定五行已实际合化或关系已改变。",
+        "据独存财认定实际获利或无条件安全。"
+      ],
+      "structural_comparison_settles_original_reading": false,
+      "evidence_refs": [
+        {
+          "input": "snapshot",
+          "block_id": "JISHEN_GHOST_WEALTH"
+        },
+        {
+          "input": "snapshot",
+          "block_id": "QIUCAI_TARGET"
+        },
+        {
+          "input": "snapshot",
+          "block_id": "QIUCAI_TARGET"
+        }
+      ]
+    },
+    {
+      "id": "LOCAL-2714-S07",
+      "title": "辛未与辛亥保留不同日期及原序",
+      "allowed_conclusion": "两条都以辛干、干上午和相同三支集合说明财生鬼，但日支与原序分别为辛亥/未卯亥、辛未/卯亥未；当前作为不同干支日记录比较。",
+      "disallowed_upgrades": [
+        "把辛未改辛亥，或判断只是同一例的无关紧要异写。",
+        "复用辛亥旬空或传位字段给辛未。",
+        "由相近财生鬼结构推定两例具有相同前提、空态及取用效果。"
+      ],
+      "structural_comparison_settles_original_reading": false,
+      "remaining_uncertainty": "是否出自同一更早源例的改写，仍缺文本链或原影证据。",
+      "evidence_refs": [
+        {
+          "input": "snapshot",
+          "block_id": "JISHEN_WEALTH_GHOST"
+        },
+        {
+          "input": "snapshot",
+          "block_id": "JISHEN_WEALTH_GHOST"
+        },
+        {
+          "input": "snapshot",
+          "block_id": "QIUCAI_TARGET"
+        }
+      ]
+    },
+    {
+      "id": "LOCAL-2714-S08",
+      "title": "原段论断强度与连接词分别保存",
+      "allowed_conclusion": "旧窗必因…致祸与新窗最堪忧不同；旧纵得与新即得也按原词保存。两处不安稳判断相近，但不能因此消去各自表达层级。",
+      "disallowed_upgrades": [
+        "把最堪忧当数值概率或必然已发生祸患。",
+        "把即得或纵得读成实例已经取得财物。",
+        "用p.t就算到手等释语裁定原即字的唯一语法。"
+      ],
+      "structural_comparison_settles_original_reading": false,
+      "evidence_refs": [
+        {
+          "input": "snapshot",
+          "block_id": "JISHEN_WEALTH_GHOST"
+        },
+        {
+          "input": "snapshot",
+          "block_id": "QIUCAI_TARGET"
+        },
+        {
+          "input": "snapshot",
+          "block_id": "JISHEN_GHOST_WEALTH"
+        },
+        {
+          "input": "snapshot",
+          "block_id": "QIUCAI_TARGET"
+        }
+      ]
+    },
+    {
+      "id": "LOCAL-2714-S09",
+      "title": "年命救制与纳粟求官不得自动继承或取消",
+      "allowed_conclusion": "新窗这一条未重述旧窗年命上制鬼及纳粟求官条件，仅能报告限定窗口中的省略。",
+      "disallowed_upgrades": [
+        "把旧条件无标记补进辛未例。",
+        "因新窗未重述而宣称作者撤销条件，或把旧例外改为全书无效。",
+        "从源例未报年命推有救或无救。",
+        "把纳粟求官拆成一切求官或一切纳粟皆宜。"
+      ],
+      "structural_comparison_settles_original_reading": false,
+      "evidence_refs": [
+        {
+          "input": "snapshot",
+          "block_id": "JISHEN_WEALTH_GHOST"
+        },
+        {
+          "input": "snapshot",
+          "block_id": "QIUCAI_TARGET"
+        }
+      ]
+    },
+    {
+      "id": "LOCAL-2714-S10",
+      "title": "后组年命乘日鬼与条件否定不跨窗回填",
+      "allowed_conclusion": "旧窗丙申段有年命乘日鬼的如条件及不为财后件，新窗对应复述止于即得亦不安稳；只记所核段未重述该条件。",
+      "disallowed_upgrades": [
+        "把旧条件直接视为新窗实例已满足。",
+        "据未重述反推年命无鬼、必无祸，或认定旧否定被取消。",
+        "用不为财改写前面的申金原称或元素关系。"
+      ],
+      "structural_comparison_settles_original_reading": false,
+      "evidence_refs": [
+        {
+          "input": "snapshot",
+          "block_id": "JISHEN_GHOST_WEALTH"
+        },
+        {
+          "input": "snapshot",
+          "block_id": "QIUCAI_TARGET"
+        }
+      ]
+    },
+    {
+      "id": "LOCAL-2714-S11",
+      "title": "现代水土作鬼扩写列为排除解释",
+      "allowed_conclusion": "p.t不仅复述子辰申与中申的角色问题，还新增子辰水土作丙的鬼这一逐支解释。该层不得作为原文补字或消歧依据；2713已保存的现代解释排除边界继续适用。",
+      "disallowed_upgrades": [
+        "把现代逐支释义登记成新的古文原文见证。",
+        "用其选定新窗传序、中传角色或空义。",
+        "若引用2712已有丙生辰模型边，不得冒称对新窗重算过。"
+      ],
+      "structural_comparison_settles_original_reading": false,
+      "evidence_refs": [
+        {
+          "input": "snapshot",
+          "block_id": "QIUCAI_MODERN_EXCLUDED"
+        },
+        {
+          "input": "snapshot",
+          "block_id": "QIUCAI_MODERN_EXCLUDED"
+        }
+      ]
+    },
+    {
+      "id": "LOCAL-2714-S12",
+      "title": "并列财法与未见对应例保持边界",
+      "allowed_conclusion": "原p881后续另列绝财、财爻入墓、初财末克，涉及丙丁、戊己日干族及癸亥日。这些只是当前窗口的并列边界；旧乙亥例在本次前两条说明中无直接对应。",
+      "disallowed_upgrades": [
+        "把丙丁日干族实例化为前面的丙申。",
+        "把辛未干上午跨句转给丙申，或把后段条件移入前两条。",
+        "把癸亥因同亥支当旧乙亥例。",
+        "把限定窗口未见对应升级为全书删除乙亥例。"
+      ],
+      "structural_comparison_settles_original_reading": false,
+      "evidence_refs": [
+        {
+          "input": "snapshot",
+          "block_id": "QIUCAI_TARGET"
+        },
+        {
+          "input": "snapshot",
+          "block_id": "QIUCAI_TARGET"
+        },
+        {
+          "input": "snapshot",
+          "block_id": "QIUCAI_TARGET"
+        },
+        {
+          "input": "snapshot",
+          "block_id": "JISHEN_WEALTH_GHOST"
+        }
+      ]
+    }
+  ],
+  "relation_reuse_by_branch": [
+    {
+      "candidate_id": "CY-2714-BINGSHEN",
+      "new_stage": 1,
+      "branch": "子",
+      "same_day_stem": true,
+      "old_stage": 1,
+      "reused_edge_id": "CY-2712-03-E02",
+      "relation": "OVERCOME_BY",
+      "recomputed": false,
+      "evidence_refs": [
+        {
+          "input": "s2712",
+          "pointer": "/verification/comparison_projection/records/2/edges/1/relation",
+          "expected": "OVERCOME_BY"
+        },
+        {
+          "input": "snapshot",
+          "block_id": "QIUCAI_TARGET"
+        }
+      ]
+    },
+    {
+      "candidate_id": "CY-2714-BINGSHEN",
+      "new_stage": 2,
+      "branch": "辰",
+      "same_day_stem": true,
+      "old_stage": 3,
+      "reused_edge_id": "CY-2712-03-E04",
+      "relation": "GENERATES",
+      "recomputed": false,
+      "evidence_refs": [
+        {
+          "input": "s2712",
+          "pointer": "/verification/comparison_projection/records/2/edges/3/relation",
+          "expected": "GENERATES"
+        },
+        {
+          "input": "snapshot",
+          "block_id": "QIUCAI_TARGET"
+        }
+      ]
+    },
+    {
+      "candidate_id": "CY-2714-BINGSHEN",
+      "new_stage": 3,
+      "branch": "申",
+      "same_day_stem": true,
+      "old_stage": 2,
+      "reused_edge_id": "CY-2712-03-E03",
+      "relation": "OVERCOMES",
+      "recomputed": false,
+      "evidence_refs": [
+        {
+          "input": "s2712",
+          "pointer": "/verification/comparison_projection/records/2/edges/2/relation",
+          "expected": "OVERCOMES"
+        },
+        {
+          "input": "snapshot",
+          "block_id": "QIUCAI_TARGET"
+        }
+      ]
+    },
+    {
+      "candidate_id": "CY-2714-XINWEI",
+      "new_stage": 1,
+      "branch": "卯",
+      "same_day_stem": true,
+      "old_stage": 3,
+      "reused_edge_id": "CY-2712-01-E06",
+      "relation": "OVERCOMES",
+      "recomputed": false,
+      "evidence_refs": [
+        {
+          "input": "s2712",
+          "pointer": "/verification/comparison_projection/records/0/edges/5/relation",
+          "expected": "OVERCOMES"
+        },
+        {
+          "input": "snapshot",
+          "block_id": "QIUCAI_TARGET"
+        }
+      ]
+    },
+    {
+      "candidate_id": "CY-2714-XINWEI",
+      "new_stage": 2,
+      "branch": "亥",
+      "same_day_stem": true,
+      "old_stage": 2,
+      "reused_edge_id": "CY-2712-01-E05",
+      "relation": "GENERATES",
+      "recomputed": false,
+      "evidence_refs": [
+        {
+          "input": "s2712",
+          "pointer": "/verification/comparison_projection/records/0/edges/4/relation",
+          "expected": "GENERATES"
+        },
+        {
+          "input": "snapshot",
+          "block_id": "QIUCAI_TARGET"
+        }
+      ]
+    },
+    {
+      "candidate_id": "CY-2714-XINWEI",
+      "new_stage": 3,
+      "branch": "未",
+      "same_day_stem": true,
+      "old_stage": 1,
+      "reused_edge_id": "CY-2712-01-E04",
+      "relation": "GENERATED_BY",
+      "recomputed": false,
+      "evidence_refs": [
+        {
+          "input": "s2712",
+          "pointer": "/verification/comparison_projection/records/0/edges/3/relation",
+          "expected": "GENERATED_BY"
+        },
+        {
+          "input": "snapshot",
+          "block_id": "QIUCAI_TARGET"
+        }
+      ]
+    }
+  ],
+  "adjacent_material": {
+    "topics": [
+      "绝财",
+      "财爻入墓",
+      "初财末克"
+    ],
+    "numerical_admission": false,
+    "evidence_refs": [
+      {
+        "input": "snapshot",
+        "block_id": "QIUCAI_TARGET",
+        "span": [
+          108,
+          120
+        ]
+      },
+      {
+        "input": "snapshot",
+        "block_id": "QIUCAI_FOLLOWING"
+      }
+    ]
+  },
+  "modern_exclusion": {
+    "paragraph_ordinal": 882,
+    "literal_original_note_label_changes_layer": false,
+    "member_claim_used_to_repair_original": false,
+    "evidence_refs": [
+      {
+        "input": "snapshot",
+        "block_id": "QIUCAI_MODERN_EXCLUDED",
+        "span": [
+          96,
+          104
+        ]
+      },
+      {
+        "input": "s2712",
+        "pointer": "/verification/comparison_projection/records/2/edges/3/relation",
+        "expected": "GENERATES"
+      }
+    ]
+  },
+  "people_and_event_evidence": {
+    "named_person_in_scope": false,
+    "full_actual_timestamp_in_scope": false,
+    "generic_occupant_is_historical_person_identity": false,
+    "same_historical_event_established": false,
+    "evidence_refs": [
+      {
+        "input": "snapshot",
+        "block_id": "JISHEN_WEALTH_GHOST"
+      },
+      {
+        "input": "snapshot",
+        "block_id": "JISHEN_GHOST_WEALTH"
+      },
+      {
+        "input": "snapshot",
+        "block_id": "QIUCAI_TARGET"
+      }
+    ]
+  },
+  "deduplication": {
+    "method": "scripts/registry_compat.py::load_pinned",
+    "commit": "340b1b35c60bea6f0a60f0b1b9de956d76c1ab7d",
+    "sources": 678,
+    "witnesses": 5674,
+    "current_url_witnesses": [
+      {
+        "id": "DLR-WIT-1083",
+        "related_source": "DLR-SRC-0002",
+        "facts_checked": [
+          "l722–724甲昼干上未幕贵"
+        ]
+      },
+      {
+        "id": "DLR-WIT-2696",
+        "related_source": "DLR-SRC-0007",
+        "facts_checked": "l1114、1118、1122、1125、1130、1134原文与现代解释区分；鬼墓两类、蛇虎、华关墓。"
+      },
+      {
+        "id": "DLR-WIT-2700",
+        "related_source": "DLR-SRC-0007",
+        "facts_checked": "实际读l249–253行年两起点、1118–1127蛇虎墓门；原文及现代解释分开。"
+      },
+      {
+        "id": "DLR-WIT-2703",
+        "related_source": "DLR-SRC-0007",
+        "facts_checked": "实际读l385–386、407、577–588；杜传四将、五季链及两例，原文与白话分开。"
+      },
+      {
+        "id": "DLR-WIT-3862",
+        "related_source": "DLR-SRC-0007",
+        "facts_checked": "L407完整常用贵人表，卯申昼酉寅夜，地盘顺逆另列。"
+      },
+      {
+        "id": "DLR-WIT-5673",
+        "related_source": "DLR-SRC-0007",
+        "facts_checked": [
+          "实际定位平台卷五毕法补谈四吉神原文p.o第395/397/399段，对应网页L951/955/958；HTML完整摘要已存。第396/398/400段p.t均排除，另存一个现代解释排除样本。",
+          "原文明列辛亥未卯亥、乙亥日三专丑戌未、二合作鬼、两课俱空、丙申子申辰、初末空陷及年命上又乘日鬼。与识典A逐项保存原序、字形与分段差异，不修三专、二合或A特殊行。",
+          "与001h对应两格正文仅去段首尾空白后逐字相同；总说需显式把001h标题和正文拼接才相同。原DOM段尾空白及分段差异另存，未称两页原始字节相同。",
+          "仅辛亥新原序改变数值输入，B/C共同输入只算一次；复用2712寅卯旬空，条件步差8/8与干上午约束8相容，坐地亥未卯、模型码012，双实现一致。A旧4/8冲突不改，未重跑旧18关系或其他两例。",
+          "旧明易URL已有WIT0497/0608，当前地址已有WIT1083/2696/2700/2703/3862，均非本窗精确比较；其中历史来源关联不全为SRC0007。本条仅增精确专题及当前跳转观察，不改旧URL或当年访问事实。"
+        ]
+      }
+    ],
+    "legacy_url_witnesses": [
+      "DLR-WIT-0497",
+      "DLR-WIT-0608"
+    ],
+    "WIT0497_registered_scope": [
+      "直读原文层l1883、2207，传财生鬼局层例"
+    ],
+    "WIT0497_limit": "数字录文，未核古刻、传本独立性及临床效验；不存全文。",
+    "exact_topic_or_locator_hits": [
+      {
+        "id": "DLR-WIT-2201",
+        "related_source": "DLR-SRC-0002",
+        "url": "https://shuyuan.zhiming.life/read/%E6%B3%A8%E8%A7%A3%E5%A4%A7%E5%85%AD%E5%A3%AC%E6%8C%87%E5%8D%97/24",
+        "facts_checked": "实际读l98–110、149–164，鬼财险出、财爻它绝、另列讨债"
+      }
+    ],
+    "topic_hit_scope_note": "精确鬼财险出字串命中WIT2201，属指南另书URL，不是当前粹言p881的定位；本轮只看其登记，不扩读该书。",
+    "WIT5673_scope_limit": "覆盖吉神p.o395/397/399，本次p881及其原列/中传角色张力未在该条登记。",
+    "prior_research_refs": [
+      "study/SESSION-0410-JINZHEN-VOL4-DISEASE-P258-PATTERN-CONDITIONS-R1.md",
+      "study/SESSION-2713-D8-CROSS-CARRIER-ORDER-AND-SOURCE-INDEPENDENCE-R1.md"
+    ],
+    "research_limit": "2713下一包文字仅定位约L1857；0497旧l1883/2207属于已读主题线索，缺旧逐字快照，不能倒认全部本窗已核，也不能宣布本题首次阅读。",
+    "manifest_blob_oid": "04d780dae4a122c49703902b39eb41abe079550d"
+  },
+  "registry_plan": {
+    "source_count": 678,
+    "witness_count_after_append": 5675,
+    "new_witness": "DLR-WIT-5675",
+    "related_source": "DLR-SRC-0007",
+    "new_precise_topic_witnesses": 1,
+    "new_sources": 0,
+    "new_html_snapshots": 0,
+    "new_physical_editions": 0,
+    "historical_records_rewritten": false
+  },
+  "comparison_input": {
+    "schema": "DALIUREN-CROSS-SECTION-GHOST-WEALTH-INPUT-2714-R1",
+    "baselines": {
+      "s2712": {
+        "path": "study/data/wealth-ghost-text-and-computability-2712-r1.json",
+        "sha256": "9310b0a333afe8d316b8c1076ae3481365158bc1fa4b31fc5a8dc119f49aac60"
+      },
+      "s2713": {
+        "path": "study/data/wealth-ghost-cross-carrier-collation-2713-r1.json",
+        "sha256": "f0b653ad5378753baa89ec3c356dd39b4f8a6c4f5a502373efb88d22c33552f0"
+      }
+    },
+    "branch_order": [
+      "子",
+      "丑",
+      "寅",
+      "卯",
+      "辰",
+      "巳",
+      "午",
+      "未",
+      "申",
+      "酉",
+      "戌",
+      "亥"
+    ],
+    "stem_order": [
+      "甲",
+      "乙",
+      "丙",
+      "丁",
+      "戊",
+      "己",
+      "庚",
+      "辛",
+      "壬",
+      "癸"
+    ],
+    "new_candidates": [
+      {
+        "id": "CY-2714-BINGSHEN",
+        "source_block": "QIUCAI_TARGET",
+        "day": "丙申",
+        "source_order": [
+          "子",
+          "辰",
+          "申"
+        ],
+        "given_upper": null,
+        "declared_stem_lodging": null,
+        "void_origin": {
+          "kind": "REUSE_PINNED_DAY",
+          "baseline": "s2712",
+          "record_pointer": "/verification/comparison_projection/records/2"
+        },
+        "literal_middle_branch": "申",
+        "reference_result": {
+          "baseline": "s2712",
+          "pointer": "/verification/comparison_projection/records/2"
+        }
+      },
+      {
+        "id": "CY-2714-XINWEI",
+        "source_block": "QIUCAI_TARGET",
+        "day": "辛未",
+        "source_order": [
+          "卯",
+          "亥",
+          "未"
+        ],
+        "given_upper": "午",
+        "declared_stem_lodging": "戌",
+        "void_origin": {
+          "kind": "ONE_NEW_DAY_STANDARD_SEXAGENARY"
+        },
+        "literal_middle_branch": null,
+        "reference_result": {
+          "baseline": "s2713",
+          "pointer": "/verification/comparison_projection/new_candidate"
+        }
+      }
+    ],
+    "model_scope": {
+      "plate_rule": "H(x)=(x+D) mod12; I(x)=(x-D) mod12",
+      "sequence_interpretation": "Conditional middle=H(first), final=H(middle); no transmission selection",
+      "void_code": "int(branch_void)+2*int(seat_void); a declared model proxy, not the lexical definition of 空陷",
+      "new_source_orders": 2,
+      "new_day_void_calculations": 1,
+      "old_day_void_recalculations": 0,
+      "relation_edge_recalculations": 0,
+      "full_charts": 0,
+      "production_imports": 0,
+      "source_cases_merged": false,
+      "original_text_repaired": false
+    }
+  },
+  "verification": {
+    "status": "PASS_WITHIN_LITERAL_AND_DECLARED_TWO_INPUT_MODEL_SCOPE",
+    "comparison_projection": {
+      "schema": "DALIUREN-CROSS-SECTION-GHOST-WEALTH-CHECK-2714-R1",
+      "prior_reused": {
+        "bing_shen": {
+          "day": "丙申",
+          "source_order": [
+            "子",
+            "申",
+            "辰"
+          ],
+          "normal_void_branches": [
+            "辰",
+            "巳"
+          ],
+          "transmission_branch_void": [
+            false,
+            false,
+            true
+          ],
+          "conditional_plate": {
+            "successive_deltas": [
+              8,
+              8
+            ],
+            "position_delta": null,
+            "compatible": true,
+            "delta": 8,
+            "candidate_seats": [
+              "辰",
+              "子",
+              "申"
+            ],
+            "seat_void": [
+              true,
+              false,
+              false
+            ],
+            "void_codes": [
+              2,
+              0,
+              1
+            ]
+          }
+        },
+        "xin_hai_bc": {
+          "day": "辛亥",
+          "source_order": [
+            "未",
+            "卯",
+            "亥"
+          ],
+          "normal_void_branches": [
+            "寅",
+            "卯"
+          ],
+          "transmission_branch_void": [
+            false,
+            true,
+            false
+          ],
+          "conditional_plate": {
+            "successive_deltas": [
+              8,
+              8
+            ],
+            "position_delta": 8,
+            "compatible": true,
+            "delta": 8,
+            "candidate_seats": [
+              "亥",
+              "未",
+              "卯"
+            ],
+            "seat_void": [
+              false,
+              false,
+              true
+            ],
+            "void_codes": [
+              0,
+              1,
+              2
+            ]
+          }
+        }
+      },
+      "new_candidates": [
+        {
+          "id": "CY-2714-BINGSHEN",
+          "day": "丙申",
+          "source_order": [
+            "子",
+            "辰",
+            "申"
+          ],
+          "day_cycle_index": 32,
+          "decade_start_day": "甲午",
+          "normal_void_branches": [
+            "辰",
+            "巳"
+          ],
+          "void_origin": "REUSE_PINNED_DAY",
+          "transmission_branch_void": [
+            false,
+            true,
+            false
+          ],
+          "conditional_plate": {
+            "successive_deltas": [
+              4,
+              4
+            ],
+            "position_delta": null,
+            "compatible": true,
+            "delta": 4,
+            "candidate_seats": [
+              "申",
+              "子",
+              "辰"
+            ],
+            "seat_void": [
+              false,
+              false,
+              true
+            ],
+            "void_codes": [
+              0,
+              1,
+              2
+            ]
+          },
+          "literal_middle_check": {
+            "declared": "申",
+            "listed_middle": "辰",
+            "matches": false
+          }
+        },
+        {
+          "id": "CY-2714-XINWEI",
+          "day": "辛未",
+          "source_order": [
+            "卯",
+            "亥",
+            "未"
+          ],
+          "day_cycle_index": 7,
+          "decade_start_day": "甲子",
+          "normal_void_branches": [
+            "戌",
+            "亥"
+          ],
+          "void_origin": "ONE_NEW_DAY_STANDARD_SEXAGENARY",
+          "transmission_branch_void": [
+            false,
+            true,
+            false
+          ],
+          "conditional_plate": {
+            "successive_deltas": [
+              8,
+              8
+            ],
+            "position_delta": 8,
+            "compatible": true,
+            "delta": 8,
+            "candidate_seats": [
+              "未",
+              "卯",
+              "亥"
+            ],
+            "seat_void": [
+              false,
+              false,
+              true
+            ],
+            "void_codes": [
+              0,
+              1,
+              2
+            ]
+          },
+          "literal_middle_check": null
+        }
+      ],
+      "comparisons": {
+        "bing_same_day": true,
+        "bing_order_changed": true,
+        "bing_member_set_equal": true,
+        "bing_literal_middle_mismatch": true,
+        "bing_prior_both_ends_some_model_void": true,
+        "bing_new_both_ends_some_model_void": false,
+        "bing_prior_middle_model_solid": true,
+        "bing_new_middle_model_solid": false,
+        "xin_day_changed": true,
+        "xin_order_changed": true,
+        "xin_member_set_equal": true,
+        "xin_normal_void_changed": true,
+        "xin_same_slot_void_pattern": true,
+        "older_xinhai_conflict_preserved": true
+      }
+    },
+    "projection_fields": [
+      "schema",
+      "prior_reused",
+      "new_candidates",
+      "comparisons"
+    ],
+    "common_projection_equal": true,
+    "raw_stdout_equality_claimed": false,
+    "implementations": {
+      "python": {
+        "validator_path": "study/research/cross-section-ghost-wealth-2714-r1.py",
+        "validator_sha256": "fa568dc8e0d8c152534c6cfa5026cddf34287a0134a8e9bb1ffb80b37de6c819",
+        "actual_output": {
+          "schema": "DALIUREN-CROSS-SECTION-GHOST-WEALTH-CHECK-2714-R1",
+          "prior_reused": {
+            "bing_shen": {
+              "day": "丙申",
+              "source_order": [
+                "子",
+                "申",
+                "辰"
+              ],
+              "normal_void_branches": [
+                "辰",
+                "巳"
+              ],
+              "transmission_branch_void": [
+                false,
+                false,
+                true
+              ],
+              "conditional_plate": {
+                "successive_deltas": [
+                  8,
+                  8
+                ],
+                "position_delta": null,
+                "compatible": true,
+                "delta": 8,
+                "candidate_seats": [
+                  "辰",
+                  "子",
+                  "申"
+                ],
+                "seat_void": [
+                  true,
+                  false,
+                  false
+                ],
+                "void_codes": [
+                  2,
+                  0,
+                  1
+                ]
+              }
+            },
+            "xin_hai_bc": {
+              "day": "辛亥",
+              "source_order": [
+                "未",
+                "卯",
+                "亥"
+              ],
+              "normal_void_branches": [
+                "寅",
+                "卯"
+              ],
+              "transmission_branch_void": [
+                false,
+                true,
+                false
+              ],
+              "conditional_plate": {
+                "successive_deltas": [
+                  8,
+                  8
+                ],
+                "position_delta": 8,
+                "compatible": true,
+                "delta": 8,
+                "candidate_seats": [
+                  "亥",
+                  "未",
+                  "卯"
+                ],
+                "seat_void": [
+                  false,
+                  false,
+                  true
+                ],
+                "void_codes": [
+                  0,
+                  1,
+                  2
+                ]
+              }
+            }
+          },
+          "new_candidates": [
+            {
+              "id": "CY-2714-BINGSHEN",
+              "day": "丙申",
+              "source_order": [
+                "子",
+                "辰",
+                "申"
+              ],
+              "day_cycle_index": 32,
+              "decade_start_day": "甲午",
+              "normal_void_branches": [
+                "辰",
+                "巳"
+              ],
+              "void_origin": "REUSE_PINNED_DAY",
+              "transmission_branch_void": [
+                false,
+                true,
+                false
+              ],
+              "conditional_plate": {
+                "successive_deltas": [
+                  4,
+                  4
+                ],
+                "position_delta": null,
+                "compatible": true,
+                "delta": 4,
+                "candidate_seats": [
+                  "申",
+                  "子",
+                  "辰"
+                ],
+                "seat_void": [
+                  false,
+                  false,
+                  true
+                ],
+                "void_codes": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              "literal_middle_check": {
+                "declared": "申",
+                "listed_middle": "辰",
+                "matches": false
+              }
+            },
+            {
+              "id": "CY-2714-XINWEI",
+              "day": "辛未",
+              "source_order": [
+                "卯",
+                "亥",
+                "未"
+              ],
+              "day_cycle_index": 7,
+              "decade_start_day": "甲子",
+              "normal_void_branches": [
+                "戌",
+                "亥"
+              ],
+              "void_origin": "ONE_NEW_DAY_STANDARD_SEXAGENARY",
+              "transmission_branch_void": [
+                false,
+                true,
+                false
+              ],
+              "conditional_plate": {
+                "successive_deltas": [
+                  8,
+                  8
+                ],
+                "position_delta": 8,
+                "compatible": true,
+                "delta": 8,
+                "candidate_seats": [
+                  "未",
+                  "卯",
+                  "亥"
+                ],
+                "seat_void": [
+                  false,
+                  false,
+                  true
+                ],
+                "void_codes": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              "literal_middle_check": null
+            }
+          ],
+          "comparisons": {
+            "bing_same_day": true,
+            "bing_order_changed": true,
+            "bing_member_set_equal": true,
+            "bing_literal_middle_mismatch": true,
+            "bing_prior_both_ends_some_model_void": true,
+            "bing_new_both_ends_some_model_void": false,
+            "bing_prior_middle_model_solid": true,
+            "bing_new_middle_model_solid": false,
+            "xin_day_changed": true,
+            "xin_order_changed": true,
+            "xin_member_set_equal": true,
+            "xin_normal_void_changed": true,
+            "xin_same_slot_void_pattern": true,
+            "older_xinhai_conflict_preserved": true
+          }
+        },
+        "stdout_sha256": "16a3593b4e7fad32981e763312f5c887631a4e99f0d5cc1020bba4eb94deeab7"
+      },
+      "javascript": {
+        "validator_path": "study/research/cross-section-ghost-wealth-2714-r1.mjs",
+        "validator_sha256": "b086654a8679102766d7a3b9ed43edf267c35cd02bb69597e16352c204a79d58",
+        "actual_output": {
+          "schema": "DALIUREN-CROSS-SECTION-GHOST-WEALTH-CHECK-2714-R1",
+          "prior_reused": {
+            "bing_shen": {
+              "day": "丙申",
+              "source_order": [
+                "子",
+                "申",
+                "辰"
+              ],
+              "normal_void_branches": [
+                "辰",
+                "巳"
+              ],
+              "transmission_branch_void": [
+                false,
+                false,
+                true
+              ],
+              "conditional_plate": {
+                "successive_deltas": [
+                  8,
+                  8
+                ],
+                "position_delta": null,
+                "compatible": true,
+                "delta": 8,
+                "candidate_seats": [
+                  "辰",
+                  "子",
+                  "申"
+                ],
+                "seat_void": [
+                  true,
+                  false,
+                  false
+                ],
+                "void_codes": [
+                  2,
+                  0,
+                  1
+                ]
+              }
+            },
+            "xin_hai_bc": {
+              "day": "辛亥",
+              "source_order": [
+                "未",
+                "卯",
+                "亥"
+              ],
+              "normal_void_branches": [
+                "寅",
+                "卯"
+              ],
+              "transmission_branch_void": [
+                false,
+                true,
+                false
+              ],
+              "conditional_plate": {
+                "successive_deltas": [
+                  8,
+                  8
+                ],
+                "position_delta": 8,
+                "compatible": true,
+                "delta": 8,
+                "candidate_seats": [
+                  "亥",
+                  "未",
+                  "卯"
+                ],
+                "seat_void": [
+                  false,
+                  false,
+                  true
+                ],
+                "void_codes": [
+                  0,
+                  1,
+                  2
+                ]
+              }
+            }
+          },
+          "new_candidates": [
+            {
+              "id": "CY-2714-BINGSHEN",
+              "day": "丙申",
+              "source_order": [
+                "子",
+                "辰",
+                "申"
+              ],
+              "day_cycle_index": 32,
+              "decade_start_day": "甲午",
+              "normal_void_branches": [
+                "辰",
+                "巳"
+              ],
+              "void_origin": "REUSE_PINNED_DAY",
+              "transmission_branch_void": [
+                false,
+                true,
+                false
+              ],
+              "conditional_plate": {
+                "successive_deltas": [
+                  4,
+                  4
+                ],
+                "position_delta": null,
+                "compatible": true,
+                "delta": 4,
+                "candidate_seats": [
+                  "申",
+                  "子",
+                  "辰"
+                ],
+                "seat_void": [
+                  false,
+                  false,
+                  true
+                ],
+                "void_codes": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              "literal_middle_check": {
+                "declared": "申",
+                "listed_middle": "辰",
+                "matches": false
+              }
+            },
+            {
+              "id": "CY-2714-XINWEI",
+              "day": "辛未",
+              "source_order": [
+                "卯",
+                "亥",
+                "未"
+              ],
+              "day_cycle_index": 7,
+              "decade_start_day": "甲子",
+              "normal_void_branches": [
+                "戌",
+                "亥"
+              ],
+              "void_origin": "ONE_NEW_DAY_STANDARD_SEXAGENARY",
+              "transmission_branch_void": [
+                false,
+                true,
+                false
+              ],
+              "conditional_plate": {
+                "successive_deltas": [
+                  8,
+                  8
+                ],
+                "position_delta": 8,
+                "compatible": true,
+                "delta": 8,
+                "candidate_seats": [
+                  "未",
+                  "卯",
+                  "亥"
+                ],
+                "seat_void": [
+                  false,
+                  false,
+                  true
+                ],
+                "void_codes": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              "literal_middle_check": null
+            }
+          ],
+          "comparisons": {
+            "bing_same_day": true,
+            "bing_order_changed": true,
+            "bing_member_set_equal": true,
+            "bing_literal_middle_mismatch": true,
+            "bing_prior_both_ends_some_model_void": true,
+            "bing_new_both_ends_some_model_void": false,
+            "bing_prior_middle_model_solid": true,
+            "bing_new_middle_model_solid": false,
+            "xin_day_changed": true,
+            "xin_order_changed": true,
+            "xin_member_set_equal": true,
+            "xin_normal_void_changed": true,
+            "xin_same_slot_void_pattern": true,
+            "older_xinhai_conflict_preserved": true
+          },
+          "diagnostics": {
+            "verified_baseline_files": {
+              "s2712": {
+                "path": "study/data/wealth-ghost-text-and-computability-2712-r1.json",
+                "sha256": "9310b0a333afe8d316b8c1076ae3481365158bc1fa4b31fc5a8dc119f49aac60"
+              },
+              "s2713": {
+                "path": "study/data/wealth-ghost-cross-carrier-collation-2713-r1.json",
+                "sha256": "f0b653ad5378753baa89ec3c356dd39b4f8a6c4f5a502373efb88d22c33552f0"
+              }
+            },
+            "new_day_void_computations": 1,
+            "old_day_void_results_reused": 1,
+            "old_day_void_results_recomputed": 0,
+            "source_order_candidates_computed": 2,
+            "relation_edges_computed": 0,
+            "production_imports": 0,
+            "full_charts_constructed": 0,
+            "transmissions_selected": 0,
+            "older_xinhai_stored_compatible": false,
+            "source_record_identities_merged": false,
+            "source_order_repaired": false,
+            "mathematical_compatibility_settles_textual_consistency": false,
+            "all_comparison_flags_required_true": false,
+            "predictive_or_efficacy_validation": false,
+            "scope": "Two new source records remain separate from pinned earlier examples; one new normal-day void calculation, one reused day result, and only the stated conditional sequence model. Literal middle-role disagreement remains independent of arithmetic compatibility."
+          }
+        },
+        "stdout_sha256": "4f954648151f2fd687717e6afc3ef3a97a8bd351f9f83a04bd85e0dc70ca6239"
+      }
+    },
+    "source_review": {
+      "root_parser": "Python HTMLParser",
+      "independent_parser": "lxml.html",
+      "new_target_trimmed_sha256_matched": true,
+      "live_target_matches_retained_snapshot": true
+    },
+    "new_day_void_calculations": 1,
+    "old_day_void_recalculations": 0,
+    "relation_edge_recalculations": 0,
+    "all_comparison_flags_required_true": false,
+    "limits": "Model compatibility is conditional and does not settle literal stage consistency, the lexical meaning of 空陷, authorial transmission rules, original print or efficacy.",
+    "repository_ci": "Separate exact-head CI and actual foundation-log receipt required.",
+    "evidence_reference_check": {
+      "references_checked": 63,
+      "all_inputs_declared": true,
+      "all_targets_resolved": true
+    }
+  },
+  "independent_review": {
+    "input_text_and_dedup": "PASS_WITHIN_PINNED_ELECTRONIC_SCOPE",
+    "semantic_controls": "12_CONTROLS_REVIEWED",
+    "numeric": "INDEPENDENT_JAVASCRIPT_MATCH",
+    "final_bundle_review": "PASS_SOURCE_FIDELITY_AND_SEMANTIC_SCOPE",
+    "final_review_limits": "Two final read-only reviews cover document/data fidelity, scope and semantic boundaries; they do not replace numerical checks, original images or exact-head CI."
+  },
+  "review_status": "COMPLETE_WITHIN_ELECTRONIC_TEXT_AND_DECLARED_MODEL_SCOPE",
+  "next_work_package": {
+    "entry_witness": "DLR-WIT-2201",
+    "url": "https://shuyuan.zhiming.life/read/%E6%B3%A8%E8%A7%A3%E5%A4%A7%E5%85%AD%E5%A3%AC%E6%8C%87%E5%8D%97/24",
+    "task": "Reopen the already registered 指南 target, delimit original versus commentary, then compare the two day/order/role groups to this fixed 粹言 window. Do not infer a textual lineage from a volume heading.",
+    "end_point": "Located cross-carrier table, literal/role boundaries, only genuinely new input checks, independent review, deduplicated registry and exact-head acceptance.",
+    "adjacent_topics_expanded": false,
+    "no_new_image_entry_means_no_failed_path_retry": true
+  }
+}
