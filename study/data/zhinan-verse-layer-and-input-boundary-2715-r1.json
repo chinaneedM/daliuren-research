@@ -1,0 +1,1003 @@
+{
+  "schema": "DALIUREN-ZHINAN-VERSE-LAYER-INPUT-BOUNDARY-2715-R1",
+  "session": 2715,
+  "date": "2026-12-26",
+  "base_commit": "428b31903dfefe94b015f4521ddbee6328b7b001",
+  "scope": "Bounded verse/layer comparison at the registered 指南 page; the expected two 粹言 explanations are not supplied here. Zero new target numerical inputs.",
+  "prior_input": {
+    "path": "study/data/wealth-ghost-cross-section-role-audit-2714-r1.json",
+    "sha256": "8deadbec84d823e4990799a3522a758fc18b8b3b28d038f8b9befde7496a0124"
+  },
+  "source_evidence": {
+    "zhinan": {
+      "url": "https://shuyuan.zhiming.life/read/%E6%B3%A8%E8%A7%A3%E5%A4%A7%E5%85%AD%E5%A3%AC%E6%8C%87%E5%8D%97/24",
+      "snapshot": {
+        "utf8_bytes": 69469,
+        "sha256": "f237d78950d75d54afa612de35b842be09ff32b6ec4121e891d135d7a1b638f7",
+        "new_fixed_snapshot": true
+      },
+      "page_title": "卷三 大六壬会纂占验指南（11）",
+      "visible_all_p_count": 91,
+      "rdoc_text_p_count": 85,
+      "source_body_p_count": 84,
+      "excluded_site_credit": {
+        "paragraph_ordinal": 85,
+        "class": "reading-credit"
+      },
+      "source_container": "div.rdoc-text > div",
+      "inert_payload_check": {
+        "decoded_text_payloads": 18,
+        "chapter_script_ordinal": 22,
+        "chapter_paragraph_count": 84,
+        "visible_chapter_paragraph_count": 84,
+        "chapter_paragraphs_equal": true,
+        "chapter_html_sha256": "9c7022a735558d6cdb508f5f2d3eca330824f7642bd47d4036ad593b868bb17e",
+        "decoded_chapter_keyword_counts": {
+          "丙申": 0,
+          "传财生鬼": 0,
+          "辛未": 3
+        },
+        "scripts_executed": false,
+        "external_script_bundles_fetched": false
+      },
+      "live_read": {
+        "date": "2026-12-26",
+        "web_line": 110,
+        "target_equal_to_snapshot": true,
+        "target_trimmed_sha256": "a4dd1811ad8c0bb2b2026a08a0cca604dd5919fe104e0712ce39b10c28ec4ea3"
+      },
+      "independent_additional_layer_review": {
+        "next_text_payloads": 18,
+        "json_ld_blocks": 2,
+        "explicit_hidden_nodes": 8,
+        "html_comments": 17,
+        "target_checks_bounded_to_fixed_page": true,
+        "external_scripts_executed": false,
+        "all_book_or_history_absence_claimed": false
+      }
+    },
+    "cuiyan": {
+      "url": "https://libokang.com/zh-hans/classics/liuren/essential-words-on-liuren/",
+      "snapshot": {
+        "source_session": 2713,
+        "sha256": "dccd2ce66a302e4dfd7eacb029075a14ebe7d5addeddd30527d09bb3007501ef",
+        "utf8_bytes": 731024,
+        "reused": true
+      },
+      "reused": true
+    }
+  },
+  "source_windows": {
+    "blocks": {
+      "GUIDE_QIUCAI_TITLE": {
+        "source_id": "zhinan",
+        "paragraph_ordinal": 50,
+        "ordinal_basis": "ONE_BASED_ALL_VISIBLE_P_ELEMENTS_EXCLUDING_SCRIPT_TEXT",
+        "class": null,
+        "web_line": 100,
+        "raw_text_sha256": "e98d6cdf8ad8506ca22d6427906f2d40c5fb16a874b50e06d959fac07684876e",
+        "trimmed_text_sha256": "e98d6cdf8ad8506ca22d6427906f2d40c5fb16a874b50e06d959fac07684876e",
+        "trimmed_codepoints": 6,
+        "anchors": []
+      },
+      "GUIDE_NEIGHBOR_NOTE": {
+        "source_id": "zhinan",
+        "paragraph_ordinal": 53,
+        "ordinal_basis": "ONE_BASED_ALL_VISIBLE_P_ELEMENTS_EXCLUDING_SCRIPT_TEXT",
+        "class": null,
+        "web_line": 106,
+        "raw_text_sha256": "9258ae910837004dc2b831ce957c56679b8f4b5919619bdcf1bbcf5e4ad37e14",
+        "trimmed_text_sha256": "9258ae910837004dc2b831ce957c56679b8f4b5919619bdcf1bbcf5e4ad37e14",
+        "trimmed_codepoints": 83,
+        "anchors": [
+          {
+            "id": "NEIGHBOR_VOID_NOTE",
+            "span": [
+              3,
+              9
+            ],
+            "sha256": "6eba915bf780d3b5a1cd1490330417fac83fc2102e1a43781917933abd8f897a"
+          }
+        ]
+      },
+      "GUIDE_QIUCAI_VERSE": {
+        "source_id": "zhinan",
+        "paragraph_ordinal": 55,
+        "ordinal_basis": "ONE_BASED_ALL_VISIBLE_P_ELEMENTS_EXCLUDING_SCRIPT_TEXT",
+        "class": null,
+        "web_line": 110,
+        "raw_text_sha256": "a4dd1811ad8c0bb2b2026a08a0cca604dd5919fe104e0712ce39b10c28ec4ea3",
+        "trimmed_text_sha256": "a4dd1811ad8c0bb2b2026a08a0cca604dd5919fe104e0712ce39b10c28ec4ea3",
+        "trimmed_codepoints": 32,
+        "anchors": [
+          {
+            "id": "GUIDE_TARGET_FIRST_CLAUSE",
+            "span": [
+              0,
+              7
+            ],
+            "sha256": "d24f381c739c2bc50460a7bb8e8cb38ade46a7a872c55bfeef07247b922d995d"
+          }
+        ]
+      },
+      "GUIDE_VERSE_END": {
+        "source_id": "zhinan",
+        "paragraph_ordinal": 56,
+        "ordinal_basis": "ONE_BASED_ALL_VISIBLE_P_ELEMENTS_EXCLUDING_SCRIPT_TEXT",
+        "class": null,
+        "web_line": 112,
+        "raw_text_sha256": "7ecffe30a12a1cacfe63b0d553c0075b9a9d15e6922fb819b5a50d7df34471f5",
+        "trimmed_text_sha256": "7ecffe30a12a1cacfe63b0d553c0075b9a9d15e6922fb819b5a50d7df34471f5",
+        "trimmed_codepoints": 32,
+        "anchors": []
+      },
+      "GUIDE_ADDED_LABEL": {
+        "source_id": "zhinan",
+        "paragraph_ordinal": 57,
+        "ordinal_basis": "ONE_BASED_ALL_VISIBLE_P_ELEMENTS_EXCLUDING_SCRIPT_TEXT",
+        "class": null,
+        "web_line": 114,
+        "raw_text_sha256": "eb20d3014720f1703f610450540cda6e2ea7161508827b1c5d1bc06b7922dad3",
+        "trimmed_text_sha256": "eb20d3014720f1703f610450540cda6e2ea7161508827b1c5d1bc06b7922dad3",
+        "trimmed_codepoints": 5,
+        "anchors": []
+      },
+      "GUIDE_ADDED_CASE_1": {
+        "source_id": "zhinan",
+        "paragraph_ordinal": 58,
+        "ordinal_basis": "ONE_BASED_ALL_VISIBLE_P_ELEMENTS_EXCLUDING_SCRIPT_TEXT",
+        "class": null,
+        "web_line": 116,
+        "raw_text_sha256": "0b46bdd2badfaa2d578354e8703747816bb8e81b834a859fdb684c0ccb336577",
+        "trimmed_text_sha256": "0b46bdd2badfaa2d578354e8703747816bb8e81b834a859fdb684c0ccb336577",
+        "trimmed_codepoints": 36,
+        "anchors": [
+          {
+            "id": "EXCLUDED_JIAXU_DAY",
+            "span": [
+              9,
+              12
+            ],
+            "sha256": "8b6fd8e8c65205cbcfdccbad6991a2b13e9c615ab02a6a50ce347a9138344d27"
+          }
+        ]
+      },
+      "GUIDE_ADDED_CASE_2": {
+        "source_id": "zhinan",
+        "paragraph_ordinal": 67,
+        "ordinal_basis": "ONE_BASED_ALL_VISIBLE_P_ELEMENTS_EXCLUDING_SCRIPT_TEXT",
+        "class": null,
+        "web_line": 133,
+        "raw_text_sha256": "8d3b12f656d6b247566197631abd9494b2c69d2dfd58ddc3fec1e7cba05ddbf4",
+        "trimmed_text_sha256": "8d3b12f656d6b247566197631abd9494b2c69d2dfd58ddc3fec1e7cba05ddbf4",
+        "trimmed_codepoints": 37,
+        "anchors": [
+          {
+            "id": "EXCLUDED_YISI_DAY",
+            "span": [
+              9,
+              12
+            ],
+            "sha256": "1d546eb54060412026bbdfa5a2c97ef9b362555288cf8012e0c43c5c61ac3d51"
+          }
+        ]
+      },
+      "GUIDE_NEXT_SECTION": {
+        "source_id": "zhinan",
+        "paragraph_ordinal": 76,
+        "ordinal_basis": "ONE_BASED_ALL_VISIBLE_P_ELEMENTS_EXCLUDING_SCRIPT_TEXT",
+        "class": null,
+        "web_line": 151,
+        "raw_text_sha256": "6d99c56799b3fba86607e5722c85a29d032060eeaeb767aca253ab07fd030dec",
+        "trimmed_text_sha256": "6d99c56799b3fba86607e5722c85a29d032060eeaeb767aca253ab07fd030dec",
+        "trimmed_codepoints": 6,
+        "anchors": []
+      },
+      "GUIDE_XINWEI_HOUR_1": {
+        "source_id": "zhinan",
+        "paragraph_ordinal": 9,
+        "ordinal_basis": "ONE_BASED_ALL_VISIBLE_P_ELEMENTS_EXCLUDING_SCRIPT_TEXT",
+        "class": null,
+        "web_line": 23,
+        "raw_text_sha256": "8bf0fed152381512940cc969d37dc8e023b9275e72e9b2468e260895f60ed91f",
+        "trimmed_text_sha256": "8bf0fed152381512940cc969d37dc8e023b9275e72e9b2468e260895f60ed91f",
+        "trimmed_codepoints": 55,
+        "anchors": [
+          {
+            "id": "NON_TARGET_HOUR_1",
+            "span": [
+              11,
+              17
+            ],
+            "sha256": "fcf4e7609797630e5237c3323ef7c153291eb1edf1e16424b6f13034dcba0350"
+          }
+        ]
+      },
+      "GUIDE_XINWEI_HOUR_2": {
+        "source_id": "zhinan",
+        "paragraph_ordinal": 18,
+        "ordinal_basis": "ONE_BASED_ALL_VISIBLE_P_ELEMENTS_EXCLUDING_SCRIPT_TEXT",
+        "class": null,
+        "web_line": 40,
+        "raw_text_sha256": "0e396519984a2e1274177d451fa017ad59883991eb466259f91cee8eb3d0dbe6",
+        "trimmed_text_sha256": "0e396519984a2e1274177d451fa017ad59883991eb466259f91cee8eb3d0dbe6",
+        "trimmed_codepoints": 63,
+        "anchors": [
+          {
+            "id": "NON_TARGET_HOUR_2",
+            "span": [
+              10,
+              16
+            ],
+            "sha256": "9550ba9c547adf5e2e21a1e098ac12235020b58fd822dc682f23daef4e57c84d"
+          }
+        ]
+      },
+      "GUIDE_XINWEI_ROW": {
+        "source_id": "zhinan",
+        "paragraph_ordinal": 28,
+        "ordinal_basis": "ONE_BASED_ALL_VISIBLE_P_ELEMENTS_EXCLUDING_SCRIPT_TEXT",
+        "class": null,
+        "web_line": 59,
+        "raw_text_sha256": "ad53fb3238f41a6fade37e6573f52e5103c28d55d1b71d9bddfdb0ab312040f5",
+        "trimmed_text_sha256": "ad53fb3238f41a6fade37e6573f52e5103c28d55d1b71d9bddfdb0ab312040f5",
+        "trimmed_codepoints": 23,
+        "anchors": [
+          {
+            "id": "NON_TARGET_CHART_ROW",
+            "span": [
+              17,
+              23
+            ],
+            "sha256": "a15e5656df51bcd7672a76f8248ceb5ab65bc43c95ba548a3c4ec6d39df79d0a"
+          }
+        ]
+      },
+      "CY_QIUCAI": {
+        "source_id": "cuiyan",
+        "paragraph_ordinal": 881,
+        "ordinal_basis": "ONE_BASED_ALL_VISIBLE_P_ELEMENTS_EXCLUDING_SCRIPT_TEXT",
+        "class": "o",
+        "web_line": 1857,
+        "raw_text_sha256": "5c99c7fbe80bf436346f3dbe0c35481b326eb784eea2649d5db050b529843037",
+        "trimmed_text_sha256": "5c99c7fbe80bf436346f3dbe0c35481b326eb784eea2649d5db050b529843037",
+        "trimmed_codepoints": 212,
+        "anchors": [
+          {
+            "id": "CY_TARGET_FIRST_CLAUSE",
+            "span": [
+              0,
+              7
+            ],
+            "sha256": "f4e03203935c787751097f5c2bfccc79998bbc16d3cddd341d38ff218b073dfc"
+          },
+          {
+            "id": "CY_Q_RISK",
+            "span": [
+              78,
+              84
+            ],
+            "sha256": "2c9aec7d5ad6bbc6b4b34a4879b5bfdfa0a6f37ace7a48bab96ef503ec853917"
+          }
+        ]
+      },
+      "CY_JISHEN_GHOST_WEALTH": {
+        "source_id": "cuiyan",
+        "paragraph_ordinal": 399,
+        "ordinal_basis": "ONE_BASED_ALL_VISIBLE_P_ELEMENTS_EXCLUDING_SCRIPT_TEXT",
+        "class": "o",
+        "web_line": 958,
+        "raw_text_sha256": "6c702214a4abffda71cd428b96e338b09c2e48675c86822707b9be641fb0bdd7",
+        "trimmed_text_sha256": "6c702214a4abffda71cd428b96e338b09c2e48675c86822707b9be641fb0bdd7",
+        "trimmed_codepoints": 86,
+        "anchors": [
+          {
+            "id": "CY_J_RISK",
+            "span": [
+              57,
+              64
+            ],
+            "sha256": "abe5abe956ceba01dbce2a40bea23a8c786f44ba3d34ff2fbfb030c4b8be3914"
+          }
+        ]
+      },
+      "CY_JISHEN_WEALTH_GHOST": {
+        "source_id": "cuiyan",
+        "paragraph_ordinal": 397,
+        "ordinal_basis": "ONE_BASED_ALL_VISIBLE_P_ELEMENTS_EXCLUDING_SCRIPT_TEXT",
+        "class": "o",
+        "web_line": 955,
+        "raw_text_sha256": "90ef0501d893f0bcdb57e3ead6fef4b6d762a30af2a9bd614a24d5372d798a9b",
+        "trimmed_text_sha256": "90ef0501d893f0bcdb57e3ead6fef4b6d762a30af2a9bd614a24d5372d798a9b",
+        "trimmed_codepoints": 105,
+        "anchors": []
+      }
+    },
+    "guide_verse_scope": {
+      "heading": 50,
+      "first_verse_p": 51,
+      "last_verse_p": 56,
+      "next_label_p": 57
+    },
+    "literal_normalization": "Outer strip only; no traditional/simplified conversion, punctuation correction or character repair.",
+    "complete_chapter_or_modern_supplement_committed": false
+  },
+  "verse_comparison": {
+    "shared_topic": "鬼财险出",
+    "guide_suffix": "须急求",
+    "cuiyan_suffix": "墓图谋",
+    "cuiyan_qiucai_stability_wording": "即得亦不安稳",
+    "cuiyan_jishen_stability_wording": "纵得之亦不安稳",
+    "explicit_correction_note_in_reviewed_target_window": false,
+    "mu_character_repaired": false,
+    "semantic_axes": [
+      "timing_or_action_urgency",
+      "stability_of_conditional_gain"
+    ],
+    "same_evaluation_axis_assumed": false,
+    "authorial_reconciliation_proved": false,
+    "same_case_opposite_efficacy_proved": false,
+    "evidence_refs": [
+      {
+        "input": "snapshot",
+        "block_id": "GUIDE_QIUCAI_VERSE",
+        "span": [
+          0,
+          7
+        ]
+      },
+      {
+        "input": "snapshot",
+        "block_id": "CY_QIUCAI",
+        "span": [
+          0,
+          7
+        ]
+      },
+      {
+        "input": "snapshot",
+        "block_id": "CY_QIUCAI",
+        "span": [
+          78,
+          84
+        ]
+      },
+      {
+        "input": "snapshot",
+        "block_id": "CY_JISHEN_GHOST_WEALTH",
+        "span": [
+          57,
+          64
+        ]
+      }
+    ]
+  },
+  "input_admission": {
+    "scope": {
+      "first_paragraph_ordinal": 51,
+      "last_paragraph_ordinal": 56,
+      "basis": "SIX_VISIBLE_VERSE_PARAGRAPHS_BEFORE_EXPLICIT_SUPPLEMENT_LABEL"
+    },
+    "target_query_counts": {
+      "丙申日": 0,
+      "辛未日": 0,
+      "辛亥日": 0,
+      "子申辰": 0,
+      "子辰申": 0,
+      "未卯亥": 0,
+      "卯亥未": 0,
+      "中传申": 0,
+      "传财生鬼": 0,
+      "干上午": 0,
+      "干上之午": 0
+    },
+    "new_target_numeric_records": [],
+    "whole_visible_dom_xinwei_hit_ordinals": [
+      9,
+      18,
+      28
+    ],
+    "non_day_hits": [
+      {
+        "ordinal": 9,
+        "role": "OTHER_CASE_HOUR",
+        "evidence_refs": [
+          {
+            "input": "snapshot",
+            "block_id": "GUIDE_XINWEI_HOUR_1",
+            "span": [
+              11,
+              17
+            ]
+          }
+        ]
+      },
+      {
+        "ordinal": 18,
+        "role": "OTHER_CASE_HOUR",
+        "evidence_refs": [
+          {
+            "input": "snapshot",
+            "block_id": "GUIDE_XINWEI_HOUR_2",
+            "span": [
+              10,
+              16
+            ]
+          }
+        ]
+      },
+      {
+        "ordinal": 28,
+        "role": "OTHER_CHART_WEALTH_ROW_NOT_DAY_HEADING",
+        "evidence_refs": [
+          {
+            "input": "snapshot",
+            "block_id": "GUIDE_XINWEI_ROW",
+            "span": [
+              17,
+              23
+            ]
+          }
+        ]
+      }
+    ],
+    "excluded_supplement_headers": [
+      {
+        "ordinal": 58,
+        "day": "甲戌",
+        "evidence_refs": [
+          {
+            "input": "snapshot",
+            "block_id": "GUIDE_ADDED_CASE_1",
+            "span": [
+              9,
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "ordinal": 67,
+        "day": "乙巳",
+        "evidence_refs": [
+          {
+            "input": "snapshot",
+            "block_id": "GUIDE_ADDED_CASE_2",
+            "span": [
+              9,
+              12
+            ]
+          }
+        ]
+      }
+    ],
+    "whole_page_has_no_dates_or_cases_claimed": false,
+    "evidence_refs": [
+      {
+        "input": "snapshot",
+        "block_id": "GUIDE_QIUCAI_TITLE"
+      },
+      {
+        "input": "snapshot",
+        "block_id": "GUIDE_VERSE_END"
+      },
+      {
+        "input": "snapshot",
+        "block_id": "GUIDE_ADDED_LABEL"
+      }
+    ]
+  },
+  "semantic_controls": [
+    {
+      "id": "LOCAL-2715-S01",
+      "title": "当前窗口与历史登记事实分开",
+      "evidence_refs": [
+        {
+          "input": "snapshot",
+          "block_id": "GUIDE_QIUCAI_TITLE"
+        },
+        {
+          "input": "snapshot",
+          "block_id": "GUIDE_QIUCAI_VERSE"
+        }
+      ],
+      "allowed_conclusion": "当前固定/24窗口给出求财歌诀，未提供本次要比的丙申、辛未两组释例。WIT2201只作既有相关入口；当前发现不证明旧页面内容曾有两例。",
+      "disallowed_upgrades": [
+        "因旧行号预期未命中就声称页面已变、原有两例被删除或旧登记无效。",
+        "把当前网页抽取的缺显直接当作全书缺文。"
+      ],
+      "structure_pass_settles_original_reading": false
+    },
+    {
+      "id": "LOCAL-2715-S02",
+      "title": "电子歌诀、增补标签与编者身份分层",
+      "evidence_refs": [
+        {
+          "input": "snapshot",
+          "block_id": "GUIDE_QIUCAI_VERSE"
+        },
+        {
+          "input": "snapshot",
+          "block_id": "GUIDE_ADDED_LABEL"
+        },
+        {
+          "input": "snapshot",
+          "block_id": "GUIDE_ADDED_CASE_1"
+        },
+        {
+          "input": "snapshot",
+          "block_id": "GUIDE_ADDED_CASE_2"
+        }
+      ],
+      "allowed_conclusion": "目标歌诀与后续增补课例可以依显式文字标签划分；这些p在当前DOM没有p.o/p.t式分类。",
+      "disallowed_upgrades": [
+        "套用Libokang的p.o/p.t分类认定本页各段作者层次。",
+        "由增补标签断言是网站编辑新增，而非所用注解文本本已有。",
+        "由书名含注解就把歌诀附近所有文字归给某一确定注者。"
+      ],
+      "structure_pass_settles_original_reading": false,
+      "remaining_uncertainty": "增补者、增补时代、原书正文/注释排版与物理版本身份未定。"
+    },
+    {
+      "id": "LOCAL-2715-S03",
+      "title": "异词不是已证校改",
+      "evidence_refs": [
+        {
+          "input": "snapshot",
+          "block_id": "GUIDE_QIUCAI_VERSE"
+        },
+        {
+          "input": "snapshot",
+          "block_id": "CY_QIUCAI"
+        }
+      ],
+      "allowed_conclusion": "两载体对应歌诀短句有不同录词；当前目标及歌诀邻窗没有观察到对墓图谋的明确校改说明。",
+      "disallowed_upgrades": [
+        "将须急求登记为注者明确校正墓图谋的结果。",
+        "由异词自行确定修订方向、先后版本或原字优劣。"
+      ],
+      "structure_pass_settles_original_reading": false,
+      "remaining_uncertainty": "两处异词来自何层、是否存在更早共同句及校改链，尚无直接证据。"
+    },
+    {
+      "id": "LOCAL-2715-S04",
+      "title": "共享格名不足以认同一源例",
+      "evidence_refs": [
+        {
+          "input": "snapshot",
+          "block_id": "GUIDE_QIUCAI_VERSE"
+        },
+        {
+          "input": "snapshot",
+          "block_id": "CY_QIUCAI"
+        },
+        {
+          "input": "snapshot",
+          "block_id": "CY_JISHEN_GHOST_WEALTH"
+        }
+      ],
+      "allowed_conclusion": "可比较同一术语所处的歌诀议题；新歌诀自身未给丙申/辛未日期、三传或年命条件。",
+      "disallowed_upgrades": [
+        "把粹言丙申例或辛未例自动移植为指南该句的实例。",
+        "把两处文字当同一课盘的相反应验记录。",
+        "依据共享术语生成新的具体日或三传输入。"
+      ],
+      "structure_pass_settles_original_reading": false
+    },
+    {
+      "id": "LOCAL-2715-S05",
+      "title": "紧迫性与获财安全性分别审阅",
+      "evidence_refs": [
+        {
+          "input": "snapshot",
+          "block_id": "GUIDE_QIUCAI_VERSE"
+        },
+        {
+          "input": "snapshot",
+          "block_id": "CY_QIUCAI"
+        },
+        {
+          "input": "snapshot",
+          "block_id": "CY_JISHEN_GHOST_WEALTH"
+        }
+      ],
+      "allowed_conclusion": "新歌诀直接含行动紧迫性措辞；粹言说明则含取得后的稳定性判断。二者不是同一评价维度，未构成直接的形式否定。",
+      "disallowed_upgrades": [
+        "把急求理解为保证安全获利或一定成功。",
+        "把得财后不安稳理解为绝不许求。",
+        "因此宣布作者两说必然协调，或同一源例出现相反效验。"
+      ],
+      "structure_pass_settles_original_reading": false,
+      "remaining_uncertainty": "作者是否意在同一论法的不同侧面、各自成立前提及急求原因，需更直接注释。"
+    },
+    {
+      "id": "LOCAL-2715-S06",
+      "title": "墓字保持原录，不作形近修复",
+      "evidence_refs": [
+        {
+          "input": "snapshot",
+          "block_id": "CY_QIUCAI"
+        },
+        {
+          "input": "snapshot",
+          "block_id": "GUIDE_QIUCAI_VERSE"
+        }
+      ],
+      "allowed_conclusion": "粹言墓图谋保持其原字及释义未定状态；新窗读数不能反向替换。",
+      "disallowed_upgrades": [
+        "把墓静默改为莫、暮或其他字以制造明确禁止义。",
+        "用须急求的意义选择粹言应当写什么。",
+        "先完成形近修复再宣布两句相反或相同。"
+      ],
+      "structure_pass_settles_original_reading": false
+    },
+    {
+      "id": "LOCAL-2715-S07",
+      "title": "行动句与让步句不变成结果事实",
+      "evidence_refs": [
+        {
+          "input": "snapshot",
+          "block_id": "GUIDE_QIUCAI_VERSE"
+        },
+        {
+          "input": "snapshot",
+          "block_id": "CY_QIUCAI"
+        },
+        {
+          "input": "snapshot",
+          "block_id": "CY_JISHEN_GHOST_WEALTH"
+        }
+      ],
+      "allowed_conclusion": "分别保存行动性措辞、即得与纵得等条件/让步用语；它们不证明实际已经得到财物。",
+      "disallowed_upgrades": [
+        "将规范性或时机性语句写成历史结果。",
+        "把不安稳写成本包已经验证的损失概率或现实事件。",
+        "借现代解释确定即字唯一语法。"
+      ],
+      "structure_pass_settles_original_reading": false
+    },
+    {
+      "id": "LOCAL-2715-S08",
+      "title": "未重述详细条件不意味着取消或继承",
+      "evidence_refs": [
+        {
+          "input": "snapshot",
+          "block_id": "GUIDE_QIUCAI_VERSE"
+        },
+        {
+          "input": "snapshot",
+          "block_id": "CY_JISHEN_WEALTH_GHOST"
+        },
+        {
+          "input": "snapshot",
+          "block_id": "CY_JISHEN_GHOST_WEALTH"
+        }
+      ],
+      "allowed_conclusion": "该歌诀窗口未展开旧窗年命制鬼、纳粟求官及年命乘日鬼等条件，只能记当前层未说明。",
+      "disallowed_upgrades": [
+        "把旧条件无标记补入新歌诀。",
+        "据歌诀简短就宣布相关条件被取消。",
+        "把未给条件判定成已满足、有救、无救或实际带鬼。"
+      ],
+      "structure_pass_settles_original_reading": false
+    },
+    {
+      "id": "LOCAL-2715-S09",
+      "title": "排除增补例不等于整页无案例",
+      "evidence_refs": [
+        {
+          "input": "snapshot",
+          "block_id": "GUIDE_ADDED_LABEL"
+        },
+        {
+          "input": "snapshot",
+          "block_id": "GUIDE_ADDED_CASE_1"
+        },
+        {
+          "input": "snapshot",
+          "block_id": "GUIDE_ADDED_CASE_2"
+        },
+        {
+          "input": "snapshot",
+          "block_id": "GUIDE_NEXT_SECTION"
+        }
+      ],
+      "allowed_conclusion": "本页明确存在增补例题头：第一例为甲戌日，第二例为乙巳日，并附其他事件字段；它们与本轮目标两组释例不同。",
+      "disallowed_upgrades": [
+        "声称整页无案例、无日期或未见任何干支。",
+        "把甲戌或乙巳增补例作为丙申、辛未的替代数据计算。",
+        "因邻接同章就继承其断验或人物身份给歌诀。"
+      ],
+      "structure_pass_settles_original_reading": false
+    },
+    {
+      "id": "LOCAL-2715-S10",
+      "title": "同语、章次与书名不证明谱系或独立性",
+      "evidence_refs": [
+        {
+          "input": "snapshot",
+          "block_id": "GUIDE_QIUCAI_TITLE"
+        },
+        {
+          "input": "snapshot",
+          "block_id": "GUIDE_QIUCAI_VERSE"
+        },
+        {
+          "input": "snapshot",
+          "block_id": "CY_QIUCAI"
+        }
+      ],
+      "allowed_conclusion": "求财章第十六与粹言求财第六及指南汇笺标题分别作为电子结构记录；共享术语仅支持限定的文本比较。",
+      "disallowed_upgrades": [
+        "凭章次、书名或几个同字建立直接引用、抄录方向或版本先后。",
+        "把两个网址或相近措辞算成独立古本见证。",
+        "在没有更直接释例时继续反复旧窗口以期消除阶段冲突。"
+      ],
+      "structure_pass_settles_original_reading": false
+    },
+    {
+      "id": "LOCAL-2715-S11",
+      "title": "相邻括注保持句内附着",
+      "allowed_conclusion": "p53中初中空陷括注附于艰难一语，避难另有自己的括注；均保持句内附着，不补入p55鬼财险出句或生成丙申日释例。",
+      "disallowed_upgrades": [
+        "把相邻初中空陷移作鬼财险出的初末空陷说明。",
+        "由括注补出目标日期、三传或空亡条件。"
+      ],
+      "evidence_refs": [
+        {
+          "input": "snapshot",
+          "block_id": "GUIDE_NEIGHBOR_NOTE",
+          "span": [
+            3,
+            9
+          ]
+        },
+        {
+          "input": "snapshot",
+          "block_id": "GUIDE_QIUCAI_VERSE"
+        },
+        {
+          "input": "snapshot",
+          "block_id": "CY_QIUCAI"
+        }
+      ]
+    },
+    {
+      "id": "LOCAL-2715-S12",
+      "title": "内嵌重复章文不计独立见证",
+      "allowed_conclusion": "固定页可见84段源文与同页静态载荷84段逐段相合，只核该页显示层的一致性。",
+      "disallowed_upgrades": [
+        "把同页序列化副本增加为独立古本或第二电子来源。",
+        "把已检查的静态载荷扩作已执行全部外部脚本或检查历史页面。"
+      ],
+      "evidence_refs": [
+        {
+          "input": "snapshot",
+          "block_id": "GUIDE_QIUCAI_TITLE"
+        },
+        {
+          "input": "snapshot",
+          "block_id": "GUIDE_QIUCAI_VERSE"
+        }
+      ]
+    }
+  ],
+  "reused_result_refs": [
+    {
+      "id": "PRIOR_BINGSHEN",
+      "pointer": "/verification/comparison_projection/prior_reused/bing_shen",
+      "canonical_value_sha256": "4df3274e6a5fa62404186080ea5213ea5abe8a287167fb7cbbeb854fa3b6c3cd",
+      "evidence_refs": [
+        {
+          "input": "s2714",
+          "pointer": "/verification/comparison_projection/prior_reused/bing_shen"
+        }
+      ]
+    },
+    {
+      "id": "PRIOR_XINHAI_BC",
+      "pointer": "/verification/comparison_projection/prior_reused/xin_hai_bc",
+      "canonical_value_sha256": "d58c7dd6a08cc9d9a35332cc9ab30abfcc0b22d77ac25aa7a5a9836589c89490",
+      "evidence_refs": [
+        {
+          "input": "s2714",
+          "pointer": "/verification/comparison_projection/prior_reused/xin_hai_bc"
+        }
+      ]
+    },
+    {
+      "id": "QIUCAI_BINGSHEN",
+      "pointer": "/verification/comparison_projection/new_candidates/0",
+      "canonical_value_sha256": "1a30ee9562f555463041d0f6bee399de6b273ea443699a2186dcb879b7328296",
+      "evidence_refs": [
+        {
+          "input": "s2714",
+          "pointer": "/verification/comparison_projection/new_candidates/0"
+        }
+      ]
+    },
+    {
+      "id": "QIUCAI_XINWEI",
+      "pointer": "/verification/comparison_projection/new_candidates/1",
+      "canonical_value_sha256": "547b6bed7104943acc69141e51ad06e5cf97296bc2801bd47395aad31c94b670",
+      "evidence_refs": [
+        {
+          "input": "s2714",
+          "pointer": "/verification/comparison_projection/new_candidates/1"
+        }
+      ]
+    }
+  ],
+  "unchanged_open_readings": {
+    "bing_order_and_middle_conflict_closed": false,
+    "xinwei_xinhai_records_merged": false,
+    "old_model_results_repaired": false,
+    "evidence_refs": [
+      {
+        "input": "s2714",
+        "pointer": "/source_case_comparisons/0/new_listed_middle",
+        "expected": "辰"
+      },
+      {
+        "input": "s2714",
+        "pointer": "/source_case_comparisons/0/named_middle_in_both",
+        "expected": "申"
+      },
+      {
+        "input": "s2714",
+        "pointer": "/source_case_comparisons/1/new_day",
+        "expected": "辛未"
+      },
+      {
+        "input": "s2714",
+        "pointer": "/source_case_comparisons/1/old_day",
+        "expected": "辛亥"
+      }
+    ]
+  },
+  "deduplication": {
+    "method": "scripts/registry_compat.py::load_pinned at exact commit; current page not used to overwrite historical access records",
+    "baseline_commit": "428b31903dfefe94b015f4521ddbee6328b7b001",
+    "same_url_witness_count": 9,
+    "same_url_witness_ids": [
+      "DLR-WIT-0818",
+      "DLR-WIT-0821",
+      "DLR-WIT-0824",
+      "DLR-WIT-0844",
+      "DLR-WIT-1217",
+      "DLR-WIT-1838",
+      "DLR-WIT-1843",
+      "DLR-WIT-1850",
+      "DLR-WIT-2201"
+    ],
+    "target_prior_records": [
+      {
+        "id": "DLR-WIT-0818",
+        "related_source": "DLR-SRC-0002",
+        "url": "https://shuyuan.zhiming.life/read/%E6%B3%A8%E8%A7%A3%E5%A4%A7%E5%85%AD%E5%A3%AC%E6%8C%87%E5%8D%97/24",
+        "provider": "知命书院注解录文",
+        "evidence_grade": "TRANSCRIPTION_DIRECT_SELECTED_PASSAGE",
+        "accessed_date": "2026-12-02",
+        "facts_checked": [
+          "实际open l98–149求财全节及两增补例、l149–164买卖讨债节界定位",
+          "险出、奇仪、艰难避难括注、成交额与扣费后实得分列"
+        ],
+        "limits": "底本未校，增补例不是卷三主本原文，不是独立效验，买卖讨债未研",
+        "rights": "LINK_AND_ORIGINAL_SUMMARY_ONLY"
+      },
+      {
+        "id": "DLR-WIT-2201",
+        "url": "https://shuyuan.zhiming.life/read/%E6%B3%A8%E8%A7%A3%E5%A4%A7%E5%85%AD%E5%A3%AC%E6%8C%87%E5%8D%97/24",
+        "provider": "知命书院合编录文",
+        "evidence_grade": "TEXT_UNBOUND",
+        "facts_checked": "实际读l98–110、149–164，鬼财险出、财爻它绝、另列讨债",
+        "limits": "非独立底本；增例不计主本",
+        "related_source": "DLR-SRC-0002",
+        "accessed_date": "2026-12-07",
+        "rights": "只登记公开链接和原创研究记录。"
+      }
+    ],
+    "scope_findings": [
+      "WIT2201记l98–110、149–164及鬼财险出/财爻它绝/讨债；没有登记丙申、辛未两组日与三传说明。",
+      "WIT0818的两增补例不是预先可等同粹言两条说明的证据；同词、同日支或其他时刻中的辛未不足绑定目标。",
+      "WIT0818/0821/0844已有求财韵语及节界阅读，重复读取不能冒称首次发现该韵句。",
+      "其他同URL见证覆盖别的占验/注释窗口，不能扩作本目标两说明已核。",
+      "旧行号与本轮行号变化及本轮未见说明，不足证明网页删改、旧记录错误或原书缺文；须先核固定HTML。"
+    ],
+    "historical_records_rewritten": false,
+    "navigation_expectation_is_not_prior_source_fact": true,
+    "website_change_or_book_omission_proved": false
+  },
+  "registry_plan": {
+    "new_witness": "DLR-WIT-5676",
+    "related_source": "DLR-SRC-0002",
+    "new_sources": 0,
+    "new_precise_topic_witnesses": 1,
+    "sources_after": 678,
+    "witnesses_after": 5676,
+    "new_physical_editions": 0,
+    "first_discovery_of_verse_or_supplement_claimed": false
+  },
+  "next_work_package": {
+    "entry_kind": "OBSERVED_BOOK_DIRECTORY_LINK_ONLY",
+    "origin_snapshot_sha256": "6debc8f77e4bcb422d21016bac4f48e3bfc45654305b90944b25a051c0d2a2a0",
+    "observed_href": "/dianji/%E5%85%AD%E5%A3%AC%E7%B2%B9%E8%A8%80/",
+    "url": "https://www.001h.cn/dianji/%E5%85%AD%E5%A3%AC%E7%B2%B9%E8%A8%80/",
+    "identical_entry_link_occurrences": 3,
+    "direct_volume10_target_observed": false,
+    "directory_opened_this_package": false,
+    "task": "Open the actually observed 粹言 book directory, locate the same 卷十求财 target before treating it as a case witness; preserve the recorded case identities and source dependence limits.",
+    "end_point": "Verified directory/target boundary, located same-section comparison if available, only genuine new input checks, independent review, deduplicated registry and exact-head acceptance.",
+    "no_target_means_record_bounded_result_and_choose_one_existing_entry": true
+  },
+  "independent_review": {
+    "source_and_layers": "PASS_WITHIN_FIXED_PAGE_SCOPE",
+    "numeric_input_admission": "ZERO_NEW_TARGET_INPUTS_CONFIRMED",
+    "semantic_controls": "10_INDEPENDENT_CONTROLS_PLUS_2_ROOT_BOUNDARY_CONTROLS",
+    "final_bundle_review": "PASS_SOURCE_FIDELITY_AND_SEMANTIC_BOUNDARIES",
+    "final_review_limits": "Final read-only reviews confirm bounded source fidelity, layers, literal/semantic boundaries and cited targets; not original print, textual lineage, efficacy or repository CI."
+  },
+  "verification": {
+    "status": "PASS_PINNED_REUSE_AND_BOUNDED_SOURCE_CHECKS",
+    "numeric_recomputation_performed": false,
+    "source_parser": "Python HTMLParser",
+    "independent_source_parser": "lxml.html",
+    "validator_path": "study/research/zhinan-verse-scope-reuse-2715-r1.py",
+    "validator_sha256": "e9da044486f140605e9c76f3927c355df5426478fe05d3ff89af8e95ca192b17",
+    "repository_ci": "Separate exact-head CI and actual foundation-log receipt required.",
+    "comparison_projection": {
+      "schema": "DALIUREN-ZHINAN-SCOPE-REUSE-CHECK-2715-R1",
+      "prior_sha256_verified": "8deadbec84d823e4990799a3522a758fc18b8b3b28d038f8b9befde7496a0124",
+      "reused_results": [
+        {
+          "id": "PRIOR_BINGSHEN",
+          "pointer": "/verification/comparison_projection/prior_reused/bing_shen",
+          "canonical_value_sha256": "4df3274e6a5fa62404186080ea5213ea5abe8a287167fb7cbbeb854fa3b6c3cd"
+        },
+        {
+          "id": "PRIOR_XINHAI_BC",
+          "pointer": "/verification/comparison_projection/prior_reused/xin_hai_bc",
+          "canonical_value_sha256": "d58c7dd6a08cc9d9a35332cc9ab30abfcc0b22d77ac25aa7a5a9836589c89490"
+        },
+        {
+          "id": "QIUCAI_BINGSHEN",
+          "pointer": "/verification/comparison_projection/new_candidates/0",
+          "canonical_value_sha256": "1a30ee9562f555463041d0f6bee399de6b273ea443699a2186dcb879b7328296"
+        },
+        {
+          "id": "QIUCAI_XINWEI",
+          "pointer": "/verification/comparison_projection/new_candidates/1",
+          "canonical_value_sha256": "547b6bed7104943acc69141e51ad06e5cf97296bc2801bd47395aad31c94b670"
+        }
+      ],
+      "older_xinhai_conflict_preserved": true,
+      "new_target_numeric_records": [],
+      "numeric_operations": {
+        "new_day_void": 0,
+        "old_day_void": 0,
+        "element_edges": 0,
+        "conditional_plates": 0,
+        "full_charts": 0
+      },
+      "absence_scope": "Only the recorded six-paragraph verse window; whole-page non-day hits and supplementary cases are retained separately."
+    },
+    "evidence_reference_check": {
+      "references_checked": 54,
+      "all_targets_resolved": true
+    },
+    "source_replay": {
+      "source_blocks_verified": 14,
+      "visible_paragraphs": 91,
+      "scoped_target_queries_checked": 11,
+      "whole_dom_xinwei_hits": [
+        9,
+        18,
+        28
+      ],
+      "inert_chapter_matches_visible_dom": true
+    },
+    "actual_stdout_sha256": "01daaaae8f23fb1ec2f90b328d19c45092c8a80b9f0e512e491f17ab3ec2a412",
+    "actual_stdout_matches_projection": true
+  },
+  "review_status": "COMPLETE_WITHIN_FIXED_PAGE_AND_PINNED_REUSE_SCOPE"
+}
