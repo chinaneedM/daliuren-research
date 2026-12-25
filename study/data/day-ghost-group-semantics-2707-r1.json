@@ -1,0 +1,103 @@
+{
+  "schema": "DALIUREN-DAY-GHOST-GROUP-SEMANTICS-2707-R1",
+  "date": "2026-12-25",
+  "scope": {
+    "question": "成组日鬼列文、逐干原列和所声明五行/阴阳关系的有限对照",
+    "new_downloads": 0,
+    "new_image_pages": 0,
+    "root_reused_target_images": 4,
+    "mathematical_domain": "十日干与十二支正五行、阴阳的120个符号对；正五行是本次验算约定，不冒作原作者对藏干的排除声明。",
+    "excluded": ["完整课盘", "九宗门取传", "藏干", "旺衰", "实际占断效验", "作者原意的算术裁定"],
+    "production_engine_changed": false
+  },
+  "cuiyan": {
+    "source_id": "DLR-SRC-0007",
+    "prior_image_witness": "DLR-WIT-5664",
+    "metadata_only_witness_not_used_as_image": "DLR-WIT-5665",
+    "url": "https://www.shidianguji.com/zh/book/NCL06574A/chapter/1lytk8dw7rfux",
+    "book_id": "NCL06574A",
+    "display_page": 7,
+    "public_page_id": "7620761391197618191",
+    "paper_folio": null,
+    "image_sha256": "e6fa7203a86bf30df4f2386f541137b4f1d6d16bbb6e54e15a165ebf4d4c1c7b",
+    "image_bytes": 1807521,
+    "reading_scope": "只重核既有图7日鬼栏及相邻栏名；不声称重核全部8幅预览或正文。",
+    "root_visually_checked": true,
+    "independently_visually_checked": true,
+    "heading": "日鬼",
+    "normalized_right_line_first": "甲乙用申酉丙丁用亥子戊己用寅卯庚辛用",
+    "normalized_left_line_continuation": "巳午壬癸用辰戌丑未",
+    "reading_order": "右细行自上而下，接左细行自上而下；庚辛用与巳午跨细行续接。",
+    "editorial_grouping_punctuation": true,
+    "normalization_note": "戊己、巳午按干支语境规范转写；不是原笔形摹录。相邻标题是日墓，本图未见日盗题签。",
+    "groups": [
+      {"stems": ["甲", "乙"], "branches": ["申", "酉"]},
+      {"stems": ["丙", "丁"], "branches": ["亥", "子"]},
+      {"stems": ["戊", "己"], "branches": ["寅", "卯"]},
+      {"stems": ["庚", "辛"], "branches": ["巳", "午"]},
+      {"stems": ["壬", "癸"], "branches": ["辰", "戌", "丑", "未"]}
+    ],
+    "visually_attested_in_target_column": {
+      "grouped_list": true,
+      "explicit_each_or_all_qualifier": false,
+      "explicit_per_stem_arrows": false,
+      "explicit_polarity_definition": false,
+      "explicit_exhaustiveness_claim": false,
+      "explicit_two_branch_partition_for_last_group": false
+    },
+    "interpretation_boundary": "版面不能排除前四组按序逐干配对；每干均用支组全体是笛卡尔展开解释候选，也非原图明说。末组2干4支不能无补充地套用一干一支配对，但这不单独否定前四组的顺序读法。",
+    "author_intent_status": "UNADJUDICATED"
+  },
+  "tanyuan": {
+    "source_id": "DLR-SRC-0024",
+    "prior_image_witness": "DLR-WIT-5658",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/NLC416-12jh005312-44906_大六壬探原.pdf",
+    "carrier_page_count": 188,
+    "volume": "卷下",
+    "target_images": [
+      {"pdf_zero_index": 107, "reader_page": 108, "printed_page": 21, "sha256": "830a6634a527797e3a86b2f5eaaccaabe8f6a46d7e7e4c85d00d00a89b2e4271", "bytes": 125604, "role": "论鬼开头定义"},
+      {"pdf_zero_index": 108, "reader_page": 109, "printed_page": 22, "sha256": "813008ff5a9c004cd3fdf8096af382758b846d4f0cd283cc3d20970085a3ba0a", "bytes": 135307, "role": "论鬼续文和按语"},
+      {"pdf_zero_index": 109, "reader_page": 110, "printed_page": 23, "sha256": "04585a3273f4e7d569c32256c39f7e20494d24a20afbc3750834dbea284b152e", "bytes": 324163, "role": "页首日鬼表，随后转论墓"}
+    ],
+    "root_visually_checked": true,
+    "independently_visually_checked": true,
+    "independent_context_only": {"pdf_zero_index": 106, "printed_page": 20, "prior_witness": "DLR-WIT-5654", "counted_as_new_page": false},
+    "normalized_definition_print21": "阳克阳、阴克阴，为鬼。",
+    "normalized_comment_print22": "克我者为鬼，又为官杀。",
+    "definition_boundary": "两层文字并存；不认定按语取消同阴阳条件，也不补出异阴阳一律为官。",
+    "printed_rows": [
+      {"stem": "甲", "ghost_stem": "庚", "branch": "申"},
+      {"stem": "乙", "ghost_stem": "辛", "branch": "酉"},
+      {"stem": "丙", "ghost_stem": "壬", "branch": "子"},
+      {"stem": "丁", "ghost_stem": "癸", "branch": "亥"},
+      {"stem": "戊", "ghost_stem": "甲", "branch": "寅"},
+      {"stem": "己", "ghost_stem": "乙", "branch": "卯"},
+      {"stem": "庚", "ghost_stem": "丙", "branch": "午"},
+      {"stem": "辛", "ghost_stem": "丁", "branch": "巳"},
+      {"stem": "壬", "ghost_stem": "戊", "branch": "辰"},
+      {"stem": "癸", "ghost_stem": "己", "branch": "未"}
+    ],
+    "explicit_exhaustiveness_claim_seen_in_target_table": false,
+    "coverage_boundary": "按声明关系域可另得壬戌、癸丑，但它们未列于此表；不据此补原文或判原表漏列。",
+    "field_boundary": "日鬼所列干与所列支分别记录；例如庚日列丙午，不把午改成丙的寄宫巳。"
+  },
+  "hypotheses": {
+    "cartesian": "五组成组词的笛卡尔展开解释候选；不声称原文逐干明载全部24对。",
+    "positional": "仅前四个等长组作按序配对解释候选；末组CARDINALITY_MISMATCH，pairs=null，不截断、不自动分成两个支组。",
+    "selection_rule": "算术相合或与另一书不同，均不足以独自裁定粹言作者原意。"
+  },
+  "distinguishing_controls": [
+    {"stem": "甲", "branch": "酉", "purpose": "区分宽义克我与同阴阳克我"},
+    {"stem": "丙", "branch": "亥", "purpose": "顺序配对候选仍克日但不同阴阳"},
+    {"stem": "丙", "branch": "子", "purpose": "探原明列与顺序配对候选的差异"},
+    {"stem": "壬", "branch": "戌", "purpose": "严格关系成立但探原原表未列"},
+    {"stem": "癸", "branch": "丑", "purpose": "严格关系成立但探原原表未列"}
+  ],
+  "preserved_pending": [
+    "粹言辛亥正文原影及日/月、人名异文未决",
+    "1820仍仅邻例编组候选纪年",
+    "天德第五字乾？及旁注分层未决",
+    "B探原第二原影与C金针印次未决",
+    "第三书、生产算法冻结、旧NEXT和189 OPEN/P0门禁保持"
+  ]
+}
