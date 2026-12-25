@@ -1,0 +1,1404 @@
+{
+  "schema": "DALIUREN-BIFA-DAY-VIRTUE-2702-R1",
+  "scope": "VERSIONED_FORMAL_CONTROLS_NOT_PREDICTION_OR_FULL_NINE_METHOD_REPLAY",
+  "control_configurations": [
+    {
+      "day": "乙丑",
+      "delta": 5,
+      "night": false,
+      "lessons": [
+        {
+          "number": 1,
+          "lower": "乙",
+          "upper": "酉",
+          "earth": "辰",
+          "relation": "UPPER_OVERCOMES"
+        },
+        {
+          "number": 2,
+          "lower": "酉",
+          "upper": "寅",
+          "earth": "酉",
+          "relation": "LOWER_OVERCOMES"
+        },
+        {
+          "number": 3,
+          "lower": "丑",
+          "upper": "午",
+          "earth": "丑",
+          "relation": "NEITHER"
+        },
+        {
+          "number": 4,
+          "lower": "午",
+          "upper": "亥",
+          "earth": "午",
+          "relation": "UPPER_OVERCOMES"
+        }
+      ],
+      "source_count": 4,
+      "lower_lessons": [
+        2
+      ],
+      "upper_lessons": [
+        1,
+        4
+      ],
+      "priority": [
+        "寅"
+      ],
+      "parity": null,
+      "gate": "DIRECT_UNIQUE",
+      "chain": [
+        {
+          "branch": "寅",
+          "earth": "酉",
+          "general": "太阴",
+          "earth_overcomes_branch": true,
+          "branch_overcomes_general": false,
+          "general_overcomes_branch": true,
+          "clamped": true,
+          "inner_chain": false,
+          "branch_void": false,
+          "seat_void": false
+        },
+        {
+          "branch": "未",
+          "earth": "寅",
+          "general": "青龙",
+          "earth_overcomes_branch": true,
+          "branch_overcomes_general": false,
+          "general_overcomes_branch": true,
+          "clamped": true,
+          "inner_chain": false,
+          "branch_void": false,
+          "seat_void": false
+        },
+        {
+          "branch": "子",
+          "earth": "未",
+          "general": "贵人",
+          "earth_overcomes_branch": true,
+          "branch_overcomes_general": false,
+          "general_overcomes_branch": true,
+          "clamped": true,
+          "inner_chain": false,
+          "branch_void": false,
+          "seat_void": false
+        }
+      ],
+      "harm": [],
+      "void_branches": "戌亥"
+    },
+    {
+      "day": "乙卯",
+      "delta": 5,
+      "night": false,
+      "lessons": [
+        {
+          "number": 1,
+          "lower": "乙",
+          "upper": "酉",
+          "earth": "辰",
+          "relation": "UPPER_OVERCOMES"
+        },
+        {
+          "number": 2,
+          "lower": "酉",
+          "upper": "寅",
+          "earth": "酉",
+          "relation": "LOWER_OVERCOMES"
+        },
+        {
+          "number": 3,
+          "lower": "卯",
+          "upper": "申",
+          "earth": "卯",
+          "relation": "UPPER_OVERCOMES"
+        },
+        {
+          "number": 4,
+          "lower": "申",
+          "upper": "丑",
+          "earth": "申",
+          "relation": "NEITHER"
+        }
+      ],
+      "source_count": 4,
+      "lower_lessons": [
+        2
+      ],
+      "upper_lessons": [
+        1,
+        3
+      ],
+      "priority": [
+        "寅"
+      ],
+      "parity": null,
+      "gate": "DIRECT_UNIQUE",
+      "chain": [
+        {
+          "branch": "寅",
+          "earth": "酉",
+          "general": "太阴",
+          "earth_overcomes_branch": true,
+          "branch_overcomes_general": false,
+          "general_overcomes_branch": true,
+          "clamped": true,
+          "inner_chain": false,
+          "branch_void": false,
+          "seat_void": false
+        },
+        {
+          "branch": "未",
+          "earth": "寅",
+          "general": "青龙",
+          "earth_overcomes_branch": true,
+          "branch_overcomes_general": false,
+          "general_overcomes_branch": true,
+          "clamped": true,
+          "inner_chain": false,
+          "branch_void": false,
+          "seat_void": false
+        },
+        {
+          "branch": "子",
+          "earth": "未",
+          "general": "贵人",
+          "earth_overcomes_branch": true,
+          "branch_overcomes_general": false,
+          "general_overcomes_branch": true,
+          "clamped": true,
+          "inner_chain": false,
+          "branch_void": true,
+          "seat_void": false
+        }
+      ],
+      "harm": [],
+      "void_branches": "子丑"
+    },
+    {
+      "day": "乙巳",
+      "delta": 5,
+      "night": false,
+      "lessons": [
+        {
+          "number": 1,
+          "lower": "乙",
+          "upper": "酉",
+          "earth": "辰",
+          "relation": "UPPER_OVERCOMES"
+        },
+        {
+          "number": 2,
+          "lower": "酉",
+          "upper": "寅",
+          "earth": "酉",
+          "relation": "LOWER_OVERCOMES"
+        },
+        {
+          "number": 3,
+          "lower": "巳",
+          "upper": "戌",
+          "earth": "巳",
+          "relation": "NEITHER"
+        },
+        {
+          "number": 4,
+          "lower": "戌",
+          "upper": "卯",
+          "earth": "戌",
+          "relation": "UPPER_OVERCOMES"
+        }
+      ],
+      "source_count": 4,
+      "lower_lessons": [
+        2
+      ],
+      "upper_lessons": [
+        1,
+        4
+      ],
+      "priority": [
+        "寅"
+      ],
+      "parity": null,
+      "gate": "DIRECT_UNIQUE",
+      "chain": [
+        {
+          "branch": "寅",
+          "earth": "酉",
+          "general": "太阴",
+          "earth_overcomes_branch": true,
+          "branch_overcomes_general": false,
+          "general_overcomes_branch": true,
+          "clamped": true,
+          "inner_chain": false,
+          "branch_void": true,
+          "seat_void": false
+        },
+        {
+          "branch": "未",
+          "earth": "寅",
+          "general": "青龙",
+          "earth_overcomes_branch": true,
+          "branch_overcomes_general": false,
+          "general_overcomes_branch": true,
+          "clamped": true,
+          "inner_chain": false,
+          "branch_void": false,
+          "seat_void": true
+        },
+        {
+          "branch": "子",
+          "earth": "未",
+          "general": "贵人",
+          "earth_overcomes_branch": true,
+          "branch_overcomes_general": false,
+          "general_overcomes_branch": true,
+          "clamped": true,
+          "inner_chain": false,
+          "branch_void": false,
+          "seat_void": false
+        }
+      ],
+      "harm": [],
+      "void_branches": "寅卯"
+    },
+    {
+      "day": "乙未",
+      "delta": 5,
+      "night": false,
+      "lessons": [
+        {
+          "number": 1,
+          "lower": "乙",
+          "upper": "酉",
+          "earth": "辰",
+          "relation": "UPPER_OVERCOMES"
+        },
+        {
+          "number": 2,
+          "lower": "酉",
+          "upper": "寅",
+          "earth": "酉",
+          "relation": "LOWER_OVERCOMES"
+        },
+        {
+          "number": 3,
+          "lower": "未",
+          "upper": "子",
+          "earth": "未",
+          "relation": "LOWER_OVERCOMES"
+        },
+        {
+          "number": 4,
+          "lower": "子",
+          "upper": "巳",
+          "earth": "子",
+          "relation": "LOWER_OVERCOMES"
+        }
+      ],
+      "source_count": 4,
+      "lower_lessons": [
+        2,
+        3,
+        4
+      ],
+      "upper_lessons": [
+        1
+      ],
+      "priority": [
+        "寅",
+        "子",
+        "巳"
+      ],
+      "parity": [
+        "巳"
+      ],
+      "gate": "BIYONG",
+      "chain": [
+        {
+          "branch": "巳",
+          "earth": "子",
+          "general": "白虎",
+          "earth_overcomes_branch": true,
+          "branch_overcomes_general": true,
+          "general_overcomes_branch": false,
+          "clamped": false,
+          "inner_chain": true,
+          "branch_void": true,
+          "seat_void": false
+        },
+        {
+          "branch": "戌",
+          "earth": "巳",
+          "general": "朱雀",
+          "earth_overcomes_branch": false,
+          "branch_overcomes_general": false,
+          "general_overcomes_branch": false,
+          "clamped": false,
+          "inner_chain": false,
+          "branch_void": false,
+          "seat_void": true
+        },
+        {
+          "branch": "卯",
+          "earth": "戌",
+          "general": "玄武",
+          "earth_overcomes_branch": false,
+          "branch_overcomes_general": false,
+          "general_overcomes_branch": false,
+          "clamped": false,
+          "inner_chain": false,
+          "branch_void": false,
+          "seat_void": false
+        }
+      ],
+      "harm": [],
+      "void_branches": "辰巳"
+    },
+    {
+      "day": "乙酉",
+      "delta": 5,
+      "night": false,
+      "lessons": [
+        {
+          "number": 1,
+          "lower": "乙",
+          "upper": "酉",
+          "earth": "辰",
+          "relation": "UPPER_OVERCOMES"
+        },
+        {
+          "number": 2,
+          "lower": "酉",
+          "upper": "寅",
+          "earth": "酉",
+          "relation": "LOWER_OVERCOMES"
+        },
+        {
+          "number": 3,
+          "lower": "酉",
+          "upper": "寅",
+          "earth": "酉",
+          "relation": "LOWER_OVERCOMES"
+        },
+        {
+          "number": 4,
+          "lower": "寅",
+          "upper": "未",
+          "earth": "寅",
+          "relation": "LOWER_OVERCOMES"
+        }
+      ],
+      "source_count": 3,
+      "lower_lessons": [
+        2,
+        3,
+        4
+      ],
+      "upper_lessons": [
+        1
+      ],
+      "priority": [
+        "寅",
+        "未"
+      ],
+      "parity": [
+        "未"
+      ],
+      "gate": "BIYONG",
+      "chain": [
+        {
+          "branch": "未",
+          "earth": "寅",
+          "general": "青龙",
+          "earth_overcomes_branch": true,
+          "branch_overcomes_general": false,
+          "general_overcomes_branch": true,
+          "clamped": true,
+          "inner_chain": false,
+          "branch_void": true,
+          "seat_void": false
+        },
+        {
+          "branch": "子",
+          "earth": "未",
+          "general": "贵人",
+          "earth_overcomes_branch": true,
+          "branch_overcomes_general": false,
+          "general_overcomes_branch": true,
+          "clamped": true,
+          "inner_chain": false,
+          "branch_void": false,
+          "seat_void": true
+        },
+        {
+          "branch": "巳",
+          "earth": "子",
+          "general": "白虎",
+          "earth_overcomes_branch": true,
+          "branch_overcomes_general": true,
+          "general_overcomes_branch": false,
+          "clamped": false,
+          "inner_chain": true,
+          "branch_void": false,
+          "seat_void": false
+        }
+      ],
+      "harm": [],
+      "void_branches": "午未"
+    },
+    {
+      "day": "乙亥",
+      "delta": 5,
+      "night": false,
+      "lessons": [
+        {
+          "number": 1,
+          "lower": "乙",
+          "upper": "酉",
+          "earth": "辰",
+          "relation": "UPPER_OVERCOMES"
+        },
+        {
+          "number": 2,
+          "lower": "酉",
+          "upper": "寅",
+          "earth": "酉",
+          "relation": "LOWER_OVERCOMES"
+        },
+        {
+          "number": 3,
+          "lower": "亥",
+          "upper": "辰",
+          "earth": "亥",
+          "relation": "UPPER_OVERCOMES"
+        },
+        {
+          "number": 4,
+          "lower": "辰",
+          "upper": "酉",
+          "earth": "辰",
+          "relation": "NEITHER"
+        }
+      ],
+      "source_count": 3,
+      "lower_lessons": [
+        2
+      ],
+      "upper_lessons": [
+        1,
+        3
+      ],
+      "priority": [
+        "寅"
+      ],
+      "parity": null,
+      "gate": "DIRECT_UNIQUE",
+      "chain": [
+        {
+          "branch": "寅",
+          "earth": "酉",
+          "general": "太阴",
+          "earth_overcomes_branch": true,
+          "branch_overcomes_general": false,
+          "general_overcomes_branch": true,
+          "clamped": true,
+          "inner_chain": false,
+          "branch_void": false,
+          "seat_void": true
+        },
+        {
+          "branch": "未",
+          "earth": "寅",
+          "general": "青龙",
+          "earth_overcomes_branch": true,
+          "branch_overcomes_general": false,
+          "general_overcomes_branch": true,
+          "clamped": true,
+          "inner_chain": false,
+          "branch_void": false,
+          "seat_void": false
+        },
+        {
+          "branch": "子",
+          "earth": "未",
+          "general": "贵人",
+          "earth_overcomes_branch": true,
+          "branch_overcomes_general": false,
+          "general_overcomes_branch": true,
+          "clamped": true,
+          "inner_chain": false,
+          "branch_void": false,
+          "seat_void": false
+        }
+      ],
+      "harm": [],
+      "void_branches": "申酉"
+    },
+    {
+      "day": "癸丑",
+      "delta": 7,
+      "night": true,
+      "lessons": [
+        {
+          "number": 1,
+          "lower": "癸",
+          "upper": "申",
+          "earth": "丑",
+          "relation": "NEITHER"
+        },
+        {
+          "number": 2,
+          "lower": "申",
+          "upper": "卯",
+          "earth": "申",
+          "relation": "LOWER_OVERCOMES"
+        },
+        {
+          "number": 3,
+          "lower": "丑",
+          "upper": "申",
+          "earth": "丑",
+          "relation": "NEITHER"
+        },
+        {
+          "number": 4,
+          "lower": "申",
+          "upper": "卯",
+          "earth": "申",
+          "relation": "LOWER_OVERCOMES"
+        }
+      ],
+      "source_count": 2,
+      "lower_lessons": [
+        2,
+        4
+      ],
+      "upper_lessons": [],
+      "priority": [
+        "卯"
+      ],
+      "parity": null,
+      "gate": "DIRECT_UNIQUE",
+      "chain": [
+        {
+          "branch": "卯",
+          "earth": "申",
+          "general": "贵人",
+          "earth_overcomes_branch": true,
+          "branch_overcomes_general": true,
+          "general_overcomes_branch": false,
+          "clamped": false,
+          "inner_chain": true,
+          "branch_void": true,
+          "seat_void": false
+        },
+        {
+          "branch": "戌",
+          "earth": "卯",
+          "general": "青龙",
+          "earth_overcomes_branch": true,
+          "branch_overcomes_general": false,
+          "general_overcomes_branch": true,
+          "clamped": true,
+          "inner_chain": false,
+          "branch_void": false,
+          "seat_void": true
+        },
+        {
+          "branch": "巳",
+          "earth": "戌",
+          "general": "太阴",
+          "earth_overcomes_branch": false,
+          "branch_overcomes_general": true,
+          "general_overcomes_branch": false,
+          "clamped": false,
+          "inner_chain": false,
+          "branch_void": false,
+          "seat_void": false
+        }
+      ],
+      "harm": [],
+      "void_branches": "寅卯"
+    },
+    {
+      "day": "癸卯",
+      "delta": 7,
+      "night": true,
+      "lessons": [
+        {
+          "number": 1,
+          "lower": "癸",
+          "upper": "申",
+          "earth": "丑",
+          "relation": "NEITHER"
+        },
+        {
+          "number": 2,
+          "lower": "申",
+          "upper": "卯",
+          "earth": "申",
+          "relation": "LOWER_OVERCOMES"
+        },
+        {
+          "number": 3,
+          "lower": "卯",
+          "upper": "戌",
+          "earth": "卯",
+          "relation": "LOWER_OVERCOMES"
+        },
+        {
+          "number": 4,
+          "lower": "戌",
+          "upper": "巳",
+          "earth": "戌",
+          "relation": "NEITHER"
+        }
+      ],
+      "source_count": 4,
+      "lower_lessons": [
+        2,
+        3
+      ],
+      "upper_lessons": [],
+      "priority": [
+        "卯",
+        "戌"
+      ],
+      "parity": [
+        "卯"
+      ],
+      "gate": "BIYONG",
+      "chain": [
+        {
+          "branch": "卯",
+          "earth": "申",
+          "general": "贵人",
+          "earth_overcomes_branch": true,
+          "branch_overcomes_general": true,
+          "general_overcomes_branch": false,
+          "clamped": false,
+          "inner_chain": true,
+          "branch_void": false,
+          "seat_void": false
+        },
+        {
+          "branch": "戌",
+          "earth": "卯",
+          "general": "青龙",
+          "earth_overcomes_branch": true,
+          "branch_overcomes_general": false,
+          "general_overcomes_branch": true,
+          "clamped": true,
+          "inner_chain": false,
+          "branch_void": false,
+          "seat_void": false
+        },
+        {
+          "branch": "巳",
+          "earth": "戌",
+          "general": "太阴",
+          "earth_overcomes_branch": false,
+          "branch_overcomes_general": true,
+          "general_overcomes_branch": false,
+          "clamped": false,
+          "inner_chain": false,
+          "branch_void": true,
+          "seat_void": false
+        }
+      ],
+      "harm": [],
+      "void_branches": "辰巳"
+    },
+    {
+      "day": "癸巳",
+      "delta": 7,
+      "night": true,
+      "lessons": [
+        {
+          "number": 1,
+          "lower": "癸",
+          "upper": "申",
+          "earth": "丑",
+          "relation": "NEITHER"
+        },
+        {
+          "number": 2,
+          "lower": "申",
+          "upper": "卯",
+          "earth": "申",
+          "relation": "LOWER_OVERCOMES"
+        },
+        {
+          "number": 3,
+          "lower": "巳",
+          "upper": "子",
+          "earth": "巳",
+          "relation": "UPPER_OVERCOMES"
+        },
+        {
+          "number": 4,
+          "lower": "子",
+          "upper": "未",
+          "earth": "子",
+          "relation": "UPPER_OVERCOMES"
+        }
+      ],
+      "source_count": 4,
+      "lower_lessons": [
+        2
+      ],
+      "upper_lessons": [
+        3,
+        4
+      ],
+      "priority": [
+        "卯"
+      ],
+      "parity": null,
+      "gate": "DIRECT_UNIQUE",
+      "chain": [
+        {
+          "branch": "卯",
+          "earth": "申",
+          "general": "贵人",
+          "earth_overcomes_branch": true,
+          "branch_overcomes_general": true,
+          "general_overcomes_branch": false,
+          "clamped": false,
+          "inner_chain": true,
+          "branch_void": false,
+          "seat_void": false
+        },
+        {
+          "branch": "戌",
+          "earth": "卯",
+          "general": "青龙",
+          "earth_overcomes_branch": true,
+          "branch_overcomes_general": false,
+          "general_overcomes_branch": true,
+          "clamped": true,
+          "inner_chain": false,
+          "branch_void": false,
+          "seat_void": false
+        },
+        {
+          "branch": "巳",
+          "earth": "戌",
+          "general": "太阴",
+          "earth_overcomes_branch": false,
+          "branch_overcomes_general": true,
+          "general_overcomes_branch": false,
+          "clamped": false,
+          "inner_chain": false,
+          "branch_void": false,
+          "seat_void": false
+        }
+      ],
+      "harm": [],
+      "void_branches": "午未"
+    },
+    {
+      "day": "癸未",
+      "delta": 7,
+      "night": true,
+      "lessons": [
+        {
+          "number": 1,
+          "lower": "癸",
+          "upper": "申",
+          "earth": "丑",
+          "relation": "NEITHER"
+        },
+        {
+          "number": 2,
+          "lower": "申",
+          "upper": "卯",
+          "earth": "申",
+          "relation": "LOWER_OVERCOMES"
+        },
+        {
+          "number": 3,
+          "lower": "未",
+          "upper": "寅",
+          "earth": "未",
+          "relation": "UPPER_OVERCOMES"
+        },
+        {
+          "number": 4,
+          "lower": "寅",
+          "upper": "酉",
+          "earth": "寅",
+          "relation": "UPPER_OVERCOMES"
+        }
+      ],
+      "source_count": 4,
+      "lower_lessons": [
+        2
+      ],
+      "upper_lessons": [
+        3,
+        4
+      ],
+      "priority": [
+        "卯"
+      ],
+      "parity": null,
+      "gate": "DIRECT_UNIQUE",
+      "chain": [
+        {
+          "branch": "卯",
+          "earth": "申",
+          "general": "贵人",
+          "earth_overcomes_branch": true,
+          "branch_overcomes_general": true,
+          "general_overcomes_branch": false,
+          "clamped": false,
+          "inner_chain": true,
+          "branch_void": false,
+          "seat_void": true
+        },
+        {
+          "branch": "戌",
+          "earth": "卯",
+          "general": "青龙",
+          "earth_overcomes_branch": true,
+          "branch_overcomes_general": false,
+          "general_overcomes_branch": true,
+          "clamped": true,
+          "inner_chain": false,
+          "branch_void": false,
+          "seat_void": false
+        },
+        {
+          "branch": "巳",
+          "earth": "戌",
+          "general": "太阴",
+          "earth_overcomes_branch": false,
+          "branch_overcomes_general": true,
+          "general_overcomes_branch": false,
+          "clamped": false,
+          "inner_chain": false,
+          "branch_void": false,
+          "seat_void": false
+        }
+      ],
+      "harm": [],
+      "void_branches": "申酉"
+    },
+    {
+      "day": "癸酉",
+      "delta": 7,
+      "night": true,
+      "lessons": [
+        {
+          "number": 1,
+          "lower": "癸",
+          "upper": "申",
+          "earth": "丑",
+          "relation": "NEITHER"
+        },
+        {
+          "number": 2,
+          "lower": "申",
+          "upper": "卯",
+          "earth": "申",
+          "relation": "LOWER_OVERCOMES"
+        },
+        {
+          "number": 3,
+          "lower": "酉",
+          "upper": "辰",
+          "earth": "酉",
+          "relation": "NEITHER"
+        },
+        {
+          "number": 4,
+          "lower": "辰",
+          "upper": "亥",
+          "earth": "辰",
+          "relation": "LOWER_OVERCOMES"
+        }
+      ],
+      "source_count": 4,
+      "lower_lessons": [
+        2,
+        4
+      ],
+      "upper_lessons": [],
+      "priority": [
+        "卯",
+        "亥"
+      ],
+      "parity": [
+        "卯",
+        "亥"
+      ],
+      "gate": "SHEHAI_SEAT_RANK",
+      "chain": [
+        {
+          "branch": "卯",
+          "earth": "申",
+          "general": "贵人",
+          "earth_overcomes_branch": true,
+          "branch_overcomes_general": true,
+          "general_overcomes_branch": false,
+          "clamped": false,
+          "inner_chain": true,
+          "branch_void": false,
+          "seat_void": false
+        },
+        {
+          "branch": "戌",
+          "earth": "卯",
+          "general": "青龙",
+          "earth_overcomes_branch": true,
+          "branch_overcomes_general": false,
+          "general_overcomes_branch": true,
+          "clamped": true,
+          "inner_chain": false,
+          "branch_void": true,
+          "seat_void": false
+        },
+        {
+          "branch": "巳",
+          "earth": "戌",
+          "general": "太阴",
+          "earth_overcomes_branch": false,
+          "branch_overcomes_general": true,
+          "general_overcomes_branch": false,
+          "clamped": false,
+          "inner_chain": false,
+          "branch_void": false,
+          "seat_void": true
+        }
+      ],
+      "harm": [
+        {
+          "candidate": "卯",
+          "seat": "申",
+          "seat_rank": 0,
+          "path": [
+            {
+              "seat": "申",
+              "hits": [
+                "申",
+                "庚"
+              ]
+            },
+            {
+              "seat": "酉",
+              "hits": [
+                "酉"
+              ]
+            },
+            {
+              "seat": "戌",
+              "hits": [
+                "辛"
+              ]
+            },
+            {
+              "seat": "亥",
+              "hits": []
+            },
+            {
+              "seat": "子",
+              "hits": []
+            },
+            {
+              "seat": "丑",
+              "hits": []
+            },
+            {
+              "seat": "寅",
+              "hits": []
+            }
+          ],
+          "I_include_start": 4,
+          "E_exclude_start": 2,
+          "endpoint_hits": []
+        },
+        {
+          "candidate": "亥",
+          "seat": "辰",
+          "seat_rank": 2,
+          "path": [
+            {
+              "seat": "辰",
+              "hits": [
+                "辰"
+              ]
+            },
+            {
+              "seat": "巳",
+              "hits": [
+                "戊"
+              ]
+            },
+            {
+              "seat": "午",
+              "hits": []
+            },
+            {
+              "seat": "未",
+              "hits": [
+                "未",
+                "己"
+              ]
+            },
+            {
+              "seat": "申",
+              "hits": []
+            },
+            {
+              "seat": "酉",
+              "hits": []
+            },
+            {
+              "seat": "戌",
+              "hits": [
+                "戌"
+              ]
+            }
+          ],
+          "I_include_start": 5,
+          "E_exclude_start": 4,
+          "endpoint_hits": []
+        }
+      ],
+      "void_branches": "戌亥"
+    },
+    {
+      "day": "癸亥",
+      "delta": 7,
+      "night": true,
+      "lessons": [
+        {
+          "number": 1,
+          "lower": "癸",
+          "upper": "申",
+          "earth": "丑",
+          "relation": "NEITHER"
+        },
+        {
+          "number": 2,
+          "lower": "申",
+          "upper": "卯",
+          "earth": "申",
+          "relation": "LOWER_OVERCOMES"
+        },
+        {
+          "number": 3,
+          "lower": "亥",
+          "upper": "午",
+          "earth": "亥",
+          "relation": "LOWER_OVERCOMES"
+        },
+        {
+          "number": 4,
+          "lower": "午",
+          "upper": "丑",
+          "earth": "午",
+          "relation": "NEITHER"
+        }
+      ],
+      "source_count": 4,
+      "lower_lessons": [
+        2,
+        3
+      ],
+      "upper_lessons": [],
+      "priority": [
+        "卯",
+        "午"
+      ],
+      "parity": [
+        "卯"
+      ],
+      "gate": "BIYONG",
+      "chain": [
+        {
+          "branch": "卯",
+          "earth": "申",
+          "general": "贵人",
+          "earth_overcomes_branch": true,
+          "branch_overcomes_general": true,
+          "general_overcomes_branch": false,
+          "clamped": false,
+          "inner_chain": true,
+          "branch_void": false,
+          "seat_void": false
+        },
+        {
+          "branch": "戌",
+          "earth": "卯",
+          "general": "青龙",
+          "earth_overcomes_branch": true,
+          "branch_overcomes_general": false,
+          "general_overcomes_branch": true,
+          "clamped": true,
+          "inner_chain": false,
+          "branch_void": false,
+          "seat_void": false
+        },
+        {
+          "branch": "巳",
+          "earth": "戌",
+          "general": "太阴",
+          "earth_overcomes_branch": false,
+          "branch_overcomes_general": true,
+          "general_overcomes_branch": false,
+          "clamped": false,
+          "inner_chain": false,
+          "branch_void": false,
+          "seat_void": false
+        }
+      ],
+      "harm": [],
+      "void_branches": "子丑"
+    }
+  ],
+  "virtue": {
+    "profiles": {
+      "A_lu_formula_188_print": "寅申巳亥巳寅申巳亥巳",
+      "B_158_print": "寅申戌亥巳寅申戌亥巳"
+    },
+    "formula_differences": [
+      "丙",
+      "辛"
+    ],
+    "A": {
+      "all": {
+        "configurations": 1440,
+        "ghost": 576,
+        "branch_void": 240,
+        "seat_void": 240,
+        "on_day_stem": 120,
+        "inner": 216,
+        "outer": 396,
+        "clamped": 126,
+        "clamped_and_branch_void": 21,
+        "clamped_and_seat_void": 21,
+        "branch_and_seat_void": 40
+      },
+      "ghost": {
+        "configurations": 576,
+        "ghost": 576,
+        "branch_void": 96,
+        "seat_void": 96,
+        "on_day_stem": 48,
+        "inner": 108,
+        "outer": 180,
+        "clamped": 60,
+        "clamped_and_branch_void": 10,
+        "clamped_and_seat_void": 10,
+        "branch_and_seat_void": 16
+      },
+      "on_day_stem": {
+        "configurations": 120,
+        "ghost": 48,
+        "branch_void": 20,
+        "seat_void": 20,
+        "on_day_stem": 120,
+        "inner": 6,
+        "outer": 36,
+        "clamped": 6,
+        "clamped_and_branch_void": 1,
+        "clamped_and_seat_void": 1,
+        "branch_and_seat_void": 10
+      }
+    },
+    "B": {
+      "all": {
+        "configurations": 1440,
+        "ghost": 432,
+        "branch_void": 240,
+        "seat_void": 240,
+        "on_day_stem": 120,
+        "inner": 288,
+        "outer": 324,
+        "clamped": 102,
+        "clamped_and_branch_void": 17,
+        "clamped_and_seat_void": 17,
+        "branch_and_seat_void": 40
+      },
+      "ghost": {
+        "configurations": 432,
+        "ghost": 432,
+        "branch_void": 72,
+        "seat_void": 72,
+        "on_day_stem": 36,
+        "inner": 108,
+        "outer": 108,
+        "clamped": 36,
+        "clamped_and_branch_void": 6,
+        "clamped_and_seat_void": 6,
+        "branch_and_seat_void": 12
+      },
+      "on_day_stem": {
+        "configurations": 120,
+        "ghost": 36,
+        "branch_void": 20,
+        "seat_void": 20,
+        "on_day_stem": 120,
+        "inner": 6,
+        "outer": 24,
+        "clamped": 6,
+        "clamped_and_branch_void": 1,
+        "clamped_and_seat_void": 1,
+        "branch_and_seat_void": 10
+      }
+    },
+    "changed_positions": 288,
+    "changed_flags": {
+      "ghost": 144,
+      "branch_void": 96,
+      "seat_void": 96,
+      "on_day_stem": 48,
+      "inner": 72,
+      "outer": 72,
+      "clamped": 24
+    },
+    "samples_A": {
+      "ghost_and_on_day_stem": {
+        "day": "乙丑",
+        "delta": 4,
+        "night": false,
+        "virtue": "申",
+        "seat": "辰",
+        "general": "勾陈",
+        "void_branches": "戌亥",
+        "ghost": true,
+        "branch_void": false,
+        "seat_void": false,
+        "on_day_stem": true,
+        "inner": false,
+        "outer": false,
+        "clamped": false
+      },
+      "clamped_and_void": {
+        "day": "丁卯",
+        "delta": 1,
+        "night": false,
+        "virtue": "亥",
+        "seat": "戌",
+        "general": "贵人",
+        "void_branches": "戌亥",
+        "ghost": true,
+        "branch_void": true,
+        "seat_void": true,
+        "on_day_stem": false,
+        "inner": false,
+        "outer": true,
+        "clamped": true
+      },
+      "outer_without_clamped": {
+        "day": "甲子",
+        "delta": 3,
+        "night": true,
+        "virtue": "寅",
+        "seat": "亥",
+        "general": "白虎",
+        "void_branches": "戌亥",
+        "ghost": false,
+        "branch_void": false,
+        "seat_void": true,
+        "on_day_stem": false,
+        "inner": false,
+        "outer": true,
+        "clamped": false
+      },
+      "seat_void_without_branch_void": {
+        "day": "甲子",
+        "delta": 3,
+        "night": false,
+        "virtue": "寅",
+        "seat": "亥",
+        "general": "天后",
+        "void_branches": "戌亥",
+        "ghost": false,
+        "branch_void": false,
+        "seat_void": true,
+        "on_day_stem": false,
+        "inner": false,
+        "outer": false,
+        "clamped": false
+      }
+    },
+    "profile_change_samples": [
+      {
+        "A": {
+          "day": "丙寅",
+          "delta": 0,
+          "night": false,
+          "virtue": "巳",
+          "seat": "巳",
+          "general": "天空",
+          "void_branches": "戌亥",
+          "ghost": false,
+          "branch_void": false,
+          "seat_void": false,
+          "on_day_stem": true,
+          "inner": false,
+          "outer": false,
+          "clamped": false
+        },
+        "B": {
+          "day": "丙寅",
+          "delta": 0,
+          "night": false,
+          "virtue": "戌",
+          "seat": "戌",
+          "general": "天后",
+          "void_branches": "戌亥",
+          "ghost": false,
+          "branch_void": true,
+          "seat_void": true,
+          "on_day_stem": false,
+          "inner": true,
+          "outer": false,
+          "clamped": false
+        }
+      },
+      {
+        "A": {
+          "day": "辛未",
+          "delta": 7,
+          "night": false,
+          "virtue": "巳",
+          "seat": "戌",
+          "general": "天后",
+          "void_branches": "戌亥",
+          "ghost": true,
+          "branch_void": false,
+          "seat_void": true,
+          "on_day_stem": true,
+          "inner": false,
+          "outer": true,
+          "clamped": false
+        },
+        "B": {
+          "day": "辛未",
+          "delta": 7,
+          "night": false,
+          "virtue": "戌",
+          "seat": "卯",
+          "general": "勾陈",
+          "void_branches": "戌亥",
+          "ghost": false,
+          "branch_void": true,
+          "seat_void": false,
+          "on_day_stem": false,
+          "inner": false,
+          "outer": false,
+          "clamped": false
+        }
+      }
+    ]
+  }
+}
