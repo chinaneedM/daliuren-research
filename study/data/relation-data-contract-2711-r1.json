@@ -1,0 +1,3451 @@
+{
+  "schema": "DALIUREN-RELATION-DATA-CONTRACT-2711-R1",
+  "session": "SESSION-2711",
+  "date": "2026-12-25",
+  "base_commit": "a33c4b1889e61d9135c932ee6a30044fce62a286",
+  "scope": {
+    "new_sources": 0,
+    "new_witnesses": 0,
+    "new_original_pages": 0,
+    "new_relation_calculations": 0,
+    "production_changes": false,
+    "efficacy_validated": false,
+    "source_records": 6,
+    "specific_day_records": 5,
+    "day_stem_family_records": 1,
+    "prior_result_groups": {
+      "2708_position_comparisons": 4,
+      "2709_directed_edges": 8,
+      "2710_directed_edges": 13
+    }
+  },
+  "input_manifest": {
+    "F08": {
+      "path": "study/data/ghost-labels-and-topic-scopes-2708-r1.json",
+      "sha256": "48d447c287ef1ff6befe75b0aa24bdadb7c12133307d299236100558b2cf0392"
+    },
+    "C08": {
+      "path": "study/data/ghost-label-scope-controls-2708-r1.json",
+      "sha256": "a6af7e398fbb43820776af157eba06628b42f3744a7ef2bafaab5e845d388296"
+    },
+    "F09": {
+      "path": "study/data/relation-terms-referents-and-wealth-flow-2709-r1.json",
+      "sha256": "3448a8a5833104c371034c319e0b2ad4a160b2e5add38835544887a365210e91"
+    },
+    "F10": {
+      "path": "study/data/wealth-assistance-object-levels-2710-r1.json",
+      "sha256": "f09c910bc3ac25455b74c29ac9bfdead96e4c982a1f9ed5e5d1c0ea2a2bac450"
+    }
+  },
+  "contract": {
+    "machine_checks": {
+      "M01": "四份输入哈希、来源路径与JSON Pointer可达；不核原书真伪。",
+      "M02": "有来源绑定的原字段、原称和范围记录逐值保持；不证明释义充分。",
+      "M03": "六条身份、对象种类与给定位置保持；位置不兼任参照。",
+      "M04": "三传整体与成员保持原序、成员身份和属性层级。",
+      "M05": "参照候选、区分力及适用范围保持，未定不升级为全书规则。",
+      "M06": "四位置比较、八条边、十三条边沿各自原类型引用，值与覆盖范围保持；不新算五行。",
+      "M07": "来源、派生、计算、核验层级分轴；允许未明载但可派生且未算。",
+      "M08": "六丙不实例化具体日，不新增实际排将结果。",
+      "M09": "源文条件不默认为实例已满足，就近回指不自动跨例。",
+      "M10": "本包只综合既存记录，不升级原影、效验、来源或生产状态。",
+      "M11": "35旧控制全覆盖且每项仅一主归属，14类均保留人工语义边界。",
+      "M12": "原称与局部用途不自动变成跨书通用词典。"
+    },
+    "status_rules": {
+      "UNREPORTED_RESCUE": {
+        "source_state": "NOT_REPORTED",
+        "derivability": "NOT_ASSESSED",
+        "calculation_state": "NOT_COMPUTED",
+        "reported_value": null,
+        "research_value": null,
+        "result_ref": null,
+        "applies_to": [
+          "CY-2708-01:rescue",
+          "CY-2708-02:rescue"
+        ]
+      },
+      "VOID_FROM_GIVEN_DAY": {
+        "source_state": "NOT_REPORTED",
+        "derivability": "DERIVABLE_UNDER_DECLARED_CONVENTION",
+        "calculation_state": "NOT_COMPUTED",
+        "reported_value": null,
+        "research_value": null,
+        "result_ref": null,
+        "applies_to": [
+          "CY-2709-01:void_status",
+          "CY-2709-02:void_status",
+          "CY-2710-01:void_status"
+        ]
+      },
+      "PLATE_FROM_GIVEN_BRANCH_PAIR": {
+        "source_state": "NOT_REPORTED",
+        "derivability": "DERIVABLE_UNDER_DECLARED_CONVENTION",
+        "calculation_state": "NOT_COMPUTED",
+        "reported_value": null,
+        "research_value": null,
+        "result_ref": null,
+        "applies_to": [
+          "CY-2710-01:relative_plate_shift"
+        ]
+      },
+      "FAMILY_DAY_NOT_SELECTED": {
+        "source_state": "NOT_REPORTED",
+        "derivability": "UNDERDETERMINED_FOR_A_SINGLE_VALUE",
+        "calculation_state": "NOT_COMPUTED",
+        "reported_value": null,
+        "research_value": null,
+        "result_ref": null,
+        "applies_to": [
+          "CY-2710-02:specific_day_branch"
+        ]
+      },
+      "FAMILY_VOID_NOT_UNIQUE": {
+        "source_state": "NOT_REPORTED",
+        "derivability": "UNDERDETERMINED_FOR_A_SINGLE_VALUE",
+        "calculation_state": "NOT_COMPUTED",
+        "reported_value": null,
+        "research_value": null,
+        "result_ref": null,
+        "applies_to": [
+          "CY-2710-02:void_status"
+        ]
+      },
+      "GIVEN_NIGHT": {
+        "source_state": "REPORTED",
+        "derivability": "NOT_REQUIRED",
+        "calculation_state": "NOT_COMPUTED",
+        "reported_value": "NIGHT",
+        "research_value": null,
+        "result_ref": null,
+        "applies_to": [
+          "CY-2710-02:day_night"
+        ]
+      },
+      "UNREPORTED_DAY_NIGHT": {
+        "source_state": "NOT_REPORTED",
+        "derivability": "NOT_ASSESSED",
+        "calculation_state": "NOT_COMPUTED",
+        "reported_value": null,
+        "research_value": null,
+        "result_ref": null,
+        "applies_to": [
+          "CY-2710-01:day_night"
+        ]
+      },
+      "GENERAL_ASSIGNMENT_UNVERIFIED": {
+        "source_state": "NOT_REPORTED",
+        "derivability": "NOT_ASSESSED",
+        "calculation_state": "NOT_COMPUTED",
+        "reported_value": null,
+        "research_value": null,
+        "result_ref": null,
+        "applies_to": [
+          "CY-2710-01:general_assignment",
+          "CY-2710-02:general_assignment"
+        ]
+      }
+    },
+    "source_states": [
+      "REPORTED",
+      "EXPLICITLY_REPORTED_ABSENT",
+      "NOT_REPORTED",
+      "READING_UNRESOLVED"
+    ],
+    "derivability_states": [
+      "NOT_REQUIRED",
+      "NOT_ASSESSED",
+      "DERIVABLE_UNDER_DECLARED_CONVENTION",
+      "UNDERDETERMINED_FOR_A_SINGLE_VALUE"
+    ],
+    "calculation_states": [
+      "NOT_COMPUTED",
+      "REUSED_PRIOR_RESULT"
+    ],
+    "evidence_layer": "PINNED_PRIOR_RECORD",
+    "missing_field_semantics": "本视图未描述该字段，不默认为已知不存在。完整旧记录仍由不可变来源引用保留。",
+    "scope_limit": "仅这六条记录及已指定术语/条件的R1约束；不是通用排盘、释义或断课算法。",
+    "structural_pass_settles_textual_meaning": false
+  },
+  "records": [
+    {
+      "id": "CY-2708-01",
+      "record_kind": "SPECIFIC_DAY",
+      "source_record_ref": {
+        "input": "F08",
+        "pointer": "/cases/0"
+      },
+      "objects": {
+        "day_stem": {
+          "kind": "DAY_STEM",
+          "literal": {
+            "value": "戊",
+            "source_ref": {
+              "input": "F08",
+              "pointer": "/cases/0/day_stem"
+            }
+          },
+          "origin": "SOURCE_GIVEN"
+        },
+        "day_branch": {
+          "kind": "DAY_BRANCH",
+          "literal": {
+            "value": "辰",
+            "source_ref": {
+              "input": "F08",
+              "pointer": "/cases/0/day_branch"
+            }
+          },
+          "origin": "SOURCE_GIVEN"
+        },
+        "stem_upper": {
+          "kind": "BRANCH_SPIRIT",
+          "literal": {
+            "value": "卯",
+            "source_ref": {
+              "input": "F08",
+              "pointer": "/cases/0/stem_upper"
+            }
+          },
+          "origin": "SOURCE_GIVEN"
+        },
+        "branch_upper": {
+          "kind": "BRANCH_SPIRIT",
+          "literal": {
+            "value": "寅",
+            "source_ref": {
+              "input": "F08",
+              "pointer": "/cases/0/branch_upper"
+            }
+          },
+          "origin": "SOURCE_GIVEN"
+        }
+      },
+      "positions": [
+        {
+          "object": "stem_upper",
+          "slot": "干上",
+          "anchor": "day_stem"
+        },
+        {
+          "object": "branch_upper",
+          "slot": "支上",
+          "anchor": "day_branch"
+        }
+      ],
+      "source_labels": [
+        {
+          "value": "干支乘鬼格",
+          "source_ref": {
+            "input": "F08",
+            "pointer": "/cases/0/source_context_label"
+          }
+        }
+      ],
+      "native_results": [
+        {
+          "native_type": "POSITION_REFERENCE_COMPARISON",
+          "payload": {
+            "value": {
+              "case_id": "CY-2708-01",
+              "position": "干上",
+              "upper": "卯",
+              "upper_element": "木",
+              "upper_polarity": "阴",
+              "uniform_reference": "戊",
+              "local_reference": "戊",
+              "reference_element": "土",
+              "reference_polarity": "阳",
+              "overcomes_under_both_references": true,
+              "same_polarity_under_both_references": false,
+              "reference_choice_distinguished": false
+            },
+            "source_ref": {
+              "input": "F08",
+              "pointer": "/case_relation_audit/rows/0"
+            }
+          }
+        },
+        {
+          "native_type": "POSITION_REFERENCE_COMPARISON",
+          "payload": {
+            "value": {
+              "case_id": "CY-2708-01",
+              "position": "支上",
+              "upper": "寅",
+              "upper_element": "木",
+              "upper_polarity": "阳",
+              "uniform_reference": "戊",
+              "local_reference": "辰",
+              "reference_element": "土",
+              "reference_polarity": "阳",
+              "overcomes_under_both_references": true,
+              "same_polarity_under_both_references": true,
+              "reference_choice_distinguished": false
+            },
+            "source_ref": {
+              "input": "F08",
+              "pointer": "/case_relation_audit/rows/1"
+            }
+          }
+        }
+      ],
+      "fields": {
+        "rescue": {
+          "source_state": "NOT_REPORTED",
+          "derivability": "NOT_ASSESSED",
+          "calculation_state": "NOT_COMPUTED",
+          "reported_value": null,
+          "research_value": null,
+          "result_ref": null,
+          "rule": "UNREPORTED_RESCUE",
+          "native_status": {
+            "value": "NOT_REPORTED",
+            "source_ref": {
+              "input": "F08",
+              "pointer": "/cases/0/rescue_information"
+            }
+          },
+          "evidence_layer": "PINNED_PRIOR_RECORD",
+          "basis": []
+        }
+      },
+      "reference_scope": {
+        "model_reference": "day_stem",
+        "preferred_candidate": null,
+        "scope": "THIS_RECORD_DECLARED_COMPARISON",
+        "distinguishes": false
+      },
+      "current_evidence_review": "PINNED_PROJECT_RECORDS_ONLY",
+      "original_page_reviewed_this_package": false,
+      "actual_outcome_validated": false
+    },
+    {
+      "id": "CY-2708-02",
+      "record_kind": "SPECIFIC_DAY",
+      "source_record_ref": {
+        "input": "F08",
+        "pointer": "/cases/1"
+      },
+      "objects": {
+        "day_stem": {
+          "kind": "DAY_STEM",
+          "literal": {
+            "value": "丙",
+            "source_ref": {
+              "input": "F08",
+              "pointer": "/cases/1/day_stem"
+            }
+          },
+          "origin": "SOURCE_GIVEN"
+        },
+        "day_branch": {
+          "kind": "DAY_BRANCH",
+          "literal": {
+            "value": "午",
+            "source_ref": {
+              "input": "F08",
+              "pointer": "/cases/1/day_branch"
+            }
+          },
+          "origin": "SOURCE_GIVEN"
+        },
+        "stem_upper": {
+          "kind": "BRANCH_SPIRIT",
+          "literal": {
+            "value": "亥",
+            "source_ref": {
+              "input": "F08",
+              "pointer": "/cases/1/stem_upper"
+            }
+          },
+          "origin": "SOURCE_GIVEN"
+        },
+        "branch_upper": {
+          "kind": "BRANCH_SPIRIT",
+          "literal": {
+            "value": "子",
+            "source_ref": {
+              "input": "F08",
+              "pointer": "/cases/1/branch_upper"
+            }
+          },
+          "origin": "SOURCE_GIVEN"
+        }
+      },
+      "positions": [
+        {
+          "object": "stem_upper",
+          "slot": "干上",
+          "anchor": "day_stem"
+        },
+        {
+          "object": "branch_upper",
+          "slot": "支上",
+          "anchor": "day_branch"
+        }
+      ],
+      "source_labels": [
+        {
+          "value": "干支乘鬼格",
+          "source_ref": {
+            "input": "F08",
+            "pointer": "/cases/1/source_context_label"
+          }
+        }
+      ],
+      "native_results": [
+        {
+          "native_type": "POSITION_REFERENCE_COMPARISON",
+          "payload": {
+            "value": {
+              "case_id": "CY-2708-02",
+              "position": "干上",
+              "upper": "亥",
+              "upper_element": "水",
+              "upper_polarity": "阴",
+              "uniform_reference": "丙",
+              "local_reference": "丙",
+              "reference_element": "火",
+              "reference_polarity": "阳",
+              "overcomes_under_both_references": true,
+              "same_polarity_under_both_references": false,
+              "reference_choice_distinguished": false
+            },
+            "source_ref": {
+              "input": "F08",
+              "pointer": "/case_relation_audit/rows/2"
+            }
+          }
+        },
+        {
+          "native_type": "POSITION_REFERENCE_COMPARISON",
+          "payload": {
+            "value": {
+              "case_id": "CY-2708-02",
+              "position": "支上",
+              "upper": "子",
+              "upper_element": "水",
+              "upper_polarity": "阳",
+              "uniform_reference": "丙",
+              "local_reference": "午",
+              "reference_element": "火",
+              "reference_polarity": "阳",
+              "overcomes_under_both_references": true,
+              "same_polarity_under_both_references": true,
+              "reference_choice_distinguished": false
+            },
+            "source_ref": {
+              "input": "F08",
+              "pointer": "/case_relation_audit/rows/3"
+            }
+          }
+        }
+      ],
+      "fields": {
+        "rescue": {
+          "source_state": "NOT_REPORTED",
+          "derivability": "NOT_ASSESSED",
+          "calculation_state": "NOT_COMPUTED",
+          "reported_value": null,
+          "research_value": null,
+          "result_ref": null,
+          "rule": "UNREPORTED_RESCUE",
+          "native_status": {
+            "value": "NOT_REPORTED",
+            "source_ref": {
+              "input": "F08",
+              "pointer": "/cases/1/rescue_information"
+            }
+          },
+          "evidence_layer": "PINNED_PRIOR_RECORD",
+          "basis": []
+        }
+      },
+      "reference_scope": {
+        "model_reference": "day_stem",
+        "preferred_candidate": null,
+        "scope": "THIS_RECORD_DECLARED_COMPARISON",
+        "distinguishes": false
+      },
+      "current_evidence_review": "PINNED_PROJECT_RECORDS_ONLY",
+      "original_page_reviewed_this_package": false,
+      "actual_outcome_validated": false
+    },
+    {
+      "id": "CY-2709-01",
+      "record_kind": "SPECIFIC_DAY",
+      "source_record_ref": {
+        "input": "F09",
+        "pointer": "/cases/0"
+      },
+      "objects": {
+        "day_stem": {
+          "kind": "DAY_STEM",
+          "literal": {
+            "value": "己",
+            "source_ref": {
+              "input": "F09",
+              "pointer": "/cases/0/day_stem"
+            }
+          },
+          "origin": "SOURCE_GIVEN"
+        },
+        "day_branch": {
+          "kind": "DAY_BRANCH",
+          "literal": {
+            "value": "丑",
+            "source_ref": {
+              "input": "F09",
+              "pointer": "/cases/0/day_branch"
+            }
+          },
+          "origin": "SOURCE_GIVEN"
+        },
+        "observed": {
+          "kind": "BRANCH_SPIRIT",
+          "literal": {
+            "value": "亥",
+            "source_ref": {
+              "input": "F09",
+              "pointer": "/cases/0/observed_branch"
+            }
+          },
+          "origin": "SOURCE_GIVEN"
+        },
+        "transmission_1": {
+          "kind": "TRANSMISSION_MEMBER",
+          "literal": {
+            "value": "酉",
+            "source_ref": {
+              "input": "F09",
+              "pointer": "/cases/0/given_transmissions/0"
+            }
+          },
+          "origin": "SOURCE_GIVEN"
+        },
+        "transmission_2": {
+          "kind": "TRANSMISSION_MEMBER",
+          "literal": {
+            "value": "丑",
+            "source_ref": {
+              "input": "F09",
+              "pointer": "/cases/0/given_transmissions/1"
+            }
+          },
+          "origin": "SOURCE_GIVEN"
+        },
+        "transmission_3": {
+          "kind": "TRANSMISSION_MEMBER",
+          "literal": {
+            "value": "巳",
+            "source_ref": {
+              "input": "F09",
+              "pointer": "/cases/0/given_transmissions/2"
+            }
+          },
+          "origin": "SOURCE_GIVEN"
+        },
+        "transmission_group": {
+          "kind": "TRANSMISSION_GROUP",
+          "literal": {
+            "value": [
+              "酉",
+              "丑",
+              "巳"
+            ],
+            "source_ref": {
+              "input": "F09",
+              "pointer": "/cases/0/given_transmissions"
+            }
+          },
+          "origin": "SOURCE_GIVEN",
+          "members": [
+            "transmission_1",
+            "transmission_2",
+            "transmission_3"
+          ],
+          "model_element": {
+            "value": "金",
+            "source_ref": {
+              "input": "F09",
+              "pointer": "/cases/0/group_element_by_usual_trine_association"
+            }
+          }
+        }
+      },
+      "positions": [
+        {
+          "object": "observed",
+          "slot": "干上",
+          "anchor": "day_stem"
+        }
+      ],
+      "source_labels": [
+        {
+          "value": "财",
+          "source_ref": {
+            "input": "F09",
+            "pointer": "/cases/0/source_term"
+          }
+        }
+      ],
+      "native_results": [
+        {
+          "native_type": "BOUNDED_DIRECTED_EDGE",
+          "payload": {
+            "value": {
+              "from": "日干",
+              "from_element": "土",
+              "to": "给定三传合局",
+              "to_element": "金",
+              "relation": "GENERATES"
+            },
+            "source_ref": {
+              "input": "F09",
+              "pointer": "/cases/0/edges/day_stem_to_group"
+            }
+          }
+        },
+        {
+          "native_type": "BOUNDED_DIRECTED_EDGE",
+          "payload": {
+            "value": {
+              "from": "给定三传合局",
+              "from_element": "金",
+              "to": "所见神",
+              "to_element": "水",
+              "relation": "GENERATES"
+            },
+            "source_ref": {
+              "input": "F09",
+              "pointer": "/cases/0/edges/group_to_observed"
+            }
+          }
+        },
+        {
+          "native_type": "BOUNDED_DIRECTED_EDGE",
+          "payload": {
+            "value": {
+              "from": "日干",
+              "from_element": "土",
+              "to": "所见神",
+              "to_element": "水",
+              "relation": "OVERCOMES"
+            },
+            "source_ref": {
+              "input": "F09",
+              "pointer": "/cases/0/edges/day_stem_to_observed"
+            }
+          }
+        },
+        {
+          "native_type": "BOUNDED_DIRECTED_EDGE",
+          "payload": {
+            "value": {
+              "from": "日支",
+              "from_element": "土",
+              "to": "所见神",
+              "to_element": "水",
+              "relation": "OVERCOMES"
+            },
+            "source_ref": {
+              "input": "F09",
+              "pointer": "/cases/0/edges/day_branch_to_observed"
+            }
+          }
+        }
+      ],
+      "fields": {
+        "void_status": {
+          "source_state": "NOT_REPORTED",
+          "derivability": "DERIVABLE_UNDER_DECLARED_CONVENTION",
+          "calculation_state": "NOT_COMPUTED",
+          "reported_value": null,
+          "research_value": null,
+          "result_ref": null,
+          "rule": "VOID_FROM_GIVEN_DAY",
+          "native_status": {
+            "value": {
+              "value": null,
+              "ordinary_xunkong_derivable_from_given_sexagenary_day": true,
+              "reason": "原例未明载实际空亡结论；本包未计算，空亡口径未展开。不可把未算记成给定干支日不足以派生通常旬空。"
+            },
+            "source_ref": {
+              "input": "F09",
+              "pointer": "/cases/0/not_computed_in_this_package/void_status"
+            }
+          },
+          "evidence_layer": "PINNED_PRIOR_RECORD",
+          "basis": [
+            "day_stem",
+            "day_branch"
+          ]
+        }
+      },
+      "reference_scope": {
+        "model_reference": "day_stem",
+        "preferred_candidate": null,
+        "scope": "THIS_RECORD_DECLARED_COMPARISON",
+        "distinguishes": false
+      },
+      "current_evidence_review": "PINNED_PROJECT_RECORDS_ONLY",
+      "original_page_reviewed_this_package": false,
+      "actual_outcome_validated": false
+    },
+    {
+      "id": "CY-2709-02",
+      "record_kind": "SPECIFIC_DAY",
+      "source_record_ref": {
+        "input": "F09",
+        "pointer": "/cases/1"
+      },
+      "objects": {
+        "day_stem": {
+          "kind": "DAY_STEM",
+          "literal": {
+            "value": "壬",
+            "source_ref": {
+              "input": "F09",
+              "pointer": "/cases/1/day_stem"
+            }
+          },
+          "origin": "SOURCE_GIVEN"
+        },
+        "day_branch": {
+          "kind": "DAY_BRANCH",
+          "literal": {
+            "value": "戌",
+            "source_ref": {
+              "input": "F09",
+              "pointer": "/cases/1/day_branch"
+            }
+          },
+          "origin": "SOURCE_GIVEN"
+        },
+        "observed": {
+          "kind": "BRANCH_SPIRIT",
+          "literal": {
+            "value": "午",
+            "source_ref": {
+              "input": "F09",
+              "pointer": "/cases/1/observed_branch"
+            }
+          },
+          "origin": "SOURCE_GIVEN"
+        },
+        "transmission_1": {
+          "kind": "TRANSMISSION_MEMBER",
+          "literal": {
+            "value": "未",
+            "source_ref": {
+              "input": "F09",
+              "pointer": "/cases/1/given_transmissions/0"
+            }
+          },
+          "origin": "SOURCE_GIVEN"
+        },
+        "transmission_2": {
+          "kind": "TRANSMISSION_MEMBER",
+          "literal": {
+            "value": "卯",
+            "source_ref": {
+              "input": "F09",
+              "pointer": "/cases/1/given_transmissions/1"
+            }
+          },
+          "origin": "SOURCE_GIVEN"
+        },
+        "transmission_3": {
+          "kind": "TRANSMISSION_MEMBER",
+          "literal": {
+            "value": "亥",
+            "source_ref": {
+              "input": "F09",
+              "pointer": "/cases/1/given_transmissions/2"
+            }
+          },
+          "origin": "SOURCE_GIVEN"
+        },
+        "transmission_group": {
+          "kind": "TRANSMISSION_GROUP",
+          "literal": {
+            "value": [
+              "未",
+              "卯",
+              "亥"
+            ],
+            "source_ref": {
+              "input": "F09",
+              "pointer": "/cases/1/given_transmissions"
+            }
+          },
+          "origin": "SOURCE_GIVEN",
+          "members": [
+            "transmission_1",
+            "transmission_2",
+            "transmission_3"
+          ],
+          "model_element": {
+            "value": "木",
+            "source_ref": {
+              "input": "F09",
+              "pointer": "/cases/1/group_element_by_usual_trine_association"
+            }
+          }
+        }
+      },
+      "positions": [
+        {
+          "object": "observed",
+          "slot": "支上",
+          "anchor": "day_branch"
+        }
+      ],
+      "source_labels": [
+        {
+          "value": "财",
+          "source_ref": {
+            "input": "F09",
+            "pointer": "/cases/1/source_term"
+          }
+        }
+      ],
+      "native_results": [
+        {
+          "native_type": "BOUNDED_DIRECTED_EDGE",
+          "payload": {
+            "value": {
+              "from": "日干",
+              "from_element": "水",
+              "to": "给定三传合局",
+              "to_element": "木",
+              "relation": "GENERATES"
+            },
+            "source_ref": {
+              "input": "F09",
+              "pointer": "/cases/1/edges/day_stem_to_group"
+            }
+          }
+        },
+        {
+          "native_type": "BOUNDED_DIRECTED_EDGE",
+          "payload": {
+            "value": {
+              "from": "给定三传合局",
+              "from_element": "木",
+              "to": "所见神",
+              "to_element": "火",
+              "relation": "GENERATES"
+            },
+            "source_ref": {
+              "input": "F09",
+              "pointer": "/cases/1/edges/group_to_observed"
+            }
+          }
+        },
+        {
+          "native_type": "BOUNDED_DIRECTED_EDGE",
+          "payload": {
+            "value": {
+              "from": "日干",
+              "from_element": "水",
+              "to": "所见神",
+              "to_element": "火",
+              "relation": "OVERCOMES"
+            },
+            "source_ref": {
+              "input": "F09",
+              "pointer": "/cases/1/edges/day_stem_to_observed"
+            }
+          }
+        },
+        {
+          "native_type": "BOUNDED_DIRECTED_EDGE",
+          "payload": {
+            "value": {
+              "from": "日支",
+              "from_element": "土",
+              "to": "所见神",
+              "to_element": "火",
+              "relation": "GENERATED_BY"
+            },
+            "source_ref": {
+              "input": "F09",
+              "pointer": "/cases/1/edges/day_branch_to_observed"
+            }
+          }
+        }
+      ],
+      "fields": {
+        "void_status": {
+          "source_state": "NOT_REPORTED",
+          "derivability": "DERIVABLE_UNDER_DECLARED_CONVENTION",
+          "calculation_state": "NOT_COMPUTED",
+          "reported_value": null,
+          "research_value": null,
+          "result_ref": null,
+          "rule": "VOID_FROM_GIVEN_DAY",
+          "native_status": {
+            "value": {
+              "value": null,
+              "ordinary_xunkong_derivable_from_given_sexagenary_day": true,
+              "reason": "原例未明载实际空亡结论；本包未计算，空亡口径未展开。不可把未算记成给定干支日不足以派生通常旬空。"
+            },
+            "source_ref": {
+              "input": "F09",
+              "pointer": "/cases/1/not_computed_in_this_package/void_status"
+            }
+          },
+          "evidence_layer": "PINNED_PRIOR_RECORD",
+          "basis": [
+            "day_stem",
+            "day_branch"
+          ]
+        }
+      },
+      "reference_scope": {
+        "model_reference": "day_stem",
+        "preferred_candidate": "day_stem",
+        "scope": "THIS_RECORD_DECLARED_COMPARISON",
+        "distinguishes": true
+      },
+      "current_evidence_review": "PINNED_PROJECT_RECORDS_ONLY",
+      "original_page_reviewed_this_package": false,
+      "actual_outcome_validated": false
+    },
+    {
+      "id": "CY-2710-01",
+      "record_kind": "SPECIFIC_DAY",
+      "source_record_ref": {
+        "input": "F10",
+        "pointer": "/source_records/0"
+      },
+      "objects": {
+        "day_stem": {
+          "kind": "DAY_STEM",
+          "literal": {
+            "value": "丁",
+            "source_ref": {
+              "input": "F10",
+              "pointer": "/source_records/0/day_stem"
+            }
+          },
+          "origin": "SOURCE_GIVEN"
+        },
+        "day_branch": {
+          "kind": "DAY_BRANCH",
+          "literal": {
+            "value": "卯",
+            "source_ref": {
+              "input": "F10",
+              "pointer": "/source_records/0/day_branch"
+            }
+          },
+          "origin": "SOURCE_GIVEN"
+        },
+        "stem_upper": {
+          "kind": "BRANCH_SPIRIT",
+          "literal": {
+            "value": "申",
+            "source_ref": {
+              "input": "F10",
+              "pointer": "/source_records/0/given_positions/干上"
+            }
+          },
+          "origin": "SOURCE_GIVEN"
+        },
+        "branch_upper": {
+          "kind": "BRANCH_SPIRIT",
+          "literal": {
+            "value": "辰",
+            "source_ref": {
+              "input": "F10",
+              "pointer": "/source_records/0/given_positions/支上"
+            }
+          },
+          "origin": "SOURCE_GIVEN"
+        }
+      },
+      "positions": [
+        {
+          "object": "stem_upper",
+          "slot": "干上",
+          "anchor": "day_stem"
+        },
+        {
+          "object": "branch_upper",
+          "slot": "支上",
+          "anchor": "day_branch"
+        }
+      ],
+      "source_labels": [
+        {
+          "value": "支神助财格",
+          "source_ref": {
+            "input": "F10",
+            "pointer": "/source_evidence/locators/lines/0/short_anchor"
+          }
+        }
+      ],
+      "native_results": [
+        {
+          "native_type": "BOUNDED_DIRECTED_EDGE_VECTOR",
+          "payload": {
+            "value": [
+              "CY-2710-01",
+              "branch_spirit_to_wealth_spirit",
+              "土",
+              "金",
+              "GENERATES"
+            ],
+            "source_ref": {
+              "input": "F10",
+              "pointer": "/computation_verification/comparison_projection/rows/0"
+            }
+          }
+        },
+        {
+          "native_type": "BOUNDED_DIRECTED_EDGE_VECTOR",
+          "payload": {
+            "value": [
+              "CY-2710-01",
+              "day_branch_to_branch_spirit",
+              "木",
+              "土",
+              "OVERCOMES"
+            ],
+            "source_ref": {
+              "input": "F10",
+              "pointer": "/computation_verification/comparison_projection/rows/1"
+            }
+          }
+        },
+        {
+          "native_type": "BOUNDED_DIRECTED_EDGE_VECTOR",
+          "payload": {
+            "value": [
+              "CY-2710-01",
+              "day_to_branch_spirit",
+              "火",
+              "土",
+              "GENERATES"
+            ],
+            "source_ref": {
+              "input": "F10",
+              "pointer": "/computation_verification/comparison_projection/rows/2"
+            }
+          }
+        },
+        {
+          "native_type": "BOUNDED_DIRECTED_EDGE_VECTOR",
+          "payload": {
+            "value": [
+              "CY-2710-01",
+              "day_to_wealth_spirit",
+              "火",
+              "金",
+              "OVERCOMES"
+            ],
+            "source_ref": {
+              "input": "F10",
+              "pointer": "/computation_verification/comparison_projection/rows/3"
+            }
+          }
+        }
+      ],
+      "fields": {
+        "day_night": {
+          "source_state": "NOT_REPORTED",
+          "derivability": "NOT_ASSESSED",
+          "calculation_state": "NOT_COMPUTED",
+          "reported_value": null,
+          "research_value": null,
+          "result_ref": null,
+          "rule": "UNREPORTED_DAY_NIGHT",
+          "native_status": {
+            "value": {
+              "value": null,
+              "status": "NOT_STATED_IN_THIS_EXAMPLE"
+            },
+            "source_ref": {
+              "input": "F10",
+              "pointer": "/source_records/0/field_status/day_night"
+            }
+          },
+          "evidence_layer": "PINNED_PRIOR_RECORD",
+          "basis": []
+        },
+        "void_status": {
+          "source_state": "NOT_REPORTED",
+          "derivability": "DERIVABLE_UNDER_DECLARED_CONVENTION",
+          "calculation_state": "NOT_COMPUTED",
+          "reported_value": null,
+          "research_value": null,
+          "result_ref": null,
+          "rule": "VOID_FROM_GIVEN_DAY",
+          "native_status": {
+            "value": {
+              "value": null,
+              "status": "DERIVABLE_FROM_GIVEN_DAY_NOT_COMPUTED"
+            },
+            "source_ref": {
+              "input": "F10",
+              "pointer": "/source_records/0/field_status/conventional_xun_void"
+            }
+          },
+          "evidence_layer": "PINNED_PRIOR_RECORD",
+          "basis": [
+            "day_stem",
+            "day_branch"
+          ]
+        },
+        "relative_plate_shift": {
+          "source_state": "NOT_REPORTED",
+          "derivability": "DERIVABLE_UNDER_DECLARED_CONVENTION",
+          "calculation_state": "NOT_COMPUTED",
+          "reported_value": null,
+          "research_value": null,
+          "result_ref": null,
+          "rule": "PLATE_FROM_GIVEN_BRANCH_PAIR",
+          "native_status": {
+            "value": {
+              "value": null,
+              "status": "DERIVABLE_FROM_GIVEN_BRANCH_PAIR_UNDER_DECLARED_PLATE_CONVENTION_NOT_COMPUTED",
+              "basis": "日支卯与支上辰已给；声明盘面约定后可派生候选，寄宫法不是利用这组支位的必要前提。"
+            },
+            "source_ref": {
+              "input": "F10",
+              "pointer": "/source_records/0/field_status/relative_plate_shift"
+            }
+          },
+          "evidence_layer": "PINNED_PRIOR_RECORD",
+          "basis": [
+            "day_branch",
+            "branch_upper"
+          ]
+        },
+        "general_assignment": {
+          "source_state": "NOT_REPORTED",
+          "derivability": "NOT_ASSESSED",
+          "calculation_state": "NOT_COMPUTED",
+          "reported_value": null,
+          "research_value": null,
+          "result_ref": null,
+          "rule": "GENERAL_ASSIGNMENT_UNVERIFIED",
+          "native_status": {
+            "value": {
+              "value": null,
+              "status": "NOT_ARRANGED_OR_VERIFIED_NOT_DECLARED_IMPOSSIBLE"
+            },
+            "source_ref": {
+              "input": "F10",
+              "pointer": "/source_records/0/field_status/general_assignment"
+            }
+          },
+          "evidence_layer": "PINNED_PRIOR_RECORD",
+          "basis": []
+        }
+      },
+      "reference_scope": {
+        "model_reference": "day_stem",
+        "preferred_candidate": null,
+        "scope": "THIS_RECORD_DECLARED_COMPARISON",
+        "distinguishes": null
+      },
+      "current_evidence_review": "PINNED_PROJECT_RECORDS_ONLY",
+      "original_page_reviewed_this_package": false,
+      "actual_outcome_validated": false
+    },
+    {
+      "id": "CY-2710-02",
+      "record_kind": "DAY_STEM_FAMILY",
+      "source_record_ref": {
+        "input": "F10",
+        "pointer": "/source_records/1"
+      },
+      "objects": {
+        "day_stem": {
+          "kind": "DAY_STEM",
+          "literal": {
+            "value": "丙",
+            "source_ref": {
+              "input": "F10",
+              "pointer": "/source_records/1/day_stem"
+            }
+          },
+          "origin": "SOURCE_GIVEN"
+        },
+        "transmission_1": {
+          "kind": "TRANSMISSION_MEMBER",
+          "literal": {
+            "value": "酉",
+            "source_ref": {
+              "input": "F10",
+              "pointer": "/source_records/1/given_transmissions/0"
+            }
+          },
+          "origin": "SOURCE_GIVEN",
+          "model_element": {
+            "value": "金",
+            "source_ref": {
+              "input": "F10",
+              "pointer": "/source_records/1/component_elements_retained/酉"
+            }
+          }
+        },
+        "transmission_2": {
+          "kind": "TRANSMISSION_MEMBER",
+          "literal": {
+            "value": "丑",
+            "source_ref": {
+              "input": "F10",
+              "pointer": "/source_records/1/given_transmissions/1"
+            }
+          },
+          "origin": "SOURCE_GIVEN",
+          "model_element": {
+            "value": "土",
+            "source_ref": {
+              "input": "F10",
+              "pointer": "/source_records/1/component_elements_retained/丑"
+            }
+          }
+        },
+        "transmission_3": {
+          "kind": "TRANSMISSION_MEMBER",
+          "literal": {
+            "value": "巳",
+            "source_ref": {
+              "input": "F10",
+              "pointer": "/source_records/1/given_transmissions/2"
+            }
+          },
+          "origin": "SOURCE_GIVEN",
+          "model_element": {
+            "value": "火",
+            "source_ref": {
+              "input": "F10",
+              "pointer": "/source_records/1/component_elements_retained/巳"
+            }
+          }
+        },
+        "transmission_group": {
+          "kind": "TRANSMISSION_GROUP",
+          "literal": {
+            "value": [
+              "酉",
+              "丑",
+              "巳"
+            ],
+            "source_ref": {
+              "input": "F10",
+              "pointer": "/source_records/1/given_transmissions"
+            }
+          },
+          "origin": "SOURCE_GIVEN",
+          "members": [
+            "transmission_1",
+            "transmission_2",
+            "transmission_3"
+          ],
+          "model_element": {
+            "value": "金",
+            "source_ref": {
+              "input": "F10",
+              "pointer": "/source_records/1/trine_element_by_usual_association"
+            }
+          }
+        },
+        "general_group": {
+          "kind": "HEAVENLY_GENERAL_GROUP",
+          "literal": {
+            "value": [
+              "贵",
+              "勾",
+              "常"
+            ],
+            "source_ref": {
+              "input": "F10",
+              "pointer": "/source_records/1/general_names_as_given"
+            }
+          },
+          "origin": "SOURCE_GIVEN",
+          "model_element": {
+            "value": "土",
+            "source_ref": {
+              "input": "F10",
+              "pointer": "/source_records/1/general_element_as_given"
+            }
+          }
+        }
+      },
+      "positions": [],
+      "source_labels": [
+        {
+          "value": "三传作财",
+          "source_ref": {
+            "input": "F10",
+            "pointer": "/source_records/1/source_transmission_predicate"
+          }
+        }
+      ],
+      "native_results": [
+        {
+          "native_type": "BOUNDED_DIRECTED_EDGE_VECTOR",
+          "payload": {
+            "value": [
+              "CY-2710-02",
+              "day_to_chou",
+              "火",
+              "土",
+              "GENERATES"
+            ],
+            "source_ref": {
+              "input": "F10",
+              "pointer": "/computation_verification/comparison_projection/rows/4"
+            }
+          }
+        },
+        {
+          "native_type": "BOUNDED_DIRECTED_EDGE_VECTOR",
+          "payload": {
+            "value": [
+              "CY-2710-02",
+              "day_to_generals",
+              "火",
+              "土",
+              "GENERATES"
+            ],
+            "source_ref": {
+              "input": "F10",
+              "pointer": "/computation_verification/comparison_projection/rows/5"
+            }
+          }
+        },
+        {
+          "native_type": "BOUNDED_DIRECTED_EDGE_VECTOR",
+          "payload": {
+            "value": [
+              "CY-2710-02",
+              "day_to_si",
+              "火",
+              "火",
+              "SAME"
+            ],
+            "source_ref": {
+              "input": "F10",
+              "pointer": "/computation_verification/comparison_projection/rows/6"
+            }
+          }
+        },
+        {
+          "native_type": "BOUNDED_DIRECTED_EDGE_VECTOR",
+          "payload": {
+            "value": [
+              "CY-2710-02",
+              "day_to_trine",
+              "火",
+              "金",
+              "OVERCOMES"
+            ],
+            "source_ref": {
+              "input": "F10",
+              "pointer": "/computation_verification/comparison_projection/rows/7"
+            }
+          }
+        },
+        {
+          "native_type": "BOUNDED_DIRECTED_EDGE_VECTOR",
+          "payload": {
+            "value": [
+              "CY-2710-02",
+              "day_to_you",
+              "火",
+              "金",
+              "OVERCOMES"
+            ],
+            "source_ref": {
+              "input": "F10",
+              "pointer": "/computation_verification/comparison_projection/rows/8"
+            }
+          }
+        },
+        {
+          "native_type": "BOUNDED_DIRECTED_EDGE_VECTOR",
+          "payload": {
+            "value": [
+              "CY-2710-02",
+              "generals_to_chou",
+              "土",
+              "土",
+              "SAME"
+            ],
+            "source_ref": {
+              "input": "F10",
+              "pointer": "/computation_verification/comparison_projection/rows/9"
+            }
+          }
+        },
+        {
+          "native_type": "BOUNDED_DIRECTED_EDGE_VECTOR",
+          "payload": {
+            "value": [
+              "CY-2710-02",
+              "generals_to_si",
+              "土",
+              "火",
+              "GENERATED_BY"
+            ],
+            "source_ref": {
+              "input": "F10",
+              "pointer": "/computation_verification/comparison_projection/rows/10"
+            }
+          }
+        },
+        {
+          "native_type": "BOUNDED_DIRECTED_EDGE_VECTOR",
+          "payload": {
+            "value": [
+              "CY-2710-02",
+              "generals_to_trine",
+              "土",
+              "金",
+              "GENERATES"
+            ],
+            "source_ref": {
+              "input": "F10",
+              "pointer": "/computation_verification/comparison_projection/rows/11"
+            }
+          }
+        },
+        {
+          "native_type": "BOUNDED_DIRECTED_EDGE_VECTOR",
+          "payload": {
+            "value": [
+              "CY-2710-02",
+              "generals_to_you",
+              "土",
+              "金",
+              "GENERATES"
+            ],
+            "source_ref": {
+              "input": "F10",
+              "pointer": "/computation_verification/comparison_projection/rows/12"
+            }
+          }
+        }
+      ],
+      "fields": {
+        "day_night": {
+          "source_state": "REPORTED",
+          "derivability": "NOT_REQUIRED",
+          "calculation_state": "NOT_COMPUTED",
+          "reported_value": "NIGHT",
+          "research_value": null,
+          "result_ref": null,
+          "rule": "GIVEN_NIGHT",
+          "native_status": {
+            "value": {
+              "value": "NIGHT",
+              "status": "SOURCE_GIVEN"
+            },
+            "source_ref": {
+              "input": "F10",
+              "pointer": "/source_records/1/field_status/day_night"
+            }
+          },
+          "evidence_layer": "PINNED_PRIOR_RECORD",
+          "basis": []
+        },
+        "specific_day_branch": {
+          "source_state": "NOT_REPORTED",
+          "derivability": "UNDERDETERMINED_FOR_A_SINGLE_VALUE",
+          "calculation_state": "NOT_COMPUTED",
+          "reported_value": null,
+          "research_value": null,
+          "result_ref": null,
+          "rule": "FAMILY_DAY_NOT_SELECTED",
+          "native_status": {
+            "value": {
+              "value": null,
+              "status": "NOT_INSTANTIATED_FROM_SOURCE_DAY_STEM_FAMILY"
+            },
+            "source_ref": {
+              "input": "F10",
+              "pointer": "/source_records/1/field_status/specific_day_branch"
+            }
+          },
+          "evidence_layer": "PINNED_PRIOR_RECORD",
+          "basis": []
+        },
+        "void_status": {
+          "source_state": "NOT_REPORTED",
+          "derivability": "UNDERDETERMINED_FOR_A_SINGLE_VALUE",
+          "calculation_state": "NOT_COMPUTED",
+          "reported_value": null,
+          "research_value": null,
+          "result_ref": null,
+          "rule": "FAMILY_VOID_NOT_UNIQUE",
+          "native_status": {
+            "value": {
+              "value": null,
+              "status": "NOT_UNIQUE_FROM_DAY_STEM_FAMILY_ALONE_NOT_COMPUTED"
+            },
+            "source_ref": {
+              "input": "F10",
+              "pointer": "/source_records/1/field_status/conventional_xun_void"
+            }
+          },
+          "evidence_layer": "PINNED_PRIOR_RECORD",
+          "basis": []
+        },
+        "general_assignment": {
+          "source_state": "NOT_REPORTED",
+          "derivability": "NOT_ASSESSED",
+          "calculation_state": "NOT_COMPUTED",
+          "reported_value": null,
+          "research_value": null,
+          "result_ref": null,
+          "rule": "GENERAL_ASSIGNMENT_UNVERIFIED",
+          "native_status": {
+            "value": {
+              "value": null,
+              "status": "NOT_ARRANGED_OR_VERIFIED_NOT_DECLARED_IMPOSSIBLE"
+            },
+            "source_ref": {
+              "input": "F10",
+              "pointer": "/source_records/1/field_status/general_assignment"
+            }
+          },
+          "evidence_layer": "PINNED_PRIOR_RECORD",
+          "basis": []
+        }
+      },
+      "reference_scope": {
+        "model_reference": "day_stem",
+        "preferred_candidate": null,
+        "scope": "THIS_RECORD_DECLARED_COMPARISON",
+        "distinguishes": null
+      },
+      "current_evidence_review": "PINNED_PROJECT_RECORDS_ONLY",
+      "original_page_reviewed_this_package": false,
+      "actual_outcome_validated": false,
+      "native_conclusions": {
+        "value": {
+          "branch_case_day_overcomes_wealth_spirit": true,
+          "branch_case_helper_generates_wealth_spirit": true,
+          "branch_case_day_generates_helper": true,
+          "branch_case_day_branch_overcomes_helper": true,
+          "family_day_overcomes_trine": true,
+          "family_generals_generate_trine": true,
+          "family_day_generates_generals": true,
+          "all_individual_branches_are_day_wealth": false,
+          "all_individual_branches_generated_by_general_element": false,
+          "day_to_component_relation_counts": {
+            "OVERCOMES": 1,
+            "GENERATES": 1,
+            "SAME": 1
+          },
+          "general_element_to_component_relation_counts": {
+            "GENERATES": 1,
+            "SAME": 1,
+            "GENERATED_BY": 1
+          }
+        },
+        "source_ref": {
+          "input": "F10",
+          "pointer": "/computation_verification/comparison_projection/conclusions"
+        }
+      }
+    }
+  ],
+  "term_uses": [
+    {
+      "id": "TY-TERM-1",
+      "raw_term": {
+        "value": "财星",
+        "source_ref": {
+          "input": "F09",
+          "pointer": "/source_evidence/tanyuan/four_clauses/0/original_term"
+        }
+      },
+      "native_scope": {
+        "value": {
+          "direction": "reference_overcomes_object",
+          "original_term": "财星",
+          "local_use": "财帛"
+        },
+        "source_ref": {
+          "input": "F09",
+          "pointer": "/source_evidence/tanyuan/four_clauses/0"
+        }
+      },
+      "usage_kind": "LOCAL_RELATION_DEFINITION",
+      "scope_note_ref": {
+        "input": "F09",
+        "pointer": "/source_evidence/tanyuan/window"
+      },
+      "global_canonical_alias": null
+    },
+    {
+      "id": "TY-TERM-2",
+      "raw_term": {
+        "value": "印绶",
+        "source_ref": {
+          "input": "F09",
+          "pointer": "/source_evidence/tanyuan/four_clauses/1/original_term"
+        }
+      },
+      "native_scope": {
+        "value": {
+          "direction": "object_generates_reference",
+          "original_term": "印绶",
+          "local_use": "扶助"
+        },
+        "source_ref": {
+          "input": "F09",
+          "pointer": "/source_evidence/tanyuan/four_clauses/1"
+        }
+      },
+      "usage_kind": "LOCAL_RELATION_DEFINITION",
+      "scope_note_ref": {
+        "input": "F09",
+        "pointer": "/source_evidence/tanyuan/window"
+      },
+      "global_canonical_alias": null
+    },
+    {
+      "id": "TY-TERM-3",
+      "raw_term": {
+        "value": "伤食",
+        "source_ref": {
+          "input": "F09",
+          "pointer": "/source_evidence/tanyuan/four_clauses/2/original_term"
+        }
+      },
+      "native_scope": {
+        "value": {
+          "direction": "reference_generates_object",
+          "original_term": "伤食",
+          "local_use": "脱耗"
+        },
+        "source_ref": {
+          "input": "F09",
+          "pointer": "/source_evidence/tanyuan/four_clauses/2"
+        }
+      },
+      "usage_kind": "LOCAL_RELATION_DEFINITION",
+      "scope_note_ref": {
+        "input": "F09",
+        "pointer": "/source_evidence/tanyuan/window"
+      },
+      "global_canonical_alias": null
+    },
+    {
+      "id": "TY-TERM-4",
+      "raw_term": {
+        "value": "比劫",
+        "source_ref": {
+          "input": "F09",
+          "pointer": "/source_evidence/tanyuan/four_clauses/3/original_term"
+        }
+      },
+      "native_scope": {
+        "value": {
+          "direction": "same_class",
+          "original_term": "比劫",
+          "local_use": "破财"
+        },
+        "source_ref": {
+          "input": "F09",
+          "pointer": "/source_evidence/tanyuan/four_clauses/3"
+        }
+      },
+      "usage_kind": "LOCAL_RELATION_DEFINITION",
+      "scope_note_ref": {
+        "input": "F09",
+        "pointer": "/source_evidence/tanyuan/window"
+      },
+      "global_canonical_alias": null
+    },
+    {
+      "id": "CY-PRINT-NAME",
+      "raw_term": {
+        "value": "印绶",
+        "source_ref": {
+          "input": "F09",
+          "pointer": "/source_evidence/cuiyan/topic_roles/2/terms/0"
+        }
+      },
+      "native_scope": {
+        "value": {
+          "topic": "铸印",
+          "lines": [
+            1449,
+            1459
+          ],
+          "terms": [
+            "印绶"
+          ],
+          "objects": "铸印形象及驿马入传后的名称",
+          "conditional_use": "并非本章生我关系的通用定义；其成败条件不转接到探原印绶句。"
+        },
+        "source_ref": {
+          "input": "F09",
+          "pointer": "/source_evidence/cuiyan/topic_roles/2"
+        }
+      },
+      "usage_kind": "LOCAL_SCENE_NAME",
+      "global_canonical_alias": null
+    },
+    {
+      "id": "CY-CAI-YAO",
+      "raw_term": {
+        "value": "才爻",
+        "source_ref": {
+          "input": "F09",
+          "pointer": "/source_evidence/cuiyan/topic_roles/3/terms/4"
+        }
+      },
+      "native_scope": {
+        "value": {
+          "topic": "比肩化神",
+          "lines": [
+            1957,
+            1970
+          ],
+          "terms": [
+            "比肩",
+            "兄弟",
+            "父母",
+            "子孙",
+            "才爻"
+          ],
+          "objects": "比肩发用所乘天将",
+          "conditional_use": "父母与生我、子孙与脱我的联系有明文；对象范围保持在该段，不认作全位置统一释义。"
+        },
+        "source_ref": {
+          "input": "F09",
+          "pointer": "/source_evidence/cuiyan/topic_roles/3"
+        }
+      },
+      "usage_kind": "LOCAL_GENERAL_INTERPRETATION",
+      "global_canonical_alias": null
+    },
+    {
+      "id": "CY-QIU-CAI",
+      "raw_term": {
+        "value": "求才",
+        "source_ref": {
+          "input": "F10",
+          "pointer": "/condition_scope/wealth_topic/source_anchor"
+        }
+      },
+      "native_scope": {
+        "value": {
+          "line_id": "521",
+          "source_anchor": "求才",
+          "editorial_topic_label": "求财类",
+          "label_is_raw_text_replacement": false,
+          "source_evaluation": "大宜",
+          "near_context": "天将助财六丙日组例",
+          "night_condition_in_same_example": true
+        },
+        "source_ref": {
+          "input": "F10",
+          "pointer": "/condition_scope/wealth_topic"
+        }
+      },
+      "usage_kind": "SOURCE_TOPIC_ANCHOR",
+      "global_canonical_alias": null
+    }
+  ],
+  "condition_uses": [
+    {
+      "id": "CY-2708-LABEL-RULE-1",
+      "native_clause": {
+        "value": {
+          "electronic_line_id": "536",
+          "context": "课见鬼贼",
+          "condition": "六处有生我之神以化之",
+          "source_label": "官"
+        },
+        "source_ref": {
+          "input": "F08",
+          "pointer": "/cuiyan_claims/contextual_labels/0"
+        }
+      },
+      "context_candidate_records": [],
+      "applied_as_instance_fact_to": [],
+      "scope": "SOURCE_RULE_NOT_INSTANCE_ASSERTION",
+      "actual_outcome_validated": false
+    },
+    {
+      "id": "CY-2708-LABEL-RULE-2",
+      "native_clause": {
+        "value": {
+          "electronic_line_id": "537",
+          "context": "课见鬼贼",
+          "condition": "六处无生我之神",
+          "source_label": "鬼"
+        },
+        "source_ref": {
+          "input": "F08",
+          "pointer": "/cuiyan_claims/contextual_labels/1"
+        }
+      },
+      "context_candidate_records": [],
+      "applied_as_instance_fact_to": [],
+      "scope": "SOURCE_RULE_NOT_INSTANCE_ASSERTION",
+      "actual_outcome_validated": false
+    },
+    {
+      "id": "CY-2710-fan_zhan_yi_tong",
+      "native_clause": {
+        "value": {
+          "line_id": "518",
+          "near_context": "支神助财丁卯例之后、天将助财格名之前",
+          "reading_status": "LOCAL_ANTECEDENT_SUPPORTED_FULL_PREDICATE_AND_WIDER_SCOPE_UNRESOLVED",
+          "all_topics_favorable_asserted": false
+        },
+        "source_ref": {
+          "input": "F10",
+          "pointer": "/condition_scope/fan_zhan_yi_tong"
+        }
+      },
+      "context_candidate_records": [
+        "CY-2710-01"
+      ],
+      "applied_as_instance_fact_to": [],
+      "scope": "LOCAL_ANTECEDENT_CANDIDATE_WIDER_SCOPE_UNRESOLVED",
+      "actual_outcome_validated": false
+    },
+    {
+      "id": "CY-2710-wealth_topic",
+      "native_clause": {
+        "value": {
+          "line_id": "521",
+          "source_anchor": "求才",
+          "editorial_topic_label": "求财类",
+          "label_is_raw_text_replacement": false,
+          "source_evaluation": "大宜",
+          "near_context": "天将助财六丙日组例",
+          "night_condition_in_same_example": true
+        },
+        "source_ref": {
+          "input": "F10",
+          "pointer": "/condition_scope/wealth_topic"
+        }
+      },
+      "context_candidate_records": [
+        "CY-2710-02"
+      ],
+      "applied_as_instance_fact_to": [],
+      "scope": "LOCAL_ANTECEDENT_CANDIDATE_WIDER_SCOPE_UNRESOLVED",
+      "actual_outcome_validated": false
+    },
+    {
+      "id": "CY-2710-illness_topic",
+      "native_clause": {
+        "value": {
+          "line_id": "522",
+          "source_anchor": "占病",
+          "source_evaluation": "凶",
+          "near_context": "天将助财例后的条件句",
+          "wider_antecedent_scope": "UNRESOLVED",
+          "not_a_real_world_outcome_prediction": true
+        },
+        "source_ref": {
+          "input": "F10",
+          "pointer": "/condition_scope/illness_topic"
+        }
+      },
+      "context_candidate_records": [
+        "CY-2710-02"
+      ],
+      "applied_as_instance_fact_to": [],
+      "scope": "LOCAL_ANTECEDENT_CANDIDATE_WIDER_SCOPE_UNRESOLVED",
+      "actual_outcome_validated": false
+    }
+  ],
+  "inherited_source_contexts": {
+    "F08": {
+      "source_id": {
+        "value": "DLR-SRC-0007",
+        "source_ref": {
+          "input": "F08",
+          "pointer": "/evidence/cuiyan/source_id"
+        }
+      },
+      "witness_id": {
+        "value": "DLR-WIT-5669",
+        "source_ref": {
+          "input": "F08",
+          "pointer": "/evidence/cuiyan/new_witness"
+        }
+      },
+      "grade": {
+        "value": "ELECTRONIC_TEXT_AND_PUBLIC_ROUTER_DATA_NOT_TARGET_FACSIMILE",
+        "source_ref": {
+          "input": "F08",
+          "pointer": "/evidence/cuiyan/evidence_grade"
+        }
+      },
+      "stored_provenance_ref": {
+        "input": "F08",
+        "pointer": "/evidence/cuiyan"
+      }
+    },
+    "F09": {
+      "source_id": {
+        "value": "DLR-SRC-0007",
+        "source_ref": {
+          "input": "F09",
+          "pointer": "/source_evidence/cuiyan/source_id"
+        }
+      },
+      "witness_id": {
+        "value": "DLR-WIT-5670",
+        "source_ref": {
+          "input": "F09",
+          "pointer": "/source_evidence/cuiyan/witness_id"
+        }
+      },
+      "grade": {
+        "value": "ELECTRONIC_TEXT_AND_PUBLIC_ROUTER_DATA_NOT_TARGET_FACSIMILE",
+        "source_ref": {
+          "input": "F09",
+          "pointer": "/source_evidence/cuiyan/grade"
+        }
+      },
+      "stored_provenance_ref": {
+        "input": "F09",
+        "pointer": "/source_evidence/cuiyan"
+      }
+    },
+    "F10": {
+      "source_id": {
+        "value": "DLR-SRC-0007",
+        "source_ref": {
+          "input": "F10",
+          "pointer": "/source_evidence/source_id"
+        }
+      },
+      "witness_id": {
+        "value": "DLR-WIT-5671",
+        "source_ref": {
+          "input": "F10",
+          "pointer": "/source_evidence/witness_id"
+        }
+      },
+      "grade": {
+        "value": "ELECTRONIC_TEXT_AND_PUBLIC_ROUTER_DATA_NOT_TARGET_FACSIMILE",
+        "source_ref": {
+          "input": "F10",
+          "pointer": "/source_evidence/grade"
+        }
+      },
+      "stored_provenance_ref": {
+        "input": "F10",
+        "pointer": "/source_evidence"
+      }
+    },
+    "TY_COMMENTARY": {
+      "source_id": {
+        "value": "DLR-SRC-0024",
+        "source_ref": {
+          "input": "F09",
+          "pointer": "/source_evidence/tanyuan/source_id"
+        }
+      },
+      "witness_id": {
+        "value": "DLR-WIT-5658",
+        "source_ref": {
+          "input": "F09",
+          "pointer": "/source_evidence/tanyuan/witness_id"
+        }
+      },
+      "stored_provenance_ref": {
+        "input": "F09",
+        "pointer": "/source_evidence/tanyuan"
+      },
+      "current_original_image_reviewed": false
+    }
+  },
+  "control_categories": [
+    {
+      "id": "K01",
+      "title": "主体、题目与关系前提分别保留",
+      "research_constraint": "配对和背景前提不能删项、补项，位置提示不能无说明变成后句的全称必要条件。",
+      "programmatically_checkable_if_explicitly_encoded": [
+        "分别保留主体、题目、关系背景和位置资料的值与证据状态。",
+        "可检查缺项未被输出成已报值、原配对的两个字段未被合并成单一身份标签。"
+      ],
+      "requires_documentary_semantic_review": [
+        "主体与题目是否构成原文配对、关系背景的作用域、位置提示与后句之间是否存在必要条件关系。",
+        "伤官煞段保留有官者及常人课传有鬼等条件，不能由术语自行补逐干阴阳细分。"
+      ],
+      "structural_pass_settles_textual_meaning": false,
+      "primary_member_count": 5
+    },
+    {
+      "id": "K02",
+      "title": "开放类属、重点和解释参照不封闭化",
+      "research_constraint": "之类、大为要紧及同章解释参照不自动成为封闭名单、排他位置域或明示跨书回指。",
+      "programmatically_checkable_if_explicitly_encoded": [
+        "保留开放标记、未判类属、非排他标记及是否明示回指等字段。",
+        "可检查跨书列项未在无来源映射的情况下被替换、未把未审类比编码为确定的余。"
+      ],
+      "requires_documentary_semantic_review": [
+        "之类的扩张标准、重点措辞的实际范围、同章六处与相关句的回指强度。"
+      ],
+      "structural_pass_settles_textual_meaning": false,
+      "primary_member_count": 2
+    },
+    {
+      "id": "K03",
+      "title": "外层否定与内嵌说法分层",
+      "research_constraint": "不得谓之下的复合说法不能摘成作者的独立肯定，也不能机械翻成相反全称断言。",
+      "programmatically_checkable_if_explicitly_encoded": [
+        "外层操作词、内嵌说法、整理标点和编辑括号分别存储。",
+        "可检查引文没有无标记删除外层操作词，作者立场字段未与内嵌语句混列。"
+      ],
+      "requires_documentary_semantic_review": [
+        "古文否定所辖范围、说法层级及其可支持的命题强度；不强制为精确真值函数。"
+      ],
+      "structural_pass_settles_textual_meaning": false,
+      "primary_member_count": 1
+    },
+    {
+      "id": "K04",
+      "title": "参照、位置与模型区分力分开",
+      "research_constraint": "所在位置不直接决定六亲参照；多个候选在例中相合只说明该例不能区分。",
+      "programmatically_checkable_if_explicitly_encoded": [
+        "参照对象ID、所见对象ID和所在位置字段分别保留。",
+        "给定已声明元素模型后可核对候选结果是否相同，并保留比较候选域；该计算不判定作者采用哪个候选。"
+      ],
+      "requires_documentary_semantic_review": [
+        "本段我或财爻所指的参照、例证可区分哪些候选，以及是否允许外推。"
+      ],
+      "structural_pass_settles_textual_meaning": false,
+      "primary_member_count": 4
+    },
+    {
+      "id": "K05",
+      "title": "对象身份与层级不合并",
+      "research_constraint": "日支、支上神、所乘天将和天将群等对象分别绑定；同元素不等于同对象。",
+      "programmatically_checkable_if_explicitly_encoded": [
+        "对象命名空间及稳定ID可检查唯一性；位置对象、支神、天将字段不应共用一个无类型ID。",
+        "可检查化神关系是否仍指向本段所乘天将对象，未删掉比肩发用条件。"
+      ],
+      "requires_documentary_semantic_review": [
+        "原文的对象实际绑定、所乘天将语句的局部范围，不能靠字段类型证明全位置通用释义。"
+      ],
+      "structural_pass_settles_textual_meaning": false,
+      "primary_member_count": 3
+    },
+    {
+      "id": "K06",
+      "title": "有向关系及多级路径不混边",
+      "research_constraint": "每条边保留起点、终点和方向；局生财不等于生日干，连续相生不自动成为同一关系。",
+      "programmatically_checkable_if_explicitly_encoded": [
+        "有向边端点和关系枚举可检查完整性；在已声明模型内可复核各条已有边。",
+        "禁止在投影时把路径中间边端点静默替换为日干或把两条边折叠成未经声明的新边。"
+      ],
+      "requires_documentary_semantic_review": [
+        "原文助生的施受对象、我字指代和关系命名；验算正确不使跨书术语自动成立。"
+      ],
+      "structural_pass_settles_textual_meaning": false,
+      "primary_member_count": 3
+    },
+    {
+      "id": "K07",
+      "title": "关系事实与取用评价分别登记",
+      "research_constraint": "不按脱气取用不等于日干生局关系不存在；关系层和评价层不得互相覆盖。",
+      "programmatically_checkable_if_explicitly_encoded": [
+        "关系记录与取用指示分别字段化，引用同一段也不共享可互相改写的值。",
+        "可检查评价记录没有删除既存边或把边的方向改成评价标签。"
+      ],
+      "requires_documentary_semantic_review": [
+        "勿作脱气言的文本用途、适用条件及其与关系事实的区别。"
+      ],
+      "structural_pass_settles_textual_meaning": false,
+      "primary_member_count": 1
+    },
+    {
+      "id": "K08",
+      "title": "整体属性不无条件下放成员",
+      "research_constraint": "通常金局关联、源文整体作财和各支本来元素分别保存；土神助整体不等于土逐支相生。",
+      "programmatically_checkable_if_explicitly_encoded": [
+        "群体节点、成员节点和成员元素分存；整体属性不可仅因成员关系复制到每个成员。",
+        "已声明正五行模型内可检查成员边，但应保留其不是实际排将映射的状态。"
+      ],
+      "requires_documentary_semantic_review": [
+        "源文对整体的谓词与通常三合关联解释模型的关系；计算不证明实际合化或逐将搭乘。"
+      ],
+      "structural_pass_settles_textual_meaning": false,
+      "primary_member_count": 2
+    },
+    {
+      "id": "K09",
+      "title": "原序不等于已核配对",
+      "research_constraint": "两组原序可保存为候选解释的依据，不能直接生成已核逐位配对，也不能仅因缺箭头断定候选错误。",
+      "programmatically_checkable_if_explicitly_encoded": [
+        "原序数组与显式配对表、配对审核状态分开。",
+        "可检查没有将两个数组自动zip后标为原文明载或已核配置。"
+      ],
+      "requires_documentary_semantic_review": [
+        "贵勾常与酉丑巳是否按顺序配对，仍需文本或排将证据；未核不等于已否定。"
+      ],
+      "structural_pass_settles_textual_meaning": false,
+      "primary_member_count": 1
+    },
+    {
+      "id": "K10",
+      "title": "原称与局部语境保持",
+      "research_constraint": "同词不保证同义、同关系不保证同称；保留原称而不建立跨书强制同义字典。",
+      "programmatically_checkable_if_explicitly_encoded": [
+        "原称、编辑主题标签、来源语境和候选对应分别存储；原称可逐字核对源字段。",
+        "可检查马载印绶未无标记归一成所有位置的生我字段，伤食、比劫、比肩、兄弟、化才爻等未被覆盖。"
+      ],
+      "requires_documentary_semantic_review": [
+        "同词的局部含义、不同称谓是否可比较以及比较所限的对象域。"
+      ],
+      "structural_pass_settles_textual_meaning": false,
+      "primary_member_count": 2
+    },
+    {
+      "id": "K11",
+      "title": "事类、回指和跨段继承受限",
+      "research_constraint": "求财或求才、占病及凡占亦同分别保留就近语境，不因平台同段或邻近而自动共享评价。",
+      "programmatically_checkable_if_explicitly_encoded": [
+        "每条评价绑定来源位置、题目、背景及回指审核状态。",
+        "可检查平台paragraphId与语义作用域字段分离，旧514规则不因邻接自动复制。"
+      ],
+      "requires_documentary_semantic_review": [
+        "凡占亦同的完整谓语、更广回指范围及占病条件的归属；传统文字评价不能认证现实效验。"
+      ],
+      "structural_pass_settles_textual_meaning": false,
+      "primary_member_count": 3
+    },
+    {
+      "id": "K12",
+      "title": "电子记录、原字与版式证据分层",
+      "research_constraint": "保留电子行、类型及疑损原字；平台记录存在、正文抽取缺失和纸本版式不是同一事实。",
+      "programmatically_checkable_if_explicitly_encoded": [
+        "原字、lineType、行号、内容哈希、抽取层及目标原影核验状态可分别留存并比较。",
+        "可检查财/才、贵勾常、单字日等没有无标记替换，数字类型未被直接重命名为已核纸本旁注。"
+      ],
+      "requires_documentary_semantic_review": [
+        "疑损读法、原书版式、作者身份与赞否立场；电子结构校验不能代替这些裁定。"
+      ],
+      "structural_pass_settles_textual_meaning": false,
+      "primary_member_count": 3
+    },
+    {
+      "id": "K13",
+      "title": "资料状态、派生状态和实例化状态分开",
+      "research_constraint": "未明载、明载不存在、可派生未算、规则未核和未实例化不得合并成空值即否或不可推导。",
+      "programmatically_checkable_if_explicitly_encoded": [
+        "用独立状态字段保留源文给定性、计算完成性、规则核验及实例具体程度；可检查状态与现有值一致。",
+        "六丙未选日支不生成具体课盘；丁卯例卯/辰支位允许声明盘面约定后的派生候选，寄宫不强作该派生的必要依赖。"
+      ],
+      "requires_documentary_semantic_review": [
+        "哪些派生规则适用及已给材料是否足够；夜占已给也不等于天将逐位配置已核。"
+      ],
+      "structural_pass_settles_textual_meaning": false,
+      "primary_member_count": 3
+    },
+    {
+      "id": "K14",
+      "title": "局部例证、检索域和全体命题分开",
+      "research_constraint": "两例用语不裁整张逐干表；保存文本中的指定词面零命中不等于全书无概念。",
+      "programmatically_checkable_if_explicitly_encoded": [
+        "记录检索文本范围、字串、拼接方式、命中数与例证数量；范围字段不可在后续投影中丢失。",
+        "保留图7绑定未裁及目标原影状态，不把新用例自动扩展为原表全体逐干映射。"
+      ],
+      "requires_documentary_semantic_review": [
+        "有限用例支持哪种解释、是否具有全表区分力；词面检索不裁近义叙述或未检纸叶。"
+      ],
+      "structural_pass_settles_textual_meaning": false,
+      "primary_member_count": 2
+    }
+  ],
+  "control_crosswalk": [
+    {
+      "qualified_key": "SESSION-2708:SEM-2708-01",
+      "original_id": "SEM-2708-01",
+      "source_ref": {
+        "input": "C08",
+        "pointer": "/controls/0"
+      },
+      "primary_category": "K01",
+      "related_categories": [],
+      "meaning_settled_by_structure": false
+    },
+    {
+      "qualified_key": "SESSION-2708:SEM-2708-02",
+      "original_id": "SEM-2708-02",
+      "source_ref": {
+        "input": "C08",
+        "pointer": "/controls/1"
+      },
+      "primary_category": "K01",
+      "related_categories": [
+        "K13"
+      ],
+      "meaning_settled_by_structure": false
+    },
+    {
+      "qualified_key": "SESSION-2708:SEM-2708-03",
+      "original_id": "SEM-2708-03",
+      "source_ref": {
+        "input": "C08",
+        "pointer": "/controls/2"
+      },
+      "primary_category": "K01",
+      "related_categories": [
+        "K11"
+      ],
+      "meaning_settled_by_structure": false
+    },
+    {
+      "qualified_key": "SESSION-2708:SEM-2708-04",
+      "original_id": "SEM-2708-04",
+      "source_ref": {
+        "input": "C08",
+        "pointer": "/controls/3"
+      },
+      "primary_category": "K01",
+      "related_categories": [
+        "K02",
+        "K13"
+      ],
+      "meaning_settled_by_structure": false
+    },
+    {
+      "qualified_key": "SESSION-2708:SEM-2708-05",
+      "original_id": "SEM-2708-05",
+      "source_ref": {
+        "input": "C08",
+        "pointer": "/controls/4"
+      },
+      "primary_category": "K02",
+      "related_categories": [
+        "K13"
+      ],
+      "meaning_settled_by_structure": false
+    },
+    {
+      "qualified_key": "SESSION-2708:SEM-2708-06",
+      "original_id": "SEM-2708-06",
+      "source_ref": {
+        "input": "C08",
+        "pointer": "/controls/5"
+      },
+      "primary_category": "K03",
+      "related_categories": [],
+      "meaning_settled_by_structure": false
+    },
+    {
+      "qualified_key": "SESSION-2708:SEM-2708-07",
+      "original_id": "SEM-2708-07",
+      "source_ref": {
+        "input": "C08",
+        "pointer": "/controls/6"
+      },
+      "primary_category": "K13",
+      "related_categories": [
+        "K01"
+      ],
+      "meaning_settled_by_structure": false
+    },
+    {
+      "qualified_key": "SESSION-2708:SEM-2708-08",
+      "original_id": "SEM-2708-08",
+      "source_ref": {
+        "input": "C08",
+        "pointer": "/controls/7"
+      },
+      "primary_category": "K04",
+      "related_categories": [
+        "K14"
+      ],
+      "meaning_settled_by_structure": false
+    },
+    {
+      "qualified_key": "SESSION-2708:SEM-2708-09",
+      "original_id": "SEM-2708-09",
+      "source_ref": {
+        "input": "C08",
+        "pointer": "/controls/8"
+      },
+      "primary_category": "K12",
+      "related_categories": [
+        "K14"
+      ],
+      "meaning_settled_by_structure": false
+    },
+    {
+      "qualified_key": "SESSION-2708:SEM-2708-10",
+      "original_id": "SEM-2708-10",
+      "source_ref": {
+        "input": "C08",
+        "pointer": "/controls/9"
+      },
+      "primary_category": "K02",
+      "related_categories": [
+        "K14",
+        "K10"
+      ],
+      "meaning_settled_by_structure": false
+    },
+    {
+      "qualified_key": "SESSION-2708:SEM-2708-11",
+      "original_id": "SEM-2708-11",
+      "source_ref": {
+        "input": "C08",
+        "pointer": "/controls/10"
+      },
+      "primary_category": "K14",
+      "related_categories": [
+        "K04",
+        "K12"
+      ],
+      "meaning_settled_by_structure": false
+    },
+    {
+      "qualified_key": "SESSION-2709:C01",
+      "original_id": "C01",
+      "source_ref": {
+        "input": "F09",
+        "pointer": "/semantic_controls/0"
+      },
+      "primary_category": "K04",
+      "related_categories": [],
+      "meaning_settled_by_structure": false
+    },
+    {
+      "qualified_key": "SESSION-2709:C02",
+      "original_id": "C02",
+      "source_ref": {
+        "input": "F09",
+        "pointer": "/semantic_controls/1"
+      },
+      "primary_category": "K04",
+      "related_categories": [
+        "K14"
+      ],
+      "meaning_settled_by_structure": false
+    },
+    {
+      "qualified_key": "SESSION-2709:C03",
+      "original_id": "C03",
+      "source_ref": {
+        "input": "F09",
+        "pointer": "/semantic_controls/2"
+      },
+      "primary_category": "K06",
+      "related_categories": [
+        "K05"
+      ],
+      "meaning_settled_by_structure": false
+    },
+    {
+      "qualified_key": "SESSION-2709:C04",
+      "original_id": "C04",
+      "source_ref": {
+        "input": "F09",
+        "pointer": "/semantic_controls/3"
+      },
+      "primary_category": "K06",
+      "related_categories": [],
+      "meaning_settled_by_structure": false
+    },
+    {
+      "qualified_key": "SESSION-2709:C05",
+      "original_id": "C05",
+      "source_ref": {
+        "input": "F09",
+        "pointer": "/semantic_controls/4"
+      },
+      "primary_category": "K07",
+      "related_categories": [
+        "K11"
+      ],
+      "meaning_settled_by_structure": false
+    },
+    {
+      "qualified_key": "SESSION-2709:C06",
+      "original_id": "C06",
+      "source_ref": {
+        "input": "F09",
+        "pointer": "/semantic_controls/5"
+      },
+      "primary_category": "K11",
+      "related_categories": [],
+      "meaning_settled_by_structure": false
+    },
+    {
+      "qualified_key": "SESSION-2709:C07",
+      "original_id": "C07",
+      "source_ref": {
+        "input": "F09",
+        "pointer": "/semantic_controls/6"
+      },
+      "primary_category": "K10",
+      "related_categories": [
+        "K05"
+      ],
+      "meaning_settled_by_structure": false
+    },
+    {
+      "qualified_key": "SESSION-2709:C08",
+      "original_id": "C08",
+      "source_ref": {
+        "input": "F09",
+        "pointer": "/semantic_controls/7"
+      },
+      "primary_category": "K01",
+      "related_categories": [
+        "K10",
+        "K14"
+      ],
+      "meaning_settled_by_structure": false
+    },
+    {
+      "qualified_key": "SESSION-2709:C09",
+      "original_id": "C09",
+      "source_ref": {
+        "input": "F09",
+        "pointer": "/semantic_controls/8"
+      },
+      "primary_category": "K05",
+      "related_categories": [
+        "K01",
+        "K10"
+      ],
+      "meaning_settled_by_structure": false
+    },
+    {
+      "qualified_key": "SESSION-2709:C10",
+      "original_id": "C10",
+      "source_ref": {
+        "input": "F09",
+        "pointer": "/semantic_controls/9"
+      },
+      "primary_category": "K10",
+      "related_categories": [],
+      "meaning_settled_by_structure": false
+    },
+    {
+      "qualified_key": "SESSION-2709:C11",
+      "original_id": "C11",
+      "source_ref": {
+        "input": "F09",
+        "pointer": "/semantic_controls/10"
+      },
+      "primary_category": "K12",
+      "related_categories": [],
+      "meaning_settled_by_structure": false
+    },
+    {
+      "qualified_key": "SESSION-2709:C12",
+      "original_id": "C12",
+      "source_ref": {
+        "input": "F09",
+        "pointer": "/semantic_controls/11"
+      },
+      "primary_category": "K14",
+      "related_categories": [
+        "K12"
+      ],
+      "meaning_settled_by_structure": false
+    },
+    {
+      "qualified_key": "SESSION-2710:C01",
+      "original_id": "C01",
+      "source_ref": {
+        "input": "F10",
+        "pointer": "/semantic_controls/0"
+      },
+      "primary_category": "K11",
+      "related_categories": [
+        "K02",
+        "K12"
+      ],
+      "meaning_settled_by_structure": false
+    },
+    {
+      "qualified_key": "SESSION-2710:C02",
+      "original_id": "C02",
+      "source_ref": {
+        "input": "F10",
+        "pointer": "/semantic_controls/1"
+      },
+      "primary_category": "K04",
+      "related_categories": [
+        "K05"
+      ],
+      "meaning_settled_by_structure": false
+    },
+    {
+      "qualified_key": "SESSION-2710:C03",
+      "original_id": "C03",
+      "source_ref": {
+        "input": "F10",
+        "pointer": "/semantic_controls/2"
+      },
+      "primary_category": "K05",
+      "related_categories": [
+        "K06"
+      ],
+      "meaning_settled_by_structure": false
+    },
+    {
+      "qualified_key": "SESSION-2710:C04",
+      "original_id": "C04",
+      "source_ref": {
+        "input": "F10",
+        "pointer": "/semantic_controls/3"
+      },
+      "primary_category": "K05",
+      "related_categories": [],
+      "meaning_settled_by_structure": false
+    },
+    {
+      "qualified_key": "SESSION-2710:C05",
+      "original_id": "C05",
+      "source_ref": {
+        "input": "F10",
+        "pointer": "/semantic_controls/4"
+      },
+      "primary_category": "K08",
+      "related_categories": [
+        "K06"
+      ],
+      "meaning_settled_by_structure": false
+    },
+    {
+      "qualified_key": "SESSION-2710:C06",
+      "original_id": "C06",
+      "source_ref": {
+        "input": "F10",
+        "pointer": "/semantic_controls/5"
+      },
+      "primary_category": "K08",
+      "related_categories": [
+        "K09"
+      ],
+      "meaning_settled_by_structure": false
+    },
+    {
+      "qualified_key": "SESSION-2710:C07",
+      "original_id": "C07",
+      "source_ref": {
+        "input": "F10",
+        "pointer": "/semantic_controls/6"
+      },
+      "primary_category": "K09",
+      "related_categories": [
+        "K13"
+      ],
+      "meaning_settled_by_structure": false
+    },
+    {
+      "qualified_key": "SESSION-2710:C08",
+      "original_id": "C08",
+      "source_ref": {
+        "input": "F10",
+        "pointer": "/semantic_controls/7"
+      },
+      "primary_category": "K13",
+      "related_categories": [],
+      "meaning_settled_by_structure": false
+    },
+    {
+      "qualified_key": "SESSION-2710:C09",
+      "original_id": "C09",
+      "source_ref": {
+        "input": "F10",
+        "pointer": "/semantic_controls/8"
+      },
+      "primary_category": "K11",
+      "related_categories": [
+        "K07"
+      ],
+      "meaning_settled_by_structure": false
+    },
+    {
+      "qualified_key": "SESSION-2710:C10",
+      "original_id": "C10",
+      "source_ref": {
+        "input": "F10",
+        "pointer": "/semantic_controls/9"
+      },
+      "primary_category": "K06",
+      "related_categories": [
+        "K10"
+      ],
+      "meaning_settled_by_structure": false
+    },
+    {
+      "qualified_key": "SESSION-2710:C11",
+      "original_id": "C11",
+      "source_ref": {
+        "input": "F10",
+        "pointer": "/semantic_controls/10"
+      },
+      "primary_category": "K13",
+      "related_categories": [
+        "K14"
+      ],
+      "meaning_settled_by_structure": false
+    },
+    {
+      "qualified_key": "SESSION-2710:C12",
+      "original_id": "C12",
+      "source_ref": {
+        "input": "F10",
+        "pointer": "/semantic_controls/11"
+      },
+      "primary_category": "K12",
+      "related_categories": [],
+      "meaning_settled_by_structure": false
+    }
+  ],
+  "manual_review_refs": [
+    {
+      "input": "F08",
+      "pointer": "/tanyuan_commentary/negation_scope"
+    },
+    {
+      "input": "F08",
+      "pointer": "/tanyuan_commentary/open_class_marker"
+    },
+    {
+      "input": "F08",
+      "pointer": "/cuiyan_claims/six_places_reference"
+    },
+    {
+      "input": "F08",
+      "pointer": "/cuiyan_claims/special_line_candidate"
+    },
+    {
+      "input": "F09",
+      "pointer": "/independent_review/corrections_applied"
+    },
+    {
+      "input": "F10",
+      "pointer": "/independent_review/correction"
+    }
+  ],
+  "mutations": [
+    {
+      "id": "N01",
+      "description": "改动一个输入摘要",
+      "operation": "replace",
+      "pointer": "/input_manifest/F08/sha256",
+      "before": "48d447c287ef1ff6befe75b0aa24bdadb7c12133307d299236100558b2cf0392",
+      "after": "0000000000000000000000000000000000000000000000000000000000000000",
+      "expected_error_codes": [
+        "M01"
+      ],
+      "new_source_example": false
+    },
+    {
+      "id": "N02",
+      "description": "把原称伤食改成食伤",
+      "operation": "replace",
+      "pointer": "/term_uses/2/raw_term/value",
+      "before": "伤食",
+      "after": "食伤",
+      "expected_error_codes": [
+        "M02"
+      ],
+      "new_source_example": false
+    },
+    {
+      "id": "N03",
+      "description": "把壬戌例午的位置改成干上",
+      "operation": "replace",
+      "pointer": "/records/3/positions/0/slot",
+      "before": "支上",
+      "after": "干上",
+      "expected_error_codes": [
+        "M03"
+      ],
+      "new_source_example": false
+    },
+    {
+      "id": "N04",
+      "description": "把丁卯支上神对象改成日支种类",
+      "operation": "replace",
+      "pointer": "/records/4/objects/branch_upper/kind",
+      "before": "BRANCH_SPIRIT",
+      "after": "DAY_BRANCH",
+      "expected_error_codes": [
+        "M03"
+      ],
+      "new_source_example": false
+    },
+    {
+      "id": "N05",
+      "description": "未报告救神被改成明确无救",
+      "operation": "replace",
+      "pointer": "/records/0/fields/rescue/source_state",
+      "before": "NOT_REPORTED",
+      "after": "EXPLICITLY_REPORTED_ABSENT",
+      "expected_error_codes": [
+        "M07"
+      ],
+      "new_source_example": false
+    },
+    {
+      "id": "N06",
+      "description": "未算旬空被标为已有计算结果",
+      "operation": "replace",
+      "pointer": "/records/2/fields/void_status/calculation_state",
+      "before": "NOT_COMPUTED",
+      "after": "REUSED_PRIOR_RESULT",
+      "expected_error_codes": [
+        "M07"
+      ],
+      "new_source_example": false
+    },
+    {
+      "id": "N07",
+      "description": "把整体财的判定下放所有成员",
+      "operation": "replace",
+      "pointer": "/records/5/native_conclusions/value/all_individual_branches_are_day_wealth",
+      "before": false,
+      "after": true,
+      "expected_error_codes": [
+        "M06"
+      ],
+      "new_source_example": false
+    },
+    {
+      "id": "N08",
+      "description": "三传成员列表重复同一对象",
+      "operation": "replace",
+      "pointer": "/records/5/objects/transmission_group/members/1",
+      "before": "transmission_2",
+      "after": "transmission_1",
+      "expected_error_codes": [
+        "M04"
+      ],
+      "new_source_example": false
+    },
+    {
+      "id": "N09",
+      "description": "已给夜占被记成未报告",
+      "operation": "replace",
+      "pointer": "/records/5/fields/day_night/source_state",
+      "before": "REPORTED",
+      "after": "NOT_REPORTED",
+      "expected_error_codes": [
+        "M07"
+      ],
+      "new_source_example": false
+    },
+    {
+      "id": "N10",
+      "description": "给六丙日组任选日支",
+      "operation": "replace",
+      "pointer": "/records/5/fields/specific_day_branch/reported_value",
+      "before": null,
+      "after": "申",
+      "expected_error_codes": [
+        "M08"
+      ],
+      "new_source_example": false
+    },
+    {
+      "id": "N11",
+      "description": "按列表填入已得传位配将",
+      "operation": "replace",
+      "pointer": "/records/5/fields/general_assignment/research_value",
+      "before": null,
+      "after": [
+        [
+          "贵",
+          "酉"
+        ],
+        [
+          "勾",
+          "丑"
+        ],
+        [
+          "常",
+          "巳"
+        ]
+      ],
+      "expected_error_codes": [
+        "M08"
+      ],
+      "new_source_example": false
+    },
+    {
+      "id": "N12",
+      "description": "把占病条件跨接上一包财例",
+      "operation": "replace",
+      "pointer": "/condition_uses/4/context_candidate_records",
+      "before": [
+        "CY-2710-02"
+      ],
+      "after": [
+        "CY-2709-01"
+      ],
+      "expected_error_codes": [
+        "M09"
+      ],
+      "new_source_example": false
+    },
+    {
+      "id": "N13",
+      "description": "综合记录被升级为本轮看过原页",
+      "operation": "replace",
+      "pointer": "/records/0/original_page_reviewed_this_package",
+      "before": false,
+      "after": true,
+      "expected_error_codes": [
+        "M10"
+      ],
+      "new_source_example": false
+    },
+    {
+      "id": "N14",
+      "description": "有限参照结论被升级为全书",
+      "operation": "replace",
+      "pointer": "/records/3/reference_scope/scope",
+      "before": "THIS_RECORD_DECLARED_COMPARISON",
+      "after": "WHOLE_BOOK",
+      "expected_error_codes": [
+        "M05"
+      ],
+      "new_source_example": false
+    },
+    {
+      "id": "N15",
+      "description": "漏掉一条旧阅读控制",
+      "operation": "remove",
+      "pointer": "/control_crosswalk/34",
+      "before": {
+        "qualified_key": "SESSION-2710:C12",
+        "original_id": "C12",
+        "source_ref": {
+          "input": "F10",
+          "pointer": "/semantic_controls/11"
+        },
+        "primary_category": "K12",
+        "related_categories": [],
+        "meaning_settled_by_structure": false
+      },
+      "expected_error_codes": [
+        "M11"
+      ],
+      "new_source_example": false
+    },
+    {
+      "id": "N16",
+      "description": "将场景印绶设成通用生我别名",
+      "operation": "replace",
+      "pointer": "/term_uses/4/global_canonical_alias",
+      "before": null,
+      "after": "生我",
+      "expected_error_codes": [
+        "M12"
+      ],
+      "new_source_example": false
+    }
+  ],
+  "review_status": "COMPLETE_WITHIN_BOUNDED_STRUCTURE_AND_INDEPENDENT_REVIEW",
+  "verification": {
+    "status": "PASS_WITHIN_DECLARED_STRUCTURE_AND_MUTATION_SCOPE",
+    "date": "2026-12-25",
+    "implementations": {
+      "python": {
+        "validator_path": "study/research/relation-contract-2711-r1.py",
+        "validator_sha256": "5d3b180b2f742907465860ba1ea34e9076dd9eec16fdde1a3f5da560e474d738",
+        "command_from_repository_root": [
+          "python",
+          "study/research/relation-contract-2711-r1.py"
+        ],
+        "stdout_sha256": "dec687457ff5949f4725246ce43d9bc1eecb2f3c4a9addd177da1f8cb3372af6",
+        "actual_output": {
+          "schema": "DALIUREN-RELATION-CONTRACT-CHECK-2711-R1",
+          "baseline_valid": true,
+          "baseline_error_codes": [],
+          "mutation_results": [
+            {
+              "id": "N01",
+              "rejected": true,
+              "expected_detected": true,
+              "error_codes": [
+                "M01"
+              ]
+            },
+            {
+              "id": "N02",
+              "rejected": true,
+              "expected_detected": true,
+              "error_codes": [
+                "M02"
+              ]
+            },
+            {
+              "id": "N03",
+              "rejected": true,
+              "expected_detected": true,
+              "error_codes": [
+                "M03"
+              ]
+            },
+            {
+              "id": "N04",
+              "rejected": true,
+              "expected_detected": true,
+              "error_codes": [
+                "M03"
+              ]
+            },
+            {
+              "id": "N05",
+              "rejected": true,
+              "expected_detected": true,
+              "error_codes": [
+                "M07"
+              ]
+            },
+            {
+              "id": "N06",
+              "rejected": true,
+              "expected_detected": true,
+              "error_codes": [
+                "M07"
+              ]
+            },
+            {
+              "id": "N07",
+              "rejected": true,
+              "expected_detected": true,
+              "error_codes": [
+                "M06"
+              ]
+            },
+            {
+              "id": "N08",
+              "rejected": true,
+              "expected_detected": true,
+              "error_codes": [
+                "M04"
+              ]
+            },
+            {
+              "id": "N09",
+              "rejected": true,
+              "expected_detected": true,
+              "error_codes": [
+                "M07"
+              ]
+            },
+            {
+              "id": "N10",
+              "rejected": true,
+              "expected_detected": true,
+              "error_codes": [
+                "M07",
+                "M08"
+              ]
+            },
+            {
+              "id": "N11",
+              "rejected": true,
+              "expected_detected": true,
+              "error_codes": [
+                "M07",
+                "M08"
+              ]
+            },
+            {
+              "id": "N12",
+              "rejected": true,
+              "expected_detected": true,
+              "error_codes": [
+                "M09"
+              ]
+            },
+            {
+              "id": "N13",
+              "rejected": true,
+              "expected_detected": true,
+              "error_codes": [
+                "M10"
+              ]
+            },
+            {
+              "id": "N14",
+              "rejected": true,
+              "expected_detected": true,
+              "error_codes": [
+                "M05"
+              ]
+            },
+            {
+              "id": "N15",
+              "rejected": true,
+              "expected_detected": true,
+              "error_codes": [
+                "M11"
+              ]
+            },
+            {
+              "id": "N16",
+              "rejected": true,
+              "expected_detected": true,
+              "error_codes": [
+                "M12"
+              ]
+            }
+          ],
+          "verification_passed": true,
+          "scope": {
+            "source_records": 6,
+            "prior_result_counts": [
+              4,
+              8,
+              13
+            ],
+            "old_controls": 35,
+            "categories": 14,
+            "new_relation_calculations": 0,
+            "new_original_reviews": 0,
+            "textual_meaning_adjudicated": false
+          }
+        }
+      },
+      "javascript": {
+        "validator_path": "study/research/relation-contract-2711-r1.mjs",
+        "validator_sha256": "65bfbbcc7ce022015ff873d75d6fcae6d3c65e8ad3d900fa612b68ba4edff1b5",
+        "command_from_repository_root": [
+          "node",
+          "study/research/relation-contract-2711-r1.mjs"
+        ],
+        "stdout_sha256": "4cba07c8885afccdd37250ea5b2e0c74e6df61d32ed4bf013e70fc2daf5ab68b",
+        "actual_output": {
+          "schema": "DALIUREN-RELATION-CONTRACT-2711-INDEPENDENT-VALIDATION-R1",
+          "baseline_valid": true,
+          "baseline_error_codes": [],
+          "baseline_diagnostics": [],
+          "mutations": [
+            {
+              "id": "N01",
+              "rejected": true,
+              "expected_detected": true,
+              "error_codes": [
+                "M01"
+              ],
+              "diagnostics": [
+                {
+                  "code": "M01",
+                  "pointer": "/input_manifest/F08/sha256",
+                  "reason": "Input pin changed"
+                }
+              ]
+            },
+            {
+              "id": "N02",
+              "rejected": true,
+              "expected_detected": true,
+              "error_codes": [
+                "M02"
+              ],
+              "diagnostics": [
+                {
+                  "code": "M02",
+                  "pointer": "/term_uses/2/raw_term/value",
+                  "reason": "Bound value differs from its declared source"
+                },
+                {
+                  "code": "M02",
+                  "pointer": "/term_uses/2/raw_term/value",
+                  "reason": "Bound value differs from the pinned input"
+                }
+              ]
+            },
+            {
+              "id": "N03",
+              "rejected": true,
+              "expected_detected": true,
+              "error_codes": [
+                "M03"
+              ],
+              "diagnostics": [
+                {
+                  "code": "M03",
+                  "pointer": "/records/3/positions",
+                  "reason": "Given location or anchor changed; location does not choose the model reference"
+                }
+              ]
+            },
+            {
+              "id": "N04",
+              "rejected": true,
+              "expected_detected": true,
+              "error_codes": [
+                "M03"
+              ],
+              "diagnostics": [
+                {
+                  "code": "M03",
+                  "pointer": "/records/4/objects/branch_upper/kind",
+                  "reason": "Object identity layer changed"
+                }
+              ]
+            },
+            {
+              "id": "N05",
+              "rejected": true,
+              "expected_detected": true,
+              "error_codes": [
+                "M07"
+              ],
+              "diagnostics": [
+                {
+                  "code": "M07",
+                  "pointer": "/records/0/fields/rescue/source_state",
+                  "reason": "Source, derivability and calculation axes must stay separate"
+                }
+              ]
+            },
+            {
+              "id": "N06",
+              "rejected": true,
+              "expected_detected": true,
+              "error_codes": [
+                "M07"
+              ],
+              "diagnostics": [
+                {
+                  "code": "M07",
+                  "pointer": "/records/2/fields/void_status/calculation_state",
+                  "reason": "Source, derivability and calculation axes must stay separate"
+                }
+              ]
+            },
+            {
+              "id": "N07",
+              "rejected": true,
+              "expected_detected": true,
+              "error_codes": [
+                "M06"
+              ],
+              "diagnostics": [
+                {
+                  "code": "M06",
+                  "pointer": "/records/5/native_conclusions/value",
+                  "reason": "Bound value differs from its declared source"
+                },
+                {
+                  "code": "M06",
+                  "pointer": "/records/5/native_conclusions/value",
+                  "reason": "Bound value differs from the pinned input"
+                }
+              ]
+            },
+            {
+              "id": "N08",
+              "rejected": true,
+              "expected_detected": true,
+              "error_codes": [
+                "M04"
+              ],
+              "diagnostics": [
+                {
+                  "code": "M04",
+                  "pointer": "/records/5/objects/transmission_group/members",
+                  "reason": "Group membership or original order changed"
+                }
+              ]
+            },
+            {
+              "id": "N09",
+              "rejected": true,
+              "expected_detected": true,
+              "error_codes": [
+                "M07"
+              ],
+              "diagnostics": [
+                {
+                  "code": "M07",
+                  "pointer": "/records/5/fields/day_night/source_state",
+                  "reason": "Source, derivability and calculation axes must stay separate"
+                }
+              ]
+            },
+            {
+              "id": "N10",
+              "rejected": true,
+              "expected_detected": true,
+              "error_codes": [
+                "M07",
+                "M08"
+              ],
+              "diagnostics": [
+                {
+                  "code": "M07",
+                  "pointer": "/records/5/fields/specific_day_branch/reported_value",
+                  "reason": "Source, derivability and calculation axes must stay separate"
+                },
+                {
+                  "code": "M08",
+                  "pointer": "/records/5/fields/specific_day_branch/reported_value",
+                  "reason": "No single family instance value is supplied or computed"
+                }
+              ]
+            },
+            {
+              "id": "N11",
+              "rejected": true,
+              "expected_detected": true,
+              "error_codes": [
+                "M07",
+                "M08"
+              ],
+              "diagnostics": [
+                {
+                  "code": "M07",
+                  "pointer": "/records/5/fields/general_assignment/research_value",
+                  "reason": "Source, derivability and calculation axes must stay separate"
+                },
+                {
+                  "code": "M08",
+                  "pointer": "/records/5/fields/general_assignment/research_value",
+                  "reason": "Element comparisons do not create an actual general assignment"
+                }
+              ]
+            },
+            {
+              "id": "N12",
+              "rejected": true,
+              "expected_detected": true,
+              "error_codes": [
+                "M09"
+              ],
+              "diagnostics": [
+                {
+                  "code": "M09",
+                  "pointer": "/condition_uses/4/context_candidate_records",
+                  "reason": "Local antecedents cannot be inherited across cases"
+                }
+              ]
+            },
+            {
+              "id": "N13",
+              "rejected": true,
+              "expected_detected": true,
+              "error_codes": [
+                "M10"
+              ],
+              "diagnostics": [
+                {
+                  "code": "M10",
+                  "pointer": "/records/0/original_page_reviewed_this_package",
+                  "reason": "No original page was reviewed in this package"
+                }
+              ]
+            },
+            {
+              "id": "N14",
+              "rejected": true,
+              "expected_detected": true,
+              "error_codes": [
+                "M05"
+              ],
+              "diagnostics": [
+                {
+                  "code": "M05",
+                  "pointer": "/records/3/reference_scope",
+                  "reason": "The declared candidate, discrimination or local scope changed"
+                }
+              ]
+            },
+            {
+              "id": "N15",
+              "rejected": true,
+              "expected_detected": true,
+              "error_codes": [
+                "M11"
+              ],
+              "diagnostics": [
+                {
+                  "code": "M11",
+                  "pointer": "/control_crosswalk",
+                  "reason": "Old control coverage has a missing or extra entry"
+                },
+                {
+                  "code": "M11",
+                  "pointer": "/control_crosswalk",
+                  "reason": "Every old control must occur exactly once as a primary member"
+                },
+                {
+                  "code": "M11",
+                  "pointer": "/control_categories/11/primary_member_count",
+                  "reason": "Declared count must equal the number of primary assignments"
+                }
+              ]
+            },
+            {
+              "id": "N16",
+              "rejected": true,
+              "expected_detected": true,
+              "error_codes": [
+                "M12"
+              ],
+              "diagnostics": [
+                {
+                  "code": "M12",
+                  "pointer": "/term_uses/4/global_canonical_alias",
+                  "reason": "No cross-book canonical alias is authorized"
+                }
+              ]
+            }
+          ],
+          "summary": {
+            "input_files": 4,
+            "records": 6,
+            "native_rows_per_record": [
+              2,
+              2,
+              4,
+              4,
+              4,
+              9
+            ],
+            "source_bindings_checked": 113,
+            "source_pointers_checked": 281,
+            "controls": 35,
+            "primary_categories": 14,
+            "error_injections": 16,
+            "all_mutations_rejected_with_expected_codes": true
+          },
+          "scope": {
+            "checked": [
+              "PINNED_FILE_BYTES",
+              "JSON_POINTERS_AND_BOUND_VALUES",
+              "SIX_RECORD_IDENTITY_AND_OBJECT_LAYERS",
+              "NATIVE_RESULT_FIDELITY",
+              "DECLARED_REFERENCE_SCOPE",
+              "MULTI_AXIS_STATES_AND_RULE_APPLICABILITY",
+              "NO_FAMILY_OR_GENERAL_PLACEMENT_INSTANTIATION",
+              "CONDITION_CANDIDATES_NOT_INSTANCE_FACTS",
+              "INHERITED_EVIDENCE_BOUNDARIES",
+              "35_CONTROLS_IN_14_CATEGORIES",
+              "NO_GLOBAL_TERM_ALIASES"
+            ],
+            "relation_calculations": 0,
+            "chart_constructions": 0,
+            "production_imports": 0,
+            "new_sources": 0,
+            "original_pages_reviewed": 0,
+            "semantic_classification_rejudged": false,
+            "structural_pass_settles_textual_meaning": false,
+            "predictive_or_efficacy_validation": false,
+            "rule_extent": "ONLY_THE_SIX_DECLARED_R1_RECORDS_AND_THEIR_BOUNDED_VIEWS",
+            "fixture_extent": "ONLY_THE_16_DECLARED_SINGLE_MUTATIONS_WITH_EXACT_PREIMAGES"
+          }
+        }
+      }
+    },
+    "comparison": {
+      "baseline_valid_match": true,
+      "baseline_error_codes_empty": true,
+      "common_mutation_verdicts_match": true,
+      "mutations": 16,
+      "all_rejected_with_expected_codes": true,
+      "comparison_fields": [
+        "id",
+        "rejected",
+        "expected_detected"
+      ],
+      "comparison_excludes": "Implementation-specific diagnostic detail and output formatting",
+      "native_rows_per_record": [
+        2,
+        2,
+        4,
+        4,
+        4,
+        9
+      ],
+      "new_relation_calculations": 0,
+      "new_original_reviews": 0
+    },
+    "independence": {
+      "javascript_read_root_python": false,
+      "shared_inputs": "Four immutable prior files and the declared R1 data contract",
+      "same_result_is_not_independent_original_text_evidence": true
+    },
+    "new_relation_calculations": 0,
+    "new_original_page_reviews": 0,
+    "repository_ci": "Separate exact-head validation required; not implied by these local results"
+  },
+  "independent_review": {
+    "status": "PASS_WITHIN_SCOPE",
+    "date": "2026-12-25",
+    "method": "Two separate agent document reviews plus an independent JavaScript implementation",
+    "source_inputs": [
+      "F08",
+      "C08",
+      "F09",
+      "F10"
+    ],
+    "reviewed_artifacts": [
+      "study/SESSION-2711-D8-RELATION-DATA-CONTRACT-AND-COUNTEREXAMPLES-R1.md",
+      "study/data/relation-data-contract-2711-r1.json"
+    ],
+    "reviews": [
+      {
+        "role": "PRIMARY_TEXT_PRESERVATION",
+        "status": "PASS_WITHIN_SCOPE",
+        "required_corrections": [],
+        "checked": [
+          "Six source-record identities, original terms, orders, objects and positions",
+          "Original result types and counts 4, 8, 13 remain separate",
+          "Five conditions retain source-rule or local-antecedent status without instance assertions",
+          "Three inherited corrections preserved",
+          "No claim of new original-image reading, relation calculation, verified general placement, or efficacy"
+        ],
+        "exclusions": [
+          "Fresh original-text or original-image review",
+          "Relation recomputation",
+          "Validator implementation audit",
+          "Mutation execution or repository CI"
+        ]
+      },
+      {
+        "role": "CONTROL_MAPPING_AND_EPISTEMIC_BOUNDARIES",
+        "status": "PASS_WITHIN_SCOPE",
+        "required_corrections": [],
+        "checked": [
+          "All 35 prior controls have one primary category among 14 and unchanged source references",
+          "Four pinned input hashes and 113 source-bound values",
+          "16 mutation preimages match normal data",
+          "Source report, derivability, calculation and current evidence review are separate axes",
+          "M01-M12 structural constraints do not adjudicate K01-K14 textual interpretation"
+        ],
+        "exclusions": [
+          "New source collation",
+          "Authorial intent or wider anaphoric scope",
+          "Actual divinatory efficacy",
+          "Repository CI"
+        ]
+      }
+    ],
+    "structural_pass_settles_textual_meaning": false,
+    "new_sources": 0,
+    "new_witnesses": 0,
+    "new_original_reviews": 0
+  }
+}
