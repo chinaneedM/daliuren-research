@@ -1,0 +1,777 @@
+{
+  "schema": "DALIUREN-RELATION-TERMS-REFERENTS-AND-WEALTH-FLOW-2709-R1",
+  "session": "SESSION-2709",
+  "date": "2026-12-25",
+  "scope": {
+    "source_cases_computed": 2,
+    "directed_relations": 8,
+    "semantic_reading_controls": 12,
+    "new_electronic_topic_witnesses": 1,
+    "new_sources": 0,
+    "new_original_pages": 0,
+    "new_independent_editions": 0,
+    "production_algorithm_changed": false,
+    "full_chart_constructed": false,
+    "full_120_pair_table_rerun": false,
+    "prediction_or_efficacy_validated": false
+  },
+  "source_evidence": {
+    "tanyuan": {
+      "source_id": "DLR-SRC-0024",
+      "witness_id": "DLR-WIT-5658",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/NLC416-12jh005312-44906_大六壬探原.pdf#page=109",
+      "window": "188页PDF卷下印22，PDF零基108；最重日干位于同页按语A2。印21另属相邻论鬼定义上下文。",
+      "image_sha256": "813008ff5a9c004cd3fdf8096af382758b846d4f0cd283cc3d20970085a3ba0a",
+      "inspection_this_package": {
+        "root": "独立审阅提出页属问题后，本包实际重看既有印22图确认同页按语；无新原页。",
+        "independent_reviewer": "重看既有印22图；不是新原页"
+      },
+      "reference": "仅在该按语最重日干上下文中把我解释为日干；不据所见位置自行换参照，不升级为跨书通则。",
+      "four_clauses": [
+        {
+          "direction": "reference_overcomes_object",
+          "original_term": "财星",
+          "local_use": "财帛"
+        },
+        {
+          "direction": "object_generates_reference",
+          "original_term": "印绶",
+          "local_use": "扶助"
+        },
+        {
+          "direction": "reference_generates_object",
+          "original_term": "伤食",
+          "local_use": "脱耗"
+        },
+        {
+          "direction": "same_class",
+          "original_term": "比劫",
+          "local_use": "破财"
+        }
+      ],
+      "positions_as_written": [
+        "干",
+        "枝",
+        "课",
+        "传",
+        "占时",
+        "本命"
+      ],
+      "additional_context": [
+        "所乘何神",
+        "所临何将"
+      ],
+      "unresolved_character": "若再〔鉴？〕别中的复杂字仍待定；保留神、将先后，不替换原字枝。",
+      "limits": [
+        "本窗四条及后句没有给出逐干阴阳细分表。",
+        "用途是该段传统文本解释，不是无条件实际事件判定。"
+      ]
+    },
+    "cuiyan": {
+      "source_id": "DLR-SRC-0007",
+      "witness_id": "DLR-WIT-5670",
+      "url": "https://www.shidianguji.com/zh/book/NCL06574A/chapter/1mjycluwkr3t5",
+      "grade": "ELECTRONIC_TEXT_AND_PUBLIC_ROUTER_DATA_NOT_TARGET_FACSIMILE",
+      "snapshot_original_session": "SESSION-2708",
+      "topic_read_session": "SESSION-2709",
+      "html_utf8_bytes": 1066882,
+      "html_sha256": "f7033a341f403d1a5570a1010e1726ddb6580663a68d4b0fffa4b1e43846bd84",
+      "line_locators": {
+        "book_id": "NCL06574A",
+        "chapter_id": "1mjycluwkr3t5",
+        "hash_note": "每个SHA256对应完整原line.content字符串的UTF-8字节；不trim、不拼接、不改简繁、字形或标点。短锚点不代替完整原行。",
+        "evidence_note": "已保存公开HTML的路由数据；lineType按数值保留，不据其断定原书版式或作者身份；未核目标原影。",
+        "windows": [
+          {
+            "window": "传将助生",
+            "electronic_line_range": [
+              509,
+              514
+            ],
+            "lines": [
+              {
+                "paragraph_id": "7629748799574048818",
+                "line_id": "509",
+                "line_type": 1,
+                "complete_content_utf8_sha256": "4a2f6eaf650274961a92668727df67737fd0d2c1a83a953f0cfcc9d241654321",
+                "short_anchor": "传将助生"
+              },
+              {
+                "paragraph_id": "7629748799574048818",
+                "line_id": "510",
+                "line_type": 1,
+                "complete_content_utf8_sha256": "1d9a274fd838c4f6f484bbe34db79a718f31a99011c664e09a3ee0417b640c80",
+                "short_anchor": "己丑"
+              },
+              {
+                "paragraph_id": "7629748799574081586",
+                "line_id": "511",
+                "line_type": 2,
+                "complete_content_utf8_sha256": "85217f7aff77841438439fb3e7cf37bb3062fb026453c7692247d3a5641a0115",
+                "short_anchor": "日"
+              },
+              {
+                "paragraph_id": "7629748799574081586",
+                "line_id": "512",
+                "line_type": 1,
+                "complete_content_utf8_sha256": "eb169acc48024113bfe4499766af86480235d9e85237a41431a10e52e7484047",
+                "short_anchor": "酉丑巳"
+              },
+              {
+                "paragraph_id": "7629748799574081586",
+                "line_id": "513",
+                "line_type": 2,
+                "complete_content_utf8_sha256": "85217f7aff77841438439fb3e7cf37bb3062fb026453c7692247d3a5641a0115",
+                "short_anchor": "日"
+              },
+              {
+                "paragraph_id": "7629748799574081586",
+                "line_id": "514",
+                "line_type": 1,
+                "complete_content_utf8_sha256": "afbf148ef5ef8b11a781f2afca3a47698603286bc421fd34a61ad3354070c141",
+                "short_anchor": "勿作脱气言"
+              }
+            ],
+            "notes": [
+              "511、513为lineType=2的单字日；分别保留，不无标记并入相邻type1行。",
+              "512、514中的三传排列及其原有标点不规范化；哈希包含整行全部原字。"
+            ],
+            "web_extraction_window": "L190–194"
+          },
+          {
+            "window": "脱气与伤官煞",
+            "electronic_line_range": [
+              1118,
+              1119
+            ],
+            "lines": [
+              {
+                "paragraph_id": "7650797708659343411",
+                "line_id": "1118",
+                "line_type": 1,
+                "complete_content_utf8_sha256": "d8f611900560a357d7cf3ab07e87f3e02183058395aa2f1bbd4aa888bd866904",
+                "short_anchor": "伤官煞"
+              },
+              {
+                "paragraph_id": "7650797708659343411",
+                "line_id": "1119",
+                "line_type": 1,
+                "complete_content_utf8_sha256": "caa2cc967cac41cef88a183e46a107b3dd7c446938ebdaf3f7f940a72d0000a5",
+                "short_anchor": "救神"
+              }
+            ],
+            "notes": [
+              "1118、1119均为lineType=1；本窗没有lineType=2或3记录。"
+            ],
+            "web_extraction_window": "L434"
+          },
+          {
+            "window": "铸印与印绶",
+            "electronic_line_range": [
+              1449,
+              1459
+            ],
+            "lines": [
+              {
+                "paragraph_id": "7629748801603010598",
+                "line_id": "1449",
+                "line_type": 1,
+                "complete_content_utf8_sha256": "d13178c71eb9ae84d6e2c41ad931069734a6a6bea2daf972fa5242ae1046f2b6",
+                "short_anchor": "铸成印"
+              },
+              {
+                "paragraph_id": "7629748801603026982",
+                "line_id": "1450",
+                "line_type": 1,
+                "complete_content_utf8_sha256": "cd5edd96b38b83f6383837d4835bb1b5ee4d2e2511f19df7197e826501237cb3",
+                "short_anchor": "巳戌卯"
+              },
+              {
+                "paragraph_id": "7629748801603026982",
+                "line_id": "1451",
+                "line_type": 2,
+                "complete_content_utf8_sha256": "a54f9d7474af88f16b6c1571a199db4e9cfb40f59122478c578da2b5c6960dbc",
+                "short_anchor": "五丁、五己"
+              },
+              {
+                "paragraph_id": "7650797709422936102",
+                "line_id": "1452",
+                "line_type": 2,
+                "complete_content_utf8_sha256": "49975e855628f3a72946771eda4a79160fe8a76e008fa3f2ecc84cfc6a3cdec8",
+                "short_anchor": "十七课"
+              },
+              {
+                "paragraph_id": "7650797709422936102",
+                "line_id": "1453",
+                "line_type": 1,
+                "complete_content_utf8_sha256": "5efac0df035dfee0515cf625c02a2e06a6b11344222f297fdae47642c7eef318",
+                "short_anchor": "卯为印模"
+              },
+              {
+                "paragraph_id": "7650797709422936102",
+                "line_id": "1454",
+                "line_type": 3,
+                "complete_content_utf8_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              {
+                "paragraph_id": "7650797709422936102",
+                "line_id": "1455",
+                "line_type": 1,
+                "complete_content_utf8_sha256": "a1f46bcbd51eaad7c052d7312f83ef7570bd249b2f2a645ab520e95901e3f502",
+                "short_anchor": "符卯"
+              },
+              {
+                "paragraph_id": "7650797709422936102",
+                "line_id": "1456",
+                "line_type": 2,
+                "complete_content_utf8_sha256": "419acafbaeb8aeab5a4831cbe145c5b11e83e477b419e5e391fd45c0b1af6d1d",
+                "short_anchor": "主"
+              },
+              {
+                "paragraph_id": "7650797709422936102",
+                "line_id": "1457",
+                "line_type": 1,
+                "complete_content_utf8_sha256": "fad9eea950858368ad769a68be361bd1aa1c07af26cb9f1c9d0d1426500dbaae",
+                "short_anchor": "官爵升迁"
+              },
+              {
+                "paragraph_id": "7650797709422936102",
+                "line_id": "1458",
+                "line_type": 1,
+                "complete_content_utf8_sha256": "4f4f0ba419e5ebba392994c7bfe8136dc2bbc4e43022e20e9be8ab13042217c2",
+                "short_anchor": "印绶"
+              },
+              {
+                "paragraph_id": "7650797709422936102",
+                "line_id": "1459",
+                "line_type": 1,
+                "complete_content_utf8_sha256": "cf32a2fb26d3e84180c5d1e9baa9ef85c5a6ab74343905cda43e376e0dd326dc",
+                "short_anchor": "破印"
+              }
+            ],
+            "notes": [
+              "1451、1452、1456为lineType=2，具体原书版式身份未定；不自动命名旁注或小字。",
+              "1454的content为空且lineType=3；记录空字符串哈希，不推定该类型语义。",
+              "1455原串含符卯，保留疑读，不按铸印语义改成其他字。"
+            ],
+            "web_extraction_window": "L566–569"
+          },
+          {
+            "window": "比肩化神",
+            "electronic_line_range": [
+              1957,
+              1970
+            ],
+            "lines": [
+              {
+                "paragraph_id": "7629748802651930633",
+                "line_id": "1957",
+                "line_type": 1,
+                "complete_content_utf8_sha256": "7de3676b009f3b4a27ea346dec58641787cbb364ad46e1028564d02a9dddc0bc",
+                "short_anchor": "比肩直用"
+              },
+              {
+                "paragraph_id": "7629748802651947017",
+                "line_id": "1958",
+                "line_type": 3,
+                "complete_content_utf8_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              {
+                "paragraph_id": "7629748802651947017",
+                "line_id": "1959",
+                "line_type": 1,
+                "complete_content_utf8_sha256": "03de0c1c3443e98e8db8cb0a9fe5cf1ff315e9270dc6055bd6d225c9ebf21e64",
+                "short_anchor": "所乗天将"
+              },
+              {
+                "paragraph_id": "7629748802651947017",
+                "line_id": "1960",
+                "line_type": 1,
+                "complete_content_utf8_sha256": "11711dd7854448b0e04ffc9a68310521bf8124559bf6c89ed7bd1a01bea32978",
+                "short_anchor": "比肩发用"
+              },
+              {
+                "paragraph_id": "7650797710317453363",
+                "line_id": "1961",
+                "line_type": 1,
+                "complete_content_utf8_sha256": "cc07a50cbb8c0d2647e40e43981d58843cb0b3d63b3e142ba9302da3229d469d",
+                "short_anchor": "吉凶"
+              },
+              {
+                "paragraph_id": "7650797710317453363",
+                "line_id": "1962",
+                "line_type": 1,
+                "complete_content_utf8_sha256": "a6120e9c3af92ab31096e7db2c307a0384553425c91de237d4ad0bc4d5065a56",
+                "short_anchor": "如化"
+              },
+              {
+                "paragraph_id": "7650797710317453363",
+                "line_id": "1963",
+                "line_type": 2,
+                "complete_content_utf8_sha256": "85217f7aff77841438439fb3e7cf37bb3062fb026453c7692247d3a5641a0115",
+                "short_anchor": "日"
+              },
+              {
+                "paragraph_id": "7650797710317453363",
+                "line_id": "1964",
+                "line_type": 1,
+                "complete_content_utf8_sha256": "5c1cb2aa6069d41801cd9ce29d5ed24a47743acf0492799f3f369876962824d4",
+                "short_anchor": "化才爻"
+              },
+              {
+                "paragraph_id": "7650797710317453363",
+                "line_id": "1965",
+                "line_type": 1,
+                "complete_content_utf8_sha256": "f9f26523f7f3165c1100621ca8820aed1bd7cef0510268b43da1986916098881",
+                "short_anchor": "甲辰"
+              },
+              {
+                "paragraph_id": "7650797710317453363",
+                "line_id": "1966",
+                "line_type": 2,
+                "complete_content_utf8_sha256": "85217f7aff77841438439fb3e7cf37bb3062fb026453c7692247d3a5641a0115",
+                "short_anchor": "日"
+              },
+              {
+                "paragraph_id": "7650797710317453363",
+                "line_id": "1967",
+                "line_type": 1,
+                "complete_content_utf8_sha256": "582c174c2cd3be3f81b08ee42edb0b4ac4c4c5699975a9130f8a4de94c58a62f",
+                "short_anchor": "寅、未子"
+              },
+              {
+                "paragraph_id": "7650797710317453363",
+                "line_id": "1968",
+                "line_type": 2,
+                "complete_content_utf8_sha256": "85217f7aff77841438439fb3e7cf37bb3062fb026453c7692247d3a5641a0115",
+                "short_anchor": "日"
+              },
+              {
+                "paragraph_id": "7650797710317453363",
+                "line_id": "1969",
+                "line_type": 1,
+                "complete_content_utf8_sha256": "2a451b80218cfffa8dd5fc3115f038fa92257d01838e002743a609f65eaa09a1",
+                "short_anchor": "兄弟生我"
+              },
+              {
+                "paragraph_id": "7650797710317453363",
+                "line_id": "1970",
+                "line_type": 1,
+                "complete_content_utf8_sha256": "ea64b6e20c7de70875d39bd11226f7c3fc01ad1e5787b0b7e597550a96ed709f",
+                "short_anchor": "余例推"
+              }
+            ],
+            "notes": [
+              "1958的content为空且lineType=3；记录空字符串哈希，不推定该类型语义。",
+              "1963、1966、1968为lineType=2的单字日；1968不补成昼或昼日。",
+              "1964原字为化才爻，保留才，不改财。",
+              "1967原字串含寅、未子，保持原字与原标点，不静默补顿号；原影未核。"
+            ],
+            "web_extraction_window": "L770–774"
+          }
+        ]
+      },
+      "line_type_counts": {
+        "1": 23,
+        "2": 8,
+        "3": 2
+      },
+      "all_33_locator_hashes_independently_rechecked": true,
+      "layout_status": "电子行号、paragraphId及lineType只作平台定位；目标原影与纸叶号未核。",
+      "reading_notes": [
+        "网页L190标题末三字有疑读，未以惯见题名改字。",
+        "电子1964原录化才爻，不改财。",
+        "电子1967原标点寅、未子不重排；本包不复算该甲辰课或天将。",
+        "电子1968特殊类型行是日，不补昼；不据特殊类型断定原书版式。"
+      ],
+      "topic_roles": [
+        {
+          "topic": "传将助生",
+          "lines": [
+            509,
+            514
+          ],
+          "terms": [
+            "财",
+            "财爻"
+          ],
+          "objects": "给定三传合局与干上或支上所见神",
+          "conditional_use": "求财语境；不按脱气取用的指示与关系方向分存。实际空亡原例未明载、本包未计算；通常旬空可由已给干支日派生。"
+        },
+        {
+          "topic": "脱气",
+          "lines": [
+            1118,
+            1119
+          ],
+          "terms": [
+            "伤官煞",
+            "救神"
+          ],
+          "objects": "入课的脱气及课传中的鬼",
+          "conditional_use": "有官者不宜；常人且课传有鬼时可作救神，不能抹去主体及背景条件。"
+        },
+        {
+          "topic": "铸印",
+          "lines": [
+            1449,
+            1459
+          ],
+          "terms": [
+            "印绶"
+          ],
+          "objects": "铸印形象及驿马入传后的名称",
+          "conditional_use": "并非本章生我关系的通用定义；其成败条件不转接到探原印绶句。"
+        },
+        {
+          "topic": "比肩化神",
+          "lines": [
+            1957,
+            1970
+          ],
+          "terms": [
+            "比肩",
+            "兄弟",
+            "父母",
+            "子孙",
+            "才爻"
+          ],
+          "objects": "比肩发用所乘天将",
+          "conditional_use": "父母与生我、子孙与脱我的联系有明文；对象范围保持在该段，不认作全位置统一释义。"
+        }
+      ],
+      "literal_negative_search": {
+        "scope": "固定HTML中的本章JSON，逐段连接全部已存lineType的content，繁简指定字串兼查；不跨段拼词。",
+        "results": [
+          {
+            "term": "财星",
+            "searched_forms": [
+              "财星",
+              "財星"
+            ],
+            "paragraph_hits": 0
+          },
+          {
+            "term": "伤食",
+            "searched_forms": [
+              "伤食",
+              "傷食"
+            ],
+            "paragraph_hits": 0
+          },
+          {
+            "term": "比劫",
+            "searched_forms": [
+              "比劫"
+            ],
+            "paragraph_hits": 0
+          }
+        ],
+        "not_a_whole_book_absence_claim": true
+      }
+    },
+    "deduplication": {
+      "identity_key": [
+        "book_id",
+        "chapter_id"
+      ],
+      "normalized_zh_url_aliases": true,
+      "baseline_witness_count_for_chapter": 14,
+      "baseline_witness_ids": [
+        "DLR-WIT-WEB-0006",
+        "DLR-WIT-0137",
+        "DLR-WIT-0486",
+        "DLR-WIT-0506",
+        "DLR-WIT-0994",
+        "DLR-WIT-1005",
+        "DLR-WIT-1104",
+        "DLR-WIT-1160",
+        "DLR-WIT-1733",
+        "DLR-WIT-1817",
+        "DLR-WIT-3816",
+        "DLR-WIT-5552",
+        "DLR-WIT-5659",
+        "DLR-WIT-5669"
+      ],
+      "new_witness": "DLR-WIT-5670",
+      "decision": "同载体四个新专题电子窗口合记一条；不是四个版本或四张新原页。",
+      "old_scope_limits": {
+        "DLR-WIT-5669": "官鬼旧窗，不扩成财窗",
+        "DLR-WIT-5552": "六处旧窗",
+        "DLR-WIT-0994/DLR-WIT-1733": "相邻三奇旧窗，不扩成铸印已核",
+        "DLR-WIT-5659": "德与鬼德旧窗"
+      }
+    }
+  },
+  "comparison_limits": [
+    "比较原称、关系方向、参照对象、所见位置、语境及证据层，不建立跨书强制同义表。",
+    "财关系候选限定为参照对象按正五行克所见神；未切换藏干、纳音或合化解释。",
+    "三传沿源序给定；三合元素只作通常五行关联，不证明实占中合化成立。",
+    "壬戌例只区分本例日干和日支两个明确候选；不裁定全书或所有术数的参照规则。"
+  ],
+  "cases": [
+    {
+      "id": "CY-2709-01",
+      "day": "己丑",
+      "day_stem": "己",
+      "day_branch": "丑",
+      "observed_position": "干上",
+      "observed_branch": "亥",
+      "given_transmissions": [
+        "酉",
+        "丑",
+        "巳"
+      ],
+      "group_element_by_usual_trine_association": "金",
+      "edges": {
+        "day_stem_to_group": {
+          "from": "日干",
+          "from_element": "土",
+          "to": "给定三传合局",
+          "to_element": "金",
+          "relation": "GENERATES"
+        },
+        "group_to_observed": {
+          "from": "给定三传合局",
+          "from_element": "金",
+          "to": "所见神",
+          "to_element": "水",
+          "relation": "GENERATES"
+        },
+        "day_stem_to_observed": {
+          "from": "日干",
+          "from_element": "土",
+          "to": "所见神",
+          "to_element": "水",
+          "relation": "OVERCOMES"
+        },
+        "day_branch_to_observed": {
+          "from": "日支",
+          "from_element": "土",
+          "to": "所见神",
+          "to_element": "水",
+          "relation": "OVERCOMES"
+        }
+      },
+      "observed_is_wealth_under_day_stem_reference": true,
+      "observed_is_wealth_under_day_branch_reference": true,
+      "observed_generates_day_stem": false,
+      "observed_generates_day_branch": false,
+      "reference_models_distinguishable": false,
+      "source_day_word": {
+        "text": "日",
+        "electronic_line_number": 511,
+        "line_type": 2,
+        "ordinary_web_window_displays_word": false,
+        "provenance": "PUBLIC_JSON_SPECIAL_LINE_VERIFIED_BY_ROOT",
+        "supplied_by_inference": false
+      },
+      "source_term": "财",
+      "unprovided_chart_inputs": {
+        "calendar_date": null,
+        "occupied_hour": null,
+        "month_general": null,
+        "heavenly_general_assignments": null,
+        "year_and_fate": null
+      },
+      "source_evidence": "VERIFIED_ELECTRONIC_ONLY_ORIGINAL_IMAGE_UNSEEN",
+      "not_computed_in_this_package": {
+        "void_status": {
+          "value": null,
+          "ordinary_xunkong_derivable_from_given_sexagenary_day": true,
+          "reason": "原例未明载实际空亡结论；本包未计算，空亡口径未展开。不可把未算记成给定干支日不足以派生通常旬空。"
+        }
+      }
+    },
+    {
+      "id": "CY-2709-02",
+      "day": "壬戌",
+      "day_stem": "壬",
+      "day_branch": "戌",
+      "observed_position": "支上",
+      "observed_branch": "午",
+      "given_transmissions": [
+        "未",
+        "卯",
+        "亥"
+      ],
+      "group_element_by_usual_trine_association": "木",
+      "edges": {
+        "day_stem_to_group": {
+          "from": "日干",
+          "from_element": "水",
+          "to": "给定三传合局",
+          "to_element": "木",
+          "relation": "GENERATES"
+        },
+        "group_to_observed": {
+          "from": "给定三传合局",
+          "from_element": "木",
+          "to": "所见神",
+          "to_element": "火",
+          "relation": "GENERATES"
+        },
+        "day_stem_to_observed": {
+          "from": "日干",
+          "from_element": "水",
+          "to": "所见神",
+          "to_element": "火",
+          "relation": "OVERCOMES"
+        },
+        "day_branch_to_observed": {
+          "from": "日支",
+          "from_element": "土",
+          "to": "所见神",
+          "to_element": "火",
+          "relation": "GENERATED_BY"
+        }
+      },
+      "observed_is_wealth_under_day_stem_reference": true,
+      "observed_is_wealth_under_day_branch_reference": false,
+      "observed_generates_day_stem": false,
+      "observed_generates_day_branch": true,
+      "reference_models_distinguishable": true,
+      "source_day_word": {
+        "text": "日",
+        "electronic_line_number": 513,
+        "line_type": 2,
+        "ordinary_web_window_displays_word": false,
+        "provenance": "PUBLIC_JSON_SPECIAL_LINE_VERIFIED_BY_ROOT",
+        "supplied_by_inference": false
+      },
+      "source_term": "财",
+      "unprovided_chart_inputs": {
+        "calendar_date": null,
+        "occupied_hour": null,
+        "month_general": null,
+        "heavenly_general_assignments": null,
+        "year_and_fate": null
+      },
+      "source_evidence": "VERIFIED_ELECTRONIC_ONLY_ORIGINAL_IMAGE_UNSEEN",
+      "not_computed_in_this_package": {
+        "void_status": {
+          "value": null,
+          "ordinary_xunkong_derivable_from_given_sexagenary_day": true,
+          "reason": "原例未明载实际空亡结论；本包未计算，空亡口径未展开。不可把未算记成给定干支日不足以派生通常旬空。"
+        }
+      }
+    }
+  ],
+  "computation_verification": {
+    "status": "MATCH",
+    "cases": 2,
+    "directed_relations": 8,
+    "projection_sha256": "0a196f6787d4e729dc0a32d0f84733a5001f3b5819e3bf504542c087034ff0c0",
+    "script_sha256": {
+      "study/research/wealth-flow-relations-2709-r1.py": "f89cd48c2bd679c114a76c0f25d097790385ff65fe18d6f9410ac3c77da6a62e",
+      "study/research/wealth-flow-relations-2709-r1.mjs": "c1254d252de2ed5b8741d00b13bd6004f6686dbfd40474db22e3bf550b2cbd98"
+    },
+    "output_sha256": {
+      "python": "88cabe654a61856092711da5c4248ecfa2318631557eea90beb3215f030b316e",
+      "javascript": "55559fb0498521746871b714e3736da96427710e0aee68a26ffb2089d7e9c552"
+    }
+  },
+  "computation_summary": {
+    "day_stem_generates_group": 2,
+    "group_generates_observed": 2,
+    "observed_is_day_stem_wealth": 2,
+    "observed_is_day_branch_wealth": 1,
+    "cases_distinguishing_reference_models": [
+      "CY-2709-02"
+    ]
+  },
+  "semantic_controls": [
+    {
+      "id": "C01",
+      "rejected_move": "以所在支位直接替换六亲参照",
+      "source_or_case": "CY-2709-02",
+      "required_handling": "午仍在支上；在所声明正五行财关系下分别计算日干与日支两个候选，不能把位置当作参照。"
+    },
+    {
+      "id": "C02",
+      "rejected_move": "己丑两候选相合即裁定全书参照",
+      "source_or_case": "CY-2709-01",
+      "required_handling": "己与丑同属土，结果相合但没有区分力。壬戌的有限区分也不能普遍化。"
+    },
+    {
+      "id": "C03",
+      "rejected_move": "将局生所见神改称生日干",
+      "source_or_case": "CY-2709-01/02",
+      "required_handling": "受生者分别是亥与午，不是原日干；午生戌另属生支，也不等于生日干壬。"
+    },
+    {
+      "id": "C04",
+      "rejected_move": "把两级相生当成对原参照的同一关系",
+      "source_or_case": "CY-2709-01/02",
+      "required_handling": "保留日干至局、局至财两条边；这里日干对末端仍为克，不由连续生字推出同一种关系。"
+    },
+    {
+      "id": "C05",
+      "rejected_move": "以不按脱气取用否定日干生局",
+      "source_or_case": "电子514",
+      "required_handling": "关系事实与求财语境下的取用评价分别保存；原文的取用指示不改换五行边的方向。"
+    },
+    {
+      "id": "C06",
+      "rejected_move": "把邻段占病评价移给本段两财例",
+      "source_or_case": "电子509–514与邻段516–522",
+      "required_handling": "只登记本段求财条件；邻段天将助财的占病评价不得无标记继承。"
+    },
+    {
+      "id": "C07",
+      "rejected_move": "同见印绶就认定同一生我定义",
+      "source_or_case": "电子1458",
+      "required_handling": "此处是马载印绶名称，保存铸印、驿马及官爵语境，不映为所有位置通用的生我字段。"
+    },
+    {
+      "id": "C08",
+      "rejected_move": "伤官煞自动套逐干阴阳十神",
+      "source_or_case": "电子1118–1119",
+      "required_handling": "保留有官者与常人课传有鬼两种条件；本窗不提供逐干阴阳细分表。"
+    },
+    {
+      "id": "C09",
+      "rejected_move": "把化父母或化子孙抽离天将对象",
+      "source_or_case": "电子1957–1970",
+      "required_handling": "先绑定比肩发用和所乘天将，再记录生我、脱我文字关系；不补一个全位置通用定义。"
+    },
+    {
+      "id": "C10",
+      "rejected_move": "将不同书原称统一替换",
+      "source_or_case": "探原印22及电子1964",
+      "required_handling": "保留伤食、比劫、比肩、兄弟与化才爻等原称；并列比较不等于同词或全范围同义。"
+    },
+    {
+      "id": "C11",
+      "rejected_move": "将特殊类型行当无标记正文补字",
+      "source_or_case": "电子511、513、1963、1966、1968等",
+      "required_handling": "保留lineType及原字；类型2与3不直接推出原书小字、旁注、空行或作者身份。"
+    },
+    {
+      "id": "C12",
+      "rejected_move": "限定电子词面空缺升级为全书无概念",
+      "source_or_case": "本固定章节JSON逐段连接检索",
+      "required_handling": "零命中仅针对指定字串与保存文本；不否认近义叙述，也不覆盖原书其他章或纸叶。"
+    }
+  ],
+  "review_status": "REVIEWED_WITH_TWO_CORRECTIONS_APPLIED",
+  "open_boundaries": [
+    "行538原字、版式与作者或注者及立场",
+    "图7逐干原意",
+    "辛亥日/月及人名原影",
+    "1820候选纪年",
+    "乾？与旁注",
+    "B第二影、C印次",
+    "旧NEXT与189 OPEN/P0及第三书和生产冻结门禁"
+  ],
+  "independent_review": {
+    "electronic_windows": "四窗、33定位、字形与类型、词面范围、去重及下一包边界：范围内通过。",
+    "tanyuan_and_semantic_controls": "四原称与C01—C12：范围内通过；页属修正已由根代理重看原影确认。",
+    "computation": "循环法与显式映射、共同投影和有限参照结论：范围内通过；未算旬空与未给资料已分开。",
+    "corrections_applied": [
+      "最重日干归印22同页按语，而非印21。",
+      "旬空从unprovided_chart_inputs移入not_computed_in_this_package，值仍为空并注明可派生。"
+    ],
+    "new_calculation_performed_for_corrections": false
+  }
+}
