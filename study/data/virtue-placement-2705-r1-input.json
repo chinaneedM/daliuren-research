@@ -1,0 +1,333 @@
+{
+  "schema": "DALIUREN-VIRTUE-PLACEMENT-2705-INPUT-R1",
+  "scope": "TEXT_RULES_AND_DETERMINISTIC_CONTROLS_NOT_PREDICTION",
+  "branch_order": "子丑寅卯辰巳午未申酉戌亥",
+  "stem_order": "甲乙丙丁戊己庚辛壬癸",
+  "lodging_table": {
+    "甲": "寅",
+    "乙": "辰",
+    "丙": "巳",
+    "丁": "未",
+    "戊": "巳",
+    "己": "未",
+    "庚": "申",
+    "辛": "戌",
+    "壬": "亥",
+    "癸": "丑"
+  },
+  "lodging_table_basis": "沿用既有四课比较约定；月德与天德结果逐项对照六壬钥原印表，不冒称此处抄录了该书前篇完整十干寄宫表。",
+  "trigram_table": {
+    "坤": "申",
+    "乾": "亥",
+    "艮": "寅",
+    "巽": "巳"
+  },
+  "monthly_rules": [
+    {
+      "kind": "TIAN_DE",
+      "month": 1,
+      "formula_symbol": "丁",
+      "formula_symbol_type": "STEM",
+      "rule_symbol": "丁",
+      "rule_symbol_type": "STEM",
+      "printed_branch": "未"
+    },
+    {
+      "kind": "TIAN_DE",
+      "month": 2,
+      "formula_symbol": "坤",
+      "formula_symbol_type": "TRIGRAM",
+      "rule_symbol": "申",
+      "rule_symbol_type": "BRANCH",
+      "printed_branch": "申"
+    },
+    {
+      "kind": "TIAN_DE",
+      "month": 3,
+      "formula_symbol": "壬",
+      "formula_symbol_type": "STEM",
+      "rule_symbol": "壬",
+      "rule_symbol_type": "STEM",
+      "printed_branch": "亥"
+    },
+    {
+      "kind": "TIAN_DE",
+      "month": 4,
+      "formula_symbol": "辛",
+      "formula_symbol_type": "STEM",
+      "rule_symbol": "辛",
+      "rule_symbol_type": "STEM",
+      "printed_branch": "戌"
+    },
+    {
+      "kind": "TIAN_DE",
+      "month": 5,
+      "formula_symbol": "乾",
+      "formula_symbol_type": "TRIGRAM",
+      "rule_symbol": "亥",
+      "rule_symbol_type": "BRANCH",
+      "printed_branch": "亥"
+    },
+    {
+      "kind": "TIAN_DE",
+      "month": 6,
+      "formula_symbol": "甲",
+      "formula_symbol_type": "STEM",
+      "rule_symbol": "甲",
+      "rule_symbol_type": "STEM",
+      "printed_branch": "寅"
+    },
+    {
+      "kind": "TIAN_DE",
+      "month": 7,
+      "formula_symbol": "癸",
+      "formula_symbol_type": "STEM",
+      "rule_symbol": "癸",
+      "rule_symbol_type": "STEM",
+      "printed_branch": "丑"
+    },
+    {
+      "kind": "TIAN_DE",
+      "month": 8,
+      "formula_symbol": "艮",
+      "formula_symbol_type": "TRIGRAM",
+      "rule_symbol": "寅",
+      "rule_symbol_type": "BRANCH",
+      "printed_branch": "寅"
+    },
+    {
+      "kind": "TIAN_DE",
+      "month": 9,
+      "formula_symbol": "丙",
+      "formula_symbol_type": "STEM",
+      "rule_symbol": "丙",
+      "rule_symbol_type": "STEM",
+      "printed_branch": "巳"
+    },
+    {
+      "kind": "TIAN_DE",
+      "month": 10,
+      "formula_symbol": "乙",
+      "formula_symbol_type": "STEM",
+      "rule_symbol": "乙",
+      "rule_symbol_type": "STEM",
+      "printed_branch": "辰"
+    },
+    {
+      "kind": "TIAN_DE",
+      "month": 11,
+      "formula_symbol": "巽",
+      "formula_symbol_type": "TRIGRAM",
+      "rule_symbol": "巳",
+      "rule_symbol_type": "BRANCH",
+      "printed_branch": "巳"
+    },
+    {
+      "kind": "TIAN_DE",
+      "month": 12,
+      "formula_symbol": "庚",
+      "formula_symbol_type": "STEM",
+      "rule_symbol": "庚",
+      "rule_symbol_type": "STEM",
+      "printed_branch": "申"
+    },
+    {
+      "kind": "YUE_DE",
+      "month": 1,
+      "formula_symbol": "丙",
+      "formula_symbol_type": "STEM",
+      "rule_symbol": "丙",
+      "rule_symbol_type": "STEM",
+      "printed_branch": "巳"
+    },
+    {
+      "kind": "YUE_DE",
+      "month": 2,
+      "formula_symbol": "甲",
+      "formula_symbol_type": "STEM",
+      "rule_symbol": "甲",
+      "rule_symbol_type": "STEM",
+      "printed_branch": "寅"
+    },
+    {
+      "kind": "YUE_DE",
+      "month": 3,
+      "formula_symbol": "壬",
+      "formula_symbol_type": "STEM",
+      "rule_symbol": "壬",
+      "rule_symbol_type": "STEM",
+      "printed_branch": "亥"
+    },
+    {
+      "kind": "YUE_DE",
+      "month": 4,
+      "formula_symbol": "庚",
+      "formula_symbol_type": "STEM",
+      "rule_symbol": "庚",
+      "rule_symbol_type": "STEM",
+      "printed_branch": "申"
+    },
+    {
+      "kind": "YUE_DE",
+      "month": 5,
+      "formula_symbol": "丙",
+      "formula_symbol_type": "STEM",
+      "rule_symbol": "丙",
+      "rule_symbol_type": "STEM",
+      "printed_branch": "巳"
+    },
+    {
+      "kind": "YUE_DE",
+      "month": 6,
+      "formula_symbol": "甲",
+      "formula_symbol_type": "STEM",
+      "rule_symbol": "甲",
+      "rule_symbol_type": "STEM",
+      "printed_branch": "寅"
+    },
+    {
+      "kind": "YUE_DE",
+      "month": 7,
+      "formula_symbol": "壬",
+      "formula_symbol_type": "STEM",
+      "rule_symbol": "壬",
+      "rule_symbol_type": "STEM",
+      "printed_branch": "亥"
+    },
+    {
+      "kind": "YUE_DE",
+      "month": 8,
+      "formula_symbol": "庚",
+      "formula_symbol_type": "STEM",
+      "rule_symbol": "庚",
+      "rule_symbol_type": "STEM",
+      "printed_branch": "申"
+    },
+    {
+      "kind": "YUE_DE",
+      "month": 9,
+      "formula_symbol": "丙",
+      "formula_symbol_type": "STEM",
+      "rule_symbol": "丙",
+      "rule_symbol_type": "STEM",
+      "printed_branch": "巳"
+    },
+    {
+      "kind": "YUE_DE",
+      "month": 10,
+      "formula_symbol": "甲",
+      "formula_symbol_type": "STEM",
+      "rule_symbol": "甲",
+      "rule_symbol_type": "STEM",
+      "printed_branch": "寅"
+    },
+    {
+      "kind": "YUE_DE",
+      "month": 11,
+      "formula_symbol": "壬",
+      "formula_symbol_type": "STEM",
+      "rule_symbol": "壬",
+      "rule_symbol_type": "STEM",
+      "printed_branch": "亥"
+    },
+    {
+      "kind": "YUE_DE",
+      "month": 12,
+      "formula_symbol": "庚",
+      "formula_symbol_type": "STEM",
+      "rule_symbol": "庚",
+      "rule_symbol_type": "STEM",
+      "printed_branch": "申"
+    }
+  ],
+  "source_windows": [
+    {
+      "source_id": "DLR-SRC-0018",
+      "carrier": "NLC416-12jh000126-33188, 545-page PDF",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/NLC416-12jh000126-33188_六壬論，一名，六壬教科書，又名，六壬學講義.pdf",
+      "page_zero_indices": [
+        71,
+        72,
+        73
+      ],
+      "printed_pages": [
+        "卷一33",
+        "卷一34",
+        "卷一35"
+      ],
+      "status": "ROOT_AND_INDEPENDENT_VISUAL_CHECK",
+      "scope": "天德歌诀、卦名至支的明释、天月德寄宫明文及12月配支表"
+    }
+  ],
+  "pre_registered_conditions": [
+    "先固定符号类型；天干、地支、卦名不得混同。",
+    "旬遁载支需日柱或旬首；所坐地盘需唯一D。",
+    "四课、三传及初中末传分别比较，三传只用载体给定值。",
+    "只有目标德神的明确落点或必要条件两法结果不同，才具备源例区分力；总标签不足。",
+    "同点、两点均满足实际条件或角色异文未决，均不得裁定方法。",
+    "旬空支与所坐地盘为空分列；不得删除空支的成员身份。",
+    "两旬空支为null，十干各有一个旬遁载支，不能预设戊己无旬遁。",
+    "本轮先固定判别条件再计算新例；按拟合程度改原字或新造算法均不许可。"
+  ],
+  "cases": [
+    {
+      "id": "CUIYAN_WUZI_MONTH9",
+      "month": 9,
+      "day": "戊子",
+      "delta": 5,
+      "general": null,
+      "hour": null,
+      "delta_basis": "同一电子段干上戌、支上巳唯一约束D=5",
+      "expected_upper_day_stem": "戌",
+      "expected_upper_day_branch": "巳",
+      "transmissions_given": [
+        "巳",
+        "戌",
+        "卯"
+      ],
+      "calculation_carrier": "识典吉神段，沿用SESSION-2704输入",
+      "url": "https://www.shidianguji.com/zh/book/NCL06574A/chapter/1mjycluwkr3t5",
+      "source_label_variants": [
+        {
+          "carrier": "识典",
+          "label": "丙兼天德与月德；巳兼干德与支德"
+        }
+      ],
+      "eligibility": "AMBIGUOUS_FOR_METHOD",
+      "comparison_limit": "两种丙的参照均入四课与三传；不从总称推定唯一通法。"
+    },
+    {
+      "id": "CUIYAN_XINHAI_MONTH10",
+      "month": 10,
+      "day": "辛亥",
+      "delta": 9,
+      "general": "寅",
+      "hour": "巳",
+      "delta_basis": "同一hefung电子录文的寅将、巳时",
+      "expected_upper_day_stem": "未",
+      "expected_upper_day_branch": "申",
+      "transmissions_given": [
+        "巳",
+        "寅",
+        "亥"
+      ],
+      "calculation_carrier": "hefung同一电子记录提供月份、日柱、将时、三传；未与识典盘式拼成一盘",
+      "url": "https://hefung.github.io/xuanxue/卜/六壬粹言",
+      "source_label_variants": [
+        {
+          "carrier": "hefung",
+          "label": "月德",
+          "scope": "L1923发用断语"
+        },
+        {
+          "carrier": "识典",
+          "label": "日德",
+          "url": "https://www.shidianguji.com/zh/book/NCL06574A/chapter/1lytk8dw7rfux",
+          "scope": "L249对应断语；只作文字对照，不补三传图"
+        }
+      ],
+      "eligibility": "EXCLUDED_TEXTUAL_ROLE_VARIANT",
+      "comparison_limit": "对照本轮明列的天月德表，不认定电子异文字形；结果不得升级为该书通用算法。"
+    }
+  ]
+}
