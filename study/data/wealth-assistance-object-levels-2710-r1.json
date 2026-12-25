@@ -1,0 +1,547 @@
+{
+  "schema": "DALIUREN-WEALTH-ASSISTANCE-OBJECT-LEVELS-EVIDENCE-2710-R1",
+  "session": "SESSION-2710",
+  "date": "2026-12-25",
+  "scope": {
+    "source_records": 2,
+    "named_day_records": 1,
+    "day_stem_family_records": 1,
+    "directed_relation_records": 13,
+    "reading_controls": 12,
+    "new_original_pages": 0,
+    "new_sources": 0,
+    "new_independent_editions": 0,
+    "full_chart_count": 0,
+    "production_changes": false,
+    "efficacy_validated": false
+  },
+  "source_evidence": {
+    "source_id": "DLR-SRC-0007",
+    "witness_id": "DLR-WIT-5671",
+    "url": "https://www.shidianguji.com/zh/book/NCL06574A/chapter/1mjycluwkr3t5",
+    "web_window": "L196–198",
+    "grade": "ELECTRONIC_TEXT_AND_PUBLIC_ROUTER_DATA_NOT_TARGET_FACSIMILE",
+    "snapshot_original_session": "SESSION-2708",
+    "topic_review_session": "SESSION-2710",
+    "html_utf8_bytes": 1066882,
+    "html_sha256": "f7033a341f403d1a5570a1010e1726ddb6580663a68d4b0fffa4b1e43846bd84",
+    "locators": {
+      "book_id": "NCL06574A",
+      "chapter_id": "1mjycluwkr3t5",
+      "electronic_line_range": [
+        516,
+        522
+      ],
+      "line_type_counts": {
+        "1": 6,
+        "2": 1
+      },
+      "hash_note": "完整原line.content字符串的UTF-8 SHA256；不trim、不拼接、不改简繁、财/才、标点。仅保存短锚点，不保存完整行或整段。",
+      "lines": [
+        {
+          "paragraph_id": "7629748799574130738",
+          "line_id": "516",
+          "line_type": 1,
+          "logic_sentence_id": "7678978420253081615",
+          "complete_content_utf8_sha256": "d17d19ad09a2971dd240edd44283f3a63a9841dff944942b9632cb3245e6a507",
+          "short_anchor": "支神助财格"
+        },
+        {
+          "paragraph_id": "7650797707728584730",
+          "line_id": "517",
+          "line_type": 1,
+          "logic_sentence_id": "7678978420253097999",
+          "complete_content_utf8_sha256": "c218d2ae586c26349ab36c37f961f941c88cd4692e89a3d5118b5e7652abedea",
+          "short_anchor": "丁卯日"
+        },
+        {
+          "paragraph_id": "7650797707728584730",
+          "line_id": "518",
+          "line_type": 1,
+          "logic_sentence_id": "7678978420253114383",
+          "complete_content_utf8_sha256": "c5c127895b8dbeed4cf7f7c36f0a36933f072db895a071f38b952629a2e22dd2",
+          "short_anchor": "凡占亦同"
+        },
+        {
+          "paragraph_id": "7650797707728584730",
+          "line_id": "519",
+          "line_type": 1,
+          "logic_sentence_id": "7678978420253130767",
+          "complete_content_utf8_sha256": "0bb18b70404c0bbcbf3f34a4ace0dc45b4bd93a39c3ac004815e079660bf50b5",
+          "short_anchor": "天将助财格"
+        },
+        {
+          "paragraph_id": "7650797707728584730",
+          "line_id": "520",
+          "line_type": 2,
+          "logic_sentence_id": "0",
+          "complete_content_utf8_sha256": "85217f7aff77841438439fb3e7cf37bb3062fb026453c7692247d3a5641a0115",
+          "short_anchor": "日"
+        },
+        {
+          "paragraph_id": "7650797707728584730",
+          "line_id": "521",
+          "line_type": 1,
+          "logic_sentence_id": "7678978420253130767",
+          "complete_content_utf8_sha256": "befe3d69d83061e300bfb57968887f726d5d95ed45c1865c686b3202c792f325",
+          "short_anchor": "贵勾常土神"
+        },
+        {
+          "paragraph_id": "7650797707728584730",
+          "line_id": "522",
+          "line_type": 1,
+          "logic_sentence_id": "7678978420253147151",
+          "complete_content_utf8_sha256": "4096a698572d96b4002774492fe8731400ed6306f061b0e8cc735575c45ea039",
+          "short_anchor": "占病"
+        }
+      ],
+      "special_line_and_literal_notes": [
+        "520为lineType=2的单字日，logicSentenceId为0；不据类型断原书小字、旁注或正文身份，不无标记并入519。",
+        "521同一行前部为财，末部为求才；各按原字保留，不作财/才统一。",
+        "贵勾常土神为原串短锚点；没有逐传箭头或分别、初中末等明确配对说明。按列表顺序配对只能作解释候选，未被本次源文明确证实或排除。"
+      ],
+      "bounded_scope_observations": [
+        "518在丁卯例后、天将助财格名前；就近上下文支持前一例参照，但同所指的完整谓语及全段回指范围未明。",
+        "519与521同一logicSentenceId；521的夜占与求才评价就近属于天将助财例。电子句标识不等于原作者句读或纸本段落。",
+        "522为另一logicSentenceId的条件句；就近接天将助财例，是否更广回指未定，不自动移给支神助财或此前两助生财例。",
+        "六丙及夜占不等于一个具体日柱、占时或完整天将配置；不登记贵勾常与酉丑巳已逐位绑定。"
+      ],
+      "evidence_boundary": "已保存公开HTML路由记录与既有网页窗口；目标原影及纸叶号未核。"
+    },
+    "all_seven_line_hashes_independently_rechecked": true,
+    "original_target_image_reviewed": false,
+    "deduplication": {
+      "identity_key": [
+        "book_id",
+        "chapter_id"
+      ],
+      "zh_url_aliases_normalized": true,
+      "baseline_same_chapter_witness_count": 15,
+      "baseline_same_chapter_witness_ids": [
+        "DLR-WIT-WEB-0006",
+        "DLR-WIT-0137",
+        "DLR-WIT-0486",
+        "DLR-WIT-0506",
+        "DLR-WIT-0994",
+        "DLR-WIT-1005",
+        "DLR-WIT-1104",
+        "DLR-WIT-1160",
+        "DLR-WIT-1733",
+        "DLR-WIT-1817",
+        "DLR-WIT-3816",
+        "DLR-WIT-5552",
+        "DLR-WIT-5659",
+        "DLR-WIT-5669",
+        "DLR-WIT-5670"
+      ],
+      "earlier_seen_reference": "DLR-WIT-5670 limits已明确邻段L196—198已见电子内容，主体与事类细拆另包。",
+      "increment": "既有同载体已见邻段的七行精确定位、原字与类型、对象层级和条件细核；不称首次取得文字、新原页或新版本。"
+    }
+  },
+  "source_records": [
+    {
+      "id": "CY-2710-01",
+      "record_kind": "NAMED_SEXAGENARY_DAY",
+      "source_day_label": "丁卯",
+      "day_stem": "丁",
+      "day_branch": "卯",
+      "given_positions": {
+        "干上": "申",
+        "支上": "辰"
+      },
+      "given_transmissions": null,
+      "night_in_source": null,
+      "source_day_word": {
+        "text": "日",
+        "electronic_line_number": 517,
+        "line_type": 1,
+        "ordinary_web_window_displays_word": true,
+        "supplied_by_inference": false
+      },
+      "object_roles": {
+        "reference": "日干丁",
+        "day_branch": "日支卯",
+        "source_wealth_object": "干上申",
+        "source_assisting_object": "支上辰"
+      },
+      "object_namespace": "BRANCH_SPIRITS_WITH_GIVEN_POSITIONS",
+      "source_loci": [
+        516,
+        517,
+        518
+      ],
+      "field_status": {
+        "day_night": {
+          "value": null,
+          "status": "NOT_STATED_IN_THIS_EXAMPLE"
+        },
+        "occupied_hour_and_month_general": {
+          "value": null,
+          "status": "NOT_STATED_IN_THIS_EXAMPLE"
+        },
+        "conventional_xun_void": {
+          "value": null,
+          "status": "DERIVABLE_FROM_GIVEN_DAY_NOT_COMPUTED"
+        },
+        "relative_plate_shift": {
+          "value": null,
+          "status": "DERIVABLE_FROM_GIVEN_BRANCH_PAIR_UNDER_DECLARED_PLATE_CONVENTION_NOT_COMPUTED",
+          "basis": "日支卯与支上辰已给；声明盘面约定后可派生候选，寄宫法不是利用这组支位的必要前提。"
+        },
+        "general_assignment": {
+          "value": null,
+          "status": "NOT_ARRANGED_OR_VERIFIED_NOT_DECLARED_IMPOSSIBLE"
+        }
+      }
+    },
+    {
+      "id": "CY-2710-02",
+      "record_kind": "DAY_STEM_FAMILY",
+      "source_day_label": "六丙",
+      "day_stem": "丙",
+      "day_branch": null,
+      "given_positions": null,
+      "given_transmissions": [
+        "酉",
+        "丑",
+        "巳"
+      ],
+      "night_in_source": true,
+      "general_names_as_given": [
+        "贵",
+        "勾",
+        "常"
+      ],
+      "general_element_as_given": "土",
+      "general_to_transmission_assignment": null,
+      "trine_element_by_usual_association": "金",
+      "source_day_word": {
+        "text": "日",
+        "electronic_line_number": 520,
+        "line_type": 2,
+        "ordinary_web_window_displays_word": false,
+        "supplied_by_inference": false
+      },
+      "source_loci": [
+        519,
+        520,
+        521,
+        522
+      ],
+      "object_namespace": "HEAVENLY_GENERAL_GROUP_AND_TRANSMISSION_GROUP_WITH_COMPONENT_COMPARISON",
+      "source_transmission_predicate": "三传作财",
+      "component_elements_retained": {
+        "酉": "金",
+        "丑": "土",
+        "巳": "火"
+      },
+      "group_model_status": "通常三合关联作为解释候选；与前文合局语境相容，原519未另写合局，不证明合化实际成立。",
+      "general_assignment_status": "原列贵勾常与酉丑巳的逐位配对未核；顺序配对可作候选，不能无标记接受或仅因无箭头而排除。",
+      "field_status": {
+        "day_night": {
+          "value": "NIGHT",
+          "status": "SOURCE_GIVEN"
+        },
+        "specific_day_branch": {
+          "value": null,
+          "status": "NOT_INSTANTIATED_FROM_SOURCE_DAY_STEM_FAMILY"
+        },
+        "occupied_hour_and_month_general": {
+          "value": null,
+          "status": "NOT_STATED_IN_THIS_EXAMPLE"
+        },
+        "conventional_xun_void": {
+          "value": null,
+          "status": "NOT_UNIQUE_FROM_DAY_STEM_FAMILY_ALONE_NOT_COMPUTED"
+        },
+        "general_assignment": {
+          "value": null,
+          "status": "NOT_ARRANGED_OR_VERIFIED_NOT_DECLARED_IMPOSSIBLE"
+        }
+      }
+    }
+  ],
+  "condition_scope": {
+    "fan_zhan_yi_tong": {
+      "line_id": "518",
+      "near_context": "支神助财丁卯例之后、天将助财格名之前",
+      "reading_status": "LOCAL_ANTECEDENT_SUPPORTED_FULL_PREDICATE_AND_WIDER_SCOPE_UNRESOLVED",
+      "all_topics_favorable_asserted": false
+    },
+    "wealth_topic": {
+      "line_id": "521",
+      "source_anchor": "求才",
+      "editorial_topic_label": "求财类",
+      "label_is_raw_text_replacement": false,
+      "source_evaluation": "大宜",
+      "near_context": "天将助财六丙日组例",
+      "night_condition_in_same_example": true
+    },
+    "illness_topic": {
+      "line_id": "522",
+      "source_anchor": "占病",
+      "source_evaluation": "凶",
+      "near_context": "天将助财例后的条件句",
+      "wider_antecedent_scope": "UNRESOLVED",
+      "not_a_real_world_outcome_prediction": true
+    },
+    "electronic_grouping_limit": "517–522同平台paragraphId不能统一两格；519与521同logicSentenceId只支持电子组织，不是原作者句读证明。",
+    "earlier_rules_not_automatically_inherited": [
+      "旧514财爻空亡亦可用",
+      "旧514不按脱气取用"
+    ]
+  },
+  "computation_verification": {
+    "status": "MATCH",
+    "source_records": 2,
+    "named_day_records": 1,
+    "day_stem_family_records": 1,
+    "directed_relations": 13,
+    "shared_conclusion_booleans": 9,
+    "projection_sha256": "c4b8c436c096a3dc53fb1b00f4190d2beb5b948047f88968e884f3630468e5da",
+    "comparison_projection": {
+      "rows": [
+        [
+          "CY-2710-01",
+          "branch_spirit_to_wealth_spirit",
+          "土",
+          "金",
+          "GENERATES"
+        ],
+        [
+          "CY-2710-01",
+          "day_branch_to_branch_spirit",
+          "木",
+          "土",
+          "OVERCOMES"
+        ],
+        [
+          "CY-2710-01",
+          "day_to_branch_spirit",
+          "火",
+          "土",
+          "GENERATES"
+        ],
+        [
+          "CY-2710-01",
+          "day_to_wealth_spirit",
+          "火",
+          "金",
+          "OVERCOMES"
+        ],
+        [
+          "CY-2710-02",
+          "day_to_chou",
+          "火",
+          "土",
+          "GENERATES"
+        ],
+        [
+          "CY-2710-02",
+          "day_to_generals",
+          "火",
+          "土",
+          "GENERATES"
+        ],
+        [
+          "CY-2710-02",
+          "day_to_si",
+          "火",
+          "火",
+          "SAME"
+        ],
+        [
+          "CY-2710-02",
+          "day_to_trine",
+          "火",
+          "金",
+          "OVERCOMES"
+        ],
+        [
+          "CY-2710-02",
+          "day_to_you",
+          "火",
+          "金",
+          "OVERCOMES"
+        ],
+        [
+          "CY-2710-02",
+          "generals_to_chou",
+          "土",
+          "土",
+          "SAME"
+        ],
+        [
+          "CY-2710-02",
+          "generals_to_si",
+          "土",
+          "火",
+          "GENERATED_BY"
+        ],
+        [
+          "CY-2710-02",
+          "generals_to_trine",
+          "土",
+          "金",
+          "GENERATES"
+        ],
+        [
+          "CY-2710-02",
+          "generals_to_you",
+          "土",
+          "金",
+          "GENERATES"
+        ]
+      ],
+      "conclusions": {
+        "branch_case_day_overcomes_wealth_spirit": true,
+        "branch_case_helper_generates_wealth_spirit": true,
+        "branch_case_day_generates_helper": true,
+        "branch_case_day_branch_overcomes_helper": true,
+        "family_day_overcomes_trine": true,
+        "family_generals_generate_trine": true,
+        "family_day_generates_generals": true,
+        "all_individual_branches_are_day_wealth": false,
+        "all_individual_branches_generated_by_general_element": false,
+        "day_to_component_relation_counts": {
+          "OVERCOMES": 1,
+          "GENERATES": 1,
+          "SAME": 1
+        },
+        "general_element_to_component_relation_counts": {
+          "GENERATES": 1,
+          "SAME": 1,
+          "GENERATED_BY": 1
+        }
+      }
+    },
+    "script_sha256": {
+      "study/research/wealth-assistance-object-levels-2710-r1.py": "199145a14741229489c9a704028a408149fb7aafdd5c913d050e547ec750bfc5",
+      "study/research/wealth-assistance-object-levels-2710-r1.mjs": "3817cf37eaed6c10ba708e2480ef047c2d1b0c8072c86cb1631115c5401ce98b"
+    },
+    "output_sha256": {
+      "python": "c7a5727744a3ae612b560858584543b901bc11eeccff87947cf0d84d30303157",
+      "javascript": "9fd15c553fb7c6c6f78cb433ea69b9a3bbedeefe5b61d304c0829c8ed9598167"
+    },
+    "projection_contract": {
+      "row_columns": [
+        "case_id",
+        "python_edge_key",
+        "from_element",
+        "to_element",
+        "relation"
+      ],
+      "row_sort": "lexicographic list sort; identifiers are ASCII",
+      "digest_encoding": "UTF-8 JSON, recursive sort_keys, ensure_ascii=False, compact separators, no trailing newline",
+      "A_javascript_edge_mapping": {
+        "day_to_wealth_spirit": "day_stem_to_stem_top",
+        "branch_spirit_to_wealth_spirit": "branch_top_to_stem_top",
+        "day_to_branch_spirit": "day_stem_to_branch_top",
+        "day_branch_to_branch_spirit": "day_branch_to_branch_top"
+      },
+      "B_javascript_group_edge_mapping": {
+        "day_to_trine": "day_stem_to_group",
+        "generals_to_trine": "general_group_to_group",
+        "day_to_generals": "day_stem_to_general_group"
+      },
+      "B_member_mapping": {
+        "you": "酉",
+        "chou": "丑",
+        "si": "巳"
+      },
+      "B_member_fields": {
+        "day": "day_stem_to_branch",
+        "generals": "general_group_to_branch"
+      },
+      "limits": "仅共同输入、13条边、九个布尔及两组关系计数对照；说明字段和原始输出字节不要求相同。"
+    }
+  },
+  "semantic_controls": [
+    {
+      "id": "C01",
+      "rejected_move": "凡占亦同及平台同段被当成全段同一吉凶总则",
+      "source_or_case": "518及517–522",
+      "required_handling": "先记前例近邻回指，完整谓语和更广回指待定；同paragraphId不合并两格的条件。"
+    },
+    {
+      "id": "C02",
+      "rejected_move": "以干上或支上位置直接替换关系参照",
+      "source_or_case": "CY-2710-01",
+      "required_handling": "丁、卯、申、辰分别建对象；源财爻近指干上申，不因辰在支上就换财对象或六亲参照。"
+    },
+    {
+      "id": "C03",
+      "rejected_move": "把支上神辰改成日支卯",
+      "source_or_case": "516–517",
+      "required_handling": "本格助生主体是辰；不能生成卯助生申这条源文未给的关系。"
+    },
+    {
+      "id": "C04",
+      "rejected_move": "把支上地支神与天将层合并",
+      "source_or_case": "CY-2710-01/02",
+      "required_handling": "同属土不使两个对象相同；辰的边不能直接代替贵勾常土神群的边。"
+    },
+    {
+      "id": "C05",
+      "rejected_move": "整体作财下放为各支皆财或各支皆金",
+      "source_or_case": "CY-2710-02",
+      "required_handling": "金局关联与酉金、丑土、巳火的原元素分别保存；逐支只有酉对丙为所克。"
+    },
+    {
+      "id": "C06",
+      "rejected_move": "土神助金局下放为土生每支",
+      "source_or_case": "CY-2710-02",
+      "required_handling": "土对酉为生、对丑同类、对巳受生；逐支元素检查不是实际三将搭乘排表。"
+    },
+    {
+      "id": "C07",
+      "rejected_move": "将两组文字顺序当已验传位配对",
+      "source_or_case": "521",
+      "required_handling": "贵勾常和酉丑巳各保留原序；逐位映射未核，顺序配对候选既不自动确认也不因缺箭头而直接否定。"
+    },
+    {
+      "id": "C08",
+      "rejected_move": "混同未明载、可派生未算、未实例化与不可推导",
+      "source_or_case": "两记录field_status",
+      "required_handling": "六丙例夜占已给；丁卯例通常旬空可派生未算，且盘移候选可由已给卯/辰支位在声明盘面约定后派生，未算；六丙未选具体日支，排将规则未核，不能笼统以缺时将断言全部不可算。"
+    },
+    {
+      "id": "C09",
+      "rejected_move": "跨事类或跨段自动继承评价",
+      "source_or_case": "518、521、522及旧514",
+      "required_handling": "求才/占病就近分存；不把邻段空亡或不按脱气取用自动移植；不把原文传统评价变成实际效验。"
+    },
+    {
+      "id": "C10",
+      "rejected_move": "把助生改成生我或自动套他书四原称",
+      "source_or_case": "两记录有向边",
+      "required_handling": "明确助生者、受生者与日干；两例均日干生助生主体，不能据助字称其为生日干的印绶。"
+    },
+    {
+      "id": "C11",
+      "rejected_move": "日干族实例化为一张或六张已核课盘",
+      "source_or_case": "六丙",
+      "required_handling": "只保留日干族与给定三传结构条件，不任选日支，也不把该源序写成六丙各时的通用取传规则。"
+    },
+    {
+      "id": "C12",
+      "rejected_move": "电子行与原字被无标记整理",
+      "source_or_case": "517、520、521",
+      "required_handling": "丁卯例日字在type1原行，六丙例日字另在type2；财/才和贵勾常原缩称分存，lineType不定原版式或作者身份。"
+    }
+  ],
+  "review_status": "INDEPENDENT_REVIEWS_COMPLETE_WITH_ONE_CORRECTION_APPLIED",
+  "preserved_boundaries": [
+    "原影与纸叶未核，电子组织不定原作者句读",
+    "行538、图7原意、辛亥日/月及人名、1820候选、乾？/旁注、B第二影与C印次待核",
+    "旧NEXT、189 OPEN/P0、历史研习前沿、第三书与生产冻结不变"
+  ],
+  "independent_review": {
+    "electronic_source_and_deduplication": "七行定位、原字类型、电子句段组织、回指范围与已见邻段去重：范围内通过。",
+    "computation": "13条关系、九布尔、两组计数及投影映射：范围内通过；独立复算者重核投影摘要。",
+    "semantic_controls": "十二项阅读控制及下一包边界：修正一项盘移派生依赖后，其余范围内通过。",
+    "correction": "十干寄宫不作为由卯/辰支位推盘移的必要前提；声明盘面约定后可派生，值仍为空且本包未算。",
+    "correction_verification": "JS资料状态与数据字段一致；重新运行修正元数据的JS后，共同13边及摘要保持不变。",
+    "new_plate_or_general_calculation_for_correction": false
+  }
+}
