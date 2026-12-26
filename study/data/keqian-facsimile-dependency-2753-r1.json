@@ -1,0 +1,248 @@
+{
+  "schema": "DLR_KEQIAN_FACSIMILE_DEPENDENCY_2753_R1",
+  "baseline": {
+    "head": "13a06631efed1ceae58965743dfe18a63be034dd",
+    "tree": "a0108f0ac50c25b80431048577e84af0eb071fd5",
+    "ci_run": 51958961124
+  },
+  "pins": [
+    {
+      "path": "study/SESSION-2508-D8-KEQIAN-723-FACSIMILE-AND-CATALOG-CITATION-LAYERS-R1.md",
+      "sha": "214bca75443fb1e2976b40648e383c88eb2f92ec"
+    },
+    {
+      "path": "study/SESSION-2509-D8-KEQIAN-720-FACSIMILE-AND-WUHUOQIAN-CANDIDATE-R1.md",
+      "sha": "d87c388355e2ee3ed8fdd3d85cfeb84d8d3eaaea"
+    },
+    {
+      "path": "study/SESSION-2576-D8-KEQIAN-720-723-JUNZHAI-VERSION-BRANCHES-R1.md",
+      "sha": "5619d3d5c8d46ba50f0901b8bf6cf3fbe1877bb4"
+    },
+    {
+      "path": "study/SESSION-2577-D8-JUNZHAI-1880-ZHANG-REPRINT-IMPRINT-R1.md",
+      "sha": "38237b54f6b1232737e132773e3d970d47197021"
+    },
+    {
+      "path": "study/SESSION-2578-D8-KEQIAN-TONGKAO-TUSHU-JICHENG-CITATION-DEPENDENCY-R1.md",
+      "sha": "57838f6499cab8d33d098ddcf73cf63f535feb45"
+    },
+    {
+      "path": "study/SESSION-2353-YUAN-MING-INSTITUTIONS-AND-TECHNICAL-TRANSMISSION-R1.md",
+      "sha": "05ed0dc7c630404b718aa9c58fc4ef6489782b21"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "A",
+      "work": "郡斋读书志后志",
+      "carrier": "四部丛刊三编影印袁本",
+      "urls": [
+        "https://zh.wikisource.org/wiki/Page:Sibu_Congkan_Sanbian205-晁公武-昭德先生郡齋讀書志-8-8.djvu/29",
+        "https://zh.wikisource.org/wiki/Page:Sibu_Congkan_Sanbian205-晁公武-昭德先生郡齋讀書志-8-8.djvu/30"
+      ],
+      "evidence": "TARGET_IMAGE_CURRENT",
+      "reading": 720,
+      "printed": "29–30扫描面跨页",
+      "scope": "书名与数量相接核实；非亲验宋代实物，目标叶修补年代未定"
+    },
+    {
+      "id": "B",
+      "work": "郡斋读书志后志",
+      "carrier": "文渊阁四库0674册",
+      "urls": [
+        "https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0674冊.djvu/404"
+      ],
+      "evidence": "TARGET_IMAGE_RECHECK",
+      "reading": 720,
+      "printed": "674-399",
+      "prior": "SESSION-2509/WIT5499"
+    },
+    {
+      "id": "C",
+      "work": "文献通考",
+      "carrier": "NLC892-412004000635-2556",
+      "urls": [
+        "https://upload.wikimedia.org/wikipedia/commons/c/c8/NLC892-412004000635-2556_%E6%96%87%E7%8D%BB%E9%80%9A%E8%80%83_%E7%AC%AC25%E5%86%8A.pdf#page=40"
+      ],
+      "evidence": "TARGET_IMAGE_HISTORICAL_RECORD_ONLY",
+      "reading": 723,
+      "printed": "卷220九叶",
+      "prior": "SESSION-2508/WIT5495；旧提取漏三，本轮未重开"
+    },
+    {
+      "id": "D",
+      "work": "文献通考",
+      "carrier": "文渊阁四库0614册",
+      "urls": [
+        "https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0614冊.djvu/613"
+      ],
+      "evidence": "TARGET_IMAGE_CURRENT",
+      "reading": 723,
+      "printed": "614-608",
+      "prior": "WIT5497此前文字层"
+    },
+    {
+      "id": "E",
+      "work": "古今图书集成经籍典",
+      "carrier": "593册",
+      "urls": [
+        "https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_593_(1700-1725).djvu/32"
+      ],
+      "evidence": "TARGET_IMAGE_CURRENT",
+      "reading": 723,
+      "printed": "扫描面32；经籍典460",
+      "scope": "转引文献通考，不独立宋代观察"
+    },
+    {
+      "id": "F",
+      "work": "四库全书总目",
+      "carrier": "文渊阁四库0003册",
+      "urls": [
+        "https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0003冊.djvu/404"
+      ],
+      "evidence": "TARGET_IMAGE_CURRENT",
+      "reading": 720,
+      "printed": "3-399",
+      "scope": "无惑钤提要中720是大全总钤描述；不是课钤实录数字",
+      "tentative_identity": "无惑钤或即课钤，馆臣未定"
+    },
+    {
+      "id": "H",
+      "work": "郡斋读书志卷十四",
+      "carrier": "CADAL11203037电子录文",
+      "urls": [
+        "https://www.shidianguji.com/book/CADAL11203037/chapter/1lkl6knzq1t82"
+      ],
+      "evidence": "TEXT_ONLY",
+      "reading": 723,
+      "scope": "1880重刻目标叶仍未证，不把同书ID视为目标原叶"
+    },
+    {
+      "id": "I",
+      "work": "郡斋读书志",
+      "carrier": "台北故宫故善003689—003693",
+      "urls": [
+        "https://catalog.digitalarchives.tw/item/00/12/61/35.html"
+      ],
+      "evidence": "INSTITUTION_CATALOGUE",
+      "reading": null,
+      "scope": "1249袁州刊后代修补本，5册1函；馆目不直接证目标读数"
+    },
+    {
+      "id": "K",
+      "work": "郡斋读书志",
+      "carrier": "1819汪氏艺芸书舍衢本国图第四册",
+      "urls": [
+        "https://commons.wikimedia.org/wiki/File:NLC892-002317888-315554_昭德先生郡齋讀書志_二十卷，卷首一卷_第4冊.pdf"
+      ],
+      "evidence": "CATALOGUE_AND_NAVIGATION_IMAGE_ONLY",
+      "reading": null,
+      "scope": "卷十三至十五，72页；封面导航图不等目标原叶；原PDF与目标预览失败"
+    },
+    {
+      "id": "L",
+      "work": "文献通考",
+      "carrier": "NCL-04478_54 PDF",
+      "urls": [],
+      "evidence": "OCR_ONLY_TARGET_SCREENSHOT_FAILED",
+      "reading": null,
+      "ocr_candidate": 720,
+      "scope": "旧2508已有三字被漏提例；此次不以OCR裁字"
+    },
+    {
+      "id": "M",
+      "work": "宋史艺文志",
+      "carrier": "卷206录文",
+      "urls": [
+        "https://zh.wikisource.org/wiki/宋史/卷206"
+      ],
+      "evidence": "TEXT_ONLY",
+      "reading": null,
+      "title": "六壬课钤一卷",
+      "scope": "卷数不是课数；独立课秘诀一卷不可并入"
+    },
+    {
+      "id": "O",
+      "work": "国史经籍志",
+      "carrier": "焦竑电子录文",
+      "urls": [
+        "https://www.shidianguji.com/book/CADAL02091118/chapter/1lcq2mvzr5uei"
+      ],
+      "evidence": "TEXT_ONLY",
+      "reading": null,
+      "related_titles": [
+        "三傳四課鈐一卷",
+        "六壬鈐一卷"
+      ],
+      "scope": "L2335/2339，精确词未命中不等无此书；不据近名归并"
+    },
+    {
+      "id": "P",
+      "work": "六壬总钤",
+      "carrier": "上海图书馆抄本二手书目",
+      "urls": [
+        "https://www.guoxuedashi.com/shumu/gj-1935753fq.html"
+      ],
+      "evidence": "SEARCH_INDEX_ONLY",
+      "reading": null,
+      "scope": "题不分卷，未核馆藏号、原叶或内容"
+    }
+  ],
+  "edges": [
+    {
+      "from": "C",
+      "to": "E",
+      "type": "EXPLICIT_WORK_LEVEL_CITATION",
+      "note": "经籍典460大标题转引马端临文献通考；不表示此具体NLC扫描本为底本"
+    },
+    {
+      "from": "D",
+      "to": "E",
+      "type": "SAME_CITED_WORK_NOT_PHYSICAL_PARENT",
+      "note": "同文献通考传承，四库本并非断定集成物理底本"
+    },
+    {
+      "from": "A",
+      "to": "B",
+      "type": "SAME_WORK_NO_DIRECT_PARENT_CLAIM",
+      "note": "袁本后志与四库后志数字一致，不定直接抄刻关系"
+    },
+    {
+      "from": "A",
+      "to": "I",
+      "type": "COMPATIBLE_EDITION_METADATA_ONLY",
+      "note": "四部丛刊题影故宫藏袁州刊本；未核当前故善号码与影印底本逐叶同一"
+    },
+    {
+      "from": "H",
+      "to": "K",
+      "type": "HISTORICAL_REPRINT_RELATION_ONLY",
+      "note": "旧2577实见1880章氏刊记用艺芸书舍本；不推目标数字同读"
+    }
+  ],
+  "arithmetic": {
+    "days": 60,
+    "hours": 12,
+    "product": 720,
+    "difference_723": 3,
+    "current_target_catalogue_readings": {
+      "720": 2,
+      "723": 2
+    },
+    "original_keqian_text_images": 0,
+    "independent_original_count_inference": "NOT_PERMITTED"
+  },
+  "method": "逐图判读题名、跨页位置、数量；按载体与著作分别登记，不从见证数量推祖本",
+  "source_scope": {
+    "original_target_images_current": 5,
+    "explanation": "袁本两扫描面；通考0614、集成593、四库总目0003各一；另四库郡斋0674旧图重验一、1819导航封面一，非目标新图；不宣称全库首次。",
+    "registrations": "4条精确专题原影见证追加，既有作品ID，不作新独立来源；未全库URL去重。"
+  },
+  "blocked": [
+    "乐平壬课纂义独立原叶未得；仅旧书目或检索索引",
+    "口诀纂题署新叶未得，不重复2581公开照片",
+    "1819衢本目标原影、现藏袁本逐叶及亡佚课钤/无惑钤独立原书未得",
+    "宋史PDF和NCL-04478_54目标截图失败"
+  ],
+  "validation": "JS实跑证据节点、关系端点、算术与数值分组；非OCR或古籍真伪自动验证。"
+}
