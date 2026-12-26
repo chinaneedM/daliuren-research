@@ -1,0 +1,471 @@
+{
+  "schema": "DLR_KEJING_CASE_DATE_VARIANTS_QUOTATION_BOUNDARY_2764_R1",
+  "date": "2026-12-27",
+  "baseline": {
+    "head": "32ee596439faaab5e54f2a65c4914d5b6dcccaa0",
+    "tree": "5f80811cbe340b1efd843890ff786010d1bee848",
+    "accepted_run": 51979004156
+  },
+  "pins": [
+    {
+      "path": "study/data/tongshen-zhiyi-zuanyi-2752-r1.json",
+      "sha": "426aa99d88bf411601222c21466b1a1792f56918"
+    },
+    {
+      "path": "study/data/kejing-count-facsimile-direct-candidate-2763-r1.json",
+      "sha": "299fbbfd4a837ef4ad872de310d82cbd53aa35ca"
+    },
+    {
+      "path": "study/SESSION-2763-D8-KEJING-COUNT-FACSIMILE-AND-DIRECT-CANDIDATE-BOUNDARY-R1.md",
+      "sha": "0f811e6d3c92f1be37bada0572d6ffc071850af7"
+    },
+    {
+      "path": "study/SESSION-2069-TANYUAN-FOUR-DAYS-AND-REPEATED-YUANSHOU-AUDIT-R1.md",
+      "sha": "a18bf1c6228904b18ab414667dbb72446419ea81"
+    }
+  ],
+  "sources": [
+    {
+      "id": "J73",
+      "url": "https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_480_(1700-1725).djvu/73",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Gujin_Tushu_Jicheng%2C_Volume_480_%281700-1725%29.djvu/page73-1920px-Gujin_Tushu_Jicheng%2C_Volume_480_%281700-1725%29.djvu.jpg",
+      "grade": "DIRECT_HISTORICAL_COMPENDIUM_IMAGE_TARGETED_REVIEW",
+      "note": "实际点图像链接22取得第73扫描面，观月经、心镜、袖中金分栏。小字日柱精确读法以同卷及四库电子录文为主，未声称逐字高清图校；同载体旧72、74另有见证。"
+    },
+    {
+      "id": "J724",
+      "url": "https://zh.wikisource.org/zh-hant/欽定古今圖書集成/博物彙編/藝術典/第724卷",
+      "grade": "DIRECT_E_TEXT",
+      "anchors": {
+        "main": [
+          161,
+          170
+        ],
+        "guanyue": [
+          195,
+          202,
+          206
+        ],
+        "xiuzhong": [
+          245,
+          246
+        ],
+        "chongshen": [
+          255,
+          270
+        ]
+      },
+      "note": "丁丑/辛巳、日上酉甲寅、三个应期例；分引书和主篇，不将全部小例自动归元首。"
+    },
+    {
+      "id": "K",
+      "url": "https://www.shidianguji.com/book/NA09040/chapter/1m5wvr5ay3py3",
+      "grade": "DIRECT_E_TEXT",
+      "anchors": {
+        "main": [
+          113,
+          138
+        ],
+        "xiuzhong": [
+          211,
+          231
+        ],
+        "chongshen": [
+          240,
+          282
+        ]
+      },
+      "note": "主篇丁丑疑OCR了丑，二上与集成一上异读；引文辛已为疑形，与四库辛巳对照，保留原录不直接校字。观月经多行注释在该电子呈现省损，不填补。"
+    },
+    {
+      "id": "D",
+      "url": "https://zh.wikisource.org/wiki/六壬大全_(四庫全書本)/卷05",
+      "grade": "DIRECT_E_TEXT",
+      "anchors": {
+        "main": [
+          123,
+          127
+        ],
+        "guanyue": [
+          132,
+          135
+        ],
+        "xiuzhong": [
+          148,
+          149
+        ],
+        "chongshen": [
+          153,
+          161
+        ]
+      },
+      "note": "四库同篇丁丑，袖中金辛巳及甲寅；甲子第二课子加未、庚辰太乙加申、乙酉三传申子辰。电子文本非另一独立古本确证。"
+    },
+    {
+      "id": "J74",
+      "url": "https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_480_(1700-1725).djvu/74",
+      "grade": "DIRECT_PAGE_TEXT_PREVIOUS_IMAGE_LOCATOR",
+      "note": "L135–145乙亥重审，四课酉乙、寅酉、辰亥、酉辰；本轮复读文字层，74面为2763旧目验，不计新图。"
+    },
+    {
+      "id": "D-XZJ",
+      "url": "https://www.shidianguji.com/book/SK1599/chapter/1m1g2evgan7l2",
+      "grade": "SEARCH_INDEX",
+      "note": "同四库袖中金辛已电子疑形。非独立袖中金原本。"
+    },
+    {
+      "id": "XU-CAT",
+      "url": "https://www.guoxuedashi.com/shumu/gj-1453168ev.html",
+      "grade": "SEARCH_INDEX_RECHECK",
+      "note": "清金阊徐振南刻本易林补遗旧2763线索；本轮检索仍未取得独立刊记或确年。"
+    },
+    {
+      "id": "KOREA-CATEGORY",
+      "url": "https://commons.wikimedia.org/wiki/Category:秘藏大六壬大全善本",
+      "grade": "FILE_LIST",
+      "note": "CNTS-00047977966为11文件、77967为6文件；不能由数字分册计古籍版次。"
+    },
+    {
+      "id": "KOREA-6",
+      "url": "https://commons.wikimedia.org/wiki/File:CNTS-00047977967_6_秘藏大六壬大全善本._1-6-_郭御靑(淸)_校訂.pdf",
+      "grade": "FILE_METADATA_SEARCH",
+      "note": "77967著录影印本11卷6册、KOL000014788，馆藏号线索及目录入手法/神将/各赋/课经上下/毕法上下合符。未取得实体身份独立性证据。"
+    },
+    {
+      "id": "KOREA-PREFACE",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/CNTS-00047977967_1_%E7%A7%98%E8%97%8F%E5%A4%A7%E5%85%AD%E5%A3%AC%E5%A4%A7%E5%85%A8%E5%96%84%E6%9C%AC._1-6-_%E9%83%AD%E5%BE%A1%E9%9D%91%28%E6%B7%B8%29_%E6%A0%A1%E8%A8%82.pdf#page=6",
+      "grade": "SEARCH_SNIPPET_PDF_OPEN_FAILED",
+      "note": "索引描述梓人徐振南；PDF本身和Commons第一册页面均打不开，未进入可截图状态，不当原影或原序年代证据。"
+    }
+  ],
+  "model": {
+    "domain": 720,
+    "old_2752_rows_agree": 720,
+    "convention": "固定干寄宫、真实日干五行；D=将减时或由上下加临推定；下贼优先，去重后仅一个候选即取，多候选同比唯一则取，余不裁。所有chain仅普通D非0/6样例推导，不宣称古籍三传原图。",
+    "case_anchors": [
+      {
+        "key": "丁丑D8",
+        "layer": "课经主篇",
+        "claim": "巳加酉发用",
+        "matches": true
+      },
+      {
+        "key": "辛巳D8",
+        "layer": "袖中金引文",
+        "claim": "巳加酉发用",
+        "matches": false
+      },
+      {
+        "key": "甲寅D7",
+        "layer": "袖中金",
+        "claim": "日上酉为用且称元首",
+        "matches": true,
+        "note": "日干寄宫与日支同位，日上/辰上参照相同；两上克角色同一酉，复用2069早期重复元首记录，新增引文证据对照。"
+      },
+      {
+        "key": "甲子D5",
+        "layer": "观月经",
+        "claim": "第二课子加未发用",
+        "matches": true,
+        "note": "D由明确加临反推，不预设正月历法；午时则亥将，三下贼而同比子唯一，应期说明并非严格元首。"
+      },
+      {
+        "key": "庚辰D9",
+        "layer": "观月经",
+        "claim": "子将卯时太乙加申",
+        "matches": true
+      },
+      {
+        "key": "乙酉D4",
+        "layer": "观月经",
+        "claim": "午将寅时申加乙、申子辰",
+        "matches": true
+      },
+      {
+        "key": "乙亥D5",
+        "layer": "重审主篇",
+        "claim": "酉将辰时寅加酉，初寅",
+        "matches": true,
+        "note": "继承2763反例，J74页级盘式录文相容。"
+      }
+    ],
+    "cases": [
+      {
+        "day": "丁丑",
+        "D": 8,
+        "upper": "卯亥酉巳",
+        "lower": "丁卯丑酉",
+        "down": [],
+        "up": [
+          4
+        ],
+        "candidates": "巳",
+        "parity": "巳",
+        "selected": "巳",
+        "chain": "巳丑酉"
+      },
+      {
+        "day": "辛巳",
+        "D": 8,
+        "upper": "午寅丑酉",
+        "lower": "辛午巳丑",
+        "down": [],
+        "up": [
+          1
+        ],
+        "candidates": "午",
+        "parity": "",
+        "selected": "午",
+        "chain": "午寅戌"
+      },
+      {
+        "day": "甲寅",
+        "D": 7,
+        "upper": "酉辰酉辰",
+        "lower": "甲酉寅酉",
+        "down": [],
+        "up": [
+          1,
+          3
+        ],
+        "candidates": "酉",
+        "parity": "",
+        "selected": "酉",
+        "chain": "酉辰亥"
+      },
+      {
+        "day": "甲子",
+        "D": 5,
+        "upper": "未子巳戌",
+        "lower": "甲未子巳",
+        "down": [
+          1,
+          2,
+          3
+        ],
+        "up": [],
+        "candidates": "未子巳",
+        "parity": "子",
+        "selected": "子",
+        "chain": "子巳戌"
+      },
+      {
+        "day": "庚辰",
+        "D": 9,
+        "upper": "巳寅丑戌",
+        "lower": "庚巳辰丑",
+        "down": [],
+        "up": [
+          1
+        ],
+        "candidates": "巳",
+        "parity": "",
+        "selected": "巳",
+        "chain": "巳寅亥"
+      },
+      {
+        "day": "乙酉",
+        "D": 4,
+        "upper": "申子丑巳",
+        "lower": "乙申酉丑",
+        "down": [],
+        "up": [
+          1
+        ],
+        "candidates": "申",
+        "parity": "",
+        "selected": "申",
+        "chain": "申子辰"
+      },
+      {
+        "day": "乙亥",
+        "D": 5,
+        "upper": "酉寅辰酉",
+        "lower": "乙酉亥辰",
+        "down": [
+          2
+        ],
+        "up": [
+          1,
+          3
+        ],
+        "candidates": "寅",
+        "parity": "",
+        "selected": "寅",
+        "chain": "寅未子"
+      }
+    ],
+    "compatible_fixed_D8_strict_yuanshou_chosen_si": [
+      {
+        "day": "乙丑",
+        "D": 8,
+        "upper": "子申酉巳",
+        "lower": "乙子丑酉",
+        "down": [],
+        "up": [
+          4
+        ],
+        "candidates": "巳",
+        "parity": "巳",
+        "selected": "巳",
+        "chain": "巳丑酉"
+      },
+      {
+        "day": "丁丑",
+        "D": 8,
+        "upper": "卯亥酉巳",
+        "lower": "丁卯丑酉",
+        "down": [],
+        "up": [
+          4
+        ],
+        "candidates": "巳",
+        "parity": "巳",
+        "selected": "巳",
+        "chain": "巳丑酉"
+      },
+      {
+        "day": "乙酉",
+        "D": 8,
+        "upper": "子申巳丑",
+        "lower": "乙子酉巳",
+        "down": [],
+        "up": [
+          3
+        ],
+        "candidates": "巳",
+        "parity": "巳",
+        "selected": "巳",
+        "chain": "巳丑酉"
+      },
+      {
+        "day": "癸巳",
+        "D": 8,
+        "upper": "酉巳丑酉",
+        "lower": "癸酉巳丑",
+        "down": [],
+        "up": [
+          2
+        ],
+        "candidates": "巳",
+        "parity": "巳",
+        "selected": "巳",
+        "chain": "巳丑酉"
+      },
+      {
+        "day": "丁酉",
+        "D": 8,
+        "upper": "卯亥巳丑",
+        "lower": "丁卯酉巳",
+        "down": [],
+        "up": [
+          3
+        ],
+        "candidates": "巳",
+        "parity": "巳",
+        "selected": "巳",
+        "chain": "巳丑酉"
+      }
+    ],
+    "one_character_from_xinsi": [
+      "癸巳"
+    ],
+    "incomplete_hai": [
+      {
+        "day": "乙亥",
+        "D": 8,
+        "upper": "子申未卯",
+        "lower": "乙子亥未",
+        "down": [],
+        "up": [
+          3,
+          4
+        ],
+        "candidates": "未卯",
+        "parity": "未卯",
+        "selected": null,
+        "chain": null
+      },
+      {
+        "day": "丁亥",
+        "D": 8,
+        "upper": "卯亥未卯",
+        "lower": "丁卯亥未",
+        "down": [],
+        "up": [
+          3,
+          4
+        ],
+        "candidates": "未卯",
+        "parity": "未卯",
+        "selected": null,
+        "chain": null
+      },
+      {
+        "day": "己亥",
+        "D": 8,
+        "upper": "卯亥未卯",
+        "lower": "己卯亥未",
+        "down": [],
+        "up": [
+          1,
+          3,
+          4
+        ],
+        "candidates": "卯未",
+        "parity": "卯未",
+        "selected": null,
+        "chain": null
+      },
+      {
+        "day": "辛亥",
+        "D": 8,
+        "upper": "午寅未卯",
+        "lower": "辛午亥未",
+        "down": [],
+        "up": [
+          1,
+          3,
+          4
+        ],
+        "candidates": "午未卯",
+        "parity": "未卯",
+        "selected": null,
+        "chain": null
+      },
+      {
+        "day": "癸亥",
+        "D": 8,
+        "upper": "酉巳未卯",
+        "lower": "癸酉亥未",
+        "down": [],
+        "up": [
+          2,
+          3,
+          4
+        ],
+        "candidates": "巳未卯",
+        "parity": "巳未卯",
+        "selected": null,
+        "chain": null
+      }
+    ],
+    "proofs": [
+      "巳临酉固定D8；全60日严格元首且初巳共有五日，排盘约束不是唯一校字证据。保持辛巳仅改一字的候选癸巳为数学反事实，无文献支持，不作拟定原文。",
+      "五个合法亥日均阴干。D8第三课未/亥(土克水)，第四课卯/未(木克土)，未和卯都是阴支，必有两个不同同比上克候选；本模型所有五日无下贼且比用后仍不唯一，不能作严格或去重唯一元首，后续涉害不在本轮裁定。"
+    ]
+  },
+  "execution": {
+    "script": "study/research/kejing-case-variant-2764-r1.py",
+    "local_git_blob": "89c15c7a73241a19471eea7c2013fd3cbe18d784",
+    "exit_code": 0,
+    "scope": "本地Python实际独立枚举及断言通过；JS独立枚举720并逐行对固定2752上神、上下克角色、优先及比用候选。非整仓脚本，不验证历史断验。"
+  },
+  "limits": [
+    "本轮仅一张新核集成73面，和72/74为同一类书；图像小字待高清精校，不证独立袖中金原本。",
+    "不得把相同故事日柱异文、数学候选或后世源注合成确定原课；范蠡故事不当同期真实案例。",
+    "甲寅重复上克旧2069已知结构，本轮补引文对应；亥日残句旧2763已发现，本轮补不唯一的结构证明。",
+    "徐振南与郭氏原序未得新可核影像，维持1644/1704及版本独立性未决。",
+    "追加既有SRC0027定向图像见证WIT5720，未全库去重，不增独立作品。原NEXT、189 OPEN/P0、历史前沿、第三书、生产冻结不变。"
+  ]
+}
