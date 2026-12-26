@@ -1,0 +1,136 @@
+{
+  "schema": "DLR_MING_WUYI_BAZHUAN_D6_TRANSMISSION_CROSSWITNESS_2769_R1",
+  "date": "2026-12-27",
+  "baseline": {
+    "head": "507673cc570dffcf4936852be796dc0e9cfecbc1",
+    "tree": "08975e617f23edcf05e7d39593e8666ad98d4ca7",
+    "accepted_run": 51989423608,
+    "state_version": "0.6.898",
+    "source_count": 678,
+    "witness_count": 5724,
+    "registry_deltas": 79
+  },
+  "prior_project_sessions": [
+    "study/SESSION-2112-GUANYUE-BINGZHAN-WITNESS-AND-ENDPOINT-SEMANTICS-R1.md",
+    "study/SESSION-2113-BINGZHAN-GUANYUE-JICHOU-AND-JIACHEN-CROSS-WITNESS-R1.md",
+    "study/SESSION-2114-GUANYUE-PARALLEL-CASES-AND-TEXTUAL-LAYERS-R1.md",
+    "study/SESSION-2115-GUANYUE-EDITION-DISCRIMINANTS-AND-FIVE-CASE-RANK-R1.md",
+    "study/SESSION-2116-GUANYUE-65-ENTRY-AND-RANK-DISCRIMINATION-R1.md"
+  ],
+  "sources": {
+    "ming_lecture": {
+      "source_id": "DLR-SRC-0101",
+      "url": "https://www.shidianguji.com/book/CADAL02033440/chapter/1l6uqtt61uuqw",
+      "edition": "《讲武全书兵占》卷十八《大六壬开云观月经上》；目录及馆目指向明崇祯时期修德堂刊本，精确刊年仍待核。",
+      "passages": [
+        {
+          "lines": [
+            309,
+            327
+          ],
+          "heading": "返吟卦第十七",
+          "content": "返吟无克，柔日以辰冲，冲处初传发，临辰作中，日上所见为终。"
+        },
+        {
+          "lines": [
+            329,
+            338
+          ],
+          "heading": "无依卦第十八",
+          "content": "丁未日返吟八专，取巳丑丑，亥将巳时占，己未日亦同。原OCR对己/巳/已有混淆，按上下文日柱作己未。"
+        },
+        {
+          "lines": [
+            339,
+            356
+          ],
+          "heading": "八专卦第十九",
+          "content": "独立列出两课无克的八专通则；己未日申将戌时示例为丑巳巳，与D6无依例是不同盘。"
+        }
+      ],
+      "limits": "识典电子转录，未绑定卷十八目标原叶。该数字文本和来源实体已在项目SRC0101/WIT3693登记；本轮只新增L309–356这一段的定向读，不新建来源实体或宣称新增物理古本。"
+    },
+    "siku_daquan": {
+      "source_id": "DLR-SRC-0004",
+      "url": "https://zh.wikisource.org/wiki/六壬大全_(四庫全書本)/卷05",
+      "passages": [
+        {
+          "lines": [
+            439,
+            439
+          ],
+          "content": "主文井栏无克仅列四日：己丑、丁丑、辛丑、辛未。"
+        },
+        {
+          "lines": [
+            447,
+            448
+          ],
+          "content": "订讹列六日：丁未、己未、辛未、丁丑、己丑、辛丑，并说明丑、未两类的斜射。"
+        },
+        {
+          "lines": [
+            449,
+            451
+          ],
+          "content": "另立返吟无依卦，丁未/己未二课同寄；末句电子转录为“初日上丑，辰上亦是丑作中末也”。若按此句字面作初、中、末皆丑，与明代平行文本的巳丑丑不同。"
+        }
+      ],
+      "limits": "四库电子转录未绑定本卷原叶；本段OCR需防己/巳字形误识，标点与断句不能视为原刻定本。"
+    },
+    "korean_manuscript_candidate": {
+      "source_id": "DLR-SRC-0038",
+      "catalog_url": "https://www.dlibrary.go.kr/content/viewDetail.do?master_bib_no=21987876",
+      "scan_url": "https://commons.wikimedia.org/wiki/File:CNTS-00047981958_5_%E5%85%AD%E5%A3%AC%E5%A4%A7%E5%85%A8.pdf",
+      "catalog": "韩国国立中央图书馆著录1704年笔写本、11册；第五册PDF共107页，页1封面见“善本”。",
+      "status": "目标无依/井栏叶尚未定位；1704为馆藏年代著录，原册题记/序跋尚未核。既有SRC0038，不新增来源或文本见证。"
+    }
+  },
+  "model": {
+    "d6_cases": {
+      "丁未": {
+        "plate_shift": 6,
+        "month_general": "亥",
+        "hour": "巳",
+        "four_upper": "丑未丑未",
+        "stem_upper": "丑",
+        "branch_upper": "丑",
+        "jinglan_and_ming_wuyi": "巳丑丑",
+        "general_yin_bazhuan": "巳丑丑",
+        "siku_literal_variant": "丑丑丑"
+      },
+      "己未": {
+        "plate_shift": 6,
+        "month_general": "亥",
+        "hour": "巳",
+        "four_upper": "丑未丑未",
+        "stem_upper": "丑",
+        "branch_upper": "丑",
+        "jinglan_and_ming_wuyi": "巳丑丑",
+        "general_yin_bazhuan": "巳丑丑",
+        "siku_literal_variant": "丑丑丑"
+      }
+    },
+    "control": {
+      "day": "己未",
+      "month_general": "申",
+      "hour": "戌",
+      "plate_shift": 10,
+      "general_bazhuan": "丑巳巳"
+    },
+    "conclusion": "For the special D6 no-dependence case, the earlier Ming witness explicitly gives 巳丑丑. The generic Bazhuan chapter is separate and its D10 control gives 丑巳巳. The Siku note's literal 丑丑丑 is retained as a textual variant/ambiguous gloss, not adopted as the canonical D6 transmission.",
+    "taxonomy": "返吟、无依、八专 are distinct chapter/classification layers. The two 丁未/己未 cases are no-dependence cases with a Bazhuan structural overlap; this does not erase the special no-dependence transmission rule."
+  },
+  "execution": {
+    "script_git_blob_sha1": "a65b54ab4fb6940521322cdd033e6e5d3d395019",
+    "python_exit_code": 0,
+    "scope": "Independent Python replay of both D6 days, the yin Bazhuan three-step rule, and the D10 general Bazhuan control. Not a divinatory efficacy test."
+  },
+  "limits": [
+    "明代《讲武全书兵占》卷十八的数字文本已定向复读，但对应纸本页图未定位；精确刊年仍未定。",
+    "《六壬大全》卷五“初日上丑”保留为传本异文；没有静默改字，也没有证明其一定是抄讹。",
+    "1704韩国笔写本第五册仅检查到封面及前页，目标叶未定位。",
+    "不新增来源实体；WIT5725/5726分别是SRC0101与SRC0004既有来源的不同段落定向复读。",
+    "原NEXT、189 OPEN/P0、历史前沿、第三书门禁、案例预注册及软件生产冻结不变。"
+  ]
+}
