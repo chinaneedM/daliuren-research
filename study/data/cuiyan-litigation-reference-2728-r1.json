@@ -1,0 +1,903 @@
+{
+  "schema": "DLR_CUIYAN_LITIGATION_REFERENCE_2728_R1",
+  "baseline": "68a72cc32006d95716b3cfeabb8e9f0ee0432182",
+  "prior_table_pin": {
+    "path": "study/data/traveller-xuanwu-audience-2725-r1.json",
+    "sha": "e1088bb2539d101427b01b928f995941993b5d8e"
+  },
+  "source_windows": {
+    "Q": {
+      "url": "https://www.qiwentop.com/yizang/shu-shu/liu-ren-cui-yan/11/",
+      "heading": 114,
+      "next": 158
+    },
+    "L": {
+      "url": "https://libokang.com/zh-hans/classics/liuren/essential-words-on-liuren/",
+      "heading": 2075,
+      "next": 2125
+    },
+    "S": {
+      "url": "https://www.shidianguji.com/book/NCL06574A/chapter/1lytk89jbj3mu",
+      "heading": 93,
+      "next": 139
+    }
+  },
+  "alignment": [
+    [
+      "主客、雀入勾乡",
+      "116–118",
+      "2077",
+      "95–97"
+    ],
+    [
+      "制化、合害、旺衰",
+      "119–121",
+      "2080/2084",
+      "99–100"
+    ],
+    [
+      "末助、间逆、履狱",
+      "123–125",
+      "2087/2090",
+      "102–104"
+    ],
+    [
+      "朱勾、阴神",
+      "126–128",
+      "2093",
+      "106–107"
+    ],
+    [
+      "虎朱、本家、遁干",
+      "130–132",
+      "2096",
+      "109–111"
+    ],
+    [
+      "勾虎、恩星附段",
+      "未见",
+      "未见",
+      "113–115"
+    ],
+    [
+      "丁刃、龙阳、二赦",
+      "134–135",
+      "2099/2102",
+      "117–118"
+    ],
+    [
+      "关管、三刑等",
+      "137–138",
+      "2105/2108",
+      "120–121"
+    ],
+    [
+      "兔犬、鸡蛇、课体回指",
+      "140–142",
+      "2111",
+      "123–125"
+    ],
+    [
+      "岁破、门户、罗网",
+      "144–145",
+      "2114",
+      "127–128"
+    ],
+    [
+      "初末、日辰与三传制化",
+      "147–149",
+      "2117",
+      "130–132"
+    ],
+    [
+      "传鬼、鬼门、天解",
+      "151–153",
+      "2120",
+      "134"
+    ],
+    [
+      "内战、贵德、绝冲",
+      "155–156",
+      "2123",
+      "136–137"
+    ]
+  ],
+  "scope": "A=first named endpoint overcomes second; B=reverse; N=no direct overcoming; no verdict or efficacy. 4 positions=stem upper, branch upper, initial, final; 7=all four uppers and 3 transmissions; no natal/annual age inputs; neither is classical six positions. General profiles use fixed Cuiyan/Jinzhen day/night table; 720 historical candidate rows, not new selection.",
+  "results": {
+    "keys": 720,
+    "profiles": 1440,
+    "role": {
+      "body": {
+        "N": 432,
+        "A": 144,
+        "B": 144
+      },
+      "upper": {
+        "N": 440,
+        "A": 140,
+        "B": 140
+      },
+      "firstLast": {
+        "B": 217,
+        "N": 336,
+        "A": 167
+      },
+      "cross": {
+        "10": 112,
+        "11": 28,
+        "00": 464,
+        "01": 116
+      },
+      "bodyVsTrans": {
+        "N": {
+          "A": 97,
+          "B": 134,
+          "N": 201
+        },
+        "A": {
+          "A": 39,
+          "B": 40,
+          "N": 65
+        },
+        "B": {
+          "A": 31,
+          "B": 43,
+          "N": 70
+        }
+      },
+      "upperVsTrans": {
+        "N": {
+          "A": 104,
+          "B": 124,
+          "N": 212
+        },
+        "A": {
+          "A": 34,
+          "B": 45,
+          "N": 61
+        },
+        "B": {
+          "A": 29,
+          "B": 48,
+          "N": 63
+        }
+      }
+    },
+    "rescue": {
+      "firstGhost": 195,
+      "lastGeneratesFirstGhost": 25,
+      "lastOvercomesFirstGhost": 62,
+      "fourChild": 120,
+      "fourParent": 75,
+      "fourBoth": 31,
+      "sevenChild": 142,
+      "sevenParent": 132,
+      "sevenBoth": 91,
+      "threeChild": 84,
+      "threeParent": 82,
+      "threeBoth": 16,
+      "all3IndividualGhost": 18,
+      "threeDistinctTrineGhost": 20
+    },
+    "prison": {
+      "earth": 240,
+      "heavenLabel": 0,
+      "earthFirst": 10,
+      "earthStem": 24,
+      "earthBranch": 20,
+      "earthVisible4": 72,
+      "earthVisible7": 79,
+      "earthBothUppers": 0,
+      "hookSitsChenXu": 240,
+      "hookSitsAndStem": 24,
+      "birdSitsChen": 240,
+      "birdSitsChenGhost": 60,
+      "birdSitsChenGhostFirst": 5
+    },
+    "generals": {
+      "keBird": 360,
+      "keHook": 324,
+      "keAny": 684,
+      "keBoth": 0,
+      "genBird": 180,
+      "genHook": 324,
+      "genAny": 504,
+      "genBoth": 0,
+      "dayKeBird": 288,
+      "dayKeHook": 216,
+      "dayKeAny": 504,
+      "dayKeBoth": 0,
+      "hookTigerBothGhost": 144,
+      "hookTigerBothGhostInTrans": 18,
+      "hookWoodDun": 240,
+      "tigerRenDun": 168,
+      "hookWoodTigerRen": 0
+    },
+    "combat": {
+      "I": 300,
+      "O": 319,
+      "strictI": 130,
+      "strictO": 43,
+      "I_not_strict": 170,
+      "firstI_dayGhost": 59,
+      "strictI_dayGhost": 22
+    },
+    "blade": [
+      {
+        "day": "甲子",
+        "blade": "卯",
+        "placements": [
+          1,
+          3
+        ]
+      },
+      {
+        "day": "癸未",
+        "blade": "丑",
+        "placements": [
+          0,
+          6
+        ]
+      },
+      {
+        "day": "庚子",
+        "blade": "酉",
+        "placements": [
+          1,
+          9
+        ]
+      },
+      {
+        "day": "丁未",
+        "blade": "未",
+        "placements": [
+          0
+        ]
+      },
+      {
+        "day": "己酉",
+        "blade": "未",
+        "placements": [
+          0,
+          10
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "day": "乙丑",
+        "d": 4,
+        "a": "申",
+        "c": "巳",
+        "t": "酉丑巳",
+        "body": "A",
+        "upper": "B",
+        "trans": "B"
+      },
+      {
+        "day": "乙丑",
+        "d": 10,
+        "a": "寅",
+        "c": "亥",
+        "t": "亥酉未",
+        "body": "A",
+        "upper": "N",
+        "trans": "B"
+      },
+      {
+        "day": "乙丑",
+        "d": 11,
+        "a": "卯",
+        "c": "子",
+        "t": "子亥戌",
+        "body": "A",
+        "upper": "N",
+        "trans": "B"
+      },
+      {
+        "day": "庚午",
+        "d": 3,
+        "a": "亥",
+        "c": "酉",
+        "t": "酉子卯",
+        "body": "B",
+        "upper": "N",
+        "trans": "A"
+      },
+      {
+        "day": "庚午",
+        "d": 4,
+        "a": "子",
+        "c": "戌",
+        "t": "辰申子",
+        "body": "B",
+        "upper": "B",
+        "trans": "A"
+      },
+      {
+        "day": "庚午",
+        "d": 7,
+        "a": "卯",
+        "c": "丑",
+        "t": "戌巳子",
+        "body": "B",
+        "upper": "A",
+        "trans": "A"
+      },
+      {
+        "day": "庚午",
+        "d": 10,
+        "a": "午",
+        "c": "辰",
+        "t": "寅子戌",
+        "body": "B",
+        "upper": "N",
+        "trans": "A"
+      },
+      {
+        "day": "甲戌",
+        "d": 0,
+        "a": "寅",
+        "c": "戌",
+        "t": "寅巳申",
+        "body": "A",
+        "upper": "A",
+        "trans": "B"
+      }
+    ],
+    "cases": [
+      {
+        "day": "戊辰",
+        "d": 11,
+        "phase": 0,
+        "u": "辰卯卯寅",
+        "t": "卯寅丑",
+        "transGenerals": "朱蛇贵",
+        "noble": "丑",
+        "nobleEarth": "寅",
+        "bird": "卯",
+        "hook": "巳",
+        "tiger": "申",
+        "dragon": "午",
+        "upperGenerals": "合朱"
+      },
+      {
+        "day": "丙戌",
+        "d": 1,
+        "phase": 0,
+        "u": "午未亥子",
+        "t": "亥子丑",
+        "transGenerals": "贵后阴",
+        "noble": "亥",
+        "nobleEarth": "戌",
+        "bird": "酉",
+        "hook": "未",
+        "tiger": "辰",
+        "dragon": "午",
+        "upperGenerals": "龙贵"
+      },
+      {
+        "day": "癸巳",
+        "d": 11,
+        "phase": 1,
+        "u": "子亥辰卯",
+        "t": "卯寅丑",
+        "transGenerals": "贵后阴",
+        "noble": "卯",
+        "nobleEarth": "辰",
+        "bird": "巳",
+        "hook": "未",
+        "tiger": "戌",
+        "dragon": "申",
+        "upperGenerals": "玄蛇"
+      },
+      {
+        "day": "乙丑",
+        "d": 8,
+        "phase": 0,
+        "u": "子申酉巳",
+        "t": "巳丑酉",
+        "transGenerals": "龙蛇玄",
+        "noble": "子",
+        "nobleEarth": "辰",
+        "bird": "寅",
+        "hook": "辰",
+        "tiger": "未",
+        "dragon": "巳",
+        "upperGenerals": "贵玄"
+      },
+      {
+        "day": "辛未",
+        "d": 4,
+        "phase": 1,
+        "u": "寅午亥卯",
+        "t": "亥卯未",
+        "transGenerals": "合后虎",
+        "noble": "寅",
+        "nobleEarth": "戌",
+        "bird": "子",
+        "hook": "戌",
+        "tiger": "未",
+        "dragon": "酉",
+        "upperGenerals": "贵合"
+      },
+      {
+        "day": "戊辰",
+        "d": 9,
+        "phase": 0,
+        "u": "寅亥丑戌",
+        "t": "寅亥申",
+        "transGenerals": "蛇阴虎",
+        "noble": "丑",
+        "nobleEarth": "辰",
+        "bird": "卯",
+        "hook": "巳",
+        "tiger": "申",
+        "dragon": "午",
+        "upperGenerals": "蛇贵"
+      },
+      {
+        "day": "甲戌",
+        "d": 9,
+        "phase": 1,
+        "u": "亥申未辰",
+        "t": "申巳寅",
+        "transGenerals": "后朱龙",
+        "noble": "未",
+        "nobleEarth": "戌",
+        "bird": "巳",
+        "hook": "卯",
+        "tiger": "子",
+        "dragon": "寅",
+        "upperGenerals": "常贵"
+      },
+      {
+        "day": "丙子",
+        "d": 6,
+        "phase": 1,
+        "u": "亥巳午子",
+        "t": "午子午",
+        "transGenerals": "玄合玄",
+        "noble": "酉",
+        "nobleEarth": "卯",
+        "bird": "亥",
+        "hook": "丑",
+        "tiger": "辰",
+        "dragon": "寅",
+        "upperGenerals": "朱玄"
+      },
+      {
+        "day": "癸丑",
+        "d": 0,
+        "phase": 0,
+        "u": "丑丑丑丑",
+        "t": "丑戌未",
+        "transGenerals": "勾虎阴",
+        "noble": "巳",
+        "nobleEarth": "巳",
+        "bird": "卯",
+        "hook": "丑",
+        "tiger": "戌",
+        "dragon": "子",
+        "upperGenerals": "勾勾"
+      },
+      {
+        "day": "戊申",
+        "d": 0,
+        "phase": 0,
+        "u": "巳巳申申",
+        "t": "巳申寅",
+        "transGenerals": "勾虎蛇",
+        "noble": "丑",
+        "nobleEarth": "丑",
+        "bird": "卯",
+        "hook": "巳",
+        "tiger": "申",
+        "dragon": "午",
+        "upperGenerals": "勾虎"
+      },
+      {
+        "day": "乙酉",
+        "d": 8,
+        "phase": 1,
+        "u": "子申巳丑",
+        "t": "巳丑酉",
+        "transGenerals": "玄龙蛇",
+        "noble": "申",
+        "nobleEarth": "子",
+        "bird": "戌",
+        "hook": "子",
+        "tiger": "卯",
+        "dragon": "丑",
+        "upperGenerals": "勾玄"
+      },
+      {
+        "day": "丁卯",
+        "d": 9,
+        "phase": 0,
+        "u": "辰丑子酉",
+        "t": "子酉午",
+        "transGenerals": "蛇阴虎",
+        "noble": "亥",
+        "nobleEarth": "寅",
+        "bird": "丑",
+        "hook": "卯",
+        "tiger": "午",
+        "dragon": "辰",
+        "upperGenerals": "龙蛇"
+      },
+      {
+        "day": "乙酉",
+        "d": 4,
+        "phase": 0,
+        "u": "申子丑巳",
+        "t": "申子辰",
+        "transGenerals": "勾贵常",
+        "noble": "子",
+        "nobleEarth": "申",
+        "bird": "戌",
+        "hook": "申",
+        "tiger": "巳",
+        "dragon": "未",
+        "upperGenerals": "勾后"
+      },
+      {
+        "day": "甲子",
+        "d": 2,
+        "phase": 0,
+        "u": "辰午寅辰",
+        "t": "辰午申",
+        "transGenerals": "合龙虎",
+        "noble": "丑",
+        "nobleEarth": "亥",
+        "bird": "卯",
+        "hook": "巳",
+        "tiger": "申",
+        "dragon": "午",
+        "upperGenerals": "合蛇"
+      },
+      {
+        "day": "壬戌",
+        "d": 3,
+        "phase": 1,
+        "u": "寅巳丑辰",
+        "t": "辰未戌",
+        "transGenerals": "蛇勾虎",
+        "noble": "卯",
+        "nobleEarth": "子",
+        "bird": "巳",
+        "hook": "未",
+        "tiger": "戌",
+        "dragon": "申",
+        "upperGenerals": "后阴"
+      },
+      {
+        "day": "癸卯",
+        "d": 2,
+        "phase": 1,
+        "u": "卯巳巳未",
+        "t": "未酉亥",
+        "transGenerals": "勾空常",
+        "noble": "卯",
+        "nobleEarth": "丑",
+        "bird": "巳",
+        "hook": "未",
+        "tiger": "戌",
+        "dragon": "申",
+        "upperGenerals": "贵朱"
+      },
+      {
+        "day": "己丑",
+        "d": 1,
+        "phase": 0,
+        "u": "申酉寅卯",
+        "t": "寅卯辰",
+        "transGenerals": "朱合勾",
+        "noble": "子",
+        "nobleEarth": "亥",
+        "bird": "寅",
+        "hook": "辰",
+        "tiger": "未",
+        "dragon": "巳",
+        "upperGenerals": "常朱"
+      },
+      {
+        "day": "丙寅",
+        "d": 8,
+        "phase": 1,
+        "u": "丑酉戌午",
+        "t": "戌午寅",
+        "transGenerals": "蛇玄龙",
+        "noble": "酉",
+        "nobleEarth": "丑",
+        "bird": "亥",
+        "hook": "丑",
+        "tiger": "辰",
+        "dragon": "寅",
+        "upperGenerals": "勾蛇"
+      },
+      {
+        "day": "癸未",
+        "d": 9,
+        "phase": 0,
+        "u": "戌未辰丑",
+        "t": "戌未辰",
+        "transGenerals": "虎阴蛇",
+        "noble": "巳",
+        "nobleEarth": "申",
+        "bird": "卯",
+        "hook": "丑",
+        "tiger": "戌",
+        "dragon": "子",
+        "upperGenerals": "虎蛇"
+      },
+      {
+        "day": "癸未",
+        "d": 9,
+        "phase": 1,
+        "u": "戌未辰丑",
+        "t": "戌未辰",
+        "transGenerals": "龙常后",
+        "noble": "卯",
+        "nobleEarth": "午",
+        "bird": "丑",
+        "hook": "亥",
+        "tiger": "申",
+        "dragon": "戌",
+        "upperGenerals": "龙后"
+      },
+      {
+        "day": "壬辰",
+        "d": 3,
+        "phase": 0,
+        "u": "寅巳未戌",
+        "t": "戌丑辰",
+        "transGenerals": "龙常后",
+        "noble": "巳",
+        "nobleEarth": "寅",
+        "bird": "未",
+        "hook": "酉",
+        "tiger": "子",
+        "dragon": "戌",
+        "upperGenerals": "玄朱"
+      },
+      {
+        "day": "甲子",
+        "d": 3,
+        "phase": 0,
+        "u": "巳申卯午",
+        "t": "申亥寅",
+        "transGenerals": "龙朱后",
+        "noble": "丑",
+        "nobleEarth": "戌",
+        "bird": "亥",
+        "hook": "酉",
+        "tiger": "午",
+        "dragon": "申",
+        "upperGenerals": "常阴"
+      },
+      {
+        "day": "乙丑",
+        "d": 4,
+        "phase": 1,
+        "u": "申子巳酉",
+        "t": "酉丑巳",
+        "transGenerals": "蛇龙玄",
+        "noble": "申",
+        "nobleEarth": "辰",
+        "bird": "戌",
+        "hook": "子",
+        "tiger": "卯",
+        "dragon": "丑",
+        "upperGenerals": "贵玄"
+      },
+      {
+        "day": "丙戌",
+        "d": 10,
+        "phase": 0,
+        "u": "卯丑申午",
+        "t": "丑亥酉",
+        "transGenerals": "朱贵阴",
+        "noble": "亥",
+        "nobleEarth": "丑",
+        "bird": "丑",
+        "hook": "卯",
+        "tiger": "午",
+        "dragon": "辰",
+        "upperGenerals": "勾玄"
+      },
+      {
+        "day": "乙亥",
+        "d": 3,
+        "phase": 0,
+        "u": "未戌寅巳",
+        "t": "未戌丑",
+        "transGenerals": "龙朱后",
+        "noble": "子",
+        "nobleEarth": "酉",
+        "bird": "戌",
+        "hook": "申",
+        "tiger": "巳",
+        "dragon": "未",
+        "upperGenerals": "龙阴"
+      },
+      {
+        "day": "丙子",
+        "d": 11,
+        "phase": 0,
+        "u": "辰卯亥戌",
+        "t": "戌酉申",
+        "transGenerals": "后阴玄",
+        "noble": "亥",
+        "nobleEarth": "子",
+        "bird": "丑",
+        "hook": "卯",
+        "tiger": "午",
+        "dragon": "辰",
+        "upperGenerals": "龙贵"
+      },
+      {
+        "day": "乙丑",
+        "d": 0,
+        "phase": 0,
+        "u": "辰辰丑丑",
+        "t": "辰丑戌",
+        "transGenerals": "勾蛇阴",
+        "noble": "子",
+        "nobleEarth": "子",
+        "bird": "寅",
+        "hook": "辰",
+        "tiger": "未",
+        "dragon": "巳",
+        "upperGenerals": "勾蛇"
+      },
+      {
+        "day": "乙丑",
+        "d": 0,
+        "phase": 1,
+        "u": "辰辰丑丑",
+        "t": "辰丑戌",
+        "transGenerals": "勾虎阴",
+        "noble": "申",
+        "nobleEarth": "申",
+        "bird": "午",
+        "hook": "辰",
+        "tiger": "丑",
+        "dragon": "卯",
+        "upperGenerals": "勾虎"
+      }
+    ],
+    "stemGroups": {
+      "甲/2": [
+        [
+          "甲子",
+          "辰午申"
+        ],
+        [
+          "甲戌",
+          "辰午申"
+        ],
+        [
+          "甲申",
+          "辰午申"
+        ],
+        [
+          "甲午",
+          "辰午申"
+        ],
+        [
+          "甲辰",
+          "辰午申"
+        ],
+        [
+          "甲寅",
+          "辰午申"
+        ]
+      ],
+      "甲/3": [
+        [
+          "甲子",
+          "申亥寅"
+        ],
+        [
+          "甲戌",
+          "申亥寅"
+        ],
+        [
+          "甲申",
+          "申亥寅"
+        ],
+        [
+          "甲午",
+          "申亥寅"
+        ],
+        [
+          "甲辰",
+          "申亥寅"
+        ],
+        [
+          "甲寅",
+          "申亥寅"
+        ]
+      ],
+      "乙/2": [
+        [
+          "乙丑",
+          "申戌子"
+        ],
+        [
+          "乙亥",
+          "申戌子"
+        ],
+        [
+          "乙酉",
+          "申戌子"
+        ],
+        [
+          "乙未",
+          "申戌子"
+        ],
+        [
+          "乙巳",
+          "申戌子"
+        ],
+        [
+          "乙卯",
+          "申戌子"
+        ]
+      ],
+      "己/2": [
+        [
+          "己巳",
+          "亥丑卯"
+        ],
+        [
+          "己卯",
+          "亥丑卯"
+        ],
+        [
+          "己丑",
+          "卯巳未"
+        ],
+        [
+          "己亥",
+          "丑卯巳"
+        ],
+        [
+          "己酉",
+          "丑卯巳"
+        ],
+        [
+          "己未",
+          "酉酉酉"
+        ]
+      ],
+      "庚/10": [
+        [
+          "庚午",
+          "寅子戌"
+        ],
+        [
+          "庚辰",
+          "寅子戌"
+        ],
+        [
+          "庚寅",
+          "午辰寅"
+        ],
+        [
+          "庚子",
+          "午辰寅"
+        ],
+        [
+          "庚戌",
+          "午辰寅"
+        ],
+        [
+          "庚申",
+          "午辰寅"
+        ]
+      ]
+    }
+  }
+}
