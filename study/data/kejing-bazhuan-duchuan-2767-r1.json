@@ -1,0 +1,1226 @@
+{
+  "schema": "DLR_KEJING_BAZHUAN_DUZU_DUCHUAN_SCOPE_2767_R1",
+  "date": "2026-12-27",
+  "baseline": {
+    "head": "eba98d0cab9a2eab9f8ec148a441085032b0368b",
+    "tree": "16aaeed21b08241d2880e9d3a743c1e83771e966",
+    "accepted_run": 51984497299
+  },
+  "pins": [
+    {
+      "path": "study/data/tongshen-zhiyi-zuanyi-2752-r1.json",
+      "sha": "426aa99d88bf411601222c21466b1a1792f56918"
+    },
+    {
+      "path": "study/data/kejing-maoxing-bieze-2766-r1.json",
+      "sha": "c4fd31b15e09174a838b9586272d668e3b4597c0"
+    }
+  ],
+  "sources": {
+    "images": [
+      {
+        "page": 82,
+        "url": "https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_480_(1700-1725).djvu/82",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Gujin_Tushu_Jicheng%2C_Volume_480_%281700-1725%29.djvu/page82-1920px-Gujin_Tushu_Jicheng%2C_Volume_480_%281700-1725%29.djvu.jpg",
+        "grade": "DIRECT_IMAGE_CURRENT",
+        "notes": "八专订讹、观月经、心镜、袖中金、曾门及伏吟主篇接缝"
+      },
+      {
+        "page": 83,
+        "url": "https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_480_(1700-1725).djvu/83",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Gujin_Tushu_Jicheng%2C_Volume_480_%281700-1725%29.djvu/page83-1920px-Gujin_Tushu_Jicheng%2C_Volume_480_%281700-1725%29.djvu.jpg",
+        "grade": "DIRECT_IMAGE_CURRENT",
+        "notes": "伏吟自任、自信、杜传名单、壬辰例及订讹跨页"
+      },
+      {
+        "page": 84,
+        "url": "https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_480_(1700-1725).djvu/84",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Gujin_Tushu_Jicheng%2C_Volume_480_%281700-1725%29.djvu/page84-1920px-Gujin_Tushu_Jicheng%2C_Volume_480_%281700-1725%29.djvu.jpg",
+        "grade": "DIRECT_IMAGE_RECHECK",
+        "notes": "续杜传、观月经及伏吟引书、返吟起篇；2751旧图，不重计"
+      }
+    ],
+    "text": [
+      {
+        "url": "https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_480_(1700-1725).djvu/81",
+        "lines": [
+          123,
+          171
+        ],
+        "grade": "DIRECT_PAGE_TRANSCRIPTION_PRIOR_IMAGE",
+        "notes": "甲寅、丁未、己未教学盘及无遥克句；旧2766图"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_480_(1700-1725).djvu/82",
+        "lines": [
+          117,
+          134
+        ],
+        "grade": "DIRECT_PAGE_TRANSCRIPTION",
+        "notes": "独足及中末空之别；观月经庚申及己未例"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_480_(1700-1725).djvu/83",
+        "lines": [
+          127,
+          153
+        ],
+        "grade": "DIRECT_PAGE_TRANSCRIPTION",
+        "notes": "杜传21个日柱与三传、末传改冲"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_480_(1700-1725).djvu/84",
+        "lines": [
+          113,
+          142
+        ],
+        "grade": "DIRECT_PAGE_TRANSCRIPTION",
+        "notes": "杜传订讹续及观月经伏吟"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/六壬大全_(四庫全書本)/卷05",
+        "lines": [
+          342,
+          360,
+          402,
+          404
+        ],
+        "grade": "DIRECT_E_TEXT",
+        "notes": "丁未卯逆取丑巳巳及杜传同列21日；与集成可能同源"
+      },
+      {
+        "url": "https://www.shidianguji.com/book/NA09040/chapter/1m5wvr5ay3py3",
+        "lines": [
+          1122,
+          1132,
+          1150,
+          1185,
+          1201,
+          1203,
+          1214,
+          1232,
+          1383,
+          1403,
+          1464
+        ],
+        "grade": "DIRECT_E_TEXT",
+        "notes": "丑巳肥等疑字、独足及杜传OCR缺损保留"
+      },
+      {
+        "url": "https://cialloshushu.com/library/NA09040/2.html",
+        "grade": "ACCESS_FAILED",
+        "notes": "本轮直开失败"
+      }
+    ]
+  },
+  "bazhuan": {
+    "scope": "普通D非0/6，同寄、无直接克贼；不把潜在遥克排除。依阳日干上+2，阴日第四上-2，中末干上。非历史取传唯一法",
+    "rows": [
+      {
+        "id": "丁未D3",
+        "upper": "戌丑戌丑",
+        "trans": "亥戌戌",
+        "remote": false,
+        "all_same": false,
+        "mid_end_xun_void": false,
+        "mid_end_seat_void": false,
+        "voids": "寅卯",
+        "middle_seat": "未"
+      },
+      {
+        "id": "丁未D9",
+        "upper": "辰丑辰丑",
+        "trans": "亥辰辰",
+        "remote": false,
+        "all_same": false,
+        "mid_end_xun_void": false,
+        "mid_end_seat_void": false,
+        "voids": "寅卯",
+        "middle_seat": "未"
+      },
+      {
+        "id": "丁未D10",
+        "upper": "巳卯巳卯",
+        "trans": "丑巳巳",
+        "remote": false,
+        "all_same": false,
+        "mid_end_xun_void": false,
+        "mid_end_seat_void": false,
+        "voids": "寅卯",
+        "middle_seat": "未"
+      },
+      {
+        "id": "丁未D11",
+        "upper": "午巳午巳",
+        "trans": "卯午午",
+        "remote": false,
+        "all_same": false,
+        "mid_end_xun_void": false,
+        "mid_end_seat_void": false,
+        "voids": "寅卯",
+        "middle_seat": "未"
+      },
+      {
+        "id": "甲寅D4",
+        "upper": "午戌午戌",
+        "trans": "申午午",
+        "remote": true,
+        "all_same": false,
+        "mid_end_xun_void": false,
+        "mid_end_seat_void": false,
+        "voids": "子丑",
+        "middle_seat": "寅"
+      },
+      {
+        "id": "甲寅D9",
+        "upper": "亥申亥申",
+        "trans": "丑亥亥",
+        "remote": true,
+        "all_same": false,
+        "mid_end_xun_void": false,
+        "mid_end_seat_void": false,
+        "voids": "子丑",
+        "middle_seat": "寅"
+      },
+      {
+        "id": "己未D1",
+        "upper": "申酉申酉",
+        "trans": "未申申",
+        "remote": false,
+        "all_same": false,
+        "mid_end_xun_void": false,
+        "mid_end_seat_void": false,
+        "voids": "子丑",
+        "middle_seat": "未"
+      },
+      {
+        "id": "己未D2",
+        "upper": "酉亥酉亥",
+        "trans": "酉酉酉",
+        "remote": true,
+        "all_same": true,
+        "mid_end_xun_void": false,
+        "mid_end_seat_void": false,
+        "voids": "子丑",
+        "middle_seat": "未"
+      },
+      {
+        "id": "己未D3",
+        "upper": "戌丑戌丑",
+        "trans": "亥戌戌",
+        "remote": false,
+        "all_same": false,
+        "mid_end_xun_void": false,
+        "mid_end_seat_void": false,
+        "voids": "子丑",
+        "middle_seat": "未"
+      },
+      {
+        "id": "己未D9",
+        "upper": "辰丑辰丑",
+        "trans": "亥辰辰",
+        "remote": false,
+        "all_same": false,
+        "mid_end_xun_void": false,
+        "mid_end_seat_void": false,
+        "voids": "子丑",
+        "middle_seat": "未"
+      },
+      {
+        "id": "己未D10",
+        "upper": "巳卯巳卯",
+        "trans": "丑巳巳",
+        "remote": true,
+        "all_same": false,
+        "mid_end_xun_void": false,
+        "mid_end_seat_void": false,
+        "voids": "子丑",
+        "middle_seat": "未"
+      },
+      {
+        "id": "己未D11",
+        "upper": "午巳午巳",
+        "trans": "卯午午",
+        "remote": false,
+        "all_same": false,
+        "mid_end_xun_void": false,
+        "mid_end_seat_void": false,
+        "voids": "子丑",
+        "middle_seat": "未"
+      },
+      {
+        "id": "庚申D1",
+        "upper": "酉戌酉戌",
+        "trans": "亥酉酉",
+        "remote": false,
+        "all_same": false,
+        "mid_end_xun_void": false,
+        "mid_end_seat_void": false,
+        "voids": "子丑",
+        "middle_seat": "申"
+      },
+      {
+        "id": "庚申D3",
+        "upper": "亥寅亥寅",
+        "trans": "丑亥亥",
+        "remote": true,
+        "all_same": false,
+        "mid_end_xun_void": false,
+        "mid_end_seat_void": false,
+        "voids": "子丑",
+        "middle_seat": "申"
+      },
+      {
+        "id": "庚申D5",
+        "upper": "丑午丑午",
+        "trans": "卯丑丑",
+        "remote": true,
+        "all_same": false,
+        "mid_end_xun_void": true,
+        "mid_end_seat_void": false,
+        "voids": "子丑",
+        "middle_seat": "申"
+      },
+      {
+        "id": "庚申D11",
+        "upper": "未午未午",
+        "trans": "酉未未",
+        "remote": true,
+        "all_same": false,
+        "mid_end_xun_void": false,
+        "mid_end_seat_void": false,
+        "voids": "子丑",
+        "middle_seat": "申"
+      }
+    ],
+    "examples": [
+      {
+        "id": "甲寅D9",
+        "upper": "亥申亥申",
+        "trans": "丑亥亥",
+        "remote": true,
+        "all_same": false,
+        "mid_end_xun_void": false,
+        "mid_end_seat_void": false,
+        "voids": "子丑",
+        "middle_seat": "寅",
+        "layer": "主篇",
+        "page": 81,
+        "anchor": "丑将辰时"
+      },
+      {
+        "id": "丁未D3",
+        "upper": "戌丑戌丑",
+        "trans": "亥戌戌",
+        "remote": false,
+        "all_same": false,
+        "mid_end_xun_void": false,
+        "mid_end_seat_void": false,
+        "voids": "寅卯",
+        "middle_seat": "未",
+        "layer": "主篇",
+        "page": 81,
+        "anchor": "辰将丑时"
+      },
+      {
+        "id": "己未D2",
+        "upper": "酉亥酉亥",
+        "trans": "酉酉酉",
+        "remote": true,
+        "all_same": true,
+        "mid_end_xun_void": false,
+        "mid_end_seat_void": false,
+        "voids": "子丑",
+        "middle_seat": "未",
+        "layer": "主篇独足",
+        "page": 81,
+        "anchor": "酉将未时"
+      },
+      {
+        "id": "庚申D3",
+        "upper": "亥寅亥寅",
+        "trans": "丑亥亥",
+        "remote": true,
+        "all_same": false,
+        "mid_end_xun_void": false,
+        "mid_end_seat_void": false,
+        "voids": "子丑",
+        "middle_seat": "申",
+        "layer": "观月经",
+        "page": 82,
+        "anchor": "亥将申时"
+      },
+      {
+        "id": "丁未D10",
+        "upper": "巳卯巳卯",
+        "trans": "丑巳巳",
+        "remote": false,
+        "all_same": false,
+        "mid_end_xun_void": false,
+        "mid_end_seat_void": false,
+        "voids": "寅卯",
+        "middle_seat": "未",
+        "layer": "主篇/订讹简例",
+        "page": 81,
+        "anchor": "支阴卯；由盘位反推"
+      },
+      {
+        "id": "己未D10",
+        "upper": "巳卯巳卯",
+        "trans": "丑巳巳",
+        "remote": true,
+        "all_same": false,
+        "mid_end_xun_void": false,
+        "mid_end_seat_void": false,
+        "voids": "子丑",
+        "middle_seat": "未",
+        "layer": "观月经将时字面反事实",
+        "page": 82,
+        "anchor": "酉将亥时"
+      }
+    ],
+    "summary": {
+      "total": 16,
+      "with_remote": 7,
+      "without_remote": 9,
+      "all_same": 1,
+      "mid_end_xun_void": 1,
+      "mid_end_seat_void": 0,
+      "intersection": 0
+    },
+    "variant": "观月经己未例文字作亥时酉将(D10)，四课酉巳、亥酉及三酉支持D2，与主篇未时酉将相合；不能直接以本模型裁原字。丁未阴神卯例为D10；另载丑时辰将例是D3，非同一盘异传。"
+  },
+  "duchuan": {
+    "scope": "D0,有直接克取克处；无克刚干柔支；有向刑，初自刑换日辰；中自刑或子卯回路取中冲；通行候选与本篇列例比较",
+    "recorded": [
+      {
+        "day": "壬辰",
+        "trans": "亥辰戌"
+      },
+      {
+        "day": "壬午",
+        "trans": "亥午子"
+      },
+      {
+        "day": "乙亥",
+        "trans": "辰亥巳"
+      },
+      {
+        "day": "乙酉",
+        "trans": "辰酉卯"
+      },
+      {
+        "day": "丁卯",
+        "trans": "卯子午"
+      },
+      {
+        "day": "己卯",
+        "trans": "卯子午"
+      },
+      {
+        "day": "辛卯",
+        "trans": "卯子午"
+      },
+      {
+        "day": "壬申",
+        "trans": "亥申寅"
+      },
+      {
+        "day": "壬戌",
+        "trans": "亥戌未"
+      },
+      {
+        "day": "壬子",
+        "trans": "亥子卯"
+      },
+      {
+        "day": "壬寅",
+        "trans": "亥寅巳"
+      },
+      {
+        "day": "乙丑",
+        "trans": "辰丑戌"
+      },
+      {
+        "day": "乙未",
+        "trans": "辰未丑"
+      },
+      {
+        "day": "乙巳",
+        "trans": "辰巳申"
+      },
+      {
+        "day": "乙卯",
+        "trans": "辰卯子"
+      },
+      {
+        "day": "丁酉",
+        "trans": "酉未丑"
+      },
+      {
+        "day": "己酉",
+        "trans": "酉未丑"
+      },
+      {
+        "day": "辛酉",
+        "trans": "酉戌未"
+      },
+      {
+        "day": "丁亥",
+        "trans": "亥未丑"
+      },
+      {
+        "day": "己亥",
+        "trans": "亥未丑"
+      },
+      {
+        "day": "辛亥",
+        "trans": "亥戌未"
+      }
+    ],
+    "rows": [
+      {
+        "day": "甲子",
+        "direct": false,
+        "initial_from_stem": true,
+        "first_self": false,
+        "middle_self": false,
+        "mutual_cycle": false,
+        "trans": "寅巳申",
+        "without_mutual_exception": "寅巳申",
+        "same_lodge": false,
+        "duchuan_candidate": false
+      },
+      {
+        "day": "乙丑",
+        "direct": true,
+        "initial_from_stem": true,
+        "first_self": true,
+        "middle_self": false,
+        "mutual_cycle": false,
+        "trans": "辰丑戌",
+        "without_mutual_exception": "辰丑戌",
+        "same_lodge": false,
+        "duchuan_candidate": true
+      },
+      {
+        "day": "丙寅",
+        "direct": false,
+        "initial_from_stem": true,
+        "first_self": false,
+        "middle_self": false,
+        "mutual_cycle": false,
+        "trans": "巳申寅",
+        "without_mutual_exception": "巳申寅",
+        "same_lodge": false,
+        "duchuan_candidate": false
+      },
+      {
+        "day": "丁卯",
+        "direct": false,
+        "initial_from_stem": false,
+        "first_self": false,
+        "middle_self": false,
+        "mutual_cycle": true,
+        "trans": "卯子午",
+        "without_mutual_exception": "卯子卯",
+        "same_lodge": false,
+        "duchuan_candidate": true
+      },
+      {
+        "day": "戊辰",
+        "direct": false,
+        "initial_from_stem": true,
+        "first_self": false,
+        "middle_self": false,
+        "mutual_cycle": false,
+        "trans": "巳申寅",
+        "without_mutual_exception": "巳申寅",
+        "same_lodge": false,
+        "duchuan_candidate": false
+      },
+      {
+        "day": "己巳",
+        "direct": false,
+        "initial_from_stem": false,
+        "first_self": false,
+        "middle_self": false,
+        "mutual_cycle": false,
+        "trans": "巳申寅",
+        "without_mutual_exception": "巳申寅",
+        "same_lodge": false,
+        "duchuan_candidate": false
+      },
+      {
+        "day": "庚午",
+        "direct": false,
+        "initial_from_stem": true,
+        "first_self": false,
+        "middle_self": false,
+        "mutual_cycle": false,
+        "trans": "申寅巳",
+        "without_mutual_exception": "申寅巳",
+        "same_lodge": false,
+        "duchuan_candidate": false
+      },
+      {
+        "day": "辛未",
+        "direct": false,
+        "initial_from_stem": false,
+        "first_self": false,
+        "middle_self": false,
+        "mutual_cycle": false,
+        "trans": "未丑戌",
+        "without_mutual_exception": "未丑戌",
+        "same_lodge": false,
+        "duchuan_candidate": false
+      },
+      {
+        "day": "壬申",
+        "direct": false,
+        "initial_from_stem": true,
+        "first_self": true,
+        "middle_self": false,
+        "mutual_cycle": false,
+        "trans": "亥申寅",
+        "without_mutual_exception": "亥申寅",
+        "same_lodge": false,
+        "duchuan_candidate": true
+      },
+      {
+        "day": "癸酉",
+        "direct": true,
+        "initial_from_stem": true,
+        "first_self": false,
+        "middle_self": false,
+        "mutual_cycle": false,
+        "trans": "丑戌未",
+        "without_mutual_exception": "丑戌未",
+        "same_lodge": false,
+        "duchuan_candidate": false
+      },
+      {
+        "day": "甲戌",
+        "direct": false,
+        "initial_from_stem": true,
+        "first_self": false,
+        "middle_self": false,
+        "mutual_cycle": false,
+        "trans": "寅巳申",
+        "without_mutual_exception": "寅巳申",
+        "same_lodge": false,
+        "duchuan_candidate": false
+      },
+      {
+        "day": "乙亥",
+        "direct": true,
+        "initial_from_stem": true,
+        "first_self": true,
+        "middle_self": true,
+        "mutual_cycle": false,
+        "trans": "辰亥巳",
+        "without_mutual_exception": "辰亥巳",
+        "same_lodge": false,
+        "duchuan_candidate": true
+      },
+      {
+        "day": "丙子",
+        "direct": false,
+        "initial_from_stem": true,
+        "first_self": false,
+        "middle_self": false,
+        "mutual_cycle": false,
+        "trans": "巳申寅",
+        "without_mutual_exception": "巳申寅",
+        "same_lodge": false,
+        "duchuan_candidate": false
+      },
+      {
+        "day": "丁丑",
+        "direct": false,
+        "initial_from_stem": false,
+        "first_self": false,
+        "middle_self": false,
+        "mutual_cycle": false,
+        "trans": "丑戌未",
+        "without_mutual_exception": "丑戌未",
+        "same_lodge": false,
+        "duchuan_candidate": false
+      },
+      {
+        "day": "戊寅",
+        "direct": false,
+        "initial_from_stem": true,
+        "first_self": false,
+        "middle_self": false,
+        "mutual_cycle": false,
+        "trans": "巳申寅",
+        "without_mutual_exception": "巳申寅",
+        "same_lodge": false,
+        "duchuan_candidate": false
+      },
+      {
+        "day": "己卯",
+        "direct": false,
+        "initial_from_stem": false,
+        "first_self": false,
+        "middle_self": false,
+        "mutual_cycle": true,
+        "trans": "卯子午",
+        "without_mutual_exception": "卯子卯",
+        "same_lodge": false,
+        "duchuan_candidate": true
+      },
+      {
+        "day": "庚辰",
+        "direct": false,
+        "initial_from_stem": true,
+        "first_self": false,
+        "middle_self": false,
+        "mutual_cycle": false,
+        "trans": "申寅巳",
+        "without_mutual_exception": "申寅巳",
+        "same_lodge": false,
+        "duchuan_candidate": false
+      },
+      {
+        "day": "辛巳",
+        "direct": false,
+        "initial_from_stem": false,
+        "first_self": false,
+        "middle_self": false,
+        "mutual_cycle": false,
+        "trans": "巳申寅",
+        "without_mutual_exception": "巳申寅",
+        "same_lodge": false,
+        "duchuan_candidate": false
+      },
+      {
+        "day": "壬午",
+        "direct": false,
+        "initial_from_stem": true,
+        "first_self": true,
+        "middle_self": true,
+        "mutual_cycle": false,
+        "trans": "亥午子",
+        "without_mutual_exception": "亥午子",
+        "same_lodge": false,
+        "duchuan_candidate": true
+      },
+      {
+        "day": "癸未",
+        "direct": true,
+        "initial_from_stem": true,
+        "first_self": false,
+        "middle_self": false,
+        "mutual_cycle": false,
+        "trans": "丑戌未",
+        "without_mutual_exception": "丑戌未",
+        "same_lodge": false,
+        "duchuan_candidate": false
+      },
+      {
+        "day": "甲申",
+        "direct": false,
+        "initial_from_stem": true,
+        "first_self": false,
+        "middle_self": false,
+        "mutual_cycle": false,
+        "trans": "寅巳申",
+        "without_mutual_exception": "寅巳申",
+        "same_lodge": false,
+        "duchuan_candidate": false
+      },
+      {
+        "day": "乙酉",
+        "direct": true,
+        "initial_from_stem": true,
+        "first_self": true,
+        "middle_self": true,
+        "mutual_cycle": false,
+        "trans": "辰酉卯",
+        "without_mutual_exception": "辰酉卯",
+        "same_lodge": false,
+        "duchuan_candidate": true
+      },
+      {
+        "day": "丙戌",
+        "direct": false,
+        "initial_from_stem": true,
+        "first_self": false,
+        "middle_self": false,
+        "mutual_cycle": false,
+        "trans": "巳申寅",
+        "without_mutual_exception": "巳申寅",
+        "same_lodge": false,
+        "duchuan_candidate": false
+      },
+      {
+        "day": "丁亥",
+        "direct": false,
+        "initial_from_stem": false,
+        "first_self": true,
+        "middle_self": false,
+        "mutual_cycle": false,
+        "trans": "亥未丑",
+        "without_mutual_exception": "亥未丑",
+        "same_lodge": false,
+        "duchuan_candidate": true
+      },
+      {
+        "day": "戊子",
+        "direct": false,
+        "initial_from_stem": true,
+        "first_self": false,
+        "middle_self": false,
+        "mutual_cycle": false,
+        "trans": "巳申寅",
+        "without_mutual_exception": "巳申寅",
+        "same_lodge": false,
+        "duchuan_candidate": false
+      },
+      {
+        "day": "己丑",
+        "direct": false,
+        "initial_from_stem": false,
+        "first_self": false,
+        "middle_self": false,
+        "mutual_cycle": false,
+        "trans": "丑戌未",
+        "without_mutual_exception": "丑戌未",
+        "same_lodge": false,
+        "duchuan_candidate": false
+      },
+      {
+        "day": "庚寅",
+        "direct": false,
+        "initial_from_stem": true,
+        "first_self": false,
+        "middle_self": false,
+        "mutual_cycle": false,
+        "trans": "申寅巳",
+        "without_mutual_exception": "申寅巳",
+        "same_lodge": false,
+        "duchuan_candidate": false
+      },
+      {
+        "day": "辛卯",
+        "direct": false,
+        "initial_from_stem": false,
+        "first_self": false,
+        "middle_self": false,
+        "mutual_cycle": true,
+        "trans": "卯子午",
+        "without_mutual_exception": "卯子卯",
+        "same_lodge": false,
+        "duchuan_candidate": true
+      },
+      {
+        "day": "壬辰",
+        "direct": false,
+        "initial_from_stem": true,
+        "first_self": true,
+        "middle_self": true,
+        "mutual_cycle": false,
+        "trans": "亥辰戌",
+        "without_mutual_exception": "亥辰戌",
+        "same_lodge": false,
+        "duchuan_candidate": true
+      },
+      {
+        "day": "癸巳",
+        "direct": true,
+        "initial_from_stem": true,
+        "first_self": false,
+        "middle_self": false,
+        "mutual_cycle": false,
+        "trans": "丑戌未",
+        "without_mutual_exception": "丑戌未",
+        "same_lodge": false,
+        "duchuan_candidate": false
+      },
+      {
+        "day": "甲午",
+        "direct": false,
+        "initial_from_stem": true,
+        "first_self": false,
+        "middle_self": false,
+        "mutual_cycle": false,
+        "trans": "寅巳申",
+        "without_mutual_exception": "寅巳申",
+        "same_lodge": false,
+        "duchuan_candidate": false
+      },
+      {
+        "day": "乙未",
+        "direct": true,
+        "initial_from_stem": true,
+        "first_self": true,
+        "middle_self": false,
+        "mutual_cycle": false,
+        "trans": "辰未丑",
+        "without_mutual_exception": "辰未丑",
+        "same_lodge": false,
+        "duchuan_candidate": true
+      },
+      {
+        "day": "丙申",
+        "direct": false,
+        "initial_from_stem": true,
+        "first_self": false,
+        "middle_self": false,
+        "mutual_cycle": false,
+        "trans": "巳申寅",
+        "without_mutual_exception": "巳申寅",
+        "same_lodge": false,
+        "duchuan_candidate": false
+      },
+      {
+        "day": "丁酉",
+        "direct": false,
+        "initial_from_stem": false,
+        "first_self": true,
+        "middle_self": false,
+        "mutual_cycle": false,
+        "trans": "酉未丑",
+        "without_mutual_exception": "酉未丑",
+        "same_lodge": false,
+        "duchuan_candidate": true
+      },
+      {
+        "day": "戊戌",
+        "direct": false,
+        "initial_from_stem": true,
+        "first_self": false,
+        "middle_self": false,
+        "mutual_cycle": false,
+        "trans": "巳申寅",
+        "without_mutual_exception": "巳申寅",
+        "same_lodge": false,
+        "duchuan_candidate": false
+      },
+      {
+        "day": "己亥",
+        "direct": false,
+        "initial_from_stem": false,
+        "first_self": true,
+        "middle_self": false,
+        "mutual_cycle": false,
+        "trans": "亥未丑",
+        "without_mutual_exception": "亥未丑",
+        "same_lodge": false,
+        "duchuan_candidate": true
+      },
+      {
+        "day": "庚子",
+        "direct": false,
+        "initial_from_stem": true,
+        "first_self": false,
+        "middle_self": false,
+        "mutual_cycle": false,
+        "trans": "申寅巳",
+        "without_mutual_exception": "申寅巳",
+        "same_lodge": false,
+        "duchuan_candidate": false
+      },
+      {
+        "day": "辛丑",
+        "direct": false,
+        "initial_from_stem": false,
+        "first_self": false,
+        "middle_self": false,
+        "mutual_cycle": false,
+        "trans": "丑戌未",
+        "without_mutual_exception": "丑戌未",
+        "same_lodge": false,
+        "duchuan_candidate": false
+      },
+      {
+        "day": "壬寅",
+        "direct": false,
+        "initial_from_stem": true,
+        "first_self": true,
+        "middle_self": false,
+        "mutual_cycle": false,
+        "trans": "亥寅巳",
+        "without_mutual_exception": "亥寅巳",
+        "same_lodge": false,
+        "duchuan_candidate": true
+      },
+      {
+        "day": "癸卯",
+        "direct": true,
+        "initial_from_stem": true,
+        "first_self": false,
+        "middle_self": false,
+        "mutual_cycle": false,
+        "trans": "丑戌未",
+        "without_mutual_exception": "丑戌未",
+        "same_lodge": false,
+        "duchuan_candidate": false
+      },
+      {
+        "day": "甲辰",
+        "direct": false,
+        "initial_from_stem": true,
+        "first_self": false,
+        "middle_self": false,
+        "mutual_cycle": false,
+        "trans": "寅巳申",
+        "without_mutual_exception": "寅巳申",
+        "same_lodge": false,
+        "duchuan_candidate": false
+      },
+      {
+        "day": "乙巳",
+        "direct": true,
+        "initial_from_stem": true,
+        "first_self": true,
+        "middle_self": false,
+        "mutual_cycle": false,
+        "trans": "辰巳申",
+        "without_mutual_exception": "辰巳申",
+        "same_lodge": false,
+        "duchuan_candidate": true
+      },
+      {
+        "day": "丙午",
+        "direct": false,
+        "initial_from_stem": true,
+        "first_self": false,
+        "middle_self": false,
+        "mutual_cycle": false,
+        "trans": "巳申寅",
+        "without_mutual_exception": "巳申寅",
+        "same_lodge": false,
+        "duchuan_candidate": false
+      },
+      {
+        "day": "丁未",
+        "direct": false,
+        "initial_from_stem": false,
+        "first_self": false,
+        "middle_self": false,
+        "mutual_cycle": false,
+        "trans": "未丑戌",
+        "without_mutual_exception": "未丑戌",
+        "same_lodge": true,
+        "duchuan_candidate": false
+      },
+      {
+        "day": "戊申",
+        "direct": false,
+        "initial_from_stem": true,
+        "first_self": false,
+        "middle_self": false,
+        "mutual_cycle": false,
+        "trans": "巳申寅",
+        "without_mutual_exception": "巳申寅",
+        "same_lodge": false,
+        "duchuan_candidate": false
+      },
+      {
+        "day": "己酉",
+        "direct": false,
+        "initial_from_stem": false,
+        "first_self": true,
+        "middle_self": false,
+        "mutual_cycle": false,
+        "trans": "酉未丑",
+        "without_mutual_exception": "酉未丑",
+        "same_lodge": false,
+        "duchuan_candidate": true
+      },
+      {
+        "day": "庚戌",
+        "direct": false,
+        "initial_from_stem": true,
+        "first_self": false,
+        "middle_self": false,
+        "mutual_cycle": false,
+        "trans": "申寅巳",
+        "without_mutual_exception": "申寅巳",
+        "same_lodge": false,
+        "duchuan_candidate": false
+      },
+      {
+        "day": "辛亥",
+        "direct": false,
+        "initial_from_stem": false,
+        "first_self": true,
+        "middle_self": false,
+        "mutual_cycle": false,
+        "trans": "亥戌未",
+        "without_mutual_exception": "亥戌未",
+        "same_lodge": false,
+        "duchuan_candidate": true
+      },
+      {
+        "day": "壬子",
+        "direct": false,
+        "initial_from_stem": true,
+        "first_self": true,
+        "middle_self": false,
+        "mutual_cycle": false,
+        "trans": "亥子卯",
+        "without_mutual_exception": "亥子卯",
+        "same_lodge": false,
+        "duchuan_candidate": true
+      },
+      {
+        "day": "癸丑",
+        "direct": true,
+        "initial_from_stem": true,
+        "first_self": false,
+        "middle_self": false,
+        "mutual_cycle": false,
+        "trans": "丑戌未",
+        "without_mutual_exception": "丑戌未",
+        "same_lodge": true,
+        "duchuan_candidate": false
+      },
+      {
+        "day": "甲寅",
+        "direct": false,
+        "initial_from_stem": true,
+        "first_self": false,
+        "middle_self": false,
+        "mutual_cycle": false,
+        "trans": "寅巳申",
+        "without_mutual_exception": "寅巳申",
+        "same_lodge": true,
+        "duchuan_candidate": false
+      },
+      {
+        "day": "乙卯",
+        "direct": true,
+        "initial_from_stem": true,
+        "first_self": true,
+        "middle_self": false,
+        "mutual_cycle": false,
+        "trans": "辰卯子",
+        "without_mutual_exception": "辰卯子",
+        "same_lodge": false,
+        "duchuan_candidate": true
+      },
+      {
+        "day": "丙辰",
+        "direct": false,
+        "initial_from_stem": true,
+        "first_self": false,
+        "middle_self": false,
+        "mutual_cycle": false,
+        "trans": "巳申寅",
+        "without_mutual_exception": "巳申寅",
+        "same_lodge": false,
+        "duchuan_candidate": false
+      },
+      {
+        "day": "丁巳",
+        "direct": false,
+        "initial_from_stem": false,
+        "first_self": false,
+        "middle_self": false,
+        "mutual_cycle": false,
+        "trans": "巳申寅",
+        "without_mutual_exception": "巳申寅",
+        "same_lodge": false,
+        "duchuan_candidate": false
+      },
+      {
+        "day": "戊午",
+        "direct": false,
+        "initial_from_stem": true,
+        "first_self": false,
+        "middle_self": false,
+        "mutual_cycle": false,
+        "trans": "巳申寅",
+        "without_mutual_exception": "巳申寅",
+        "same_lodge": false,
+        "duchuan_candidate": false
+      },
+      {
+        "day": "己未",
+        "direct": false,
+        "initial_from_stem": false,
+        "first_self": false,
+        "middle_self": false,
+        "mutual_cycle": false,
+        "trans": "未丑戌",
+        "without_mutual_exception": "未丑戌",
+        "same_lodge": true,
+        "duchuan_candidate": false
+      },
+      {
+        "day": "庚申",
+        "direct": false,
+        "initial_from_stem": true,
+        "first_self": false,
+        "middle_self": false,
+        "mutual_cycle": false,
+        "trans": "申寅巳",
+        "without_mutual_exception": "申寅巳",
+        "same_lodge": true,
+        "duchuan_candidate": false
+      },
+      {
+        "day": "辛酉",
+        "direct": false,
+        "initial_from_stem": false,
+        "first_self": true,
+        "middle_self": false,
+        "mutual_cycle": false,
+        "trans": "酉戌未",
+        "without_mutual_exception": "酉戌未",
+        "same_lodge": false,
+        "duchuan_candidate": true
+      },
+      {
+        "day": "壬戌",
+        "direct": false,
+        "initial_from_stem": true,
+        "first_self": true,
+        "middle_self": false,
+        "mutual_cycle": false,
+        "trans": "亥戌未",
+        "without_mutual_exception": "亥戌未",
+        "same_lodge": false,
+        "duchuan_candidate": true
+      },
+      {
+        "day": "癸亥",
+        "direct": true,
+        "initial_from_stem": true,
+        "first_self": false,
+        "middle_self": false,
+        "mutual_cycle": false,
+        "trans": "丑戌未",
+        "without_mutual_exception": "丑戌未",
+        "same_lodge": false,
+        "duchuan_candidate": false
+      }
+    ],
+    "summary": {
+      "total": 60,
+      "initial_self": 18,
+      "double_self": 4,
+      "mutual_cycle": 3,
+      "recorded_day_count": 21,
+      "exact_correspondence": 21,
+      "same_lodge_recorded": 0
+    },
+    "limits": "21例表是该主篇明确列例，与两谓词并集相合；非所有古本普遍定义。双自刑是18子集，互刑3与18不交。原文略说初自刑不能覆盖自身三卯例。杜传属于伏吟引文，独足属于八专引文，分开。"
+  },
+  "execution": {
+    "script": "study/research/kejing-bazhuan-duchuan-2767-r1.py",
+    "local_git_blob": "8434278b19b26027193dcabbe129d00f7072cf23",
+    "exit_code": 0,
+    "scope": "本地独立Python实际枚举720并断言21原例一致；JS从固定720旧档独立验证16及60。未运行全仓脚本。"
+  },
+  "limits": [
+    "第82、83面新增定向核读；84面旧图重核。三面同一集成载体；小字采用电子层定位、未高清逐字定本。",
+    "1924、2401、2091、2639、2588、2642已记16/7、三卯互刑等结构；本轮新证为连续图、己未将时内部约束、独足空亡分层、杜传明列21日集合核合，不重复计旧结构发现。",
+    "未取得独立课经集原刻序、徐振南刊年及观月经独立底本。",
+    "保留原NEXT、189 OPEN/P0、历史前沿、第三书、生产冻结；未全库去重、不增独立作品。"
+  ]
+}
