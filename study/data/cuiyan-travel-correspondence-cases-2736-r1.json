@@ -1,0 +1,989 @@
+{
+  "schema": "DLR_CUIYAN_TRAVEL_CORRESPONDENCE_2736_R1",
+  "baseline": "f02d7b7d85a81642c864fd244495645f85bf51d4",
+  "prior_table_pin": {
+    "path": "study/data/traveller-xuanwu-audience-2725-r1.json",
+    "sha": "e1088bb2539d101427b01b928f995941993b5d8e"
+  },
+  "compact_sha256": "681bce6c74abcfe64645c13c9e7d714bc92c239b782c2bdccb15fb7fb7de7cec",
+  "fields": [
+    "id",
+    "day",
+    "hour",
+    "general",
+    "uppers",
+    "lowers",
+    "trans",
+    "start",
+    "end",
+    "first"
+  ],
+  "rows": [
+    [
+      "T01",
+      "己未",
+      "申",
+      "亥",
+      "戌丑戌丑",
+      "己戌未戌",
+      "亥戌戌",
+      "1821-02-03",
+      "1821-03-04",
+      "癸丑"
+    ],
+    [
+      "T02",
+      "戊戌",
+      "酉",
+      "巳",
+      "丑酉午寅",
+      "戊丑戌午",
+      "寅戌午",
+      "1823-08-06",
+      "1823-09-05",
+      "丁卯"
+    ],
+    [
+      "R01",
+      "戊辰",
+      "酉",
+      "寅",
+      "戌卯酉寅",
+      "戊戌辰酉",
+      "寅未子",
+      "1820-12-06",
+      "1821-01-04",
+      "甲寅"
+    ],
+    [
+      "R02",
+      "戊戌",
+      "申",
+      "卯",
+      "子未巳子",
+      "戊子戌巳",
+      "子未寅",
+      "1821-10-26",
+      "1821-11-25",
+      "戊寅"
+    ],
+    [
+      "R03",
+      "甲辰",
+      "申",
+      "戌",
+      "辰午午申",
+      "甲辰辰午",
+      "辰午申",
+      "1822-02-22",
+      "1822-03-23",
+      "丁丑"
+    ],
+    [
+      "R04",
+      "戊寅",
+      "子",
+      "酉",
+      "寅亥亥申",
+      "戊寅寅亥",
+      "寅亥申",
+      "1822-03-23",
+      "1822-04-22",
+      "丙午"
+    ],
+    [
+      "R05",
+      "乙巳",
+      "未",
+      "午",
+      "卯寅辰卯",
+      "乙卯巳辰",
+      "卯寅丑",
+      "1821-06-29",
+      "1821-07-29",
+      "己卯"
+    ],
+    [
+      "R06",
+      "戊午",
+      "辰",
+      "寅",
+      "卯丑辰寅",
+      "戊卯午辰",
+      "丑亥酉",
+      "1821-10-26",
+      "1821-11-25",
+      "戊寅"
+    ],
+    [
+      "N01",
+      "壬寅",
+      "卯",
+      "寅",
+      "戌酉丑子",
+      "壬戌寅丑",
+      "子亥戌",
+      "1821-10-26",
+      "1821-11-25",
+      "戊寅"
+    ],
+    [
+      "N02",
+      "戊辰",
+      "丑",
+      "午",
+      "戌卯酉寅",
+      "戊戌辰酉",
+      "寅未子",
+      "1823-07-08",
+      "1823-08-06",
+      "戊戌"
+    ],
+    [
+      "V01",
+      "乙卯",
+      "卯",
+      "子",
+      "丑戌子酉",
+      "乙丑卯子",
+      "丑戌未",
+      "1821-02-03",
+      "1821-03-04",
+      "癸丑"
+    ],
+    [
+      "V02",
+      "戊戌",
+      "辰",
+      "巳",
+      "午未亥子",
+      "戊午戌亥",
+      "亥子丑",
+      "1823-08-06",
+      "1823-09-05",
+      "丁卯"
+    ]
+  ],
+  "expected": [
+    {
+      "id": "T01",
+      "chart": [
+        3,
+        "戌丑戌丑",
+        "己戌未戌",
+        "亥戌戌",
+        "子",
+        "酉",
+        "蛇朱朱",
+        "癸壬壬",
+        "000",
+        "申未未",
+        "000"
+      ],
+      "calendar": {
+        "monthDays": 29,
+        "offset": 6,
+        "date": "1821-02-09"
+      }
+    },
+    {
+      "id": "T02",
+      "chart": [
+        8,
+        "丑酉午寅",
+        "戊丑戌午",
+        "寅戌午",
+        "未",
+        "亥",
+        "虎合后",
+        "壬戊甲",
+        "000",
+        "午寅戌",
+        "111"
+      ],
+      "calendar": {
+        "monthDays": 30,
+        "offset": 31,
+        "date": null
+      }
+    },
+    {
+      "id": "R01",
+      "chart": [
+        5,
+        "戌卯酉寅",
+        "戊戌辰酉",
+        "寅未子",
+        "未",
+        "寅",
+        "虎贵龙",
+        "丙辛甲",
+        "000",
+        "酉寅未",
+        "100"
+      ],
+      "calendar": {
+        "monthDays": 29,
+        "offset": 14,
+        "date": "1820-12-20"
+      }
+    },
+    {
+      "id": "R02",
+      "chart": [
+        7,
+        "子未巳子",
+        "戊子戌巳",
+        "子未寅",
+        "丑",
+        "午",
+        "蛇空后",
+        "庚乙壬",
+        "200",
+        "巳子未",
+        "000"
+      ],
+      "calendar": {
+        "monthDays": 30,
+        "offset": 20,
+        "date": "1821-11-15"
+      }
+    },
+    {
+      "id": "R03",
+      "chart": [
+        2,
+        "辰午午申",
+        "甲辰辰午",
+        "辰午申",
+        "丑",
+        "亥",
+        "合龙虎",
+        "甲丙戊",
+        "200",
+        "寅辰午",
+        "100"
+      ],
+      "calendar": {
+        "monthDays": 29,
+        "offset": 27,
+        "date": "1822-03-21"
+      }
+    },
+    {
+      "id": "R04",
+      "chart": [
+        9,
+        "寅亥亥申",
+        "戊寅寅亥",
+        "寅亥申",
+        "未",
+        "戌",
+        "龙常后",
+        "戊乙空",
+        "001",
+        "巳寅亥",
+        "010"
+      ],
+      "calendar": {
+        "monthDays": 30,
+        "offset": 32,
+        "date": null
+      }
+    },
+    {
+      "id": "R05",
+      "chart": [
+        11,
+        "卯寅辰卯",
+        "乙卯巳辰",
+        "卯寅丑",
+        "子",
+        "丑",
+        "合朱蛇",
+        "空空癸",
+        "132",
+        "辰卯寅",
+        "000"
+      ],
+      "calendar": {
+        "monthDays": 30,
+        "offset": 26,
+        "date": "1821-07-25"
+      }
+    },
+    {
+      "id": "R06",
+      "chart": [
+        10,
+        "卯丑辰寅",
+        "戊卯午辰",
+        "丑亥酉",
+        "丑",
+        "卯",
+        "贵阴常",
+        "空癸辛",
+        "120",
+        "卯丑亥",
+        "000"
+      ],
+      "calendar": {
+        "monthDays": 30,
+        "offset": 40,
+        "date": null
+      }
+    },
+    {
+      "id": "N01",
+      "chart": [
+        11,
+        "戌酉丑子",
+        "壬戌寅丑",
+        "子亥戌",
+        "巳",
+        "午",
+        "龙空虎",
+        "庚己戊",
+        "000",
+        "丑子亥",
+        "010"
+      ],
+      "calendar": {
+        "monthDays": 30,
+        "offset": 24,
+        "date": "1821-11-19"
+      }
+    },
+    {
+      "id": "N02",
+      "chart": [
+        5,
+        "戌卯酉寅",
+        "戊戌辰酉",
+        "寅未子",
+        "未",
+        "寅",
+        "虎贵龙",
+        "丙辛甲",
+        "000",
+        "酉寅未",
+        "100"
+      ],
+      "calendar": {
+        "monthDays": 29,
+        "offset": 30,
+        "date": null
+      }
+    },
+    {
+      "id": "V01",
+      "chart": [
+        9,
+        "丑戌子酉",
+        "乙丑卯子",
+        "丑戌未",
+        "子",
+        "卯",
+        "蛇阴虎",
+        "空壬己",
+        "120",
+        "辰丑戌",
+        "000"
+      ],
+      "calendar": {
+        "monthDays": 29,
+        "offset": 2,
+        "date": "1821-02-05"
+      }
+    },
+    {
+      "id": "V02",
+      "chart": [
+        1,
+        "午未亥子",
+        "戊午戌亥",
+        "亥子丑",
+        "丑",
+        "子",
+        "阴后贵",
+        "己庚辛",
+        "000",
+        "戌亥子",
+        "000"
+      ],
+      "calendar": {
+        "monthDays": 30,
+        "offset": 31,
+        "date": null
+      }
+    }
+  ],
+  "calendar_alternatives": [
+    {
+      "id": "T02",
+      "day": "戊戌",
+      "start": "1823-11-03",
+      "end": "1823-12-02",
+      "first": "丙申",
+      "reason": "S6十月",
+      "expected": {
+        "monthDays": 29,
+        "offset": 2,
+        "date": "1823-11-05"
+      }
+    },
+    {
+      "id": "R04",
+      "day": "戊寅",
+      "start": "1822-04-22",
+      "end": "1822-05-21",
+      "first": "丙子",
+      "reason": "闰三月候选",
+      "expected": {
+        "monthDays": 29,
+        "offset": 2,
+        "date": "1822-04-24"
+      }
+    },
+    {
+      "id": "R06",
+      "day": "戊午",
+      "start": "1821-11-25",
+      "end": "1821-12-24",
+      "first": "戊申",
+      "reason": "邻月候选",
+      "expected": {
+        "monthDays": 29,
+        "offset": 10,
+        "date": "1821-12-05"
+      }
+    },
+    {
+      "id": "N02",
+      "day": "戊辰",
+      "start": "1823-08-06",
+      "end": "1823-09-05",
+      "first": "丁卯",
+      "reason": "邻月候选",
+      "expected": {
+        "monthDays": 30,
+        "offset": 1,
+        "date": "1823-08-07"
+      }
+    },
+    {
+      "id": "V02",
+      "day": "戊戌",
+      "start": "1823-09-05",
+      "end": "1823-10-04",
+      "first": "丁酉",
+      "reason": "邻月候选",
+      "expected": {
+        "monthDays": 29,
+        "offset": 1,
+        "date": "1823-09-06"
+      }
+    }
+  ],
+  "primary_month_bounds": [
+    {
+      "first": "丁卯",
+      "next": "丁酉",
+      "target": "戊戌",
+      "length": 30,
+      "offset": 31,
+      "fits": false
+    },
+    {
+      "first": "戊戌",
+      "next": "丁卯",
+      "target": "戊辰",
+      "length": 29,
+      "offset": 30,
+      "fits": false
+    },
+    {
+      "first": "丙午",
+      "next": "丙子",
+      "target": "戊寅",
+      "length": 30,
+      "offset": 32,
+      "fits": false
+    },
+    {
+      "first": "戊寅",
+      "next": "戊申",
+      "target": "戊午",
+      "length": 30,
+      "offset": 40,
+      "fits": false
+    }
+  ],
+  "replay_sha256": "da29f07c117875c9dc7aa8e35bfc8c212a864c7f056a7c245fe9f1ec57aaecac",
+  "sources": {
+    "Q13": "https://www.qiwentop.com/yizang/shu-shu/liu-ren-cui-yan/13/",
+    "Q14": "https://www.qiwentop.com/yizang/shu-shu/liu-ren-cui-yan/14/",
+    "L": "https://libokang.com/zh-hans/classics/liuren/essential-words-on-liuren/",
+    "S6": "https://www.shidianguji.com/book/NCL06574A/chapter/1lytk8dw7rfux",
+    "S5": "https://www.shidianguji.com/book/NCL06574A/chapter/1lytk8bztg0lm",
+    "calendar": "https://ytliu0.github.io/ChineseCalendar/table_period_chinese.html?period=qing",
+    "records": "https://libershelf.org/zh-hans/du/1139149-1djbfudc/",
+    "records53": "https://zh.wikisource.org/zh-hant/宣宗成皇帝實錄/卷53",
+    "records32": "https://zh.wikisource.org/zh-hant/宣宗成皇帝實錄/卷32",
+    "county": "https://www.shidianguji.com/book/NLG312001070501/chapter/1li78fet1ww88"
+  },
+  "case_notes_fields": [
+    "id",
+    "subject",
+    "Q_year_month",
+    "Q_source",
+    "Q_start",
+    "Q_end",
+    "L_start",
+    "L_end",
+    "S_start",
+    "S_end",
+    "question_axes",
+    "feedback_scope",
+    "variants"
+  ],
+  "case_notes": [
+    [
+      "T01",
+      "王叔臣",
+      "辛巳正月",
+      "Q13",
+      388,
+      400,
+      2359,
+      2359,
+      408,
+      421,
+      "出行、费用、公事办理",
+      "具体书载复赴省及耗费，未独立核实",
+      "Q/L未也、S未了；与仕宦10同称"
+    ],
+    [
+      "T02",
+      "祖拭之",
+      "癸未七月",
+      "Q13",
+      402,
+      413,
+      2362,
+      2362,
+      423,
+      435,
+      "舟行及身体情况",
+      "具体书载后续，未独立核实",
+      "S十月；七月缺日，十月候选月将不合"
+    ],
+    [
+      "R01",
+      "裴正纲问袁子仁",
+      "庚辰十一月",
+      "Q14",
+      38,
+      49,
+      2368,
+      2368,
+      437,
+      451,
+      "启程与到达日期",
+      "Q/L有壬午日反馈，S仅果到",
+      "与N02同形不同叙事"
+    ],
+    [
+      "R02",
+      "任淑渠问弟醴渠",
+      "辛巳十月",
+      "Q14",
+      51,
+      63,
+      2371,
+      2371,
+      451,
+      462,
+      "相晤、来信、赴任",
+      "概括称验",
+      "S题缺十月、问语公祖等疑；与仕宦05/06任氏兄弟关联"
+    ],
+    [
+      "R03",
+      "李介庵问郎牧云",
+      "壬午二月",
+      "Q14",
+      65,
+      77,
+      2374,
+      2374,
+      464,
+      478,
+      "任命后实际赴任",
+      "概括称验",
+      "S李石庵；与仕宦11提问者牧云同称，不与其兄静谷合并"
+    ],
+    [
+      "R04",
+      "柳耘圃问其子",
+      "壬午三月",
+      "Q14",
+      79,
+      90,
+      2377,
+      2377,
+      480,
+      494,
+      "来访、抵达与返回",
+      "概括称验",
+      "Q/L问何日、S何月；常三月缺日，闰月候选"
+    ],
+    [
+      "R05",
+      "廉藩台",
+      "辛巳六月",
+      "Q14",
+      92,
+      104,
+      2380,
+      2380,
+      496,
+      511,
+      "赴任与过境",
+      "概括称验",
+      "与仕宦04廉敬候选关联，任命不证过境"
+    ],
+    [
+      "R06",
+      "任淑渠问本道",
+      "辛巳十月",
+      "Q14",
+      106,
+      118,
+      2383,
+      2383,
+      513,
+      527,
+      "到达、勘堤与后续行程",
+      "概括称验",
+      "S叔渠、今月疑今日；常月缺日"
+    ],
+    [
+      "N01",
+      "戚耐庵",
+      "辛巳十月",
+      "Q14",
+      122,
+      133,
+      2388,
+      2388,
+      529,
+      543,
+      "汇寄款项与音讯到达",
+      "概括称验",
+      "天南/天才等疑字，不按白话订正"
+    ],
+    [
+      "N02",
+      "戚耐庵",
+      "癸未缺月",
+      "Q14",
+      135,
+      147,
+      2392,
+      2392,
+      545,
+      558,
+      "来信时间与数量",
+      "具体书载反馈，Q/L二函、S三函",
+      "S六月补候选，但六月无戊辰；前后收寄不同事件"
+    ],
+    [
+      "V01",
+      "柳耘圃",
+      "辛巳正月",
+      "Q14",
+      151,
+      163,
+      2396,
+      2396,
+      560,
+      572,
+      "访问、相见与返回",
+      "概括称验",
+      "S卯耘圃、Q乎尾/S首尾；与求财03/04及R04同问事人候选"
+    ],
+    [
+      "V02",
+      "戚耐庵遣子",
+      "癸未七月",
+      "Q14",
+      165,
+      176,
+      2399,
+      2399,
+      574,
+      588,
+      "见面与取得文稿",
+      "概括称验",
+      "常七月缺日；与T02同日柱异时、异事件"
+    ]
+  ],
+  "chart_fields": [
+    "D",
+    "uppers",
+    "lowers",
+    "fixed_trans",
+    "noble",
+    "noble_earth",
+    "Q_trans_generals",
+    "Q_trans_dun",
+    "Q_trans_void",
+    "Q_trans_earth",
+    "general_over_carrier"
+  ],
+  "calendar_scope": "1820–1823 conditional Qing-era chronology, search-index month boundaries; dynamic calendar direct page returned no table. N02 month taken from S6 solely for candidate test, Q/L missing. 7 of 11 Q-specified months have target day; 4 Q-specified months lack day. S6 June candidate also lacks target day. Do not auto-emend.",
+  "primary_source_bounds": [
+    [
+      "七月丁卯",
+      "八月丁酉",
+      "https://libershelf.org/zh-hans/du/1139149-1djbfudc/54:17",
+      "https://libershelf.org/zh-hans/du/1139149-1djbfudc/56:17"
+    ],
+    [
+      "六月戊戌",
+      "七月丁卯",
+      "https://zh.wikisource.org/zh-hant/宣宗成皇帝實錄/卷53:114",
+      "https://libershelf.org/zh-hans/du/1139149-1djbfudc/54:17"
+    ],
+    [
+      "三月丙午",
+      "闰三月丙子",
+      "https://libershelf.org/zh-hans/du/1139149-1djbfudc/31:17",
+      "https://zh.wikisource.org/zh-hant/宣宗成皇帝實錄/卷32:121"
+    ],
+    [
+      "十月戊寅",
+      "十一月戊申",
+      "https://libershelf.org/zh-hans/du/1139149-1djbfudc/24:17",
+      "https://libershelf.org/zh-hans/du/1139149-1djbfudc/26:17"
+    ]
+  ],
+  "solar_method": "Swiss Ephemeris 2.10.03, apparent geocentric Sun, Moshier, approximate UTC+8, hour endpoints; zi hour both civil-date portions; conditional modern middle-term month-general, not historical authority.",
+  "solar_fields": [
+    "id",
+    "candidate_kind",
+    "date",
+    "endpoint_longitudes",
+    "modern_general",
+    "book_general"
+  ],
+  "solar": [
+    [
+      "T01",
+      "regular",
+      "1821-02-09",
+      [
+        320.27912,
+        320.36341
+      ],
+      "子",
+      "亥"
+    ],
+    [
+      "R01",
+      "regular",
+      "1820-12-20",
+      [
+        268.48075,
+        268.56562
+      ],
+      "寅",
+      "寅"
+    ],
+    [
+      "R02",
+      "regular",
+      "1821-11-15",
+      [
+        232.63707,
+        232.72112
+      ],
+      "卯",
+      "卯"
+    ],
+    [
+      "R03",
+      "regular",
+      "1822-03-21",
+      [
+        0.11783,
+        0.20049
+      ],
+      "戌",
+      "戌"
+    ],
+    [
+      "R05",
+      "regular",
+      "1821-07-25",
+      [
+        121.84906,
+        121.92872
+      ],
+      "午",
+      "午"
+    ],
+    [
+      "N01",
+      "regular",
+      "1821-11-19",
+      [
+        236.25421,
+        236.3384
+      ],
+      "卯",
+      "寅"
+    ],
+    [
+      "V01",
+      "regular",
+      "1821-02-05",
+      [
+        315.80741,
+        315.89186
+      ],
+      "子",
+      "子"
+    ],
+    [
+      "T02",
+      "S6十月",
+      "1823-11-05",
+      [
+        222.17585,
+        222.25953
+      ],
+      "卯",
+      "巳"
+    ],
+    [
+      "R04",
+      "闰三月候选",
+      "1822-04-24",
+      [
+        32.90348,
+        32.94405,
+        33.83627,
+        33.87682
+      ],
+      "酉",
+      "酉"
+    ],
+    [
+      "R06",
+      "邻月候选",
+      "1821-12-05",
+      [
+        252.55162,
+        252.63624
+      ],
+      "寅",
+      "寅"
+    ],
+    [
+      "N02",
+      "邻月候选",
+      "1823-08-07",
+      [
+        133.35642,
+        133.43634
+      ],
+      "午",
+      "午"
+    ],
+    [
+      "V02",
+      "邻月候选",
+      "1823-09-06",
+      [
+        162.52657,
+        162.60751
+      ],
+      "巳",
+      "巳"
+    ]
+  ],
+  "links": [
+    [
+      "T01",
+      "2733-office-10",
+      "王叔臣同称；公事及费用与任职事件分离"
+    ],
+    [
+      "R02",
+      "2733-office-05/06",
+      "任淑渠及弟醴渠；县志L167/169任职部分佐证，不证见面或到信"
+    ],
+    [
+      "R06",
+      "2733-office-05",
+      "任淑渠；县志荆明直隶州OCR及安陆任职，实际勘堤缺独立外证"
+    ],
+    [
+      "R03",
+      "2733-office-11",
+      "郎牧云为前案问事人，静谷是其兄；前案问兄调任，本案问牧云到任，不同主体"
+    ],
+    [
+      "R05",
+      "2733-office-04",
+      "廉藩台为廉敬候选，实录任命佐证不证具体过境"
+    ],
+    [
+      "R04/V01",
+      "2735-F03/F04",
+      "柳耘圃同称，家庭、会面、借款及担保事件分别记账"
+    ],
+    [
+      "N01/N02/V02",
+      "QI-NAIAN",
+      "同称但汇寄、收信、文稿三事件独立"
+    ],
+    [
+      "R01",
+      "N02",
+      "相同日柱、D、昼夜及四课三传，年月时将与叙事不同，不是同一事件"
+    ],
+    [
+      "T02",
+      "V02",
+      "Q同癸未七月戊戌，不同时辰D及叙事，原月缺日，不得绑定同一天"
+    ]
+  ],
+  "S5_dedup": [
+    {
+      "guide_id": "G1925-V4-OFF-09",
+      "name": "仇庸足／庸德",
+      "source_lines": [
+        98,
+        110
+      ],
+      "guide": "study/SESSION-0700-GUIDE-VOL4-OFFICIAL-QIU-BAZHUAN-QUZHI-ROLE-LAYERS-R1.md",
+      "blob": "3806e964594b0c99a065e738cf13ef0453f08619",
+      "difference": "S5己未巳时酉将与指南己未辰时申将D4相同，亥卯未同传；时将异文、角色与反馈同案候选，不裁原盘"
+    },
+    {
+      "guide_id": "G1925-V4-OFF-26",
+      "name": "宋太斗／大斗",
+      "source_lines": [
+        112,
+        124
+      ],
+      "guide": "study/SESSION-0717-GUIDE-VOL4-OFFICIAL-SONG-TAIDOU-BAZHUAN-CAST-SEAL-R1.md",
+      "blob": "445c4d430ebfa746522ecac03027147e363f67df",
+      "difference": "S5巳未疑己未，己未辰时酉将D5及巳戌卯与指南对应，保留字形及同案候选"
+    }
+  ],
+  "scope": "Public historical texts only. Electronic witnesses not established independent physical editions; no original image, independent event confirmation beyond previously corroborated official roles, or independent pre/post prediction pair. Symbolic replay is not evidence of prediction efficacy."
+}
