@@ -1,0 +1,736 @@
+{
+  "schema": "DLR_JIYINGQIAN_WUHUO_CLAUSE_BOUNDARY_2755_R1",
+  "baseline": {
+    "head": "c40300bb9f157da0d72bbf20f7b488f9411e0c62",
+    "tree": "aceec1fc0ac55bb5bf413bceb430096986c108d4",
+    "ci_run": 51961836098
+  },
+  "pins": [
+    {
+      "path": "study/SESSION-2511-D8-JIYINGQIAN-JIAZI-TWELVE-INDEX-WUHUO-CITATION-PILOT-R1.md",
+      "sha": "e840ac4150dd56415ac8aa4cba4f209476e41c59"
+    },
+    {
+      "path": "study/SESSION-2512-D8-JIYINGQIAN-VERSION-SEPARATION-AND-WUHUO-WITNESS-ROUTES-R1.md",
+      "sha": "cec1663b96c2996e0a62e86389206adbfda8c136"
+    },
+    {
+      "path": "study/SESSION-1422-JIYINGQIAN-JIAZI-TWELVE-POSITION-AUDIT-R1.md",
+      "sha": "d5334e9bc02af191a78af54fd97891aac229ddbe"
+    },
+    {
+      "path": "study/SESSION-2605-D8-LICHENG-JIAZI-TWELVE-INDEX-AND-TRANSMISSION-PILOT-R1.md",
+      "sha": "d10848136864887b5fec59244367f231997ccc4d"
+    }
+  ],
+  "sources": {
+    "jiazi": {
+      "url": "https://www.shidianguji.com/zh/book/NGJ89241199902327937425/chapter/1loxcuukkjzty",
+      "scope": "L119–935甲子旧试点；本轮复读定向窗口",
+      "recheck": "2511/2512已有6明确4疑似2未检出"
+    },
+    "v06": {
+      "url": "https://www.shidianguji.com/zh/book/NGJ89241199902327937425/chapter/1loxcx7hmj31u",
+      "scope": "L6–267有界卷六前段，非全卷",
+      "new_scope": "旧2510曾有部分题签定位，本轮系统边界/字数/标点统计"
+    },
+    "siku": {
+      "url": "https://zh.wikisource.org/zh-hant/四庫全書總目提要/卷111",
+      "scope": "无惑钤一卷提要，四语断词是馆臣描述，不作四字定制证明"
+    },
+    "failed": [
+      {
+        "url": "https://commons.wikimedia.org/w/index.php?page=7&title=File:NCL-06558_1_六壬集應鈐.pdf",
+        "status": "不可访问"
+      },
+      {
+        "url": "https://www.loc.gov/resource/lcnclscd.2012402528.1A001/?st=gallery",
+        "status": "不可访问"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:NLC892-411999023279-37425_六壬集應鈐_第1冊.pdf",
+        "status": "不可访问"
+      }
+    ]
+  },
+  "normalization": "仅对本轮手工截出的电子字串去Unicode标点、分隔符及空白；不替换OCR疑字，不含题签；跨行合并；sha256仅定位手工读取的字串，不是整页摘要或原图哈希。卷六213句后四八暂排除，164无惑题签不全，计数条件化。未保存全文，待以公开页面或原影再核。",
+  "jiazi": [
+    {
+      "id": "J01",
+      "course": 1,
+      "D": 0,
+      "upper": "寅",
+      "lines": [
+        140,
+        142
+      ],
+      "label": "無惑鈐云",
+      "n": 16,
+      "sha256": "ad912e8992ef1228050d4962ec4143cb58533ba8a75ee40002b350fbc5003df7",
+      "grade": "明确",
+      "scope": "身份/事项与天将"
+    },
+    {
+      "id": "J02",
+      "course": 2,
+      "D": 11,
+      "upper": "丑",
+      "lines": [
+        180,
+        182
+      ],
+      "label": "無惑鈐云",
+      "n": 16,
+      "sha256": "71c9faf0d795628c3b0e7354d1ad9f8a23ee73f10f0baff88bb6b5da522408c6",
+      "grade": "明确",
+      "scope": "生与刑的语境"
+    },
+    {
+      "id": "J04",
+      "course": 4,
+      "D": 9,
+      "upper": "亥",
+      "lines": [
+        383,
+        385
+      ],
+      "label": "無感餘云",
+      "n": 15,
+      "sha256": "84ad1cad061dae256fba5d9deb08b0adc60cdce5fe33c7ea1a1dea7e3e854cbc",
+      "grade": "疑似",
+      "scope": "生、空、鬼"
+    },
+    {
+      "id": "J05",
+      "course": 5,
+      "D": 8,
+      "upper": "戌",
+      "lines": [
+        440,
+        442
+      ],
+      "label": "無惑鈐云",
+      "n": 16,
+      "sha256": "ee366df9d7d6db07a826b00e2911f92875538b48f92be186818b9f2e100673c8",
+      "grade": "明确",
+      "scope": "干支交克、昼、传序"
+    },
+    {
+      "id": "J06",
+      "course": 6,
+      "D": 7,
+      "upper": "酉",
+      "lines": [
+        539,
+        540
+      ],
+      "label": "無惑鈐云",
+      "n": 16,
+      "sha256": "af764d8eb7ca9784443252e06fe91f97d53426ed1b1adc377e12b834daf53343",
+      "grade": "明确",
+      "scope": "交关与家道"
+    },
+    {
+      "id": "J07",
+      "course": 7,
+      "D": 6,
+      "upper": "申",
+      "lines": [
+        631,
+        633
+      ],
+      "label": "無惑銓云",
+      "n": 16,
+      "sha256": "055caf826167699fcf216cec32e3d57a3a72fe5d6b013d59ea7ce9cb6b697597",
+      "grade": "疑似",
+      "scope": "禄德、贵人、身份"
+    },
+    {
+      "id": "J08",
+      "course": 8,
+      "D": 5,
+      "upper": "未",
+      "lines": [
+        696,
+        698
+      ],
+      "label": "無感鈐云",
+      "n": 16,
+      "sha256": "387edb82681e4380f09a68c91b89e9c515c3e31cbd696b7cc5721d6d50c26787",
+      "grade": "疑似",
+      "scope": "夜、初传害；L700–708归属未定"
+    },
+    {
+      "id": "J10",
+      "course": 10,
+      "D": 3,
+      "upper": "巳",
+      "lines": [
+        818,
+        820
+      ],
+      "label": "無惑鈐云",
+      "n": 16,
+      "sha256": "6acc33926f5aede31c8aa6062e3fa7f340b8b6b84f0dff7ddf23ac703e65df0a",
+      "grade": "明确",
+      "scope": "贵人、干支刑合"
+    },
+    {
+      "id": "J11",
+      "course": 11,
+      "D": 2,
+      "upper": "辰",
+      "lines": [
+        832,
+        834
+      ],
+      "label": "無惑鈐云",
+      "n": 17,
+      "sha256": "bb4ef8342390096fc89bb52d7cb56ea8101a00435dae6ffbc37d013adfcd1eda",
+      "grade": "明确",
+      "scope": "避难受生；后接毕法及通神集"
+    },
+    {
+      "id": "J12",
+      "course": 12,
+      "D": 1,
+      "upper": "卯",
+      "lines": [
+        933,
+        935
+      ],
+      "label": "無惑鈴云",
+      "n": 16,
+      "sha256": "561af38f751d5f9750068f48f0b18ec66670bb73b0f5762bab1abb2a95b2c0bf",
+      "grade": "疑似",
+      "scope": "解忧与进取分列"
+    }
+  ],
+  "missing_jiazi": [
+    {
+      "course": 3,
+      "D": 10,
+      "lines": [
+        204,
+        347
+      ],
+      "status": "未检出，不证原书缺文"
+    },
+    {
+      "course": 9,
+      "D": 4,
+      "lines": [
+        710,
+        767
+      ],
+      "status": "未检出，不证原书缺文"
+    }
+  ],
+  "volume6": [
+    {
+      "id": "V06-01",
+      "lines": [
+        8,
+        8
+      ],
+      "label": "無惑。鈐云",
+      "n": 16,
+      "clauses": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "sha256": "d2b56b5f29e3e78fe3d841e89230c13f9d92caa7aefc245a0461c34ac4472c2f",
+      "grade": "标点分隔",
+      "scope": "卷首承前，无当前日柱"
+    },
+    {
+      "id": "V06-02",
+      "lines": [
+        24,
+        24
+      ],
+      "label": "無惑。鈐云",
+      "n": 16,
+      "clauses": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "sha256": "eb995bcf3776c6233fe3b1e8b76c63a38907fed0679dd5bcdbc6dcc6ee05b809",
+      "grade": "标点分隔",
+      "scope": "前接L22玉历，后接L26毕法"
+    },
+    {
+      "id": "V06-03",
+      "lines": [
+        53,
+        53
+      ],
+      "label": "無惑鈐云",
+      "n": 16,
+      "clauses": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "sha256": "e61c9564dcc635c2be22429b432c43b1d51d0b22d2a16a7952c445e970f0afdb",
+      "grade": "明确",
+      "scope": "同行毕法云前截断"
+    },
+    {
+      "id": "V06-04",
+      "lines": [
+        72,
+        72
+      ],
+      "label": "無惑鈐云",
+      "n": 15,
+      "clauses": [
+        4,
+        4,
+        7
+      ],
+      "sha256": "74988dd5376efc5c2ca7604acbf2fd407a745dbcade9099c2da182579df12e7d",
+      "grade": "明确",
+      "scope": "保留不齐句"
+    },
+    {
+      "id": "V06-05",
+      "lines": [
+        93,
+        95
+      ],
+      "label": "無惑鈐云",
+      "n": 16,
+      "clauses": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "sha256": "8853b56b845ea1fd709ba6691c46f9441ba861bf057a1fd5814ac8f909e5ffe5",
+      "grade": "明确",
+      "scope": "跨行合并，L97另引毕法"
+    },
+    {
+      "id": "V06-06",
+      "lines": [
+        106,
+        106
+      ],
+      "label": "無惑鈐云",
+      "n": 16,
+      "clauses": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "sha256": "a51d939651131a58de714d371356efdf1325b38948aa530841f2c87f34b7f332",
+      "grade": "明确",
+      "scope": "前课图文疑损"
+    },
+    {
+      "id": "V06-07",
+      "lines": [
+        120,
+        120
+      ],
+      "label": "無惑鈐云",
+      "n": 16,
+      "clauses": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "sha256": "e76db08159f48d835f1c9ee11c22ef8b080979caf2108147688b01aadb0754d2",
+      "grade": "明确",
+      "scope": "L122另引毕法"
+    },
+    {
+      "id": "V06-08",
+      "lines": [
+        133,
+        133
+      ],
+      "label": "無惑鈐云",
+      "n": 15,
+      "clauses": [
+        7,
+        4,
+        4
+      ],
+      "sha256": "8c8fadeadc3be1a79864333237e27c7f098bb3f9a828fea7277702526204cd50",
+      "grade": "明确",
+      "scope": "L135另起叙事，不并入"
+    },
+    {
+      "id": "V06-09",
+      "lines": [
+        148,
+        150
+      ],
+      "label": "無惑鈐云",
+      "n": 15,
+      "clauses": [
+        4,
+        4,
+        7
+      ],
+      "sha256": "039f2fed6d6af926bf712c7b348d44f1d2ea01b71a840f1e53451055d7f18382",
+      "grade": "明确",
+      "scope": "跨行，不补疑缺字"
+    },
+    {
+      "id": "V06-10",
+      "lines": [
+        164,
+        164
+      ],
+      "label": "無惑",
+      "n": 16,
+      "clauses": [
+        4,
+        6,
+        4,
+        2
+      ],
+      "sha256": "c79f7477fa870d5d95a7b7eb3d48000fbe6de0ca7661365fc0c9d7ab3baded0f",
+      "grade": "省略疑似",
+      "scope": "省略/残损题签；在同行毕法云前截断，归属候选"
+    },
+    {
+      "id": "V06-11",
+      "lines": [
+        178,
+        178
+      ],
+      "label": "無惑鈐云",
+      "n": 16,
+      "clauses": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "sha256": "a84a0e8013140e0c3ca5d03cdeb3e588aa6f60e9e0b857576a4012e82a791997",
+      "grade": "明确",
+      "scope": "L180转课图"
+    },
+    {
+      "id": "V06-12",
+      "lines": [
+        194,
+        194
+      ],
+      "label": "無惑鈐云",
+      "n": 15,
+      "clauses": [
+        4,
+        3,
+        4,
+        4
+      ],
+      "sha256": "15b8e5628708c98de98cbe2752190bc64b2ca2fe61c044fb23cc5b1aa6a672bf",
+      "grade": "明确",
+      "scope": "L196占平生另起，不纳"
+    },
+    {
+      "id": "V06-13",
+      "lines": [
+        213,
+        213
+      ],
+      "label": "無惑鈐云",
+      "n": 17,
+      "clauses": [
+        5,
+        4,
+        4,
+        4
+      ],
+      "sha256": "a4ed95c7d33eb4834ffbea9f71015711c38bbf95468b791f4fcaa8d20b97ab3f",
+      "grade": "明确",
+      "scope": "句后四八为待核版面残字，计数暂不纳"
+    },
+    {
+      "id": "V06-14",
+      "lines": [
+        229,
+        231
+      ],
+      "label": "無惑鈐云",
+      "n": 16,
+      "clauses": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "sha256": "70e83ce1d58bc1896e814f395c5003186b7fdf5680c81b1c51c2424466026d13",
+      "grade": "明确",
+      "scope": "跨行至L232毕法前"
+    },
+    {
+      "id": "V06-15",
+      "lines": [
+        252,
+        252
+      ],
+      "label": "無惑鈐云",
+      "n": 16,
+      "clauses": [
+        4,
+        4,
+        8
+      ],
+      "sha256": "840733f72ac8cf1d19595ec49a443d11ae163579fde49e362602f5d830b24d87",
+      "grade": "明确",
+      "scope": "同行毕法云前截断，L254另通神集"
+    },
+    {
+      "id": "V06-16",
+      "lines": [
+        267,
+        267
+      ],
+      "label": "無惑鈐云",
+      "n": 15,
+      "clauses": [
+        3,
+        4,
+        3,
+        5
+      ],
+      "sha256": "b9f2ab8fecbf7bc502f77befa54e0577f8cc1895c091ec9507f98049972977a9",
+      "grade": "明确",
+      "scope": "L268又一占例，不纳"
+    }
+  ],
+  "summary": {
+    "jiazi": {
+      "15": 1,
+      "16": 8,
+      "17": 1
+    },
+    "volume6": {
+      "15": 5,
+      "16": 10,
+      "17": 1
+    },
+    "total": {
+      "15": 6,
+      "16": 18,
+      "17": 2
+    },
+    "total_candidates": 26,
+    "volume6_exact_punctuated_4x4": 8,
+    "exact_labels": 19,
+    "other_label_forms": 7
+  },
+  "model": {
+    "stem_order": "甲乙丙丁戊己庚辛壬癸",
+    "branch_order": "子丑寅卯辰巳午未申酉戌亥",
+    "lodging": [
+      2,
+      4,
+      5,
+      7,
+      5,
+      7,
+      8,
+      10,
+      11,
+      1
+    ],
+    "stem_element": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2,
+      3,
+      3,
+      4,
+      4
+    ],
+    "branch_element": [
+      4,
+      2,
+      0,
+      0,
+      2,
+      1,
+      1,
+      2,
+      3,
+      3,
+      2,
+      4
+    ],
+    "element_order": "木火土金水",
+    "D": "月将支序−占时支序模12；U(x)=x+D",
+    "A": "U(干寄宫)=日支，日支本五行生日干",
+    "B": "U(日支)=干寄宫，日支本五行生日干",
+    "C": "U(日支)=干寄宫，地盘日支五行生天盘寄宫支五行",
+    "sets": {
+      "A": [
+        "甲子D10",
+        "丙寅D9",
+        "丁卯D8",
+        "己巳D10",
+        "辛未D9",
+        "壬申D9",
+        "癸酉D8",
+        "乙亥D7",
+        "庚辰D8",
+        "辛丑D3",
+        "庚戌D2",
+        "戊午D1"
+      ],
+      "B": [
+        "甲子D2",
+        "丙寅D3",
+        "丁卯D4",
+        "己巳D2",
+        "辛未D3",
+        "壬申D3",
+        "癸酉D4",
+        "乙亥D5",
+        "庚辰D4",
+        "辛丑D9",
+        "庚戌D10",
+        "戊午D11"
+      ],
+      "C": [
+        "甲子D2",
+        "丙寅D3",
+        "己巳D2",
+        "壬申D3",
+        "戊寅D3",
+        "庚辰D4",
+        "辛巳D5",
+        "癸巳D8",
+        "乙巳D11",
+        "庚戌D10",
+        "丁巳D2"
+      ]
+    },
+    "B_C_diff": [
+      {
+        "day": "丁卯",
+        "D": 4,
+        "B": true,
+        "C": false
+      },
+      {
+        "day": "辛未",
+        "D": 3,
+        "B": true,
+        "C": false
+      },
+      {
+        "day": "癸酉",
+        "D": 4,
+        "B": true,
+        "C": false
+      },
+      {
+        "day": "乙亥",
+        "D": 5,
+        "B": true,
+        "C": false
+      },
+      {
+        "day": "戊寅",
+        "D": 3,
+        "B": false,
+        "C": true
+      },
+      {
+        "day": "辛巳",
+        "D": 5,
+        "B": false,
+        "C": true
+      },
+      {
+        "day": "癸巳",
+        "D": 8,
+        "B": false,
+        "C": true
+      },
+      {
+        "day": "辛丑",
+        "D": 9,
+        "B": true,
+        "C": false
+      },
+      {
+        "day": "乙巳",
+        "D": 11,
+        "B": false,
+        "C": true
+      },
+      {
+        "day": "丁巳",
+        "D": 2,
+        "B": false,
+        "C": true
+      },
+      {
+        "day": "戊午",
+        "D": 11,
+        "B": true,
+        "C": false
+      }
+    ],
+    "A_B_intersection": 0,
+    "B_C_intersection": 6,
+    "inverse_rule": "A(日,D)=B(日,−D)",
+    "scope": "只验证特定空间及相生谓词，不是避难逃生/俯就格充分条件；不选三传、不作现实预测"
+  },
+  "case_windows": [
+    {
+      "day": "甲子",
+      "D": 10,
+      "course": 3,
+      "source_lines": [
+        255,
+        280
+      ],
+      "citation_layers": [
+        "通神集",
+        "毕法"
+      ],
+      "predicate": "A",
+      "upper_at_stem": "子",
+      "upper_at_day_branch": "戌",
+      "note": "无惑钤本课未检出，不把通神集/毕法归于无惑钤。子将寅时给D10。"
+    },
+    {
+      "day": "甲子",
+      "D": 2,
+      "course": 11,
+      "source_lines": [
+        832,
+        856
+      ],
+      "citation_layers": [
+        "无惑钤",
+        "毕法",
+        "通神集"
+      ],
+      "predicate": "B与C",
+      "upper_at_stem": "辰",
+      "upper_at_day_branch": "寅",
+      "note": "本课图题残，甲子十二位移与毕法L836辰加寅相容；通神集俯就格为另一引文。"
+    }
+  ],
+  "verification": "本地Python实际计算26字串长度、SHA256、卷六标点句长及720键三谓词；独立JS实际计算720键、集合、逆向等价与保存数据统计。仓内复核脚本已存，未实际执行完整入口。未获新古籍原影，未全库去重，不新增SRC/WIT；原NEXT/P0及冻结不变。"
+}
