@@ -1,0 +1,162 @@
+{
+  "schema": "DLR_CUIYAN_THEFT_REFERENCE_2729_R1",
+  "baseline": "8d35f8e1ee1083bff72e6fbb6cefb7e1eec93bd1",
+  "prior_table_pin": {
+    "path": "study/data/traveller-xuanwu-audience-2725-r1.json",
+    "sha": "e1088bb2539d101427b01b928f995941993b5d8e"
+  },
+  "compact_sha256": "681bce6c74abcfe64645c13c9e7d714bc92c239b782c2bdccb15fb7fb7de7cec",
+  "source_windows": {
+    "Q": {
+      "url": "https://www.qiwentop.com/yizang/shu-shu/liu-ren-cui-yan/11/",
+      "heading": 158,
+      "end_marker": 200
+    },
+    "L": {
+      "url": "https://libokang.com/zh-hans/classics/liuren/essential-words-on-liuren/",
+      "heading": 2125,
+      "next_volume": 2168
+    },
+    "S": {
+      "url": "https://www.shidianguji.com/book/NCL06574A/chapter/1lytk89jbj3mu",
+      "heading": 139,
+      "next_heading": 185
+    },
+    "Q_strict_inner": {
+      "url": "https://www.qiwentop.com/yizang/shu-shu/liu-ren-cui-yan/6/",
+      "line": 70
+    }
+  },
+  "alignment_columns": [
+    "topic",
+    "Q",
+    "L",
+    "S"
+  ],
+  "alignment": [
+    [
+      "日鬼、子孙、勾玄",
+      "160–162",
+      "2127",
+      "141–143"
+    ],
+    [
+      "坐标与神煞参照",
+      "164–165",
+      "2130",
+      "144"
+    ],
+    [
+      "昼夜、丁马、月将",
+      "167–169",
+      "2133",
+      "146–148"
+    ],
+    [
+      "度四、本家、空脱",
+      "171–173",
+      "2136",
+      "150–151"
+    ],
+    [
+      "六合、生气、年命",
+      "174–176",
+      "2139",
+      "153–155"
+    ],
+    [
+      "比和、内战、日德九课",
+      "178–180",
+      "2142",
+      "157–159"
+    ],
+    [
+      "六合与六处",
+      "182–184",
+      "2145",
+      "161–162"
+    ],
+    [
+      "课体、破败与六亲",
+      "186–187",
+      "2149",
+      "164–166"
+    ],
+    [
+      "岁月与阴神",
+      "189–191",
+      "2152/2155",
+      "168–170"
+    ],
+    [
+      "三传角色与五行生处",
+      "193–195",
+      "2158",
+      "172–179"
+    ],
+    [
+      "专项三传与常规三传",
+      "197–198",
+      "2162/2165",
+      "181–183"
+    ]
+  ],
+  "scope": "Historical text and abstract symbolic geometry only. No real-world accusation, location, pursuit, evasion, or empirical prediction. Four/seven positions are proxies, not six positions including natal/annual age. Existing transmission table is pinned input, not an independent new selection.",
+  "results": {
+    "profiles": 1440,
+    "seat": {
+      "戌": 240,
+      "酉": 240,
+      "申": 240,
+      "丑": 240,
+      "子": 240,
+      "亥": 240
+    },
+    "carrier": {
+      "戌": 216,
+      "辰": 216,
+      "酉": 108,
+      "亥": 108,
+      "卯": 108,
+      "巳": 108,
+      "申": 144,
+      "子": 144,
+      "寅": 144,
+      "午": 144
+    },
+    "pair": {
+      "hook_generates": 252,
+      "hook_overcomes": 540,
+      "xuan_generates": 216,
+      "xuan_overcomes": 432
+    },
+    "inner": {
+      "lower_over_upper": 252,
+      "carrier_over_general": 432,
+      "strict": 0,
+      "lower_only": 252
+    },
+    "nine": {
+      "virtue_on_stem": 6,
+      "virtue_on_branch": 3,
+      "both": 0,
+      "either": 9,
+      "either_and_night": 9
+    },
+    "refs": {
+      "carrier_same_general": 252,
+      "carrier_ghost": 180,
+      "fixed_general_ghost": 288,
+      "both_ghost": 72,
+      "base4_visible": 392,
+      "broad7_visible": 564
+    },
+    "aux": {
+      "same_order": 124,
+      "different": 1316,
+      "same_first": 138,
+      "same_first_different_chain": 14,
+      "non_H_chain_old": 216
+    }
+  }
+}
