@@ -1,0 +1,341 @@
+{
+  "schema": "DLR_TRAVELLER_XUANWU_AUDIENCE_2725_R1",
+  "baseline": "4bd6faed446e5cf1a0fef276406f8d246f05540a",
+  "tanyuan_pins": [
+    {
+      "path": "study/SESSION-2071-TANYUAN-TWELVE-DAY-CLOSURE-AND-ZIMAO-ORDER-R1.md",
+      "sha": "12d4cb5581c84266eec9642a58d423c8c0cbc85c"
+    },
+    {
+      "path": "study/SESSION-2072-TANYUAN-FOUR-DAYS-AND-MAOXING-SIXTEEN-AUDIT-R1.md",
+      "sha": "92b79a4d161d03dbcc119f33fe03f06768b46bf6"
+    },
+    {
+      "path": "study/SESSION-2073-TANYUAN-TWENTY-DAYS-AND-1946-FIFTH-EDITION-R1.md",
+      "sha": "8ee21c216ef4b2d782f82d5329ac9d0fd53c1550"
+    },
+    {
+      "path": "study/SESSION-2074-TANYUAN-TWENTY-FOUR-DAYS-AND-RANK-ENCODING-R1.md",
+      "sha": "682bd68cd7b1df9248bcb3b57bb7d877757c9d1f"
+    },
+    {
+      "path": "study/SESSION-2075-TANYUAN-TWENTY-EIGHT-DAYS-AND-RANK-REGRESSION-R1.md",
+      "sha": "5b8ce8fd6869515798309aa80fab70b868734968"
+    },
+    {
+      "path": "study/SESSION-2076-TANYUAN-THIRTY-SIX-DAYS-AND-DINGYOU-VARIANT-R1.md",
+      "sha": "fe408bf8ef62014efa05e99eb9dc40faa7a0fce3"
+    },
+    {
+      "path": "study/SESSION-2077-TANYUAN-FORTY-DAYS-AND-SECOND-WITNESS-BACKFILL-R1.md",
+      "sha": "9189f2fa10af5586670d245b77895be782ef705d"
+    },
+    {
+      "path": "study/SESSION-2078-TANYUAN-FORTY-FOUR-DAYS-AND-BAZHUAN-SIXTEEN-R1.md",
+      "sha": "5307207cdf89e44b95d5c51eff18eabd5557f055"
+    },
+    {
+      "path": "study/SESSION-2079-TANYUAN-FORTY-EIGHT-DAYS-AND-MAOXING-WITNESS-CLOSURE-R1.md",
+      "sha": "29e42b3cc7dcda8d48a45cd0eb9ac4041eb7a67f"
+    },
+    {
+      "path": "study/SESSION-2080-TANYUAN-FIFTY-TWO-DAYS-AND-RANK-POLARITY-R1.md",
+      "sha": "a6e84e223053a4b31e68e05e85f947e335ad0ea8"
+    },
+    {
+      "path": "study/SESSION-2081-TANYUAN-720-CHART-WITNESS-AND-DOMAIN-CLOSURE-R1.md",
+      "sha": "77f359ff6d695a930d0d7c8ed12161fa0f4c1062"
+    }
+  ],
+  "jingwei_pins": [
+    {
+      "path": "study/SESSION-2524-JINGWEI-JIACHEN-XUN-120-TEXT-AUDIT-R1.json",
+      "sha": "7f67e8f2a929989eed97498bacf30b5eb79557b5"
+    },
+    {
+      "path": "study/SESSION-2524-JINGWEI-JIAYIN-XUN-120-TEXT-AUDIT-R1.json",
+      "sha": "95b6a4edcbc9af1e7482dfc75177531566f963df"
+    }
+  ],
+  "old_candidate_pin": {
+    "path": "study/data/traveller-chapter-role-and-24-2724-r1.json",
+    "sha": "484f2abb09e818418620330d6a0a782254d26b43"
+  },
+  "rule_pin": {
+    "path": "daliuren/generals.py",
+    "sha": "a1b76d57c0776b99c599a9a99a4ac088ef4cb1ab"
+  },
+  "guide_pins": [
+    {
+      "path": "study/SESSION-0640-GUIDE-VOL3-TRAVELLER-REVIEW-AND-P13-AUDIENCE-R1.md",
+      "sha": "74d9650d22c7b1794daeeece5c40ca0be9293eb0"
+    },
+    {
+      "path": "study/SESSION-0641-GUIDE-VOL3-AUDIENCE-REVIEW-AND-P13-SELECTION-R1.md",
+      "sha": "ef15c6cf8b8dc4b76c835f03e4883f62c8436be8"
+    }
+  ],
+  "sources": {
+    "L": "https://libokang.com/zh-hans/classics/liuren/essential-words-on-liuren/",
+    "Q": "https://www.qiwentop.com/yizang/shu-shu/liu-ren-cui-yan/11/",
+    "Q_travel": "https://www.qiwentop.com/yizang/shu-shu/liu-ren-cui-yan/10/",
+    "Z": "https://shuyuan.zhiming.life/read/六壬粹言/22",
+    "Z_travel": "https://shuyuan.zhiming.life/read/六壬粹言/21",
+    "S_travel": "https://www.shidianguji.com/book/NCL06574A/chapter/1lytk87exyjhq",
+    "guide": "https://book.taiyi.me/卜/注解大六壬指南/注解大六壬指南(卷三)-上",
+    "guide_markers": "https://book.taiyi.me/卜/注解大六壬指南/注解大六壬指南(卷四)",
+    "daquan": "https://zh.wikisource.org/zh-hans/六壬大全/3"
+  },
+  "alignment_columns": [
+    "topic",
+    "L",
+    "Q",
+    "Z"
+  ],
+  "alignment": [
+    [
+      "干支会合、邻近",
+      1984,
+      "37–39",
+      "10–12"
+    ],
+    [
+      "交车、朝向、成会",
+      1987,
+      "41–43",
+      "14–16"
+    ],
+    [
+      "凑合、二贵、孟仲季",
+      1989,
+      "45–46",
+      "18–19"
+    ],
+    [
+      "日德阴神、闭口、类神、应期",
+      1992,
+      "48–50",
+      "21–23"
+    ]
+  ],
+  "boundaries": {
+    "L": [
+      1982,
+      1994
+    ],
+    "Q": [
+      35,
+      52
+    ],
+    "Z": [
+      8,
+      25
+    ]
+  },
+  "xuanwu": {
+    "day_keys": 60,
+    "D_keys": 720,
+    "day_night_keys": 1440,
+    "geometry_counts": {
+      "甲": 144,
+      "戊": 144,
+      "庚": 144
+    },
+    "initial": {
+      "甲": 8,
+      "戊": 10,
+      "庚": 18
+    },
+    "final": {
+      "甲": 24,
+      "戊": 6,
+      "庚": 18
+    },
+    "both": 0,
+    "alt_geng_excluded": {
+      "geometry": 288,
+      "initial": 18,
+      "final": 30
+    }
+  },
+  "three_way_counts": {
+    "甲寅": [
+      4,
+      9
+    ],
+    "丁未": [
+      3,
+      6,
+      9,
+      10,
+      11
+    ],
+    "己未": [
+      1,
+      2,
+      3,
+      6,
+      9,
+      10,
+      11
+    ],
+    "庚申": [
+      1,
+      3,
+      4,
+      5,
+      6,
+      8,
+      11
+    ],
+    "癸丑": [
+      4,
+      6,
+      8
+    ]
+  },
+  "audience_geometry": {
+    "cross_both_he": 60,
+    "outer_he_inner_hai": 10,
+    "noble_overlay_any": 102,
+    "noble_overlay_two_directions": 18,
+    "noble_overlay_actual_upper_visible": 50,
+    "noble_overlay_either_candidate_visible": 62,
+    "noble_overlay_both_candidates_visible": 48,
+    "active_noble_earth_harm": 120
+  },
+  "examples_columns": [
+    "day",
+    "D",
+    "stem_upper",
+    "branch_upper",
+    "old_tanyuan_trans"
+  ],
+  "examples": [
+    [
+      "壬寅",
+      3,
+      "寅",
+      "巳",
+      "申亥寅"
+    ],
+    [
+      "壬寅",
+      9,
+      "申",
+      "亥",
+      "巳寅亥"
+    ],
+    [
+      "壬子",
+      1,
+      "子",
+      "丑",
+      "寅卯辰"
+    ],
+    [
+      "丙午",
+      1,
+      "午",
+      "未",
+      "申酉戌"
+    ],
+    [
+      "丙午",
+      7,
+      "子",
+      "丑",
+      "子未寅"
+    ],
+    [
+      "戊午",
+      1,
+      "午",
+      "未",
+      "寅午午"
+    ],
+    [
+      "戊午",
+      7,
+      "子",
+      "丑",
+      "子未寅"
+    ],
+    [
+      "乙丑",
+      8,
+      "子",
+      "酉",
+      "巳丑酉"
+    ],
+    [
+      "壬申",
+      3,
+      "寅",
+      "亥",
+      "巳申亥"
+    ],
+    [
+      "庚辰",
+      8,
+      "辰",
+      "子",
+      "子申辰"
+    ],
+    [
+      "丁亥",
+      2,
+      "酉",
+      "丑",
+      "酉亥丑"
+    ],
+    [
+      "癸卯",
+      2,
+      "卯",
+      "巳",
+      "未酉亥"
+    ],
+    [
+      "乙酉",
+      4,
+      "申",
+      "丑",
+      "申子辰"
+    ],
+    [
+      "壬午",
+      9,
+      "申",
+      "卯",
+      "巳寅亥"
+    ],
+    [
+      "甲申",
+      9,
+      "亥",
+      "巳",
+      "巳寅亥"
+    ]
+  ],
+  "monthly": {
+    "cheng": "巳申亥寅巳申亥寅巳申亥寅",
+    "hui": "未戌寅亥酉子丑午巳卯申辰",
+    "presence_counts": [
+      93,
+      108,
+      117,
+      117,
+      92,
+      106,
+      133,
+      102,
+      301,
+      76,
+      109,
+      110
+    ],
+    "scope": "union of four lesson uppers and fixed three transmissions; no season strength gate; month9 both labels refer to one branch; not efficacy"
+  },
+  "limits": "Prior old image transcription not reopened all images; no independent new selection of transmission; C OCR unavailable current turn; no original manuscript target leaf; preserve unsettled readings, source identity and frozen production."
+}
