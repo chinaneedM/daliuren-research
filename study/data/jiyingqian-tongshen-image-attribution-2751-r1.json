@@ -1,0 +1,772 @@
+{
+  "schema": "DLR_JIYINGQIAN_PREFACE_AND_TONGSHEN_ATTRIBUTION_2751_R1",
+  "baseline": {
+    "head": "323b77b1b9323c35c2ab398ba3f8c8c8bd62d1f3",
+    "tree": "bee16d19bf2dbbe6beea8a993fc7d1fe8d6fcb08",
+    "run": 51956459786
+  },
+  "pins": [
+    {
+      "path": "study/SESSION-1406-JIYINGQIAN-TWO-MING-MANUSCRIPT-CARRIERS-R1.md",
+      "sha": "d1b6503085d5c5087e525785a16a262fcf4625de"
+    },
+    {
+      "path": "study/SESSION-1407-JIYINGQIAN-PREFACES-720-64-NINE-FRAMEWORK-R1.md",
+      "sha": "a0627358fed849b5d3dc58940e6b6c5dba9e17bf"
+    },
+    {
+      "path": "study/SESSION-1422-JIYINGQIAN-JIAZI-TWELVE-POSITION-AUDIT-R1.md",
+      "sha": "d5334e9bc02af191a78af54fd97891aac229ddbe"
+    },
+    {
+      "path": "study/SESSION-2563-D8-JIYINGQIAN-ZUANYI-PREFACE-ROLE-AND-CATALOG-DEPENDENCY-R1.md",
+      "sha": "9a90e9a0dae2cc333f29db7a5de0f2ce4747c8e4"
+    },
+    {
+      "path": "study/SESSION-2524-D8-TONGSHEN-JIYING-LUANSHOU-CROSSWITNESS-R1.md",
+      "sha": "11f04cb1e03c97f3ed670db8f85d8ce0581cc6e6"
+    },
+    {
+      "path": "study/SESSION-2579-D8-TONGSHEN-ZHAOWEI-CATALOG-PREFACE-AND-TEXTUAL-CONTROLS-R1.md",
+      "sha": "c3a846def49602829b7e08e9fc123a766445c3c6"
+    },
+    {
+      "path": "study/SESSION-2524-D8-MAIWANG-CATALOG-TONGSHEN-IDENTITY-R1.md",
+      "sha": "773fc508a9c8c3b770582f2a084c905d66ac030b"
+    }
+  ],
+  "scope": "公开钞本的可见原影定向复验、引文归属及几何结构反例；不判原作者、独立祖本或实际占验",
+  "catalog": {
+    "NCL": {
+      "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?HasImage=&SourceID=1&item=e8138ce910384a6f9ac2a55377c2233ffDcyNzg10.JaplK4kWoNFXzaBmgjfnxUhHeAUJUHctV3vmj4k83Rw_&page=73",
+      "id": "06558",
+      "description": "明朱丝栏钞本60卷30册，10行20字；序跋者夷山/摘录九山异读"
+    },
+    "LOC": {
+      "url": "https://www.loc.gov/resource/lcnclscd.2012402528.1A000/?st=gallery",
+      "id": "2012402528",
+      "description": "明蓝格60册6函，10行20字；卷首残，馆目推龙台逸史=黄宾廷；搜索索引复核，主详情直开失败"
+    },
+    "NLC": {
+      "url": "https://commons.wikimedia.org/wiki/File:NLC892-411999023279-37425_六壬集應鈐_第1冊.pdf",
+      "id": "13802",
+      "description": "先前记录不分卷、10行18字；本轮目标图片入口失败，不证三馆同底本"
+    },
+    "mirror": {
+      "url": "https://commons.wikimedia.org/wiki/File:NCL-06558_1_六壬集應鈐.pdf",
+      "identity_warning": "文件说明06558而上传记录07182_1.pdf，内容与目标卷首相符，有馆藏水印；不声称自验整PDF SHA1；仅记录所见6面及定位"
+    }
+  },
+  "images": [
+    {
+      "page": 1,
+      "width": 1280,
+      "kind": "RECHECK",
+      "anchors": [
+        "一百四十二種",
+        "余所有者二十七種",
+        "口鑑三卷"
+      ],
+      "notes": "序文叙述者明确余，非无主语今；书数不是实际全书引书统计",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/NCL-06558_1_%E5%85%AD%E5%A3%AC%E9%9B%86%E6%87%89%E9%88%90.pdf/page1-1280px-NCL-06558_1_%E5%85%AD%E5%A3%AC%E9%9B%86%E6%87%89%E9%88%90.pdf.jpg"
+    },
+    {
+      "page": 2,
+      "width": 1280,
+      "kind": "RECHECK",
+      "anchors": [
+        "七百二十課（承上）",
+        "弘治十五年",
+        "龍臺逸史序",
+        "壬課纂義序"
+      ],
+      "notes": "两篇序连续存于扫描面，不证明同一作者或同一作品",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/NCL-06558_1_%E5%85%AD%E5%A3%AC%E9%9B%86%E6%87%89%E9%88%90.pdf/page2-1280px-NCL-06558_1_%E5%85%AD%E5%A3%AC%E9%9B%86%E6%87%89%E9%88%90.pdf.jpg"
+    },
+    {
+      "page": 3,
+      "width": 1280,
+      "kind": "RECHECK",
+      "anchors": [
+        "七百二十",
+        "六十四",
+        "宗首九課"
+      ],
+      "notes": "三类数量各自定义；未列完64名与九课",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/NCL-06558_1_%E5%85%AD%E5%A3%AC%E9%9B%86%E6%87%89%E9%88%90.pdf/page3-1280px-NCL-06558_1_%E5%85%AD%E5%A3%AC%E9%9B%86%E6%87%89%E9%88%90.pdf.jpg"
+    },
+    {
+      "page": 4,
+      "width": 1920,
+      "kind": "RECHECK",
+      "anchors": [
+        "成化三年",
+        "丁亥",
+        "夷山老叟書（较支持夷，保留字形复审）"
+      ],
+      "notes": "960与1920同一页，不重复计；与馆目序跋者夷山相容，不静默覆盖旧九山/灵山记录",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/NCL-06558_1_%E5%85%AD%E5%A3%AC%E9%9B%86%E6%87%89%E9%88%90.pdf/page4-1920px-NCL-06558_1_%E5%85%AD%E5%A3%AC%E9%9B%86%E6%87%89%E9%88%90.pdf.jpg"
+    },
+    {
+      "page": 5,
+      "width": 960,
+      "kind": "TARGET_BODY_IMAGE",
+      "anchors": [
+        "甲子",
+        "伏吟",
+        "金匱經"
+      ],
+      "notes": "四课可见寅/甲、寅/寅、子/子、子/子；其余盘面与天将不作完整转录",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/NCL-06558_1_%E5%85%AD%E5%A3%AC%E9%9B%86%E6%87%89%E9%88%90.pdf/page5-960px-NCL-06558_1_%E5%85%AD%E5%A3%AC%E9%9B%86%E6%87%89%E9%88%90.pdf.jpg"
+    },
+    {
+      "page": 6,
+      "width": 960,
+      "kind": "TARGET_BODY_IMAGE",
+      "anchors": [
+        "玉曆鈐",
+        "畢法",
+        "通神集曰",
+        "伏吟止有兩課",
+        "用刑以起傳",
+        "靜中鬼動",
+        "藏匿不動"
+      ],
+      "notes": "三处引书标签独立；通神集段后另接课名伏吟。原图只证明集应钤的实际题署",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/NCL-06558_1_%E5%85%AD%E5%A3%AC%E9%9B%86%E6%87%89%E9%88%90.pdf/page6-960px-NCL-06558_1_%E5%85%AD%E5%A3%AC%E9%9B%86%E6%87%89%E9%88%90.pdf.jpg"
+    }
+  ],
+  "prefaces": {
+    "years": [
+      1467,
+      1502
+    ],
+    "difference": 35,
+    "book_count_reported": 142,
+    "owned_by_narrator": 27,
+    "chart_positions": 720,
+    "chart_names": 64,
+    "chief_classes": 9,
+    "role_boundary": "序叙述者余、友人檗菴、编者称先生、龙台逸史署款；黄宾廷为馆目及史志归属，不把叙述语法角色自动同一；1467序附于1502序后的抄本不是成书时间轴证明"
+  },
+  "parallels": {
+    "JY": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/NCL-06558_1_%E5%85%AD%E5%A3%AC%E9%9B%86%E6%87%89%E9%88%90.pdf/page6-960px-NCL-06558_1_%E5%85%AD%E5%A3%AC%E9%9B%86%E6%87%89%E9%88%90.pdf.jpg",
+      "source_label": "通神集",
+      "grade": "DIRECT_MANUSCRIPT_IMAGE",
+      "location": "NCL06558 scan 6"
+    },
+    "JY_ocr": {
+      "url": "https://www.shidianguji.com/zh/book/NGJ89241199902327937425/chapter/1loxcuukkjzty",
+      "grade": "SEARCH_INDEX_TRANSCRIPTION",
+      "notes": "通神集段删曰或识错；与NCL非已证同本"
+    },
+    "DA": {
+      "url": "https://zh.wikisource.org/wiki/六壬大全_(四庫全書本)/卷05",
+      "location": "L429–432",
+      "source_label": "袖中金；指要",
+      "grade": "ELECTRONIC_TEXT_DIRECT"
+    },
+    "KE": {
+      "url": "https://www.shidianguji.com/zh/book/NA09040/chapter/1m5wvr5ay3py3",
+      "source_label": "袖中金；指要",
+      "grade": "SEARCH_INDEX_TRANSCRIPTION"
+    },
+    "JI": {
+      "url": "https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_480_(1700-1725).djvu/84",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Gujin_Tushu_Jicheng,_Volume_480_(1700-1725).djvu/page84-1920px-Gujin_Tushu_Jicheng,_Volume_480_(1700-1725).djvu.jpg",
+      "location": "480册第84扫描面，第二栏带袖中金、指要题署；文字层L152–161",
+      "source_label": "袖中金；指要",
+      "grade": "DIRECT_HISTORICAL_COMPILATION_IMAGE"
+    },
+    "short_contrast": [
+      [
+        "两课起传",
+        "止有兩課",
+        "只有兩課",
+        "近似，保留止/只及上下文"
+      ],
+      [
+        "用刑起传",
+        "用刑以起傳",
+        "用刑以起傳",
+        "同序列短锚"
+      ],
+      [
+        "静动层",
+        "靜中鬼動",
+        "靜中鬼動",
+        "共享短锚，句序有异"
+      ],
+      [
+        "藏匿层",
+        "藏匿不動",
+        "藏匿不動",
+        "共享短锚"
+      ],
+      [
+        "行人层",
+        "暫出/至門",
+        "指要内引心镜暫出/立至門",
+        "近似，另有题署及引文层"
+      ]
+    ],
+    "competing_hypotheses": [
+      "不同书互引",
+      "共同前代文本或套语",
+      "汇编摘录重组",
+      "题署或传抄错接"
+    ],
+    "negative": "不以短锚相同或四库/集成/课经集重复文字证明四个独立源头；目前只证不同载体实际署名，不判通神集=袖中金"
+  },
+  "tongshen_catalog": {
+    "Maiwang": {
+      "url": "https://www.shidianguji.com/zh/book/NGJ892411999029943161095/chapter/1lqduw8u6d06a",
+      "lines": [
+        1292,
+        1312
+      ],
+      "title": "大六壬通神集二本",
+      "grade": "ELECTRONIC_CATALOGUE_RECHECK"
+    },
+    "Zhao": {
+      "url": "https://ci.nii.ac.jp/ncid/BB19833192",
+      "grade": "SEARCH_CATALOGUE",
+      "facts": "1904观古堂汇刻书第一集第5册，提供赵魏目录载体线索；不证明通神集实体尚存"
+    },
+    "Zhao_image_failed": "https://commons.wikimedia.org/wiki/File:NAJDA-別053-0001_竹崦盦伝鈔書目.pdf",
+    "author": "祝泌、邵康节托名等均保持历史来源各自归属；竹崦目标栏未见原影，不裁作者"
+  },
+  "geometry": {
+    "stems": "甲乙丙丁戊己庚辛壬癸",
+    "branches": "子丑寅卯辰巳午未申酉戌亥",
+    "lodge": [
+      2,
+      4,
+      5,
+      7,
+      5,
+      7,
+      8,
+      10,
+      11,
+      1
+    ],
+    "formula": "U(x)=(x+D) mod12; D=将-时 mod12; ordered upper = U(a), U²(a), U(b), U²(b); typed lower = actual stem, upper1 branch, day branch, upper3 branch",
+    "domain_size": 720,
+    "role_count": 4,
+    "all_distribution": {
+      "2,3": 115,
+      "4,4": 500,
+      "3,4": 50,
+      "3,3": 50,
+      "1,2": 5
+    },
+    "D0_distribution": {
+      "2,3": 55,
+      "1,2": 5
+    },
+    "D0_same_lodge_day_branch": [
+      "丁未",
+      "癸丑",
+      "甲寅",
+      "己未",
+      "庚申"
+    ],
+    "D0_rows": [
+      {
+        "day": "甲子",
+        "D": 0,
+        "upper": "寅寅子子",
+        "distinct_upper": 2,
+        "distinct_typed_pairs": 3,
+        "role_count": 4
+      },
+      {
+        "day": "乙丑",
+        "D": 0,
+        "upper": "辰辰丑丑",
+        "distinct_upper": 2,
+        "distinct_typed_pairs": 3,
+        "role_count": 4
+      },
+      {
+        "day": "丙寅",
+        "D": 0,
+        "upper": "巳巳寅寅",
+        "distinct_upper": 2,
+        "distinct_typed_pairs": 3,
+        "role_count": 4
+      },
+      {
+        "day": "丁卯",
+        "D": 0,
+        "upper": "未未卯卯",
+        "distinct_upper": 2,
+        "distinct_typed_pairs": 3,
+        "role_count": 4
+      },
+      {
+        "day": "戊辰",
+        "D": 0,
+        "upper": "巳巳辰辰",
+        "distinct_upper": 2,
+        "distinct_typed_pairs": 3,
+        "role_count": 4
+      },
+      {
+        "day": "己巳",
+        "D": 0,
+        "upper": "未未巳巳",
+        "distinct_upper": 2,
+        "distinct_typed_pairs": 3,
+        "role_count": 4
+      },
+      {
+        "day": "庚午",
+        "D": 0,
+        "upper": "申申午午",
+        "distinct_upper": 2,
+        "distinct_typed_pairs": 3,
+        "role_count": 4
+      },
+      {
+        "day": "辛未",
+        "D": 0,
+        "upper": "戌戌未未",
+        "distinct_upper": 2,
+        "distinct_typed_pairs": 3,
+        "role_count": 4
+      },
+      {
+        "day": "壬申",
+        "D": 0,
+        "upper": "亥亥申申",
+        "distinct_upper": 2,
+        "distinct_typed_pairs": 3,
+        "role_count": 4
+      },
+      {
+        "day": "癸酉",
+        "D": 0,
+        "upper": "丑丑酉酉",
+        "distinct_upper": 2,
+        "distinct_typed_pairs": 3,
+        "role_count": 4
+      },
+      {
+        "day": "甲戌",
+        "D": 0,
+        "upper": "寅寅戌戌",
+        "distinct_upper": 2,
+        "distinct_typed_pairs": 3,
+        "role_count": 4
+      },
+      {
+        "day": "乙亥",
+        "D": 0,
+        "upper": "辰辰亥亥",
+        "distinct_upper": 2,
+        "distinct_typed_pairs": 3,
+        "role_count": 4
+      },
+      {
+        "day": "丙子",
+        "D": 0,
+        "upper": "巳巳子子",
+        "distinct_upper": 2,
+        "distinct_typed_pairs": 3,
+        "role_count": 4
+      },
+      {
+        "day": "丁丑",
+        "D": 0,
+        "upper": "未未丑丑",
+        "distinct_upper": 2,
+        "distinct_typed_pairs": 3,
+        "role_count": 4
+      },
+      {
+        "day": "戊寅",
+        "D": 0,
+        "upper": "巳巳寅寅",
+        "distinct_upper": 2,
+        "distinct_typed_pairs": 3,
+        "role_count": 4
+      },
+      {
+        "day": "己卯",
+        "D": 0,
+        "upper": "未未卯卯",
+        "distinct_upper": 2,
+        "distinct_typed_pairs": 3,
+        "role_count": 4
+      },
+      {
+        "day": "庚辰",
+        "D": 0,
+        "upper": "申申辰辰",
+        "distinct_upper": 2,
+        "distinct_typed_pairs": 3,
+        "role_count": 4
+      },
+      {
+        "day": "辛巳",
+        "D": 0,
+        "upper": "戌戌巳巳",
+        "distinct_upper": 2,
+        "distinct_typed_pairs": 3,
+        "role_count": 4
+      },
+      {
+        "day": "壬午",
+        "D": 0,
+        "upper": "亥亥午午",
+        "distinct_upper": 2,
+        "distinct_typed_pairs": 3,
+        "role_count": 4
+      },
+      {
+        "day": "癸未",
+        "D": 0,
+        "upper": "丑丑未未",
+        "distinct_upper": 2,
+        "distinct_typed_pairs": 3,
+        "role_count": 4
+      },
+      {
+        "day": "甲申",
+        "D": 0,
+        "upper": "寅寅申申",
+        "distinct_upper": 2,
+        "distinct_typed_pairs": 3,
+        "role_count": 4
+      },
+      {
+        "day": "乙酉",
+        "D": 0,
+        "upper": "辰辰酉酉",
+        "distinct_upper": 2,
+        "distinct_typed_pairs": 3,
+        "role_count": 4
+      },
+      {
+        "day": "丙戌",
+        "D": 0,
+        "upper": "巳巳戌戌",
+        "distinct_upper": 2,
+        "distinct_typed_pairs": 3,
+        "role_count": 4
+      },
+      {
+        "day": "丁亥",
+        "D": 0,
+        "upper": "未未亥亥",
+        "distinct_upper": 2,
+        "distinct_typed_pairs": 3,
+        "role_count": 4
+      },
+      {
+        "day": "戊子",
+        "D": 0,
+        "upper": "巳巳子子",
+        "distinct_upper": 2,
+        "distinct_typed_pairs": 3,
+        "role_count": 4
+      },
+      {
+        "day": "己丑",
+        "D": 0,
+        "upper": "未未丑丑",
+        "distinct_upper": 2,
+        "distinct_typed_pairs": 3,
+        "role_count": 4
+      },
+      {
+        "day": "庚寅",
+        "D": 0,
+        "upper": "申申寅寅",
+        "distinct_upper": 2,
+        "distinct_typed_pairs": 3,
+        "role_count": 4
+      },
+      {
+        "day": "辛卯",
+        "D": 0,
+        "upper": "戌戌卯卯",
+        "distinct_upper": 2,
+        "distinct_typed_pairs": 3,
+        "role_count": 4
+      },
+      {
+        "day": "壬辰",
+        "D": 0,
+        "upper": "亥亥辰辰",
+        "distinct_upper": 2,
+        "distinct_typed_pairs": 3,
+        "role_count": 4
+      },
+      {
+        "day": "癸巳",
+        "D": 0,
+        "upper": "丑丑巳巳",
+        "distinct_upper": 2,
+        "distinct_typed_pairs": 3,
+        "role_count": 4
+      },
+      {
+        "day": "甲午",
+        "D": 0,
+        "upper": "寅寅午午",
+        "distinct_upper": 2,
+        "distinct_typed_pairs": 3,
+        "role_count": 4
+      },
+      {
+        "day": "乙未",
+        "D": 0,
+        "upper": "辰辰未未",
+        "distinct_upper": 2,
+        "distinct_typed_pairs": 3,
+        "role_count": 4
+      },
+      {
+        "day": "丙申",
+        "D": 0,
+        "upper": "巳巳申申",
+        "distinct_upper": 2,
+        "distinct_typed_pairs": 3,
+        "role_count": 4
+      },
+      {
+        "day": "丁酉",
+        "D": 0,
+        "upper": "未未酉酉",
+        "distinct_upper": 2,
+        "distinct_typed_pairs": 3,
+        "role_count": 4
+      },
+      {
+        "day": "戊戌",
+        "D": 0,
+        "upper": "巳巳戌戌",
+        "distinct_upper": 2,
+        "distinct_typed_pairs": 3,
+        "role_count": 4
+      },
+      {
+        "day": "己亥",
+        "D": 0,
+        "upper": "未未亥亥",
+        "distinct_upper": 2,
+        "distinct_typed_pairs": 3,
+        "role_count": 4
+      },
+      {
+        "day": "庚子",
+        "D": 0,
+        "upper": "申申子子",
+        "distinct_upper": 2,
+        "distinct_typed_pairs": 3,
+        "role_count": 4
+      },
+      {
+        "day": "辛丑",
+        "D": 0,
+        "upper": "戌戌丑丑",
+        "distinct_upper": 2,
+        "distinct_typed_pairs": 3,
+        "role_count": 4
+      },
+      {
+        "day": "壬寅",
+        "D": 0,
+        "upper": "亥亥寅寅",
+        "distinct_upper": 2,
+        "distinct_typed_pairs": 3,
+        "role_count": 4
+      },
+      {
+        "day": "癸卯",
+        "D": 0,
+        "upper": "丑丑卯卯",
+        "distinct_upper": 2,
+        "distinct_typed_pairs": 3,
+        "role_count": 4
+      },
+      {
+        "day": "甲辰",
+        "D": 0,
+        "upper": "寅寅辰辰",
+        "distinct_upper": 2,
+        "distinct_typed_pairs": 3,
+        "role_count": 4
+      },
+      {
+        "day": "乙巳",
+        "D": 0,
+        "upper": "辰辰巳巳",
+        "distinct_upper": 2,
+        "distinct_typed_pairs": 3,
+        "role_count": 4
+      },
+      {
+        "day": "丙午",
+        "D": 0,
+        "upper": "巳巳午午",
+        "distinct_upper": 2,
+        "distinct_typed_pairs": 3,
+        "role_count": 4
+      },
+      {
+        "day": "丁未",
+        "D": 0,
+        "upper": "未未未未",
+        "distinct_upper": 1,
+        "distinct_typed_pairs": 2,
+        "role_count": 4
+      },
+      {
+        "day": "戊申",
+        "D": 0,
+        "upper": "巳巳申申",
+        "distinct_upper": 2,
+        "distinct_typed_pairs": 3,
+        "role_count": 4
+      },
+      {
+        "day": "己酉",
+        "D": 0,
+        "upper": "未未酉酉",
+        "distinct_upper": 2,
+        "distinct_typed_pairs": 3,
+        "role_count": 4
+      },
+      {
+        "day": "庚戌",
+        "D": 0,
+        "upper": "申申戌戌",
+        "distinct_upper": 2,
+        "distinct_typed_pairs": 3,
+        "role_count": 4
+      },
+      {
+        "day": "辛亥",
+        "D": 0,
+        "upper": "戌戌亥亥",
+        "distinct_upper": 2,
+        "distinct_typed_pairs": 3,
+        "role_count": 4
+      },
+      {
+        "day": "壬子",
+        "D": 0,
+        "upper": "亥亥子子",
+        "distinct_upper": 2,
+        "distinct_typed_pairs": 3,
+        "role_count": 4
+      },
+      {
+        "day": "癸丑",
+        "D": 0,
+        "upper": "丑丑丑丑",
+        "distinct_upper": 1,
+        "distinct_typed_pairs": 2,
+        "role_count": 4
+      },
+      {
+        "day": "甲寅",
+        "D": 0,
+        "upper": "寅寅寅寅",
+        "distinct_upper": 1,
+        "distinct_typed_pairs": 2,
+        "role_count": 4
+      },
+      {
+        "day": "乙卯",
+        "D": 0,
+        "upper": "辰辰卯卯",
+        "distinct_upper": 2,
+        "distinct_typed_pairs": 3,
+        "role_count": 4
+      },
+      {
+        "day": "丙辰",
+        "D": 0,
+        "upper": "巳巳辰辰",
+        "distinct_upper": 2,
+        "distinct_typed_pairs": 3,
+        "role_count": 4
+      },
+      {
+        "day": "丁巳",
+        "D": 0,
+        "upper": "未未巳巳",
+        "distinct_upper": 2,
+        "distinct_typed_pairs": 3,
+        "role_count": 4
+      },
+      {
+        "day": "戊午",
+        "D": 0,
+        "upper": "巳巳午午",
+        "distinct_upper": 2,
+        "distinct_typed_pairs": 3,
+        "role_count": 4
+      },
+      {
+        "day": "己未",
+        "D": 0,
+        "upper": "未未未未",
+        "distinct_upper": 1,
+        "distinct_typed_pairs": 2,
+        "role_count": 4
+      },
+      {
+        "day": "庚申",
+        "D": 0,
+        "upper": "申申申申",
+        "distinct_upper": 1,
+        "distinct_typed_pairs": 2,
+        "role_count": 4
+      },
+      {
+        "day": "辛酉",
+        "D": 0,
+        "upper": "戌戌酉酉",
+        "distinct_upper": 2,
+        "distinct_typed_pairs": 3,
+        "role_count": 4
+      },
+      {
+        "day": "壬戌",
+        "D": 0,
+        "upper": "亥亥戌戌",
+        "distinct_upper": 2,
+        "distinct_typed_pairs": 3,
+        "role_count": 4
+      },
+      {
+        "day": "癸亥",
+        "D": 0,
+        "upper": "丑丑亥亥",
+        "distinct_upper": 2,
+        "distinct_typed_pairs": 3,
+        "role_count": 4
+      }
+    ],
+    "interpretation": "两课可以是干支两组几何；55日两不同上支，5日重合；若首下干保留类型则3或2种有序上下配对，四课角色始终4。不是发用/三传算法；八专、伏吟并现不自动裁取用优先。"
+  },
+  "validation": {
+    "JS": "PASS actual 720 finite configurations and D0 60 rows",
+    "Python_local": "PASS independent tuple implementation 720 and D0; repository entry saved not executed",
+    "CI": "NEW_HEAD_PENDING",
+    "counts_of_images": "本轮实际见7个不同扫描面（NCL6面、集成1面）；NCL1–4早期已读，仅重核，正文2面及集成目标面是本工作包补证；不宣称全库首次"
+  },
+  "limits": [
+    "原NEXT历史及189 OPEN/P0不变",
+    "不改生产软件、第三书、共同研习前沿",
+    "不重新分配著者、不以近文认同书、不宣称独立效验",
+    "不声称全库URL去重；仅对旧源添加两条精确专题原影定位见证"
+  ]
+}
