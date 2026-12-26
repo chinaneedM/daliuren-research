@@ -1,0 +1,441 @@
+{
+  "schema": "DLR_CUIYAN_DISEASE_REFERENCE_2727_R1",
+  "baseline": "fb3456ff33bbb054b961894381f4ad8ccc172e22",
+  "prior_table_pin": {
+    "path": "study/data/traveller-xuanwu-audience-2725-r1.json",
+    "sha": "e1088bb2539d101427b01b928f995941993b5d8e"
+  },
+  "compact_sha256": "681bce6c74abcfe64645c13c9e7d714bc92c239b782c2bdccb15fb7fb7de7cec",
+  "results": {
+    "counts": {
+      "all": 1440,
+      "tiger_water": 216,
+      "tiger_ghost": 288,
+      "tiger_water_ghost": 0,
+      "tiger_ghost_vis7": 141,
+      "tiger_ghost_core4": 96,
+      "tiger_ghost_first": 40,
+      "tiger_element_ghost": 288,
+      "tiger_element_ghost_not_branch_ghost": 252,
+      "dragon_growth_water_earth": 180,
+      "dragon_growth_fire_earth": 180,
+      "dragon_growth_diff": 72,
+      "tomb_xuanwu_water_earth": 72,
+      "tomb_xuanwu_fire_earth": 72,
+      "tomb_xuanwu_fire_first": 4,
+      "tomb_xuanwu_water_first": 6,
+      "tomb_fire_upper": 12,
+      "tomb_xuanwu_both": 0
+    },
+    "stems": {
+      "甲": {
+        "tiger_ghost": 36,
+        "tiger_water": 36,
+        "ghost_first": 3,
+        "ghost_vis7": 23
+      },
+      "乙": {
+        "tiger_ghost": 0,
+        "tiger_water": 0,
+        "ghost_first": 0,
+        "ghost_vis7": 0
+      },
+      "丙": {
+        "tiger_ghost": 0,
+        "tiger_water": 0,
+        "ghost_first": 0,
+        "ghost_vis7": 0
+      },
+      "丁": {
+        "tiger_ghost": 0,
+        "tiger_water": 0,
+        "ghost_first": 0,
+        "ghost_vis7": 0
+      },
+      "戊": {
+        "tiger_ghost": 36,
+        "tiger_water": 36,
+        "ghost_first": 7,
+        "ghost_vis7": 19
+      },
+      "己": {
+        "tiger_ghost": 36,
+        "tiger_water": 0,
+        "ghost_first": 7,
+        "ghost_vis7": 21
+      },
+      "庚": {
+        "tiger_ghost": 36,
+        "tiger_water": 36,
+        "ghost_first": 2,
+        "ghost_vis7": 14
+      },
+      "辛": {
+        "tiger_ghost": 0,
+        "tiger_water": 36,
+        "ghost_first": 0,
+        "ghost_vis7": 0
+      },
+      "壬": {
+        "tiger_ghost": 72,
+        "tiger_water": 36,
+        "ghost_first": 15,
+        "ghost_vis7": 32
+      },
+      "癸": {
+        "tiger_ghost": 72,
+        "tiger_water": 36,
+        "ghost_first": 6,
+        "ghost_vis7": 32
+      }
+    },
+    "tiger_elements": {
+      "金": {
+        "申": 36
+      },
+      "木": {
+        "寅": 36,
+        "卯": 36
+      },
+      "火": {
+        "午": 36
+      },
+      "土": {
+        "戌": 144
+      }
+    },
+    "xuanA": {
+      "戊": 72
+    },
+    "xuanB": {
+      "戊": 72
+    },
+    "mourn": {
+      "geometryR": 60,
+      "firstEitherR": 27,
+      "geometryF": 60,
+      "firstEitherF": 31
+    },
+    "mourn_days": {
+      "R": [
+        "丁卯",
+        "己卯",
+        "庚辰",
+        "甲戌",
+        "癸酉"
+      ],
+      "F": [
+        "丁亥",
+        "己亥",
+        "庚子",
+        "甲午",
+        "癸巳"
+      ]
+    },
+    "med": {
+      "pairs": 17280,
+      "stemGhost": 3456,
+      "birthGen": 3360,
+      "both": 672,
+      "stemGhost_on_stem_upper": 288,
+      "stemGhost_on_stem_upper_and_gen": 48
+    },
+    "rescue": {
+      "firstGhost": 195,
+      "fullGhostGroup": 20,
+      "firstGhost_child_upper": 89,
+      "fullGhostGroup_child_upper": 6
+    }
+  },
+  "samples_columns": [
+    "day",
+    "D",
+    "phase_0_day_1_night",
+    "four_uppers",
+    "old_trans",
+    "trans_generals",
+    "tiger_heaven",
+    "dragon_heaven",
+    "xuanwu_heaven",
+    "stem_and_branch_upper_generals"
+  ],
+  "samples": [
+    [
+      "甲戌",
+      9,
+      0,
+      "亥申未辰",
+      "申巳寅",
+      "虎勾蛇",
+      "申",
+      "午",
+      "戌",
+      "阴空"
+    ],
+    [
+      "癸巳",
+      3,
+      1,
+      "辰未申亥",
+      "申亥寅",
+      "龙常后",
+      "戌",
+      "申",
+      "子",
+      "蛇龙"
+    ],
+    [
+      "丙申",
+      8,
+      0,
+      "丑酉辰子",
+      "子申辰",
+      "蛇玄龙",
+      "午",
+      "辰",
+      "申",
+      "朱龙"
+    ],
+    [
+      "庚子",
+      9,
+      0,
+      "巳寅酉午",
+      "午卯子",
+      "龙朱后",
+      "申",
+      "午",
+      "戌",
+      "勾常"
+    ],
+    [
+      "壬子",
+      8,
+      1,
+      "未卯申辰",
+      "未卯亥",
+      "常贵勾",
+      "申",
+      "戌",
+      "午",
+      "常虎"
+    ],
+    [
+      "乙未",
+      1,
+      0,
+      "巳午申酉",
+      "酉戌亥",
+      "玄阴后",
+      "未",
+      "巳",
+      "酉",
+      "龙常"
+    ],
+    [
+      "戊申",
+      1,
+      0,
+      "午未酉戌",
+      "戌酉午",
+      "玄常龙",
+      "申",
+      "午",
+      "戌",
+      "龙常"
+    ],
+    [
+      "戊申",
+      1,
+      1,
+      "午未酉戌",
+      "戌酉午",
+      "玄阴蛇",
+      "子",
+      "寅",
+      "戌",
+      "蛇阴"
+    ],
+    [
+      "辛未",
+      7,
+      0,
+      "巳子寅酉",
+      "酉辰亥",
+      "合阴龙",
+      "丑",
+      "亥",
+      "卯",
+      "后常"
+    ],
+    [
+      "癸未",
+      11,
+      0,
+      "子亥午巳",
+      "巳辰卯",
+      "贵蛇朱",
+      "戌",
+      "子",
+      "申",
+      "龙后"
+    ],
+    [
+      "戊辰",
+      5,
+      1,
+      "戌卯酉寅",
+      "寅未子",
+      "虎贵龙",
+      "寅",
+      "子",
+      "辰",
+      "合朱"
+    ],
+    [
+      "辛亥",
+      9,
+      0,
+      "未辰申巳",
+      "巳寅亥",
+      "蛇勾虎",
+      "亥",
+      "丑",
+      "酉",
+      "后阴"
+    ],
+    [
+      "己酉",
+      4,
+      0,
+      "亥卯丑巳",
+      "亥卯未",
+      "蛇玄龙",
+      "巳",
+      "未",
+      "卯",
+      "蛇后"
+    ],
+    [
+      "庚子",
+      8,
+      0,
+      "辰子申辰",
+      "子申辰",
+      "蛇龙玄",
+      "午",
+      "申",
+      "辰",
+      "玄龙"
+    ],
+    [
+      "壬寅",
+      7,
+      1,
+      "午丑酉辰",
+      "午丑申",
+      "玄朱虎",
+      "申",
+      "戌",
+      "午",
+      "玄空"
+    ],
+    [
+      "丙子",
+      8,
+      0,
+      "丑酉申辰",
+      "申辰子",
+      "玄龙蛇",
+      "午",
+      "辰",
+      "申",
+      "朱玄"
+    ],
+    [
+      "丙寅",
+      8,
+      0,
+      "丑酉戌午",
+      "戌午寅",
+      "后虎合",
+      "午",
+      "辰",
+      "申",
+      "朱后"
+    ],
+    [
+      "甲子",
+      8,
+      0,
+      "戌午申辰",
+      "戌午寅",
+      "合虎后",
+      "午",
+      "申",
+      "辰",
+      "合龙"
+    ],
+    [
+      "辛亥",
+      3,
+      0,
+      "丑辰寅巳",
+      "巳申亥",
+      "后朱龙",
+      "丑",
+      "亥",
+      "卯",
+      "虎常"
+    ],
+    [
+      "丙子",
+      3,
+      0,
+      "申亥卯午",
+      "申亥寅",
+      "合贵玄",
+      "辰",
+      "午",
+      "寅",
+      "合常"
+    ],
+    [
+      "丙子",
+      5,
+      0,
+      "戌卯巳戌",
+      "巳戌卯",
+      "空蛇常",
+      "辰",
+      "午",
+      "寅",
+      "蛇空"
+    ],
+    [
+      "丁卯",
+      3,
+      0,
+      "戌丑午酉",
+      "酉子卯",
+      "朱后常",
+      "辰",
+      "午",
+      "寅",
+      "蛇龙"
+    ],
+    [
+      "壬子",
+      5,
+      0,
+      "辰酉巳戌",
+      "巳戌卯",
+      "贵龙阴",
+      "子",
+      "戌",
+      "寅",
+      "后贵"
+    ]
+  ],
+  "scope": "Fixed historical candidates; abstract coordinate and role predicates only, not actual medical cases, diagnosis, efficacy or new transmission selection. Core4 = stem upper, branch upper, initial, final; broad7 = four lesson uppers and three transmissions; neither claims complete six positions (natal and annual age absent). Doctor counts include separate month and marker roles and an induced base branch; not actual calendar observations."
+}
