@@ -1,0 +1,456 @@
+{
+  "schema": "DLR_CUIYAN_FRONTMATTER_AND_GUO_BIBLIOGRAPHIC_AUDIT_2749_R1",
+  "baseline": {
+    "head": "0dc2f389448240aa76c016fd3ca308f61a9e17c9",
+    "tree": "7ddf1052d744d231749fa2936b1cee5f3be20aa0",
+    "run": 51954486822
+  },
+  "pins": [
+    {
+      "path": "study/SESSION-2380-Q4-GUO-PREFACE-DATE-AND-QING-HUIDIAN-RECENSIONS-R1.md",
+      "sha": "65e852bf7e2d2fb7dbfae428793f271efc5d6a7a"
+    },
+    {
+      "path": "study/SESSION-2592-D8-GUO-DAQUAN-1704-PREFACE-AND-COMPILATION-CONTROLS-R1.md",
+      "sha": "06ba9bed455d639a92e0b8d1a72b5c6765987c02"
+    },
+    {
+      "path": "study/SESSION-2373-Q3-KOUJIAN-MING-PREFACE-AND-BIFA-CATALOG-CHRONOLOGY-R1.md",
+      "sha": "df2a0435c7239b3e496b31f99394b2704fca37b5"
+    },
+    {
+      "path": "study/data/cuiyan-edition-structure-2746-r1.json",
+      "sha": "560aad36f943b1fb94ea5faa6fcc7018cdef2cd0"
+    },
+    {
+      "path": "study/data/cuiyan-theory-calendar-audit-2747-r1.json",
+      "sha": "0f4cc33409f35b2d6a788672d7e72406d3ae4202"
+    },
+    {
+      "path": "study/data/cuiyan-s6-coverage-2748-r1.json",
+      "sha": "36b51c08e4b3105c8063d45ba8a0bfd5e195d0e1"
+    }
+  ],
+  "scope": "电子卷首的直接主题对照、馆藏目录与序文传承竞争假设；不判古本版木、直接引书或效验",
+  "corrections": [
+    {
+      "target": "SESSION-2746/Q1",
+      "old": "NOT_LOCATED_IN_OBSERVED_S_NAVIGATION",
+      "new": "LOCATED_IN_CIALLO_NCL06574A_FRONTMATTER_C0",
+      "limits": "不改旧S1–S6导航位置；C与S同标识，不计独立古本"
+    },
+    {
+      "target": "SESSION-2747/theory",
+      "old": "Q十则与分散S正文锚点",
+      "new": "新增C0 L241–301同题十则直接平行；旧分散锚点保留",
+      "limits": "未全字校定"
+    },
+    {
+      "target": "SESSION-2746/S2",
+      "old": "S2网页卷三重号",
+      "new": "C目录和页面标签卷二；正文L13卷后数字未显",
+      "limits": "C目录是电子标签，不裁钞本原卷题"
+    },
+    {
+      "target": "SESSION-2748/S6",
+      "old": "探差目录题名，归属OPEN",
+      "new": "C卷六L23亦见题名，与S一致",
+      "limits": "未独立证新增主案，61既有索引不变"
+    }
+  ],
+  "frontmatter": {
+    "Q": "https://www.qiwentop.com/yizang/shu-shu/liu-ren-cui-yan/1/",
+    "C0": "https://cialloshushu.com/library/NCL06574A/1.html",
+    "C2": "https://cialloshushu.com/library/NCL06574A/3.html",
+    "Ccatalog": "https://cialloshushu.com/library/NCL06574A/index.html",
+    "S2": "https://www.shidianguji.com/book/NCL06574A/chapter/1mjycluwkr3t5",
+    "rows": [
+      {
+        "id": 1,
+        "topic": "月将",
+        "Q": [
+          35,
+          37
+        ],
+        "C0": [
+          243,
+          245
+        ],
+        "status": "DIRECT_PARALLEL_TOPIC",
+        "comparison": "中气口径与河图生成数争议"
+      },
+      {
+        "id": 2,
+        "topic": "十干贵人",
+        "Q": [
+          39,
+          41
+        ],
+        "C0": [
+          247,
+          248
+        ],
+        "status": "DIRECT_PARALLEL_TOPIC",
+        "comparison": "甲戊庚与辛的贵人组合"
+      },
+      {
+        "id": 3,
+        "topic": "旦暮贵人",
+        "Q": [
+          43,
+          45
+        ],
+        "C0": [
+          250,
+          252
+        ],
+        "status": "DIRECT_PARALLEL_TOPIC",
+        "comparison": "按两组时支分旦暮而反对日出入界"
+      },
+      {
+        "id": 4,
+        "topic": "五行十干生墓",
+        "Q": [
+          46,
+          48
+        ],
+        "C0": [
+          254,
+          254
+        ],
+        "status": "DIRECT_PARALLEL_TOPIC",
+        "comparison": "五行顺行与子平十干顺逆分层"
+      },
+      {
+        "id": 5,
+        "topic": "土墓从火",
+        "Q": [
+          50,
+          52
+        ],
+        "C0": [
+          256,
+          258
+        ],
+        "status": "DIRECT_PARALLEL_TOPIC",
+        "comparison": "土墓戌/辰竞争"
+      },
+      {
+        "id": 6,
+        "topic": "涉害",
+        "Q": [
+          54,
+          56
+        ],
+        "C0": [
+          259,
+          261
+        ],
+        "status": "DIRECT_PARALLEL_TOPIC",
+        "comparison": "归本家克深与孟仲条件"
+      },
+      {
+        "id": 7,
+        "topic": "别责",
+        "Q": [
+          58,
+          60
+        ],
+        "C0": [
+          263,
+          265
+        ],
+        "status": "DIRECT_PARALLEL_TOPIC",
+        "comparison": "刚日与柔日不同取法"
+      },
+      {
+        "id": 8,
+        "topic": "八专",
+        "Q": [
+          61,
+          63
+        ],
+        "C0": [
+          267,
+          269
+        ],
+        "status": "DIRECT_PARALLEL_TOPIC",
+        "comparison": "无克贼时顺逆三神，反对另取遥克"
+      },
+      {
+        "id": 9,
+        "topic": "行年",
+        "Q": [
+          65,
+          67
+        ],
+        "C0": [
+          269,
+          270
+        ],
+        "status": "DIRECT_PARALLEL_TOPIC",
+        "comparison": "男女行年起点"
+      },
+      {
+        "id": 10,
+        "topic": "列宿分野",
+        "Q": [
+          68,
+          97
+        ],
+        "C0": [
+          272,
+          301
+        ],
+        "status": "DIRECT_PARALLEL_TOPIC",
+        "comparison": "古今宿度及岁差；新表逐项待校"
+      }
+    ],
+    "C0_catalog": {
+      "lines": [
+        17,
+        65
+      ],
+      "headings": [
+        "图说",
+        "辨非",
+        "毕法补设（疑字）",
+        "指南彚笺",
+        "广陵占验",
+        "古博占验",
+        "庄程占验",
+        "慕农占验附存"
+      ]
+    },
+    "C0_preamble": {
+      "lines": [
+        13,
+        15
+      ],
+      "year": 1826,
+      "variant": "六七载 vs CTEXT 七载；二者不裁原字"
+    },
+    "C5": {
+      "url": "https://cialloshushu.com/library/NCL06574A/6.html",
+      "toc": [
+        13,
+        41
+      ],
+      "body_labels": "郭/庄程字样仅定位目录；不能据本轮find证明正文分界"
+    },
+    "C6": {
+      "url": "https://cialloshushu.com/library/NCL06574A/7.html",
+      "toc": [
+        13,
+        33
+      ]
+    },
+    "table_variants": [
+      {
+        "palace": "丑",
+        "Q": "L74仅箕1–8",
+        "C": "L278另见斗21",
+        "status": "段落数字缺项候选"
+      },
+      {
+        "palace": "子",
+        "Q": "L76虚4",
+        "C": "L280虚7",
+        "status": "数字异读"
+      },
+      {
+        "palace": "亥",
+        "Q": "L78危22",
+        "C": "L282危20",
+        "status": "数字异读"
+      },
+      {
+        "palace": "戌",
+        "Q": "L80末室7",
+        "C": "L284末奎9",
+        "status": "宿名与数字异读"
+      },
+      {
+        "palace": "申",
+        "Q": "L84昴3–8，未见毕",
+        "C": "L288昴3–9，毕15",
+        "status": "区间及脱项候选"
+      }
+    ]
+  },
+  "bibliography": [
+    {
+      "id": "NCL-06574",
+      "url": "https://catalog.digitalarchives.tw/item/00/07/ed/4e.html",
+      "evidence": "DIRECT_CATALOGUE",
+      "physical": "钞本3册，年代不详"
+    },
+    {
+      "id": "NCL-scan-06574",
+      "url": "https://commons.wikimedia.org/wiki/File:NCL-06574_%E5%85%AD%E5%A3%AC%E7%B2%B9%E8%A8%80.pdf",
+      "evidence": "DIRECT_FILE_METADATA_IMAGE_FAILED",
+      "physical": "六卷，330页，1826序，9行21字；上传备注07178_1.pdf与显示06574不一致，目标原叶未取"
+    },
+    {
+      "id": "GGZBCK419",
+      "url": "https://commons.wikimedia.org/wiki/File:GGZBCK419_%E5%BE%A1%E5%AE%9A%E5%8D%9C%E7%AD%AE%E7%B2%BE%E8%98%8A_%E5%85%AD%E5%A3%AC%E7%B6%93%E7%B7%AF_%E5%85%AD%E5%A3%AC%E7%B2%B9%E8%A8%80_%E5%85%AD%E5%A3%AC%E9%A1%9E%E8%81%9A.pdf",
+      "evidence": "DIRECT_FILE_METADATA_PDF_FAILED",
+      "physical": "丛刊419册著录道光六年品莲堂刊，六卷首一卷；整册378页非粹言单书页数"
+    },
+    {
+      "id": "PKU-1860",
+      "url": "https://www.guoxuedashi.com/shumu/gj-3089730aa.html",
+      "evidence": "SECONDARY_CATALOGUE_SEARCH",
+      "physical": "1860品莲堂刻本，六卷首一卷，6册1函；原馆目未证"
+    },
+    {
+      "id": "LINHAI-1860",
+      "url": "https://www.guoxuedashi.com/shumu/2622922kx.html",
+      "evidence": "SECONDARY_CATALOGUE_SEARCH",
+      "physical": "1860品莲堂，存首至二三卷1册"
+    },
+    {
+      "id": "XUZHOU-1826",
+      "url": "https://www.guoxuedashi.com/shumu/gj-670913fj.html",
+      "evidence": "SECONDARY_CATALOGUE_SEARCH",
+      "physical": "1826知止斋，四卷图说一卷、4册；不可与六卷自动同编"
+    },
+    {
+      "id": "KYU-1732",
+      "url": "https://kyudb.snu.ac.kr/book/view.do?book_cd=GC01732_00",
+      "evidence": "DIRECT_CATALOGUE_RECHECK_2373",
+      "physical": "郭氏毕法赋木活字2册，1644序，目录著录占验存略；微缩未取"
+    },
+    {
+      "id": "JPN-305-0281",
+      "url": "https://www.digital.archives.go.jp/file/1076357",
+      "evidence": "OFFICIAL_SEARCH_INDEX_DIRECT_FAILED",
+      "physical": "明末刊课经4卷毕法2卷，6册"
+    },
+    {
+      "id": "TOKYO-B60-717",
+      "url": "https://ci.nii.ac.jp/ncid/BB13299088?l=en",
+      "evidence": "OFFICIAL_CATALOGUE_INDEX_RECHECK_2593",
+      "physical": "13卷6册，1704自序，怀庆杨衙藏板"
+    },
+    {
+      "id": "KNU-0037099",
+      "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?HasImage=&SourceID=1&item=9b4e7f967ca048a9a1905286fe13c260fDkxNDk3Ng2.ilbA6wte0UoA8_1wH9_eXv0ujB7m8WFgc3hJepcpE74_",
+      "evidence": "CATALOGUE_INDEX_RECHECK_2380",
+      "physical": "康熙甲申序，古133 곽63ㄷ -9"
+    },
+    {
+      "id": "BSB-1",
+      "url": "https://ostasien.digitale-sammlungen.de/view/bsb00091766?locale=en",
+      "evidence": "OFFICIAL_CATALOGUE_INDEX_VIEWER_DENIED",
+      "physical": "柳溪书屋，馆目1704–1795，L.sin. C 418-1/5，BSB-ID 991051710459707356；URN urn:nbn:de:bvb:12-bsb00091766-3"
+    },
+    {
+      "id": "BSB-2/3",
+      "url": "https://ostasien.digitale-sammlungen.de/search?q=%E7%A7%98%E8%97%8F%E5%A4%A7%E5%85%AD%E5%A3%AC%E5%A4%A7%E5%85%A8%E5%96%84%E6%9C%AC&searchType=free",
+      "evidence": "DIRECT_SEARCH_LIST_VIEWER_UNAVAILABLE",
+      "physical": "数字对象bsb00091767、bsb00091768；3搜索结果不等3独立版本"
+    },
+    {
+      "id": "TIANYIGE",
+      "url": "https://gj.tianyige.com.cn/SearchPage/94c82eb09c999c27bfdecda99bd9e100",
+      "evidence": "DIRECT_PAGE_EMPTY_FORUM_POINTER_ONLY",
+      "physical": "书格转录明刻本题记，官方详情无正文；不采用帖子传承断言"
+    }
+  ],
+  "guo": {
+    "preface": {
+      "NA09040": "https://www.shidianguji.com/book/NA09040/chapter/1m7ovzuwemxbe",
+      "lines": [
+        8,
+        15
+      ],
+      "year_text": "甲申",
+      "Dpublisher": "https://www.ncc.com.tw/books/goods.php?id=2184",
+      "publisher_lines": [
+        87,
+        95
+      ],
+      "year_text_modern": "康熙甲申",
+      "parallel": [
+        "研习二十年",
+        "徐振南付刻",
+        "中州任事",
+        "毕法分类与课经汇辑",
+        "占前事理与诚心"
+      ],
+      "discriminators": [
+        "汇集成帙/汇集大全一书成帙",
+        "年号无/有康熙",
+        "古博/下博、载騋/疑形"
+      ],
+      "scope": "现代商页序文仅为后出文本，未验序叶；平行不定先后"
+    },
+    "role_title": {
+      "url": "https://www.shidianguji.com/book/NA09040/chapter/1m5wvr5ay3py3",
+      "lines": [
+        42,
+        48
+      ],
+      "roles": [
+        "郭载騋汇辑",
+        "郭奋胞校阅",
+        "徐振南梓行"
+      ],
+      "note": "2379已核，非新发现；不把辑校与原创等同"
+    },
+    "local_history": {
+      "url": "https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0536冊.djvu/206",
+      "line": 130,
+      "facts": "北直深州人举人；未校对文本，职官题头未重定位。2380已有怀庆推官旁证，不新增任期"
+    },
+    "search_negative": {
+      "NA_C_upper": "https://cialloshushu.com/library/NA09040/6.html",
+      "NA_C_lower": "https://cialloshushu.com/library/NA09040/7.html",
+      "queries": [
+        "占騐存略",
+        "王觉斯"
+      ],
+      "status": "特定电子检索未命中；非全名异体、其他卷或原书不含案例的证明"
+    },
+    "hypotheses": [
+      [
+        "H1",
+        "1644序被后刊重用并加年号/改书名",
+        "需1644/1704两原序及刊记"
+      ],
+      [
+        "H2",
+        "1704序确为不同阶段或后出编纂",
+        "需可靠履历与实物版次"
+      ],
+      [
+        "H3",
+        "某馆目以干支推定发生错配或OCR漏字",
+        "需馆目原始题跋及原影"
+      ],
+      [
+        "H4",
+        "两种汇编或载体并非同一出版物",
+        "需卷首、版心、行款、刻工及正文连续样本"
+      ]
+    ],
+    "direct_source_for_cuiyan_cases": "OPEN"
+  },
+  "arithmetic": {
+    "jia_shen": [
+      1644,
+      1704
+    ],
+    "cycle_gap": 60,
+    "cuiyan_preface": 1826,
+    "cuiyan_later_catalog": 1860,
+    "gap": 34
+  },
+  "limits": [
+    "源文只存必要短锚与事实摘要",
+    "全库URL去重查询触工具调用上限；只增既有作品的精确专题见证，不宣称新独立来源实体；馆目线索不另占SRC号",
+    "PDF及数字阅览器目标原叶未得；不绕过拒绝",
+    "原NEXT、189 OPEN/P0、历史前沿、第三书及生产冻结不变"
+  ]
+}
