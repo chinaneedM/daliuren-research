@@ -1,0 +1,448 @@
+{
+  "schema": "DLR_YUYAO_GUIDE_WEATHER_DISCRIMINATION_2757_R1",
+  "baseline": {
+    "head": "94b189bdd6ce15cdb0fd2826933364dd3d98ffd2",
+    "tree": "6aef6926b78a43f3b30e0a83dcb3bb2c9f140e93",
+    "ci_run": 51965167901
+  },
+  "pins": [
+    {
+      "path": "study/data/traveller-xuanwu-audience-2725-r1.json",
+      "sha": "e1088bb2539d101427b01b928f995941993b5d8e"
+    },
+    {
+      "path": "study/SESSION-2581-D8-KOUJUEZUAN-PUBLIC-PHOTOGRAPHS-AND-PROVENANCE-R1.md",
+      "sha": "99fc9e89e27bf9051b906afb7438ec19b1a6f5ff"
+    },
+    {
+      "path": "study/SESSION-2582-D8-HUIZUAN-TIANSHI-VARIANTS-AND-WEIWU-LOCATORS-R1.md",
+      "sha": "58926cd3edc21f1f6d17d2a265444778950f1aff"
+    },
+    {
+      "path": "study/SESSION-2583-D8-WEIWU-SNOW-PARALLEL-AND-JIANGYUN-CATALOG-R1.md",
+      "sha": "9a49c94eb1386d13d349ae9d33ed6d917d802ab2"
+    },
+    {
+      "path": "study/SESSION-0630-GUIDE-VOL3-PP1-2-WEATHER-DOMAIN-AND-REFERENCE-R1.md",
+      "sha": "454d9b981b36d7a4ffa6ff3e9f9d613aab372bce"
+    },
+    {
+      "path": "study/SESSION-2071-TANYUAN-TWELVE-DAY-CLOSURE-AND-ZIMAO-ORDER-R1.md",
+      "sha": "12d4cb5581c84266eec9642a58d423c8c0cbc85c"
+    },
+    {
+      "path": "study/SESSION-2072-TANYUAN-FOUR-DAYS-AND-MAOXING-SIXTEEN-AUDIT-R1.md",
+      "sha": "92b79a4d161d03dbcc119f33fe03f06768b46bf6"
+    },
+    {
+      "path": "study/SESSION-2073-TANYUAN-TWENTY-DAYS-AND-1946-FIFTH-EDITION-R1.md",
+      "sha": "8ee21c216ef4b2d782f82d5329ac9d0fd53c1550"
+    },
+    {
+      "path": "study/SESSION-2074-TANYUAN-TWENTY-FOUR-DAYS-AND-RANK-ENCODING-R1.md",
+      "sha": "682bd68cd7b1df9248bcb3b57bb7d877757c9d1f"
+    },
+    {
+      "path": "study/SESSION-2075-TANYUAN-TWENTY-EIGHT-DAYS-AND-RANK-REGRESSION-R1.md",
+      "sha": "5b8ce8fd6869515798309aa80fab70b868734968"
+    },
+    {
+      "path": "study/SESSION-2076-TANYUAN-THIRTY-SIX-DAYS-AND-DINGYOU-VARIANT-R1.md",
+      "sha": "fe408bf8ef62014efa05e99eb9dc40faa7a0fce3"
+    },
+    {
+      "path": "study/SESSION-2077-TANYUAN-FORTY-DAYS-AND-SECOND-WITNESS-BACKFILL-R1.md",
+      "sha": "9189f2fa10af5586670d245b77895be782ef705d"
+    },
+    {
+      "path": "study/SESSION-2078-TANYUAN-FORTY-FOUR-DAYS-AND-BAZHUAN-SIXTEEN-R1.md",
+      "sha": "5307207cdf89e44b95d5c51eff18eabd5557f055"
+    },
+    {
+      "path": "study/SESSION-2079-TANYUAN-FORTY-EIGHT-DAYS-AND-MAOXING-WITNESS-CLOSURE-R1.md",
+      "sha": "29e42b3cc7dcda8d48a45cd0eb9ac4041eb7a67f"
+    },
+    {
+      "path": "study/SESSION-2080-TANYUAN-FIFTY-TWO-DAYS-AND-RANK-POLARITY-R1.md",
+      "sha": "a6e84e223053a4b31e68e05e85f947e335ad0ea8"
+    },
+    {
+      "path": "study/SESSION-2081-TANYUAN-720-CHART-WITNESS-AND-DOMAIN-CLOSURE-R1.md",
+      "sha": "77f359ff6d695a930d0d7c8ed12161fa0f4c1062"
+    }
+  ],
+  "continuation": "前一轮已展示研究与复算，但远端未写入；本轮重开9图、重新实际读11档，保存2757，不重复计前轮原图或新建另一历史阶段",
+  "sources": {
+    "preview_listing": {
+      "url": "https://www.zenqin.com/time/1316.html",
+      "lines": [
+        37,
+        62
+      ],
+      "claim": "子部珍本备要235；175双面为站方报告，非自验全本",
+      "grade": "SECONDARY_PRESENTATION"
+    },
+    "images": [
+      {
+        "preview_order": 1,
+        "listing_link": 225,
+        "url": "https://www.zenqin.com/public/cache/57/571faef57fcb009fe58b8816beb4625b72c31287.jpg",
+        "evidence": "PUBLIC_PREVIEW_IMAGE_DIRECT_RECHECK",
+        "note": "总论题与月将/中星说明；元女字形可见，不据避讳单独断代"
+      },
+      {
+        "preview_order": 2,
+        "listing_link": 226,
+        "url": "https://www.zenqin.com/public/cache/e0/e00b83549b360ceb02c2467812f1cb7b176b8a2c.jpg",
+        "evidence": "PUBLIC_PREVIEW_IMAGE_DIRECT_RECHECK",
+        "note": "总论后接占天类神，十二支与天将象义分列"
+      },
+      {
+        "preview_order": 3,
+        "listing_link": 227,
+        "url": "https://www.zenqin.com/public/cache/b3/b38f19ec75ac8fd98e8e40d55b07dea7a26f9fdf.jpg",
+        "evidence": "PUBLIC_PREVIEW_IMAGE_DIRECT_RECHECK",
+        "note": "天时题、阴阳备与五行局，申子辰合水局，兼气势条件"
+      },
+      {
+        "preview_order": 4,
+        "listing_link": 228,
+        "url": "https://www.zenqin.com/public/cache/90/90c003c815120ad275f355943c9895a54d6230a6.jpg",
+        "evidence": "PUBLIC_PREVIEW_IMAGE_DIRECT_RECHECK",
+        "note": "右半页丁神遁六旬、甲子旬卯及甲戌旬丑为例，发用与迅速猛烈相联；另飞符、雷煞等分列"
+      },
+      {
+        "preview_order": 5,
+        "listing_link": 229,
+        "url": "https://www.zenqin.com/public/cache/d0/d0cc5df791dfd61d4848b18e4c99f9af8b9bfd56.jpg",
+        "evidence": "PUBLIC_PREVIEW_IMAGE_DIRECT_RECHECK",
+        "note": "水火、龙虎、刑冲、旺衰等复合条件，不压成单条规则"
+      },
+      {
+        "preview_order": 6,
+        "listing_link": 230,
+        "url": "https://www.zenqin.com/public/cache/88/884614ec8a8dcb55034ca1215ba0bd1d8da36308.jpg",
+        "evidence": "PUBLIC_PREVIEW_IMAGE_DIRECT_RECHECK",
+        "note": "右页贵前后与顷刻须臾语境，左页可辨润下逆者晴；语义层待顺逆定义"
+      },
+      {
+        "preview_order": 7,
+        "listing_link": 231,
+        "url": "https://www.zenqin.com/public/cache/03/035e1718566b566f9292d7c5866cafc1e62ab1ac.jpg",
+        "evidence": "PUBLIC_PREVIEW_IMAGE_DIRECT_RECHECK",
+        "note": "占雪说明、未悟歌题；不把整段释语都归未悟"
+      },
+      {
+        "preview_order": 8,
+        "listing_link": 232,
+        "url": "https://www.zenqin.com/public/cache/0e/0e763df4a0e1e1b68bb5fee9f2650c5a532d7297.jpg",
+        "evidence": "PUBLIC_PREVIEW_IMAGE_DIRECT_RECHECK",
+        "note": "承接未悟雪歌、占天雨否起题；引书边界相邻"
+      },
+      {
+        "preview_order": 9,
+        "listing_link": 233,
+        "url": "https://www.zenqin.com/public/cache/96/9627c22e1f19bfcddd7085ba1c255de1af5123b0.jpg",
+        "evidence": "PUBLIC_PREVIEW_IMAGE_DIRECT_RECHECK",
+        "note": "占天晴否及占暴风起题；本轮只核章节边界与晴雨相关条文，不扩展他类"
+      }
+    ],
+    "booklists": [
+      {
+        "url": "https://www.guoxuedashi.com/shumu/gj-189938q.html",
+        "claim": "明清间抄本",
+        "grade": "SECONDARY_CATALOGUE"
+      },
+      {
+        "url": "https://www.guoxuedashi.com/shumu/gj-962757xs.html",
+        "claim": "清抄本12册、国家图书馆",
+        "grade": "SECONDARY_CATALOGUE"
+      },
+      {
+        "url": "https://book.kongfz.com/527611/5089118004/",
+        "claim": "第235种现代线装本、2018、ISBN9787510849565，责任与出版字段为商目所报",
+        "grade": "SECONDARY_SALES_CATALOGUE"
+      }
+    ],
+    "guide_1925": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/NLC416-12jh005348-45347_%E5%85%AD%E5%A3%AC%E6%8C%87%E5%8D%97.pdf",
+      "zero_based_pages": [
+        104,
+        105
+      ],
+      "status": "本轮PDF元数据248页可见但两页截图、Commons页105入口均失败",
+      "previous_claim": "前一轮工作消息疑读猛烈潤下真足畏；本轮未重新核见，保留疑读、不当确证。0630旧档证两页原影及范围，不载该句逐字定读。"
+    },
+    "guide_electronic": {
+      "url": "https://luckclub.cn/daliuren/005/005/",
+      "lines": [
+        19,
+        46
+      ],
+      "reading": "猛烈唯足畏下真",
+      "status": "直接读本轮电子文本，2582同错序已记，不是首次"
+    },
+    "forum": {
+      "url": "https://www.shuge.org/meet/topic/110580/",
+      "lines": [
+        24,
+        43
+      ],
+      "reported_reading": "猛烈惟下真足畏",
+      "conjectural_reading": "猛烈惟丁真足畏",
+      "status": "旧比较报告与拟校，不冒称已见其所据指南早刻或口诀纂对应叶"
+    },
+    "weiu_prior": "SESSION-2583旧电子比较；此次预览7–8的未悟题及跨页歌句为新增可定位图证，独立未悟程氏原跋、原始成书年仍待",
+    "image_access_failed": [
+      "https://oss.sishuge.cn/uploads/allimg/c240102/1F4203X1V150-49450.jpg",
+      "https://oss.sishuge.cn/uploads/allimg/c240102/1F4203X244030-5VV.jpg",
+      "https://oss.sishuge.cn/uploads/allimg/c240102/1F4203X305030-A311.jpg",
+      "https://oss.sishuge.cn/uploads/allimg/c240102/1F4203X3A140-I437.jpg"
+    ]
+  },
+  "model": {
+    "G": "甲乙丙丁戊己庚辛壬癸",
+    "B": "子丑寅卯辰巳午未申酉戌亥",
+    "L": [
+      2,
+      4,
+      5,
+      7,
+      5,
+      7,
+      8,
+      10,
+      11,
+      1
+    ],
+    "reference": "2071–2081固定探原表；83重复日行去重60日、按干上子至亥的12位置映射D；不是指南或玉钥匙全盘原文",
+    "states": 720,
+    "archive_rows": 83,
+    "ding_branch": "B[(日支序−干序+3) mod12]；旬首甲所在支必阳，丁偏移3必阴",
+    "ding_initial": [
+      "乙丑D7",
+      "丁卯D0",
+      "丁卯D6",
+      "戊辰D11",
+      "己巳D8",
+      "己巳D11",
+      "辛未D8",
+      "癸酉D6",
+      "乙亥D1",
+      "乙亥D9",
+      "丙子D10",
+      "丁丑D0",
+      "戊寅D4",
+      "戊寅D10",
+      "己卯D11",
+      "辛巳D10",
+      "壬午D1",
+      "癸未D0",
+      "乙酉D1",
+      "乙酉D7",
+      "丙戌D1",
+      "丙戌D9",
+      "丁亥D0",
+      "己丑D6",
+      "己丑D10",
+      "辛卯D4",
+      "辛卯D10",
+      "壬辰D0",
+      "甲午D7",
+      "乙未D1",
+      "丙申D1",
+      "丙申D4",
+      "丁酉D0",
+      "丁酉D2",
+      "辛丑D4",
+      "癸卯D3",
+      "癸卯D4",
+      "乙巳D1",
+      "乙巳D3",
+      "丁未D0",
+      "己酉D5",
+      "辛亥D4",
+      "辛亥D8",
+      "壬子D4",
+      "壬子D8",
+      "癸丑D6",
+      "丙辰D0",
+      "丙辰D6",
+      "丁巳D0",
+      "丁巳D5",
+      "丁巳D6",
+      "戊午D0",
+      "己未D5",
+      "己未D6",
+      "庚申D9",
+      "辛酉D8",
+      "壬戌D6",
+      "壬戌D9",
+      "癸亥D6",
+      "癸亥D9"
+    ],
+    "ding_any_count": 166,
+    "water_rows": [
+      [
+        "甲子D4",
+        "辰申子",
+        "卯"
+      ],
+      [
+        "戊辰D4",
+        "子辰申",
+        "卯"
+      ],
+      [
+        "戊辰D8",
+        "子申辰",
+        "卯"
+      ],
+      [
+        "庚午D4",
+        "辰申子",
+        "卯"
+      ],
+      [
+        "庚午D8",
+        "子申辰",
+        "卯"
+      ],
+      [
+        "壬申D8",
+        "子申辰",
+        "卯"
+      ],
+      [
+        "丙子D8",
+        "申辰子",
+        "丑"
+      ],
+      [
+        "庚辰D4",
+        "辰申子",
+        "丑"
+      ],
+      [
+        "庚辰D8",
+        "子申辰",
+        "丑"
+      ],
+      [
+        "甲申D4",
+        "辰申子",
+        "亥"
+      ],
+      [
+        "甲申D8",
+        "子申辰",
+        "亥"
+      ],
+      [
+        "乙酉D4",
+        "申子辰",
+        "亥"
+      ],
+      [
+        "戊子D4",
+        "辰申子",
+        "亥"
+      ],
+      [
+        "庚寅D4",
+        "辰申子",
+        "亥"
+      ],
+      [
+        "庚寅D8",
+        "子申辰",
+        "亥"
+      ],
+      [
+        "壬辰D8",
+        "子申辰",
+        "亥"
+      ],
+      [
+        "丙申D8",
+        "子申辰",
+        "酉"
+      ],
+      [
+        "庚子D4",
+        "辰申子",
+        "酉"
+      ],
+      [
+        "庚子D8",
+        "子申辰",
+        "酉"
+      ],
+      [
+        "甲辰D4",
+        "申子辰",
+        "未"
+      ],
+      [
+        "甲辰D8",
+        "子申辰",
+        "未"
+      ],
+      [
+        "戊申D4",
+        "辰申子",
+        "未"
+      ],
+      [
+        "戊申D8",
+        "子申辰",
+        "未"
+      ],
+      [
+        "庚戌D4",
+        "辰申子",
+        "未"
+      ],
+      [
+        "庚戌D8",
+        "子申辰",
+        "未"
+      ],
+      [
+        "丙辰D8",
+        "子申辰",
+        "巳"
+      ],
+      [
+        "庚申D4",
+        "辰申子",
+        "巳"
+      ],
+      [
+        "庚申D8",
+        "子申辰",
+        "巳"
+      ]
+    ],
+    "counts": {
+      "ding_only": 60,
+      "water_only": 28,
+      "both": 0,
+      "neither": 632
+    },
+    "water_delta": {
+      "4": 13,
+      "8": 15
+    },
+    "water_predicate": "初中末为申子辰三支各一次；不另行设合化成功、旺衰、季节条件",
+    "direction": "D4/D8仅普通十二位移正反标签，不认定古文润下顺逆唯一释义",
+    "algebra": "旬丁在阴支，申子辰均阳支，故完整三传水局与任一传旬丁在该定义下不相交；60/28/166为特定参考表计数而非数学普适常数或预测率"
+  },
+  "limits": [
+    "预览可辨9面，未认证国图实物号、影印底本或整本年代。12册与现代1册、175双面为不同计量层，不证明多个独立古本。",
+    "丁解释有平行文图证，不推出指南当校何字，不定玉钥匙、口诀纂、指南传承方向。",
+    "旧研究曾见1925原页，本轮截图失败；疑字不升级为图证，不自动覆盖原录。",
+    "书目去重未全库完成，新增一条指南比较研究外证WIT5716，来源作品关系明确非指南原影，不新建独立实体。",
+    "JS已实际两轮读取11份档并枚举720；仓内Python入口本轮未执行；不测天气预测效验。原NEXT、189 OPEN/P0、第三书及生产冻结不变。"
+  ]
+}
