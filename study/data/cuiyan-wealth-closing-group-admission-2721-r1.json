@@ -1,0 +1,4083 @@
+{
+  "schema": "DALIUREN-CUIYAN-WEALTH-CLOSING-GROUP-ADMISSION-R1",
+  "session": 2721,
+  "date": "2026-12-26",
+  "baseline_commit": "1bb4623a1b4fce2df411d6787eb31778b840bb28",
+  "report_path": "study/SESSION-2721-D8-CUIYAN-WEALTH-CLOSING-GROUP-ADMISSION-R1.md",
+  "prior_inputs": {
+    "R0644": {
+      "path": "study/SESSION-0644-GUIDE-VOL3-OFFICIAL-REVIEW-AND-P15-WEALTH-R1.md",
+      "sha256": "95967426b7f7e459a29ec3e688dfecb5427d7cfadd08d97613af6f38903d08a5",
+      "kind": "markdown"
+    },
+    "R2642": {
+      "path": "study/SESSION-2642-D8-HUANG-HU-FUYIN-PRIORITY-AND-MUTUAL-PUNISHMENT-R1.md",
+      "sha256": "b826592e0dddecb06da1e98474815ffa1d5796508a09d3865540a000df1e12c7",
+      "kind": "markdown"
+    },
+    "R1517": {
+      "path": "study/SESSION-1517-JIYINGQIAN-BINGYIN-D4-XUN-END-AND-DEATH-STATES-R1.md",
+      "sha256": "735df1feeb1d172fe490f33e91cbf49d2639960faaa637c44dc86f620fb8ed34",
+      "kind": "markdown"
+    },
+    "R1529": {
+      "path": "study/SESSION-1529-JIYINGQIAN-DINGMAO-D2-D1-WEALTH-STEM-AND-UNRESOLVED-R1.md",
+      "sha256": "e9dc5d41575b91cdd3013205981842294cfcecd98561faad8b31cb17faca3aa7",
+      "kind": "markdown"
+    },
+    "C1": {
+      "path": "study/JINZHEN-C1-RULE-INDEX-R1.json",
+      "sha256": "df302cac1b5942640ecfbc1c8f4421f4fb746961126ba50bde89da73f37c8de3",
+      "kind": "json"
+    },
+    "C2": {
+      "path": "study/JINZHEN-C2-RULE-INDEX-DELTA-R1.json",
+      "sha256": "f592007241f040aae21c8853fabb8038c71325131f54e2830a0e78b0e17c1b3b",
+      "kind": "json"
+    },
+    "R2664": {
+      "path": "study/SESSION-2664-D8-TRANSMISSION-CONTROL-CHAINS-AND-ENDPOINT-SCOPE-R1.md",
+      "sha256": "e8dfea0f4fb3b0faa2c65c97cd3df3be93f55338d3f99e3057dbd49fe935bb1a",
+      "kind": "markdown"
+    },
+    "R0645": {
+      "path": "study/SESSION-0645-GUIDE-VOL3-WEALTH-REVIEW-AND-PP15-16-TRADE-R1.md",
+      "sha256": "4a009473d40d31fc830676793ea7dd78d5008855b25bbf2cca1c7d434a5e619f",
+      "kind": "markdown"
+    },
+    "P2714": {
+      "path": "study/data/wealth-ghost-cross-section-role-audit-2714-r1.json",
+      "sha256": "8deadbec84d823e4990799a3522a758fc18b8b3b28d038f8b9befde7496a0124",
+      "kind": "json"
+    },
+    "P2716": {
+      "path": "study/data/cuiyan-volume10-alignment-and-reuse-2716-r1.json",
+      "sha256": "0a37f785e9979273f3d51c7724d66725b0768f3cbc0094c04cb1130a0509e8ea",
+      "kind": "json"
+    },
+    "P2720": {
+      "path": "study/data/cuiyan-initial-wealth-final-ke-admission-2720-r1.json",
+      "sha256": "7bd049d8545201e4e926268de146fd112e6fa710dde18a3910993093b5206b7e",
+      "kind": "json"
+    },
+    "TEXT_HELPER": {
+      "path": "study/research/absolute-wealth-window-admission-2718-r1.py",
+      "sha256": "ddf9f86de256200b916aa5e84b10d97b50248bf88a6189e3c972560e200e23aa",
+      "kind": "python"
+    }
+  },
+  "source_evidence": {
+    "cuiyan_001h": {
+      "url": "https://www.001h.cn/dianji/%E5%85%AD%E5%A3%AC%E7%B2%B9%E8%A8%80/%E5%8D%B7%E5%8D%81-%E6%8C%87%E5%8D%97%E6%B1%87%E7%AC%BA%E4%BA%8C/",
+      "snapshot": {
+        "sha256": "24777f8d2a15f586e6c82ce2cb85856fdacf7f512e43a61b3309d13f673ece7c",
+        "utf8_bytes": 109260
+      },
+      "paragraph_count": 118,
+      "access_mode": "REUSED_FIXED_SNAPSHOT_NO_NEW_HTTP_REQUEST",
+      "evidence_grade": "ELECTRONIC_TRANSCRIPTION_OR_MODERN_LAYER_EDITION_UNBOUND"
+    },
+    "cuiyan_libokang": {
+      "url": "https://libokang.com/zh-hans/classics/liuren/essential-words-on-liuren/",
+      "snapshot": {
+        "sha256": "dccd2ce66a302e4dfd7eacb029075a14ebe7d5addeddd30527d09bb3007501ef",
+        "utf8_bytes": 731024
+      },
+      "paragraph_count": 1262,
+      "access_mode": "REUSED_FIXED_SNAPSHOT_NO_NEW_HTTP_REQUEST",
+      "evidence_grade": "ELECTRONIC_TRANSCRIPTION_OR_MODERN_LAYER_EDITION_UNBOUND"
+    }
+  },
+  "windows": [
+    {
+      "id": "W01",
+      "source_id": "cuiyan_001h",
+      "paragraph_ordinal": 44,
+      "paragraph_ordinal_basis": "ONE_BASED_ALL_P_ELEMENTS",
+      "class": null,
+      "article_paragraph_ordinal": 42,
+      "class_paragraph_ordinal": null,
+      "paragraph_raw_codepoints": 33,
+      "paragraph_raw_utf8_bytes": 97,
+      "paragraph_raw_sha256": "8b9f59e43ba95f26397c1640aa0522734891457cd30c8863c2569cc043bd8440",
+      "paragraph_trimmed_codepoints": 32,
+      "paragraph_trimmed_utf8_bytes": 96,
+      "paragraph_trimmed_sha256": "e28cb5d5d1d51b12e2e2182708d4fdcecb295de44d6b5ff9731002cf86ce4dbb",
+      "trimmed_prefix_codepoints": 0,
+      "trimmed_suffix_codepoints": 1,
+      "span": [
+        0,
+        32
+      ],
+      "span_basis": "ZERO_BASED_HALF_OPEN_CODEPOINTS_ON_STRIPPED_PARAGRAPH",
+      "codepoints": 32,
+      "utf8_bytes": 96,
+      "window_sha256": "e28cb5d5d1d51b12e2e2182708d4fdcecb295de44d6b5ff9731002cf86ce4dbb",
+      "layer": "ORIGINAL_ELECTRONIC_TEXT",
+      "literal": "罗网杜传空费力，闭口昴星皆不成，三奇六仪荣枯木，成期须交末传推。",
+      "scope": "CURRENT_ORIGINAL_BODY"
+    },
+    {
+      "id": "W02",
+      "source_id": "cuiyan_001h",
+      "paragraph_ordinal": 45,
+      "paragraph_ordinal_basis": "ONE_BASED_ALL_P_ELEMENTS",
+      "class": null,
+      "article_paragraph_ordinal": 43,
+      "class_paragraph_ordinal": null,
+      "paragraph_raw_codepoints": 102,
+      "paragraph_raw_utf8_bytes": 304,
+      "paragraph_raw_sha256": "3f3582bd455a493daef2205f187c7161b3a41c3d745a6929bc2a51718c75b722",
+      "paragraph_trimmed_codepoints": 101,
+      "paragraph_trimmed_utf8_bytes": 303,
+      "paragraph_trimmed_sha256": "9e5dc614c97c9cdd295d80997054bdd05b305ed68ea34aa5ed18d35a25585f8d",
+      "trimmed_prefix_codepoints": 0,
+      "trimmed_suffix_codepoints": 1,
+      "span": [
+        0,
+        101
+      ],
+      "span_basis": "ZERO_BASED_HALF_OPEN_CODEPOINTS_ON_STRIPPED_PARAGRAPH",
+      "codepoints": 101,
+      "utf8_bytes": 303,
+      "window_sha256": "9e5dc614c97c9cdd295d80997054bdd05b305ed68ea34aa5ed18d35a25585f8d",
+      "layer": "ORIGINAL_ELECTRONIC_TEXT",
+      "literal": "罗网详孕产门。杜传，谓自信课中，初中自刑，传行杜塞者。财作闭口，求财难得。如丙寅丁卯日，以酉为财，酉遁干癸是也。昴星，见婚姻门。三奇见仕宦门。六仪，见考试门。成期末传害合评者，谓要在末传合处定其定期也。",
+      "scope": "CURRENT_ORIGINAL_BODY"
+    },
+    {
+      "id": "W03",
+      "source_id": "cuiyan_001h",
+      "paragraph_ordinal": 46,
+      "paragraph_ordinal_basis": "ONE_BASED_ALL_P_ELEMENTS",
+      "class": null,
+      "article_paragraph_ordinal": 44,
+      "class_paragraph_ordinal": null,
+      "paragraph_raw_codepoints": 270,
+      "paragraph_raw_utf8_bytes": 808,
+      "paragraph_raw_sha256": "5f34bdb9d939000e3e97536a201a255b0f3f24d88df37013b048d1ab9b30c2c9",
+      "paragraph_trimmed_codepoints": 269,
+      "paragraph_trimmed_utf8_bytes": 807,
+      "paragraph_trimmed_sha256": "a83fa2d62feebbd27bc740b24cc46bf5aabec8087442fd830d7a504451053c11",
+      "trimmed_prefix_codepoints": 0,
+      "trimmed_suffix_codepoints": 1,
+      "span": [
+        0,
+        269
+      ],
+      "span_basis": "ZERO_BASED_HALF_OPEN_CODEPOINTS_ON_STRIPPED_PARAGRAPH",
+      "codepoints": 269,
+      "utf8_bytes": 807,
+      "window_sha256": "a83fa2d62feebbd27bc740b24cc46bf5aabec8087442fd830d7a504451053c11",
+      "layer": "ORIGINAL_ELECTRONIC_TEXT",
+      "literal": "凡占求财所得之数，以甲己子午九断之，以财及相因乘除。旺则相因倍进，相则就上下本数计。休则但取盘之本数。死囚则减上盘成数之半。然究宜专用天盘为准，如甲子则九九八十一，此本数也。旺则加倍，双大数旺，取于其另数如支。如甲子春占为九十两九钱，双件定取财爻五行断之。水一火二也。生数为锭，成数为件。如水一锭六件。亦以衰旺加减。数目财爻支上测，旺多衰少半中看。年为万数，月为千数，日百辰十。笄艮七数为一筒，四足八数为一兽，飞禽五数为一只，算人十数为一人，旺相相乘相倍说，休之本数空愁半。死依本数还减半，孤神十分减空恨，刑冲破达十减七，支干定数本先天。",
+      "scope": "CURRENT_ORIGINAL_BODY"
+    },
+    {
+      "id": "W04",
+      "source_id": "cuiyan_001h",
+      "paragraph_ordinal": 47,
+      "paragraph_ordinal_basis": "ONE_BASED_ALL_P_ELEMENTS",
+      "class": null,
+      "article_paragraph_ordinal": 45,
+      "class_paragraph_ordinal": null,
+      "paragraph_raw_codepoints": 32,
+      "paragraph_raw_utf8_bytes": 94,
+      "paragraph_raw_sha256": "86fe1b289de80a68e84e3030bec403abd6e596c12593cecdfeb08cea000cd0ed",
+      "paragraph_trimmed_codepoints": 31,
+      "paragraph_trimmed_utf8_bytes": 93,
+      "paragraph_trimmed_sha256": "7392ee910e732b549d0f163b95752f01c41cb9b51e78036044a962ee2094c091",
+      "trimmed_prefix_codepoints": 0,
+      "trimmed_suffix_codepoints": 1,
+      "span": [
+        0,
+        31
+      ],
+      "span_basis": "ZERO_BASED_HALF_OPEN_CODEPOINTS_ON_STRIPPED_PARAGRAPH",
+      "codepoints": 31,
+      "utf8_bytes": 93,
+      "window_sha256": "7392ee910e732b549d0f163b95752f01c41cb9b51e78036044a962ee2094c091",
+      "layer": "ORIGINAL_ELECTRONIC_TEXT",
+      "literal": "凡财弱身强，以旺地之日月为得财。若财强身弱，以身旺之日月为得。",
+      "scope": "CURRENT_ORIGINAL_BODY"
+    },
+    {
+      "id": "W05",
+      "source_id": "cuiyan_001h",
+      "paragraph_ordinal": 48,
+      "paragraph_ordinal_basis": "ONE_BASED_ALL_P_ELEMENTS",
+      "class": null,
+      "article_paragraph_ordinal": 46,
+      "class_paragraph_ordinal": null,
+      "paragraph_raw_codepoints": 206,
+      "paragraph_raw_utf8_bytes": 616,
+      "paragraph_raw_sha256": "2c049560e4ca56e7c00d01e5bf0354a3348bf19970f36bf4a006f1fd3727ec2e",
+      "paragraph_trimmed_codepoints": 205,
+      "paragraph_trimmed_utf8_bytes": 615,
+      "paragraph_trimmed_sha256": "cab8f6a6a913f5aa1cf91cd593babd0f8ba290033d3761f8907ff6ae17ff5f05",
+      "trimmed_prefix_codepoints": 0,
+      "trimmed_suffix_codepoints": 1,
+      "span": [
+        0,
+        205
+      ],
+      "span_basis": "ZERO_BASED_HALF_OPEN_CODEPOINTS_ON_STRIPPED_PARAGRAPH",
+      "codepoints": 205,
+      "utf8_bytes": 615,
+      "window_sha256": "cab8f6a6a913f5aa1cf91cd593babd0f8ba290033d3761f8907ff6ae17ff5f05",
+      "layer": "ORIGINAL_ELECTRONIC_TEXT",
+      "literal": "凡财神无气无伤，且见于三传中者，其迟速以传以次第为早晚。在初传必速，旺则尤速。相稍迟，死囚休更迟。中末次之，若归日干上，必主速。故曰速中有迟，迟中有速也。凡类神不入传在间处者，则看发用。法以年月日时候分应也。又龙上所遁之干，若为年月日时克者为真财。三传递克为克己财，名网鱼。干支俱取递克，凡财爻及龙所乘，孟为新财，仲为半新，季为旧财也。又临来年太岁为旧财，旧事来年已见。孟为四季之首，故主新，季则归墓，则旧矣。",
+      "scope": "CURRENT_ORIGINAL_BODY"
+    },
+    {
+      "id": "W06",
+      "source_id": "cuiyan_libokang",
+      "paragraph_ordinal": 883,
+      "paragraph_ordinal_basis": "ONE_BASED_ALL_P_ELEMENTS",
+      "class": "o",
+      "article_paragraph_ordinal": null,
+      "class_paragraph_ordinal": 440,
+      "paragraph_raw_codepoints": 133,
+      "paragraph_raw_utf8_bytes": 399,
+      "paragraph_raw_sha256": "b432e537160e2301cddb7acfacf190be9218ee1f050fff8257bf1efacd027dd9",
+      "paragraph_trimmed_codepoints": 133,
+      "paragraph_trimmed_utf8_bytes": 399,
+      "paragraph_trimmed_sha256": "b432e537160e2301cddb7acfacf190be9218ee1f050fff8257bf1efacd027dd9",
+      "trimmed_prefix_codepoints": 0,
+      "trimmed_suffix_codepoints": 0,
+      "span": [
+        0,
+        133
+      ],
+      "span_basis": "ZERO_BASED_HALF_OPEN_CODEPOINTS_ON_STRIPPED_PARAGRAPH",
+      "codepoints": 133,
+      "utf8_bytes": 399,
+      "window_sha256": "b432e537160e2301cddb7acfacf190be9218ee1f050fff8257bf1efacd027dd9",
+      "layer": "ORIGINAL_ELECTRONIC_TEXT",
+      "literal": "罗网杜传空费力，闭口昴星皆不成，三奇六仪荣枯木，成期须交末传推。罗网详孕产门。杜传，谓自信课中，初中自刑，传行杜塞者。财作闭口，求财难得。如丙寅丁卯日，以酉为财，酉遁干癸是也。昴星，见婚姻门。三奇见仕宦门。六仪，见考试门。成期末传害合评者，谓要在末传合处定其定期也。",
+      "scope": "CURRENT_ORIGINAL_BODY"
+    },
+    {
+      "id": "W07",
+      "source_id": "cuiyan_libokang",
+      "paragraph_ordinal": 885,
+      "paragraph_ordinal_basis": "ONE_BASED_ALL_P_ELEMENTS",
+      "class": "o",
+      "article_paragraph_ordinal": null,
+      "class_paragraph_ordinal": 441,
+      "paragraph_raw_codepoints": 158,
+      "paragraph_raw_utf8_bytes": 474,
+      "paragraph_raw_sha256": "a922655243f526e6f78edc49314fe6ac901c6b3fe87cd66c31648410cedece0d",
+      "paragraph_trimmed_codepoints": 158,
+      "paragraph_trimmed_utf8_bytes": 474,
+      "paragraph_trimmed_sha256": "a922655243f526e6f78edc49314fe6ac901c6b3fe87cd66c31648410cedece0d",
+      "trimmed_prefix_codepoints": 0,
+      "trimmed_suffix_codepoints": 0,
+      "span": [
+        0,
+        158
+      ],
+      "span_basis": "ZERO_BASED_HALF_OPEN_CODEPOINTS_ON_STRIPPED_PARAGRAPH",
+      "codepoints": 158,
+      "utf8_bytes": 474,
+      "window_sha256": "a922655243f526e6f78edc49314fe6ac901c6b3fe87cd66c31648410cedece0d",
+      "layer": "ORIGINAL_ELECTRONIC_TEXT",
+      "literal": "凡占求财所得之数，以甲己子午九断之，以财及相因乘除。旺则相因倍进，相则就上下本数计。休则但取盘之本数。死囚则减上盘成数之半。然究宜专用天盘为准，如甲子则九九八十一，此本数也。旺则加倍，双大数旺，取于其另数如支。如甲子春占为九十两九钱，双件定取财爻五行断之。水一火二也。生数为锭，成数为件。如水一锭六件。亦以衰旺加减。",
+      "scope": "CURRENT_ORIGINAL_BODY"
+    },
+    {
+      "id": "W08",
+      "source_id": "cuiyan_libokang",
+      "paragraph_ordinal": 887,
+      "paragraph_ordinal_basis": "ONE_BASED_ALL_P_ELEMENTS",
+      "class": "o",
+      "article_paragraph_ordinal": null,
+      "class_paragraph_ordinal": 442,
+      "paragraph_raw_codepoints": 111,
+      "paragraph_raw_utf8_bytes": 333,
+      "paragraph_raw_sha256": "069f4750e1ab2eb17247afe568c219ba4aff827d67bb0fce364b232d3ec00390",
+      "paragraph_trimmed_codepoints": 111,
+      "paragraph_trimmed_utf8_bytes": 333,
+      "paragraph_trimmed_sha256": "069f4750e1ab2eb17247afe568c219ba4aff827d67bb0fce364b232d3ec00390",
+      "trimmed_prefix_codepoints": 0,
+      "trimmed_suffix_codepoints": 0,
+      "span": [
+        0,
+        111
+      ],
+      "span_basis": "ZERO_BASED_HALF_OPEN_CODEPOINTS_ON_STRIPPED_PARAGRAPH",
+      "codepoints": 111,
+      "utf8_bytes": 333,
+      "window_sha256": "069f4750e1ab2eb17247afe568c219ba4aff827d67bb0fce364b232d3ec00390",
+      "layer": "ORIGINAL_ELECTRONIC_TEXT",
+      "literal": "数目财爻支上测，旺多衰少半中看。年为万数，月为千数，日百辰十。笄艮七数为一筒，四足八数为一兽，飞禽五数为一只，算人十数为一人，旺相相乘相倍说，休之本数空愁半。死依本数还减半，孤神十分减空恨，刑冲破达十减七，支干定数本先天。",
+      "scope": "CURRENT_ORIGINAL_BODY"
+    },
+    {
+      "id": "W09",
+      "source_id": "cuiyan_libokang",
+      "paragraph_ordinal": 889,
+      "paragraph_ordinal_basis": "ONE_BASED_ALL_P_ELEMENTS",
+      "class": "o",
+      "article_paragraph_ordinal": null,
+      "class_paragraph_ordinal": 443,
+      "paragraph_raw_codepoints": 236,
+      "paragraph_raw_utf8_bytes": 708,
+      "paragraph_raw_sha256": "c44e7c6690ee00c289b3e90890bf2667140797d0ac7b01d965cf0ce8f6d503c2",
+      "paragraph_trimmed_codepoints": 236,
+      "paragraph_trimmed_utf8_bytes": 708,
+      "paragraph_trimmed_sha256": "c44e7c6690ee00c289b3e90890bf2667140797d0ac7b01d965cf0ce8f6d503c2",
+      "trimmed_prefix_codepoints": 0,
+      "trimmed_suffix_codepoints": 0,
+      "span": [
+        0,
+        236
+      ],
+      "span_basis": "ZERO_BASED_HALF_OPEN_CODEPOINTS_ON_STRIPPED_PARAGRAPH",
+      "codepoints": 236,
+      "utf8_bytes": 708,
+      "window_sha256": "c44e7c6690ee00c289b3e90890bf2667140797d0ac7b01d965cf0ce8f6d503c2",
+      "layer": "ORIGINAL_ELECTRONIC_TEXT",
+      "literal": "凡财弱身强，以旺地之日月为得财。若财强身弱，以身旺之日月为得。凡财神无气无伤，且见于三传中者，其迟速以传以次第为早晚。在初传必速，旺则尤速。相稍迟，死囚休更迟。中末次之，若归日干上，必主速。故曰速中有迟，迟中有速也。凡类神不入传在间处者，则看发用。法以年月日时候分应也。又龙上所遁之干，若为年月日时克者为真财。三传递克为克己财，名网鱼。干支俱取递克，凡财爻及龙所乘，孟为新财，仲为半新，季为旧财也。又临来年太岁为旧财，旧事来年已见。孟为四季之首，故主新，季则归墓，则旧矣。",
+      "scope": "CURRENT_ORIGINAL_BODY"
+    },
+    {
+      "source_id": "cuiyan_libokang",
+      "paragraph_ordinal": 884,
+      "paragraph_ordinal_basis": "ONE_BASED_ALL_P_ELEMENTS",
+      "class": "t",
+      "article_paragraph_ordinal": null,
+      "class_paragraph_ordinal": 440,
+      "paragraph_raw_codepoints": 201,
+      "paragraph_raw_utf8_bytes": 603,
+      "paragraph_raw_sha256": "bb5c0e27408e5f38b6a4fa758dac8456cc71c7c70c49d6215ae4352665129575",
+      "paragraph_trimmed_codepoints": 201,
+      "paragraph_trimmed_utf8_bytes": 603,
+      "paragraph_trimmed_sha256": "bb5c0e27408e5f38b6a4fa758dac8456cc71c7c70c49d6215ae4352665129575",
+      "trimmed_prefix_codepoints": 0,
+      "trimmed_suffix_codepoints": 0,
+      "layer": "MODERN_COMPARISON_ONLY",
+      "id": "W10",
+      "span": [
+        0,
+        201
+      ],
+      "span_basis": "ZERO_BASED_HALF_OPEN_CODEPOINTS_ON_STRIPPED_PARAGRAPH",
+      "codepoints": 201,
+      "window_sha256": "bb5c0e27408e5f38b6a4fa758dac8456cc71c7c70c49d6215ae4352665129575",
+      "scope": "NOT_ORIGINAL_INPUT"
+    },
+    {
+      "source_id": "cuiyan_libokang",
+      "paragraph_ordinal": 886,
+      "paragraph_ordinal_basis": "ONE_BASED_ALL_P_ELEMENTS",
+      "class": "t",
+      "article_paragraph_ordinal": null,
+      "class_paragraph_ordinal": 441,
+      "paragraph_raw_codepoints": 260,
+      "paragraph_raw_utf8_bytes": 780,
+      "paragraph_raw_sha256": "b407da4508a4e7c22b7d41c82ae2a24285b92c14b7914181624a58bc1f8e5a35",
+      "paragraph_trimmed_codepoints": 260,
+      "paragraph_trimmed_utf8_bytes": 780,
+      "paragraph_trimmed_sha256": "b407da4508a4e7c22b7d41c82ae2a24285b92c14b7914181624a58bc1f8e5a35",
+      "trimmed_prefix_codepoints": 0,
+      "trimmed_suffix_codepoints": 0,
+      "layer": "MODERN_COMPARISON_ONLY",
+      "id": "W11",
+      "span": [
+        0,
+        260
+      ],
+      "span_basis": "ZERO_BASED_HALF_OPEN_CODEPOINTS_ON_STRIPPED_PARAGRAPH",
+      "codepoints": 260,
+      "window_sha256": "b407da4508a4e7c22b7d41c82ae2a24285b92c14b7914181624a58bc1f8e5a35",
+      "scope": "NOT_ORIGINAL_INPUT"
+    },
+    {
+      "source_id": "cuiyan_libokang",
+      "paragraph_ordinal": 888,
+      "paragraph_ordinal_basis": "ONE_BASED_ALL_P_ELEMENTS",
+      "class": "t",
+      "article_paragraph_ordinal": null,
+      "class_paragraph_ordinal": 442,
+      "paragraph_raw_codepoints": 206,
+      "paragraph_raw_utf8_bytes": 618,
+      "paragraph_raw_sha256": "79f17566260d5bcc776454c0a5b2d4d734e1b8d25cb6fd8590a6512959ecbc9a",
+      "paragraph_trimmed_codepoints": 206,
+      "paragraph_trimmed_utf8_bytes": 618,
+      "paragraph_trimmed_sha256": "79f17566260d5bcc776454c0a5b2d4d734e1b8d25cb6fd8590a6512959ecbc9a",
+      "trimmed_prefix_codepoints": 0,
+      "trimmed_suffix_codepoints": 0,
+      "layer": "MODERN_COMPARISON_ONLY",
+      "id": "W12",
+      "span": [
+        0,
+        206
+      ],
+      "span_basis": "ZERO_BASED_HALF_OPEN_CODEPOINTS_ON_STRIPPED_PARAGRAPH",
+      "codepoints": 206,
+      "window_sha256": "79f17566260d5bcc776454c0a5b2d4d734e1b8d25cb6fd8590a6512959ecbc9a",
+      "scope": "NOT_ORIGINAL_INPUT"
+    },
+    {
+      "source_id": "cuiyan_libokang",
+      "paragraph_ordinal": 890,
+      "paragraph_ordinal_basis": "ONE_BASED_ALL_P_ELEMENTS",
+      "class": "t",
+      "article_paragraph_ordinal": null,
+      "class_paragraph_ordinal": 443,
+      "paragraph_raw_codepoints": 348,
+      "paragraph_raw_utf8_bytes": 1044,
+      "paragraph_raw_sha256": "1b5a0ed16543bd4bfa483829686ffe4daaaa68101c026ef7ffae14fcc9d4367a",
+      "paragraph_trimmed_codepoints": 348,
+      "paragraph_trimmed_utf8_bytes": 1044,
+      "paragraph_trimmed_sha256": "1b5a0ed16543bd4bfa483829686ffe4daaaa68101c026ef7ffae14fcc9d4367a",
+      "trimmed_prefix_codepoints": 0,
+      "trimmed_suffix_codepoints": 0,
+      "layer": "MODERN_COMPARISON_ONLY",
+      "id": "W13",
+      "span": [
+        0,
+        348
+      ],
+      "span_basis": "ZERO_BASED_HALF_OPEN_CODEPOINTS_ON_STRIPPED_PARAGRAPH",
+      "codepoints": 348,
+      "window_sha256": "1b5a0ed16543bd4bfa483829686ffe4daaaa68101c026ef7ffae14fcc9d4367a",
+      "scope": "NOT_ORIGINAL_INPUT"
+    },
+    {
+      "id": "W14",
+      "source_id": "cuiyan_libokang",
+      "paragraph_ordinal": 749,
+      "paragraph_ordinal_basis": "ONE_BASED_ALL_P_ELEMENTS",
+      "class": "o",
+      "article_paragraph_ordinal": null,
+      "class_paragraph_ordinal": 373,
+      "paragraph_raw_sha256": "8e30a8202726b12802971207e383bb1022f9f34f6fbb8770f721bf276e8061ed",
+      "paragraph_trimmed_sha256": "8e30a8202726b12802971207e383bb1022f9f34f6fbb8770f721bf276e8061ed",
+      "paragraph_trimmed_codepoints": 179,
+      "span": [
+        128,
+        179
+      ],
+      "span_basis": "ZERO_BASED_HALF_OPEN_CODEPOINTS_ON_STRIPPED_PARAGRAPH",
+      "codepoints": 51,
+      "window_sha256": "b31b5fe7bcb108e3527972f20e7e9a085e08d483404366c62346f2c2eded4a7e",
+      "layer": "ORIGINAL_CROSS_REFERENCE_ONLY",
+      "scope": "DEFINITION_DEPENDENCY_NOT_CURRENT_BODY",
+      "literal": "干前一位为天罗，支前一位为地网，干支上乘罗网，主难产。如值空亡，或年命上有神冲破者，名破罗破网，可免。"
+    },
+    {
+      "id": "W15",
+      "source_id": "cuiyan_libokang",
+      "paragraph_ordinal": 737,
+      "paragraph_ordinal_basis": "ONE_BASED_ALL_P_ELEMENTS",
+      "class": "o",
+      "article_paragraph_ordinal": null,
+      "class_paragraph_ordinal": 367,
+      "paragraph_raw_sha256": "1da8b76cde4d06ed2d9503d6107ce5e08aab5580236869abbbc46c1a6402309f",
+      "paragraph_trimmed_sha256": "1da8b76cde4d06ed2d9503d6107ce5e08aab5580236869abbbc46c1a6402309f",
+      "paragraph_trimmed_codepoints": 198,
+      "span": [
+        32,
+        52
+      ],
+      "span_basis": "ZERO_BASED_HALF_OPEN_CODEPOINTS_ON_STRIPPED_PARAGRAPH",
+      "codepoints": 20,
+      "window_sha256": "fe40bb4d812e22c6d915f1a1f02d1d57a39c1f197f0eca0dfdb9409053ee60fe",
+      "layer": "ORIGINAL_CROSS_REFERENCE_ONLY",
+      "scope": "DEFINITION_DEPENDENCY_NOT_CURRENT_BODY",
+      "literal": "四课无遥，取昴星上下神为用，故婚姻必舛。"
+    },
+    {
+      "id": "W16",
+      "source_id": "cuiyan_libokang",
+      "paragraph_ordinal": 827,
+      "paragraph_ordinal_basis": "ONE_BASED_ALL_P_ELEMENTS",
+      "class": "o",
+      "article_paragraph_ordinal": null,
+      "class_paragraph_ordinal": 412,
+      "paragraph_raw_sha256": "b7c7a201af13dfc57dee1a698ce8e3d763faea7ed7c3d62e04d19107b2b9a649",
+      "paragraph_trimmed_sha256": "b7c7a201af13dfc57dee1a698ce8e3d763faea7ed7c3d62e04d19107b2b9a649",
+      "paragraph_trimmed_codepoints": 64,
+      "span": [
+        0,
+        64
+      ],
+      "span_basis": "ZERO_BASED_HALF_OPEN_CODEPOINTS_ON_STRIPPED_PARAGRAPH",
+      "codepoints": 64,
+      "window_sha256": "b7c7a201af13dfc57dee1a698ce8e3d763faea7ed7c3d62e04d19107b2b9a649",
+      "layer": "ORIGINAL_CROSS_REFERENCE_ONLY",
+      "scope": "DEFINITION_DEPENDENCY_NOT_CURRENT_BODY",
+      "literal": "三奇入传，谓甲子甲戌旬丑为奇之类是也。更三传亥子丑为联珠。三奇乙丙丁为天上三奇，甲戊庚为地下三奇也。如值此神入传，主有异政超擢。"
+    },
+    {
+      "id": "W17",
+      "source_id": "cuiyan_libokang",
+      "paragraph_ordinal": 783,
+      "paragraph_ordinal_basis": "ONE_BASED_ALL_P_ELEMENTS",
+      "class": "o",
+      "article_paragraph_ordinal": null,
+      "class_paragraph_ordinal": 390,
+      "paragraph_raw_sha256": "b2c209a3b67664cc0bb827308e17b2e2e94f3fcbd9847a6a575bebed83c0ce4e",
+      "paragraph_trimmed_sha256": "b2c209a3b67664cc0bb827308e17b2e2e94f3fcbd9847a6a575bebed83c0ce4e",
+      "paragraph_trimmed_codepoints": 186,
+      "span": [
+        119,
+        143
+      ],
+      "span_basis": "ZERO_BASED_HALF_OPEN_CODEPOINTS_ON_STRIPPED_PARAGRAPH",
+      "codepoints": 24,
+      "window_sha256": "a4449d423bd74ed2d31a2bb1ea194d9d559a7229f743e74ec9962cfdb4167b65",
+      "layer": "ORIGINAL_CROSS_REFERENCE_ONLY",
+      "scope": "DEFINITION_DEPENDENCY_NOT_CURRENT_BODY",
+      "literal": "旬首即仪神，加临日干年命上必中。如又作幕贵更吉。"
+    },
+    {
+      "id": "W18",
+      "source_id": "cuiyan_libokang",
+      "paragraph_ordinal": 593,
+      "paragraph_ordinal_basis": "ONE_BASED_ALL_P_ELEMENTS",
+      "class": "o",
+      "article_paragraph_ordinal": null,
+      "class_paragraph_ordinal": 295,
+      "paragraph_raw_sha256": "d1aebffcb1385d3a38f2f41e1412a129f82312cf9152836982b07ab18d040f12",
+      "paragraph_trimmed_sha256": "d1aebffcb1385d3a38f2f41e1412a129f82312cf9152836982b07ab18d040f12",
+      "paragraph_trimmed_codepoints": 166,
+      "span": [
+        8,
+        20
+      ],
+      "span_basis": "ZERO_BASED_HALF_OPEN_CODEPOINTS_ON_STRIPPED_PARAGRAPH",
+      "codepoints": 12,
+      "window_sha256": "4b42f78aa97ea2e3926e400480e4ee31a42139e80a7bdee432c6dbbdfdb11054",
+      "layer": "ORIGINAL_CROSS_REFERENCE_ONLY",
+      "scope": "DEFINITION_DEPENDENCY_NOT_CURRENT_BODY",
+      "literal": "谓课得旬首发用，曰六仪。"
+    },
+    {
+      "id": "W19",
+      "source_id": "cuiyan_libokang",
+      "paragraph_ordinal": 593,
+      "paragraph_ordinal_basis": "ONE_BASED_ALL_P_ELEMENTS",
+      "class": "o",
+      "article_paragraph_ordinal": null,
+      "class_paragraph_ordinal": 295,
+      "paragraph_raw_sha256": "d1aebffcb1385d3a38f2f41e1412a129f82312cf9152836982b07ab18d040f12",
+      "paragraph_trimmed_sha256": "d1aebffcb1385d3a38f2f41e1412a129f82312cf9152836982b07ab18d040f12",
+      "paragraph_trimmed_codepoints": 166,
+      "span": [
+        35,
+        98
+      ],
+      "span_basis": "ZERO_BASED_HALF_OPEN_CODEPOINTS_ON_STRIPPED_PARAGRAPH",
+      "codepoints": 63,
+      "window_sha256": "ae0b19e1dbdac99e64f0e2442131527fb78a06acf436c828bef3d9b2cbafdfbd",
+      "layer": "ORIGINAL_CROSS_REFERENCE_ONLY",
+      "scope": "DEFINITION_DEPENDENCY_NOT_CURRENT_BODY",
+      "literal": "旬首为星官之长，有礼仪之尊，占主凡事皆吉。不忌刑煞。即遇魁罡，亦化凶为吉。惟仪克行年者凶。如旬首又作贵人，名为富贵六仪，更吉。"
+    }
+  ],
+  "literal_group": {
+    "literal": "罗网杜传空费力，闭口昴星皆不成，三奇六仪荣枯木，成期须交末传推。罗网详孕产门。杜传，谓自信课中，初中自刑，传行杜塞者。财作闭口，求财难得。如丙寅丁卯日，以酉为财，酉遁干癸是也。昴星，见婚姻门。三奇见仕宦门。六仪，见考试门。成期末传害合评者，谓要在末传合处定其定期也。凡占求财所得之数，以甲己子午九断之，以财及相因乘除。旺则相因倍进，相则就上下本数计。休则但取盘之本数。死囚则减上盘成数之半。然究宜专用天盘为准，如甲子则九九八十一，此本数也。旺则加倍，双大数旺，取于其另数如支。如甲子春占为九十两九钱，双件定取财爻五行断之。水一火二也。生数为锭，成数为件。如水一锭六件。亦以衰旺加减。数目财爻支上测，旺多衰少半中看。年为万数，月为千数，日百辰十。笄艮七数为一筒，四足八数为一兽，飞禽五数为一只，算人十数为一人，旺相相乘相倍说，休之本数空愁半。死依本数还减半，孤神十分减空恨，刑冲破达十减七，支干定数本先天。凡财弱身强，以旺地之日月为得财。若财强身弱，以身旺之日月为得。凡财神无气无伤，且见于三传中者，其迟速以传以次第为早晚。在初传必速，旺则尤速。相稍迟，死囚休更迟。中末次之，若归日干上，必主速。故曰速中有迟，迟中有速也。凡类神不入传在间处者，则看发用。法以年月日时候分应也。又龙上所遁之干，若为年月日时克者为真财。三传递克为克己财，名网鱼。干支俱取递克，凡财爻及龙所乘，孟为新财，仲为半新，季为旧财也。又临来年太岁为旧财，旧事来年已见。孟为四季之首，故主新，季则归墓，则旧矣。",
+    "codepoints": 638,
+    "sha256": "d0e424ea0ecf7c7d454e857bcfcbfd2a3c44fbd74c364439e302bea1e67af8ad",
+    "source_paragraph_ordinals": {
+      "cuiyan_001h": [
+        44,
+        45,
+        46,
+        47,
+        48
+      ],
+      "cuiyan_libokang": [
+        883,
+        885,
+        887,
+        889
+      ]
+    },
+    "original_window_ids": {
+      "cuiyan_001h": [
+        "W01",
+        "W02",
+        "W03",
+        "W04",
+        "W05"
+      ],
+      "cuiyan_libokang": [
+        "W06",
+        "W07",
+        "W08",
+        "W09"
+      ]
+    },
+    "raw_concatenation_equal": false,
+    "raw_codepoints": {
+      "cuiyan_001h": 643,
+      "cuiyan_libokang": 638
+    },
+    "internal_normalization": false,
+    "outer_whitespace_policy": "PER_PARAGRAPH_STRIP_WITH_RAW_HASHES_RETAINED",
+    "last_sentence": "孟为四季之首，故主新，季则归墓，则旧矣。",
+    "facsimile_edition_identity_established": false
+  },
+  "alignment_units": [
+    {
+      "id": "A01",
+      "label": "VERSE",
+      "aggregate_span": [
+        0,
+        32
+      ],
+      "codepoints": 32,
+      "sha256": "e28cb5d5d1d51b12e2e2182708d4fdcecb295de44d6b5ff9731002cf86ce4dbb",
+      "left": [
+        {
+          "window": "W01",
+          "span": [
+            0,
+            32
+          ]
+        }
+      ],
+      "right": [
+        {
+          "window": "W06",
+          "span": [
+            0,
+            32
+          ]
+        }
+      ],
+      "evidence_refs": [
+        "E001",
+        "E002"
+      ]
+    },
+    {
+      "id": "A02",
+      "label": "VERSE_EXPLANATION",
+      "aggregate_span": [
+        32,
+        133
+      ],
+      "codepoints": 101,
+      "sha256": "9e5dc614c97c9cdd295d80997054bdd05b305ed68ea34aa5ed18d35a25585f8d",
+      "left": [
+        {
+          "window": "W02",
+          "span": [
+            0,
+            101
+          ]
+        }
+      ],
+      "right": [
+        {
+          "window": "W06",
+          "span": [
+            32,
+            133
+          ]
+        }
+      ],
+      "evidence_refs": [
+        "E091",
+        "E092"
+      ]
+    },
+    {
+      "id": "A03",
+      "label": "AMOUNT_PROSE",
+      "aggregate_span": [
+        133,
+        291
+      ],
+      "codepoints": 158,
+      "sha256": "a922655243f526e6f78edc49314fe6ac901c6b3fe87cd66c31648410cedece0d",
+      "left": [
+        {
+          "window": "W03",
+          "span": [
+            0,
+            158
+          ]
+        }
+      ],
+      "right": [
+        {
+          "window": "W07",
+          "span": [
+            0,
+            158
+          ]
+        }
+      ],
+      "evidence_refs": [
+        "E093",
+        "E094"
+      ]
+    },
+    {
+      "id": "A04",
+      "label": "AMOUNT_VERSE",
+      "aggregate_span": [
+        291,
+        402
+      ],
+      "codepoints": 111,
+      "sha256": "069f4750e1ab2eb17247afe568c219ba4aff827d67bb0fce364b232d3ec00390",
+      "left": [
+        {
+          "window": "W03",
+          "span": [
+            158,
+            269
+          ]
+        }
+      ],
+      "right": [
+        {
+          "window": "W08",
+          "span": [
+            0,
+            111
+          ]
+        }
+      ],
+      "evidence_refs": [
+        "E080",
+        "E095"
+      ]
+    },
+    {
+      "id": "A05",
+      "label": "WEALTH_AND_SELF_STRENGTH_TIMING",
+      "aggregate_span": [
+        402,
+        433
+      ],
+      "codepoints": 31,
+      "sha256": "7392ee910e732b549d0f163b95752f01c41cb9b51e78036044a962ee2094c091",
+      "left": [
+        {
+          "window": "W04",
+          "span": [
+            0,
+            31
+          ]
+        }
+      ],
+      "right": [
+        {
+          "window": "W09",
+          "span": [
+            0,
+            31
+          ]
+        }
+      ],
+      "evidence_refs": [
+        "E007",
+        "E008"
+      ]
+    },
+    {
+      "id": "A06",
+      "label": "SPEED_TRUE_WEALTH_AND_NEW_OLD_WEALTH",
+      "aggregate_span": [
+        433,
+        638
+      ],
+      "codepoints": 205,
+      "sha256": "cab8f6a6a913f5aa1cf91cd593babd0f8ba290033d3761f8907ff6ae17ff5f05",
+      "left": [
+        {
+          "window": "W05",
+          "span": [
+            0,
+            205
+          ]
+        }
+      ],
+      "right": [
+        {
+          "window": "W09",
+          "span": [
+            31,
+            236
+          ]
+        }
+      ],
+      "evidence_refs": [
+        "E096",
+        "E097"
+      ]
+    }
+  ],
+  "reading_units": [
+    {
+      "id": "G01",
+      "topic": "格名与定期韵文",
+      "aggregate_span": [
+        0,
+        32
+      ],
+      "literal": "罗网杜传空费力，闭口昴星皆不成，三奇六仪荣枯木，成期须交末传推。",
+      "sha256": "e28cb5d5d1d51b12e2e2182708d4fdcecb295de44d6b5ff9731002cf86ce4dbb",
+      "evidence_refs": [
+        "E001",
+        "E002"
+      ]
+    },
+    {
+      "id": "G02",
+      "topic": "罗网回指",
+      "aggregate_span": [
+        32,
+        39
+      ],
+      "literal": "罗网详孕产门。",
+      "sha256": "b62c85fc3948bf332fbc7091507b2a36e0a12ca939a98392a23d722e1dcedabf",
+      "evidence_refs": [
+        "E013",
+        "E014"
+      ]
+    },
+    {
+      "id": "G03",
+      "topic": "杜传定义",
+      "aggregate_span": [
+        39,
+        59
+      ],
+      "literal": "杜传，谓自信课中，初中自刑，传行杜塞者。",
+      "sha256": "96c166bd4fb0397d5ea0ce44d142d09bdda48cd39f44539de604a97e864e8d28",
+      "evidence_refs": [
+        "E017",
+        "E018"
+      ]
+    },
+    {
+      "id": "G04",
+      "topic": "闭口与两日例",
+      "aggregate_span": [
+        59,
+        88
+      ],
+      "literal": "财作闭口，求财难得。如丙寅丁卯日，以酉为财，酉遁干癸是也。",
+      "sha256": "2b20017b0a3c0006f0610498f326379d776fd2206ca615ca2894bc5d26b83222",
+      "evidence_refs": [
+        "E003",
+        "E004"
+      ]
+    },
+    {
+      "id": "G05",
+      "topic": "昴星三奇六仪回指",
+      "aggregate_span": [
+        88,
+        111
+      ],
+      "literal": "昴星，见婚姻门。三奇见仕宦门。六仪，见考试门。",
+      "sha256": "e683b9e9129f154b15e1ad4afa8bc6e9554d8f2cdf846e6de694a2c927ff23db",
+      "evidence_refs": [
+        "E015",
+        "E016"
+      ]
+    },
+    {
+      "id": "G06",
+      "topic": "末传合处定期",
+      "aggregate_span": [
+        111,
+        133
+      ],
+      "literal": "成期末传害合评者，谓要在末传合处定其定期也。",
+      "sha256": "3a0c16c55d538323aeac600cfabbb8a2f9e07f3b1f040ff390365e7f09d2f284",
+      "evidence_refs": [
+        "E025",
+        "E026"
+      ]
+    },
+    {
+      "id": "G07",
+      "topic": "财数起法",
+      "aggregate_span": [
+        133,
+        159
+      ],
+      "literal": "凡占求财所得之数，以甲己子午九断之，以财及相因乘除。",
+      "sha256": "3d075c2945a28435a107fe4c927209bf47a1c34ec8c79d29d08a886a2d9315ba",
+      "evidence_refs": [
+        "E005",
+        "E006"
+      ]
+    },
+    {
+      "id": "G08",
+      "topic": "旺相休死囚数法",
+      "aggregate_span": [
+        159,
+        195
+      ],
+      "literal": "旺则相因倍进，相则就上下本数计。休则但取盘之本数。死囚则减上盘成数之半。",
+      "sha256": "aa075a2e83e0489a0715ce29d13a9c9f213a4f6f9f12c955ad688c098152f466",
+      "evidence_refs": [
+        "E027",
+        "E028"
+      ]
+    },
+    {
+      "id": "G09",
+      "topic": "天盘与甲子本数例",
+      "aggregate_span": [
+        195,
+        220
+      ],
+      "literal": "然究宜专用天盘为准，如甲子则九九八十一，此本数也。",
+      "sha256": "517a70fd891e8a2a2bbdbcf55f8417546b71cc9f3fbdd264a2fc6a4bcd68c690",
+      "evidence_refs": [
+        "E029",
+        "E030"
+      ]
+    },
+    {
+      "id": "G10",
+      "topic": "加倍及春占金额例",
+      "aggregate_span": [
+        220,
+        261
+      ],
+      "literal": "旺则加倍，双大数旺，取于其另数如支。如甲子春占为九十两九钱，双件定取财爻五行断之。",
+      "sha256": "15bd7017bc7c07168608937ead5762b5ba1c4d9baed9fff25f51788695780cf9",
+      "evidence_refs": [
+        "E098",
+        "E099"
+      ]
+    },
+    {
+      "id": "G11",
+      "topic": "生数成数与锭件",
+      "aggregate_span": [
+        261,
+        291
+      ],
+      "literal": "水一火二也。生数为锭，成数为件。如水一锭六件。亦以衰旺加减。",
+      "sha256": "05d503fc9c1bd3bd96138600f6e286221966d79826e6cf078d08487c53a2c7c4",
+      "evidence_refs": [
+        "E038",
+        "E039"
+      ]
+    },
+    {
+      "id": "G12",
+      "topic": "支上数及年月至辰尺度",
+      "aggregate_span": [
+        291,
+        322
+      ],
+      "literal": "数目财爻支上测，旺多衰少半中看。年为万数，月为千数，日百辰十。",
+      "sha256": "1aef6cfbbec484dba4cc40d2e855970ac17616008cd7640ca89ec6572e06836f",
+      "evidence_refs": [
+        "E100",
+        "E101"
+      ]
+    },
+    {
+      "id": "G13",
+      "topic": "物类单位",
+      "aggregate_span": [
+        322,
+        354
+      ],
+      "literal": "笄艮七数为一筒，四足八数为一兽，飞禽五数为一只，算人十数为一人，",
+      "sha256": "2e7337048fe86a582974e28226f7dcf7f166e6abad220cab980788ab45768b3e",
+      "evidence_refs": [
+        "E040",
+        "E041"
+      ]
+    },
+    {
+      "id": "G14",
+      "topic": "数诀衰旺刑冲减数",
+      "aggregate_span": [
+        354,
+        402
+      ],
+      "literal": "旺相相乘相倍说，休之本数空愁半。死依本数还减半，孤神十分减空恨，刑冲破达十减七，支干定数本先天。",
+      "sha256": "b189e2a2470cd062ddc216a1a07e769eeccf1afbf122b79f2743afca670360b3",
+      "evidence_refs": [
+        "E044",
+        "E045"
+      ]
+    },
+    {
+      "id": "G15",
+      "topic": "财身强弱两支",
+      "aggregate_span": [
+        402,
+        433
+      ],
+      "literal": "凡财弱身强，以旺地之日月为得财。若财强身弱，以身旺之日月为得。",
+      "sha256": "7392ee910e732b549d0f163b95752f01c41cb9b51e78036044a962ee2094c091",
+      "evidence_refs": [
+        "E007",
+        "E008"
+      ]
+    },
+    {
+      "id": "G16",
+      "topic": "入传迟速及归干",
+      "aggregate_span": [
+        433,
+        510
+      ],
+      "literal": "凡财神无气无伤，且见于三传中者，其迟速以传以次第为早晚。在初传必速，旺则尤速。相稍迟，死囚休更迟。中末次之，若归日干上，必主速。故曰速中有迟，迟中有速也。",
+      "sha256": "35fab1ea0cca54770932f38a0a28d92f7d9eca14e3404e22fcecec719e83889e",
+      "evidence_refs": [
+        "E082",
+        "E102"
+      ]
+    },
+    {
+      "id": "G17",
+      "topic": "不入传看发用",
+      "aggregate_span": [
+        510,
+        537
+      ],
+      "literal": "凡类神不入传在间处者，则看发用。法以年月日时候分应也。",
+      "sha256": "3bc57dfa6ae32997c633337c619d98355834fb4f851badcfc790faad2b723a67",
+      "evidence_refs": [
+        "E056",
+        "E057"
+      ]
+    },
+    {
+      "id": "G18",
+      "topic": "龙遁干受克真财",
+      "aggregate_span": [
+        537,
+        557
+      ],
+      "literal": "又龙上所遁之干，若为年月日时克者为真财。",
+      "sha256": "24eab212180440f3e268c705a08d843c793a5de0739022108575506ad33cb851",
+      "evidence_refs": [
+        "E009",
+        "E010"
+      ]
+    },
+    {
+      "id": "G19",
+      "topic": "三传递克网鱼",
+      "aggregate_span": [
+        557,
+        577
+      ],
+      "literal": "三传递克为克己财，名网鱼。干支俱取递克，",
+      "sha256": "912a3221b21ebc4fde821b32138474e56decc3e0c6c17cb6a4cd62967d09aa26",
+      "evidence_refs": [
+        "E058",
+        "E059"
+      ]
+    },
+    {
+      "id": "G20",
+      "topic": "财爻与龙所乘孟仲季",
+      "aggregate_span": [
+        577,
+        601
+      ],
+      "literal": "凡财爻及龙所乘，孟为新财，仲为半新，季为旧财也。",
+      "sha256": "4d323c3d5e0e0dddd218b039323e1e7fede99283362122bca30a216c86dbf91c",
+      "evidence_refs": [
+        "E011",
+        "E012"
+      ]
+    },
+    {
+      "id": "G21",
+      "topic": "来年太岁旧财疑句",
+      "aggregate_span": [
+        601,
+        618
+      ],
+      "literal": "又临来年太岁为旧财，旧事来年已见。",
+      "sha256": "ff09ff24ee545ddb004cf09946f846cf3aa5d05d291a4b444857e888d41c2e29",
+      "evidence_refs": [
+        "E064",
+        "E065"
+      ]
+    },
+    {
+      "id": "G22",
+      "topic": "孟季解释结尾",
+      "aggregate_span": [
+        618,
+        638
+      ],
+      "literal": "孟为四季之首，故主新，季则归墓，则旧矣。",
+      "sha256": "6732fb68869bd87704a1b04b7e6aebd84801080f37459300a6586a725cdfbf11",
+      "evidence_refs": [
+        "E061",
+        "E062"
+      ]
+    }
+  ],
+  "reference_catalog": {
+    "E001": {
+      "window": "W01",
+      "span": [
+        0,
+        32
+      ],
+      "text_sha256": "e28cb5d5d1d51b12e2e2182708d4fdcecb295de44d6b5ff9731002cf86ce4dbb"
+    },
+    "E002": {
+      "window": "W06",
+      "span": [
+        0,
+        32
+      ],
+      "text_sha256": "e28cb5d5d1d51b12e2e2182708d4fdcecb295de44d6b5ff9731002cf86ce4dbb"
+    },
+    "E003": {
+      "window": "W02",
+      "span": [
+        27,
+        56
+      ],
+      "text_sha256": "2b20017b0a3c0006f0610498f326379d776fd2206ca615ca2894bc5d26b83222"
+    },
+    "E004": {
+      "window": "W06",
+      "span": [
+        59,
+        88
+      ],
+      "text_sha256": "2b20017b0a3c0006f0610498f326379d776fd2206ca615ca2894bc5d26b83222"
+    },
+    "E005": {
+      "window": "W03",
+      "span": [
+        0,
+        26
+      ],
+      "text_sha256": "3d075c2945a28435a107fe4c927209bf47a1c34ec8c79d29d08a886a2d9315ba"
+    },
+    "E006": {
+      "window": "W07",
+      "span": [
+        0,
+        26
+      ],
+      "text_sha256": "3d075c2945a28435a107fe4c927209bf47a1c34ec8c79d29d08a886a2d9315ba"
+    },
+    "E007": {
+      "window": "W04",
+      "span": [
+        0,
+        31
+      ],
+      "text_sha256": "7392ee910e732b549d0f163b95752f01c41cb9b51e78036044a962ee2094c091"
+    },
+    "E008": {
+      "window": "W09",
+      "span": [
+        0,
+        31
+      ],
+      "text_sha256": "7392ee910e732b549d0f163b95752f01c41cb9b51e78036044a962ee2094c091"
+    },
+    "E009": {
+      "window": "W05",
+      "span": [
+        104,
+        124
+      ],
+      "text_sha256": "24eab212180440f3e268c705a08d843c793a5de0739022108575506ad33cb851"
+    },
+    "E010": {
+      "window": "W09",
+      "span": [
+        135,
+        155
+      ],
+      "text_sha256": "24eab212180440f3e268c705a08d843c793a5de0739022108575506ad33cb851"
+    },
+    "E011": {
+      "window": "W05",
+      "span": [
+        144,
+        168
+      ],
+      "text_sha256": "4d323c3d5e0e0dddd218b039323e1e7fede99283362122bca30a216c86dbf91c"
+    },
+    "E012": {
+      "window": "W09",
+      "span": [
+        175,
+        199
+      ],
+      "text_sha256": "4d323c3d5e0e0dddd218b039323e1e7fede99283362122bca30a216c86dbf91c"
+    },
+    "E013": {
+      "window": "W02",
+      "span": [
+        0,
+        7
+      ],
+      "text_sha256": "b62c85fc3948bf332fbc7091507b2a36e0a12ca939a98392a23d722e1dcedabf"
+    },
+    "E014": {
+      "window": "W06",
+      "span": [
+        32,
+        39
+      ],
+      "text_sha256": "b62c85fc3948bf332fbc7091507b2a36e0a12ca939a98392a23d722e1dcedabf"
+    },
+    "E015": {
+      "window": "W02",
+      "span": [
+        56,
+        79
+      ],
+      "text_sha256": "e683b9e9129f154b15e1ad4afa8bc6e9554d8f2cdf846e6de694a2c927ff23db"
+    },
+    "E016": {
+      "window": "W06",
+      "span": [
+        88,
+        111
+      ],
+      "text_sha256": "e683b9e9129f154b15e1ad4afa8bc6e9554d8f2cdf846e6de694a2c927ff23db"
+    },
+    "E017": {
+      "window": "W02",
+      "span": [
+        7,
+        27
+      ],
+      "text_sha256": "96c166bd4fb0397d5ea0ce44d142d09bdda48cd39f44539de604a97e864e8d28"
+    },
+    "E018": {
+      "window": "W06",
+      "span": [
+        39,
+        59
+      ],
+      "text_sha256": "96c166bd4fb0397d5ea0ce44d142d09bdda48cd39f44539de604a97e864e8d28"
+    },
+    "E019": {
+      "window": "W10",
+      "span": [
+        137,
+        145
+      ],
+      "text_sha256": "229a58cd68ec39240781bfe3a1e2446f90cc1ce44493420b60067d0b3dd2d0f2"
+    },
+    "E020": {
+      "window": "W01",
+      "span": [
+        16,
+        24
+      ],
+      "text_sha256": "a46999e9b257a8c0f82b890884a562857212abe1f4297899f6eee1310b96dbc2"
+    },
+    "E021": {
+      "window": "W06",
+      "span": [
+        16,
+        24
+      ],
+      "text_sha256": "a46999e9b257a8c0f82b890884a562857212abe1f4297899f6eee1310b96dbc2"
+    },
+    "E022": {
+      "window": "W10",
+      "span": [
+        26,
+        41
+      ],
+      "text_sha256": "caf542993c0c040baeafbdb34304fdc5b3cea7a96908b2370ee533289dcb872f"
+    },
+    "E023": {
+      "window": "W01",
+      "span": [
+        24,
+        32
+      ],
+      "text_sha256": "bfbb81116d02f4c2ead7e6be6e170eafdee794b60d5abbbef3cc0ba7c8259bcd"
+    },
+    "E024": {
+      "window": "W06",
+      "span": [
+        24,
+        32
+      ],
+      "text_sha256": "bfbb81116d02f4c2ead7e6be6e170eafdee794b60d5abbbef3cc0ba7c8259bcd"
+    },
+    "E025": {
+      "window": "W02",
+      "span": [
+        79,
+        101
+      ],
+      "text_sha256": "3a0c16c55d538323aeac600cfabbb8a2f9e07f3b1f040ff390365e7f09d2f284"
+    },
+    "E026": {
+      "window": "W06",
+      "span": [
+        111,
+        133
+      ],
+      "text_sha256": "3a0c16c55d538323aeac600cfabbb8a2f9e07f3b1f040ff390365e7f09d2f284"
+    },
+    "E027": {
+      "window": "W03",
+      "span": [
+        26,
+        62
+      ],
+      "text_sha256": "aa075a2e83e0489a0715ce29d13a9c9f213a4f6f9f12c955ad688c098152f466"
+    },
+    "E028": {
+      "window": "W07",
+      "span": [
+        26,
+        62
+      ],
+      "text_sha256": "aa075a2e83e0489a0715ce29d13a9c9f213a4f6f9f12c955ad688c098152f466"
+    },
+    "E029": {
+      "window": "W03",
+      "span": [
+        62,
+        87
+      ],
+      "text_sha256": "517a70fd891e8a2a2bbdbcf55f8417546b71cc9f3fbdd264a2fc6a4bcd68c690"
+    },
+    "E030": {
+      "window": "W07",
+      "span": [
+        62,
+        87
+      ],
+      "text_sha256": "517a70fd891e8a2a2bbdbcf55f8417546b71cc9f3fbdd264a2fc6a4bcd68c690"
+    },
+    "E031": {
+      "window": "W03",
+      "span": [
+        87,
+        105
+      ],
+      "text_sha256": "66fd254a5d1f722bb62e9a4e94911f678736d34a3a2beab2ff4a6c578278c722"
+    },
+    "E032": {
+      "window": "W07",
+      "span": [
+        87,
+        105
+      ],
+      "text_sha256": "66fd254a5d1f722bb62e9a4e94911f678736d34a3a2beab2ff4a6c578278c722"
+    },
+    "E033": {
+      "window": "W03",
+      "span": [
+        105,
+        128
+      ],
+      "text_sha256": "1b0a75e77b68df5df5e4d770a6dbaf1ec3d87633e47db9964bc194dcfb73dda6"
+    },
+    "E034": {
+      "window": "W07",
+      "span": [
+        105,
+        128
+      ],
+      "text_sha256": "1b0a75e77b68df5df5e4d770a6dbaf1ec3d87633e47db9964bc194dcfb73dda6"
+    },
+    "E035": {
+      "window": "W11",
+      "span": [
+        11,
+        29
+      ],
+      "text_sha256": "65184bd8740a235ae411b8b46678cb5499f79aa89d79f5e83a588b5eaad112d1"
+    },
+    "E036": {
+      "window": "W11",
+      "span": [
+        102,
+        121
+      ],
+      "text_sha256": "9881c505b1b778e15138544fe420154eb664226abde4751ad89485694181866e"
+    },
+    "E037": {
+      "window": "W11",
+      "span": [
+        63,
+        73
+      ],
+      "text_sha256": "7677403aba85710c9b3ca6a77f62194a3b53d6cd0afea6ebd055d3c74a31e9c2"
+    },
+    "E038": {
+      "window": "W03",
+      "span": [
+        128,
+        158
+      ],
+      "text_sha256": "05d503fc9c1bd3bd96138600f6e286221966d79826e6cf078d08487c53a2c7c4"
+    },
+    "E039": {
+      "window": "W07",
+      "span": [
+        128,
+        158
+      ],
+      "text_sha256": "05d503fc9c1bd3bd96138600f6e286221966d79826e6cf078d08487c53a2c7c4"
+    },
+    "E040": {
+      "window": "W03",
+      "span": [
+        189,
+        221
+      ],
+      "text_sha256": "2e7337048fe86a582974e28226f7dcf7f166e6abad220cab980788ab45768b3e"
+    },
+    "E041": {
+      "window": "W08",
+      "span": [
+        31,
+        63
+      ],
+      "text_sha256": "2e7337048fe86a582974e28226f7dcf7f166e6abad220cab980788ab45768b3e"
+    },
+    "E042": {
+      "window": "W03",
+      "span": [
+        158,
+        174
+      ],
+      "text_sha256": "1dc559373eb9763b5c7e69830239d89f29d88fe9b9850b7b2ceb3f63b78f4f04"
+    },
+    "E043": {
+      "window": "W08",
+      "span": [
+        0,
+        16
+      ],
+      "text_sha256": "1dc559373eb9763b5c7e69830239d89f29d88fe9b9850b7b2ceb3f63b78f4f04"
+    },
+    "E044": {
+      "window": "W03",
+      "span": [
+        221,
+        269
+      ],
+      "text_sha256": "b189e2a2470cd062ddc216a1a07e769eeccf1afbf122b79f2743afca670360b3"
+    },
+    "E045": {
+      "window": "W08",
+      "span": [
+        63,
+        111
+      ],
+      "text_sha256": "b189e2a2470cd062ddc216a1a07e769eeccf1afbf122b79f2743afca670360b3"
+    },
+    "E046": {
+      "window": "W12",
+      "span": [
+        172,
+        206
+      ],
+      "text_sha256": "847b9a74c8011688d6af8c02aabc426d32a14d0426a0c68175e5ad86891f8c10"
+    },
+    "E047": {
+      "window": "W03",
+      "span": [
+        174,
+        189
+      ],
+      "text_sha256": "fdfc4a154b9f9cd492d67c080d7cfb17042718ae37472336823497b70924e916"
+    },
+    "E048": {
+      "window": "W08",
+      "span": [
+        16,
+        31
+      ],
+      "text_sha256": "fdfc4a154b9f9cd492d67c080d7cfb17042718ae37472336823497b70924e916"
+    },
+    "E049": {
+      "window": "W12",
+      "span": [
+        34,
+        58
+      ],
+      "text_sha256": "a0d4c48f1e1da5103203e60ffa245ddee034a7e3e09ee38dcd36dd0a1f91d77e"
+    },
+    "E050": {
+      "window": "W13",
+      "span": [
+        0,
+        48
+      ],
+      "text_sha256": "3c703217b5282029e45d9d1fcd5b11d81e16243345ad32b84b5cc3339ce01214"
+    },
+    "E051": {
+      "window": "W05",
+      "span": [
+        0,
+        28
+      ],
+      "text_sha256": "cacff4a1500a6ccdcc039f65b5dca3f68e2571a79065c13f528ceb2c3a9cfe16"
+    },
+    "E052": {
+      "window": "W09",
+      "span": [
+        31,
+        59
+      ],
+      "text_sha256": "cacff4a1500a6ccdcc039f65b5dca3f68e2571a79065c13f528ceb2c3a9cfe16"
+    },
+    "E053": {
+      "window": "W05",
+      "span": [
+        28,
+        77
+      ],
+      "text_sha256": "ae80631b6fe965e5c9f9587aeb10a3973a28c4e81e12deeb13d5c4517b0af044"
+    },
+    "E054": {
+      "window": "W09",
+      "span": [
+        59,
+        108
+      ],
+      "text_sha256": "ae80631b6fe965e5c9f9587aeb10a3973a28c4e81e12deeb13d5c4517b0af044"
+    },
+    "E055": {
+      "window": "W13",
+      "span": [
+        48,
+        71
+      ],
+      "text_sha256": "b9175cf77dd6946588bbaad0fd811a0c51271a62ac2543e489be4acb63568901"
+    },
+    "E056": {
+      "window": "W05",
+      "span": [
+        77,
+        104
+      ],
+      "text_sha256": "3bc57dfa6ae32997c633337c619d98355834fb4f851badcfc790faad2b723a67"
+    },
+    "E057": {
+      "window": "W09",
+      "span": [
+        108,
+        135
+      ],
+      "text_sha256": "3bc57dfa6ae32997c633337c619d98355834fb4f851badcfc790faad2b723a67"
+    },
+    "E058": {
+      "window": "W05",
+      "span": [
+        124,
+        144
+      ],
+      "text_sha256": "912a3221b21ebc4fde821b32138474e56decc3e0c6c17cb6a4cd62967d09aa26"
+    },
+    "E059": {
+      "window": "W09",
+      "span": [
+        155,
+        175
+      ],
+      "text_sha256": "912a3221b21ebc4fde821b32138474e56decc3e0c6c17cb6a4cd62967d09aa26"
+    },
+    "E060": {
+      "window": "W13",
+      "span": [
+        234,
+        247
+      ],
+      "text_sha256": "77eaa4af566e3c3f7bfe7e04f312f2aba8f03f6420743a709975670f9cff02d8"
+    },
+    "E061": {
+      "window": "W05",
+      "span": [
+        185,
+        205
+      ],
+      "text_sha256": "6732fb68869bd87704a1b04b7e6aebd84801080f37459300a6586a725cdfbf11"
+    },
+    "E062": {
+      "window": "W09",
+      "span": [
+        216,
+        236
+      ],
+      "text_sha256": "6732fb68869bd87704a1b04b7e6aebd84801080f37459300a6586a725cdfbf11"
+    },
+    "E063": {
+      "window": "W13",
+      "span": [
+        259,
+        295
+      ],
+      "text_sha256": "cb204e2de9a6a937cbcb99baddf7e6401bcf24ac774ce41af4022d63899fdd22"
+    },
+    "E064": {
+      "window": "W05",
+      "span": [
+        168,
+        185
+      ],
+      "text_sha256": "ff09ff24ee545ddb004cf09946f846cf3aa5d05d291a4b444857e888d41c2e29"
+    },
+    "E065": {
+      "window": "W09",
+      "span": [
+        199,
+        216
+      ],
+      "text_sha256": "ff09ff24ee545ddb004cf09946f846cf3aa5d05d291a4b444857e888d41c2e29"
+    },
+    "E066": {
+      "window": "W13",
+      "span": [
+        295,
+        322
+      ],
+      "text_sha256": "0f34f6dca97fa68160075e7fb24635e620c9b69f744b6c3a5507f4b4ed55e6e3"
+    },
+    "E067": {
+      "file_id": "R0644",
+      "line_range_inclusive": [
+        5,
+        10
+      ],
+      "value_sha256": "9d1fa402020f515cde60982cb44299648030ab933b99be449f59c5aac41f677f"
+    },
+    "E068": {
+      "file_id": "R2642",
+      "line_range_inclusive": [
+        6,
+        8
+      ],
+      "value_sha256": "38b4a5358c8ab02e1f4f0f1d9f136119ec330665380cef88bcd824b31c1c4977"
+    },
+    "E069": {
+      "file_id": "R1517",
+      "line_range_inclusive": [
+        1,
+        1
+      ],
+      "value_sha256": "8495a9d4db42a245d7db7e3de357d818f3d6406ab7929aca24b0156656b07297"
+    },
+    "E070": {
+      "file_id": "R1517",
+      "line_range_inclusive": [
+        5,
+        5
+      ],
+      "value_sha256": "42defe6e6c9290fd3d84d1f41c533bbcda3a29cff63f1a8e07756ab814d3e64e"
+    },
+    "E071": {
+      "file_id": "R1529",
+      "line_range_inclusive": [
+        1,
+        1
+      ],
+      "value_sha256": "a43f3f5502696549cdfcdbba52b52a5097344c786bcceae88d27a7e81bbdb822"
+    },
+    "E072": {
+      "file_id": "R1529",
+      "line_range_inclusive": [
+        5,
+        5
+      ],
+      "value_sha256": "964115e60bfc44ad1b804c8518565a4c074861b8a509922c86dcf5aafd93b0e3"
+    },
+    "E073": {
+      "file_id": "C1",
+      "json_pointer": "/entries/30",
+      "value_sha256": "2125df4153c1fd5e7690a973a2af73ac2562877956c1d6249e598751a3279d0d"
+    },
+    "E074": {
+      "file_id": "C2",
+      "json_pointer": "/entries/32",
+      "value_sha256": "2d2eb8cf1b4fa4d972e300dffd6c5268eb843dc80eaaa1e3bf5a97aec4d6ec6f"
+    },
+    "E075": {
+      "file_id": "C2",
+      "json_pointer": "/entries/33",
+      "value_sha256": "a747b4f960108ee1285e8e129f214951169dcfdad5f87f50d744f6aacdb43b56"
+    },
+    "E076": {
+      "window": "W03",
+      "span": [
+        0,
+        62
+      ],
+      "text_sha256": "87fa29df55f5162173b440cddd3824660e742bbe959b1228143def7d6e4d2028"
+    },
+    "E077": {
+      "file_id": "C1",
+      "json_pointer": "/entries/51",
+      "value_sha256": "29e2630a776113bec456b1376c1505537b8a768b7c0bac0cad82b9e72a59d9c5"
+    },
+    "E078": {
+      "window": "W03",
+      "span": [
+        62,
+        117
+      ],
+      "text_sha256": "7671276a9828b69b65bb25e523e3259f6b6838f39401d2fddbc9d4c4adbb6011"
+    },
+    "E079": {
+      "window": "W03",
+      "span": [
+        117,
+        158
+      ],
+      "text_sha256": "985cd936f43b0b46dfb4119a108316e9c6dcd1d737abdfdada66dbdb0d744f59"
+    },
+    "E080": {
+      "window": "W03",
+      "span": [
+        158,
+        269
+      ],
+      "text_sha256": "069f4750e1ab2eb17247afe568c219ba4aff827d67bb0fce364b232d3ec00390"
+    },
+    "E081": {
+      "file_id": "C1",
+      "json_pointer": "/entries/32",
+      "value_sha256": "ce329c1994e453cdafdda37e223462d89caf9e95cb0c64cbf6a28eefda51a672"
+    },
+    "E082": {
+      "window": "W05",
+      "span": [
+        0,
+        77
+      ],
+      "text_sha256": "35fab1ea0cca54770932f38a0a28d92f7d9eca14e3404e22fcecec719e83889e"
+    },
+    "E083": {
+      "file_id": "C2",
+      "json_pointer": "/entries/6",
+      "value_sha256": "a753e6d1d8b7f788ad03542abc091aa37c9be4a1cb7530f4856d8bad88ea7ed1"
+    },
+    "E084": {
+      "file_id": "R2664",
+      "line_range_inclusive": [
+        16,
+        17
+      ],
+      "value_sha256": "5e3adcb1b03582b6f8dc019f4dc445298af65a8b6f873902965cf891b3b57c4b"
+    },
+    "E085": {
+      "file_id": "C1",
+      "json_pointer": "/entries/3",
+      "value_sha256": "0042acead9d034bb4387dee69243e3c86b153fe0dae4f771017227bdefd9853b"
+    },
+    "E086": {
+      "window": "W05",
+      "span": [
+        168,
+        205
+      ],
+      "text_sha256": "5367d507e51e8454044f254ab7bf7d8bb4a4883daf8fa3dc00409e8a926d3ced"
+    },
+    "E087": {
+      "file_id": "R0645",
+      "line_range_inclusive": [
+        3,
+        4
+      ],
+      "value_sha256": "f96627546eb7e40d2edff214f934298c831e6c6245e980231f5432678f954873"
+    },
+    "E088": {
+      "file_id": "P2714",
+      "json_pointer": "/source_windows/blocks/QIUCAI_FOLLOWING",
+      "value_sha256": "939efa0cee4e680d09fbb6d5edcacd53bde8a1a4b5a1f0fe04aaec68789088ce"
+    },
+    "E089": {
+      "file_id": "P2716",
+      "json_pointer": "/source_windows/blocks/NEW_FOLLOWING",
+      "value_sha256": "5d7672300ee6454634e92c156c86a4f614c7fdf9df0f335c828860f566be6622"
+    },
+    "E090": {
+      "file_id": "P2720",
+      "json_pointer": "/next_package",
+      "value_sha256": "5aecb32b026863276ee0aad5a903545f1b7026d4755bdf776fda7902d9ac02f3"
+    },
+    "E091": {
+      "window": "W02",
+      "span": [
+        0,
+        101
+      ],
+      "text_sha256": "9e5dc614c97c9cdd295d80997054bdd05b305ed68ea34aa5ed18d35a25585f8d"
+    },
+    "E092": {
+      "window": "W06",
+      "span": [
+        32,
+        133
+      ],
+      "text_sha256": "9e5dc614c97c9cdd295d80997054bdd05b305ed68ea34aa5ed18d35a25585f8d"
+    },
+    "E093": {
+      "window": "W03",
+      "span": [
+        0,
+        158
+      ],
+      "text_sha256": "a922655243f526e6f78edc49314fe6ac901c6b3fe87cd66c31648410cedece0d"
+    },
+    "E094": {
+      "window": "W07",
+      "span": [
+        0,
+        158
+      ],
+      "text_sha256": "a922655243f526e6f78edc49314fe6ac901c6b3fe87cd66c31648410cedece0d"
+    },
+    "E095": {
+      "window": "W08",
+      "span": [
+        0,
+        111
+      ],
+      "text_sha256": "069f4750e1ab2eb17247afe568c219ba4aff827d67bb0fce364b232d3ec00390"
+    },
+    "E096": {
+      "window": "W05",
+      "span": [
+        0,
+        205
+      ],
+      "text_sha256": "cab8f6a6a913f5aa1cf91cd593babd0f8ba290033d3761f8907ff6ae17ff5f05"
+    },
+    "E097": {
+      "window": "W09",
+      "span": [
+        31,
+        236
+      ],
+      "text_sha256": "cab8f6a6a913f5aa1cf91cd593babd0f8ba290033d3761f8907ff6ae17ff5f05"
+    },
+    "E098": {
+      "window": "W03",
+      "span": [
+        87,
+        128
+      ],
+      "text_sha256": "15bd7017bc7c07168608937ead5762b5ba1c4d9baed9fff25f51788695780cf9"
+    },
+    "E099": {
+      "window": "W07",
+      "span": [
+        87,
+        128
+      ],
+      "text_sha256": "15bd7017bc7c07168608937ead5762b5ba1c4d9baed9fff25f51788695780cf9"
+    },
+    "E100": {
+      "window": "W03",
+      "span": [
+        158,
+        189
+      ],
+      "text_sha256": "1aef6cfbbec484dba4cc40d2e855970ac17616008cd7640ca89ec6572e06836f"
+    },
+    "E101": {
+      "window": "W08",
+      "span": [
+        0,
+        31
+      ],
+      "text_sha256": "1aef6cfbbec484dba4cc40d2e855970ac17616008cd7640ca89ec6572e06836f"
+    },
+    "E102": {
+      "window": "W09",
+      "span": [
+        31,
+        108
+      ],
+      "text_sha256": "35fab1ea0cca54770932f38a0a28d92f7d9eca14e3404e22fcecec719e83889e"
+    },
+    "E103": {
+      "window": "W06",
+      "span": [
+        88,
+        96
+      ],
+      "text_sha256": "8010fdd797ee0c74086ebf1cab96740442f4243094edc869a195725bc817bb28"
+    },
+    "E104": {
+      "window": "W06",
+      "span": [
+        96,
+        103
+      ],
+      "text_sha256": "186c57f8e2efefd3fd6141754de5eeb15aaf8bd7ee1959e33ef987c373940eee"
+    },
+    "E105": {
+      "window": "W06",
+      "span": [
+        103,
+        111
+      ],
+      "text_sha256": "73be0e17b2f92c4eef67aa6c2325b4aa435838b957c6b03a7a67211aa736d662"
+    },
+    "E106": {
+      "window": "W14",
+      "span": [
+        128,
+        179
+      ],
+      "text_sha256": "b31b5fe7bcb108e3527972f20e7e9a085e08d483404366c62346f2c2eded4a7e"
+    },
+    "E107": {
+      "window": "W15",
+      "span": [
+        32,
+        52
+      ],
+      "text_sha256": "fe40bb4d812e22c6d915f1a1f02d1d57a39c1f197f0eca0dfdb9409053ee60fe"
+    },
+    "E108": {
+      "window": "W16",
+      "span": [
+        0,
+        64
+      ],
+      "text_sha256": "b7c7a201af13dfc57dee1a698ce8e3d763faea7ed7c3d62e04d19107b2b9a649"
+    },
+    "E109": {
+      "window": "W17",
+      "span": [
+        119,
+        143
+      ],
+      "text_sha256": "a4449d423bd74ed2d31a2bb1ea194d9d559a7229f743e74ec9962cfdb4167b65"
+    },
+    "E110": {
+      "window": "W18",
+      "span": [
+        8,
+        20
+      ],
+      "text_sha256": "4b42f78aa97ea2e3926e400480e4ee31a42139e80a7bdee432c6dbbdfdb11054"
+    },
+    "E111": {
+      "window": "W19",
+      "span": [
+        35,
+        98
+      ],
+      "text_sha256": "ae0b19e1dbdac99e64f0e2442131527fb78a06acf436c828bef3d9b2cbafdfbd"
+    },
+    "E112": {
+      "file_id": "C1",
+      "json_pointer": "/entries/21",
+      "value_sha256": "757e6281f3151f676aa8e6e6061d0267ccfd12ff552347a2dc1025842eba4ae5"
+    },
+    "E113": {
+      "file_id": "R0644",
+      "line_range_inclusive": [
+        9,
+        10
+      ],
+      "value_sha256": "af04b44b4b494e04b4eabde7e10b16084626c0ce4830f95967d1008a139d6dd9"
+    }
+  },
+  "input_units": [
+    {
+      "id": "VERSE",
+      "topic": "篇末格名及成期总句",
+      "literal_source_ref": "E001",
+      "explicit": {
+        "names": [
+          "罗网",
+          "杜传",
+          "闭口",
+          "昴星",
+          "三奇",
+          "六仪"
+        ],
+        "last_transmission_time_reference": true
+      },
+      "missing_or_unresolved": [
+        "各格当前实例条件",
+        "课盘",
+        "实占结果"
+      ],
+      "admission_decision": "NAMED_GENERIC_RULES_NOT_ONE_COMPOSITE_CHART",
+      "reference_ids": [
+        "E001",
+        "E067"
+      ]
+    },
+    {
+      "id": "LUOWANG",
+      "topic": "罗网转参孕产门",
+      "literal_source_ref": "E013",
+      "explicit": {
+        "cross_reference": "孕产门"
+      },
+      "missing_or_unresolved": [
+        "本输入审计不自动导入被参正文的实例；主包另核同书回指依赖"
+      ],
+      "admission_decision": "CROSS_REFERENCE_LABEL_NOT_A_SATISFIED_INSTANCE",
+      "reference_ids": [
+        "E013"
+      ]
+    },
+    {
+      "id": "DUCHUAN",
+      "topic": "自信课与初中自刑",
+      "literal_source_ref": "E017",
+      "explicit": {
+        "class_literal": "自信课",
+        "positions": [
+          "初",
+          "中"
+        ],
+        "condition": "自刑",
+        "predicate": "传行杜塞"
+      },
+      "missing_or_unresolved": [
+        "完整日柱",
+        "各传支",
+        "日月时将",
+        "本段与他本杜传定义的关系"
+      ],
+      "admission_decision": "CONDITIONAL_DESCRIPTION_NO_FULL_TRANSMISSIONS",
+      "reference_ids": [
+        "E017",
+        "E068"
+      ]
+    },
+    {
+      "id": "BIKOU",
+      "topic": "财闭口的两个具名日例",
+      "literal_source_ref": "E003",
+      "explicit": {
+        "day_group_literal": "丙寅丁卯日",
+        "named_days": [
+          "丙寅",
+          "丁卯"
+        ],
+        "query_branch": "酉",
+        "literal_relation": "以酉为财",
+        "literal_hidden_stem": "癸",
+        "literal_method_name": null
+      },
+      "missing_or_unresolved": [
+        "月将",
+        "占时",
+        "盘移",
+        "四课",
+        "三传",
+        "天将",
+        "实际反馈"
+      ],
+      "admission_decision": "TWO_NAMED_DAY_BRANCH_QUERIES_ADMITTED_OLD_VALUES_ONLY",
+      "reference_ids": [
+        "E003",
+        "E069",
+        "E070",
+        "E071",
+        "E072",
+        "E073",
+        "E074",
+        "E075"
+      ]
+    },
+    {
+      "id": "CROSSREFS",
+      "topic": "昴星三奇六仪转参",
+      "literal_source_ref": "E015",
+      "explicit": {
+        "references": {
+          "昴星": "婚姻门",
+          "三奇": "仕宦门",
+          "六仪": "考试门"
+        }
+      },
+      "missing_or_unresolved": [
+        "具体实例的课传与发用未给；主包另核同书回指条件，不由格名自动填实例"
+      ],
+      "admission_decision": "NAMED_CROSS_REFERENCES_NOT_SATISFIED_CHART_PREDICATES",
+      "reference_ids": [
+        "E015",
+        "E075"
+      ]
+    },
+    {
+      "id": "END_TIME",
+      "topic": "末传合处成期",
+      "literal_source_ref": "E025",
+      "explicit": {
+        "reference": "末传合处",
+        "literal": "成期末传害合评者"
+      },
+      "missing_or_unresolved": [
+        "末传支",
+        "所合位置",
+        "时间单位",
+        "字句是否讹误"
+      ],
+      "admission_decision": "NO_EVENT_TIME_DERIVED",
+      "reference_ids": [
+        "E025",
+        "E067"
+      ]
+    },
+    {
+      "id": "QUANTITY_BASE",
+      "topic": "财数基数和旺衰运算指示",
+      "literal_source_ref": "E076",
+      "explicit": {
+        "number_label": "甲己子午九",
+        "states": [
+          "旺",
+          "相",
+          "休",
+          "死囚"
+        ],
+        "text_operations": [
+          "相因乘除",
+          "倍进",
+          "本数",
+          "减半"
+        ]
+      },
+      "missing_or_unresolved": [
+        "具体财爻",
+        "所用天盘地盘对象",
+        "完整数表",
+        "各运算顺序",
+        "季节状态"
+      ],
+      "admission_decision": "RECORD_FORMULA_WORDS_NO_NUMERICAL_MODEL",
+      "reference_ids": [
+        "E076",
+        "E077"
+      ]
+    },
+    {
+      "id": "QUANTITY_EXAMPLE",
+      "topic": "甲子数量示例",
+      "literal_source_ref": "E078",
+      "explicit": {
+        "untyped_tokens": [
+          "甲子",
+          "甲子"
+        ],
+        "season_literal": "春",
+        "literal_numerals": [
+          "九九八十一",
+          "九十两九钱"
+        ],
+        "literal_day_word_present": false
+      },
+      "missing_or_unresolved": [
+        "甲子是日名还是数例所用干支配置",
+        "计量尺度",
+        "旺衰操作的具体衔接",
+        "双大数旺等疑读"
+      ],
+      "admission_decision": "DO_NOT_PROMOTE_JIAZI_TO_A_NAMED_DAY_NO_MONEY_OUTPUT",
+      "reference_ids": [
+        "E078",
+        "E077"
+      ]
+    },
+    {
+      "id": "DENOMINATION",
+      "topic": "生数成数与锭件",
+      "literal_source_ref": "E079",
+      "explicit": {
+        "literal_terms": [
+          "水一",
+          "火二",
+          "生数",
+          "成数",
+          "锭",
+          "件",
+          "水一锭六件"
+        ]
+      },
+      "missing_or_unresolved": [
+        "真实对象种类",
+        "古今计量换算",
+        "数量与货值的关系"
+      ],
+      "admission_decision": "HISTORICAL_DENOMINATION_TEXT_NO_CURRENCY_CONVERSION",
+      "reference_ids": [
+        "E079"
+      ]
+    },
+    {
+      "id": "NUMBER_VERSE",
+      "topic": "数量歌诀的并列尺度与减数",
+      "literal_source_ref": "E080",
+      "explicit": {
+        "literal_scale_words": [
+          "年",
+          "月",
+          "日",
+          "辰"
+        ],
+        "category_words": [
+          "笄艮",
+          "四足",
+          "飞禽",
+          "人"
+        ],
+        "condition_words": [
+          "旺相",
+          "休",
+          "死",
+          "孤神",
+          "刑冲破达"
+        ]
+      },
+      "missing_or_unresolved": [
+        "年/月/日/辰在数法中的具体参照",
+        "笄艮等字词原刻",
+        "运算优先级与互斥/叠加",
+        "真实问物"
+      ],
+      "admission_decision": "NO_CALENDAR_OR_COMBINED_QUANTITY_INPUT",
+      "reference_ids": [
+        "E080"
+      ]
+    },
+    {
+      "id": "STRENGTH_TIME",
+      "topic": "财弱身强和财强身弱",
+      "literal_source_ref": "E007",
+      "explicit": {
+        "conditional_branches": [
+          "财弱身强→财旺地之日月",
+          "财强身弱→身旺之日月"
+        ]
+      },
+      "missing_or_unresolved": [
+        "财与身具体对象",
+        "当前旺衰",
+        "候选年月日"
+      ],
+      "admission_decision": "ALTERNATIVE_CONDITIONS_NO_SHARED_ASSERTED_EVENT",
+      "reference_ids": [
+        "E007",
+        "E077",
+        "E081"
+      ]
+    },
+    {
+      "id": "SPEED_IN",
+      "topic": "财神入传时的迟速",
+      "literal_source_ref": "E082",
+      "explicit": {
+        "preconditions": [
+          "财神无气无伤",
+          "见于三传中"
+        ],
+        "positions": [
+          "初",
+          "中",
+          "末",
+          "日干上"
+        ],
+        "states": [
+          "旺",
+          "相",
+          "死囚休"
+        ]
+      },
+      "missing_or_unresolved": [
+        "具体财支与位置",
+        "无气和后列旺相的适用范围",
+        "绝对时间单位",
+        "现实反馈"
+      ],
+      "admission_decision": "RELATIVE_ORDER_AND_CONDITIONS_ONLY",
+      "reference_ids": [
+        "E082",
+        "E077"
+      ]
+    },
+    {
+      "id": "SPEED_OUT",
+      "topic": "类神不入传的发用参照",
+      "literal_source_ref": "E056",
+      "explicit": {
+        "precondition": "类神不入传在间处",
+        "reference": "发用",
+        "time_words": "年月日时候"
+      },
+      "missing_or_unresolved": [
+        "间处所指",
+        "发用支",
+        "时间单位选择条件"
+      ],
+      "admission_decision": "KEEP_APART_FROM_IN_TRANSMISSION_BRANCH",
+      "reference_ids": [
+        "E056"
+      ]
+    },
+    {
+      "id": "TRUE_WEALTH",
+      "topic": "龙上所遁之干受年月日时克",
+      "literal_source_ref": "E009",
+      "explicit": {
+        "subject": "龙上所遁之干",
+        "agent_phrase": "年月日时",
+        "relation_direction": "年月日时→克→龙上所遁之干",
+        "predicate": "真财"
+      },
+      "missing_or_unresolved": [
+        "龙所指与乘支",
+        "所用遁法",
+        "遁干值",
+        "年月日时各干支",
+        "年月日时之间合取或析取"
+      ],
+      "admission_decision": "KEEP_HIDDEN_STEM_OBJECT_NO_GENERAL_BODY_SUBSTITUTION",
+      "reference_ids": [
+        "E009",
+        "E083"
+      ]
+    },
+    {
+      "id": "NET_FISH",
+      "topic": "三传递克与网鱼",
+      "literal_source_ref": "E058",
+      "explicit": {
+        "relation_literal": "三传递克",
+        "predicate": "克己财",
+        "name": "网鱼",
+        "extension_literal": "干支俱取递克"
+      },
+      "missing_or_unresolved": [
+        "具体传支",
+        "日干日支",
+        "己的参照",
+        "干支如何接入链及链向"
+      ],
+      "admission_decision": "GENERIC_CHAIN_LABEL_NO_INVENTED_EDGE_OR_END_POINT",
+      "reference_ids": [
+        "E058",
+        "E084"
+      ]
+    },
+    {
+      "id": "AGE_GROUPS",
+      "topic": "财爻及龙所乘的孟仲季新旧",
+      "literal_source_ref": "E011",
+      "explicit": {
+        "objects": [
+          "财爻",
+          "龙所乘"
+        ],
+        "predicate_mapping": {
+          "孟": "新财",
+          "仲": "半新",
+          "季": "旧财"
+        }
+      },
+      "missing_or_unresolved": [
+        "两对象是否同一支",
+        "各自具体支",
+        "将/支/所临层次"
+      ],
+      "admission_decision": "REUSE_CLASSIFICATION_TABLE_ONLY_NO_BRANCH_INSTANCE",
+      "reference_ids": [
+        "E011",
+        "E085",
+        "E083"
+      ]
+    },
+    {
+      "id": "NEXT_YEAR",
+      "topic": "来年太岁与旧财",
+      "literal_source_ref": "E086",
+      "explicit": {
+        "relative_year": "来年",
+        "predicate": "旧财",
+        "explanation_literals": [
+          "旧事来年已见",
+          "孟为四季之首",
+          "季则归墓"
+        ]
+      },
+      "missing_or_unresolved": [
+        "占问年份",
+        "来年太岁具体支",
+        "所临的主体及坐标",
+        "旧事来年已见的版本与语义"
+      ],
+      "admission_decision": "NO_USE_OF_RESEARCH_DATE_AS_DIVINATION_YEAR",
+      "reference_ids": [
+        "E086"
+      ]
+    }
+  ],
+  "input_contracts": {
+    "closed_mouth_example": {
+      "named_days": [
+        "丙寅",
+        "丁卯"
+      ],
+      "wealth_branch": "酉",
+      "explicit_hidden_stem": "癸",
+      "source_named_dun_method": null,
+      "source_transmissions": null,
+      "source_full_chart": null,
+      "observed_outcome": null,
+      "evidence_refs": [
+        "E003",
+        "E004"
+      ]
+    },
+    "quantity_examples": {
+      "token": "甲子",
+      "occurrences": 2,
+      "named_day_identity": null,
+      "executable_amount_formula": null,
+      "source_unit_mapping_complete": false,
+      "evidence_refs": [
+        "E005",
+        "E006",
+        "E027",
+        "E028",
+        "E029",
+        "E030",
+        "E098",
+        "E099",
+        "E038",
+        "E039",
+        "E100",
+        "E101",
+        "E040",
+        "E041",
+        "E044",
+        "E045"
+      ]
+    },
+    "speed_gate": {
+      "source_predicate": "无气无伤",
+      "resolved_predicate": null,
+      "modern_predicate_promoted_to_source": false,
+      "evidence_refs": [
+        "E082",
+        "E102"
+      ]
+    },
+    "true_wealth_ke": {
+      "actor_phrase": "年月日时",
+      "affected_phrase": "龙上所遁之干",
+      "actor_stem_or_branch": null,
+      "actor_quantifier": null,
+      "source_named_dun_method": null,
+      "evidence_refs": [
+        "E009",
+        "E010"
+      ]
+    },
+    "recursive_ke": {
+      "stem_branch_referent": null,
+      "new_edges_constructed": false,
+      "evidence_refs": [
+        "E058",
+        "E059"
+      ]
+    },
+    "next_year_old_wealth": {
+      "emended_year_word": null,
+      "event_year": null,
+      "research_year_used_as_event_year": false,
+      "evidence_refs": [
+        "E064",
+        "E065"
+      ]
+    },
+    "timing_rules_merged_into_one_algorithm": false,
+    "parallel_passages_merged_into_one_chart": false
+  },
+  "timing_paths": [
+    {
+      "id": "T01",
+      "condition": "末传合处定期，原韵文与注句题词另存疑读",
+      "source_units": [
+        "G06"
+      ],
+      "executable_formula": null,
+      "evidence_refs": [
+        "E001",
+        "E002",
+        "E025",
+        "E026"
+      ]
+    },
+    {
+      "id": "T02",
+      "condition": "财弱身强取旺地日月；财强身弱取身旺日月，两个条件分支",
+      "source_units": [
+        "G15"
+      ],
+      "executable_formula": null,
+      "evidence_refs": [
+        "E007",
+        "E008"
+      ]
+    },
+    {
+      "id": "T03",
+      "condition": "财神无气无伤且入传，按传次兼旺衰论迟速；原无气与后旺相支关系待校",
+      "source_units": [
+        "G16"
+      ],
+      "executable_formula": null,
+      "evidence_refs": [
+        "E082",
+        "E102"
+      ]
+    },
+    {
+      "id": "T04",
+      "condition": "归日干上另论速，未给与其他路径的全局优先级",
+      "source_units": [
+        "G16"
+      ],
+      "executable_formula": null,
+      "evidence_refs": [
+        "E082",
+        "E102"
+      ]
+    },
+    {
+      "id": "T05",
+      "condition": "类神不入传在间处时转看发用；年月日时候分应的参数未展开",
+      "source_units": [
+        "G17"
+      ],
+      "executable_formula": null,
+      "evidence_refs": [
+        "E056",
+        "E057"
+      ]
+    }
+  ],
+  "pinned_reuse": {
+    "closed_mouth_pairs": [
+      {
+        "day": "丙寅",
+        "branch": "酉",
+        "xun_dun_stem": "癸",
+        "day_ref": "E069",
+        "value_ref": "E070",
+        "source_evidence_refs": [
+          "E003",
+          "E004"
+        ],
+        "imported_chart_fields": []
+      },
+      {
+        "day": "丁卯",
+        "branch": "酉",
+        "xun_dun_stem": "癸",
+        "day_ref": "E071",
+        "value_ref": "E072",
+        "source_evidence_refs": [
+          "E003",
+          "E004"
+        ],
+        "imported_chart_fields": []
+      }
+    ],
+    "source_algorithm_identified": false,
+    "bounded_rule_context": [
+      "E073",
+      "E074",
+      "E075",
+      "E085",
+      "E083",
+      "E084",
+      "E068"
+    ],
+    "season_group_table": {
+      "id": "MENG_ZHONG_JI_TABLE",
+      "kind": "DECLARED_RULE_TABLE_NOT_NEW_CLASSIFICATION",
+      "value": {
+        "孟": "寅巳申亥",
+        "仲": "子午卯酉",
+        "季": "辰戌丑未"
+      },
+      "reference_ids": [
+        "E011",
+        "E085"
+      ],
+      "not_imported": [
+        "涉害取所临地盘的专用参照",
+        "任何具体课的财支或青龙所乘"
+      ]
+    }
+  },
+  "semantic_controls": [
+    {
+      "id": "S01",
+      "topic": "整组为多条并列论法",
+      "source_refs": [
+        "E001",
+        "E002",
+        "E003",
+        "E004",
+        "E005",
+        "E006",
+        "E007",
+        "E008",
+        "E009",
+        "E010",
+        "E011",
+        "E012"
+      ],
+      "decision": "课体、求财数量、得财日期、传次迟速、龙遁干、递克和财物新旧分属不同条件段。题目与篇序不能替代同课、同事或同时满足的证据。",
+      "admission_rule": "NO_JOINT_CHART_OR_SINGLE_FORMULA_FROM_TEXTUAL_ADJACENCY"
+    },
+    {
+      "id": "S02",
+      "topic": "跨篇引用与杜传定义范围",
+      "source_refs": [
+        "E013",
+        "E014",
+        "E015",
+        "E016",
+        "E017",
+        "E018",
+        "E106",
+        "E107",
+        "E108",
+        "E109",
+        "E110",
+        "E111"
+      ],
+      "decision": "罗网、昴星、三奇、六仪在本注内主要给出跨篇位置。杜传本句则明确限于自信课中初中自刑及传行杜塞；未给具体四课三传，不以普通词义杜塞识别任意课。 本包后续已取回四项书内回指：六仪采用考试仪神与同书六仪明名的有限桥接；各占类与发用/加临、贵人/幕贵、例外条件分别保留。"
+    },
+    {
+      "id": "S03",
+      "topic": "财作闭口及两日例",
+      "source_refs": [
+        "E003",
+        "E004"
+      ],
+      "decision": "丙寅与丁卯是两个并列的明示日名；酉作财、酉遁干癸为原文字段。完整课盘、所名遁法及闭口判定的全部条件未在此给齐。",
+      "modern_refs": [
+        "E019"
+      ],
+      "modern_delta": "现代层另加天干癸与地支酉相合的解释，本源句无此断言。",
+      "admission_rule": "KEEP_TWO_DAY_EXAMPLES_SEPARATE_AND_DO_NOT_ADD_UNSOURCED_HE_RELATION"
+    },
+    {
+      "id": "S04",
+      "topic": "荣枯木的语法与现代解释",
+      "source_refs": [
+        "E020",
+        "E021",
+        "E108",
+        "E111"
+      ],
+      "decision": "原句可作荣字使动、令枯木复荣的读法；这是一项有语法根据的解释候选，不能写成已核原刻及所有流派一致结论。 仕宦三奇的超擢及六仪化凶为吉提供书内积极转机语境；这加强使枯复荣候选，仍不是逐字训释或效验结论。",
+      "modern_refs": [
+        "E022"
+      ],
+      "modern_delta": "现代层改述为草木存在荣枯两态，改变了原句可读出的转机方向。"
+    },
+    {
+      "id": "S05",
+      "topic": "末传定期的明文与异句",
+      "source_refs": [
+        "E023",
+        "E024",
+        "E025",
+        "E026"
+      ],
+      "decision": "韵文只称末传推，注句给出末传合处。注句引题出现害合评，与前韵文措辞不同；保留两句，不删除害字，也不自动增加害的计算步骤。"
+    },
+    {
+      "id": "S06",
+      "topic": "数法权重与盘的优先级",
+      "source_refs": [
+        "E027",
+        "E028",
+        "E029",
+        "E030",
+        "E031",
+        "E032"
+      ],
+      "decision": "正文同时出现上下本数、盘本数、上盘成数及专用天盘的偏重表述；旺相休死囚的分支应分别保存。如何组合、采用何种优先级和舍入精度，尚不足以执行为一个确定公式。"
+    },
+    {
+      "id": "S07",
+      "topic": "方法标签与甲子身份",
+      "source_refs": [
+        "E005",
+        "E006",
+        "E029",
+        "E030",
+        "E033",
+        "E034"
+      ],
+      "decision": "甲己子午九与甲子是明词。甲子在计数例中的日柱身份、干支上下位置或组合身份尚未由本窗明确，不能直接作为一张甲子日课的输入。",
+      "modern_refs": [
+        "E035",
+        "E036",
+        "E037"
+      ],
+      "modern_delta": "现代层补入数法名称、甲加子的盘位关系，并将休气所取的盘指定为地盘。"
+    },
+    {
+      "id": "S08",
+      "topic": "金额样例与缺失的换算链",
+      "source_refs": [
+        "E029",
+        "E030",
+        "E033",
+        "E034",
+        "E031",
+        "E032"
+      ],
+      "decision": "九九八十一、甲子春占九十两九钱均按原文保存为文字例值；从前值至后值的完整规则链未给出，不补算、拟合或把后值当实测收入。"
+    },
+    {
+      "id": "S09",
+      "topic": "锭件与数值类型",
+      "source_refs": [
+        "E038",
+        "E039",
+        "E040",
+        "E041"
+      ],
+      "decision": "生数作锭、成数作件与兽只人数等词分别涉及数量和对象单位；不能合并成金额单位，也不能在未说明古代衡制的情况下换算成现代货币或重量。"
+    },
+    {
+      "id": "S10",
+      "topic": "数诀的原字及改写边界",
+      "source_refs": [
+        "E042",
+        "E043",
+        "E040",
+        "E041",
+        "E044",
+        "E045"
+      ],
+      "decision": "笄艮、空愁半、减空恨、破达等原字全部保留。相乘相倍、空、死、孤神及刑冲等操作是否互斥或顺序叠加未明，不能用现代顺句说明消除输入与优先级缺失。",
+      "modern_refs": [
+        "E046"
+      ],
+      "modern_delta": "现代层提出两处校读；其编辑意见不构成原刻字形证据。"
+    },
+    {
+      "id": "S11",
+      "topic": "年万月千日百辰十",
+      "source_refs": [
+        "E047",
+        "E048"
+      ],
+      "decision": "源文依次为年、月、日、辰。保留辰字，不直接替成时，也不自动认定这是四个可同时相乘的倍率。",
+      "modern_refs": [
+        "E049"
+      ],
+      "modern_delta": "现代层将四项具体化为太岁、月建、日建、时辰。"
+    },
+    {
+      "id": "S12",
+      "topic": "财身强弱两条件",
+      "source_refs": [
+        "E007",
+        "E008"
+      ],
+      "decision": "财弱身强与财强身弱是两个条件分支。第二支明确身旺日月；第一支的旺地日月可按前文财弱推读为财旺时段，但该对象承接须标解释层。不能据此替换所有末传定期、归干或发用规则。",
+      "modern_refs": [
+        "E050"
+      ],
+      "modern_delta": "现代层把第一分支的旺地对象明确指定为财爻。"
+    },
+    {
+      "id": "S13",
+      "topic": "财神无气无伤的原字与条件门",
+      "source_refs": [
+        "E051",
+        "E052",
+        "E053",
+        "E054"
+      ],
+      "decision": "两固定原文均为无气无伤，且见于三传为并列条件门。无气与后续旺相等分支如何衔接存在待校问题；不得在源字段中默改有气或删去条件。",
+      "modern_refs": [
+        "E055"
+      ],
+      "modern_delta": "现代层将无气转述为不失气，方向发生变化。",
+      "admission_rule": "PRESERVE_SOURCE_WUQI_AND_MARK_INTERPRETIVE_REVERSAL"
+    },
+    {
+      "id": "S14",
+      "topic": "传次与旺衰及归干",
+      "source_refs": [
+        "E051",
+        "E052",
+        "E053",
+        "E054"
+      ],
+      "decision": "初中末给出相对次第，旺相死囚休进一步限定迟速，归日干上另有速的判断。原文没有给统一时间量或冲突裁决表，因此仅保留条件化比较，不输出绝对日期。"
+    },
+    {
+      "id": "S15",
+      "topic": "不入传后的发用路径",
+      "source_refs": [
+        "E056",
+        "E057"
+      ],
+      "decision": "类神不入传且在间处是此分支的入口，随后看发用。间处的精确盘位与年月日时候如何取应未在此定义，不能把它自动套在已入三传的同一对象上。"
+    },
+    {
+      "id": "S16",
+      "topic": "龙遁干与年月日时的克向",
+      "source_refs": [
+        "E009",
+        "E010"
+      ],
+      "decision": "被年月日时所克的是龙上所遁之干。年月日时分别取何干或支、任一还是多项同时满足、采用何遁法均未明，不能反转为龙遁干克年月日时。",
+      "admission_rule": "PATIENT_IS_DRAGON_HIDDEN_STEM_CALENDAR_AGENTS_UNRESOLVED"
+    },
+    {
+      "id": "S17",
+      "topic": "递克网鱼及干支范围",
+      "source_refs": [
+        "E058",
+        "E059"
+      ],
+      "decision": "三传递克、克己财、网鱼是本句的明示关系。干支俱取递克没有在此展开干支究指何组，也没有给各条边；不得把全部课内克关系混合成同一递克链。",
+      "modern_refs": [
+        "E060"
+      ],
+      "modern_delta": "现代层将未限定的干支指定为日干与日支。"
+    },
+    {
+      "id": "S18",
+      "topic": "财物新旧的对象范围",
+      "source_refs": [
+        "E011",
+        "E012",
+        "E061",
+        "E062"
+      ],
+      "decision": "孟仲季分类的对象明示为财爻及龙所乘，三个标签是新、半新、旧。四孟四仲四季的支名不在此句逐一列出；可以另据既有规则解释，但需区别本窗原词与规则展开。",
+      "modern_refs": [
+        "E063"
+      ],
+      "modern_delta": "现代层展开了各组地支名称。"
+    },
+    {
+      "id": "S19",
+      "topic": "来年太岁与旧财",
+      "source_refs": [
+        "E064",
+        "E065",
+        "E011",
+        "E012",
+        "E061",
+        "E062"
+      ],
+      "decision": "来年太岁旧财是另起的又字条件；来年与已见的时间承接含疑，不擅改去年或明年见。它与孟仲季分类发生重合时的优先级也未给出。",
+      "modern_refs": [
+        "E066"
+      ],
+      "modern_delta": "现代层将原句解释为旧事到未来才见结果，补足了一个时间叙述。"
+    },
+    {
+      "id": "S20",
+      "topic": "文本判词与事件证据",
+      "source_refs": [
+        "E001",
+        "E002",
+        "E003",
+        "E004",
+        "E033",
+        "E034",
+        "E053",
+        "E054",
+        "E009",
+        "E010",
+        "E011",
+        "E012"
+      ],
+      "decision": "不成、难得、金额、早晚、真财及新旧均为文本论法或例值。本组无事主、占时、完整课盘或事后反馈，任何条目都不登记为经验证明或真实收益。",
+      "admission_rule": "OBSERVED_EVENT_AND_FINANCIAL_OUTCOME_REMAIN_NULL"
+    }
+  ],
+  "unresolved_items": [
+    {
+      "id": "U01",
+      "issue": "末传韵文与注句题词不一致",
+      "source_refs": [
+        "E023",
+        "E024",
+        "E025",
+        "E026"
+      ],
+      "need": "有版次和页码的原刻或可靠异本，裁定交、害合评及其标点；本轮仅保留固定电子字面。"
+    },
+    {
+      "id": "U02",
+      "issue": "数法输入、盘位及运算组合尚不确定",
+      "source_refs": [
+        "E005",
+        "E006",
+        "E027",
+        "E028",
+        "E029",
+        "E030",
+        "E031",
+        "E032",
+        "E044",
+        "E045"
+      ],
+      "need": "分清上/下盘、甲子身份及乘除加倍减半的条件顺序和方法选项，才能执行确定性算法。"
+    },
+    {
+      "id": "U03",
+      "issue": "九九八十一到春占金额的完整链缺失",
+      "source_refs": [
+        "E029",
+        "E030",
+        "E033",
+        "E034"
+      ],
+      "need": "解释或原刻支持的中间步骤；不得倒推参数拟合例值。"
+    },
+    {
+      "id": "U04",
+      "issue": "数诀疑字及对象单位待校",
+      "source_refs": [
+        "E040",
+        "E041",
+        "E044",
+        "E045"
+      ],
+      "need": "原刻核笄艮、空愁半、减空恨、破达，以及相应物类与单位；现代编者改读只作候选。"
+    },
+    {
+      "id": "U05",
+      "issue": "无气与旺相迟速分支及现代反向解释",
+      "source_refs": [
+        "E051",
+        "E052",
+        "E053",
+        "E054"
+      ],
+      "modern_refs": [
+        "E055"
+      ],
+      "need": "核定原刻字形、条件范围及可比较的异本；现有两电子见证同文不足以改为有气。"
+    },
+    {
+      "id": "U06",
+      "issue": "年月日时及干支在真财和递克条中的具体对象",
+      "source_refs": [
+        "E056",
+        "E057",
+        "E009",
+        "E010",
+        "E058",
+        "E059"
+      ],
+      "need": "明确所用日历层、干支范围、所名遁法、受克条件组合及递克边；当前均不补算。"
+    },
+    {
+      "id": "U07",
+      "issue": "来年已见句的时间与新旧分类优先级",
+      "source_refs": [
+        "E064",
+        "E065",
+        "E011",
+        "E012"
+      ],
+      "modern_refs": [
+        "E066"
+      ],
+      "need": "核原刻来年及已见；另寻作者对太岁与孟仲季分类同时适用时的说明，不能凭今人顺译裁定。"
+    },
+    {
+      "id": "U08",
+      "issue": "回指定义已取回；荣枯木的唯一训释与跨占类条件迁移仍未定",
+      "source_refs": [
+        "E013",
+        "E014",
+        "E015",
+        "E016",
+        "E020",
+        "E021",
+        "E017",
+        "E018",
+        "E106",
+        "E107",
+        "E108",
+        "E109",
+        "E110",
+        "E111"
+      ],
+      "modern_refs": [
+        "E022"
+      ],
+      "need": "本包已定位孕产、婚姻、仕宦、考试的必要原文及六仪别名桥接；剩余需原刻/明确训释支持荣枯木读法、三奇类型选择与各占类条件能否迁移，不再把可用书内定义列为缺失。",
+      "resolved_in_this_package": "FOUR_REFERENTS_LOCATED; SIX_YI_ALIAS_BRIDGE_BOUNDED"
+    }
+  ],
+  "teaching": [
+    {
+      "topic": "先按问题分栏",
+      "text": "求不求得到、求得多少、何时得到、财物新旧，是相邻却不同的问题；每条论法先列条件，再讨论其对象。",
+      "source_refs": [
+        "E001",
+        "E002",
+        "E005",
+        "E006",
+        "E007",
+        "E008",
+        "E011",
+        "E012"
+      ]
+    },
+    {
+      "topic": "先读克向再填对象",
+      "text": "龙上所遁之干在此是受克方。年、月、日、时的具体取值尚未给出，图中应保留未知端点。",
+      "source_refs": [
+        "E009",
+        "E010"
+      ]
+    },
+    {
+      "topic": "原字与解释分开",
+      "text": "疑字保留在原文层；今人的顺读、补出的对象和校字另放解释层。",
+      "source_refs": [
+        "E025",
+        "E026",
+        "E040",
+        "E041",
+        "E044",
+        "E045",
+        "E051",
+        "E052",
+        "E064",
+        "E065"
+      ]
+    },
+    {
+      "topic": "判期保留条件分支",
+      "text": "末传合处、财身旺地、传次旺衰、归干和发用分别列出入口条件；本组尚未给它们一个共同优先级。",
+      "source_refs": [
+        "E025",
+        "E026",
+        "E007",
+        "E008",
+        "E051",
+        "E052",
+        "E053",
+        "E054",
+        "E056",
+        "E057"
+      ]
+    }
+  ],
+  "input_controls": [
+    {
+      "id": "NA01",
+      "rule": "数量示例的甲子不自动标注为甲子日。",
+      "refs": [
+        "E078"
+      ]
+    },
+    {
+      "id": "NA02",
+      "rule": "两个具名日共用酉财遁癸的句式，不等于同一课同一盘。",
+      "refs": [
+        "E003"
+      ]
+    },
+    {
+      "id": "NA03",
+      "rule": "旧同日查询仅复用酉癸与财身份，不带入不同来源的D、四课、三传、空态或天将。",
+      "refs": [
+        "E070",
+        "E072"
+      ]
+    },
+    {
+      "id": "NA04",
+      "rule": "如、若、凡、又及异段一般论法须各有条件作用域，不能在闭口例中追加所有后续条件。",
+      "refs": [
+        "E003",
+        "E007",
+        "E082",
+        "E056",
+        "E009"
+      ]
+    },
+    {
+      "id": "NA05",
+      "rule": "将本体、龙所乘支与龙上所遁干不合并。",
+      "refs": [
+        "E009",
+        "E011",
+        "E083"
+      ]
+    },
+    {
+      "id": "NA06",
+      "rule": "三传递克不自动补成日干起链或末端克日的全链；干支俱取递克的结构待具体文字裁定。",
+      "refs": [
+        "E058",
+        "E084"
+      ]
+    },
+    {
+      "id": "NA07",
+      "rule": "来源内数量与传统判断不作为观测金钱、到账日或预测准确率。",
+      "refs": [
+        "E076",
+        "E078",
+        "E025"
+      ]
+    },
+    {
+      "id": "NA08",
+      "rule": "来年太岁不能用本次研究年月填充；原占年未知。",
+      "refs": [
+        "E086"
+      ]
+    },
+    {
+      "id": "NA09",
+      "rule": "原录自信保持原字，不以其他书定义自动改为自任。害合评、双大数旺、笄艮、空愁、破达等疑读原刻未核；未用新算法修正文字。",
+      "refs": [
+        "E017",
+        "E025",
+        "E078",
+        "E080"
+      ]
+    }
+  ],
+  "prior_coverage": {
+    "guide_whole_section_already_read": [
+      "E067",
+      "E087"
+    ],
+    "old_cuiyan_parent_or_entry_windows": [
+      "E088",
+      "E089",
+      "E090"
+    ],
+    "bounded_exact_searches": [
+      {
+        "literal_or_pattern": "甲己子午九",
+        "scope": "current study/**/*.md and study/**/*.json restricted to baseline-tracked paths; no historic deleted blobs or raw sources",
+        "matching_paths": [],
+        "count": 0,
+        "first_discovery_inference": false
+      },
+      {
+        "literal_or_pattern": "网鱼",
+        "scope": "current study/**/*.md and study/**/*.json restricted to baseline-tracked paths; no historic deleted blobs or raw sources",
+        "matching_paths": [],
+        "count": 0,
+        "first_discovery_inference": false
+      },
+      {
+        "literal_or_pattern": "凡财弱身强",
+        "scope": "current study/**/*.md and study/**/*.json restricted to baseline-tracked paths; no historic deleted blobs or raw sources",
+        "matching_paths": [],
+        "count": 0,
+        "first_discovery_inference": false
+      },
+      {
+        "literal_or_pattern": "罗网杜传空费力",
+        "scope": "current study/**/*.md and study/**/*.json restricted to baseline-tracked paths; no historic deleted blobs or raw sources",
+        "matching_paths": [
+          "study/data/cuiyan-initial-wealth-final-ke-admission-2720-r1.json",
+          "study/SESSION-2720-D8-CUIYAN-INITIAL-WEALTH-FINAL-KE-ADMISSION-R1.md"
+        ],
+        "count": 2,
+        "first_discovery_inference": false
+      },
+      {
+        "literal_or_pattern": "QIUCAI_FOLLOWING",
+        "scope": "current study/**/*.md and study/**/*.json restricted to baseline-tracked paths; no historic deleted blobs or raw sources",
+        "matching_paths": [
+          "study/data/wealth-ghost-cross-section-role-audit-2714-r1.json"
+        ],
+        "count": 1,
+        "first_discovery_inference": false
+      }
+    ],
+    "claim": "当前增量可表述为既见载体篇末完整组的细核与输入分层；不称首次取得原文、新古刻、首次发现或新增效验。"
+  },
+  "shared_literal_doubts": [
+    {
+      "kind": "verse_and_commentary_wording",
+      "literal": "成期末传害合评者",
+      "both_electronic_texts_agree": true,
+      "emendation_admitted": false,
+      "locators": [
+        {
+          "source_id": "cuiyan_001h",
+          "paragraph_ordinal": 45,
+          "span": [
+            79,
+            87
+          ],
+          "literal": "成期末传害合评者",
+          "sha256": "be3cb047aa4f601ee62897203b407e2d33f1ecf4a36f4051272fc944b69802d8"
+        },
+        {
+          "source_id": "cuiyan_libokang",
+          "paragraph_ordinal": 883,
+          "span": [
+            111,
+            119
+          ],
+          "literal": "成期末传害合评者",
+          "sha256": "be3cb047aa4f601ee62897203b407e2d33f1ecf4a36f4051272fc944b69802d8"
+        }
+      ],
+      "status": "PRESERVE_LITERAL_PENDING_FACSIMILE_OR_INDEPENDENT_EDITION"
+    },
+    {
+      "kind": "amount_wording",
+      "literal": "取于其另数如支",
+      "both_electronic_texts_agree": true,
+      "emendation_admitted": false,
+      "locators": [
+        {
+          "source_id": "cuiyan_001h",
+          "paragraph_ordinal": 46,
+          "span": [
+            97,
+            104
+          ],
+          "literal": "取于其另数如支",
+          "sha256": "af0b8cfba7334e3333750b3bb5e79c8356618a78aee8ddd4849886fac7e37d6e"
+        },
+        {
+          "source_id": "cuiyan_libokang",
+          "paragraph_ordinal": 885,
+          "span": [
+            97,
+            104
+          ],
+          "literal": "取于其另数如支",
+          "sha256": "af0b8cfba7334e3333750b3bb5e79c8356618a78aee8ddd4849886fac7e37d6e"
+        }
+      ],
+      "status": "PRESERVE_LITERAL_PENDING_FACSIMILE_OR_INDEPENDENT_EDITION"
+    },
+    {
+      "kind": "amount_wording",
+      "literal": "双件定取财爻五行断之",
+      "both_electronic_texts_agree": true,
+      "emendation_admitted": false,
+      "locators": [
+        {
+          "source_id": "cuiyan_001h",
+          "paragraph_ordinal": 46,
+          "span": [
+            117,
+            127
+          ],
+          "literal": "双件定取财爻五行断之",
+          "sha256": "6b6a04455c72ed851df7c1eeed633fb356d9320d147ef4881cb29080845cc423"
+        },
+        {
+          "source_id": "cuiyan_libokang",
+          "paragraph_ordinal": 885,
+          "span": [
+            117,
+            127
+          ],
+          "literal": "双件定取财爻五行断之",
+          "sha256": "6b6a04455c72ed851df7c1eeed633fb356d9320d147ef4881cb29080845cc423"
+        }
+      ],
+      "status": "PRESERVE_LITERAL_PENDING_FACSIMILE_OR_INDEPENDENT_EDITION"
+    },
+    {
+      "kind": "quantity_object_wording",
+      "literal": "笄艮七数为一筒",
+      "both_electronic_texts_agree": true,
+      "emendation_admitted": false,
+      "locators": [
+        {
+          "source_id": "cuiyan_001h",
+          "paragraph_ordinal": 46,
+          "span": [
+            189,
+            196
+          ],
+          "literal": "笄艮七数为一筒",
+          "sha256": "378177db29293e1cb7bfbfca16ce0d459ec4337a89e877b74a3691b07b5c818b"
+        },
+        {
+          "source_id": "cuiyan_libokang",
+          "paragraph_ordinal": 887,
+          "span": [
+            31,
+            38
+          ],
+          "literal": "笄艮七数为一筒",
+          "sha256": "378177db29293e1cb7bfbfca16ce0d459ec4337a89e877b74a3691b07b5c818b"
+        }
+      ],
+      "status": "PRESERVE_LITERAL_PENDING_FACSIMILE_OR_INDEPENDENT_EDITION"
+    },
+    {
+      "kind": "quantity_empty_wording",
+      "literal": "休之本数空愁半",
+      "both_electronic_texts_agree": true,
+      "emendation_admitted": false,
+      "locators": [
+        {
+          "source_id": "cuiyan_001h",
+          "paragraph_ordinal": 46,
+          "span": [
+            229,
+            236
+          ],
+          "literal": "休之本数空愁半",
+          "sha256": "b5dac3ffd5ab44f3d8898bdee47c923a58ed770c4957c15f330fdfee00861271"
+        },
+        {
+          "source_id": "cuiyan_libokang",
+          "paragraph_ordinal": 887,
+          "span": [
+            71,
+            78
+          ],
+          "literal": "休之本数空愁半",
+          "sha256": "b5dac3ffd5ab44f3d8898bdee47c923a58ed770c4957c15f330fdfee00861271"
+        }
+      ],
+      "status": "PRESERVE_LITERAL_PENDING_FACSIMILE_OR_INDEPENDENT_EDITION"
+    },
+    {
+      "kind": "quantity_isolated_wording",
+      "literal": "孤神十分减空恨",
+      "both_electronic_texts_agree": true,
+      "emendation_admitted": false,
+      "locators": [
+        {
+          "source_id": "cuiyan_001h",
+          "paragraph_ordinal": 46,
+          "span": [
+            245,
+            252
+          ],
+          "literal": "孤神十分减空恨",
+          "sha256": "0c0892176293238c61d0d992c26429070af3e92b4154c64fe7c91ae3c53edc69"
+        },
+        {
+          "source_id": "cuiyan_libokang",
+          "paragraph_ordinal": 887,
+          "span": [
+            87,
+            94
+          ],
+          "literal": "孤神十分减空恨",
+          "sha256": "0c0892176293238c61d0d992c26429070af3e92b4154c64fe7c91ae3c53edc69"
+        }
+      ],
+      "status": "PRESERVE_LITERAL_PENDING_FACSIMILE_OR_INDEPENDENT_EDITION"
+    },
+    {
+      "kind": "quantity_damage_wording",
+      "literal": "刑冲破达十减七",
+      "both_electronic_texts_agree": true,
+      "emendation_admitted": false,
+      "locators": [
+        {
+          "source_id": "cuiyan_001h",
+          "paragraph_ordinal": 46,
+          "span": [
+            253,
+            260
+          ],
+          "literal": "刑冲破达十减七",
+          "sha256": "ff2fdf85ad73f2427f307c4f4242cafc09532a17dac60a9700ee226d64c0cfa4"
+        },
+        {
+          "source_id": "cuiyan_libokang",
+          "paragraph_ordinal": 887,
+          "span": [
+            95,
+            102
+          ],
+          "literal": "刑冲破达十减七",
+          "sha256": "ff2fdf85ad73f2427f307c4f4242cafc09532a17dac60a9700ee226d64c0cfa4"
+        }
+      ],
+      "status": "PRESERVE_LITERAL_PENDING_FACSIMILE_OR_INDEPENDENT_EDITION"
+    },
+    {
+      "kind": "new_old_temporal_wording",
+      "literal": "又临来年太岁为旧财，旧事来年已见",
+      "both_electronic_texts_agree": true,
+      "emendation_admitted": false,
+      "locators": [
+        {
+          "source_id": "cuiyan_001h",
+          "paragraph_ordinal": 48,
+          "span": [
+            168,
+            184
+          ],
+          "literal": "又临来年太岁为旧财，旧事来年已见",
+          "sha256": "2b9e8a125ac5b49d9dc87fa2d833457f5518d0456d1b2bbc1d7819709ac0b632"
+        },
+        {
+          "source_id": "cuiyan_libokang",
+          "paragraph_ordinal": 889,
+          "span": [
+            199,
+            215
+          ],
+          "literal": "又临来年太岁为旧财，旧事来年已见",
+          "sha256": "2b9e8a125ac5b49d9dc87fa2d833457f5518d0456d1b2bbc1d7819709ac0b632"
+        }
+      ],
+      "status": "PRESERVE_LITERAL_PENDING_FACSIMILE_OR_INDEPENDENT_EDITION"
+    }
+  ],
+  "deduplication": {
+    "new_primary_source": false,
+    "new_case_validation": false,
+    "new_interpretive_and_input_audit": true,
+    "first_discovery_claim": false
+  },
+  "registration_plan": {
+    "existing_source": "DLR-SRC-0007",
+    "new_witness": "DLR-WIT-5681",
+    "sources_after": 678,
+    "witnesses_after": 5681
+  },
+  "operation_scope": {
+    "source_named_days_admitted": [
+      "丙寅",
+      "丁卯"
+    ],
+    "new_numerical_model_inputs": [],
+    "new_domain_operations": {
+      "calendar": 0,
+      "day_void": 0,
+      "xundun": 0,
+      "wuzi_dun": 0,
+      "element_edges": 0,
+      "plate_shifts": 0,
+      "four_lessons": 0,
+      "transmission_selection": 0,
+      "heavenly_generals": 0,
+      "full_charts": 0,
+      "wealth_amount": 0
+    },
+    "old_domain_projections_executed": 0,
+    "new_http_source_requests": 0,
+    "fixed_text_helper_module_loaded": true,
+    "next_body_admitted": false,
+    "source_named_day_scope": "CURRENT_CLOSING_GROUP_ONLY_NOT_DEFINITION_DEPENDENCIES"
+  },
+  "historical_constraints": {
+    "original_next_retained": true,
+    "global_open_issues": 189,
+    "historical_frontier": "SESSION-2523/2524",
+    "third_book_and_production_freeze_retained": true,
+    "context_growth": "defer"
+  },
+  "independent_review": {
+    "source_audit_sha256": "89152d0b6bea313cb1ba48f7c47fc654f810bbcbd9689505e4cf17d99083094c",
+    "input_audit_sha256": "6ceba478c5d0078cd049bcbbe64a04206977540aee8df085086fcc27d2412f91",
+    "semantic_audit_sha256": "efb4cc36e24b3c8d5be3d547e6a812ee12e9915829a3b274f54c5d1a8fbfa4db",
+    "cross_reference_audit_sha256": "ae5854a01a1f5adc2e89608b9440badca15c7ba577b09d502b00235301357144"
+  },
+  "next_package": {
+    "scope": "STRUCTURE_AND_SHORT_ENTRY_ANCHOR_ONLY_NO_NEXT_BODY_ADMISSION",
+    "possible_complete_package_title": "粹言卷十出行第七：完整篇章的条件、参照及输入边界",
+    "entry": [
+      {
+        "source_id": "cuiyan_001h",
+        "paragraph_ordinal": 51,
+        "span": [
+          0,
+          8
+        ],
+        "literal": "出行先看天干踪，",
+        "sha256": "d712ac838f6bde5e382399fcdaa17468c687b84817163a700a3101cf34e0629b"
+      },
+      {
+        "source_id": "cuiyan_libokang",
+        "paragraph_ordinal": 891,
+        "span": [
+          0,
+          8
+        ],
+        "literal": "出行先看天干踪，",
+        "sha256": "d712ac838f6bde5e382399fcdaa17468c687b84817163a700a3101cf34e0629b"
+      }
+    ],
+    "start_heading": [
+      {
+        "element": "p",
+        "source_id": "cuiyan_001h",
+        "paragraph_ordinal": 50,
+        "paragraph_ordinal_basis": "ONE_BASED_ALL_P_ELEMENTS",
+        "class": null,
+        "article_paragraph_ordinal": 48,
+        "class_paragraph_ordinal": null,
+        "paragraph_raw_codepoints": 5,
+        "paragraph_raw_utf8_bytes": 13,
+        "paragraph_raw_sha256": "2067a0ba0fd1962f3940c4f13f8e16df405171978bb1bd93659c57a22e67f39e",
+        "paragraph_trimmed_codepoints": 4,
+        "paragraph_trimmed_utf8_bytes": 12,
+        "paragraph_trimmed_sha256": "8373a98eeac5876e417a4e6eeb6597223a0f9764c03798eaabde110e3c75735e",
+        "trimmed_prefix_codepoints": 0,
+        "trimmed_suffix_codepoints": 1,
+        "span": [
+          0,
+          4
+        ],
+        "literal": "出行第七",
+        "sha256": "8373a98eeac5876e417a4e6eeb6597223a0f9764c03798eaabde110e3c75735e"
+      },
+      {
+        "source_id": "cuiyan_libokang",
+        "element": "h2",
+        "h2_ordinal": 148,
+        "after_paragraph_ordinal": 890,
+        "before_paragraph_ordinal": 891,
+        "raw_codepoints": 4,
+        "trimmed_codepoints": 4,
+        "raw_sha256": "8373a98eeac5876e417a4e6eeb6597223a0f9764c03798eaabde110e3c75735e",
+        "trimmed_sha256": "8373a98eeac5876e417a4e6eeb6597223a0f9764c03798eaabde110e3c75735e",
+        "literal": "出行第七"
+      }
+    ],
+    "cuiyan_001h": {
+      "source_paragraph_ordinals": [
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70
+      ],
+      "source_paragraph_count": 20,
+      "last_nonempty_source_container": {
+        "source_id": "cuiyan_001h",
+        "paragraph_ordinal": 70,
+        "paragraph_ordinal_basis": "ONE_BASED_ALL_P_ELEMENTS",
+        "class": null,
+        "article_paragraph_ordinal": 68,
+        "class_paragraph_ordinal": null,
+        "paragraph_raw_codepoints": 191,
+        "paragraph_raw_utf8_bytes": 571,
+        "paragraph_raw_sha256": "37f3b87465fc25e1b77f4cca391a7ddabe6838fd85b42aea2f660bd6af2dbf6f",
+        "paragraph_trimmed_codepoints": 190,
+        "paragraph_trimmed_utf8_bytes": 570,
+        "paragraph_trimmed_sha256": "dfa857d750b7416dd92bc72cff07978832b343dd1c871fd4560996e97eaa683c",
+        "trimmed_prefix_codepoints": 0,
+        "trimmed_suffix_codepoints": 1
+      },
+      "blank_separator": {
+        "source_id": "cuiyan_001h",
+        "paragraph_ordinal": 71,
+        "paragraph_ordinal_basis": "ONE_BASED_ALL_P_ELEMENTS",
+        "class": null,
+        "article_paragraph_ordinal": 69,
+        "class_paragraph_ordinal": null,
+        "paragraph_raw_codepoints": 2,
+        "paragraph_raw_utf8_bytes": 2,
+        "paragraph_raw_sha256": "6c179f21e6f62b629055d8ab40f454ed02e48b68563913473b857d3638e23b28",
+        "paragraph_trimmed_codepoints": 0,
+        "paragraph_trimmed_utf8_bytes": 0,
+        "paragraph_trimmed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "trimmed_prefix_codepoints": 2,
+        "trimmed_suffix_codepoints": 2
+      },
+      "exclusive_heading": {
+        "element": "p",
+        "source_id": "cuiyan_001h",
+        "paragraph_ordinal": 72,
+        "paragraph_ordinal_basis": "ONE_BASED_ALL_P_ELEMENTS",
+        "class": null,
+        "article_paragraph_ordinal": 70,
+        "class_paragraph_ordinal": null,
+        "paragraph_raw_codepoints": 5,
+        "paragraph_raw_utf8_bytes": 13,
+        "paragraph_raw_sha256": "5417513cedeb1b305781f17a6b288ff5f3814d8740ea26740144edd2665ccfd3",
+        "paragraph_trimmed_codepoints": 4,
+        "paragraph_trimmed_utf8_bytes": 12,
+        "paragraph_trimmed_sha256": "c36f803a58f45b419535a412b970145e07c04829a535a1a876cb5bf5b32a9d0d",
+        "trimmed_prefix_codepoints": 0,
+        "trimmed_suffix_codepoints": 1,
+        "span": [
+          0,
+          4
+        ],
+        "literal": "行人第八",
+        "sha256": "c36f803a58f45b419535a412b970145e07c04829a535a1a876cb5bf5b32a9d0d"
+      }
+    },
+    "cuiyan_libokang": {
+      "source_paragraph_ordinals": [
+        891,
+        893,
+        895,
+        897,
+        899,
+        901,
+        903,
+        905,
+        907,
+        909,
+        911,
+        913,
+        915
+      ],
+      "modern_paragraph_ordinals": [
+        892,
+        894,
+        896,
+        898,
+        900,
+        902,
+        904,
+        906,
+        908,
+        910,
+        912,
+        914,
+        916
+      ],
+      "source_paragraph_count": 13,
+      "modern_paragraph_count": 13,
+      "last_source_container": {
+        "source_id": "cuiyan_libokang",
+        "paragraph_ordinal": 915,
+        "paragraph_ordinal_basis": "ONE_BASED_ALL_P_ELEMENTS",
+        "class": "o",
+        "article_paragraph_ordinal": null,
+        "class_paragraph_ordinal": 456,
+        "paragraph_raw_codepoints": 222,
+        "paragraph_raw_utf8_bytes": 666,
+        "paragraph_raw_sha256": "4317aa3535be1f8f88fc0ef64b7a3ff570c8c3c3115fe4c931ea8c21e9956a9f",
+        "paragraph_trimmed_codepoints": 222,
+        "paragraph_trimmed_utf8_bytes": 666,
+        "paragraph_trimmed_sha256": "4317aa3535be1f8f88fc0ef64b7a3ff570c8c3c3115fe4c931ea8c21e9956a9f",
+        "trimmed_prefix_codepoints": 0,
+        "trimmed_suffix_codepoints": 0
+      },
+      "last_container_before_heading": {
+        "source_id": "cuiyan_libokang",
+        "paragraph_ordinal": 916,
+        "paragraph_ordinal_basis": "ONE_BASED_ALL_P_ELEMENTS",
+        "class": "t",
+        "article_paragraph_ordinal": null,
+        "class_paragraph_ordinal": 456,
+        "paragraph_raw_codepoints": 304,
+        "paragraph_raw_utf8_bytes": 912,
+        "paragraph_raw_sha256": "4f6f57ed5f60f15517d9053ba99a8fb41746a00659730cc238b059e07be8d6b3",
+        "paragraph_trimmed_codepoints": 304,
+        "paragraph_trimmed_utf8_bytes": 912,
+        "paragraph_trimmed_sha256": "4f6f57ed5f60f15517d9053ba99a8fb41746a00659730cc238b059e07be8d6b3",
+        "trimmed_prefix_codepoints": 0,
+        "trimmed_suffix_codepoints": 0
+      },
+      "exclusive_heading": {
+        "source_id": "cuiyan_libokang",
+        "element": "h2",
+        "h2_ordinal": 149,
+        "after_paragraph_ordinal": 916,
+        "before_paragraph_ordinal": 917,
+        "raw_codepoints": 4,
+        "trimmed_codepoints": 4,
+        "raw_sha256": "c36f803a58f45b419535a412b970145e07c04829a535a1a876cb5bf5b32a9d0d",
+        "trimmed_sha256": "c36f803a58f45b419535a412b970145e07c04829a535a1a876cb5bf5b32a9d0d",
+        "literal": "行人第八"
+      }
+    },
+    "body_final_line": null,
+    "admitted_end_spans": null,
+    "full_target_sha256": null,
+    "full_group_text_identity": null,
+    "body_semantic_admission_done": false,
+    "next_body_admitted": false,
+    "meaning": "仅核容器、层次、短入口锚点及篇章标题边界。20/13原文段尚未做完整对齐，不能由上一篇的同文关系推定下一篇同文。",
+    "title": "粹言卷十出行第七：整章对齐、主客与动静条件、行程输入边界",
+    "acceptance": "从出行第七入口至行人第八前，完整20/13原段对齐、现代层分开；各类主客/动静/行程条件与原例输入分别核验，旧值优先，依赖/疑读及未决保留，独立复核、保存及同提交CI。",
+    "scope_audit_sha256": "9ddadc027973673f3ec14c4ee9aa6484b242d906d0085ab0a0190573745c920d"
+  },
+  "cross_reference_followup": {
+    "definition_windows": [
+      {
+        "id": "CRD01",
+        "source_id": "cuiyan_libokang",
+        "paragraph_ordinal": 749,
+        "span": [
+          128,
+          179
+        ],
+        "heading": {
+          "h2_ordinal": 142,
+          "literal": "孕产第二",
+          "text_sha256": "bedc80ccde6dc123c25ad40faaf39d19e88a99b69d3c9206e8e14f235054d913"
+        },
+        "volume": {
+          "h2_ordinal": 140,
+          "literal": "卷九·指南汇笺",
+          "text_sha256": "0cb2ea3bd4219ca787bb3d64e17f5d54ae731f9915414b0db838079b8c4105ad"
+        },
+        "evidence_ref": "E106",
+        "source_body_includes": false,
+        "example_days_or_charts_imported": false
+      },
+      {
+        "id": "CRD02",
+        "source_id": "cuiyan_libokang",
+        "paragraph_ordinal": 737,
+        "span": [
+          32,
+          52
+        ],
+        "heading": {
+          "h2_ordinal": 141,
+          "literal": "婚姻第一",
+          "text_sha256": "3d0952666f31f1d2011ecd24ca19944178ac9a030e86d3f23acdf777f4a954da"
+        },
+        "volume": {
+          "h2_ordinal": 140,
+          "literal": "卷九·指南汇笺",
+          "text_sha256": "0cb2ea3bd4219ca787bb3d64e17f5d54ae731f9915414b0db838079b8c4105ad"
+        },
+        "evidence_ref": "E107",
+        "source_body_includes": false,
+        "example_days_or_charts_imported": false
+      },
+      {
+        "id": "CRD03",
+        "source_id": "cuiyan_libokang",
+        "paragraph_ordinal": 827,
+        "span": [
+          0,
+          64
+        ],
+        "heading": {
+          "h2_ordinal": 144,
+          "literal": "仕宦第四",
+          "text_sha256": "b5146a80f83b01141a9303fe62f137ee39b1343f8496d2d2d19817664294b5a3"
+        },
+        "volume": {
+          "h2_ordinal": 140,
+          "literal": "卷九·指南汇笺",
+          "text_sha256": "0cb2ea3bd4219ca787bb3d64e17f5d54ae731f9915414b0db838079b8c4105ad"
+        },
+        "evidence_ref": "E108",
+        "source_body_includes": false,
+        "example_days_or_charts_imported": false
+      },
+      {
+        "id": "CRD04",
+        "source_id": "cuiyan_libokang",
+        "paragraph_ordinal": 783,
+        "span": [
+          119,
+          143
+        ],
+        "heading": {
+          "h2_ordinal": 143,
+          "literal": "考试第三",
+          "text_sha256": "64e06796e89c574b593a1766c806f26fbfa648ef1d0eb8672c06cf3a956227fc"
+        },
+        "volume": {
+          "h2_ordinal": 140,
+          "literal": "卷九·指南汇笺",
+          "text_sha256": "0cb2ea3bd4219ca787bb3d64e17f5d54ae731f9915414b0db838079b8c4105ad"
+        },
+        "evidence_ref": "E109",
+        "source_body_includes": false,
+        "example_days_or_charts_imported": false
+      },
+      {
+        "id": "CRD05",
+        "source_id": "cuiyan_libokang",
+        "paragraph_ordinal": 593,
+        "span": [
+          8,
+          20
+        ],
+        "heading": {
+          "h2_ordinal": 107,
+          "literal": "旬首还须贵作仪",
+          "text_sha256": "5ebd7754b7b1c7839e3dbbe91b088ce2b572323841b5819db51651ac72baf1e8"
+        },
+        "volume": {
+          "h2_ordinal": 101,
+          "literal": "卷七·毕法补谈之六 格例",
+          "text_sha256": "95b418fe54ed43c55e13dd22cf444e34e00dfc12843903bb3a6a0808a0d20727"
+        },
+        "evidence_ref": "E110",
+        "source_body_includes": false,
+        "example_days_or_charts_imported": false
+      },
+      {
+        "id": "CRD06",
+        "source_id": "cuiyan_libokang",
+        "paragraph_ordinal": 593,
+        "span": [
+          35,
+          98
+        ],
+        "heading": {
+          "h2_ordinal": 107,
+          "literal": "旬首还须贵作仪",
+          "text_sha256": "5ebd7754b7b1c7839e3dbbe91b088ce2b572323841b5819db51651ac72baf1e8"
+        },
+        "volume": {
+          "h2_ordinal": 101,
+          "literal": "卷七·毕法补谈之六 格例",
+          "text_sha256": "95b418fe54ed43c55e13dd22cf444e34e00dfc12843903bb3a6a0808a0d20727"
+        },
+        "evidence_ref": "E111",
+        "source_body_includes": false,
+        "example_days_or_charts_imported": false
+      }
+    ],
+    "links": [
+      {
+        "term": "罗网",
+        "query_ref": "E014",
+        "definition_refs": [
+          "E106"
+        ],
+        "target_heading": "孕产第二",
+        "status": "EXPLICIT_TARGET_AND_DEFINITION_FOUND",
+        "bounded_conclusion": "回指目标中明确给出干前天罗、支前地网及干支乘网；其空亡或年命冲破例外属于孕产段的原条件。",
+        "limits": [
+          "不执行定位计算",
+          "不将难产判词转换成求财判词",
+          "不自动将孕产的破罗破网例外并入当前求财组"
+        ]
+      },
+      {
+        "term": "昴星",
+        "query_ref": "E103",
+        "definition_refs": [
+          "E107"
+        ],
+        "target_heading": "婚姻第一",
+        "status": "EXPLICIT_TARGET_AND_ABBREVIATED_DEFINITION_FOUND",
+        "bounded_conclusion": "回指目标确有四课无遥、取昴星上下神为用的简述。",
+        "limits": [
+          "简述不构成完整九宗门判定输入",
+          "不把婚姻必舛转换成所有占类的普遍结论",
+          "既有C1昴星完整输入约束仅作研究边界提醒，不填补本组四课"
+        ]
+      },
+      {
+        "term": "三奇",
+        "query_ref": "E104",
+        "definition_refs": [
+          "E108"
+        ],
+        "target_heading": "仕宦第四",
+        "status": "EXPLICIT_TARGET_WITH_MULTIPLE_NAMED_FORMS_FOUND",
+        "bounded_conclusion": "原文并列旬奇示例、亥子丑联珠、天上乙丙丁、地下甲戊庚，并有入传及异政超擢的仕宦语境。",
+        "limits": [
+          "不为当前求财组择定唯一三奇类型",
+          "不把联珠无条件等同三奇",
+          "不准入外部段落日旬示例作当前数值模型输入",
+          "不把仕宦超擢视作求财实效"
+        ]
+      },
+      {
+        "term": "六仪",
+        "query_ref": "E105",
+        "definition_refs": [
+          "E109",
+          "E110",
+          "E111"
+        ],
+        "target_heading": "考试第三",
+        "status": "TARGET_USES_YISHEN_ALIAS_WITH_BOUNDED_INTRA_BOOK_BRIDGE",
+        "bounded_conclusion": "考试第三没有直接写六仪；p783写旬首即仪神。由同书卷七p593明文旬首发用曰六仪支持有限关联。",
+        "limits": [
+          "不能说考试段直接写了六仪二字",
+          "旬首存在不等于六仪格成立",
+          "发用、加临日干年命、贵人、幕贵条件分别保留",
+          "考试幕贵与富贵六仪的贵人条件不能合并",
+          "p593仪克行年者凶例外保留",
+          "不准入外部日例或完整课盘"
+        ]
+      }
+    ],
+    "rong_ku_mu_reading": {
+      "current_verse": {
+        "evidence_ref": "E021"
+      },
+      "candidate_reading": "三奇六仪使枯木复荣的积极救助譬喻",
+      "status": "CONTEXT_SUPPORTED_READING_CANDIDATE_NOT_EXPLICIT_GLOSS_OR_EMENDATION",
+      "support_refs": [
+        "E108",
+        "E111"
+      ],
+      "basis": "仕宦原文对三奇给出入传与超擢语境；同书六仪定义给出化凶为吉语境，较支持积极转机的读法。",
+      "counterweight_refs": [
+        "E109",
+        "E110",
+        "E111"
+      ],
+      "conditions_retained": [
+        "三奇类别未唯一化",
+        "入传或发用等结构条件不能删去",
+        "仪克行年者凶",
+        "贵人/幕贵作用及占类分别保留"
+      ],
+      "not_established": [
+        "没有发现荣枯木逐字训释",
+        "未凭原刻校定字形",
+        "未选定唯一三奇算法",
+        "未证明当前求财条件满足",
+        "未证明现实财运或金额结果"
+      ]
+    },
+    "prior_rule_boundaries": [
+      {
+        "evidence_ref": "E112",
+        "reuse_role": "PREEXISTING_CAUTION_ONLY_NOT_SUBSTITUTE_FOR_CUIYAN_DEFINITION",
+        "domain_rule_executed": false
+      },
+      {
+        "evidence_ref": "E075",
+        "reuse_role": "PREEXISTING_CAUTION_ONLY_NOT_SUBSTITUTE_FOR_CUIYAN_DEFINITION",
+        "domain_rule_executed": false
+      }
+    ],
+    "modern_definitions_used_as_original": false,
+    "definition_window_count": 6,
+    "distinct_definition_paragraphs": 5,
+    "external_examples_admitted_as_current_inputs": false,
+    "result": "FOUR_INTERNAL_REFERENTS_LOCATED_WITH_SIX_YI_ALIAS_BRIDGE_AND_CONDITIONS_RETAINED"
+  },
+  "guide_variant_supplement": {
+    "R0644_notes": {
+      "line_9": "原印章仪疑字；录文奇仪，旧记录未裁",
+      "line_10": "摘要提及周遍、枯木荣、网罗、任信及末传合处定成期，未完整引录当前两句"
+    },
+    "R0645_notes": {
+      "line_4": "章/奇仪字形疑点保留；末合成期仍需作用端点及应期考据"
+    },
+    "evidence_status": "OLD_RESEARCH_NOTES_REUSED_NOT_NEW_IMAGE_READING",
+    "whole_current_two_verses_reproduced_in_selected_old_notes": false,
+    "constraint": "旧摘要词序不当作Guide逐字原文；章/奇疑读不校改当前粹言三奇六仪句。",
+    "reference_ids": [
+      "E113",
+      "E087",
+      "E001",
+      "E025"
+    ]
+  },
+  "derivability_under_declared_rules": {
+    "day_branch_xun_dun_inputs": "SUFFICIENT_BUT_EXISTING_RESULTS_REUSED",
+    "reason": "丙寅/丁卯及查询酉满足已声明旬遁查询的日支输入；不需为此补月将或占时。零新计算是复用决策，并非笼统判为资料不足。",
+    "full_chart_inputs": "NOT_GIVEN",
+    "alternative_dun_method_comparison_performed": false,
+    "source_explicitly_names_xun_method": false,
+    "reference_ids": [
+      "E003",
+      "E073",
+      "E070",
+      "E072"
+    ]
+  },
+  "verification": {
+    "admission_projection": {
+      "source_codepoints": 638,
+      "reading_units": 22,
+      "explicit_named_days": [
+        "丙寅",
+        "丁卯"
+      ],
+      "reused_day_branch_pairs": [
+        {
+          "day": "丙寅",
+          "branch": "酉",
+          "xun_dun_stem": "癸"
+        },
+        {
+          "day": "丁卯",
+          "branch": "酉",
+          "xun_dun_stem": "癸"
+        }
+      ],
+      "quantity_named_day_admitted": false,
+      "amount_formula_executable": false,
+      "modern_gas_polarity_promoted": false,
+      "source_algorithm_identified": false,
+      "timing_paths": 5,
+      "single_merged_chart": false,
+      "new_domain_calculations": 0,
+      "observed_outcome": null
+    },
+    "source_replay": {
+      "fixed_snapshots": 2,
+      "original_windows": 9,
+      "modern_comparison_windows": 4,
+      "definition_dependency_windows": 6,
+      "target_codepoints": 638,
+      "admitted_text_equal": true,
+      "raw_text_equal": false,
+      "only_outer_whitespace_excluded": true,
+      "internal_normalization": false,
+      "exclusive_next_heading_verified": true,
+      "new_http_requests": 0
+    },
+    "reference_check": {
+      "unique_reference_targets": 113,
+      "reference_uses": 421,
+      "file_value_digests_checked": 20,
+      "html_reference_spans_checked": 93,
+      "all_reference_ids_and_locators_resolved": true,
+      "html_reference_text_digests_checked": 93
+    }
+  }
+}
