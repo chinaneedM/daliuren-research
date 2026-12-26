@@ -1,0 +1,230 @@
+{
+  "schema": "DLR_RUSHI_RELOCATION_REFERENCE_R1",
+  "baseline": {
+    "head": "9a70490788436dd9fd2f36ff32a18c44f207d008",
+    "tree": "076b74f0b86da78ca1377c77afa7d8e8e119493f",
+    "accepted_run": 51971689027
+  },
+  "pins": [
+    {
+      "path": "study/SESSION-2518-D8-CATALOG-ATTRIBUTION-CORRECTION-AND-RUSHI-TEXTUAL-LAYERS-R1.md",
+      "sha": "360c96a35660f17a5f8afb18ccbe816fd7c8f6f0"
+    },
+    {
+      "path": "study/SESSION-2519-D8-SANSHIZHAN-CHRONOLOGY-AND-RUSHI-IDENTITY-R1.md",
+      "sha": "35d23acfaf6b1bf0c19e7523f8133522b643fc27"
+    },
+    {
+      "path": "study/SESSION-2524-D8-INDIRECT-QUOTATION-PROVENANCE-GRAPH-R1.json",
+      "sha": "bc45fd67c3964d8b08131c56a28b639e256308c6"
+    },
+    {
+      "path": "study/SESSION-2524-D8-INDIRECT-QUOTATION-ATTRIBUTION-SAFETY-AUDIT-R1.json",
+      "sha": "a4fd98f14baac169314767848b87de9eef130103"
+    },
+    {
+      "path": "study/SESSION-1403-MIBEN-QIANLONG-MANUSCRIPT-IDENTITY-R1.md",
+      "sha": "af05d028d5b4c1d23a8b37dfefd8451296ded40d"
+    },
+    {
+      "path": "study/SESSION-1404-MIBEN-20-VOLUME-STRUCTURAL-OUTLINE-R1.md",
+      "sha": "e66c16ea3e80fd81651e6f27d89b14c512f42beb"
+    }
+  ],
+  "sources": [
+    {
+      "id": "XJ",
+      "url": "https://libokang.com/zh-hant/classics/liuren/the-mind-mirror-of-great-liuren/",
+      "status": "DIRECT_E_TEXT",
+      "location": "L1257–1264; 校记及占遷移入宅",
+      "note": "郑氏校记徐华胥子入式；入宅郑按电子古文徐陰《六壬之式》；其现代译文径作徐氏入式不作为异文证据。正文月将加家长行年，郑按报告另一句月将加时看行宅；又按分别提宅神商音酉例及命前五辰。之灰疑字不校。"
+    },
+    {
+      "id": "SJ",
+      "url": "https://sanqing.com.tw/en/大六壬心鏡/",
+      "status": "DIRECT_E_TEXT",
+      "location": "L727–728",
+      "note": "复见徐陰六壬之式及同类异常字串；不认两个独立古本。"
+    },
+    {
+      "id": "CAT",
+      "url": "https://www.kaixims.jp/?category_mokuji=%E5%AD%90%E9%83%A8,%E8%A1%93%E6%95%B8%E9%A1%9E&page=20",
+      "status": "DIRECT_MODERN_CATALOGUE",
+      "location": "L64,67,73",
+      "note": "宋徐道符心鏡八卷、真一山人壬課纂義十二卷、明徐陰雲南劉雨府六壬心鏡集注三卷分列。未绑定目标实物索书号；宋/唐署名分源保留。"
+    },
+    {
+      "id": "GC",
+      "url": "https://www.guoxuedashi.com/shumu/gj-189892w.html",
+      "status": "SEARCH_INDEX",
+      "note": "同题集注候选；目录可能同源，不当独立古本。"
+    },
+    {
+      "id": "XS",
+      "url": "https://xuanjishuge.com/zh-hant/books/liu-ren-xin-jing-ji-zhu",
+      "status": "SEARCH_INDEX_DIRECT_ACCESS_FAILED",
+      "note": "商目报告徐阴华、正德序、91页；原序未见，不采用为确定纪年或人名。"
+    },
+    {
+      "id": "PREVIEW",
+      "url": "https://www.guoxueziyuan.com/26279.html",
+      "status": "DIRECT_SALES_PAGE_ONLY",
+      "note": "公开页L69–75，外部预览JS入口未读；一张图仅为文件目录截图非古籍原叶。未购买或下载受限全文。"
+    },
+    {
+      "id": "MB-CAT",
+      "url": "https://catalog.digitalarchives.tw/item/00/07/ed/4c.html",
+      "status": "CATALOGUE_SEARCH_INDEX",
+      "note": "旧档06572乾隆四十年施春园手钞20卷2册；本轮未亲见入宅对应叶。"
+    },
+    {
+      "id": "MB-TOC",
+      "url": "https://www.shidianguji.com/book/SDZJ0628/chapter/1lctm5puxiwxi",
+      "status": "DIRECT_E_TOC",
+      "location": "L17",
+      "note": "卷十七心镜经、入宅篇目定位；整书入口不可达。"
+    },
+    {
+      "id": "MB",
+      "url": "https://libokang.com/zh-hant/classics/liuren/a-secret-manual-of-great-liuren/",
+      "status": "SEARCH_INDEX_TEXT",
+      "location": "附入宅占",
+      "note": "可检索卻將月將疊行年、宅上之神問其緣等古文层；与乾隆06572对应叶绑定未完成，不将句子直接定为1775证据。"
+    },
+    {
+      "id": "MB-SJ",
+      "url": "https://sanqing.com.tw/en/大六壬秘本/",
+      "status": "SEARCH_INDEX_TEXT",
+      "note": "与MB同类字句，非独立早期底本。"
+    },
+    {
+      "id": "XY",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/NTL-9900014269_%E5%85%AD%E5%A3%AC%E5%B0%8B%E5%8E%9F_v.3.pdf#page=102",
+      "status": "PDF_TEXT_SCREENSHOT_FAILED",
+      "location": "page102，印卷一88；序嘉庆十五年",
+      "note": "张纯照寻原问答以月将加家长行年；PDF已开文字层，零基101截图失败；1810序不等于该载体印年或该段成文年，不计新原影。"
+    },
+    {
+      "id": "ZHA",
+      "url": "https://ctext.org/wiki.pl?chapter=73883&if=gb",
+      "status": "PRIOR_LOCATOR_REVIEW",
+      "note": "清人校记转述查氏、异名关系；独立查氏原序及著作题署未获，不重作旧报告或扩展操作内容。"
+    }
+  ],
+  "identity": {
+    "separate": [
+      "徐華胥子／六壬入式（校记所报）",
+      "徐陰／六壬之式（入宅郑按电子古文）",
+      "明徐陰／雲南劉雨府六壬心鏡集注三卷（现代书目）",
+      "徐陰華（商目报告待原序）"
+    ],
+    "status": "NO_PERSON_OR_WORK_MERGE",
+    "claims": [
+      "同姓或同名前缀不证明同人；不以现代译注改定原题。",
+      "三卷集注与八卷心镜是不同书目字段；不是三卷本确为八卷祖本。",
+      "寻原序1810、秘本馆目1775均不能为未经绑定的目标正文直接定年。"
+    ]
+  },
+  "references": {
+    "branch_order": "子丑寅卯辰巳午未申酉戌亥",
+    "groups": [
+      "子寅午申",
+      "辰戌",
+      "卯酉",
+      "巳亥",
+      "丑未"
+    ],
+    "normalized_model": "四个独立支位变量 g(月将), t(占时), a(行年), x(宅神); age=(x+g-a)%12,time=(x+g-t)%12；各遍历0..11；仅比较单一固定宅神位置的天盘结果，不重建完整历史技法",
+    "states": 20736,
+    "counts": {
+      "same_palace": 1728,
+      "same_group_only": 2880,
+      "different_group": 16128
+    },
+    "shifts": [
+      {
+        "delta": 0,
+        "same_palace": 1728,
+        "same_group_only": 0,
+        "different_group": 0
+      },
+      {
+        "delta": 1,
+        "same_palace": 0,
+        "same_group_only": 0,
+        "different_group": 1728
+      },
+      {
+        "delta": 2,
+        "same_palace": 0,
+        "same_group_only": 288,
+        "different_group": 1440
+      },
+      {
+        "delta": 3,
+        "same_palace": 0,
+        "same_group_only": 0,
+        "different_group": 1728
+      },
+      {
+        "delta": 4,
+        "same_palace": 0,
+        "same_group_only": 288,
+        "different_group": 1440
+      },
+      {
+        "delta": 5,
+        "same_palace": 0,
+        "same_group_only": 0,
+        "different_group": 1728
+      },
+      {
+        "delta": 6,
+        "same_palace": 0,
+        "same_group_only": 1728,
+        "different_group": 0
+      },
+      {
+        "delta": 7,
+        "same_palace": 0,
+        "same_group_only": 0,
+        "different_group": 1728
+      },
+      {
+        "delta": 8,
+        "same_palace": 0,
+        "same_group_only": 288,
+        "different_group": 1440
+      },
+      {
+        "delta": 9,
+        "same_palace": 0,
+        "same_group_only": 0,
+        "different_group": 1728
+      },
+      {
+        "delta": 10,
+        "same_palace": 0,
+        "same_group_only": 288,
+        "different_group": 1440
+      },
+      {
+        "delta": 11,
+        "same_palace": 0,
+        "same_group_only": 0,
+        "different_group": 1728
+      }
+    ],
+    "proof": "age=time iff a=t mod12；同类粗分五组的大小4,2,2,2,2，均匀目标对的同组数32/144。位移差6时对冲，依所选分组恒同组。粗分只用引文列支类别，不映射吉凶。",
+    "limits": [
+      "不同宅神定义及两个上神合参不进入这四变量模型；不得宣称覆盖全部入宅规则。",
+      "形式组合均权，不是真实时间分布、占验或预测。"
+    ]
+  },
+  "verification": "Python 独立实际枚举与JS本轮实际枚举20,736组合完全一致；仓内脚本尚未实跑。旧D8关系图不修改，仅另存候选书目和反事实。",
+  "limits": [
+    "未取得新增古籍原叶、独立入式、查氏原序或徐阴集注原序。商目/检索结果不升级为原影。",
+    "以前1800年前后文献著录与现代录文并非独立传本证明。",
+    "未全库去重，不增SRC/WIT；原NEXT、189 OPEN/P0、历史前沿、第三书及生产冻结不变。"
+  ]
+}
