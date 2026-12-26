@@ -1,0 +1,88 @@
+{
+  "schema": "DLR-2722-TRAVEL-CHAPTER-BOUNDED-R1",
+  "base_head": "8e0c7cfdc42f59e2584cccd9b28f4ec815d77993",
+  "source_url": "https://libokang.com/zh-hans/classics/liuren/essential-words-on-liuren/",
+  "lines": [
+    1873,
+    1876,
+    1880,
+    1883,
+    1887,
+    1890,
+    1893,
+    1896,
+    1900,
+    1903,
+    1906,
+    1909,
+    1912
+  ],
+  "sections": 13,
+  "other_carrier": {
+    "status": "UNAVAILABLE_THIS_TURN",
+    "navigation_count": 20,
+    "verified_equal": null,
+    "full_digest": null
+  },
+  "controls": [
+    "DO_NOT_REPLACE_ORIGINAL_WITH_MODERN_EMENDATION",
+    "KEEP_DAY_STEM_AND_BRANCH_REFERENTS",
+    "KEEP_STAGE_ORDER_AND_VOID_COORDINATES",
+    "KEEP_TRAVEL_DIRECTION_KE_ORIENTATION",
+    "DO_NOT_COMBINE_ALTERNATIVE_BRANCH_CANDIDATES",
+    "DO_NOT_FABRICATE_YEAR_LIFE_AND_FULL_CHART",
+    "TEXT_PREDICTIONS_ARE_NOT_OBSERVED_EVENTS"
+  ],
+  "example_inputs": [
+    {
+      "day": "丙子",
+      "transmissions": [
+        "申",
+        "亥",
+        "寅"
+      ],
+      "full_chart_verified": false
+    },
+    {
+      "day": "戊戌",
+      "transmissions": [
+        "卯",
+        "寅",
+        "丑"
+      ],
+      "full_chart_verified": false
+    },
+    {
+      "day": "癸巳",
+      "hour": "戌",
+      "general": "未",
+      "transmissions": [
+        "戌",
+        "未",
+        "辰"
+      ],
+      "full_chart_verified": false
+    },
+    {
+      "day": "乙巳",
+      "transmissions": [
+        "未",
+        "戌",
+        "丑"
+      ],
+      "full_chart_verified": false
+    },
+    {
+      "day": "乙亥",
+      "transmissions": [
+        "丑",
+        "戌",
+        "未"
+      ],
+      "full_chart_verified": false
+    }
+  ],
+  "new_domain_calculations": 0,
+  "independent_outcome": null,
+  "production_frozen": true
+}
