@@ -1,0 +1,618 @@
+{
+  "schema": "DLR_CUIYAN_MANSION_TABLE_AND_HISTORICAL_COORDINATE_AUDIT_2750_R1",
+  "baseline": {
+    "head": "cf69f8a4a46eb437ddaaad9f3a1bb26d1bdd4ae6",
+    "tree": "280bbfe20f0e632bee989a59eeb83abe64282deb",
+    "ci_run": 51955788723,
+    "prior_data": {
+      "path": "study/data/cuiyan-frontmatter-guo-bibliography-2749-r1.json",
+      "sha": "57a327f224dd790d665c6e9f09b59e24e2f2ecf6"
+    }
+  },
+  "sources": {
+    "C": {
+      "url": "https://cialloshushu.com/library/NCL06574A/1.html",
+      "lines": [
+        272,
+        301
+      ],
+      "status": "OCR_SAME_ID_AS_S_NOT_INDEPENDENT_MANUSCRIPT"
+    },
+    "Q": {
+      "url": "https://www.qiwentop.com/yizang/shu-shu/liu-ren-cui-yan/1/",
+      "lines": [
+        68,
+        97
+      ],
+      "status": "ELECTRONIC_TRANSCRIPTION"
+    },
+    "T": {
+      "url": "https://sanqing.com.tw/en/%E5%85%AD%E5%A3%AC%E7%B2%B9%E8%A8%80/",
+      "lines": [
+        144,
+        159
+      ],
+      "status": "THIRD_ELECTRONIC_CARRIER_GENEALOGY_UNKNOWN"
+    },
+    "official_upper": {
+      "url": "https://www.shidianguji.com/book/SK1530/chapter/1la1uvjpyqx3d",
+      "line": 8,
+      "topic": "七政宿度；宫与宿的固定参照互易；岁差51秒；黄赤道分别求宿度"
+    },
+    "official_later": {
+      "url": "https://cialloshushu.com/library/SK1531/5.html",
+      "lines": [
+        39,
+        41,
+        126
+      ],
+      "topic": "癸卯历元、周天1296000秒、年数乘51秒加黄道宿钤；原表未取得"
+    },
+    "pku_catalogue": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/SSID-10495577_%E5%8C%97%E4%BA%AC%E5%A4%A7%E5%AD%B8%E5%9C%96%E6%9B%B8%E9%A4%A8%E8%97%8F%E6%9D%8E%E6%B0%8F%E6%9B%B8%E7%9B%AE_%E4%B8%AD.pdf#page=84",
+      "lines": [
+        6783,
+        6836
+      ],
+      "printed_page_reported": "八二",
+      "ocr": "清咸豐二○年（一八六○）",
+      "normalized_candidate": "咸丰十年（1860）",
+      "normalization_reason": "咸丰元年1851，1860为十年；二○年不相容；二手书目同指1860十年",
+      "corroboration": "https://www.guoxuedashi.com/shumu/gj-3089730aa.html",
+      "status": "PDF_TEXT_EXTRACTION_ONLY_SCREENSHOT_FAILED; exact physical date/title/individual identifier not checked"
+    }
+  },
+  "numeric_reading_model": {
+    "purpose": "仅检验电子数字标签的结构，非物理宿度长度/坐标/校定值",
+    "assumptions": [
+      "范围a至b暂计b-a+1；单写n暂计n；初、О、无数字觜、无数字箕暂计0；不引入未录度分秒。",
+      "C酉胃十乛暂取11，巳往暂识张、翌暂识翼；这些只是试算分支而非原文订正。",
+      "Q与T戌宫分别照所录室七/奎九；不自动平补漏项。",
+      "标签0是否构成有效区间、端点连续性与角宽是三件事；相邻数字不证天文正确。"
+    ],
+    "rows": [
+      {
+        "palace": "丑",
+        "C": [
+          8,
+          21
+        ],
+        "Q": [
+          8
+        ],
+        "T": [
+          8
+        ],
+        "sums": [
+          29,
+          8,
+          8
+        ]
+      },
+      {
+        "palace": "子",
+        "C": [
+          2,
+          7,
+          11,
+          7
+        ],
+        "Q": [
+          2,
+          7,
+          11,
+          4
+        ],
+        "T": [
+          2,
+          7,
+          11,
+          4
+        ],
+        "sums": [
+          27,
+          24,
+          24
+        ]
+      },
+      {
+        "palace": "亥",
+        "C": [
+          2,
+          20,
+          7
+        ],
+        "Q": [
+          2,
+          22,
+          7
+        ],
+        "T": [
+          2,
+          20,
+          7
+        ],
+        "sums": [
+          29,
+          31,
+          29
+        ]
+      },
+      {
+        "palace": "戌",
+        "C": [
+          8,
+          13,
+          9
+        ],
+        "Q": [
+          8,
+          13,
+          7
+        ],
+        "T": [
+          8,
+          13,
+          9
+        ],
+        "sums": [
+          30,
+          28,
+          30
+        ]
+      },
+      {
+        "palace": "酉",
+        "C": [
+          2,
+          12,
+          11,
+          2
+        ],
+        "Q": [
+          2,
+          12,
+          12,
+          11
+        ],
+        "T": [
+          2,
+          12,
+          12,
+          11
+        ],
+        "sums": [
+          27,
+          37,
+          37
+        ]
+      },
+      {
+        "palace": "申",
+        "C": [
+          7,
+          15,
+          0,
+          6
+        ],
+        "Q": [
+          6,
+          0,
+          6
+        ],
+        "T": [
+          7,
+          15,
+          0,
+          6
+        ],
+        "sums": [
+          28,
+          12,
+          28
+        ]
+      },
+      {
+        "palace": "未",
+        "C": [
+          4,
+          26
+        ],
+        "Q": [
+          4,
+          26
+        ],
+        "T": [
+          4,
+          26
+        ],
+        "sums": [
+          30,
+          30,
+          30
+        ]
+      },
+      {
+        "palace": "午",
+        "C": [
+          4,
+          4,
+          16,
+          4
+        ],
+        "Q": [
+          4,
+          4,
+          16,
+          4
+        ],
+        "T": [
+          4,
+          4,
+          16,
+          4
+        ],
+        "sums": [
+          28,
+          28,
+          28
+        ]
+      },
+      {
+        "palace": "巳",
+        "C": [
+          4,
+          18,
+          7
+        ],
+        "Q": [
+          4,
+          18,
+          7
+        ],
+        "T": [
+          4,
+          18,
+          7
+        ],
+        "sums": [
+          29,
+          29,
+          29
+        ]
+      },
+      {
+        "palace": "辰",
+        "C": [
+          9,
+          13,
+          7
+        ],
+        "Q": [
+          9,
+          13,
+          7
+        ],
+        "T": [
+          9,
+          13,
+          7
+        ],
+        "sums": [
+          29,
+          29,
+          29
+        ]
+      },
+      {
+        "palace": "卯",
+        "C": [
+          3,
+          10,
+          16
+        ],
+        "Q": [
+          3,
+          10,
+          16
+        ],
+        "T": [
+          3,
+          10,
+          16
+        ],
+        "sums": [
+          29,
+          29,
+          29
+        ]
+      },
+      {
+        "palace": "寅",
+        "C": [
+          1,
+          4,
+          8,
+          15,
+          0
+        ],
+        "Q": [
+          1,
+          4,
+          8,
+          15,
+          0
+        ],
+        "T": [
+          1,
+          4,
+          8,
+          15,
+          0
+        ],
+        "sums": [
+          28,
+          28,
+          28
+        ]
+      }
+    ],
+    "totals": {
+      "C": 343,
+      "Q": 313,
+      "T": 329
+    },
+    "disagreement_palaces": [
+      "丑",
+      "子",
+      "亥",
+      "戌",
+      "酉",
+      "申"
+    ],
+    "edge_tests": [
+      {
+        "edge": "寅→丑",
+        "mansion": "箕",
+        "C": [
+          0,
+          1
+        ],
+        "Q": [
+          0,
+          1
+        ],
+        "T": [
+          0,
+          1
+        ]
+      },
+      {
+        "edge": "丑→子",
+        "mansion": "斗",
+        "C": [
+          21,
+          22
+        ],
+        "Q": [
+          null,
+          22
+        ],
+        "T": [
+          null,
+          22
+        ]
+      },
+      {
+        "edge": "子→亥",
+        "mansion": "虚",
+        "C": [
+          7,
+          8
+        ],
+        "Q": [
+          4,
+          8
+        ],
+        "T": [
+          4,
+          8
+        ]
+      },
+      {
+        "edge": "亥→戌",
+        "mansion": "室",
+        "C": [
+          7,
+          8
+        ],
+        "Q": [
+          7,
+          8
+        ],
+        "T": [
+          7,
+          8
+        ]
+      },
+      {
+        "edge": "戌→酉",
+        "mansion": "奎",
+        "C": [
+          9,
+          10
+        ],
+        "Q": [
+          null,
+          10
+        ],
+        "T": [
+          9,
+          10
+        ]
+      },
+      {
+        "edge": "酉→申",
+        "mansion": "昴",
+        "C": [
+          2,
+          3
+        ],
+        "Q": [
+          11,
+          3
+        ],
+        "T": [
+          11,
+          3
+        ]
+      },
+      {
+        "edge": "申→未",
+        "mansion": "参",
+        "C": [
+          6,
+          7
+        ],
+        "Q": [
+          6,
+          7
+        ],
+        "T": [
+          6,
+          7
+        ]
+      },
+      {
+        "edge": "未→午",
+        "mansion": "井",
+        "C": [
+          26,
+          27
+        ],
+        "Q": [
+          26,
+          27
+        ],
+        "T": [
+          26,
+          27
+        ]
+      },
+      {
+        "edge": "午→巳",
+        "mansion": "星",
+        "C": [
+          4,
+          5
+        ],
+        "Q": [
+          4,
+          5
+        ],
+        "T": [
+          4,
+          5
+        ]
+      },
+      {
+        "edge": "巳→辰",
+        "mansion": "翼",
+        "C": [
+          7,
+          8
+        ],
+        "Q": [
+          7,
+          8
+        ],
+        "T": [
+          7,
+          8
+        ]
+      },
+      {
+        "edge": "辰→卯",
+        "mansion": "角",
+        "C": [
+          7,
+          8
+        ],
+        "Q": [
+          7,
+          8
+        ],
+        "T": [
+          7,
+          8
+        ]
+      },
+      {
+        "edge": "卯→寅",
+        "mansion": "氐",
+        "C": [
+          16,
+          17
+        ],
+        "Q": [
+          16,
+          17
+        ],
+        "T": [
+          16,
+          17
+        ]
+      }
+    ],
+    "edge_counts": {
+      "C": {
+        "adjacent_label": 12,
+        "missing_endpoint": 0,
+        "gap": 0,
+        "overlap_or_reversal": 0
+      },
+      "Q": {
+        "adjacent_label": 8,
+        "missing_endpoint": 2,
+        "gap": 1,
+        "overlap_or_reversal": 1
+      },
+      "T": {
+        "adjacent_label": 9,
+        "missing_endpoint": 1,
+        "gap": 1,
+        "overlap_or_reversal": 1
+      }
+    },
+    "example_sensitivity": {
+      "C_stomach_10_to_12": {
+        "10": 342,
+        "11": 343,
+        "12": 344
+      },
+      "note": "只对人为选择胃十乛的10/11/12三个候选作敏感性；非其可能读法全集。"
+    }
+  },
+  "precession": {
+    "arcsec_per_year": 51,
+    "arcsec_per_degree": 3600,
+    "epoch_label_year": 1723,
+    "comparison_label_year": 1826,
+    "years_per_degree": 70.58823529411765,
+    "years_per_30_degrees": 2117.6470588235293,
+    "nominal_label_year_difference": 103,
+    "nominal_increment_arcsec": 5253,
+    "nominal_increment_degree": 1.4591666666666667
+  },
+  "disposition": {
+    "historical_parameter": "HISTORICAL_CONSTANT_ONLY",
+    "three_layers": [
+      "原录及版本身份",
+      "古法与清代新历的坐标约定/历元",
+      "现代历表、坐标与独立预测检验"
+    ],
+    "negative": "罗洪烈归属未证，原字保留；不可改罗洪先。未取得癸卯完整宿钤图表，未证明刘氏十二宫数字由该表精确导出；不能从历史岁差知识推出六壬预测效验。",
+    "registry": "本轮只入研究证据定位，沿2749已登记CIALLO卷首WIT5708；T/官历/北大书目待全库去重后登记，不新增SRC/WIT，不作新独立古本声明。",
+    "open": "实体1826/1860版叶、NCL卷题、郭氏两纪年原序及占验存略、实际引书谱系、罗洪烈身份、宿钤原表与当代现代坐标比照仍待。不能重复无限查询失败入口。"
+  }
+}
