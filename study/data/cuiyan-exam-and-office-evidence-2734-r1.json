@@ -1,0 +1,465 @@
+{
+  "schema": "DLR_CUIYAN_EXAM_AND_OFFICE_EVIDENCE_2734_R1",
+  "baseline": "0e772499484653e252af02a6ac4e76f6ccb0e886",
+  "office_prior": {
+    "path": "study/data/cuiyan-office-cases-2733-r1.json",
+    "sha": "9134c1b62dd04ddb31665560179d57881bb858e7"
+  },
+  "prior_table_pin": {
+    "path": "study/data/traveller-xuanwu-audience-2725-r1.json",
+    "sha": "e1088bb2539d101427b01b928f995941993b5d8e"
+  },
+  "sources": {
+    "Q": "https://www.qiwentop.com/yizang/shu-shu/liu-ren-cui-yan/13/",
+    "L": "https://libokang.com/zh-hans/classics/liuren/essential-words-on-liuren/",
+    "S6": "https://www.shidianguji.com/book/NCL06574A/chapter/1lytk8dw7rfux",
+    "S5": "https://www.shidianguji.com/book/NCL06574A/chapter/1lytk8bztg0lm",
+    "S3": "https://www.shidianguji.com/book/NCL06574A/chapter/1mjycluwkr3t5",
+    "S3_office": "https://www.shidianguji.com/book/NCL06574A/chapter/1lytk87exyjhq",
+    "mingqing": "https://www.njiemuseum.com/xuetang_1/3.html",
+    "exam_record": "https://zh.wikisource.org/zh-hans/仁宗睿皇帝实录/卷369",
+    "office_records": "https://zh.wikisource.org/zh-hant/宣宗成皇帝實錄",
+    "liaocheng": "https://www.shidianguji.com/book/NLG312001070501/chapter/1li78fet1ww88"
+  },
+  "case_fields": [
+    "id",
+    "cluster",
+    "Q_lines",
+    "day",
+    "hour",
+    "general",
+    "uppers",
+    "lowers",
+    "trans",
+    "question",
+    "initial_answer",
+    "book_feedback",
+    "classification"
+  ],
+  "exam_cases": [
+    [
+      "EX01",
+      "CHEN-JICHANG-1820",
+      [
+        203,
+        215
+      ],
+      "庚子",
+      "酉",
+      "申",
+      "未午亥戌",
+      "庚未子亥",
+      "戌酉申",
+      "状元地域与姓氏",
+      "会元、两湖或广西、陈或王",
+      "陈继昌广西桂林",
+      "问状元而答会元；地域及姓氏候选与同人相符；不得按单一目标命中"
+    ],
+    [
+      "EX02",
+      "CHEN-JICHANG-1820",
+      [
+        216,
+        229
+      ],
+      "庚子",
+      "亥",
+      "申",
+      "巳寅酉午",
+      "庚巳子酉",
+      "午卯子",
+      "状元地域与姓氏",
+      "三辅滇黔等地、陈或朱",
+      "陈继昌广西桂林；作者明示疑不验及改释",
+      "原地域不符；姓氏集合相符；改释不回填原断"
+    ],
+    [
+      "EX03",
+      "WANG-BROTHER-ACADEMY",
+      [
+        230,
+        243
+      ],
+      "辛亥",
+      "巳",
+      "寅",
+      "未辰申巳",
+      "辛未亥申",
+      "巳寅亥",
+      "王摄三代弟占陆院试",
+      "入泮，名次八",
+      "书载入泮第八",
+      "姓名及榜次外证未获；日德/月德异文"
+    ]
+  ],
+  "S6_exam_ranges": [
+    [
+      208,
+      224
+    ],
+    [
+      225,
+      239
+    ],
+    [
+      240,
+      252
+    ]
+  ],
+  "S6_range_limit": "Approximate case windows from OCR; original diagram image not acquired; L2310–2317 corresponding text.",
+  "profile_fields": [
+    "D",
+    "uppers",
+    "lowers",
+    "noble",
+    "noble_earth",
+    "direction",
+    "xun_head",
+    "voids",
+    "trans_generals",
+    "upper_generals",
+    "xun_dun",
+    "earth_seats",
+    "chen_seat",
+    "five_rat_dun"
+  ],
+  "profile_inputs": [
+    [
+      "庚子",
+      "酉",
+      "申",
+      "戌酉申"
+    ],
+    [
+      "庚子",
+      "亥",
+      "申",
+      "午卯子"
+    ],
+    [
+      "辛亥",
+      "巳",
+      "寅",
+      "巳寅亥"
+    ],
+    [
+      "丁巳",
+      "卯",
+      "子",
+      "亥申巳"
+    ],
+    [
+      "甲子",
+      "巳",
+      "寅",
+      "午卯子"
+    ]
+  ],
+  "profile_expected": [
+    [
+      11,
+      "未午亥戌",
+      "庚未子亥",
+      "未",
+      "申",
+      -1,
+      "午",
+      "辰巳",
+      "玄阴后",
+      "贵蛇常玄",
+      "戊丁丙",
+      "亥戌酉",
+      "巳",
+      "丙乙甲"
+    ],
+    [
+      9,
+      "巳寅酉午",
+      "庚巳子酉",
+      "未",
+      "戌",
+      -1,
+      "午",
+      "辰巳",
+      "蛇勾虎",
+      "朱龙阴蛇",
+      "甲癸庚",
+      "酉午卯",
+      "未",
+      "壬己丙"
+    ],
+    [
+      9,
+      "未辰申巳",
+      "辛未亥申",
+      "午",
+      "酉",
+      -1,
+      "辰",
+      "寅卯",
+      "蛇勾虎",
+      "后朱阴蛇",
+      "乙空辛",
+      "申巳寅",
+      "未",
+      "癸庚己"
+    ],
+    [
+      9,
+      "辰丑寅亥",
+      "丁辰巳寅",
+      "亥",
+      "寅",
+      1,
+      "寅",
+      "子丑",
+      "贵玄空",
+      "龙朱合贵",
+      "癸庚丁",
+      "寅亥申",
+      "未",
+      "辛戊乙"
+    ],
+    [
+      9,
+      "亥申酉午",
+      "甲亥子酉",
+      "丑",
+      "辰",
+      1,
+      "子",
+      "戌亥",
+      "龙朱后",
+      "阴虎常龙",
+      "庚丁甲",
+      "酉午卯",
+      "未",
+      "庚丁甲"
+    ]
+  ],
+  "fixed_old_trans": [
+    "戌酉申",
+    "午卯子",
+    "巳寅亥",
+    "亥申巳",
+    "午卯子"
+  ],
+  "office_evidence_fields": [
+    "prior_id",
+    "status",
+    "evidence",
+    "remaining_gap"
+  ],
+  "office_evidence": [
+    [
+      1,
+      "UNRESOLVED",
+      "定向检索胡省文、馆事及回籍未得可绑定独立史料",
+      "本名、离馆与死亡时间"
+    ],
+    [
+      2,
+      "PARTIAL_LEAD",
+      "丁兆祺武昌任职见陈用光太乙舟文集刘芝崖墓志铭检索定位：https://www.shidianguji.com/mid-page/7718902586824540186",
+      "原文完整及任命日期、嵩菽圃身份及署职未证"
+    ],
+    [
+      3,
+      "PARTIAL_EVENT_CORROBORATION",
+      "宣宗实录卷13 L237–244 刑部右侍郎；卷34 L147–148 癸亥暂署仓场；卷35 L177–180 甲申正式任命",
+      "未证原占先于任命；精确公历日及原手稿"
+    ],
+    [
+      4,
+      "PARTIAL_CORROBORATION_WITH_CONTRADICTION",
+      "卷13 L214–218 温承惠降六部郎中、廉敬继任湖北布政使；原职江苏按察使，与书载江西不合；陈望坡即陈若霖候选，邓廷桢年谱候选：https://www.shidianguji.com/book/NGJ892001897092315700/chapter/1lul8t6ixwfn7",
+      "邓解预字形/身份及两宪具体到任日未证，不能计整案相符"
+    ],
+    [
+      5,
+      "PARTIAL_EVENT_CORROBORATION",
+      "聊城县志卷8 L167 字淑渠、安陆知府；姓名首字OCR待辨",
+      "次年正月任命时间未证"
+    ],
+    [
+      6,
+      "PARTIAL_EVENT_CORROBORATION",
+      "聊城县志卷8 L169 任兰祐字醴渠、选宁波府知府",
+      "S九月及实际任命时间未证"
+    ],
+    [
+      7,
+      "UNRESOLVED_LINKED",
+      "祝行村调钟祥定向检索未得身份/批复；与8关联",
+      "缺日，Q戌将/S卯将异文，实际调任请告"
+    ],
+    [
+      8,
+      "UNRESOLVED_LINKED",
+      "同祝行村复缺，未得独立批文",
+      "与7同一人物事件链，不算独立样本"
+    ],
+    [
+      9,
+      "UNRESOLVED",
+      "穆子羽/子雨、被劾定向检索未得可靠绑定",
+      "处分及任职事件"
+    ],
+    [
+      10,
+      "UNRESOLVED",
+      "王叔臣任职定向检索未得可靠绑定",
+      "题月缺日、书载概括反馈"
+    ],
+    [
+      11,
+      "UNRESOLVED",
+      "郎静谷、牧云、桂林知府定向检索未得可靠绑定",
+      "题月缺日、实际调任"
+    ],
+    [
+      12,
+      "IDENTITY_LEAD_ONLY",
+      "费丙章号新桥的二手线索，未独立绑定",
+      "丁忧、回籍、时间未证"
+    ]
+  ],
+  "missing_dates": [
+    {
+      "id": 7,
+      "year_month": "道光元年九月",
+      "first": "戊申",
+      "next": "戊寅",
+      "day": "己卯",
+      "length": 30,
+      "offset": 31,
+      "records": [
+        [
+          23,
+          111
+        ],
+        [
+          24,
+          114
+        ]
+      ]
+    },
+    {
+      "id": 10,
+      "year_month": "道光三年二月",
+      "first": "辛丑",
+      "next": "庚午",
+      "day": "己亥",
+      "length": 29,
+      "offset": 58,
+      "records": [
+        [
+          49,
+          114
+        ],
+        [
+          50,
+          111
+        ]
+      ]
+    },
+    {
+      "id": 11,
+      "year_month": "道光五年四月",
+      "first": "戊午",
+      "next": "丁亥",
+      "day": "丁巳",
+      "length": 29,
+      "offset": 59,
+      "records": [
+        [
+          81,
+          114
+        ],
+        [
+          82,
+          114
+        ]
+      ]
+    }
+  ],
+  "exam_chronology": {
+    "first": "嘉庆二十五年四月丙戌朔",
+    "month_start_candidate": "1820-05-12",
+    "book_case_day": "庚子",
+    "day_offset": 14,
+    "book_candidate": "1820-05-26",
+    "palace_exam": "丙午",
+    "palace_exam_offset": 20,
+    "palace_candidate": "1820-06-01",
+    "announcement": "庚戌",
+    "announcement_offset": 24,
+    "announcement_candidate": "1820-06-05",
+    "source_lines": [
+      116,
+      129,
+      198,
+      201,
+      225
+    ],
+    "caveat": "公历候选按2733历表月界与甲子日锚复算；未得独立占断日期原件、会试正式放榜日未独立定案。四月己丑已有贡士覆试在迩，问状元与答会元不能混为一个事前目标。"
+  },
+  "three_wonders": {
+    "day": "庚子",
+    "xun": "甲午",
+    "xun_marker": "子",
+    "trans": "午卯子",
+    "marker_entry": "末传",
+    "marker_initial": false,
+    "head_initial": true,
+    "xun_dun": "甲癸庚",
+    "five_rat_dun": "壬己丙",
+    "strict_stem_wonders": false,
+    "three_markers_complete": false,
+    "caveat": "旬奇入传与旬奇发用严口径分列；作者事后改释不能充作事前新规则。"
+  },
+  "S5_catalog": {
+    "source_lines": [
+      6,
+      34
+    ],
+    "authors": [
+      {
+        "name": "陈公献",
+        "topics": "仕宦章奏、出差考试、婚姻孕产、迁移出行、行人疾病、公讼应候、杂占兼、风雨兵"
+      },
+      {
+        "name": "郭御青",
+        "topics": "行止兵占"
+      },
+      {
+        "name": "庄程两先生",
+        "topics": "行人应候、兵"
+      }
+    ],
+    "duplicates": [
+      {
+        "name": "彭南溟",
+        "lines": [
+          36,
+          48
+        ],
+        "guide": "study/SESSION-0714-GUIDE-VOL4-OFFICIAL-PENG-NANMING-REMOTE-CONTROL-SURNAMES-R1.md",
+        "blob": "ec0d17f93c0d18d45be5c75b11584f5f0c31505d",
+        "difference": "同题同传；指南陈王田、S陈田；初日破等异文；旧正月历日冲突保留"
+      },
+      {
+        "name": "杨方壶",
+        "lines": [
+          50,
+          60
+        ],
+        "guide": "study/SESSION-0695-GUIDE-VOL4-OFFICIAL-YANG-FANGHU-GAOGAI-R1.md",
+        "blob": "1c48a99307d8495dd00989447d69f9e0aa18c0fe",
+        "difference": "同题同传；指南原印丁丑、S录丁卯；不擅改年；原十一月历日冲突保留"
+      }
+    ],
+    "remaining": "仅目录及前二案去重，余待逐案交叉"
+  },
+  "scope": "Historical document and symbolic replay, not independently verified forecasts. Exam three records include two sharing one exam event. No independent pre-event prediction and post-event outcome pair obtained."
+}
