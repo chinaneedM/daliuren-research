@@ -1,0 +1,540 @@
+{
+  "schema": "DLR_CUIYAN_HOUSE_REFERENCE_2730_R1",
+  "baseline": "4d21e7ab963886f244974c316ee06e0d05a86cc8",
+  "sources": {
+    "Q": {
+      "url": "https://www.qiwentop.com/yizang/shu-shu/liu-ren-cui-yan/12/",
+      "heading": 35,
+      "next": 82
+    },
+    "L": {
+      "url": "https://libokang.com/zh-hans/classics/liuren/essential-words-on-liuren/",
+      "heading": 2169,
+      "next": 2207
+    },
+    "S": {
+      "url": "https://www.shidianguji.com/book/NCL06574A/chapter/1lytk89jbj3mu",
+      "heading": 185,
+      "next": 231
+    }
+  },
+  "alignment": [
+    [
+      "人宅互加",
+      "37–39",
+      "2171",
+      "187–189"
+    ],
+    [
+      "三传生泄",
+      "41–43",
+      "2174",
+      "190–192"
+    ],
+    [
+      "局气与本体",
+      "45–47",
+      "2178",
+      "194–196"
+    ],
+    [
+      "财鬼、交车脱气",
+      "49–50",
+      "2181",
+      "198–200"
+    ],
+    [
+      "禄墓",
+      "52–54",
+      "2185",
+      "202–204"
+    ],
+    [
+      "龙虎及其参照",
+      "56–58",
+      "2187",
+      "206–207"
+    ],
+    [
+      "引从、贵阳",
+      "60–61",
+      "2190",
+      "209–211"
+    ],
+    [
+      "岁月神煞",
+      "63–65",
+      "2193",
+      "213–215"
+    ],
+    [
+      "旬丁及支鬼",
+      "67–69",
+      "2196",
+      "217–218"
+    ],
+    [
+      "新旧宅及夹克",
+      "71–73",
+      "2199",
+      "220–222"
+    ],
+    [
+      "左右、正冲",
+      "74–76",
+      "2202",
+      "224–226"
+    ],
+    [
+      "固定类象",
+      "78–80",
+      "2205",
+      "228–229"
+    ]
+  ],
+  "prior_table_pin": {
+    "path": "study/data/traveller-xuanwu-audience-2725-r1.json",
+    "sha": "e1088bb2539d101427b01b928f995941993b5d8e"
+  },
+  "compact_sha256": "681bce6c74abcfe64645c13c9e7d714bc92c239b782c2bdccb15fb7fb7de7cec",
+  "scope": "Historical fixed candidates; symbolic predicates, not actual housing conditions or empirical outcomes. Trine element is nominal group qi, not proven transformation. Bracket counts use abstract adjacent labels.",
+  "sample_columns": [
+    "day",
+    "D",
+    "phase",
+    "four_uppers",
+    "fixed_trans",
+    "trans_generals",
+    "upper_generals",
+    "xun_stems",
+    "nominal_trine_element"
+  ],
+  "replay": {
+    "results": {
+      "role": {
+        "keys": 720,
+        "home_to_person": 60,
+        "person_to_home": 60,
+        "both": 10,
+        "self_drain": 54,
+        "cross_drain": 40,
+        "both_drain": 10
+      },
+      "flow": {
+        "trine": 117,
+        "uniform": 40,
+        "either_model": 157,
+        "branch_to_stem_trine": 9,
+        "branch_to_stem_uniform": 0,
+        "branch_to_stem_all_members": 0,
+        "stem_to_branch_trine": 5,
+        "stem_to_branch_uniform": 0,
+        "stem_to_branch_all_members": 0,
+        "generates_branch_overcomes_stem_trine": 1,
+        "generates_branch_overcomes_stem_uniform": 2,
+        "generates_branch_overcomes_stem_all_members": 2,
+        "generates_stem_overcomes_branch_trine": 3,
+        "generates_stem_overcomes_branch_uniform": 0,
+        "generates_stem_overcomes_branch_all_members": 0,
+        "whole_wealth_feeds_two_ghosts": 1
+      },
+      "lu": {
+        "stem_tomb_on_branch": 60,
+        "branch_tomb_on_branch": 60,
+        "both_tomb_on_branch": 18,
+        "lu_on_branch": 60,
+        "branch_overcomes_lu": 12,
+        "lu_generates_branch": 14,
+        "lu_sits_own_tomb": 5
+      },
+      "layer": {
+        "profiles": 1440,
+        "all_clamped": 4,
+        "all_strict_inner": 0,
+        "all_clamped_not_all_strict_inner": 4
+      },
+      "scope": {
+        "two_yin_strict_adjacent": 10,
+        "middle_opposes_branch_upper": 81,
+        "endpoints_bracket_branch_upper": 22,
+        "dragon_tiger_bracket_branch_upper": 2
+      },
+      "examples": {
+        "clamped": [
+          [
+            "乙丑",
+            5,
+            0,
+            "寅未子"
+          ],
+          [
+            "乙亥",
+            5,
+            0,
+            "寅未子"
+          ],
+          [
+            "乙巳",
+            5,
+            0,
+            "寅未子"
+          ],
+          [
+            "乙卯",
+            5,
+            0,
+            "寅未子"
+          ]
+        ],
+        "bracket": [
+          [
+            "戊午",
+            7,
+            1,
+            "子未寅",
+            "丑"
+          ],
+          [
+            "壬戌",
+            11,
+            1,
+            "戌酉申",
+            "酉"
+          ]
+        ]
+      }
+    },
+    "samples": [
+      [
+        "庚午",
+        2,
+        0,
+        "戌子申戌",
+        "申戌子",
+        "虎玄后",
+        "玄虎",
+        "壬空甲",
+        null
+      ],
+      [
+        "壬辰",
+        7,
+        0,
+        "午丑亥午",
+        "午丑申",
+        "后勾玄",
+        "后空",
+        "空己甲",
+        null
+      ],
+      [
+        "甲午",
+        8,
+        0,
+        "戌午寅戌",
+        "戌午寅",
+        "合虎后",
+        "合后",
+        "戊甲壬",
+        "火"
+      ],
+      [
+        "甲申",
+        8,
+        0,
+        "戌午辰子",
+        "子申辰",
+        "蛇龙玄",
+        "合玄",
+        "戊甲壬",
+        "水"
+      ],
+      [
+        "甲戌",
+        4,
+        0,
+        "午戌寅午",
+        "寅午戌",
+        "后虎合",
+        "虎后",
+        "戊壬甲",
+        "火"
+      ],
+      [
+        "癸酉",
+        3,
+        0,
+        "辰未子卯",
+        "辰未戌",
+        "后朱龙",
+        "后虎",
+        "戊辛空",
+        null
+      ],
+      [
+        "丁未",
+        4,
+        0,
+        "亥卯亥卯",
+        "亥卯未",
+        "贵常勾",
+        "贵贵",
+        "辛空丁",
+        "木"
+      ],
+      [
+        "壬寅",
+        8,
+        0,
+        "未卯戌午",
+        "戌午寅",
+        "虎后合",
+        "阴虎",
+        "戊甲壬",
+        "火"
+      ],
+      [
+        "戊午",
+        1,
+        0,
+        "午未未申",
+        "寅午午",
+        "蛇龙龙",
+        "龙空",
+        "甲戊戊",
+        null
+      ],
+      [
+        "戊午",
+        2,
+        0,
+        "未酉申戌",
+        "申戌子",
+        "虎玄后",
+        "空虎",
+        "庚壬空",
+        null
+      ],
+      [
+        "戊午",
+        3,
+        0,
+        "申亥酉子",
+        "酉子卯",
+        "勾蛇阴",
+        "龙勾",
+        "辛空乙",
+        null
+      ],
+      [
+        "乙巳",
+        10,
+        0,
+        "寅子卯丑",
+        "丑亥酉",
+        "蛇后玄",
+        "朱合",
+        "癸辛己",
+        null
+      ],
+      [
+        "乙酉",
+        6,
+        0,
+        "戌辰卯酉",
+        "卯酉卯",
+        "玄合玄",
+        "朱玄",
+        "辛乙辛",
+        null
+      ],
+      [
+        "辛丑",
+        8,
+        0,
+        "午寅酉巳",
+        "巳丑酉",
+        "蛇龙玄",
+        "贵玄",
+        "空辛丁",
+        "金"
+      ],
+      [
+        "甲午",
+        1,
+        0,
+        "卯辰未申",
+        "辰巳午",
+        "合勾龙",
+        "朱空",
+        "空空甲",
+        null
+      ],
+      [
+        "甲午",
+        4,
+        0,
+        "午戌戌寅",
+        "寅午戌",
+        "后虎合",
+        "虎合",
+        "壬甲戊",
+        "火"
+      ],
+      [
+        "甲戌",
+        10,
+        0,
+        "子戌申午",
+        "午辰寅",
+        "龙合蛇",
+        "后虎",
+        "壬庚戊",
+        null
+      ],
+      [
+        "戊午",
+        7,
+        1,
+        "子未丑申",
+        "子未寅",
+        "龙贵虎",
+        "龙空",
+        "空己甲",
+        null
+      ],
+      [
+        "甲子",
+        2,
+        0,
+        "辰午寅辰",
+        "辰午申",
+        "合龙虎",
+        "合蛇",
+        "戊庚壬",
+        null
+      ],
+      [
+        "甲午",
+        5,
+        0,
+        "未子亥辰",
+        "子巳戌",
+        "蛇常合",
+        "空朱",
+        "庚空戊",
+        null
+      ],
+      [
+        "乙卯",
+        9,
+        0,
+        "丑戌子酉",
+        "丑戌未",
+        "蛇阴虎",
+        "蛇贵",
+        "空壬己",
+        null
+      ],
+      [
+        "庚辰",
+        11,
+        0,
+        "未午卯寅",
+        "卯寅丑",
+        "朱蛇贵",
+        "空朱",
+        "己戊丁",
+        null
+      ],
+      [
+        "庚午",
+        10,
+        1,
+        "午辰辰寅",
+        "寅子戌",
+        "龙虎玄",
+        "蛇合",
+        "丙甲空",
+        null
+      ],
+      [
+        "乙亥",
+        2,
+        1,
+        "午申丑卯",
+        "申戌子",
+        "贵阴常",
+        "朱虎",
+        "空甲丙",
+        null
+      ],
+      [
+        "丙寅",
+        7,
+        0,
+        "子未酉辰",
+        "子未寅",
+        "蛇常合",
+        "蛇阴",
+        "甲辛丙",
+        null
+      ],
+      [
+        "丙午",
+        11,
+        0,
+        "辰卯巳辰",
+        "卯寅丑",
+        "勾合朱",
+        "龙空",
+        "空空癸",
+        null
+      ],
+      [
+        "乙丑",
+        5,
+        0,
+        "酉寅午亥",
+        "寅未子",
+        "阴龙贵",
+        "合空",
+        "丙辛甲",
+        null
+      ],
+      [
+        "己卯",
+        3,
+        0,
+        "戌丑午酉",
+        "酉子卯",
+        "合贵玄",
+        "朱空",
+        "空丙己",
+        null
+      ],
+      [
+        "甲寅",
+        6,
+        1,
+        "申寅申寅",
+        "寅申寅",
+        "虎蛇虎",
+        "蛇蛇",
+        "甲庚甲",
+        null
+      ],
+      [
+        "甲戌",
+        4,
+        1,
+        "午戌寅午",
+        "寅午戌",
+        "虎后合",
+        "后虎",
+        "戊壬甲",
+        "火"
+      ]
+    ]
+  }
+}
