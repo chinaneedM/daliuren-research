@@ -1,0 +1,1637 @@
+{
+  "schema": "DALIUREN-CUIYAN-WEALTH-TOMB-WINDOW-AND-ADMISSION-2719-R1",
+  "session": 2719,
+  "date": "2026-12-26",
+  "baseline_commit": "56c3d481e4affac26885464791b8e0a83e75e92e",
+  "report_path": "study/SESSION-2719-D8-CUIYAN-WEALTH-TOMB-WINDOW-AND-ADMISSION-R1.md",
+  "prior_inputs": {
+    "R0365": {
+      "path": "study/SESSION-0365-JINZHEN-VOL4-P237-LIFECYCLE-TOMB-EXTINCTION-R1.md",
+      "sha256": "84ac0792133b653b530b70082b32349da26e31ebd9557cc5b2cb8559da888941",
+      "kind": "markdown"
+    },
+    "R0341": {
+      "path": "study/SESSION-0341-JINZHEN-VOL4-P228-TRAVEL-GATES-TOMB-MOTION-R1.md",
+      "sha256": "3a7f1445ffa08e0e90029831a05691a07cbd74db1756983c9c06fc46ccfe88e8",
+      "kind": "markdown"
+    },
+    "C1": {
+      "path": "study/JINZHEN-C1-RULE-INDEX-R1.json",
+      "sha256": "df302cac1b5942640ecfbc1c8f4421f4fb746961126ba50bde89da73f37c8de3",
+      "kind": "json"
+    },
+    "R0128": {
+      "path": "study/SESSION-0128-JINZHEN-C1-PP102-106-LIFECYCLE-STRENGTH-CLOSE-R1.md",
+      "sha256": "ee75fd02e64ff2e138a35b55bf8271a5b6cd3364ac531108651f39ad2b80f76f",
+      "kind": "markdown"
+    },
+    "P2714": {
+      "path": "study/data/wealth-ghost-cross-section-role-audit-2714-r1.json",
+      "sha256": "8deadbec84d823e4990799a3522a758fc18b8b3b28d038f8b9befde7496a0124",
+      "kind": "json"
+    },
+    "P2718": {
+      "path": "study/data/cuiyan-absolute-wealth-window-and-admission-2718-r1.json",
+      "sha256": "804ce5d02ff1b909332314ffe0a34b9865064ecc911e24cb627489cae3a7b201",
+      "kind": "json"
+    },
+    "R0644": {
+      "path": "study/SESSION-0644-GUIDE-VOL3-OFFICIAL-REVIEW-AND-P15-WEALTH-R1.md",
+      "sha256": "95967426b7f7e459a29ec3e688dfecb5427d7cfadd08d97613af6f38903d08a5",
+      "kind": "markdown"
+    },
+    "R0645": {
+      "path": "study/SESSION-0645-GUIDE-VOL3-WEALTH-REVIEW-AND-PP15-16-TRADE-R1.md",
+      "sha256": "4a009473d40d31fc830676793ea7dd78d5008855b25bbf2cca1c7d434a5e619f",
+      "kind": "markdown"
+    },
+    "R2714": {
+      "path": "study/SESSION-2714-D8-GHOST-WEALTH-REPRISE-AND-STAGE-ROLE-AUDIT-R1.md",
+      "sha256": "26fe66e71010c5bff7c1a48492c0a3a8143706ce5654cd362ffad5c7ed3d55ef",
+      "kind": "markdown"
+    },
+    "R2716": {
+      "path": "study/SESSION-2716-D8-CUIYAN-VOLUME10-ALIGNMENT-AND-REUSE-R1.md",
+      "sha256": "d12abcd010a77a7469ac12b04a029b615d8571ef69dbc3c4d0ef8d17b6aa7ae8",
+      "kind": "markdown"
+    },
+    "R0655": {
+      "path": "study/SESSION-0655-GUIDE-VOL3-SECOND-CYCLE-PP13-16-SOCIAL-DOMAINS-R1.md",
+      "sha256": "51e0412a4af95c32e1cde8f02aa0f68721c337b11346282e64c4bf5b97579517",
+      "kind": "markdown"
+    },
+    "R0944": {
+      "path": "study/SESSION-0944-GUIDE-WHOLE-BOOK-ORIGINAL-REVIEW-VOL3-PP13-16-R1.md",
+      "sha256": "8a8a58b1c72a3eceb8a5afa3bb6c1a4abd404dbbd4df288dfb0691f17cb09fda",
+      "kind": "markdown"
+    },
+    "P2716": {
+      "path": "study/data/cuiyan-volume10-alignment-and-reuse-2716-r1.json",
+      "sha256": "0a37f785e9979273f3d51c7724d66725b0768f3cbc0094c04cb1130a0509e8ea",
+      "kind": "json"
+    },
+    "R2717": {
+      "path": "study/SESSION-2717-D8-WEALTH-GHOST-LEARNING-SYNTHESIS-R1.md",
+      "sha256": "e487df79cb96ae9f17e16fd001b669621578110b5a540fd8095ff2b6e28e046d",
+      "kind": "markdown"
+    },
+    "P2717": {
+      "path": "study/data/wealth-ghost-learning-evidence-matrix-2717-r1.json",
+      "sha256": "68b4cf7dc9670cc846a23c931e9801e6bb12ae8939f6cd21ef9642561922935a",
+      "kind": "json"
+    },
+    "R2718": {
+      "path": "study/SESSION-2718-D8-CUIYAN-ABSOLUTE-WEALTH-WINDOW-AND-ADMISSION-R1.md",
+      "sha256": "a7f83d3a2bce8402f6c21a6de1d64892640134483ed9243c5d49356f5416f1ab",
+      "kind": "markdown"
+    },
+    "P2709": {
+      "path": "study/data/relation-terms-referents-and-wealth-flow-2709-r1.json",
+      "sha256": "3448a8a5833104c371034c319e0b2ad4a160b2e5add38835544887a365210e91",
+      "kind": "json"
+    },
+    "R0283": {
+      "path": "study/SESSION-0283-JINZHEN-VOL4-P196-BINGSHEN-FOUR-ABSOLUTES-AUDIT-R1.md",
+      "sha256": "3a37f95ec5e8f806826bf9611dc9e1599714114600c5952fef074bc9fc287938",
+      "kind": "markdown"
+    },
+    "H2718": {
+      "path": "study/research/absolute-wealth-window-admission-2718-r1.py",
+      "sha256": "ddf9f86de256200b916aa5e84b10d97b50248bf88a6189e3c972560e200e23aa",
+      "kind": "python"
+    }
+  },
+  "source_evidence": {
+    "cuiyan_001h": {
+      "url": "https://www.001h.cn/dianji/%E5%85%AD%E5%A3%AC%E7%B2%B9%E8%A8%80/%E5%8D%B7%E5%8D%81-%E6%8C%87%E5%8D%97%E6%B1%87%E7%AC%BA%E4%BA%8C/",
+      "snapshot": {
+        "utf8_bytes": 109260,
+        "sha256": "24777f8d2a15f586e6c82ce2cb85856fdacf7f512e43a61b3309d13f673ece7c"
+      },
+      "paragraph_count": 118,
+      "access_mode": "REUSED_FIXED_SNAPSHOT_NO_NEW_HTTP_REQUEST",
+      "evidence_grade": "ELECTRONIC_TEXT_OR_MODERN_LAYER_EDITION_UNBOUND"
+    },
+    "cuiyan_libokang": {
+      "url": "https://libokang.com/zh-hans/classics/liuren/essential-words-on-liuren/",
+      "snapshot": {
+        "utf8_bytes": 731024,
+        "sha256": "dccd2ce66a302e4dfd7eacb029075a14ebe7d5addeddd30527d09bb3007501ef"
+      },
+      "paragraph_count": 1262,
+      "access_mode": "REUSED_FIXED_SNAPSHOT_NO_NEW_HTTP_REQUEST",
+      "evidence_grade": "ELECTRONIC_TEXT_OR_MODERN_LAYER_EDITION_UNBOUND"
+    }
+  },
+  "windows": [
+    {
+      "id": "W01",
+      "source_id": "cuiyan_001h",
+      "paragraph_ordinal": 43,
+      "class": null,
+      "article_paragraph_ordinal": 41,
+      "class_paragraph_ordinal": null,
+      "paragraph_raw_codepoints": 182,
+      "paragraph_raw_utf8_bytes": 542,
+      "paragraph_raw_sha256": "2e16254fae8c5d6ce38ca9db2c9b4485f2601694375f372bcc2eb8845385d8a6",
+      "paragraph_trimmed_codepoints": 181,
+      "paragraph_trimmed_utf8_bytes": 541,
+      "paragraph_trimmed_sha256": "474fef6b4eb5964de0ea5d1b688f4f3d2ad8a0fae7a0360be2f4ef3d3d2b32c3",
+      "trimmed_prefix_codepoints": 0,
+      "trimmed_suffix_codepoints": 1,
+      "span": [
+        117,
+        143
+      ],
+      "span_basis": "ZERO_BASED_HALF_OPEN_CODEPOINTS_ON_STRIPPED_PARAGRAPH",
+      "codepoints": 26,
+      "utf8_bytes": 78,
+      "window_sha256": "a5c7eab0eb55f8a568d12733d3b1ece40d803a9431877c620275b2ee2867f427",
+      "layer": "001h电子正文 article.yw-text；data-py不作为字词裁定或独立见证",
+      "anchors": [
+        {
+          "literal": "财爻入墓",
+          "span": [
+            117,
+            121
+          ],
+          "sha256": "4680b22a0edeaf5f8be9e11670ec4ce58e500cac2cf15a4e8a0e13ba9d363abf"
+        },
+        {
+          "literal": "财爻坐于墓地",
+          "span": [
+            123,
+            129
+          ],
+          "sha256": "bbdd326c12ceb5de4504a822808429eef90962b58824a694166254e60625b3dd"
+        },
+        {
+          "literal": "戊己日",
+          "span": [
+            131,
+            134
+          ],
+          "sha256": "fe1cc3c3537533115865600139fa546aeeb9aaedfbc027da905a67ef4cec0247"
+        },
+        {
+          "literal": "亥子",
+          "span": [
+            134,
+            136
+          ],
+          "sha256": "14e2906862d214cf070743d0fe18a6835b743cea5c7497e90aaf86cb5221e50e"
+        },
+        {
+          "literal": "加于辰上",
+          "span": [
+            136,
+            140
+          ],
+          "sha256": "092e92a2f91c2c237d1423f1adacd7306767043423ab5f5ff05fecdcacbfda73"
+        }
+      ],
+      "topic_phrase_hits": [
+        117
+      ],
+      "left_boundary": {
+        "span": [
+          107,
+          117
+        ],
+        "literal": "主上宜结绝财物等事。",
+        "target_includes": false
+      },
+      "right_boundary": {
+        "span": [
+          143,
+          148
+        ],
+        "literal": "初财末克，",
+        "target_includes": false
+      },
+      "next_topic_phrase_hits": [
+        143
+      ]
+    },
+    {
+      "id": "W02",
+      "source_id": "cuiyan_libokang",
+      "paragraph_ordinal": 881,
+      "class": "o",
+      "article_paragraph_ordinal": null,
+      "class_paragraph_ordinal": 439,
+      "paragraph_raw_codepoints": 212,
+      "paragraph_raw_utf8_bytes": 636,
+      "paragraph_raw_sha256": "5c99c7fbe80bf436346f3dbe0c35481b326eb784eea2649d5db050b529843037",
+      "paragraph_trimmed_codepoints": 212,
+      "paragraph_trimmed_utf8_bytes": 636,
+      "paragraph_trimmed_sha256": "5c99c7fbe80bf436346f3dbe0c35481b326eb784eea2649d5db050b529843037",
+      "trimmed_prefix_codepoints": 0,
+      "trimmed_suffix_codepoints": 0,
+      "span": [
+        148,
+        174
+      ],
+      "span_basis": "ZERO_BASED_HALF_OPEN_CODEPOINTS_ON_STRIPPED_PARAGRAPH",
+      "codepoints": 26,
+      "utf8_bytes": 78,
+      "window_sha256": "a5c7eab0eb55f8a568d12733d3b1ece40d803a9431877c620275b2ee2867f427",
+      "layer": "Libokang电子原文列 p.o；不等于原刻原影",
+      "anchors": [
+        {
+          "literal": "财爻入墓",
+          "span": [
+            148,
+            152
+          ],
+          "sha256": "4680b22a0edeaf5f8be9e11670ec4ce58e500cac2cf15a4e8a0e13ba9d363abf"
+        },
+        {
+          "literal": "财爻坐于墓地",
+          "span": [
+            154,
+            160
+          ],
+          "sha256": "bbdd326c12ceb5de4504a822808429eef90962b58824a694166254e60625b3dd"
+        },
+        {
+          "literal": "戊己日",
+          "span": [
+            162,
+            165
+          ],
+          "sha256": "fe1cc3c3537533115865600139fa546aeeb9aaedfbc027da905a67ef4cec0247"
+        },
+        {
+          "literal": "亥子",
+          "span": [
+            165,
+            167
+          ],
+          "sha256": "14e2906862d214cf070743d0fe18a6835b743cea5c7497e90aaf86cb5221e50e"
+        },
+        {
+          "literal": "加于辰上",
+          "span": [
+            167,
+            171
+          ],
+          "sha256": "092e92a2f91c2c237d1423f1adacd7306767043423ab5f5ff05fecdcacbfda73"
+        }
+      ],
+      "topic_phrase_hits": [
+        148
+      ],
+      "left_boundary": {
+        "span": [
+          138,
+          148
+        ],
+        "literal": "主上宜结绝财物等事。",
+        "target_includes": false
+      },
+      "right_boundary": {
+        "span": [
+          174,
+          179
+        ],
+        "literal": "初财末克，",
+        "target_includes": false
+      },
+      "next_topic_phrase_hits": [
+        24,
+        174
+      ]
+    },
+    {
+      "id": "W03",
+      "source_id": "cuiyan_libokang",
+      "paragraph_ordinal": 882,
+      "class": "t",
+      "article_paragraph_ordinal": null,
+      "class_paragraph_ordinal": 439,
+      "paragraph_raw_codepoints": 361,
+      "paragraph_raw_utf8_bytes": 1083,
+      "paragraph_raw_sha256": "cba0799304fa0dab12fa06bb242189ba20d2ba7f675c742d0976fd495e63df53",
+      "paragraph_trimmed_codepoints": 361,
+      "paragraph_trimmed_utf8_bytes": 1083,
+      "paragraph_trimmed_sha256": "cba0799304fa0dab12fa06bb242189ba20d2ba7f675c742d0976fd495e63df53",
+      "trimmed_prefix_codepoints": 0,
+      "trimmed_suffix_codepoints": 0,
+      "span": [
+        259,
+        301
+      ],
+      "span_basis": "ZERO_BASED_HALF_OPEN_CODEPOINTS_ON_STRIPPED_PARAGRAPH",
+      "codepoints": 42,
+      "utf8_bytes": 126,
+      "window_sha256": "abf673cebf404cd69e79025ddc0dfd4e6dd28d6c4c8a12eb42edc4db1cee8c67",
+      "layer": "Libokang现代白话列 p.t；不回填为原文",
+      "continuous_modern_text_stored": false,
+      "anchors": [
+        {
+          "literal": "戊、己日",
+          "span": [
+            277,
+            281
+          ],
+          "sha256": "4b852fccc8e21081888e109538de4c19091bb67081b4b5a6bd3165bfbaaa67c9"
+        },
+        {
+          "literal": "亥、子为财",
+          "span": [
+            282,
+            287
+          ],
+          "sha256": "2dde1b39139f83b95e60ea80a5cb7115701905a76ec3900116254164c44c347b"
+        },
+        {
+          "literal": "水墓于辰",
+          "span": [
+            295,
+            299
+          ],
+          "sha256": "41ada37bd74c4d9cc4a833c19bc1be08c7366784d056c1c3f6686edfc927f06b"
+        }
+      ],
+      "left_boundary": {
+        "span": [
+          259,
+          267
+        ],
+        "literal": "所谓「财爻入墓」",
+        "target_includes": true
+      },
+      "terminal_punctuation": {
+        "span": [
+          299,
+          301
+        ],
+        "literal": "）。"
+      },
+      "right_boundary": {
+        "span": [
+          301,
+          309
+        ],
+        "literal": "所谓「初财末克」",
+        "target_includes": false
+      }
+    },
+    {
+      "id": "W04",
+      "source_id": "cuiyan_001h",
+      "paragraph_ordinal": 42,
+      "class": null,
+      "article_paragraph_ordinal": 40,
+      "class_paragraph_ordinal": null,
+      "paragraph_raw_codepoints": 33,
+      "paragraph_raw_utf8_bytes": 97,
+      "paragraph_raw_sha256": "fe48e2021a3601d02f82df5201a347dc766042a00e5773aa334d06f9f278ac53",
+      "paragraph_trimmed_codepoints": 32,
+      "paragraph_trimmed_utf8_bytes": 96,
+      "paragraph_trimmed_sha256": "59076189565cc2a915e8a4a6cce451af12115dcb0a3ffa5d3ee9b5dbe268104e",
+      "trimmed_prefix_codepoints": 0,
+      "trimmed_suffix_codepoints": 1,
+      "span": [
+        20,
+        23
+      ],
+      "span_basis": "ZERO_BASED_HALF_OPEN_CODEPOINTS_ON_STRIPPED_PARAGRAPH",
+      "codepoints": 3,
+      "utf8_bytes": 9,
+      "window_sha256": "ade7953f8c25530a9e93c65108df24f038a5d784cf4c7056616276d6285650fa",
+      "layer": "CUIYAN_SOURCE_VERSE_CONTEXT_ONLY_NOT_THE_EXPLANATION",
+      "anchors": [
+        {
+          "literal": "入墓苦",
+          "span": [
+            20,
+            23
+          ],
+          "sha256": "ade7953f8c25530a9e93c65108df24f038a5d784cf4c7056616276d6285650fa"
+        }
+      ]
+    },
+    {
+      "id": "W05",
+      "source_id": "cuiyan_libokang",
+      "paragraph_ordinal": 881,
+      "class": "o",
+      "article_paragraph_ordinal": null,
+      "class_paragraph_ordinal": 439,
+      "paragraph_raw_codepoints": 212,
+      "paragraph_raw_utf8_bytes": 636,
+      "paragraph_raw_sha256": "5c99c7fbe80bf436346f3dbe0c35481b326eb784eea2649d5db050b529843037",
+      "paragraph_trimmed_codepoints": 212,
+      "paragraph_trimmed_utf8_bytes": 636,
+      "paragraph_trimmed_sha256": "5c99c7fbe80bf436346f3dbe0c35481b326eb784eea2649d5db050b529843037",
+      "trimmed_prefix_codepoints": 0,
+      "trimmed_suffix_codepoints": 0,
+      "span": [
+        20,
+        23
+      ],
+      "span_basis": "ZERO_BASED_HALF_OPEN_CODEPOINTS_ON_STRIPPED_PARAGRAPH",
+      "codepoints": 3,
+      "utf8_bytes": 9,
+      "window_sha256": "ade7953f8c25530a9e93c65108df24f038a5d784cf4c7056616276d6285650fa",
+      "layer": "CUIYAN_SOURCE_VERSE_CONTEXT_ONLY_NOT_THE_EXPLANATION",
+      "anchors": [
+        {
+          "literal": "入墓苦",
+          "span": [
+            20,
+            23
+          ],
+          "sha256": "ade7953f8c25530a9e93c65108df24f038a5d784cf4c7056616276d6285650fa"
+        }
+      ]
+    }
+  ],
+  "literal_target": "财爻入墓，谓财爻坐于墓地，如戊己日亥子加于辰上是也。",
+  "reference_catalog": {
+    "E01": {
+      "window": "W01",
+      "span": [
+        117,
+        143
+      ],
+      "text_sha256": "a5c7eab0eb55f8a568d12733d3b1ece40d803a9431877c620275b2ee2867f427"
+    },
+    "E02": {
+      "window": "W02",
+      "span": [
+        148,
+        174
+      ],
+      "text_sha256": "a5c7eab0eb55f8a568d12733d3b1ece40d803a9431877c620275b2ee2867f427"
+    },
+    "E03": {
+      "window": "W04",
+      "span": [
+        20,
+        23
+      ],
+      "text_sha256": "ade7953f8c25530a9e93c65108df24f038a5d784cf4c7056616276d6285650fa"
+    },
+    "E04": {
+      "window": "W05",
+      "span": [
+        20,
+        23
+      ],
+      "text_sha256": "ade7953f8c25530a9e93c65108df24f038a5d784cf4c7056616276d6285650fa"
+    },
+    "E05": {
+      "file_id": "R0365",
+      "line_range_inclusive": [
+        5,
+        5
+      ],
+      "value_sha256": "edb20202e86d44124d275eec7774115633eea205fbf4c8e1452bbede0d9daaed"
+    },
+    "E06": {
+      "file_id": "R0341",
+      "line_range_inclusive": [
+        6,
+        8
+      ],
+      "value_sha256": "dcf748f186fc1d067d9649ffa63f868055212b3f17dadca1aa684b09a7a11e72"
+    },
+    "E07": {
+      "window": "W03",
+      "span": [
+        281,
+        287
+      ],
+      "text_sha256": "937adae1413688882bc1fa1da9cd4364c2d93e570ea3b1ebd33d2143c77575e1"
+    },
+    "E08": {
+      "window": "W01",
+      "span": [
+        134,
+        140
+      ],
+      "text_sha256": "7ca110010afbd15bcbd9c0737a3e9230d822641c1dd555fe52c9d9efc6d24967"
+    },
+    "E09": {
+      "window": "W02",
+      "span": [
+        165,
+        171
+      ],
+      "text_sha256": "7ca110010afbd15bcbd9c0737a3e9230d822641c1dd555fe52c9d9efc6d24967"
+    },
+    "E10": {
+      "file_id": "C1",
+      "json_pointer": "/entries/50",
+      "value_sha256": "2bca99db4df96e0497320858d3f43bf9df1e072e7704e1f8fe282784e545cf26"
+    },
+    "E11": {
+      "file_id": "C1",
+      "json_pointer": "/entries/0",
+      "value_sha256": "4f6a7dfc9d33f81700c39f7e81296b08bc0766dff390573aab0a60a86f299ae0"
+    },
+    "E12": {
+      "file_id": "C1",
+      "json_pointer": "/entries/32",
+      "value_sha256": "ce329c1994e453cdafdda37e223462d89caf9e95cb0c64cbf6a28eefda51a672"
+    },
+    "E13": {
+      "file_id": "C1",
+      "json_pointer": "/entries/47",
+      "value_sha256": "87655b15ff96279e04baa885fb6338f22ac469726dae76726658cf452eea20d8"
+    },
+    "E14": {
+      "window": "W03",
+      "span": [
+        295,
+        299
+      ],
+      "text_sha256": "41ada37bd74c4d9cc4a833c19bc1be08c7366784d056c1c3f6686edfc927f06b"
+    },
+    "E15": {
+      "file_id": "R0365",
+      "line_range_inclusive": [
+        4,
+        5
+      ],
+      "value_sha256": "af4c16cd5f09ebe3db43cc80c6a919c6171b570cab85fe308f6920c840b6e761"
+    },
+    "E16": {
+      "file_id": "R0128",
+      "line_range_inclusive": [
+        8,
+        8
+      ],
+      "value_sha256": "f72f12c1b7e7df124d2ba6843e2b5f928ec50a8ed10357b77e740e6af5d5f399"
+    },
+    "E17": {
+      "file_id": "R0128",
+      "line_range_inclusive": [
+        16,
+        16
+      ],
+      "value_sha256": "9950496330107877db2ef35fb3090f71ae0293dadc74d1166d56f90ae474f711"
+    },
+    "E18": {
+      "file_id": "P2714",
+      "json_pointer": "/adjacent_material",
+      "value_sha256": "ba2b3d8a64104fd269dc6e002b69d7f49994fd20c6930a6207f373896bdf48f6"
+    },
+    "E19": {
+      "file_id": "P2718",
+      "json_pointer": "/next_package",
+      "value_sha256": "d5aa6c8f6156ba7d8cedccccfe5fd5855d877dd4dfbd2a19944e48ecaf341136"
+    },
+    "E20": {
+      "file_id": "R0644",
+      "line_range_inclusive": [
+        8,
+        9
+      ],
+      "value_sha256": "cc650d5b5ce537417c2e4328a35f083380078219430152de9b737f5f1adec3e6"
+    },
+    "E21": {
+      "file_id": "R0645",
+      "line_range_inclusive": [
+        4,
+        4
+      ],
+      "value_sha256": "2eb800f4ca0c4becc61f79a0d63183eb7c0a3e71e2e21a6dee1bbd9106b3f96a"
+    },
+    "E22": {
+      "window": "W03",
+      "span": [
+        259,
+        301
+      ],
+      "text_sha256": "abf673cebf404cd69e79025ddc0dfd4e6dd28d6c4c8a12eb42edc4db1cee8c67"
+    },
+    "E23": {
+      "file_id": "R2714",
+      "line_range_inclusive": [
+        49,
+        49
+      ],
+      "value_sha256": "170ca5d47a095b32f8de6718246da00e687a193448b171a066415775cf9172a8"
+    },
+    "E24": {
+      "file_id": "R2716",
+      "line_range_inclusive": [
+        25,
+        25
+      ],
+      "value_sha256": "cce10d181cc8ed6741589d4642ca0240ea4887ddf439b0f420a03838957fc686"
+    },
+    "E25": {
+      "file_id": "R2716",
+      "line_range_inclusive": [
+        93,
+        93
+      ],
+      "value_sha256": "d38b110bbcdf6eaa367ee1a326dc1e2825e1666615649eb3cae99b7ad37e99da"
+    },
+    "E26": {
+      "file_id": "R0644",
+      "line_range_inclusive": [
+        2,
+        2
+      ],
+      "value_sha256": "b6b0ad2ab1f6bf90d097302f881ef50108b925db880793780fa5ce6636206f9a"
+    },
+    "E27": {
+      "file_id": "R0644",
+      "line_range_inclusive": [
+        5,
+        9
+      ],
+      "value_sha256": "fdb45ba33eb606e010276fc1b23096e1d094b5287b7d8122e6700614ceb96116"
+    },
+    "E28": {
+      "file_id": "R0645",
+      "line_range_inclusive": [
+        2,
+        4
+      ],
+      "value_sha256": "d120cbf2121c3ca4c08f22c441f8dd1b2d8171fd1d03326375ee512916cd6537"
+    },
+    "E29": {
+      "file_id": "R0655",
+      "line_range_inclusive": [
+        7,
+        8
+      ],
+      "value_sha256": "de4e995febf454cef7b38b83dc7fb9677b66baba5dcc205ea6616a2cbfad3b52"
+    },
+    "E30": {
+      "file_id": "R0944",
+      "line_range_inclusive": [
+        3,
+        3
+      ],
+      "value_sha256": "2cfa0436708d90044696f7b319866df67e3ad51a9ae757cf4f7c25811cef5d6d"
+    },
+    "E31": {
+      "file_id": "R0944",
+      "line_range_inclusive": [
+        11,
+        12
+      ],
+      "value_sha256": "8f920546482920d04621995f9793d3ff2315c0b16456b211a496fdbfb0b1164c"
+    },
+    "E32": {
+      "file_id": "R2714",
+      "line_range_inclusive": [
+        3,
+        3
+      ],
+      "value_sha256": "2ac3c813f25e775dc40e15aea5269a3161bb28b376808135b9ac153250c630f3"
+    },
+    "E33": {
+      "file_id": "R2714",
+      "line_range_inclusive": [
+        9,
+        11
+      ],
+      "value_sha256": "0d0ec500978f0dfa152865da8b7ee2b9f0b7617966d21fbfcf65fdfbb0286b55"
+    },
+    "E34": {
+      "file_id": "R2714",
+      "line_range_inclusive": [
+        49,
+        50
+      ],
+      "value_sha256": "106eff6b71717d68a22d274cf28f28253b38614019145ad562fc353918581372"
+    },
+    "E35": {
+      "file_id": "R2716",
+      "line_range_inclusive": [
+        29,
+        44
+      ],
+      "value_sha256": "dae3a9cdcbb7cb6495fa0cabf6f9e0443dd2580edab08a25c06d7375d26a0648"
+    },
+    "E36": {
+      "file_id": "P2716",
+      "json_pointer": "/scope",
+      "value_sha256": "5a3bde589659c302242237011eb909063cc3139fa72c1ca68ffea4455229ae25"
+    },
+    "E37": {
+      "file_id": "R2717",
+      "line_range_inclusive": [
+        217,
+        217
+      ],
+      "value_sha256": "3a4bb632011455fc079f36c3d2a1204c74e8ee3d2cc2845a2ca8659dece5bcd9"
+    },
+    "E38": {
+      "file_id": "P2717",
+      "json_pointer": "/next_package/endpoint",
+      "value_sha256": "da0ff24cabbda5b60b656f0dae60f9244dfaf8941412f76c07a05f711186ee06"
+    },
+    "E39": {
+      "file_id": "R2718",
+      "line_range_inclusive": [
+        140,
+        142
+      ],
+      "value_sha256": "3a4de6336cc7cfd5a32cfe3cdf84ebfd27af90870a6ced3988007f919e50a9e4"
+    },
+    "E40": {
+      "file_id": "P2718",
+      "json_pointer": "/windows/0/right_boundary",
+      "value_sha256": "b7178c272a9cccc768f8871b6f46fd1107234ba763997ec968d476c80cccd26e"
+    },
+    "E41": {
+      "window": "W01",
+      "span": [
+        117,
+        121
+      ],
+      "text_sha256": "4680b22a0edeaf5f8be9e11670ec4ce58e500cac2cf15a4e8a0e13ba9d363abf"
+    },
+    "E42": {
+      "window": "W01",
+      "span": [
+        123,
+        129
+      ],
+      "text_sha256": "bbdd326c12ceb5de4504a822808429eef90962b58824a694166254e60625b3dd"
+    },
+    "E43": {
+      "window": "W01",
+      "span": [
+        131,
+        134
+      ],
+      "text_sha256": "fe1cc3c3537533115865600139fa546aeeb9aaedfbc027da905a67ef4cec0247"
+    },
+    "E44": {
+      "window": "W01",
+      "span": [
+        134,
+        136
+      ],
+      "text_sha256": "14e2906862d214cf070743d0fe18a6835b743cea5c7497e90aaf86cb5221e50e"
+    },
+    "E45": {
+      "window": "W01",
+      "span": [
+        138,
+        140
+      ],
+      "text_sha256": "2499df3ee0b40afda89610551d41656d296cb092f31ae2b44fe1fda7b4b78cfc"
+    },
+    "E46": {
+      "json_pointer": "/entries/0/rule_or_condition",
+      "file_id": "C1",
+      "value_sha256": "81ad8d9ffa5265000a2f972f314ec381078f78abd5e824dec9fb1856ec583d24"
+    },
+    "E47": {
+      "json_pointer": "/entries/32/exceptions_and_limits",
+      "file_id": "C1",
+      "value_sha256": "ed75ecb372dc06a7428b13ac83efd65976476d16a6fa90bef486cc576c237cf2"
+    },
+    "E48": {
+      "json_pointer": "/cases/0/edges/day_stem_to_observed",
+      "file_id": "P2709",
+      "value_sha256": "fe88031aa9b076726f4a8f435229ccf34e8ac26fa8dbfe6adce8565edfc1c391"
+    },
+    "E49": {
+      "file_id": "C1",
+      "json_pointer": "/entries/11",
+      "value_sha256": "0ba5ffca43351f68350e35d6c1ac36741a7124e6ba50941d821a118fcf330262"
+    },
+    "E50": {
+      "file_id": "R0283",
+      "line_range_inclusive": [
+        8,
+        8
+      ],
+      "value_sha256": "e0842196647d04759d44af7c4ef0642761154acca4cba78cb66b73413b227b91"
+    }
+  },
+  "literal_fields": [
+    {
+      "field": "topic_label",
+      "value": "财爻入墓",
+      "status": "SOURCE_LITERAL",
+      "limit": "题语，不自动等同实际财物锁定、损失或难得。",
+      "evidence_refs": [
+        "E41",
+        "E02"
+      ]
+    },
+    {
+      "field": "definition_subject",
+      "value": "财爻",
+      "status": "SOURCE_LITERAL",
+      "limit": "定义的直接主体是财爻。",
+      "evidence_refs": [
+        "E42",
+        "E02"
+      ]
+    },
+    {
+      "field": "definition_position_predicate",
+      "value": "坐于墓地",
+      "status": "SOURCE_LITERAL",
+      "limit": "保存坐的方向措辞；不改成墓支乘日干。",
+      "evidence_refs": [
+        "E42",
+        "E02"
+      ]
+    },
+    {
+      "field": "day_label",
+      "value": "戊己日",
+      "status": "SOURCE_DAY_STEM_FAMILY",
+      "limit": "两个天干符号的概括，非某一个六十甲子日。",
+      "evidence_refs": [
+        "E43",
+        "E02"
+      ]
+    },
+    {
+      "field": "day_stem_tokens",
+      "value": [
+        "戊",
+        "己"
+      ],
+      "status": "LITERAL_TOKENIZATION",
+      "limit": "不附缺失日支。",
+      "evidence_refs": [
+        "E43",
+        "E02"
+      ]
+    },
+    {
+      "field": "named_sexagenary_day",
+      "value": null,
+      "status": "NOT_STATED",
+      "limit": "不从亥、子或辰拼成完整日名。",
+      "evidence_refs": [
+        "E43",
+        "E02"
+      ]
+    },
+    {
+      "field": "day_branch",
+      "value": null,
+      "status": "NOT_STATED",
+      "limit": "亥子是释例对象支族，辰是位置字。",
+      "evidence_refs": [
+        "E43",
+        "E02"
+      ]
+    },
+    {
+      "field": "example_branch_family",
+      "value": "亥子",
+      "status": "SOURCE_EXAMPLE_FAMILY",
+      "limit": "原录仅在财爻定义后的如例中列亥子。其财角色由释例语境绑定；没有以亥子为财的明词句法，不把现代解释的明说反填原录。",
+      "evidence_refs": [
+        "E44",
+        "E02"
+      ]
+    },
+    {
+      "field": "example_branch_tokens",
+      "value": [
+        "亥",
+        "子"
+      ],
+      "status": "LITERAL_TOKENIZATION",
+      "limit": "字面拆出亥、子两个释例支；财角色另列语境解释，不无标记改成两个同时在辰的天盘支。",
+      "evidence_refs": [
+        "E44",
+        "E02"
+      ]
+    },
+    {
+      "field": "position_surface",
+      "value": "亥子加于辰上",
+      "status": "SOURCE_LITERAL",
+      "limit": "原字为于，原样保留；完整天地盘坐标另需声明通常加临读法。",
+      "evidence_refs": [
+        "E08",
+        "E02"
+      ]
+    },
+    {
+      "field": "branch_token_in_position_surface",
+      "value": "辰",
+      "status": "SOURCE_LITERAL",
+      "limit": "只作所加位置字，不作日支、初传、墓神上乘日干或辰天将。",
+      "evidence_refs": [
+        "E45",
+        "E02"
+      ]
+    },
+    {
+      "field": "source_declared_element_assignments",
+      "value": null,
+      "status": "NOT_STATED",
+      "limit": "戊己土、亥子水来自旧表；本窗无土或水字。",
+      "evidence_refs": [
+        "E01",
+        "E02"
+      ]
+    },
+    {
+      "field": "source_declared_lifecycle_algorithm",
+      "value": null,
+      "status": "NOT_STATED",
+      "limit": "未给起点、方向、阴阳干法或土长生版本。",
+      "evidence_refs": [
+        "E01",
+        "E02"
+      ]
+    },
+    {
+      "field": "canonical_single_chart_upper_lower_pairs",
+      "value": null,
+      "status": "WITHHELD",
+      "limit": "保留两个替代读法，避免把亥、子同时放在单一辰宫。",
+      "evidence_refs": [
+        "E08",
+        "E02"
+      ]
+    },
+    {
+      "field": "explicit_result_or_verdict",
+      "value": null,
+      "status": "NOT_STATED",
+      "limit": "止于是也，本26字无难得、不能得、获财、亏损等断语。",
+      "evidence_refs": [
+        "E01",
+        "E02"
+      ]
+    }
+  ],
+  "not_admitted": [
+    {
+      "field": "complete_day_or_day_branch",
+      "reason": "戊己为日干族；不得生成戊亥、戊子、己亥、己子等日柱输入，不按性配或相邻日名补齐。"
+    },
+    {
+      "field": "four_historical_cases",
+      "reason": "戊/己×亥/子至多为教学条件笛卡尔标签，不等四个实际占例、四个合法日柱或四份原始证据。"
+    },
+    {
+      "field": "simultaneous_hai_zi_at_one_chen_seat",
+      "reason": "通常单值天地盘约定下同一辰宫不同时承载亥与子；两加临为互择候选，无需算D即可分开。"
+    },
+    {
+      "field": "day_upper_or_branch_upper_roles",
+      "reason": "原句只写加于辰上；未写亥或子为干上、支上、初中末传。"
+    },
+    {
+      "field": "hour_month_general_day_night_calendar",
+      "reason": "本窗未载占时、月将、昼夜、历日、年/月建。"
+    },
+    {
+      "field": "voids_or_life_cycle_from_concrete_day",
+      "reason": "完整日未给，不准入旬空、落空或日柱派生字段。"
+    },
+    {
+      "field": "plate_shift_four_lessons_transmissions_generals_full_chart",
+      "reason": "不存在本例完整盘输入；不因局部位置词或旧模型而重建全盘。"
+    },
+    {
+      "field": "old_day_identity_and_chart_fields",
+      "reason": "2709己丑日、丑日支、干上亥、三传酉丑巳，0283丙申/D6/返吟/四绝/年命等都不随最小关系移入。"
+    },
+    {
+      "field": "day_stem_tomb_as_source_subject",
+      "reason": "选定旧表中土与水都墓辰，仅为同输出；不能以此把财爻坐墓改成戊己日干入墓。"
+    },
+    {
+      "field": "source_authored_five_element_forward_system",
+      "reason": "C1五行阴阳同生顺行/水土同生只是明确声明的教学选择，不能反证《粹言》作者已明载或唯一采用。"
+    },
+    {
+      "field": "ten_stem_reverse_system_or_alternative_earth_system",
+      "reason": "本窗未择体系；既不默认阴干逆行，也不把别的土法拼入同一规则。"
+    },
+    {
+      "field": "guaranteed_financial_result",
+      "reason": "本窗没有难得或实际结果；不能由墓推必不得、损失、冻结、死亡、真实财务建议或效验。"
+    },
+    {
+      "field": "adjacent_condition_transfer",
+      "reason": "前条绝财的日干、财支、位置和判语，以及后条初财末克的日名、课传、神煞与断语，均不准入本窗口。"
+    },
+    {
+      "field": "physical_original_or_independent_edition_claim",
+      "reason": "两固定电子快照同文不证明原刻、独立古本、真实著者本字或独立断验。"
+    },
+    {
+      "field": "lower_position_as_wealth_reference",
+      "reason": "辰按旧R001亦为土，若误以辰下位作我也会得到同一土克水关系；同输出不能为错误参照背书。R033要求以日干本体作我，不以课下位作我。",
+      "refs": [
+        "E46",
+        "E47",
+        "E48"
+      ]
+    }
+  ],
+  "conditional_interpretation": {
+    "source_position_surface": "亥子加于辰上",
+    "position_candidates": [
+      {
+        "example_branch": "亥",
+        "underlying_position": "辰"
+      },
+      {
+        "example_branch": "子",
+        "underlying_position": "辰"
+      }
+    ],
+    "position_candidates_are_alternatives": true,
+    "both_branches_on_one_single_chart_seat": false,
+    "label_combinations": [
+      {
+        "day_stem": "戊",
+        "example_branch": "亥",
+        "underlying_position": "辰"
+      },
+      {
+        "day_stem": "戊",
+        "example_branch": "子",
+        "underlying_position": "辰"
+      },
+      {
+        "day_stem": "己",
+        "example_branch": "亥",
+        "underlying_position": "辰"
+      },
+      {
+        "day_stem": "己",
+        "example_branch": "子",
+        "underlying_position": "辰"
+      }
+    ],
+    "label_scope": "CONDITIONAL_FAMILY_EXPANSION_NOT_SOURCE_CASE_ENUMERATION",
+    "source_case_count": null,
+    "wealth_role_binding": "CONTEXTUAL_BINDING_FROM_THE_FINANCIAL_DEFINITION_NOT_AN_EXPLICIT_COPULA",
+    "wealth_reference": "日干戊或己本体之土",
+    "tomb_reference": "候选财支亥或子本体之水",
+    "declared_reference_scheme": "DLR-C1-R048 / 金针五行阴阳同生顺行、水土同生研究口径",
+    "source_declares_this_scheme": false,
+    "original_lifecycle_algorithm": null,
+    "same_results_identify_reference": false,
+    "modern_water_tomb_note_is_source_literal": false,
+    "evidence_refs": [
+      "E01",
+      "E02",
+      "E46",
+      "E12",
+      "E13",
+      "E49",
+      "E10",
+      "E05",
+      "E50"
+    ]
+  },
+  "pinned_reuse": {
+    "element_edge_ref": "E48",
+    "saved_element_edge": {
+      "from_element": "土",
+      "to_element": "水",
+      "relation": "OVERCOMES"
+    },
+    "element_attributes_ref": "E46",
+    "six_kin_rule_ref": "E12",
+    "lifecycle_table_ref": "E05",
+    "lifecycle_rule_ref": "E13",
+    "plate_rule_ref": "E49",
+    "old_case_fields_imported": [],
+    "old_case_identities_merged": false,
+    "reuse_limit": "只取唯一元素边的三个关系字段及旧表两项墓位；旧日柱、干上身份、课传、D6、返吟、四绝、年命和反馈不转移。"
+  },
+  "layer_controls": {
+    "definition_window_verdict": null,
+    "source_verse_anchor": "入墓苦",
+    "modern_note_anchor": "水墓于辰",
+    "ancient_algorithm_inferred_from_modern_note": false,
+    "evidence_refs": [
+      "E01",
+      "E02",
+      "E22",
+      "E03",
+      "E04"
+    ]
+  },
+  "semantic_controls": [
+    {
+      "id": "LOCAL-2719-S01",
+      "conclusion": "两电子原录的目标释文同为26码点。定义窗没有难得、难取、苦或具体得失断语；入墓苦只在篇内歌诀另层出现。",
+      "must_preserve": [
+        "定义verdict=null",
+        "歌诀评价单独保存为入墓苦",
+        "定义与歌诀分别引用"
+      ],
+      "must_not": [
+        "将苦改成难得或必失财",
+        "把相邻财法的判词无条件填入本例"
+      ],
+      "evidence_refs": [
+        "E01",
+        "E02",
+        "E03",
+        "E04"
+      ]
+    },
+    {
+      "id": "LOCAL-2719-S02",
+      "conclusion": "入是标题中的技术表述，释文用坐于说明财爻所处位置，再用加于举例；不能只凭入字推导先在墓外、后来进入的时间过程。财爻是入/坐的语法主体。",
+      "must_preserve": [
+        "财爻、入墓、坐于墓地、加于辰上各自句法角色"
+      ],
+      "must_not": [
+        "把坐墓自动等同上神乘墓",
+        "将入墓读成三传进入末传或一次现实财物转移"
+      ],
+      "evidence_refs": [
+        "E01",
+        "E02",
+        "E05",
+        "E06"
+      ]
+    },
+    {
+      "id": "LOCAL-2719-S03",
+      "conclusion": "戊己日是两个日干组成的例示族；亥子是由财爻定义承接的财支候选族。原文没有以亥子为财这一逐字词串，现代层才把该承接关系展开。",
+      "must_preserve": [
+        "day_stem_tokens=[戊,己]",
+        "wealth_branch_tokens_in_example=[亥,子]",
+        "一个族例而非四个已经存在的古占"
+      ],
+      "must_not": [
+        "把戊己当单一合法干支日",
+        "把两个列表按位置强配成戊亥、己子两个日柱",
+        "将四种解释组合登记为四个真实课例"
+      ],
+      "evidence_refs": [
+        "E01",
+        "E02",
+        "E07"
+      ]
+    },
+    {
+      "id": "LOCAL-2719-S04",
+      "conclusion": "按通常加临语法可有条件地读成亥或子处于辰上；原文上/下方向足以列位置候选，但没有直接写天盘、地盘、日干寄宫、日支或课位。",
+      "must_preserve": [
+        "原始位置支字=辰",
+        "条件上位候选=亥或子",
+        "源层标准盘位配对=null；教学配对另列"
+      ],
+      "must_not": [
+        "同一候选盘在同一辰位同时放亥、子",
+        "倒成辰加亥或辰加子",
+        "将辰认定为日支/干寄宫或将亥子认定为发用/三传"
+      ],
+      "evidence_refs": [
+        "E08",
+        "E09",
+        "E10"
+      ]
+    },
+    {
+      "id": "LOCAL-2719-S05",
+      "conclusion": "教学若用既有C1口径，财的关系以日干本体为我，戊己属土、亥子属水；辰是位置支字，不能替代日干作为财的默认参照。辰也属土，本例关系结果相同不能单独检验参照是否选对。",
+      "must_preserve": [
+        "原例日干语境与财支候选的绑定",
+        "C1是显式声明的研究规则"
+      ],
+      "must_not": [
+        "据本例称亥子在任何日都为财",
+        "把辰土克水当作原文财的完整定义",
+        "把同值输出当独立参照证据"
+      ],
+      "evidence_refs": [
+        "E01",
+        "E02",
+        "E11",
+        "E12"
+      ]
+    },
+    {
+      "id": "LOCAL-2719-S06",
+      "conclusion": "释文直接讨论财爻坐在其所称墓地；财支自身五行查其所居位置是贴近本句语法的教学候选。选用旧金针五行顺行、水土同生口径时，水墓辰与土墓辰同时成立，不能以辰这一结果裁定《粹言》作者采用了哪一参照或整套体系。",
+      "must_preserve": [
+        "原文lifecycle_algorithm=null",
+        "财支本气为候选参照与日干土参照分开",
+        "旧表相容性不充作作者体系证明"
+      ],
+      "must_not": [
+        "把现代水墓于辰括注当古文原注",
+        "因水土同墓辰便声称参照已验证",
+        "以此单例裁定阴阳干顺逆、土行版本或全表"
+      ],
+      "evidence_refs": [
+        "E01",
+        "E02",
+        "E05",
+        "E13",
+        "E14"
+      ]
+    },
+    {
+      "id": "LOCAL-2719-S07",
+      "conclusion": "辰在本句有特定位置作用，不等于出现辰就必财墓；墓、空、绝、克脱、收藏及财库不能自动互换。旧金针把墓/绝的对象与方向分开，并限制抽象象义作为机制。",
+      "must_preserve": [
+        "本条只保存财爻—墓地及族例位置关系"
+      ],
+      "must_not": [
+        "套入任何四库皆墓或财墓必受克规则",
+        "从墓推出旬空、落空、死亡、已藏财或已损财",
+        "把墓为停滞的教学比喻当原文因果机制"
+      ],
+      "evidence_refs": [
+        "E01",
+        "E02",
+        "E15",
+        "E16",
+        "E17"
+      ]
+    },
+    {
+      "id": "LOCAL-2719-S08",
+      "conclusion": "如引出的戊己日族例是说明，不是财爻入墓的充要条件或唯一适用日族。句中没有完整日支、时将、课传、旺衰、空态、天将、年命及实际结果。",
+      "must_preserve": [
+        "缺项保持null或未报告",
+        "如的例示范围"
+      ],
+      "must_not": [
+        "借前段丙申、辛未或2718丙丁/申寅补齐",
+        "将后续初财末克例的日名和传位移入",
+        "仅因原文未写条件就认定条件明确不存在"
+      ],
+      "evidence_refs": [
+        "E01",
+        "E02",
+        "E18",
+        "E19"
+      ]
+    },
+    {
+      "id": "LOCAL-2719-S09",
+      "conclusion": "歌诀苦可保存为该配置在求财语境下的不利/艰难评价；它未给出程度、期限、例外、具体金额或实际得失。说明文字没有把这项评价扩写成现实结果。",
+      "must_preserve": [
+        "原词苦与解释候选分列",
+        "文本传统评价与实际事件分列"
+      ],
+      "must_not": [
+        "将苦解释为永远不可得、必破产或全课皆凶",
+        "推出入墓必然优先于其他所有条件",
+        "将旧空墓、进退难决等别段词语借作本句原判词"
+      ],
+      "evidence_refs": [
+        "E03",
+        "E04",
+        "E01",
+        "E02",
+        "E20",
+        "E21"
+      ]
+    },
+    {
+      "id": "LOCAL-2719-S10",
+      "conclusion": "两固定电子窗同文只能证明其所存文字相合。现代p.t将省略关系展开并加水墓于辰，不能作为独立古本、作者原注、古刻句读或坐标体系证据。",
+      "must_preserve": [
+        "原录与现代解释的证据标签",
+        "原字于不受2718加干疑读牵连"
+      ],
+      "must_not": [
+        "将两个网站计作两个已证独立古本",
+        "用data-py或现代括注裁定原刻",
+        "将释文层相容性升级为实际断验"
+      ],
+      "evidence_refs": [
+        "E01",
+        "E02",
+        "E22",
+        "E23",
+        "E24",
+        "E25"
+      ]
+    }
+  ],
+  "unresolved_items": [
+    {
+      "id": "LOCAL-2719-U01",
+      "question": "原刻文字、句读及作者/注者层身份能否由具体版影确认？",
+      "required_evidence": "能定位本条的原刻或可靠版本影像、底本及校记；本轮没有新原影入口。",
+      "evidence_refs": [
+        "E01",
+        "E02",
+        "E24"
+      ]
+    },
+    {
+      "id": "LOCAL-2719-U02",
+      "question": "本书是否明示把亥/子加辰直接解释成天盘支下临地盘辰，并以财支本气查墓？",
+      "required_evidence": "同书明确规则或直接释文；不能只据p.t括注或条件教学规则。",
+      "evidence_refs": [
+        "E01",
+        "E02",
+        "E10",
+        "E22"
+      ]
+    },
+    {
+      "id": "LOCAL-2719-U03",
+      "question": "戊己日族例的完整日支、盘式及具体传位是什么？",
+      "required_evidence": "该例自身明给的完整输入；不移用前后段。现有族例不能恢复唯一实占。",
+      "evidence_refs": [
+        "E01",
+        "E02",
+        "E18"
+      ]
+    },
+    {
+      "id": "LOCAL-2719-U04",
+      "question": "作者具体采用哪套生旺墓绝体系，土如何取法，阴干是否另分？",
+      "required_evidence": "本书明确规则或有区分力的直接材料。水土都墓辰的既选口径相容结果没有辨识力。",
+      "evidence_refs": [
+        "E01",
+        "E02",
+        "E05",
+        "E13"
+      ]
+    },
+    {
+      "id": "LOCAL-2719-U05",
+      "question": "入墓苦在本书中的程度、条件、例外和具体求财目标如何界定？",
+      "required_evidence": "直接古文说明或独立事件材料；不能把现代收藏/财库机制和到账结论填入定义。",
+      "evidence_refs": [
+        "E03",
+        "E04",
+        "E01",
+        "E02",
+        "E05"
+      ]
+    }
+  ],
+  "teaching": [
+    {
+      "text": "先看两个问题：为什么亥、子在这个例示中被归入财爻；这些财支又坐在什么位置。戊、己是日干族，亥、子是财支候选族，辰是位置支字，这三类身份分开。",
+      "evidence_refs": [
+        "E01",
+        "E02"
+      ]
+    },
+    {
+      "text": "若采用项目已经声明的金针六亲口径，以日干本体为我，戊己土与亥子水可以说明财的关系；若再采用旧五行顺行、水土同生表，以财支自身的水查辰，可说明它被称为坐墓。这里每一步所问的对象不同，不能因为辰也属土便拿辰替换日干。",
+      "evidence_refs": [
+        "E11",
+        "E12",
+        "E05"
+      ]
+    },
+    {
+      "text": "这个例子适合示范字段，不能独立检验作者算法：同一旧表里土和水都墓辰，错换参照也可能得到同一个墓位。我们能说条件解释相容，尚不能说原文已经给出了作者的全套十二长生制度。",
+      "evidence_refs": [
+        "E01",
+        "E02",
+        "E05",
+        "E13"
+      ]
+    },
+    {
+      "text": "按通常天地盘加临读法，可分别设想亥在辰上或子在辰上，两者是不同候选，不能叠成同一辰位上的双支。原文没有日支和其他起课输入，因此这还不是可恢复的完整课。",
+      "evidence_refs": [
+        "E08",
+        "E10",
+        "E01",
+        "E02"
+      ]
+    },
+    {
+      "text": "最后再读评价层：本段只下定义和举例，邻接歌诀写入墓苦。苦可以作为传统的不利、艰难取向保存，但不能补成永远得不到钱、必定损财或整课结论；具体条件与结果仍待直接材料。",
+      "evidence_refs": [
+        "E01",
+        "E02",
+        "E03",
+        "E04"
+      ]
+    }
+  ],
+  "prior_coverage": [
+    {
+      "work": "0644",
+      "coverage": "《指南》p15求财全节已经顺读；墓、绝财、空态及作用参照已有概括，非本26字精确专题。",
+      "evidence_refs": [
+        "E26",
+        "E27"
+      ]
+    },
+    {
+      "work": "0645",
+      "coverage": "《指南》求财全节即时复读；财逢空墓、绝财及财务角色与作用端点已有边界，不是本《粹言》族例的新增定义。",
+      "evidence_refs": [
+        "E28"
+      ]
+    },
+    {
+      "work": "0655",
+      "coverage": "《指南》求财全节第二轮复核，相关总主题早有覆盖。",
+      "evidence_refs": [
+        "E29"
+      ]
+    },
+    {
+      "work": "0944",
+      "coverage": "《指南》卷三p13—16复读包含p15求财；财鬼、绝财等总主题已有覆盖。",
+      "evidence_refs": [
+        "E30",
+        "E31"
+      ]
+    },
+    {
+      "work": "2714",
+      "coverage": "保存p881父段定位，并将财爻入墓列为相邻材料；numerical_admission=false。未完成此26字的独立输入审计。",
+      "evidence_refs": [
+        "E32",
+        "E33",
+        "E34",
+        "E18"
+      ]
+    },
+    {
+      "work": "2716",
+      "coverage": "001h p42/p43父段对齐完成，但释例研究范围明确止于p43[0,77)前两条；后续不准入。",
+      "evidence_refs": [
+        "E35",
+        "E36"
+      ]
+    },
+    {
+      "work": "2717",
+      "coverage": "下一包为绝财且明确止于财爻入墓之前，本条仅邻接边界。",
+      "evidence_refs": [
+        "E37",
+        "E38"
+      ]
+    },
+    {
+      "work": "2718",
+      "coverage": "绝财40字研究完成，本条作为右界及下一工作包入口117/148，终点当时null。",
+      "evidence_refs": [
+        "E39",
+        "E40",
+        "E19"
+      ]
+    }
+  ],
+  "deduplication": {
+    "baseline_registry_counts": {
+      "sources": 678,
+      "witnesses": 5678
+    },
+    "same_url_witnesses": {
+      "cuiyan_001h": [
+        "DLR-WIT-5677",
+        "DLR-WIT-5678"
+      ],
+      "cuiyan_libokang": [
+        "DLR-WIT-1083",
+        "DLR-WIT-2696",
+        "DLR-WIT-2700",
+        "DLR-WIT-2703",
+        "DLR-WIT-3862",
+        "DLR-WIT-5673",
+        "DLR-WIT-5675"
+      ]
+    },
+    "finding": "有界固定HEAD检索未见本26码点的专门完整验收；父段、前邻短段和异书主题已有覆盖。",
+    "audit_sha256": "0406986ad15a6e0de039ef94e198f305419f11657e3187d9c9bc7a5f050e8e60"
+  },
+  "registration_plan": {
+    "new_source_entries": 0,
+    "new_witnesses": 1,
+    "witness_id": "DLR-WIT-5679",
+    "related_source": "DLR-SRC-0007",
+    "scope": "固定电子父段内26字精核；不称首次发现、独立古本、新访问或实占。"
+  },
+  "operation_scope": {
+    "new_domain_operations": {
+      "element_edges": 0,
+      "lifecycle_stages": 0,
+      "day_void": 0,
+      "plate_shifts": 0,
+      "four_lessons": 0,
+      "transmissions": 0,
+      "full_charts": 0
+    },
+    "new_complete_day_inputs": [],
+    "new_http_source_requests": 0,
+    "old_domain_projections_executed": 0,
+    "old_text_helper_module_loaded": true,
+    "source_text_rewritten": false,
+    "next_body_admitted": false
+  },
+  "historical_constraints": {
+    "open_p0_unchanged": 189,
+    "historical_frontier_unchanged": "SESSION-2523/2524",
+    "third_book_and_production_freezes_preserved": true
+  },
+  "independent_review": {
+    "source_parsers": [
+      "independent HTMLParser audit",
+      "root lxml replay of five windows"
+    ],
+    "input_audit_sha256": "3a761b1154c8ba256e2c50b0726152ae3e473ad98dded6308dee9c82d7fe9e30",
+    "semantic_audit_sha256": "673c03f8a9b51c4ca8c2f734f122a247c6a41e3817e8efbd081236c8b8b5fa20"
+  },
+  "next_package": {
+    "title": "粹言卷十初财末克说明：初末对象、克向与输入准入",
+    "entry": {
+      "cuiyan_001h_p43": 143,
+      "cuiyan_libokang_p881": 174
+    },
+    "end_anchor": null,
+    "end_offsets": null,
+    "full_target_window_sha256": null,
+    "next_body_admitted_or_reverified": false,
+    "deduplication": "固定HEAD有界本地去重未检出该《粹言》说明子段的专门完整验收；《指南》全节、歌诀主题及既有父段已覆盖，不能称首次发现。当前未核后续正文、终锚或完整目标摘要。",
+    "audit_sha256": "2ef41a34ee5e628ff62a4cf179baa5bacb1ecf23cd52c0dfcd78b564fe16f34e",
+    "acceptance": "实际固定短窗及层次、初末对象和克向、输入准入或有界未定、旧值优先、独立审阅、去重保存和同提交CI。"
+  },
+  "verification": {
+    "source_replay": {
+      "fixed_snapshots": 2,
+      "window_locators": 5,
+      "target_codepoints": 26,
+      "target_literal_equal": true,
+      "internal_text_normalization": false,
+      "next_title_first_hit_disambiguated": true,
+      "verse_definition_modern_layers_separate": true,
+      "modern_full_unit_boundaries_checked": true
+    },
+    "reuse_projection": {
+      "element_edge_values_reused": 1,
+      "element_edge": {
+        "from_element": "土",
+        "to_element": "水",
+        "relation": "OVERCOMES"
+      },
+      "old_value_sha256": "fe88031aa9b076726f4a8f435229ccf34e8ac26fa8dbfe6adce8565edfc1c391",
+      "old_table_tomb_pairs": [
+        {
+          "reference_element": "水",
+          "lookup_branch": "辰",
+          "stage": "墓"
+        },
+        {
+          "reference_element": "土",
+          "lookup_branch": "辰",
+          "stage": "墓"
+        }
+      ],
+      "conditional_label_combinations": [
+        {
+          "day_stem": "戊",
+          "example_branch": "亥",
+          "underlying_position": "辰"
+        },
+        {
+          "day_stem": "戊",
+          "example_branch": "子",
+          "underlying_position": "辰"
+        },
+        {
+          "day_stem": "己",
+          "example_branch": "亥",
+          "underlying_position": "辰"
+        },
+        {
+          "day_stem": "己",
+          "example_branch": "子",
+          "underlying_position": "辰"
+        }
+      ],
+      "label_count_is_source_case_count": false,
+      "two_reference_errors_can_share_expected_results": true,
+      "same_results_identify_reference": false,
+      "new_element_edge_calculations": 0,
+      "new_stage_calculations": 0,
+      "new_complete_day_inputs": [],
+      "old_case_fields_imported": [],
+      "original_scheme_field": null,
+      "conditional_scheme": "DLR-C1-R048"
+    },
+    "reference_check": {
+      "unique_reference_targets": 50,
+      "reference_uses": 150,
+      "file_value_digests_checked": 36,
+      "html_reference_spans_checked": 14,
+      "all_reference_ids_and_locators_resolved": true,
+      "html_reference_text_digests_checked": 14
+    }
+  }
+}
