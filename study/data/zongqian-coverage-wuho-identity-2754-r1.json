@@ -1,0 +1,1091 @@
+{
+  "schema": "DLR_ZONGQIAN_COVERAGE_AND_WUHUOQIAN_IDENTITY_AUDIT_2754_R1",
+  "baseline": {
+    "head": "219ab7102615b723dfcef2d252ba307c6d421883",
+    "tree": "2784465d1091671c4a20a5770642c9da849dac34",
+    "ci_run": 51960492393
+  },
+  "pins": [
+    {
+      "path": "study/SESSION-2524-ZONGQIAN-TRANSCRIPTION-PILOT-R1.json",
+      "sha": "2d0f22e0b9dc9a9fe6500442ea0b33628759a434"
+    },
+    {
+      "path": "study/data/traveller-xuanwu-audience-2725-r1.json",
+      "sha": "e1088bb2539d101427b01b928f995941993b5d8e"
+    },
+    {
+      "path": "study/SESSION-2524-ZONGQIAN-UPPER-KE-DISCRIMINATING-AUDIT-R1.json",
+      "sha": "0139d74d1dbc710ec19702452ed71c0cf970ddcb"
+    },
+    {
+      "path": "study/SESSION-2071-TANYUAN-TWELVE-DAY-CLOSURE-AND-ZIMAO-ORDER-R1.md",
+      "sha": "12d4cb5581c84266eec9642a58d423c8c0cbc85c"
+    },
+    {
+      "path": "study/SESSION-2072-TANYUAN-FOUR-DAYS-AND-MAOXING-SIXTEEN-AUDIT-R1.md",
+      "sha": "92b79a4d161d03dbcc119f33fe03f06768b46bf6"
+    },
+    {
+      "path": "study/SESSION-2073-TANYUAN-TWENTY-DAYS-AND-1946-FIFTH-EDITION-R1.md",
+      "sha": "8ee21c216ef4b2d782f82d5329ac9d0fd53c1550"
+    },
+    {
+      "path": "study/SESSION-2074-TANYUAN-TWENTY-FOUR-DAYS-AND-RANK-ENCODING-R1.md",
+      "sha": "682bd68cd7b1df9248bcb3b57bb7d877757c9d1f"
+    },
+    {
+      "path": "study/SESSION-2075-TANYUAN-TWENTY-EIGHT-DAYS-AND-RANK-REGRESSION-R1.md",
+      "sha": "5b8ce8fd6869515798309aa80fab70b868734968"
+    },
+    {
+      "path": "study/SESSION-2076-TANYUAN-THIRTY-SIX-DAYS-AND-DINGYOU-VARIANT-R1.md",
+      "sha": "fe408bf8ef62014efa05e99eb9dc40faa7a0fce3"
+    },
+    {
+      "path": "study/SESSION-2077-TANYUAN-FORTY-DAYS-AND-SECOND-WITNESS-BACKFILL-R1.md",
+      "sha": "9189f2fa10af5586670d245b77895be782ef705d"
+    },
+    {
+      "path": "study/SESSION-2078-TANYUAN-FORTY-FOUR-DAYS-AND-BAZHUAN-SIXTEEN-R1.md",
+      "sha": "5307207cdf89e44b95d5c51eff18eabd5557f055"
+    },
+    {
+      "path": "study/SESSION-2079-TANYUAN-FORTY-EIGHT-DAYS-AND-MAOXING-WITNESS-CLOSURE-R1.md",
+      "sha": "29e42b3cc7dcda8d48a45cd0eb9ac4041eb7a67f"
+    },
+    {
+      "path": "study/SESSION-2080-TANYUAN-FIFTY-TWO-DAYS-AND-RANK-POLARITY-R1.md",
+      "sha": "a6e84e223053a4b31e68e05e85f947e335ad0ea8"
+    },
+    {
+      "path": "study/SESSION-2081-TANYUAN-720-CHART-WITNESS-AND-DOMAIN-CLOSURE-R1.md",
+      "sha": "77f359ff6d695a930d0d7c8ed12161fa0f4c1062"
+    }
+  ],
+  "sources": {
+    "shanghai": "https://commons.wikimedia.org/wiki/File:Shanghai_六壬大全八卷.pdf",
+    "shanghai_separate": "https://www.guoxuedashi.com/shumu/gj-1935753fq.html",
+    "shucang": "https://homeinmists.ilotus.org/網站公告/道家資訊/道學圖書出版信息/《重刊術藏》/",
+    "shucang_index": "https://www.guoxuedashi.com/csfz/203380xaix/",
+    "ciallo": "https://cialloshushu.com/library/SK1599/2.html",
+    "wikisource": "https://zh.wikisource.org/wiki/六壬大全_(四庫全書本)/卷01",
+    "preface": "https://zh.wikisource.org/zh-hant/湛然居士文集_(四部叢刊本)/卷第八",
+    "preface_siku": "https://zh.wikisource.org/zh-hant/湛然居士集_(四庫全書本)/卷08",
+    "qian": "https://zh.wikisource.org/zh/千頃堂書目_(四庫全書本)/卷13",
+    "qian_pdf": "https://upload.wikimedia.org/wikipedia/commons/e/ea/NLC892-001931296-316454_%E5%8D%83%E9%A0%83%E5%A0%82%E6%9B%B8%E7%9B%AE_%E4%B8%89%E5%8D%81%E4%BA%8C%E5%8D%B7_%E7%AC%AC8%E5%86%8A.pdf#page=42",
+    "siku": "https://zh.wikisource.org/zh-hant/四庫全書總目提要/卷111"
+  },
+  "source_notes": {
+    "shanghai": "文件详情L123–145 GJ2310605、明郭载騋刻本著录、681扫描面；目标PDF和第6面1280图本轮不可访问",
+    "shanghai_separate": "二手馆藏线索，不分卷抄本；未获原叶和馆方编号",
+    "shucang": "搜索索引第48卷465起，清稿本一册，不署撰人；旧目录直开无正文；非独立版系判定",
+    "ciallo": "L87–351总钤段；L96–106甲戌、甲未、甲子，L187–188丁巳；表格坐标丢失",
+    "wikisource": "L135–140总钤题、四个卷一类别占位、神煞；不证原刻缺表",
+    "preface": "L560–579 1233癸巳序、袪惑钤；景元钞本录文疑字",
+    "preface_siku": "L164–165 祛惑钤、同列请刊行，不证已经印行",
+    "qian": "L754 金类张居中无惑钤六卷、司天判官",
+    "qian_pdf": "第42页文字层，零基41截图失败，不计原影",
+    "siku": "无名一卷郑大节家藏本；馆臣以为可能即课钤，并述总钤720和四语断词，非同一性实证"
+  },
+  "coverage": {
+    "cells": 17,
+    "potential_positions": 102,
+    "mapped": 25,
+    "explicit": 8,
+    "inferred": 17,
+    "unmapped": 77,
+    "whole_unmapped_cells": 12,
+    "whole_unmapped_positions": 72,
+    "partial_unmapped_positions": 5,
+    "reference_days": 60,
+    "reference_keys": 720,
+    "fixed_matches": 22,
+    "explicit_matches": 7,
+    "inferred_matches": 15,
+    "fixed_mismatches": 3,
+    "multiple_candidates": 10,
+    "reference_retrieval": "同轮先前JS实际读取11个固定Blob并逐行去重、比较25及12组；写入调用触工具数上限后，以已实际求得三差项保存，复核脚本从原档重算",
+    "all_25_candidate_and_chain_compatible": true
+  },
+  "model": {
+    "G": "甲乙丙丁戊己庚辛壬癸",
+    "B": "子丑寅卯辰巳午未申酉戌亥",
+    "lodge": [
+      2,
+      4,
+      5,
+      7,
+      5,
+      7,
+      8,
+      10,
+      11,
+      1
+    ],
+    "stem_element": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2,
+      3,
+      3,
+      4,
+      4
+    ],
+    "branch_element": [
+      4,
+      2,
+      0,
+      0,
+      2,
+      1,
+      1,
+      2,
+      3,
+      3,
+      2,
+      4
+    ]
+  },
+  "cells": [
+    {
+      "cell": "甲寅",
+      "D": 0,
+      "mapped": 0,
+      "remaining": [
+        "甲子",
+        "甲戌",
+        "甲申",
+        "甲午",
+        "甲辰",
+        "甲寅"
+      ]
+    },
+    {
+      "cell": "甲卯",
+      "D": 1,
+      "mapped": 0,
+      "remaining": [
+        "甲子",
+        "甲戌",
+        "甲申",
+        "甲午",
+        "甲辰",
+        "甲寅"
+      ]
+    },
+    {
+      "cell": "甲辰",
+      "D": 2,
+      "mapped": 0,
+      "remaining": [
+        "甲子",
+        "甲戌",
+        "甲申",
+        "甲午",
+        "甲辰",
+        "甲寅"
+      ]
+    },
+    {
+      "cell": "甲巳",
+      "D": 3,
+      "mapped": 0,
+      "remaining": [
+        "甲子",
+        "甲戌",
+        "甲申",
+        "甲午",
+        "甲辰",
+        "甲寅"
+      ]
+    },
+    {
+      "cell": "甲申",
+      "D": 6,
+      "mapped": 0,
+      "remaining": [
+        "甲子",
+        "甲戌",
+        "甲申",
+        "甲午",
+        "甲辰",
+        "甲寅"
+      ]
+    },
+    {
+      "cell": "甲丑",
+      "D": 11,
+      "mapped": 0,
+      "remaining": [
+        "甲子",
+        "甲戌",
+        "甲申",
+        "甲午",
+        "甲辰",
+        "甲寅"
+      ]
+    },
+    {
+      "cell": "乙午",
+      "D": 2,
+      "mapped": 0,
+      "remaining": [
+        "乙丑",
+        "乙亥",
+        "乙酉",
+        "乙未",
+        "乙巳",
+        "乙卯"
+      ]
+    },
+    {
+      "cell": "乙丑",
+      "D": 9,
+      "mapped": 0,
+      "remaining": [
+        "乙丑",
+        "乙亥",
+        "乙酉",
+        "乙未",
+        "乙巳",
+        "乙卯"
+      ]
+    },
+    {
+      "cell": "丙巳",
+      "D": 0,
+      "mapped": 0,
+      "remaining": [
+        "丙寅",
+        "丙子",
+        "丙戌",
+        "丙申",
+        "丙午",
+        "丙辰"
+      ]
+    },
+    {
+      "cell": "丙申",
+      "D": 3,
+      "mapped": 0,
+      "remaining": [
+        "丙寅",
+        "丙子",
+        "丙戌",
+        "丙申",
+        "丙午",
+        "丙辰"
+      ]
+    },
+    {
+      "cell": "丙酉",
+      "D": 4,
+      "mapped": 0,
+      "remaining": [
+        "丙寅",
+        "丙子",
+        "丙戌",
+        "丙申",
+        "丙午",
+        "丙辰"
+      ]
+    },
+    {
+      "cell": "丙卯",
+      "D": 10,
+      "mapped": 0,
+      "remaining": [
+        "丙寅",
+        "丙子",
+        "丙戌",
+        "丙申",
+        "丙午",
+        "丙辰"
+      ]
+    },
+    {
+      "cell": "甲戌",
+      "D": 8,
+      "mapped": 6,
+      "remaining": []
+    },
+    {
+      "cell": "丁巳",
+      "D": 10,
+      "mapped": 1,
+      "remaining": [
+        "丁丑",
+        "丁亥",
+        "丁酉",
+        "丁未",
+        "丁巳"
+      ]
+    },
+    {
+      "cell": "辛卯",
+      "D": 5,
+      "mapped": 6,
+      "remaining": []
+    },
+    {
+      "cell": "甲未",
+      "D": 5,
+      "mapped": 6,
+      "remaining": []
+    },
+    {
+      "cell": "甲子",
+      "D": 10,
+      "mapped": 6,
+      "remaining": []
+    }
+  ],
+  "rows": [
+    {
+      "cell": "甲戌",
+      "day": "甲申",
+      "D": 8,
+      "page": 6,
+      "leaf": "LEFT",
+      "group": "g2",
+      "basis": "EXPLICIT_LABEL_INITIAL_READ",
+      "read_status": "PRIOR_LOG_INITIAL_READING_PENDING_INDEPENDENT_RECHECK",
+      "raw_label": "申辰",
+      "observed": "子申辰",
+      "tanyuan": "子申辰",
+      "fixed_match": true,
+      "candidate": {
+        "direction": "下贼",
+        "candidates": [
+          "戌",
+          "子"
+        ],
+        "upper": "戌午辰子"
+      }
+    },
+    {
+      "cell": "甲戌",
+      "day": "甲辰",
+      "D": 8,
+      "page": 6,
+      "leaf": "LEFT",
+      "group": "g2",
+      "basis": "EXPLICIT_LABEL_INITIAL_READ",
+      "read_status": "PRIOR_LOG_INITIAL_READING_PENDING_INDEPENDENT_RECHECK",
+      "raw_label": "申辰",
+      "observed": "子申辰",
+      "tanyuan": "子申辰",
+      "fixed_match": true,
+      "candidate": {
+        "direction": "下贼",
+        "candidates": [
+          "戌",
+          "子"
+        ],
+        "upper": "戌午子申"
+      }
+    },
+    {
+      "cell": "甲戌",
+      "day": "甲子",
+      "D": 8,
+      "page": 6,
+      "leaf": "LEFT",
+      "group": "g1",
+      "basis": "INFERRED_COMPLEMENT",
+      "read_status": "PRIOR_LOG_INITIAL_READING_PENDING_INDEPENDENT_RECHECK",
+      "raw_label": null,
+      "observed": "戌午寅",
+      "tanyuan": "戌午寅",
+      "fixed_match": true,
+      "candidate": {
+        "direction": "下贼",
+        "candidates": [
+          "戌"
+        ],
+        "upper": "戌午申辰"
+      }
+    },
+    {
+      "cell": "甲戌",
+      "day": "甲戌",
+      "D": 8,
+      "page": 6,
+      "leaf": "LEFT",
+      "group": "g1",
+      "basis": "INFERRED_COMPLEMENT",
+      "read_status": "PRIOR_LOG_INITIAL_READING_PENDING_INDEPENDENT_RECHECK",
+      "raw_label": null,
+      "observed": "戌午寅",
+      "tanyuan": "戌午寅",
+      "fixed_match": true,
+      "candidate": {
+        "direction": "下贼",
+        "candidates": [
+          "戌"
+        ],
+        "upper": "戌午午寅"
+      }
+    },
+    {
+      "cell": "甲戌",
+      "day": "甲午",
+      "D": 8,
+      "page": 6,
+      "leaf": "LEFT",
+      "group": "g1",
+      "basis": "INFERRED_COMPLEMENT",
+      "read_status": "PRIOR_LOG_INITIAL_READING_PENDING_INDEPENDENT_RECHECK",
+      "raw_label": null,
+      "observed": "戌午寅",
+      "tanyuan": "戌午寅",
+      "fixed_match": true,
+      "candidate": {
+        "direction": "下贼",
+        "candidates": [
+          "戌"
+        ],
+        "upper": "戌午寅戌"
+      }
+    },
+    {
+      "cell": "甲戌",
+      "day": "甲寅",
+      "D": 8,
+      "page": 6,
+      "leaf": "LEFT",
+      "group": "g1",
+      "basis": "INFERRED_COMPLEMENT",
+      "read_status": "PRIOR_LOG_INITIAL_READING_PENDING_INDEPENDENT_RECHECK",
+      "raw_label": null,
+      "observed": "戌午寅",
+      "tanyuan": "戌午寅",
+      "fixed_match": true,
+      "candidate": {
+        "direction": "下贼",
+        "candidates": [
+          "戌"
+        ],
+        "upper": "戌午戌午"
+      }
+    },
+    {
+      "cell": "丁巳",
+      "day": "丁卯",
+      "D": 10,
+      "page": 8,
+      "leaf": "RIGHT",
+      "group": "g1",
+      "basis": "EXPLICIT_LABEL_INITIAL_READ",
+      "read_status": "PRIOR_LOG_INITIAL_READING_PENDING_INDEPENDENT_RECHECK",
+      "raw_label": "卯",
+      "observed": "亥酉未",
+      "tanyuan": "亥酉未",
+      "fixed_match": true,
+      "candidate": {
+        "direction": "下贼",
+        "candidates": [
+          "丑",
+          "亥"
+        ],
+        "upper": "巳卯丑亥"
+      }
+    },
+    {
+      "cell": "辛卯",
+      "day": "辛未",
+      "D": 5,
+      "page": 10,
+      "leaf": "RIGHT",
+      "group": "g1",
+      "basis": "EXPLICIT_LABEL_INITIAL_READ",
+      "read_status": "PRIOR_LOG_INITIAL_READING_PENDING_INDEPENDENT_RECHECK",
+      "raw_label": "未",
+      "observed": "巳戌卯",
+      "tanyuan": "巳戌卯",
+      "fixed_match": true,
+      "candidate": {
+        "direction": "下贼",
+        "candidates": [
+          "卯",
+          "巳"
+        ],
+        "upper": "卯申子巳"
+      }
+    },
+    {
+      "cell": "辛卯",
+      "day": "辛酉",
+      "D": 5,
+      "page": 10,
+      "leaf": "RIGHT",
+      "group": "g3",
+      "basis": "EXPLICIT_LABEL_INITIAL_READ",
+      "read_status": "PRIOR_LOG_INITIAL_READING_PENDING_INDEPENDENT_RECHECK",
+      "raw_label": "酉",
+      "observed": "未子巳",
+      "tanyuan": "未子巳",
+      "fixed_match": true,
+      "candidate": {
+        "direction": "下贼",
+        "candidates": [
+          "卯",
+          "未"
+        ],
+        "upper": "卯申寅未"
+      }
+    },
+    {
+      "cell": "辛卯",
+      "day": "辛巳",
+      "D": 5,
+      "page": 10,
+      "leaf": "RIGHT",
+      "group": "g2",
+      "basis": "INFERRED_COMPLEMENT",
+      "read_status": "PRIOR_LOG_INITIAL_READING_PENDING_INDEPENDENT_RECHECK",
+      "raw_label": "四辛",
+      "observed": "卯申丑",
+      "tanyuan": "卯申丑",
+      "fixed_match": true,
+      "candidate": {
+        "direction": "下贼",
+        "candidates": [
+          "卯"
+        ],
+        "upper": "卯申戌卯"
+      }
+    },
+    {
+      "cell": "辛卯",
+      "day": "辛卯",
+      "D": 5,
+      "page": 10,
+      "leaf": "RIGHT",
+      "group": "g2",
+      "basis": "INFERRED_COMPLEMENT",
+      "read_status": "PRIOR_LOG_INITIAL_READING_PENDING_INDEPENDENT_RECHECK",
+      "raw_label": "四辛",
+      "observed": "卯申丑",
+      "tanyuan": "卯申丑",
+      "fixed_match": true,
+      "candidate": {
+        "direction": "下贼",
+        "candidates": [
+          "卯"
+        ],
+        "upper": "卯申申丑"
+      }
+    },
+    {
+      "cell": "辛卯",
+      "day": "辛丑",
+      "D": 5,
+      "page": 10,
+      "leaf": "RIGHT",
+      "group": "g2",
+      "basis": "INFERRED_COMPLEMENT",
+      "read_status": "PRIOR_LOG_INITIAL_READING_PENDING_INDEPENDENT_RECHECK",
+      "raw_label": "四辛",
+      "observed": "卯申丑",
+      "tanyuan": "卯申丑",
+      "fixed_match": true,
+      "candidate": {
+        "direction": "下贼",
+        "candidates": [
+          "卯"
+        ],
+        "upper": "卯申午亥"
+      }
+    },
+    {
+      "cell": "辛卯",
+      "day": "辛亥",
+      "D": 5,
+      "page": 10,
+      "leaf": "RIGHT",
+      "group": "g2",
+      "basis": "INFERRED_COMPLEMENT",
+      "read_status": "PRIOR_LOG_INITIAL_READING_PENDING_INDEPENDENT_RECHECK",
+      "raw_label": "四辛",
+      "observed": "卯申丑",
+      "tanyuan": "卯申丑",
+      "fixed_match": true,
+      "candidate": {
+        "direction": "下贼",
+        "candidates": [
+          "卯"
+        ],
+        "upper": "卯申辰酉"
+      }
+    },
+    {
+      "cell": "甲未",
+      "day": "甲辰",
+      "D": 5,
+      "page": 6,
+      "leaf": "LEFT",
+      "group": "g2",
+      "basis": "EXPLICIT_LABEL_INITIAL_READ",
+      "read_status": "DIRECT_IMAGE_INITIAL_READ_PENDING_INDEPENDENT_RECHECK",
+      "raw_label": "辰",
+      "observed": "寅未子",
+      "tanyuan": "子巳戌",
+      "fixed_match": false,
+      "candidate": {
+        "direction": "下贼",
+        "candidates": [
+          "子",
+          "寅"
+        ],
+        "upper": "未子酉寅"
+      }
+    },
+    {
+      "cell": "甲未",
+      "day": "甲子",
+      "D": 5,
+      "page": 6,
+      "leaf": "LEFT",
+      "group": "g1",
+      "basis": "INFERRED_COMPLEMENT",
+      "read_status": "DIRECT_IMAGE_INITIAL_READ_PENDING_INDEPENDENT_RECHECK",
+      "raw_label": "五甲",
+      "observed": "子巳戌",
+      "tanyuan": "子巳戌",
+      "fixed_match": true,
+      "candidate": {
+        "direction": "下贼",
+        "candidates": [
+          "子"
+        ],
+        "upper": "未子巳戌"
+      }
+    },
+    {
+      "cell": "甲未",
+      "day": "甲戌",
+      "D": 5,
+      "page": 6,
+      "leaf": "LEFT",
+      "group": "g1",
+      "basis": "INFERRED_COMPLEMENT",
+      "read_status": "DIRECT_IMAGE_INITIAL_READ_PENDING_INDEPENDENT_RECHECK",
+      "raw_label": "五甲",
+      "observed": "子巳戌",
+      "tanyuan": "子巳戌",
+      "fixed_match": true,
+      "candidate": {
+        "direction": "下贼",
+        "candidates": [
+          "子"
+        ],
+        "upper": "未子卯申"
+      }
+    },
+    {
+      "cell": "甲未",
+      "day": "甲申",
+      "D": 5,
+      "page": 6,
+      "leaf": "LEFT",
+      "group": "g1",
+      "basis": "INFERRED_COMPLEMENT",
+      "read_status": "DIRECT_IMAGE_INITIAL_READ_PENDING_INDEPENDENT_RECHECK",
+      "raw_label": "五甲",
+      "observed": "子巳戌",
+      "tanyuan": "子巳戌",
+      "fixed_match": true,
+      "candidate": {
+        "direction": "下贼",
+        "candidates": [
+          "子"
+        ],
+        "upper": "未子丑午"
+      }
+    },
+    {
+      "cell": "甲未",
+      "day": "甲午",
+      "D": 5,
+      "page": 6,
+      "leaf": "LEFT",
+      "group": "g1",
+      "basis": "INFERRED_COMPLEMENT",
+      "read_status": "DIRECT_IMAGE_INITIAL_READ_PENDING_INDEPENDENT_RECHECK",
+      "raw_label": "五甲",
+      "observed": "子巳戌",
+      "tanyuan": "子巳戌",
+      "fixed_match": true,
+      "candidate": {
+        "direction": "下贼",
+        "candidates": [
+          "子"
+        ],
+        "upper": "未子亥辰"
+      }
+    },
+    {
+      "cell": "甲未",
+      "day": "甲寅",
+      "D": 5,
+      "page": 6,
+      "leaf": "LEFT",
+      "group": "g1",
+      "basis": "INFERRED_COMPLEMENT",
+      "read_status": "DIRECT_IMAGE_INITIAL_READ_PENDING_INDEPENDENT_RECHECK",
+      "raw_label": "五甲",
+      "observed": "子巳戌",
+      "tanyuan": "子巳戌",
+      "fixed_match": true,
+      "candidate": {
+        "direction": "下贼",
+        "candidates": [
+          "子"
+        ],
+        "upper": "未子未子"
+      }
+    },
+    {
+      "cell": "甲子",
+      "day": "甲戌",
+      "D": 10,
+      "page": 6,
+      "leaf": "LEFT",
+      "group": "g1",
+      "basis": "EXPLICIT_LABEL_INITIAL_READ",
+      "read_status": "DIRECT_IMAGE_INITIAL_READ_PENDING_INDEPENDENT_RECHECK",
+      "raw_label": "戌申",
+      "observed": "午辰寅",
+      "tanyuan": "午辰寅",
+      "fixed_match": true,
+      "candidate": {
+        "direction": "上克",
+        "candidates": [
+          "戌",
+          "午"
+        ],
+        "upper": "子戌申午"
+      }
+    },
+    {
+      "cell": "甲子",
+      "day": "甲申",
+      "D": 10,
+      "page": 6,
+      "leaf": "LEFT",
+      "group": "g1",
+      "basis": "EXPLICIT_LABEL_INITIAL_READ",
+      "read_status": "DIRECT_IMAGE_INITIAL_READ_PENDING_INDEPENDENT_RECHECK",
+      "raw_label": "戌申",
+      "observed": "午辰寅",
+      "tanyuan": "午辰寅",
+      "fixed_match": true,
+      "candidate": {
+        "direction": "上克",
+        "candidates": [
+          "戌",
+          "午"
+        ],
+        "upper": "子戌午辰"
+      }
+    },
+    {
+      "cell": "甲子",
+      "day": "甲子",
+      "D": 10,
+      "page": 6,
+      "leaf": "LEFT",
+      "group": "g2",
+      "basis": "INFERRED_COMPLEMENT",
+      "read_status": "DIRECT_IMAGE_INITIAL_READ_PENDING_INDEPENDENT_RECHECK",
+      "raw_label": "四甲",
+      "observed": "戌申午",
+      "tanyuan": "戌申午",
+      "fixed_match": true,
+      "candidate": {
+        "direction": "上克",
+        "candidates": [
+          "戌"
+        ],
+        "upper": "子戌戌申"
+      }
+    },
+    {
+      "cell": "甲子",
+      "day": "甲午",
+      "D": 10,
+      "page": 6,
+      "leaf": "LEFT",
+      "group": "g2",
+      "basis": "INFERRED_COMPLEMENT",
+      "read_status": "DIRECT_IMAGE_INITIAL_READ_PENDING_INDEPENDENT_RECHECK",
+      "raw_label": "四甲",
+      "observed": "戌申午",
+      "tanyuan": "寅子戌",
+      "fixed_match": false,
+      "candidate": {
+        "direction": "上克",
+        "candidates": [
+          "戌",
+          "寅"
+        ],
+        "upper": "子戌辰寅"
+      }
+    },
+    {
+      "cell": "甲子",
+      "day": "甲辰",
+      "D": 10,
+      "page": 6,
+      "leaf": "LEFT",
+      "group": "g2",
+      "basis": "INFERRED_COMPLEMENT",
+      "read_status": "DIRECT_IMAGE_INITIAL_READ_PENDING_INDEPENDENT_RECHECK",
+      "raw_label": "四甲",
+      "observed": "戌申午",
+      "tanyuan": "寅子戌",
+      "fixed_match": false,
+      "candidate": {
+        "direction": "上克",
+        "candidates": [
+          "戌",
+          "寅"
+        ],
+        "upper": "子戌寅子"
+      }
+    },
+    {
+      "cell": "甲子",
+      "day": "甲寅",
+      "D": 10,
+      "page": 6,
+      "leaf": "LEFT",
+      "group": "g2",
+      "basis": "INFERRED_COMPLEMENT",
+      "read_status": "DIRECT_IMAGE_INITIAL_READ_PENDING_INDEPENDENT_RECHECK",
+      "raw_label": "四甲",
+      "observed": "戌申午",
+      "tanyuan": "戌申午",
+      "fixed_match": true,
+      "candidate": {
+        "direction": "上克",
+        "candidates": [
+          "戌"
+        ],
+        "upper": "子戌子戌"
+      }
+    }
+  ],
+  "unmapped_groups": [
+    {
+      "cell": "甲寅",
+      "D": 0,
+      "raw": "寅巳申",
+      "fixed_compatible_days": [
+        "甲子",
+        "甲戌",
+        "甲申",
+        "甲午",
+        "甲辰",
+        "甲寅"
+      ],
+      "status": "CONDITIONAL_REFERENCE_ONLY_NO_HISTORICAL_ASSIGNMENT"
+    },
+    {
+      "cell": "甲卯",
+      "D": 1,
+      "raw": "辰巳午",
+      "fixed_compatible_days": [
+        "甲子",
+        "甲戌",
+        "甲申",
+        "甲午",
+        "甲辰",
+        "甲寅"
+      ],
+      "status": "CONDITIONAL_REFERENCE_ONLY_NO_HISTORICAL_ASSIGNMENT"
+    },
+    {
+      "cell": "甲辰",
+      "D": 2,
+      "raw": "辰午申",
+      "fixed_compatible_days": [
+        "甲子",
+        "甲戌",
+        "甲申",
+        "甲午",
+        "甲辰",
+        "甲寅"
+      ],
+      "status": "CONDITIONAL_REFERENCE_ONLY_NO_HISTORICAL_ASSIGNMENT"
+    },
+    {
+      "cell": "甲巳",
+      "D": 3,
+      "raw": "申亥寅",
+      "fixed_compatible_days": [
+        "甲子",
+        "甲戌",
+        "甲申",
+        "甲午",
+        "甲辰",
+        "甲寅"
+      ],
+      "status": "CONDITIONAL_REFERENCE_ONLY_NO_HISTORICAL_ASSIGNMENT"
+    },
+    {
+      "cell": "甲申",
+      "D": 6,
+      "raw": "寅申寅",
+      "fixed_compatible_days": [
+        "甲子",
+        "甲戌",
+        "甲申",
+        "甲午",
+        "甲辰",
+        "甲寅"
+      ],
+      "status": "CONDITIONAL_REFERENCE_ONLY_NO_HISTORICAL_ASSIGNMENT"
+    },
+    {
+      "cell": "甲丑",
+      "D": 11,
+      "raw": "子亥戌",
+      "fixed_compatible_days": [
+        "甲子",
+        "甲戌",
+        "甲申",
+        "甲午",
+        "甲辰",
+        "甲寅"
+      ],
+      "status": "CONDITIONAL_REFERENCE_ONLY_NO_HISTORICAL_ASSIGNMENT"
+    },
+    {
+      "cell": "乙午",
+      "D": 2,
+      "raw": "申戌子",
+      "fixed_compatible_days": [
+        "乙丑",
+        "乙亥",
+        "乙酉",
+        "乙未",
+        "乙巳",
+        "乙卯"
+      ],
+      "status": "CONDITIONAL_REFERENCE_ONLY_NO_HISTORICAL_ASSIGNMENT"
+    },
+    {
+      "cell": "乙丑",
+      "D": 9,
+      "raw": "丑戌未",
+      "fixed_compatible_days": [
+        "乙丑",
+        "乙亥",
+        "乙酉",
+        "乙未",
+        "乙巳",
+        "乙卯"
+      ],
+      "status": "CONDITIONAL_REFERENCE_ONLY_NO_HISTORICAL_ASSIGNMENT"
+    },
+    {
+      "cell": "丙巳",
+      "D": 0,
+      "raw": "巳申寅",
+      "fixed_compatible_days": [
+        "丙寅",
+        "丙子",
+        "丙戌",
+        "丙申",
+        "丙午",
+        "丙辰"
+      ],
+      "status": "CONDITIONAL_REFERENCE_ONLY_NO_HISTORICAL_ASSIGNMENT"
+    },
+    {
+      "cell": "丙申",
+      "D": 3,
+      "raw": "申亥寅",
+      "fixed_compatible_days": [
+        "丙寅",
+        "丙子",
+        "丙戌",
+        "丙申",
+        "丙午",
+        "丙辰"
+      ],
+      "status": "CONDITIONAL_REFERENCE_ONLY_NO_HISTORICAL_ASSIGNMENT"
+    },
+    {
+      "cell": "丙酉",
+      "D": 4,
+      "raw": "酉丑巳",
+      "fixed_compatible_days": [
+        "丙寅",
+        "丙子",
+        "丙戌",
+        "丙申",
+        "丙午",
+        "丙辰"
+      ],
+      "status": "CONDITIONAL_REFERENCE_ONLY_NO_HISTORICAL_ASSIGNMENT"
+    },
+    {
+      "cell": "丙卯",
+      "D": 10,
+      "raw": "丑亥酉",
+      "fixed_compatible_days": [
+        "丙寅",
+        "丙子",
+        "丙戌",
+        "丙申",
+        "丙午",
+        "丙辰"
+      ],
+      "status": "CONDITIONAL_REFERENCE_ONLY_NO_HISTORICAL_ASSIGNMENT"
+    }
+  ],
+  "licheng_recheck": [
+    {
+      "day": "甲辰",
+      "D": 5,
+      "initial": "寅",
+      "calculated_ordinary_trans": "寅未子",
+      "url": "https://zh.wikisource.org/zh-hant/欽定古今圖書集成/博物彙編/藝術典/第741卷",
+      "lines": "235–247",
+      "grade": "CURRENT_ELECTRONIC_TEXT_RECHECK",
+      "limits": "中末为普通位移计算，非本轮目验原图"
+    },
+    {
+      "day": "甲午",
+      "D": 10,
+      "initial": "戌",
+      "calculated_ordinary_trans": "戌申午",
+      "url": "https://zh.wikisource.org/zh-hant/欽定古今圖書集成/博物彙編/藝術典/第739卷",
+      "lines": "171–182",
+      "grade": "CURRENT_ELECTRONIC_TEXT_RECHECK",
+      "limits": "中末为普通位移计算，非本轮目验原图"
+    },
+    {
+      "day": "甲辰",
+      "D": 10,
+      "initial": "戌",
+      "calculated_ordinary_trans": "戌申午",
+      "url": "https://zh.wikisource.org/zh-hant/欽定古今圖書集成/博物彙編/藝術典/第741卷",
+      "lines": "171–182",
+      "grade": "CURRENT_ELECTRONIC_TEXT_RECHECK",
+      "limits": "中末为普通位移计算，非本轮目验原图"
+    }
+  ],
+  "limits": [
+    "17为旧取样单元，25含8题签初读及17推定，均非最终原文；72参考相容不新增映射",
+    "三差旧局部已见；本轮联合固定720表重新核对；电子发用不能自动认同祖本",
+    "新古籍原影0，登记链未改；全库URL去重未完成；原NEXT、189 OPEN/P0、第三书、历史前沿、软件冻结不变"
+  ]
+}
