@@ -1,0 +1,294 @@
+{
+  "schema": "DLR_CUIYAN_CAPTURE_REFERENCE_2726_R1",
+  "baseline": "5b685009d2d9ded134025ed2c6604c4613e6b96b",
+  "prior_table_pin": {
+    "path": "study/data/traveller-xuanwu-audience-2725-r1.json",
+    "sha": "e1088bb2539d101427b01b928f995941993b5d8e"
+  },
+  "reference_pins": [
+    {
+      "path": "study/SESSION-2669-D8-KEJING-CLOSED-MOUTH-THREE-GATES-AND-DEGREE-FOUR-R1.md",
+      "sha": "3caa90bf06afad3792768c513b3189e4b99a353d"
+    },
+    {
+      "path": "study/SESSION-0758-GUIDE-VOL4-ESCAPE-CASE-DISTANCE-AND-TIME-R1.md",
+      "sha": "dc8c5dc34404ce659a38cf75bded04fda7ccbcc9"
+    },
+    {
+      "path": "study/SESSION-1335-SHISI-ESCAPE-ROLE-TIME-R1.md",
+      "sha": "430a51bfc8a9c9278691ded0d6c8bf4fbbb75039"
+    },
+    {
+      "path": "daliuren/transmissions.py",
+      "sha": "2cae2c98cd21ce702d837bd649127a9f20e13fff"
+    }
+  ],
+  "sources": {
+    "Q": "https://www.qiwentop.com/yizang/shu-shu/liu-ren-cui-yan/11/",
+    "L": "https://libokang.com/zh-hans/classics/liuren/essential-words-on-liuren/",
+    "S": "https://www.shidianguji.com/book/NCL06574A/chapter/1lytk89jbj3mu",
+    "D": "https://www.shidianguji.com/book/SK1599/chapter/1k1lqkvtq89hm",
+    "G": "https://www.xuanzhiyouxuan.cn/library/read/B058/04"
+  },
+  "boundaries": {
+    "Q": [
+      52,
+      75
+    ],
+    "L": [
+      1994,
+      2021
+    ],
+    "S": [
+      25,
+      50
+    ]
+  },
+  "sections": [
+    [
+      "德刑及角色",
+      "54–55",
+      "1996",
+      "27–29"
+    ],
+    [
+      "日德发用、合局、斩关回指",
+      "57–59",
+      "1999",
+      "31–32"
+    ],
+    [
+      "度四与普通阴神",
+      "61–63",
+      "2003,2006",
+      "34–38"
+    ],
+    [
+      "三奸、伏返吟、会亡、数",
+      "64–66",
+      "2009,2013",
+      "40–41"
+    ],
+    [
+      "类神",
+      "68–69",
+      "2016",
+      "43–45"
+    ],
+    [
+      "失伴、正时",
+      "71–73",
+      "2019",
+      "46–48"
+    ]
+  ],
+  "counts": {
+    "punishment_over_virtue": 12,
+    "virtue_over_punishment": 12,
+    "neither": 36,
+    "identity": 5,
+    "day_virtue_initial": 99,
+    "he": 6,
+    "trine_pair": 21,
+    "full_trine": 11,
+    "full_trine_not_pair": 3,
+    "full_in_pair": 8,
+    "strict_tail_head": 8,
+    "strict_tail_head_day_jia": 1
+  },
+  "reference_counts": {
+    "on_branch": 24,
+    "on_branch_and_pair_or_he": 6,
+    "branch_base_he_or_pair": 27,
+    "branch_upper_he_or_pair": 23,
+    "both": 11
+  },
+  "base_upper_matrix": {
+    "columns": [
+      "none",
+      "he",
+      "pair"
+    ],
+    "rows": [
+      "none",
+      "he",
+      "pair"
+    ],
+    "values": [
+      [
+        60,
+        6,
+        6
+      ],
+      [
+        3,
+        3,
+        0
+      ],
+      [
+        13,
+        0,
+        8
+      ]
+    ]
+  },
+  "shift_counts_columns": [
+    "hour_over_general",
+    "general_over_hour",
+    "neither",
+    "same_element_subset"
+  ],
+  "shift_counts": [
+    [
+      0,
+      0,
+      12,
+      12
+    ],
+    [
+      2,
+      2,
+      8,
+      4
+    ],
+    [
+      3,
+      2,
+      7,
+      0
+    ],
+    [
+      2,
+      0,
+      10,
+      4
+    ],
+    [
+      3,
+      2,
+      7,
+      0
+    ],
+    [
+      4,
+      4,
+      4,
+      0
+    ],
+    [
+      4,
+      4,
+      4,
+      4
+    ],
+    [
+      4,
+      4,
+      4,
+      0
+    ],
+    [
+      2,
+      3,
+      7,
+      0
+    ],
+    [
+      0,
+      2,
+      10,
+      4
+    ],
+    [
+      2,
+      3,
+      7,
+      0
+    ],
+    [
+      2,
+      2,
+      8,
+      4
+    ]
+  ],
+  "degree_four": {
+    "domain": 144,
+    "same_four_ordinary": 12,
+    "same_four_tail": 24,
+    "both": 2
+  },
+  "sample_columns": [
+    "day",
+    "d",
+    "stem_upper",
+    "branch_upper",
+    "old_trans"
+  ],
+  "samples": [
+    [
+      "庚午",
+      9,
+      "巳",
+      "卯",
+      "巳寅亥"
+    ],
+    [
+      "癸巳",
+      2,
+      "卯",
+      "未",
+      "未酉亥"
+    ],
+    [
+      "乙巳",
+      2,
+      "午",
+      "未",
+      "申戌子"
+    ],
+    [
+      "癸丑",
+      8,
+      "酉",
+      "酉",
+      "巳丑酉"
+    ],
+    [
+      "癸卯",
+      3,
+      "辰",
+      "午",
+      "酉子卯"
+    ],
+    [
+      "庚辰",
+      9,
+      "巳",
+      "丑",
+      "巳寅亥"
+    ],
+    [
+      "庚辰",
+      11,
+      "未",
+      "卯",
+      "卯寅丑"
+    ],
+    [
+      "甲申",
+      9,
+      "亥",
+      "巳",
+      "巳寅亥"
+    ],
+    [
+      "乙巳",
+      9,
+      "丑",
+      "寅",
+      "丑戌未"
+    ]
+  ],
+  "scope": "720 fixed historical Tanyuan candidate keys, not independent selection or observed cases; role/phase/coordinates only, no real-person location, actual pursuit, efficacy or production changes."
+}
