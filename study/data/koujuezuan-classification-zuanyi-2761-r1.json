@@ -1,0 +1,583 @@
+{
+  "schema": "DLR_KOUJUEZUAN_CLASSIFICATION_AND_ZUANYI_PROVENANCE_2761_R1",
+  "baseline": {
+    "head": "62392e87304cca1430d5061ba7115a6ceccf0710",
+    "tree": "dc68d3640ffdff1aa86828504f4c5ab984810432",
+    "accepted_run": 51974627491
+  },
+  "date": "2026-12-27",
+  "pins": [
+    {
+      "path": "study/SESSION-2580-D8-KOUJUEZUAN-SERIES-RESPONSIBILITY-CONTROL-R1.md",
+      "sha": "e48d5b19f718b05d87645bbb0d47218c9437af73"
+    },
+    {
+      "path": "study/SESSION-2581-D8-KOUJUEZUAN-PUBLIC-PHOTOGRAPHS-AND-PROVENANCE-R1.md",
+      "sha": "99fc9e89e27bf9051b906afb7438ec19b1a6f5ff"
+    },
+    {
+      "path": "study/SESSION-2752-D8-TONGSHEN-ZHIYI-ATTRIBUTION-AND-ZUANYI-CATALOGUE-R1.md",
+      "sha": "3e8297731d47563d38fdbd9369809ce94169a4c3"
+    },
+    {
+      "path": "study/SESSION-2564-D8-KEJING-CLASSIFICATION-LEVELS-AND-JIYING-CITATION-PILOT-R1.md",
+      "sha": "86d09d27c3bc5e34785e9c8e0a411fd88f457502"
+    },
+    {
+      "path": "study/SESSION-2597-D8-ZHIZHI-64-HEXAGRAM-BIJECTION-AND-DAQUAN-CROSSWALK-R1.md",
+      "sha": "e63ee09c584b4216d333a2fa02cf970d65e13f77"
+    }
+  ],
+  "source_records": [
+    {
+      "id": "K2020",
+      "url": "https://www.yuntaigo.com/book.action?recordid=bG9raG5rZmM5Nzg3NTE2OTE1MzYz",
+      "grade": "DIRECT_MODERN_CATALOGUE",
+      "lines": [
+        65,
+        239
+      ],
+      "notes": "2020年5月、ISBN9787516915363、374页、林昌长编；L104–169连续66目录行，L152合题空格归一；L170后转月宿及物类，未计入有界窗口；卷三毕法赋、卷四口鉴。封面图链接19打开失败，不称题名页/版权页已见。"
+    },
+    {
+      "id": "K2019",
+      "url": "https://m.dushu.com/book/13762783/",
+      "grade": "SEARCH_INDEX",
+      "notes": "同ISBN标2019年12月、林昌长辑；与2020年5月记录有时间字段差异，未见版权页，不新建版本。"
+    },
+    {
+      "id": "K2014",
+      "url": "https://ci.nii.ac.jp/ncid/BB1761445X",
+      "grade": "CATALOGUE_SEARCH_RECHECK",
+      "notes": "2014第4册黄宾廷著；2580旧三子目及套书责任问题保留。"
+    },
+    {
+      "id": "KSHU",
+      "url": "https://homeinmists.ilotus.org/docs/TaoitArtCanon.htm",
+      "grade": "SEARCH_INDEX_RECHECK",
+      "notes": "38–39卷林昌长、明万历稿本；1616具体纪年另见二手目录 https://www.guoxuedashi.com/csfz/203350vlrz/ ，非原叶。"
+    },
+    {
+      "id": "PHOTO",
+      "url": "https://www.shuge.org/meet/topic/110580/",
+      "grade": "PREVIOUS_IMAGE_RECORD_ONLY",
+      "notes": "2581旧两图本轮直接图址不可访问，不复称实际目验或首次取得；精确林昌长方志/族谱检索未得独立身份。"
+    },
+    {
+      "id": "D",
+      "url": "https://www.shidianguji.com/book/SK1599/chapter/1k1lqkdru2ubu",
+      "grade": "DIRECT_E_TEXT_RECHECK",
+      "lines": [
+        7,
+        113
+      ],
+      "notes": "逐词切分67候选，重核2564旧名单；原录赘壻、旡淫、时太、昴宿等分存。"
+    },
+    {
+      "id": "Z",
+      "url": "https://www.shidianguji.com/zh/book/SDZJ0728/chapter/1kg328b67x3pn",
+      "grade": "DIRECT_E_TEXT_RECHECK",
+      "lines": [
+        55,
+        56
+      ],
+      "notes": "2597已规范化64配卦名表；电子原录中孚项三阳重出、元胎、淫泆等，比较沿旧规范三阴、玄胎、淫佚；非纯外交式转录或本轮新古图。"
+    },
+    {
+      "id": "JX",
+      "url": "https://www.jxlibrary.net/upload/2012_02_12_102718140.pdf#page=18",
+      "grade": "OFFICIAL_PDF_TEXT_SCREENSHOT_FAILED",
+      "lines": [
+        417,
+        420
+      ],
+      "notes": "00157跨页，十二卷、题真一山人撰、明抄本、60册、乐平。尝试17/18截图失败，旧2752文字层重核。"
+    },
+    {
+      "id": "NLC",
+      "url": "https://www.nlc.cn/migrated/pcab.nlc.cn/gjml/gjzggj/201412/U020141217513656781431.pdf#page=144",
+      "grade": "OFFICIAL_PDF_INDEX_PRIOR_IMAGE_RECORD",
+      "notes": "08440十二卷明抄本乐平题真一山人；本轮搜索摘要，2752旧名录图仍保留。"
+    },
+    {
+      "id": "QIAN-A",
+      "url": "https://www.shidianguji.com/zh/book/CADAL01020655/chapter/1kzup51bfi78i",
+      "grade": "SEARCH_INDEX_RECHECK",
+      "notes": "钱曾壬课纂义十二卷、720/64/9、夷山老叟得传无伪子、十二册。"
+    },
+    {
+      "id": "QIAN-B",
+      "url": "https://www.shidianguji.com/zh/book/NA05249/chapter/1kyal0gz3yomb",
+      "grade": "SEARCH_INDEX_RECHECK",
+      "notes": "钱曾另一书目同说；不作独立传承。"
+    },
+    {
+      "id": "LOC",
+      "url": "https://www.loc.gov/item/2012402528/",
+      "grade": "SEARCH_INDEX_DIRECT_ACCESS_FAILED",
+      "notes": "馆目摘录1502集应钤序、纂义序仅前两页；认为可能采择，推龙台逸史为黄宾廷号；非馆方确认两书正文完整合编。"
+    },
+    {
+      "id": "NLC-TEXT",
+      "url": "https://www.shidianguji.com/zh/book/NGJ89241199902327937425/chapter/1loxcuukkjzty",
+      "grade": "DIRECT_E_TEXT_BOUNDED",
+      "lines": [
+        6,
+        3368
+      ],
+      "notes": "卷首网页3368行，开头序后接起用；精确查找真一山人、真一均未命中，仅限这一电子窗口，不证全本不存在。"
+    },
+    {
+      "id": "F2009",
+      "url": "https://destiny.to/ubbthreads/topic/129473",
+      "grade": "DIRECT_DATED_WEB_TEXT",
+      "lines": [
+        42,
+        98
+      ],
+      "notes": "页面2009-05-01，L98署百度网，记1467为集应钤成书、黄字檗庵号夷山、7207、三种附语等；不是2009年原作权威或传播起点。"
+    },
+    {
+      "id": "ENC",
+      "url": "https://www.jendow.com.tw/wiki/六壬集應鈐",
+      "grade": "DIRECT_WEB_TEXT",
+      "notes": "近同现代简介，保留7207及三种附语；共同文本族候选，非复制方向证据。"
+    },
+    {
+      "id": "SALE",
+      "url": "https://www.ruten.com.tw/item/21949991624747/",
+      "grade": "SEARCH_INDEX",
+      "notes": "另一商品页近同现代简介并保留7207；非版本原证。"
+    },
+    {
+      "id": "FORUM",
+      "url": "https://www.shuge.org/meet/topic/21241/",
+      "grade": "SEARCH_INDEX_RECHECK",
+      "notes": "报告台/美本为集应钤与纂义合编、国图本为纯版；旧2512已见缺课线索，保留待验证，不凭网友结论确认。"
+    }
+  ],
+  "classification": {
+    "scope": "K为2020商业目录L104–169的显示行，D为67手工切词候选，Z为2597已规范表64；不同单位，不宣称独立课体数",
+    "K": [
+      "克贼",
+      "比用",
+      "涉害",
+      "遥克",
+      "昴星",
+      "八专",
+      "别责",
+      "伏吟",
+      "返吟",
+      "三光",
+      "三阳",
+      "三奇",
+      "六仪",
+      "时泰",
+      "龙德",
+      "官爵",
+      "富贵",
+      "轩盖",
+      "铸印",
+      "斫轮",
+      "引从",
+      "亨通",
+      "繁昌",
+      "荣华",
+      "合欢",
+      "和美",
+      "德庆",
+      "盘珠",
+      "连珠",
+      "顺连茹三奇十二课",
+      "逆连茹三奇十二课",
+      "玄胎",
+      "励德",
+      "龙战",
+      "游子",
+      "六纯",
+      "赘婿",
+      "乱首",
+      "淫浃",
+      "芜淫",
+      "斩关",
+      "闭口",
+      "刑德",
+      "孤寡",
+      "三交",
+      "三阴",
+      "九丑",
+      "度厄",
+      "无禄绝嗣",
+      "天网",
+      "天狱",
+      "天祸",
+      "天寇",
+      "死奇",
+      "解离",
+      "刑伤",
+      "侵害",
+      "殃咎",
+      "冲破",
+      "鬼墓",
+      "魄化",
+      "灾厄",
+      "逵福",
+      "间传",
+      "全局",
+      "二烦"
+    ],
+    "D": [
+      "元首",
+      "重审",
+      "知一",
+      "涉害",
+      "遥克",
+      "昴宿",
+      "别责",
+      "八专",
+      "伏吟",
+      "返吟",
+      "三光",
+      "三阳",
+      "三奇",
+      "六仪",
+      "时太",
+      "龙德",
+      "官爵",
+      "富贵",
+      "轩盖",
+      "铸印",
+      "斫轮",
+      "引从",
+      "亨通",
+      "繁昌",
+      "荣华",
+      "德庆",
+      "合欢",
+      "和美",
+      "斩关",
+      "闭口",
+      "游子",
+      "三交",
+      "乱首",
+      "赘壻",
+      "冲破",
+      "淫佚",
+      "旡淫",
+      "解离",
+      "孤寡",
+      "度厄",
+      "无禄",
+      "绝嗣",
+      "迍福",
+      "侵害",
+      "刑伤",
+      "二烦",
+      "天祸",
+      "天狱",
+      "天寇",
+      "天网",
+      "魄化",
+      "三阴",
+      "龙战",
+      "死奇",
+      "灾厄",
+      "殃咎",
+      "九丑",
+      "鬼墓",
+      "励德",
+      "盘珠",
+      "全局",
+      "玄胎",
+      "连珠",
+      "间传",
+      "六纯",
+      "十杂",
+      "物类"
+    ],
+    "Z": [
+      "元首",
+      "重审",
+      "知一",
+      "涉害",
+      "遥克",
+      "昴星",
+      "别责",
+      "八专",
+      "伏吟",
+      "返吟",
+      "三光",
+      "三阳",
+      "三奇",
+      "六仪",
+      "时泰",
+      "官爵",
+      "富贵",
+      "龙德",
+      "轩盖",
+      "铸印",
+      "斫轮",
+      "引从",
+      "亨通",
+      "繁昌",
+      "荣华",
+      "德庆",
+      "合欢",
+      "和美",
+      "斩关",
+      "闭口",
+      "游子",
+      "三交",
+      "乱首",
+      "赘婿",
+      "冲破",
+      "淫佚",
+      "芜淫",
+      "孤寡",
+      "度厄",
+      "无禄绝嗣",
+      "迍福",
+      "侵害",
+      "刑伤",
+      "二烦",
+      "天祸",
+      "天狱",
+      "天寇",
+      "天网",
+      "魄化",
+      "三阴",
+      "龙战",
+      "死奇",
+      "灾厄",
+      "殃咎",
+      "九丑",
+      "鬼墓",
+      "励德",
+      "盘珠",
+      "全局",
+      "玄胎",
+      "连珠",
+      "间传",
+      "六纯",
+      "杂状"
+    ],
+    "coarse_mapping": {
+      "元首": "克贼",
+      "重审": "克贼",
+      "知一": "比用",
+      "无禄": "无禄绝嗣",
+      "绝嗣": "无禄绝嗣",
+      "赘壻": "赘婿"
+    },
+    "unproved_variant_probe_mapping": {
+      "昴宿": "昴星",
+      "时太": "时泰",
+      "淫佚": "淫浃",
+      "旡淫": "芜淫",
+      "迍福": "逵福"
+    },
+    "crosswalk": {
+      "Daquan": {
+        "literal": {
+          "sizeA": 66,
+          "sizeB": 67,
+          "intersection": 54,
+          "onlyA": [
+            "克贼",
+            "比用",
+            "昴星",
+            "时泰",
+            "顺连茹三奇十二课",
+            "逆连茹三奇十二课",
+            "赘婿",
+            "淫浃",
+            "芜淫",
+            "刑德",
+            "无禄绝嗣",
+            "逵福"
+          ],
+          "onlyB": [
+            "元首",
+            "重审",
+            "知一",
+            "昴宿",
+            "时太",
+            "赘壻",
+            "淫佚",
+            "旡淫",
+            "无禄",
+            "绝嗣",
+            "迍福",
+            "十杂",
+            "物类"
+          ]
+        },
+        "coarse": {
+          "sizeA": 66,
+          "sizeB": 65,
+          "intersection": 58,
+          "onlyA": [
+            "昴星",
+            "时泰",
+            "顺连茹三奇十二课",
+            "逆连茹三奇十二课",
+            "淫浃",
+            "芜淫",
+            "刑德",
+            "逵福"
+          ],
+          "onlyB": [
+            "昴宿",
+            "时太",
+            "淫佚",
+            "旡淫",
+            "迍福",
+            "十杂",
+            "物类"
+          ]
+        },
+        "unproved_variant_probe": {
+          "sizeA": 66,
+          "sizeB": 65,
+          "intersection": 63,
+          "onlyA": [
+            "顺连茹三奇十二课",
+            "逆连茹三奇十二课",
+            "刑德"
+          ],
+          "onlyB": [
+            "十杂",
+            "物类"
+          ]
+        }
+      },
+      "Zhizhi": {
+        "literal_on_normalized_reference": {
+          "sizeA": 66,
+          "sizeB": 64,
+          "intersection": 58,
+          "onlyA": [
+            "克贼",
+            "比用",
+            "顺连茹三奇十二课",
+            "逆连茹三奇十二课",
+            "淫浃",
+            "刑德",
+            "解离",
+            "逵福"
+          ],
+          "onlyB": [
+            "元首",
+            "重审",
+            "知一",
+            "淫佚",
+            "迍福",
+            "杂状"
+          ]
+        },
+        "coarse": {
+          "sizeA": 66,
+          "sizeB": 63,
+          "intersection": 60,
+          "onlyA": [
+            "顺连茹三奇十二课",
+            "逆连茹三奇十二课",
+            "淫浃",
+            "刑德",
+            "解离",
+            "逵福"
+          ],
+          "onlyB": [
+            "淫佚",
+            "迍福",
+            "杂状"
+          ]
+        },
+        "unproved_variant_probe": {
+          "sizeA": 66,
+          "sizeB": 63,
+          "intersection": 62,
+          "onlyA": [
+            "顺连茹三奇十二课",
+            "逆连茹三奇十二课",
+            "刑德",
+            "解离"
+          ],
+          "onlyB": [
+            "杂状"
+          ]
+        }
+      }
+    },
+    "include_K_postwindow_wulei": {
+      "Daquan": {
+        "sizeA": 67,
+        "sizeB": 65,
+        "intersection": 59,
+        "onlyA": [
+          "昴星",
+          "时泰",
+          "顺连茹三奇十二课",
+          "逆连茹三奇十二课",
+          "淫浃",
+          "芜淫",
+          "刑德",
+          "逵福"
+        ],
+        "onlyB": [
+          "昴宿",
+          "时太",
+          "淫佚",
+          "旡淫",
+          "迍福",
+          "十杂"
+        ]
+      },
+      "Zhizhi": {
+        "sizeA": 67,
+        "sizeB": 63,
+        "intersection": 60,
+        "onlyA": [
+          "顺连茹三奇十二课",
+          "逆连茹三奇十二课",
+          "淫浃",
+          "刑德",
+          "解离",
+          "逵福",
+          "物类"
+        ],
+        "onlyB": [
+          "淫佚",
+          "迍福",
+          "杂状"
+        ]
+      }
+    },
+    "limits": "无禄绝嗣空格合题仅比较口径；方法名上卷课名映射不代表每一历史取传法等价；五异字仅敏感性试验，不定原稿字；未判顺逆连茹是否两个独立课。"
+  },
+  "provenance": {
+    "claims": [
+      "黄宾廷字檗庵号夷山老叟",
+      "1467为集应钤编成",
+      "台湾/美国本附纂义完整正文",
+      "每课均有象曰、义曰、真一山人云"
+    ],
+    "status": "UNRESOLVED",
+    "notes": [
+      "F2009与百科、销售页面共享罕见7207误串与同组说法；只能聚为依赖候选，不把每个页面当独立证人。F2009明确署百度网，不能据页面日期判最初作者。",
+      "1467/1502序年分别存，乐平本12卷60册与钱曾12卷12册分层；同题或附序不等于全正文合编。",
+      "待原叶逐课对照：同日同干上、标志字段、引文起止、版心叶码、不同载体；无图不补正文。"
+    ]
+  },
+  "execution": {
+    "script": "study/research/kuojuezuan-classification-crosswalk-2761-r1.py",
+    "actual_local_git_blob": "a778c02710885b8aad3394e48bf9b5a0a3750fdb",
+    "exit_code": 0,
+    "checks": "Python本地实际运行全部断言；JS独立复算三个层次集合与差集；入库后核同blob。脚本为手工限定名单集合比较，不自动认证网页/古籍。"
+  },
+  "limits": [
+    "无新增古籍原叶；旧照片、现代封面、台本9–11目标图、江西名录截图未取。",
+    "未得林昌长独立生平、原稿完整题署、纂义独立原本，不能合并别号或定版本。",
+    "无新SRC/WIT；保留网页定位及相关性，不声称全库去重完成。原NEXT、189 OPEN/P0、历史前沿、第三书、软件冻结不变。"
+  ]
+}
