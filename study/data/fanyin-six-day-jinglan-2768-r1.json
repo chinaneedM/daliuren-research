@@ -1,0 +1,324 @@
+{
+  "schema": "DLR_FANYIN_FOUR_SIX_DAY_LAYERING_AND_JINGLAN_IMAGE_2768_R1",
+  "date": "2026-12-27",
+  "baseline": {
+    "head": "3c3006ccbf4afdce238db94f9bc3e58fa1740bbc",
+    "tree": "aae3ac755dd8c3454c8b4b95e3eb838828b73374",
+    "accepted_run": 51985685774,
+    "state_version": "0.6.896",
+    "source_count": 678,
+    "witness_count": 5723,
+    "registry_deltas": 78
+  },
+  "pins": [
+    {
+      "path": "study/data/tongshen-zhiyi-zuanyi-2752-r1.json",
+      "sha": "426aa99d88bf411601222c21466b1a1792f56918"
+    },
+    {
+      "path": "study/SESSION-2767-D8-KEJING-BAZHUAN-DUZU-DUCHUAN-SCOPE-R1.md",
+      "sha": "3e15f682188baaa7de0f943445a425f36ea52a47"
+    },
+    {
+      "path": "study/data/kejing-bazhuan-duchuan-2767-r1.json",
+      "sha": "5dda15f4c159b4e29222c7bb84482ea3b0c6d667"
+    },
+    {
+      "path": "study/SESSION-0555-GUIDE-VOL1-P7-FANYIN-WUJING-SIX-DAYS-R1.md",
+      "sha": "98cf0690a035af15facca43bd49353a14315fc20"
+    },
+    {
+      "path": "study/SESSION-2643-D8-HUANG-HU-FANYIN-JINGLAN-OVERLAP-R1.md",
+      "sha": "4ad538f489b0ca40617afd9001916896739f9476"
+    }
+  ],
+  "sources": {
+    "jicheng": {
+      "page85": "https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_480_(1700-1725).djvu/85",
+      "image85": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Gujin_Tushu_Jicheng%2C_Volume_480_%281700-1725%29.djvu/page85-1920px-Gujin_Tushu_Jicheng%2C_Volume_480_%281700-1725%29.djvu.jpg",
+      "grade": "DIRECT_IMAGE_CURRENT",
+      "notes": [
+        "85面同页含六日井栏射、丁未己未两课的返吟无依/八专特论、后续返吟六日歌诀与引书层。",
+        "86面出现卷七百二十五目录，87–88为新卷内容，作为版面连续性和卷界旁证。"
+      ],
+      "other_images": [
+        {
+          "page": 86,
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Gujin_Tushu_Jicheng%2C_Volume_480_%281700-1725%29.djvu/page86-1920px-Gujin_Tushu_Jicheng%2C_Volume_480_%281700-1725%29.djvu.jpg",
+          "grade": "DIRECT_IMAGE_CURRENT",
+          "role": "next-volume-heading"
+        },
+        {
+          "page": 87,
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Gujin_Tushu_Jicheng%2C_Volume_480_%281700-1725%29.djvu/page87-1920px-Gujin_Tushu_Jicheng%2C_Volume_480_%281700-1725%29.djvu.jpg",
+          "grade": "DIRECT_IMAGE_CURRENT",
+          "role": "next-volume-opening"
+        },
+        {
+          "page": 88,
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Gujin_Tushu_Jicheng%2C_Volume_480_%281700-1725%29.djvu/page88-1920px-Gujin_Tushu_Jicheng%2C_Volume_480_%281700-1725%29.djvu.jpg",
+          "grade": "DIRECT_IMAGE_CURRENT",
+          "role": "next-volume-opening"
+        }
+      ]
+    },
+    "daquan": {
+      "url": "https://zh.wikisource.org/wiki/六壬大全_(四庫全書本)/卷05",
+      "lines": [
+        439,
+        450,
+        452,
+        456
+      ],
+      "grade": "DIRECT_E_TEXT",
+      "readings": {
+        "main_four": [
+          "己丑",
+          "丁丑",
+          "辛丑",
+          "辛未"
+        ],
+        "ding_e_six": [
+          "丁未",
+          "己未",
+          "辛未",
+          "丁丑",
+          "己丑",
+          "辛丑"
+        ],
+        "guanyue_special": [
+          "丁未",
+          "己未"
+        ],
+        "guanyue_note": "先叙未直中亥上见太乙为初传，随后另言二课犹属八专、初传日上丑、辰上亦丑作中末；此处保留为两法/短句层次，待原叶高清复审。"
+      }
+    },
+    "daquan7": {
+      "url": "https://zh.wikisource.org/wiki/六壬大全/7",
+      "lines": [
+        1179,
+        1190,
+        1200,
+        1204
+      ],
+      "grade": "DIRECT_E_TEXT",
+      "notes": "订讹六日、观月经丁未己未八专特论、返吟六日辰冲及辛丑例。与卷05属同书不同卷电子载体，不算独立作品。"
+    },
+    "guide": {
+      "url": "https://zh.wikisource.org/zh-hant/六壬指南/1",
+      "lines": [
+        136,
+        138
+      ],
+      "grade": "DIRECT_E_TEXT",
+      "scan": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/NLC416-12jh005348-45347_%E5%85%AD%E5%A3%AC%E6%8C%87%E5%8D%97.pdf",
+        "zero_based_page": 16,
+        "printed_page": 7,
+        "prior_witnesses": [
+          "DLR-WIT-0599",
+          "DLR-WIT-0600",
+          "DLR-WIT-0601"
+        ],
+        "grade": "PRIOR_DIRECT_PRINTED_SCAN_REOPENED_THIS_SESSION"
+      },
+      "notes": "六日无克返吟/井栏规则之后，另列干支同宫、无克不取普通遥克、用八专顺逆的门槛；本轮重开旧印页影，不新计见证。"
+    },
+    "huang": {
+      "url": "https://zh.wikisource.org/wiki/易學象數論_(四庫全書本)/卷6",
+      "lines": [
+        321,
+        345
+      ],
+      "grade": "DIRECT_E_TEXT",
+      "notes": "六日无克及八专相邻规则；不将同一四库数字文本视为独立手稿。"
+    },
+    "hu": {
+      "url": "https://zh.wikisource.org/wiki/周易函書約存_(四庫全書本)/卷十五",
+      "lines": [
+        286,
+        301
+      ],
+      "grade": "DIRECT_E_TEXT",
+      "notes": "六日无克及八专/独足相关段；与黄氏文字近，不判独立源流。"
+    },
+    "youyi": {
+      "url": "https://www.shidianguji.com/book/CADAL01032228/chapter/1lmmz0i7mgxlm",
+      "lines": [
+        599,
+        607
+      ],
+      "grade": "DIRECT_E_TEXT",
+      "notes": "八专两课无克不取遥规则在前，返吟六日井栏歌与逐日名单在后；本轮直接重读。作者题署见L0–8，非本轮原影。"
+    },
+    "prior": {
+      "four_vs_six": "study/SESSION-2643-D8-HUANG-HU-FANYIN-JINGLAN-OVERLAP-R1.md",
+      "guide": "study/SESSION-0555-GUIDE-VOL1-P7-FANYIN-WUJING-SIX-DAYS-R1.md"
+    }
+  },
+  "model": {
+    "domain": "60 legal day pillars at D6 (returning plate)",
+    "convention": "子=0, H(x)=x+6 mod12; upper four = H(lodge), lodge, H(day branch), day branch; first lower is actual day stem element, other lowers are branch elements.",
+    "counts": {
+      "all_d6": 60,
+      "with_direct_overcoming": 54,
+      "no_direct_overcoming": 6,
+      "no_direct_and_no_ordinary_remote": 6,
+      "non_same_lodge_four": 4,
+      "same_lodge_two": 2
+    },
+    "six_rows": [
+      {
+        "day": "辛未",
+        "lodge": "戌",
+        "upper": "辰戌丑未",
+        "lower_overcomes_upper": [],
+        "upper_overcomes_lower": [],
+        "ordinary_remote": [],
+        "same_lodge": false,
+        "well_first": "巳",
+        "well_middle": "丑",
+        "well_end": "辰",
+        "well_transmission": "巳丑辰",
+        "bazhuan_formula_transmission": null,
+        "daquan_guanyue_alternative": null
+      },
+      {
+        "day": "丁丑",
+        "lodge": "未",
+        "upper": "丑未未丑",
+        "lower_overcomes_upper": [],
+        "upper_overcomes_lower": [],
+        "ordinary_remote": [],
+        "same_lodge": false,
+        "well_first": "亥",
+        "well_middle": "未",
+        "well_end": "丑",
+        "well_transmission": "亥未丑",
+        "bazhuan_formula_transmission": null,
+        "daquan_guanyue_alternative": null
+      },
+      {
+        "day": "己丑",
+        "lodge": "未",
+        "upper": "丑未未丑",
+        "lower_overcomes_upper": [],
+        "upper_overcomes_lower": [],
+        "ordinary_remote": [],
+        "same_lodge": false,
+        "well_first": "亥",
+        "well_middle": "未",
+        "well_end": "丑",
+        "well_transmission": "亥未丑",
+        "bazhuan_formula_transmission": null,
+        "daquan_guanyue_alternative": null
+      },
+      {
+        "day": "辛丑",
+        "lodge": "戌",
+        "upper": "辰戌未丑",
+        "lower_overcomes_upper": [],
+        "upper_overcomes_lower": [],
+        "ordinary_remote": [],
+        "same_lodge": false,
+        "well_first": "亥",
+        "well_middle": "未",
+        "well_end": "辰",
+        "well_transmission": "亥未辰",
+        "bazhuan_formula_transmission": null,
+        "daquan_guanyue_alternative": null
+      },
+      {
+        "day": "丁未",
+        "lodge": "未",
+        "upper": "丑未丑未",
+        "lower_overcomes_upper": [],
+        "upper_overcomes_lower": [],
+        "ordinary_remote": [],
+        "same_lodge": true,
+        "well_first": "巳",
+        "well_middle": "丑",
+        "well_end": "丑",
+        "well_transmission": "巳丑丑",
+        "bazhuan_formula_transmission": "巳丑丑",
+        "daquan_guanyue_alternative": "丑丑丑"
+      },
+      {
+        "day": "己未",
+        "lodge": "未",
+        "upper": "丑未丑未",
+        "lower_overcomes_upper": [],
+        "upper_overcomes_lower": [],
+        "ordinary_remote": [],
+        "same_lodge": true,
+        "well_first": "巳",
+        "well_middle": "丑",
+        "well_end": "丑",
+        "well_transmission": "巳丑丑",
+        "bazhuan_formula_transmission": "巳丑丑",
+        "daquan_guanyue_alternative": "丑丑丑"
+      }
+    ],
+    "four_main_list": [
+      "己丑",
+      "丁丑",
+      "辛丑",
+      "辛未"
+    ],
+    "six_broad_list": [
+      "丁未",
+      "己未",
+      "辛未",
+      "丁丑",
+      "己丑",
+      "辛丑"
+    ],
+    "same_lodge_subset": [
+      "丁未",
+      "己未"
+    ],
+    "formula": {
+      "丑_days": "初取地盘巳上亥；中取日支上未；末取日干上丑或辰",
+      "未_days": "初取地盘亥上巳；中取日支上丑；末取日干上丑或辰",
+      "well_transmissions": {
+        "辛未": "巳丑辰",
+        "丁丑": "亥未丑",
+        "己丑": "亥未丑",
+        "辛丑": "亥未辰",
+        "丁未": "巳丑丑",
+        "己未": "巳丑丑"
+      },
+      "same_lodge_bazhuan_under_guide_counting": {
+        "丁未": "巳丑丑",
+        "己未": "巳丑丑"
+      },
+      "daquan_guanyue_textual_alternative": {
+        "丁未": "丑丑丑",
+        "己未": "丑丑丑"
+      }
+    },
+    "interpretation": {
+      "supported": "The four-day main-text set is exactly the six-day no-direct/no-ordinary-remote set minus the two same-lodge days 丁未、己未. The same compilation immediately treats these two as a distinct 八专/返吟-two-ways subcase; the 1925 Guide also places a same-lodge no-remote 八专 gate after its six-day no-ke return discussion.",
+      "hypothesis": "A useful layered taxonomy is six broad no-ke return days = four ordinary well-rail days + two same-lodge 八专 cases. This explains the four/six count relation without asserting that every source uses 井栏射 narrowly.",
+      "unresolved": [
+        "《大全·订讹》still labels all six as 井栏射 and gives a broad丑/未 formula; its scope may be umbrella rather than a uniform algorithm.",
+        "《大全·观月经》two-case note first describes 未-to-亥 seeing太乙 as initial, then gives a 八专 initial at日上丑 and middle/end丑. Preserve as two competing transmission layers; do not normalize to one三传 without high-resolution leaf and parallel edition.",
+        "The Guide's general八专 rule yields a conditional formula under the current counting convention, but does not explicitly spell out the two D6 examples. It supports the gate, not an unquestionable exact first transmission.",
+        "Huang/Hu and Youyi all show six-day lists; textual similarity is not proof of independent manuscripts or direct lineage."
+      ]
+    },
+    "execution": {
+      "python_git_blob_sha1": "43dbd6a88316c25d67a741974ae924e99c873fdd",
+      "python_exit_code": 0,
+      "js_recomputed": true,
+      "scope": "Python independently enumerated all 60 D6 states; JS independently checked pinned 720-row archive and list partitions. Not a prediction/efficacy test."
+    },
+    "limits": [
+      "Page85 is one page of a large historical compendium; pages86–88 show the following volume sequence, not separate witnesses.",
+      "The 1925 Guide page7 scan is an existing WIT0599–0601; reopened but not added again.",
+      "The four/six taxonomy is a supported layered hypothesis, not an adjudication of author intent or source genealogy.",
+      "No new source entity; WIT5724 is a targeted witness under existing DLR-SRC-0027; no full registry-wide duplicate audit.",
+      "Original NEXT, 189 OPEN/P0, historical frontier, third-book gate, case preregistration and software freeze remain unchanged."
+    ]
+  }
+}
