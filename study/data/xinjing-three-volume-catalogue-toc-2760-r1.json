@@ -1,0 +1,542 @@
+{
+  "schema": "DLR_XINJING_THREE_VOLUME_CATALOGUE_TOC_AUDIT_2760_R1",
+  "date": "2026-12-27",
+  "baseline": {
+    "head": "8eb1b1fd6a43c8268b03ded5f9ccbf11fa053968",
+    "tree": "0a67377fe1de1a9e1da8da4673c817e417c819b3",
+    "accepted_run": 51973262266
+  },
+  "pins": [
+    {
+      "path": "study/research/xuyin-rushi-relocation-reference-2759-r1.py",
+      "sha": "465cbe511cf91a5a9ef61667e63b1c377e8b1666"
+    },
+    {
+      "path": "study/data/xuyin-rushi-relocation-reference-2759-r1.json",
+      "sha": "9732208aaffa7a90391cb9a1052f2242679bee97"
+    },
+    {
+      "path": "study/SESSION-2527-D8-XINJING-BIBLIOGRAPHIC-TITLES-AND-VOLUME-STRUCTURE-R1.md",
+      "sha": "40b6c4c23d59a1044b22cbda1f6b791d35563980"
+    },
+    {
+      "path": "study/SESSION-2528-D8-XINJING-DAQUAN-REVERSE-COLLATION-PILOT-R1.md",
+      "sha": "9c791db8ef2ba7f657a8e8e8048a76a1e10dfaf3"
+    },
+    {
+      "path": "study/SESSION-2330-TANG-SONG-SHENDING-XINJING-TRANSMISSION-SKELETON-R1.md",
+      "sha": "4d172f49a6141bb2df4f54bbbd3d6fb65c2186b2"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S401",
+      "url": "https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0003冊.djvu/401",
+      "grade": "DIRECT_HISTORICAL_CATALOGUE_IMAGE",
+      "printed": "3-396",
+      "observed": "左下末栏见六壬心鏡要三卷后集一卷及浙江巡抚采进本"
+    },
+    {
+      "id": "S402",
+      "url": "https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0003冊.djvu/402",
+      "grade": "DIRECT_HISTORICAL_CATALOGUE_IMAGE",
+      "printed": "3-397",
+      "observed": "右上接正文，宋徐道符、无欲子；181篇、三卷、9/17/16门、后集13篇；馆臣称全入大全。两面属于同一条目同一载体"
+    },
+    {
+      "id": "CAT",
+      "url": "https://www.kaixims.jp/?category_mokuji=%E5%AD%90%E9%83%A8,%E8%A1%93%E6%95%B8%E9%A1%9E&page=20",
+      "grade": "DIRECT_MODERN_CATALOGUE_TEXT_RECHECK",
+      "lines": [
+        64,
+        73
+      ],
+      "observed": "心镜八卷宋徐道符、徐阴集注三卷、真一山人纂义十二卷分列；版本藏地按钮未取得目标详情"
+    },
+    {
+      "id": "SHL-2011",
+      "url": "https://fengshui-168.net/archiver/tid-81963.html",
+      "grade": "SEARCH_INDEX_ONLY",
+      "observed": "转载上海图书馆术数类目录第916条；原页访问失败，未绑定馆方索书号"
+    },
+    {
+      "id": "SHL-2004",
+      "url": "https://www.shusquare.com/forum/discussion/topic-17837/",
+      "grade": "SEARCH_INDEX_ONLY",
+      "observed": "转载上图六壬书目第29条；直开重定向门户。两转载目录可能同源，不计两个馆藏实体"
+    },
+    {
+      "id": "SHL-3",
+      "url": "https://www.guoxuedashi.com/shumu/gj-1967756pd.html",
+      "grade": "SECONDARY_CATALOGUE_SEARCH_ONLY",
+      "observed": "六壬心镜三卷抄本、上海图书馆、作者栏空。独立于徐阴集注的书目记录候选，非已证不同实物"
+    },
+    {
+      "id": "SHL-OFFICIAL",
+      "url": "https://gj.library.sh.cn/org/shl",
+      "grade": "ACCESS_FAILED",
+      "observed": "上图官网公开入口及/index均不可访问，不推定未藏或不开放"
+    },
+    {
+      "id": "XUYIN-OTHER",
+      "url": "https://www.guoxuedashi.com/shumu/483453a.html",
+      "grade": "SEARCH_INDEX_HUMAN_VERIFICATION_REQUIRED",
+      "observed": "同名徐阴三卷抄本；页面真人验证，未绕过"
+    },
+    {
+      "id": "XUYIN-PREVIEW",
+      "url": "https://xuanjishuge.com/books/liu-ren-xin-jing-ji-zhu",
+      "grade": "MODERN_SUMMARY_INDEX_DIRECT_OPEN_FAILED",
+      "observed": "站称据前6页整理，徐阴华、正德序、91页，年代栏不详；未取得原序，不采用定年"
+    },
+    {
+      "id": "L",
+      "url": "https://libokang.com/zh-hant/classics/liuren/the-mind-mirror-of-great-liuren/",
+      "grade": "DIRECT_WEB_NAVIGATION_AND_E_TEXT",
+      "lines": [
+        7,
+        249
+      ],
+      "observed": "243个显示序号，剥离4序跋、8卷题及30分组后201个下级标题"
+    },
+    {
+      "id": "Q",
+      "url": "https://www.qiwentop.com/yizang/shu-shu/liu-ren-xin-jing/",
+      "grade": "DIRECT_PRINTED_STYLE_TOC_TRANSCRIPTION_AND_E_TEXT",
+      "lines": [
+        50,
+        181
+      ],
+      "observed": "人工按可辨标题切分，组合题为一项，今附4题另记，29分组197下级题项"
+    },
+    {
+      "id": "D-CHAIN",
+      "url": "https://taijige.com/classics/liuren-xinjing",
+      "grade": "DIRECT_MODERN_EDITORIAL_STATEMENT",
+      "lines": [
+        120,
+        143
+      ],
+      "observed": "站方明称底本为殆知阁所收程氏手录录本，未有第二种公版对校；非独立原本"
+    },
+    {
+      "id": "D-CHAIN2",
+      "url": "https://www.manticarts.com/texts/MJ0204",
+      "grade": "SEARCH_INDEX_MODERN_EDITORIAL_STATEMENT",
+      "observed": "同称殆知阁，9个卷篇包括卷首+八卷；9页面不是古籍9卷"
+    }
+  ],
+  "toc": {
+    "unit": "电子显示标题或书前目录题项；非古籍篇数或全部正文普查",
+    "rows": [
+      {
+        "volume": 1,
+        "libo_start": 5,
+        "libo_end": 28,
+        "libo_group_ids": [
+          6,
+          16,
+          26
+        ],
+        "libo_group_count": 3,
+        "libo_leaf_count": 20,
+        "Q_table_lines": [
+          54,
+          63
+        ],
+        "Q_group_leaf_counts": [
+          9,
+          9,
+          2
+        ],
+        "Q_group_count": 3,
+        "Q_leaf_count": 20,
+        "difference": 0
+      },
+      {
+        "volume": 2,
+        "libo_start": 29,
+        "libo_end": 61,
+        "libo_group_ids": [
+          30,
+          34,
+          40,
+          53
+        ],
+        "libo_group_count": 4,
+        "libo_leaf_count": 28,
+        "Q_table_lines": [
+          67,
+          80
+        ],
+        "Q_group_leaf_counts": [
+          3,
+          5,
+          12,
+          10
+        ],
+        "Q_group_count": 4,
+        "Q_leaf_count": 30,
+        "difference": -2
+      },
+      {
+        "volume": 3,
+        "libo_start": 62,
+        "libo_end": 88,
+        "libo_group_ids": [
+          63,
+          77
+        ],
+        "libo_group_count": 2,
+        "libo_leaf_count": 24,
+        "Q_table_lines": [
+          84,
+          90
+        ],
+        "Q_group_leaf_counts": [
+          13,
+          10
+        ],
+        "Q_group_count": 2,
+        "Q_leaf_count": 23,
+        "difference": 1
+      },
+      {
+        "volume": 4,
+        "libo_start": 89,
+        "libo_end": 125,
+        "libo_group_ids": [
+          90,
+          103,
+          119
+        ],
+        "libo_group_count": 3,
+        "libo_leaf_count": 33,
+        "Q_table_lines": [
+          94,
+          103
+        ],
+        "Q_group_leaf_counts": [
+          12,
+          15,
+          6
+        ],
+        "Q_group_count": 3,
+        "Q_leaf_count": 33,
+        "difference": 0
+      },
+      {
+        "volume": 5,
+        "libo_start": 126,
+        "libo_end": 156,
+        "libo_group_ids": [
+          127,
+          132,
+          135,
+          142,
+          148,
+          154
+        ],
+        "libo_group_count": 6,
+        "libo_leaf_count": 24,
+        "Q_table_lines": [
+          107,
+          129
+        ],
+        "Q_group_leaf_counts": [
+          4,
+          2,
+          6,
+          5,
+          4,
+          2
+        ],
+        "Q_group_count": 6,
+        "Q_leaf_count": 23,
+        "difference": 1
+      },
+      {
+        "volume": 6,
+        "libo_start": 157,
+        "libo_end": 188,
+        "libo_group_ids": [
+          158,
+          162,
+          164,
+          166,
+          170,
+          175,
+          184
+        ],
+        "libo_group_count": 7,
+        "libo_leaf_count": 24,
+        "Q_table_lines": [
+          133,
+          155
+        ],
+        "Q_group_leaf_counts": [
+          3,
+          1,
+          3,
+          4,
+          6,
+          4
+        ],
+        "Q_group_count": 6,
+        "Q_leaf_count": 21,
+        "difference": 3
+      },
+      {
+        "volume": 7,
+        "libo_start": 189,
+        "libo_end": 221,
+        "libo_group_ids": [
+          190,
+          199,
+          206,
+          210
+        ],
+        "libo_group_count": 4,
+        "libo_leaf_count": 28,
+        "Q_table_lines": [
+          159,
+          171
+        ],
+        "Q_group_leaf_counts": [
+          7,
+          6,
+          3,
+          11
+        ],
+        "Q_group_count": 4,
+        "Q_leaf_count": 27,
+        "difference": 1
+      },
+      {
+        "volume": 8,
+        "libo_start": 222,
+        "libo_end": 243,
+        "libo_group_ids": [
+          223
+        ],
+        "libo_group_count": 1,
+        "libo_leaf_count": 20,
+        "Q_table_lines": [
+          175,
+          181
+        ],
+        "Q_group_leaf_counts": [
+          16,
+          4
+        ],
+        "Q_group_count": 1,
+        "Q_leaf_count": 20,
+        "difference": 0
+      }
+    ],
+    "libo_navigation_total": 243,
+    "libo_frontmatter": 4,
+    "volume_headings": 8,
+    "libo_groups": 30,
+    "libo_leaf_titles": 201,
+    "Q_groups": 29,
+    "Q_leaf_titles": 197,
+    "Q_appendix_leaf": 4,
+    "libo_matching_final_four_display_titles": 4,
+    "legacy_catalogue_main_pieces": 181,
+    "legacy_catalogue_separate_later_collection_pieces": 13,
+    "body_toc_mismatches": [
+      {
+        "volume": 2,
+        "kind": "Q目录有而正文对应窗口未见",
+        "name": "丙辛卦、炎上卦",
+        "toc_lines": [
+          78,
+          80
+        ],
+        "body_lines": [
+          379,
+          412
+        ],
+        "note": "旧2528/2529已有，本轮重新核实；不说原本佚文"
+      },
+      {
+        "volume": 3,
+        "kind": "Q目录无而正文有",
+        "name": "连珠卦",
+        "body_lines": [
+          500,
+          502
+        ]
+      },
+      {
+        "volume": 5,
+        "kind": "Q目录无而正文有",
+        "name": "辨男女",
+        "body_lines": [
+          873,
+          880
+        ]
+      },
+      {
+        "volume": 5,
+        "kind": "目录题名异形",
+        "name": "推黑道方／黑道所在",
+        "toc_lines": [
+          115,
+          117
+        ],
+        "body_lines": [
+          829,
+          831
+        ]
+      },
+      {
+        "volume": 6,
+        "kind": "Q目录未明列而正文有",
+        "name": "占奴婢、六畜门",
+        "body_lines": [
+          913,
+          918
+        ],
+        "note": "一题一组，不能计成两个同级篇"
+      },
+      {
+        "volume": 6,
+        "kind": "Q目录未列而正文有",
+        "name": "逃亡附",
+        "body_lines": [
+          941,
+          945
+        ],
+        "note": "附录题；仅定位，不提取历史操作正文"
+      },
+      {
+        "volume": 6,
+        "kind": "Q目录未列而正文有",
+        "name": "附：占贼来方位",
+        "body_lines": [
+          979,
+          981
+        ],
+        "note": "附题；不记录技法内容"
+      }
+    ],
+    "limits": "Libo标题含附、又及合题；Q手工拆分含连写题名，有标点和层级选择。只确认本轮所见窗口，不声称逐字全书或181/13映射闭合。201/197以及扣4后的197/193均不能作为原181或194篇同义数字；后集13与今附4不自动合并。"
+  },
+  "identity": {
+    "xuyin_xuhuaxu": "OPEN",
+    "three_volume_heartmirror_vs_three_volume_commentary": "DISTINCT_CATALOGUE_RECORDS_PHYSICAL_IDENTITY_UNRESOLVED",
+    "Siku_three_plus_one_vs_Qing_eight": "OPEN_MAPPING",
+    "author": "唐/宋题署分别记录，非同代生平定论"
+  },
+  "execution": {
+    "previous_script": {
+      "path": "study/research/xuyin-rushi-relocation-reference-2759-r1.py",
+      "git_blob": "465cbe511cf91a5a9ef61667e63b1c377e8b1666",
+      "run_mode": "实际从精确远端文本复制到临时目录，git blob SHA-1逐字节相合后执行",
+      "exit_code": 0,
+      "counts": {
+        "same_palace": 1728,
+        "same_group_only": 2880,
+        "different_group": 16128
+      },
+      "shifts": [
+        {
+          "delta": 0,
+          "same_palace": 1728,
+          "same_group_only": 0,
+          "different_group": 0
+        },
+        {
+          "delta": 1,
+          "same_palace": 0,
+          "same_group_only": 0,
+          "different_group": 1728
+        },
+        {
+          "delta": 2,
+          "same_palace": 0,
+          "same_group_only": 288,
+          "different_group": 1440
+        },
+        {
+          "delta": 3,
+          "same_palace": 0,
+          "same_group_only": 0,
+          "different_group": 1728
+        },
+        {
+          "delta": 4,
+          "same_palace": 0,
+          "same_group_only": 288,
+          "different_group": 1440
+        },
+        {
+          "delta": 5,
+          "same_palace": 0,
+          "same_group_only": 0,
+          "different_group": 1728
+        },
+        {
+          "delta": 6,
+          "same_palace": 0,
+          "same_group_only": 1728,
+          "different_group": 0
+        },
+        {
+          "delta": 7,
+          "same_palace": 0,
+          "same_group_only": 0,
+          "different_group": 1728
+        },
+        {
+          "delta": 8,
+          "same_palace": 0,
+          "same_group_only": 288,
+          "different_group": 1440
+        },
+        {
+          "delta": 9,
+          "same_palace": 0,
+          "same_group_only": 0,
+          "different_group": 1728
+        },
+        {
+          "delta": 10,
+          "same_palace": 0,
+          "same_group_only": 288,
+          "different_group": 1440
+        },
+        {
+          "delta": 11,
+          "same_palace": 0,
+          "same_group_only": 0,
+          "different_group": 1728
+        }
+      ]
+    },
+    "new_script": {
+      "path": "study/research/xinjing-toc-count-2760-r1.py",
+      "expected_git_blob": "c56a3e5c04e071ef3b21f13c95c7f3ab5382f6b6",
+      "run_mode": "本地独立Python实际执行，随后同字节提交；JS独立计算标题及144输出对×144倍数",
+      "exit_code": 0,
+      "counts": {
+        "L": 201,
+        "Q": 197,
+        "relocation": {
+          "same_palace": 1728,
+          "same_group_only": 2880,
+          "different_group": 16128
+        }
+      }
+    },
+    "scope": "脚本不是古籍真伪鉴定或预测验证；没有运行全仓专门脚本集合。"
+  },
+  "limits": [
+    "新目验目录跨页2面，非独立心镜、徐阴集注或入式正文原叶。",
+    "上海馆方目标记录及索书号、徐阴原序、06572目标叶未得；保留不同著录身份。",
+    "未全库URL去重，追加既有SRC0218精确目标原影见证1条，非新作品或全库首次发现。",
+    "保持原NEXT、189 OPEN/P0、历史前沿、第三书、共同研习及软件冻结。"
+  ]
+}
