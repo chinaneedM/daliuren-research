@@ -1,0 +1,5013 @@
+{
+  "schema": "DLR_CUIYAN_THEORY_CALENDAR_AUDIT_2747_R1",
+  "baseline": "c7d44d4bd545d2e685b6f5ca4a002c148566bfff",
+  "pins": [
+    {
+      "path": "study/data/cuiyan-edition-structure-2746-r1.json",
+      "sha": "560aad36f943b1fb94ea5faa6fcc7018cdef2cd0"
+    },
+    {
+      "path": "study/data/cuiyan-s5-corpus-2745-r1.json",
+      "sha": "ca398b0ba15fa3aa9324961a573687f06f9c27f9"
+    },
+    {
+      "path": "study/data/cuiyan-munong-corpus-2739-r1.json",
+      "sha": "f2b19c768f6c00c6673ef5c38bc57350c6be8778"
+    },
+    {
+      "path": "study/data/cuiyan-s5-office-memorial-crosswalk-2740-r1.json",
+      "sha": "0951a8e391d759b58ca1aee25231d2b5e548dffd"
+    },
+    {
+      "path": "study/data/cuiyan-s5-commission-exam-crosswalk-2741-r1.json",
+      "sha": "9b2976d8915c0537b7f8a026dadbbd976aef7aee"
+    },
+    {
+      "path": "study/data/cuiyan-s5-family-travel-crosswalk-2742-r1.json",
+      "sha": "25596f42c8e2e22b608a631ab078d15a9e98fca4"
+    },
+    {
+      "path": "study/data/cuiyan-s5-disease-litigation-crosswalk-2743-r1.json",
+      "sha": "0bab4bf0850a45a9c8e5142b53ab5a70d7d6a41e"
+    },
+    {
+      "path": "study/data/cuiyan-s5-remainder-crosswalk-2744-r1.json",
+      "sha": "7f01477e7a6a6f2ff81c67283f22c133ccf259f9"
+    }
+  ],
+  "month_fields": [
+    "session",
+    "id",
+    "hypothesis",
+    "start",
+    "end_exclusive",
+    "first_day",
+    "target_day",
+    "month_length",
+    "offset",
+    "date_or_null"
+  ],
+  "S_month_tests": [
+    [
+      2740,
+      "02",
+      "S",
+      "1627-12-08",
+      "1628-01-07",
+      "甲子",
+      "甲子",
+      30,
+      0,
+      "1627-12-08"
+    ],
+    [
+      2740,
+      "02",
+      "Guide",
+      "1637-12-16",
+      "1638-01-15",
+      "乙丑",
+      "甲子",
+      30,
+      59,
+      null
+    ],
+    [
+      2740,
+      "05",
+      "S",
+      "1631-04-02",
+      "1631-05-01",
+      "乙亥",
+      "丁酉",
+      29,
+      22,
+      "1631-04-24"
+    ],
+    [
+      2740,
+      "05",
+      "Guide",
+      "1631-05-01",
+      "1631-05-31",
+      "甲辰",
+      "丁酉",
+      30,
+      53,
+      null
+    ],
+    [
+      2740,
+      "18",
+      "S",
+      "1643-02-19",
+      "1643-03-20",
+      "丙申",
+      "己亥",
+      29,
+      3,
+      "1643-02-22"
+    ],
+    [
+      2740,
+      "18",
+      "Guide",
+      "1623-01-31",
+      "1623-03-01",
+      "壬辰",
+      "己亥",
+      29,
+      7,
+      "1623-02-07"
+    ],
+    [
+      2740,
+      "20",
+      "S",
+      "1648-03-24",
+      "1648-04-23",
+      "丙申",
+      "丙子",
+      30,
+      40,
+      null
+    ],
+    [
+      2740,
+      "20",
+      "Guide",
+      "1648-04-23",
+      "1648-05-22",
+      "丙寅",
+      "丙子",
+      29,
+      10,
+      "1648-05-03"
+    ],
+    [
+      2741,
+      "01",
+      "CONDITIONAL",
+      "1629-02-23",
+      "1629-03-25",
+      "丁亥",
+      "乙巳",
+      30,
+      18,
+      "1629-03-13"
+    ],
+    [
+      2741,
+      "02",
+      "CONDITIONAL",
+      "1651-02-20",
+      "1651-03-21",
+      "己卯",
+      "戊子",
+      29,
+      9,
+      "1651-03-01"
+    ],
+    [
+      2741,
+      "03",
+      "CONDITIONAL",
+      "1633-08-05",
+      "1633-09-03",
+      "辛卯",
+      "辛卯",
+      29,
+      0,
+      "1633-08-05"
+    ],
+    [
+      2741,
+      "04",
+      "CONDITIONAL",
+      "1637-01-26",
+      "1637-02-25",
+      "辛丑",
+      "己巳",
+      30,
+      28,
+      "1637-02-23"
+    ],
+    [
+      2741,
+      "05",
+      "CONDITIONAL",
+      "1637-02-25",
+      "1637-03-26",
+      "辛未",
+      "乙未",
+      29,
+      24,
+      "1637-03-21"
+    ],
+    [
+      2741,
+      "06",
+      "CONDITIONAL",
+      "1637-02-25",
+      "1637-03-26",
+      "辛未",
+      "乙未",
+      29,
+      24,
+      "1637-03-21"
+    ],
+    [
+      2741,
+      "07",
+      "CONDITIONAL",
+      "1637-02-25",
+      "1637-03-26",
+      "辛未",
+      "癸未",
+      29,
+      12,
+      "1637-03-09"
+    ],
+    [
+      2741,
+      "08",
+      "CONDITIONAL",
+      "1643-03-20",
+      "1643-04-18",
+      "乙丑",
+      "乙丑",
+      29,
+      0,
+      "1643-03-20"
+    ],
+    [
+      2741,
+      "09a",
+      "CONDITIONAL",
+      "1648-09-17",
+      "1648-10-16",
+      "癸巳",
+      "丙辰",
+      29,
+      23,
+      "1648-10-10"
+    ],
+    [
+      2741,
+      "09b",
+      "CONDITIONAL",
+      "1648-09-17",
+      "1648-10-16",
+      "癸巳",
+      "丙辰",
+      29,
+      23,
+      "1648-10-10"
+    ],
+    [
+      2741,
+      "10",
+      "CONDITIONAL",
+      "1650-07-28",
+      "1650-08-27",
+      "壬子",
+      "甲申",
+      30,
+      32,
+      null
+    ],
+    [
+      2742,
+      "01",
+      "Guide",
+      "1649-06-10",
+      "1649-07-10",
+      "己未",
+      "癸酉",
+      30,
+      14,
+      "1649-06-24"
+    ],
+    [
+      2742,
+      "02",
+      "Guide",
+      "1624-05-17",
+      "1624-06-16",
+      "甲申",
+      "癸卯",
+      30,
+      19,
+      "1624-06-05"
+    ],
+    [
+      2742,
+      "03",
+      "Guide",
+      "1637-11-16",
+      "1637-12-16",
+      "乙未",
+      "癸丑",
+      30,
+      18,
+      "1637-12-04"
+    ],
+    [
+      2742,
+      "04",
+      "Guide",
+      "1640-04-21",
+      "1640-05-21",
+      "壬午",
+      "辛卯",
+      30,
+      9,
+      "1640-04-30"
+    ],
+    [
+      2742,
+      "05",
+      "Guide",
+      "1649-03-13",
+      "1649-04-12",
+      "庚寅",
+      "辛丑",
+      30,
+      11,
+      "1649-03-24"
+    ],
+    [
+      2742,
+      "06",
+      "Guide",
+      "1644-06-05",
+      "1644-07-04",
+      "戊子",
+      "乙未",
+      29,
+      7,
+      "1644-06-12"
+    ],
+    [
+      2742,
+      "07",
+      "Guide",
+      "1645-04-26",
+      "1645-05-25",
+      "癸丑",
+      "癸亥",
+      29,
+      10,
+      "1645-05-06"
+    ],
+    [
+      2742,
+      "08",
+      "Guide",
+      "1644-03-09",
+      "1644-04-07",
+      "庚申",
+      "乙丑",
+      29,
+      5,
+      "1644-03-14"
+    ],
+    [
+      2742,
+      "09",
+      "Guide",
+      "1650-05-30",
+      "1650-06-29",
+      "癸丑",
+      "庚申",
+      30,
+      7,
+      "1650-06-06"
+    ],
+    [
+      2742,
+      "10",
+      "Guide",
+      "1628-11-26",
+      "1628-12-25",
+      "戊午",
+      "壬戌",
+      29,
+      4,
+      "1628-11-30"
+    ],
+    [
+      2742,
+      "11",
+      "Guide",
+      "1650-03-02",
+      "1650-04-01",
+      "甲申",
+      "癸卯",
+      30,
+      19,
+      "1650-03-21"
+    ],
+    [
+      2742,
+      "12",
+      "Guide",
+      "1650-07-28",
+      "1650-08-27",
+      "壬子",
+      "丁丑",
+      30,
+      25,
+      "1650-08-22"
+    ],
+    [
+      2742,
+      "04",
+      "S",
+      "1640-03-22",
+      "1640-04-21",
+      "壬子",
+      "辛卯",
+      30,
+      39,
+      null
+    ],
+    [
+      2743,
+      "D01",
+      "S",
+      "1625-10-31",
+      "1625-11-30",
+      "丙子",
+      "辛亥",
+      30,
+      35,
+      null
+    ],
+    [
+      2743,
+      "D02",
+      "S",
+      "1645-01-28",
+      "1645-02-26",
+      "乙酉",
+      "己亥",
+      29,
+      14,
+      "1645-02-11"
+    ],
+    [
+      2743,
+      "D03",
+      "S",
+      "1649-09-07",
+      "1649-10-06",
+      "戊子",
+      "乙未",
+      29,
+      7,
+      "1649-09-14"
+    ],
+    [
+      2743,
+      "D03",
+      "Guide",
+      "1649-09-07",
+      "1649-10-06",
+      "戊子",
+      "乙未",
+      29,
+      7,
+      "1649-09-14"
+    ],
+    [
+      2743,
+      "D04",
+      "S-Qing",
+      "1651-02-20",
+      "1651-03-21",
+      "己卯",
+      "丁未",
+      29,
+      28,
+      "1651-03-20"
+    ],
+    [
+      2743,
+      "D04",
+      "S-SouthernMing",
+      "1651-03-21",
+      "1651-04-20",
+      "戊申",
+      "丁未",
+      30,
+      59,
+      null
+    ],
+    [
+      2743,
+      "J01",
+      "S",
+      "1631-05-01",
+      "1631-05-31",
+      "甲辰",
+      "丙辰",
+      30,
+      12,
+      "1631-05-13"
+    ],
+    [
+      2743,
+      "J02",
+      "S",
+      "1631-05-01",
+      "1631-05-31",
+      "甲辰",
+      "癸亥",
+      30,
+      19,
+      "1631-05-20"
+    ],
+    [
+      2743,
+      "J03",
+      "S",
+      "1636-03-07",
+      "1636-04-06",
+      "丙子",
+      "乙酉",
+      30,
+      9,
+      "1636-03-16"
+    ],
+    [
+      2743,
+      "J04",
+      "S",
+      "1636-04-06",
+      "1636-05-05",
+      "丙午",
+      "乙未",
+      29,
+      49,
+      null
+    ],
+    [
+      2743,
+      "J04",
+      "Guide-secondary",
+      "1636-03-07",
+      "1636-04-06",
+      "丙子",
+      "乙未",
+      30,
+      19,
+      "1636-03-26"
+    ],
+    [
+      2743,
+      "J05",
+      "S",
+      "1636-04-06",
+      "1636-05-05",
+      "丙午",
+      "己酉",
+      29,
+      3,
+      "1636-04-09"
+    ],
+    [
+      2743,
+      "J06",
+      "S",
+      "1637-01-26",
+      "1637-02-25",
+      "辛丑",
+      "癸未",
+      30,
+      42,
+      null
+    ],
+    [
+      2743,
+      "J06",
+      "Guide-diagram",
+      "1637-12-16",
+      "1638-01-15",
+      "乙丑",
+      "癸未",
+      30,
+      18,
+      "1638-01-03"
+    ],
+    [
+      2743,
+      "J06",
+      "Guide-literal-title",
+      "1637-12-16",
+      "1638-01-15",
+      "乙丑",
+      "丁亥",
+      30,
+      22,
+      "1638-01-07"
+    ],
+    [
+      2743,
+      "J07",
+      "S",
+      "1637-06-22",
+      "1637-07-22",
+      "戊辰",
+      "甲子",
+      30,
+      56,
+      null
+    ],
+    [
+      2743,
+      "J07",
+      "adjacent-leap4",
+      "1637-05-24",
+      "1637-06-22",
+      "己亥",
+      "甲子",
+      29,
+      25,
+      "1637-06-18"
+    ],
+    [
+      2743,
+      "J08",
+      "S",
+      "1637-08-20",
+      "1637-09-18",
+      "丁卯",
+      "丁亥",
+      29,
+      20,
+      "1637-09-09"
+    ],
+    [
+      2743,
+      "J09",
+      "S",
+      "1642-07-27",
+      "1642-08-25",
+      "己巳",
+      "甲午",
+      29,
+      25,
+      "1642-08-21"
+    ],
+    [
+      2743,
+      "J10",
+      "S",
+      "1643-10-13",
+      "1643-11-11",
+      "壬辰",
+      "丁未",
+      29,
+      15,
+      "1643-10-28"
+    ],
+    [
+      2743,
+      "J10",
+      "Guide",
+      "1643-08-14",
+      "1643-09-13",
+      "壬辰",
+      "丁未",
+      30,
+      15,
+      "1643-08-29"
+    ],
+    [
+      2744,
+      "01",
+      "S_literal_1654",
+      "1654-06-15",
+      "1654-07-14",
+      "庚寅",
+      "己丑",
+      29,
+      59,
+      null
+    ],
+    [
+      2744,
+      "01",
+      "Guide_literal_1644",
+      "1644-06-05",
+      "1644-07-04",
+      "戊子",
+      "乙丑",
+      29,
+      37,
+      null
+    ],
+    [
+      2744,
+      "01",
+      "combined_candidate_1644",
+      "1644-06-05",
+      "1644-07-04",
+      "戊子",
+      "己丑",
+      29,
+      1,
+      "1644-06-06"
+    ],
+    [
+      2744,
+      "02",
+      "shared_candidate",
+      "1649-04-12",
+      "1649-05-11",
+      "庚申",
+      "乙丑",
+      29,
+      5,
+      "1649-04-17"
+    ],
+    [
+      2744,
+      "03",
+      "S_year_1649",
+      "1649-07-10",
+      "1649-08-08",
+      "己丑",
+      "乙未",
+      29,
+      6,
+      "1649-07-16"
+    ],
+    [
+      2744,
+      "03",
+      "Guide_year_1625",
+      "1625-07-04",
+      "1625-08-03",
+      "丁丑",
+      "乙未",
+      30,
+      18,
+      "1625-07-22"
+    ],
+    [
+      2744,
+      "04",
+      "shared_candidate",
+      "1626-04-26",
+      "1626-05-25",
+      "癸酉",
+      "丙寅",
+      29,
+      53,
+      null
+    ],
+    [
+      2744,
+      "05",
+      "Guide_day_candidate",
+      "1650-05-01",
+      "1650-05-30",
+      "甲申",
+      "乙酉",
+      29,
+      1,
+      "1650-05-02"
+    ],
+    [
+      2744,
+      "06",
+      "Qing_candidate",
+      "1650-10-25",
+      "1650-11-23",
+      "辛巳",
+      "癸卯",
+      29,
+      22,
+      "1650-11-16"
+    ],
+    [
+      2744,
+      "06",
+      "SouthernMing_candidate",
+      "1650-10-25",
+      "1650-11-24",
+      "辛巳",
+      "癸卯",
+      30,
+      22,
+      "1650-11-16"
+    ],
+    [
+      2744,
+      "07",
+      "shared_candidate",
+      "1629-12-15",
+      "1630-01-13",
+      "壬午",
+      "丁酉",
+      29,
+      15,
+      "1629-12-30"
+    ],
+    [
+      2744,
+      "08",
+      "shared_candidate",
+      "1631-02-01",
+      "1631-03-03",
+      "乙亥",
+      "戊申",
+      30,
+      33,
+      null
+    ],
+    [
+      2744,
+      "09",
+      "shared_candidate",
+      "1642-05-28",
+      "1642-06-27",
+      "己巳",
+      "丙戌",
+      30,
+      17,
+      "1642-06-14"
+    ],
+    [
+      2744,
+      "10",
+      "Guide_year_candidate",
+      "1642-10-24",
+      "1642-11-22",
+      "戊戌",
+      "己亥",
+      29,
+      1,
+      "1642-10-25"
+    ],
+    [
+      2744,
+      "11",
+      "shared_candidate",
+      "1638-01-15",
+      "1638-02-14",
+      "乙未",
+      "丁酉",
+      30,
+      2,
+      "1638-01-17"
+    ],
+    [
+      2744,
+      "12",
+      "shared_candidate",
+      "1638-04-14",
+      "1638-05-14",
+      "甲子",
+      "己巳",
+      30,
+      5,
+      "1638-04-19"
+    ],
+    [
+      2744,
+      "13",
+      "S_fourth_month",
+      "1650-05-01",
+      "1650-05-30",
+      "甲申",
+      "甲寅",
+      29,
+      30,
+      null
+    ],
+    [
+      2744,
+      "13",
+      "Guide_fifth_month",
+      "1650-05-30",
+      "1650-06-29",
+      "癸丑",
+      "甲寅",
+      30,
+      1,
+      "1650-05-31"
+    ],
+    [
+      2744,
+      "14",
+      "shared_candidate",
+      "1650-05-30",
+      "1650-06-29",
+      "癸丑",
+      "甲戌",
+      30,
+      21,
+      "1650-06-20"
+    ],
+    [
+      2745,
+      "01",
+      "CONDITIONAL",
+      "1640-12-13",
+      "1641-01-11",
+      "戊寅",
+      "壬辰",
+      29,
+      14,
+      "1640-12-27"
+    ],
+    [
+      2745,
+      "02",
+      "CONDITIONAL",
+      "1642-01-01",
+      "1642-01-30",
+      "壬寅",
+      "壬寅",
+      29,
+      0,
+      "1642-01-01"
+    ],
+    [
+      2745,
+      "03",
+      "CONDITIONAL",
+      "1642-01-01",
+      "1642-01-30",
+      "壬寅",
+      "己未",
+      29,
+      17,
+      "1642-01-18"
+    ],
+    [
+      2745,
+      "04",
+      "CONDITIONAL",
+      "1642-01-01",
+      "1642-01-30",
+      "壬寅",
+      "甲寅",
+      29,
+      12,
+      "1642-01-13"
+    ],
+    [
+      2745,
+      "05",
+      "CONDITIONAL",
+      "1642-01-01",
+      "1642-01-30",
+      "壬寅",
+      "乙卯",
+      29,
+      13,
+      "1642-01-14"
+    ],
+    [
+      2745,
+      "06",
+      "CONDITIONAL",
+      "1642-01-30",
+      "1642-03-01",
+      "辛未",
+      "戊寅",
+      30,
+      7,
+      "1642-02-06"
+    ],
+    [
+      2745,
+      "07",
+      "CONDITIONAL",
+      "1651-10-14",
+      "1651-11-13",
+      "乙亥",
+      "辛巳",
+      30,
+      6,
+      "1651-10-20"
+    ],
+    [
+      2745,
+      "08",
+      "CONDITIONAL",
+      "1641-02-10",
+      "1641-03-11",
+      "丁丑",
+      "乙酉",
+      29,
+      8,
+      "1641-02-18"
+    ],
+    [
+      2745,
+      "09",
+      "CONDITIONAL",
+      "1644-02-08",
+      "1644-03-09",
+      "庚寅",
+      "丁亥",
+      30,
+      57,
+      null
+    ]
+  ],
+  "S_profiles": [
+    {
+      "profile": "2740-01",
+      "narrative": "2740-01",
+      "line": [
+        36,
+        49
+      ],
+      "title_raw_or_components": "丁卯正月|丁巳|卯|子",
+      "visible_trans": "亥申巳",
+      "candidate_trans": "亥申巳",
+      "guide_trans": "亥申巳",
+      "read_status": "SEE_PINNED_SOURCE",
+      "calendar_tests": [],
+      "calendar_status": "NOT_IN_PRIOR_MONTH_BOUND_TESTS",
+      "flags": [],
+      "source": "study/data/cuiyan-s5-office-memorial-crosswalk-2740-r1.json"
+    },
+    {
+      "profile": "2740-02",
+      "narrative": "2740-02",
+      "line": [
+        50,
+        60
+      ],
+      "title_raw_or_components": "丁卯十一月|甲子|巳|寅",
+      "visible_trans": "午卯子",
+      "candidate_trans": "午卯子",
+      "guide_trans": "午卯子",
+      "read_status": "SEE_PINNED_SOURCE",
+      "calendar_tests": [
+        [
+          "S",
+          "1627-12-08"
+        ],
+        [
+          "Guide",
+          null
+        ]
+      ],
+      "calendar_status": "TESTED_CONDITIONAL_BOUNDS",
+      "flags": [
+        "year_month_difference_or_truncation"
+      ],
+      "source": "study/data/cuiyan-s5-office-memorial-crosswalk-2740-r1.json"
+    },
+    {
+      "profile": "2740-03",
+      "narrative": "2740-03",
+      "line": [
+        61,
+        73
+      ],
+      "title_raw_or_components": "庚午十一月|己丑|未|寅",
+      "visible_trans": "卯戌巳",
+      "candidate_trans": "卯戌巳",
+      "guide_trans": "卯戌巳",
+      "read_status": "SEE_PINNED_SOURCE",
+      "calendar_tests": [],
+      "calendar_status": "NOT_IN_PRIOR_MONTH_BOUND_TESTS",
+      "flags": [],
+      "source": "study/data/cuiyan-s5-office-memorial-crosswalk-2740-r1.json"
+    },
+    {
+      "profile": "2740-04",
+      "narrative": "2740-04",
+      "line": [
+        75,
+        85
+      ],
+      "title_raw_or_components": "辛未三月|甲申|未|戌",
+      "visible_trans": "申亥寅",
+      "candidate_trans": "申亥寅",
+      "guide_trans": "申亥寅",
+      "read_status": "SEE_PINNED_SOURCE",
+      "calendar_tests": [],
+      "calendar_status": "NOT_IN_PRIOR_MONTH_BOUND_TESTS",
+      "flags": [],
+      "source": "study/data/cuiyan-s5-office-memorial-crosswalk-2740-r1.json"
+    },
+    {
+      "profile": "2740-05",
+      "narrative": "2740-05",
+      "line": [
+        87,
+        98
+      ],
+      "title_raw_or_components": "辛未三月|丁酉|卯|戌",
+      "visible_trans": "亥午丑",
+      "candidate_trans": "亥午丑",
+      "guide_trans": "亥午丑",
+      "read_status": "SEE_PINNED_SOURCE",
+      "calendar_tests": [
+        [
+          "S",
+          "1631-04-24"
+        ],
+        [
+          "Guide",
+          null
+        ]
+      ],
+      "calendar_status": "TESTED_CONDITIONAL_BOUNDS",
+      "flags": [
+        "year_month_difference_or_truncation"
+      ],
+      "source": "study/data/cuiyan-s5-office-memorial-crosswalk-2740-r1.json"
+    },
+    {
+      "profile": "2740-06",
+      "narrative": "2740-06",
+      "line": [
+        98,
+        110
+      ],
+      "title_raw_or_components": "辛未四月|己未|巳|酉",
+      "visible_trans": "亥卯未",
+      "candidate_trans": "亥卯未",
+      "guide_trans": "亥卯未",
+      "read_status": "SEE_PINNED_SOURCE",
+      "calendar_tests": [],
+      "calendar_status": "NOT_IN_PRIOR_MONTH_BOUND_TESTS",
+      "flags": [
+        "paired_hour_general_difference"
+      ],
+      "source": "study/data/cuiyan-s5-office-memorial-crosswalk-2740-r1.json"
+    },
+    {
+      "profile": "2740-07",
+      "narrative": "2740-07",
+      "line": [
+        112,
+        124
+      ],
+      "title_raw_or_components": "辛未四月|巳未|辰|酉",
+      "visible_trans": "己戌卯",
+      "candidate_trans": "巳戌卯",
+      "guide_trans": "巳戌卯",
+      "read_status": "SEE_PINNED_SOURCE",
+      "calendar_tests": [],
+      "calendar_status": "NOT_IN_PRIOR_MONTH_BOUND_TESTS",
+      "flags": [
+        "raw_invalid_days"
+      ],
+      "source": "study/data/cuiyan-s5-office-memorial-crosswalk-2740-r1.json"
+    },
+    {
+      "profile": "2740-08",
+      "narrative": "2740-08",
+      "line": [
+        126,
+        137
+      ],
+      "title_raw_or_components": "癸酉二月|甲子|巳|亥",
+      "visible_trans": "寅申寅",
+      "candidate_trans": "寅申寅",
+      "guide_trans": "寅申寅",
+      "read_status": "SEE_PINNED_SOURCE",
+      "calendar_tests": [],
+      "calendar_status": "NOT_IN_PRIOR_MONTH_BOUND_TESTS",
+      "flags": [],
+      "source": "study/data/cuiyan-s5-office-memorial-crosswalk-2740-r1.json"
+    },
+    {
+      "profile": "2740-09",
+      "narrative": "2740-09",
+      "line": [
+        139,
+        151
+      ],
+      "title_raw_or_components": "癸酉六月|戊寅|未|未",
+      "visible_trans": "己申寅",
+      "candidate_trans": "巳申寅",
+      "guide_trans": "巳申寅",
+      "read_status": "SEE_PINNED_SOURCE",
+      "calendar_tests": [],
+      "calendar_status": "NOT_IN_PRIOR_MONTH_BOUND_TESTS",
+      "flags": [],
+      "source": "study/data/cuiyan-s5-office-memorial-crosswalk-2740-r1.json"
+    },
+    {
+      "profile": "2740-10",
+      "narrative": "2740-10",
+      "line": [
+        151,
+        163
+      ],
+      "title_raw_or_components": "癸酉七月|甲寅|申|午",
+      "visible_trans": "戌申午",
+      "candidate_trans": "戌申午",
+      "guide_trans": "戌申午",
+      "read_status": "SEE_PINNED_SOURCE",
+      "calendar_tests": [],
+      "calendar_status": "NOT_IN_PRIOR_MONTH_BOUND_TESTS",
+      "flags": [],
+      "source": "study/data/cuiyan-s5-office-memorial-crosswalk-2740-r1.json"
+    },
+    {
+      "profile": "2740-11",
+      "narrative": "2740-11",
+      "line": [
+        164,
+        176
+      ],
+      "title_raw_or_components": "癸酉八月|壬戌|申|已",
+      "visible_trans": "巳寅亥",
+      "candidate_trans": "巳寅亥",
+      "guide_trans": "巳寅亥",
+      "read_status": "SEE_PINNED_SOURCE",
+      "calendar_tests": [],
+      "calendar_status": "NOT_IN_PRIOR_MONTH_BOUND_TESTS",
+      "flags": [
+        "raw_invalid_generals"
+      ],
+      "source": "study/data/cuiyan-s5-office-memorial-crosswalk-2740-r1.json"
+    },
+    {
+      "profile": "2740-12",
+      "narrative": "2740-12",
+      "line": [
+        178,
+        192
+      ],
+      "title_raw_or_components": "丙子二月|辛巳|卯|亥",
+      "visible_trans": "午寅戌",
+      "candidate_trans": "午寅戌",
+      "guide_trans": "午寅戌",
+      "read_status": "SEE_PINNED_SOURCE",
+      "calendar_tests": [],
+      "calendar_status": "NOT_IN_PRIOR_MONTH_BOUND_TESTS",
+      "flags": [],
+      "source": "study/data/cuiyan-s5-office-memorial-crosswalk-2740-r1.json"
+    },
+    {
+      "profile": "2740-13",
+      "narrative": "2740-13",
+      "line": [
+        194,
+        205
+      ],
+      "title_raw_or_components": "丁丑四|丙申|酉|酉",
+      "visible_trans": "己申寅",
+      "candidate_trans": "巳申寅",
+      "guide_trans": "巳申寅",
+      "read_status": "SEE_PINNED_SOURCE",
+      "calendar_tests": [],
+      "calendar_status": "NOT_IN_PRIOR_MONTH_BOUND_TESTS",
+      "flags": [],
+      "source": "study/data/cuiyan-s5-office-memorial-crosswalk-2740-r1.json"
+    },
+    {
+      "profile": "2740-14",
+      "narrative": "2740-14",
+      "line": [
+        207,
+        217
+      ],
+      "title_raw_or_components": "丁丑七|戊辰|巳|午",
+      "visible_trans": "寅午午",
+      "candidate_trans": "寅午午",
+      "guide_trans": "寅午午",
+      "read_status": "SEE_PINNED_SOURCE",
+      "calendar_tests": [],
+      "calendar_status": "NOT_IN_PRIOR_MONTH_BOUND_TESTS",
+      "flags": [],
+      "source": "study/data/cuiyan-s5-office-memorial-crosswalk-2740-r1.json"
+    },
+    {
+      "profile": "2740-15",
+      "narrative": "2740-15",
+      "line": [
+        219,
+        233
+      ],
+      "title_raw_or_components": "丁丑八月|巳未|辰|已",
+      "visible_trans": "未申申",
+      "candidate_trans": "未申申",
+      "guide_trans": "未申申",
+      "read_status": "SEE_PINNED_SOURCE",
+      "calendar_tests": [],
+      "calendar_status": "NOT_IN_PRIOR_MONTH_BOUND_TESTS",
+      "flags": [
+        "raw_invalid_days",
+        "raw_invalid_generals"
+      ],
+      "source": "study/data/cuiyan-s5-office-memorial-crosswalk-2740-r1.json"
+    },
+    {
+      "profile": "2740-16",
+      "narrative": "2740-16",
+      "line": [
+        235,
+        244
+      ],
+      "title_raw_or_components": "戊寅二月|辛丑|巳|戌",
+      "visible_trans": "卯申丑",
+      "candidate_trans": "卯申丑",
+      "guide_trans": "卯申丑",
+      "read_status": "SEE_PINNED_SOURCE",
+      "calendar_tests": [],
+      "calendar_status": "NOT_IN_PRIOR_MONTH_BOUND_TESTS",
+      "flags": [],
+      "source": "study/data/cuiyan-s5-office-memorial-crosswalk-2740-r1.json"
+    },
+    {
+      "profile": "2740-17",
+      "narrative": "2740-17",
+      "line": [
+        246,
+        258
+      ],
+      "title_raw_or_components": "壬午九|丁亥|未|辰",
+      "visible_trans": "己寅亥",
+      "candidate_trans": "巳寅亥",
+      "guide_trans": "巳寅亥",
+      "read_status": "SEE_PINNED_SOURCE",
+      "calendar_tests": [],
+      "calendar_status": "NOT_IN_PRIOR_MONTH_BOUND_TESTS",
+      "flags": [],
+      "source": "study/data/cuiyan-s5-office-memorial-crosswalk-2740-r1.json"
+    },
+    {
+      "profile": "2740-18",
+      "narrative": "2740-18",
+      "line": [
+        260,
+        271
+      ],
+      "title_raw_or_components": "癸未正|己亥|未|亥",
+      "visible_trans": "未亥卯",
+      "candidate_trans": "未亥卯",
+      "guide_trans": "未亥卯",
+      "read_status": "SEE_PINNED_SOURCE",
+      "calendar_tests": [
+        [
+          "S",
+          "1643-02-22"
+        ],
+        [
+          "Guide",
+          "1623-02-07"
+        ]
+      ],
+      "calendar_status": "TESTED_CONDITIONAL_BOUNDS",
+      "flags": [
+        "year_month_difference_or_truncation",
+        "S_FIXED_TRAN_VARIANT",
+        "GUIDE_FIXED_TRAN_VARIANT"
+      ],
+      "source": "study/data/cuiyan-s5-office-memorial-crosswalk-2740-r1.json"
+    },
+    {
+      "profile": "2740-19",
+      "narrative": "2740-19",
+      "line": [
+        273,
+        285
+      ],
+      "title_raw_or_components": "戊正|乙未|未|亥",
+      "visible_trans": "亥卯未",
+      "candidate_trans": "亥卯未",
+      "guide_trans": "亥卯未",
+      "read_status": "SEE_PINNED_SOURCE",
+      "calendar_tests": [],
+      "calendar_status": "NOT_IN_PRIOR_MONTH_BOUND_TESTS",
+      "flags": [
+        "year_month_difference_or_truncation"
+      ],
+      "source": "study/data/cuiyan-s5-office-memorial-crosswalk-2740-r1.json"
+    },
+    {
+      "profile": "2740-20",
+      "narrative": "2740-20",
+      "line": [
+        287,
+        299
+      ],
+      "title_raw_or_components": "戊子三月|丙子|辰|戌",
+      "visible_trans": "午子午",
+      "candidate_trans": "午子午",
+      "guide_trans": "午子午",
+      "read_status": "SEE_PINNED_SOURCE",
+      "calendar_tests": [
+        [
+          "S",
+          null
+        ],
+        [
+          "Guide",
+          "1648-05-03"
+        ]
+      ],
+      "calendar_status": "TESTED_CONDITIONAL_BOUNDS",
+      "flags": [
+        "year_month_difference_or_truncation"
+      ],
+      "source": "study/data/cuiyan-s5-office-memorial-crosswalk-2740-r1.json"
+    },
+    {
+      "profile": "2740-21",
+      "narrative": "2740-21",
+      "line": [
+        301,
+        306
+      ],
+      "title_raw_or_components": "辛未六月|癸卯|卯|未",
+      "visible_trans": "酉丑",
+      "candidate_trans": "酉丑巳",
+      "guide_trans": "酉丑巳",
+      "read_status": "SEE_PINNED_SOURCE",
+      "calendar_tests": [],
+      "calendar_status": "NOT_IN_PRIOR_MONTH_BOUND_TESTS",
+      "flags": [],
+      "source": "study/data/cuiyan-s5-office-memorial-crosswalk-2740-r1.json"
+    },
+    {
+      "profile": "2740-22",
+      "narrative": "2740-22",
+      "line": [
+        308,
+        322
+      ],
+      "title_raw_or_components": "癸酉二|丁丑|午|亥",
+      "visible_trans": "巳戌卯",
+      "candidate_trans": "巳戌卯",
+      "guide_trans": "巳戌卯",
+      "read_status": "SEE_PINNED_SOURCE",
+      "calendar_tests": [],
+      "calendar_status": "NOT_IN_PRIOR_MONTH_BOUND_TESTS",
+      "flags": [],
+      "source": "study/data/cuiyan-s5-office-memorial-crosswalk-2740-r1.json"
+    },
+    {
+      "profile": "2740-23",
+      "narrative": "2740-23",
+      "line": [
+        324,
+        337
+      ],
+      "title_raw_or_components": "癸酉七|庚子|戌|午",
+      "visible_trans": "申辰",
+      "candidate_trans": "子申辰",
+      "guide_trans": "子申辰",
+      "read_status": "SEE_PINNED_SOURCE",
+      "calendar_tests": [],
+      "calendar_status": "NOT_IN_PRIOR_MONTH_BOUND_TESTS",
+      "flags": [],
+      "source": "study/data/cuiyan-s5-office-memorial-crosswalk-2740-r1.json"
+    },
+    {
+      "profile": "2740-24",
+      "narrative": "2740-24",
+      "line": [
+        339,
+        351
+      ],
+      "title_raw_or_components": "丁丑四月|丁酉|巳|酉",
+      "visible_trans": "亥卯未",
+      "candidate_trans": "亥卯未",
+      "guide_trans": "亥卯未",
+      "read_status": "SEE_PINNED_SOURCE",
+      "calendar_tests": [],
+      "calendar_status": "NOT_IN_PRIOR_MONTH_BOUND_TESTS",
+      "flags": [
+        "S_FIXED_TRAN_VARIANT",
+        "GUIDE_FIXED_TRAN_VARIANT"
+      ],
+      "source": "study/data/cuiyan-s5-office-memorial-crosswalk-2740-r1.json"
+    },
+    {
+      "profile": "2740-25",
+      "narrative": "2740-25",
+      "line": [
+        353,
+        365
+      ],
+      "title_raw_or_components": "丁丑十一月|丁亥|申|寅",
+      "visible_trans": "己亥",
+      "candidate_trans": "巳亥巳",
+      "guide_trans": "巳亥巳",
+      "read_status": "SEE_PINNED_SOURCE",
+      "calendar_tests": [],
+      "calendar_status": "NOT_IN_PRIOR_MONTH_BOUND_TESTS",
+      "flags": [],
+      "source": "study/data/cuiyan-s5-office-memorial-crosswalk-2740-r1.json"
+    },
+    {
+      "profile": "2740-26",
+      "narrative": "2740-26",
+      "line": [
+        367,
+        376
+      ],
+      "title_raw_or_components": "戊寅三月|丙寅|申|戌",
+      "visible_trans": "辰午申",
+      "candidate_trans": "辰午申",
+      "guide_trans": "辰午申",
+      "read_status": "SEE_PINNED_SOURCE",
+      "calendar_tests": [],
+      "calendar_status": "NOT_IN_PRIOR_MONTH_BOUND_TESTS",
+      "flags": [],
+      "source": "study/data/cuiyan-s5-office-memorial-crosswalk-2740-r1.json"
+    },
+    {
+      "profile": "2740-27",
+      "narrative": "2740-27",
+      "line": [
+        378,
+        390
+      ],
+      "title_raw_or_components": "丁丑八月|壬寅|卯|已",
+      "visible_trans": "辰午申",
+      "candidate_trans": "辰午申",
+      "guide_trans": "辰午申",
+      "read_status": "SEE_PINNED_SOURCE",
+      "calendar_tests": [],
+      "calendar_status": "NOT_IN_PRIOR_MONTH_BOUND_TESTS",
+      "flags": [
+        "raw_invalid_generals"
+      ],
+      "source": "study/data/cuiyan-s5-office-memorial-crosswalk-2740-r1.json"
+    },
+    {
+      "profile": "2741-01",
+      "narrative": "2741-01",
+      "line": [
+        392,
+        404
+      ],
+      "title_raw_or_components": "己巳二乙己巳时戌将",
+      "visible_trans": "寅未子",
+      "candidate_trans": "寅未子",
+      "guide_trans": "寅未子",
+      "read_status": "exact",
+      "calendar_tests": [
+        [
+          "CONDITIONAL",
+          "1629-03-13"
+        ]
+      ],
+      "calendar_status": "TESTED_CONDITIONAL_BOUNDS",
+      "flags": [],
+      "source": "study/data/cuiyan-s5-commission-exam-crosswalk-2741-r1.json"
+    },
+    {
+      "profile": "2741-02",
+      "narrative": "2741-02",
+      "line": [
+        406,
+        419
+      ],
+      "title_raw_or_components": "辛卯二戊午时亥将",
+      "visible_trans": "己戌卯",
+      "candidate_trans": "巳戌卯",
+      "guide_trans": "巳戌卯",
+      "read_status": "glyph",
+      "calendar_tests": [
+        [
+          "CONDITIONAL",
+          "1651-03-01"
+        ]
+      ],
+      "calendar_status": "TESTED_CONDITIONAL_BOUNDS",
+      "flags": [],
+      "source": "study/data/cuiyan-s5-commission-exam-crosswalk-2741-r1.json"
+    },
+    {
+      "profile": "2741-03",
+      "narrative": "2741-03",
+      "line": [
+        421,
+        433
+      ],
+      "title_raw_or_components": "癸酉七辛卯寅时午将",
+      "visible_trans": "亥卯",
+      "candidate_trans": "未亥卯",
+      "guide_trans": "未亥卯",
+      "read_status": "partial",
+      "calendar_tests": [
+        [
+          "CONDITIONAL",
+          "1633-08-05"
+        ]
+      ],
+      "calendar_status": "TESTED_CONDITIONAL_BOUNDS",
+      "flags": [
+        "S_FIXED_TRAN_VARIANT",
+        "GUIDE_FIXED_TRAN_VARIANT"
+      ],
+      "source": "study/data/cuiyan-s5-commission-exam-crosswalk-2741-r1.json"
+    },
+    {
+      "profile": "2741-04",
+      "narrative": "2741-04",
+      "line": [
+        435,
+        447
+      ],
+      "title_raw_or_components": "丁丑正月己巳巳时子将",
+      "visible_trans": "酉辰亥",
+      "candidate_trans": "酉辰亥",
+      "guide_trans": "酉辰亥",
+      "read_status": "exact",
+      "calendar_tests": [
+        [
+          "CONDITIONAL",
+          "1637-02-23"
+        ]
+      ],
+      "calendar_status": "TESTED_CONDITIONAL_BOUNDS",
+      "flags": [],
+      "source": "study/data/cuiyan-s5-commission-exam-crosswalk-2741-r1.json"
+    },
+    {
+      "profile": "2741-05",
+      "narrative": "2741-05",
+      "line": [
+        449,
+        460
+      ],
+      "title_raw_or_components": "丁丑二月乙未日戌时亥将",
+      "visible_trans": "酉戌亥",
+      "candidate_trans": "酉戌亥",
+      "guide_trans": "酉戌亥",
+      "read_status": "exact",
+      "calendar_tests": [
+        [
+          "CONDITIONAL",
+          "1637-03-21"
+        ]
+      ],
+      "calendar_status": "TESTED_CONDITIONAL_BOUNDS",
+      "flags": [],
+      "source": "study/data/cuiyan-s5-commission-exam-crosswalk-2741-r1.json"
+    },
+    {
+      "profile": "2741-06",
+      "narrative": "2741-06",
+      "line": [
+        462,
+        474
+      ],
+      "title_raw_or_components": "丁丑二巳时亥将",
+      "visible_trans": "戌辰戌",
+      "candidate_trans": "戌辰戌",
+      "guide_trans": "戌辰戌",
+      "read_status": "exact",
+      "calendar_tests": [
+        [
+          "CONDITIONAL",
+          "1637-03-21"
+        ]
+      ],
+      "calendar_status": "TESTED_CONDITIONAL_BOUNDS",
+      "flags": [],
+      "source": "study/data/cuiyan-s5-commission-exam-crosswalk-2741-r1.json"
+    },
+    {
+      "profile": "2741-07",
+      "narrative": "2741-07",
+      "line": [
+        476,
+        488
+      ],
+      "title_raw_or_components": "丁丑癸未午时戌将",
+      "visible_trans": "酉丑",
+      "candidate_trans": "酉丑巳",
+      "guide_trans": "酉丑巳",
+      "read_status": "partial",
+      "calendar_tests": [
+        [
+          "CONDITIONAL",
+          "1637-03-09"
+        ]
+      ],
+      "calendar_status": "TESTED_CONDITIONAL_BOUNDS",
+      "flags": [],
+      "source": "study/data/cuiyan-s5-commission-exam-crosswalk-2741-r1.json"
+    },
+    {
+      "profile": "2741-08",
+      "narrative": "2741-08",
+      "line": [
+        490,
+        499
+      ],
+      "title_raw_or_components": "癸未二月乙丑卯时亥将",
+      "visible_trans": "己丑酉",
+      "candidate_trans": "巳丑酉",
+      "guide_trans": "巳丑酉",
+      "read_status": "glyph",
+      "calendar_tests": [
+        [
+          "CONDITIONAL",
+          "1643-03-20"
+        ]
+      ],
+      "calendar_status": "TESTED_CONDITIONAL_BOUNDS",
+      "flags": [],
+      "source": "study/data/cuiyan-s5-commission-exam-crosswalk-2741-r1.json"
+    },
+    {
+      "profile": "2741-09a",
+      "narrative": "2741-09",
+      "line": [
+        501,
+        513
+      ],
+      "title_raw_or_components": "戊子八月丙辰辰时辰将",
+      "visible_trans": "巳申寅",
+      "candidate_trans": "巳申寅",
+      "guide_trans": "巳申寅",
+      "read_status": "exact",
+      "calendar_tests": [
+        [
+          "CONDITIONAL",
+          "1648-10-10"
+        ]
+      ],
+      "calendar_status": "TESTED_CONDITIONAL_BOUNDS",
+      "flags": [],
+      "source": "study/data/cuiyan-s5-commission-exam-crosswalk-2741-r1.json"
+    },
+    {
+      "profile": "2741-09b",
+      "narrative": "2741-09",
+      "line": [
+        501,
+        513
+      ],
+      "title_raw_or_components": "戊子八月丙辰酉时辰将",
+      "visible_trans": "午丑申",
+      "candidate_trans": "午丑申",
+      "guide_trans": "子未寅",
+      "read_status": "variant",
+      "calendar_tests": [
+        [
+          "CONDITIONAL",
+          "1648-10-10"
+        ]
+      ],
+      "calendar_status": "TESTED_CONDITIONAL_BOUNDS",
+      "flags": [
+        "GUIDE_FIXED_TRAN_VARIANT"
+      ],
+      "source": "study/data/cuiyan-s5-commission-exam-crosswalk-2741-r1.json"
+    },
+    {
+      "profile": "2741-10",
+      "narrative": "2741-10",
+      "line": [
+        515,
+        527
+      ],
+      "title_raw_or_components": "庚寅七甲申寅时已将",
+      "visible_trans": "申亥寅",
+      "candidate_trans": "申亥寅",
+      "guide_trans": "申亥寅",
+      "read_status": "exact",
+      "calendar_tests": [
+        [
+          "CONDITIONAL",
+          null
+        ]
+      ],
+      "calendar_status": "TESTED_CONDITIONAL_BOUNDS",
+      "flags": [],
+      "source": "study/data/cuiyan-s5-commission-exam-crosswalk-2741-r1.json"
+    },
+    {
+      "profile": "2742-01",
+      "narrative": "2742-01",
+      "line": [
+        529,
+        538
+      ],
+      "title_raw_or_components": "己丑五月癸酉酉时申将",
+      "visible_trans": "未午巳",
+      "candidate_trans": "未午巳",
+      "guide_trans": "未午巳",
+      "read_status": "exact",
+      "calendar_tests": [
+        [
+          "Guide",
+          "1649-06-24"
+        ]
+      ],
+      "calendar_status": "TESTED_CONDITIONAL_BOUNDS",
+      "flags": [],
+      "source": "study/data/cuiyan-s5-family-travel-crosswalk-2742-r1.json"
+    },
+    {
+      "profile": "2742-02",
+      "narrative": "2742-02",
+      "line": [
+        540,
+        552
+      ],
+      "title_raw_or_components": "甲子四月癸卯午时申将",
+      "visible_trans": "未酉亥",
+      "candidate_trans": "未酉亥",
+      "guide_trans": "未酉亥",
+      "read_status": "exact",
+      "calendar_tests": [
+        [
+          "Guide",
+          "1624-06-05"
+        ]
+      ],
+      "calendar_status": "TESTED_CONDITIONAL_BOUNDS",
+      "flags": [],
+      "source": "study/data/cuiyan-s5-family-travel-crosswalk-2742-r1.json"
+    },
+    {
+      "profile": "2742-03",
+      "narrative": "2742-03",
+      "line": [
+        554,
+        566
+      ],
+      "title_raw_or_components": "丁丑十癸丑酉时卯将",
+      "visible_trans": "未丑未",
+      "candidate_trans": "未丑未",
+      "guide_trans": "未丑未",
+      "read_status": "exact",
+      "calendar_tests": [
+        [
+          "Guide",
+          "1637-12-04"
+        ]
+      ],
+      "calendar_status": "TESTED_CONDITIONAL_BOUNDS",
+      "flags": [],
+      "source": "study/data/cuiyan-s5-family-travel-crosswalk-2742-r1.json"
+    },
+    {
+      "profile": "2742-04",
+      "narrative": "2742-04",
+      "line": [
+        566,
+        577
+      ],
+      "title_raw_or_components": "庚辰二辛卯戌时戌将",
+      "visible_trans": "卯子午",
+      "candidate_trans": "卯子午",
+      "guide_trans": "卯子卯",
+      "read_status": "variant",
+      "calendar_tests": [
+        [
+          "Guide",
+          "1640-04-30"
+        ],
+        [
+          "S",
+          null
+        ]
+      ],
+      "calendar_status": "TESTED_CONDITIONAL_BOUNDS",
+      "flags": [
+        "GUIDE_FIXED_TRAN_VARIANT"
+      ],
+      "source": "study/data/cuiyan-s5-family-travel-crosswalk-2742-r1.json"
+    },
+    {
+      "profile": "2742-05",
+      "narrative": "2742-05",
+      "line": [
+        579,
+        591
+      ],
+      "title_raw_or_components": "巳丑二辛丑亥时戌将",
+      "visible_trans": "子亥戌",
+      "candidate_trans": "子亥戌",
+      "guide_trans": "子亥戌",
+      "read_status": "exact",
+      "calendar_tests": [
+        [
+          "Guide",
+          "1649-03-24"
+        ]
+      ],
+      "calendar_status": "TESTED_CONDITIONAL_BOUNDS",
+      "flags": [],
+      "source": "study/data/cuiyan-s5-family-travel-crosswalk-2742-r1.json"
+    },
+    {
+      "profile": "2742-06",
+      "narrative": "2742-06",
+      "line": [
+        593,
+        605
+      ],
+      "title_raw_or_components": "甲申五月乙未未时申将",
+      "visible_trans": "酉戌亥",
+      "candidate_trans": "酉戌亥",
+      "guide_trans": "酉戌亥",
+      "read_status": "exact",
+      "calendar_tests": [
+        [
+          "Guide",
+          "1644-06-12"
+        ]
+      ],
+      "calendar_status": "TESTED_CONDITIONAL_BOUNDS",
+      "flags": [],
+      "source": "study/data/cuiyan-s5-family-travel-crosswalk-2742-r1.json"
+    },
+    {
+      "profile": "2742-07",
+      "narrative": "2742-07",
+      "line": [
+        607,
+        614
+      ],
+      "title_raw_or_components": "乙酉四癸亥午时酉将",
+      "visible_trans": "辰未戌",
+      "candidate_trans": "辰未戌",
+      "guide_trans": "辰未戌",
+      "read_status": "exact",
+      "calendar_tests": [
+        [
+          "Guide",
+          "1645-05-06"
+        ]
+      ],
+      "calendar_status": "TESTED_CONDITIONAL_BOUNDS",
+      "flags": [],
+      "source": "study/data/cuiyan-s5-family-travel-crosswalk-2742-r1.json"
+    },
+    {
+      "profile": "2742-08",
+      "narrative": "2742-08",
+      "line": [
+        616,
+        628
+      ],
+      "title_raw_or_components": "甲申二乙丑申时亥将",
+      "visible_trans": "未戌丑",
+      "candidate_trans": "未戌丑",
+      "guide_trans": "未戌丑",
+      "read_status": "exact",
+      "calendar_tests": [
+        [
+          "Guide",
+          "1644-03-14"
+        ]
+      ],
+      "calendar_status": "TESTED_CONDITIONAL_BOUNDS",
+      "flags": [],
+      "source": "study/data/cuiyan-s5-family-travel-crosswalk-2742-r1.json"
+    },
+    {
+      "profile": "2742-09",
+      "narrative": "2742-09",
+      "line": [
+        630,
+        642
+      ],
+      "title_raw_or_components": "庚寅五庚申丑时申将",
+      "visible_trans": "戌己子",
+      "candidate_trans": "戌巳子",
+      "guide_trans": "戌巳子",
+      "read_status": "glyph_candidate",
+      "calendar_tests": [
+        [
+          "Guide",
+          "1650-06-06"
+        ]
+      ],
+      "calendar_status": "TESTED_CONDITIONAL_BOUNDS",
+      "flags": [],
+      "source": "study/data/cuiyan-s5-family-travel-crosswalk-2742-r1.json"
+    },
+    {
+      "profile": "2742-10",
+      "narrative": "2742-10",
+      "line": [
+        644,
+        653
+      ],
+      "title_raw_or_components": "戊辰十一月壬戌己时寅将",
+      "visible_trans": "己寅亥",
+      "candidate_trans": "巳寅亥",
+      "guide_trans": "巳寅亥",
+      "read_status": "glyph_candidate",
+      "calendar_tests": [
+        [
+          "Guide",
+          "1628-11-30"
+        ]
+      ],
+      "calendar_status": "TESTED_CONDITIONAL_BOUNDS",
+      "flags": [],
+      "source": "study/data/cuiyan-s5-family-travel-crosswalk-2742-r1.json"
+    },
+    {
+      "profile": "2742-11",
+      "narrative": "2742-11",
+      "line": [
+        655,
+        669
+      ],
+      "title_raw_or_components": "庚寅二月癸卯子时戌将",
+      "visible_trans": "丑亥酉",
+      "candidate_trans": "丑亥酉",
+      "guide_trans": "丑亥酉",
+      "read_status": "exact",
+      "calendar_tests": [
+        [
+          "Guide",
+          "1650-03-21"
+        ]
+      ],
+      "calendar_status": "TESTED_CONDITIONAL_BOUNDS",
+      "flags": [
+        "S_FIXED_TRAN_VARIANT",
+        "GUIDE_FIXED_TRAN_VARIANT"
+      ],
+      "source": "study/data/cuiyan-s5-family-travel-crosswalk-2742-r1.json"
+    },
+    {
+      "profile": "2742-12",
+      "narrative": "2742-12",
+      "line": [
+        671,
+        685
+      ],
+      "title_raw_or_components": "庚寅七月丁丑巳时午将",
+      "visible_trans": "申酉戌",
+      "candidate_trans": "申酉戌",
+      "guide_trans": "申酉戌",
+      "read_status": "exact",
+      "calendar_tests": [
+        [
+          "Guide",
+          "1650-08-22"
+        ]
+      ],
+      "calendar_status": "TESTED_CONDITIONAL_BOUNDS",
+      "flags": [],
+      "source": "study/data/cuiyan-s5-family-travel-crosswalk-2742-r1.json"
+    },
+    {
+      "profile": "2743-D01",
+      "narrative": "2743-D01",
+      "line": [
+        687,
+        700
+      ],
+      "title_raw_or_components": "乙丑十月辛亥午时卯将",
+      "visible_trans": "己寅亥",
+      "candidate_trans": "巳寅亥",
+      "guide_trans": "巳寅亥",
+      "read_status": "glyph",
+      "calendar_tests": [
+        [
+          "S",
+          null
+        ]
+      ],
+      "calendar_status": "TESTED_CONDITIONAL_BOUNDS",
+      "flags": [],
+      "source": "study/data/cuiyan-s5-disease-litigation-crosswalk-2743-r1.json"
+    },
+    {
+      "profile": "2743-D02",
+      "narrative": "2743-D02",
+      "line": [
+        700,
+        706
+      ],
+      "title_raw_or_components": "乙酉正己亥巳时子将",
+      "visible_trans": "午丑申",
+      "candidate_trans": "午丑申",
+      "guide_trans": "午丑申",
+      "read_status": "exact",
+      "calendar_tests": [
+        [
+          "S",
+          "1645-02-11"
+        ]
+      ],
+      "calendar_status": "TESTED_CONDITIONAL_BOUNDS",
+      "flags": [],
+      "source": "study/data/cuiyan-s5-disease-litigation-crosswalk-2743-r1.json"
+    },
+    {
+      "profile": "2743-D03",
+      "narrative": "2743-D03",
+      "line": [
+        706,
+        718
+      ],
+      "title_raw_or_components": "己丑八月乙未卯时辰将",
+      "visible_trans": "酉戌亥",
+      "candidate_trans": "酉戌亥",
+      "guide_trans": "酉戌亥",
+      "read_status": "exact",
+      "calendar_tests": [
+        [
+          "S",
+          "1649-09-14"
+        ],
+        [
+          "Guide",
+          "1649-09-14"
+        ]
+      ],
+      "calendar_status": "TESTED_CONDITIONAL_BOUNDS",
+      "flags": [],
+      "source": "study/data/cuiyan-s5-disease-litigation-crosswalk-2743-r1.json"
+    },
+    {
+      "profile": "2743-D04",
+      "narrative": "2743-D04",
+      "line": [
+        718,
+        729
+      ],
+      "title_raw_or_components": "辛卯二丁未卯时戌将",
+      "visible_trans": "酉辰亥",
+      "candidate_trans": "酉辰亥",
+      "guide_trans": "酉辰亥",
+      "read_status": "exact",
+      "calendar_tests": [
+        [
+          "S-Qing",
+          "1651-03-20"
+        ],
+        [
+          "S-SouthernMing",
+          null
+        ]
+      ],
+      "calendar_status": "TESTED_CONDITIONAL_BOUNDS",
+      "flags": [],
+      "source": "study/data/cuiyan-s5-disease-litigation-crosswalk-2743-r1.json"
+    },
+    {
+      "profile": "2743-J01",
+      "narrative": "2743-J01",
+      "line": [
+        731,
+        739
+      ],
+      "title_raw_or_components": "辛未四月丙辰日午时酉将",
+      "visible_trans": "申亥寅",
+      "candidate_trans": "申亥寅",
+      "guide_trans": "申亥寅",
+      "read_status": "exact",
+      "calendar_tests": [
+        [
+          "S",
+          "1631-05-13"
+        ]
+      ],
+      "calendar_status": "TESTED_CONDITIONAL_BOUNDS",
+      "flags": [],
+      "source": "study/data/cuiyan-s5-disease-litigation-crosswalk-2743-r1.json"
+    },
+    {
+      "profile": "2743-J02",
+      "narrative": "2743-J02",
+      "line": [
+        741,
+        755
+      ],
+      "title_raw_or_components": "辛未四月癸亥午时酉将",
+      "visible_trans": "辰未戌",
+      "candidate_trans": "辰未戌",
+      "guide_trans": "辰未戌",
+      "read_status": "exact",
+      "calendar_tests": [
+        [
+          "S",
+          "1631-05-20"
+        ]
+      ],
+      "calendar_status": "TESTED_CONDITIONAL_BOUNDS",
+      "flags": [],
+      "source": "study/data/cuiyan-s5-disease-litigation-crosswalk-2743-r1.json"
+    },
+    {
+      "profile": "2743-J03",
+      "narrative": "2743-J03",
+      "line": [
+        757,
+        764
+      ],
+      "title_raw_or_components": "丙子二月乙酉己时戌将",
+      "visible_trans": "未子",
+      "candidate_trans": "未子巳",
+      "guide_trans": "未子巳",
+      "read_status": "partial",
+      "calendar_tests": [
+        [
+          "S",
+          "1636-03-16"
+        ]
+      ],
+      "calendar_status": "TESTED_CONDITIONAL_BOUNDS",
+      "flags": [],
+      "source": "study/data/cuiyan-s5-disease-litigation-crosswalk-2743-r1.json"
+    },
+    {
+      "profile": "2743-J04",
+      "narrative": "2743-J04",
+      "line": [
+        766,
+        778
+      ],
+      "title_raw_or_components": "丙子三乙未卯时戌将",
+      "visible_trans": "午丑申",
+      "candidate_trans": "午丑申",
+      "guide_trans": "午丑申",
+      "read_status": "exact",
+      "calendar_tests": [
+        [
+          "S",
+          null
+        ],
+        [
+          "Guide-secondary",
+          "1636-03-26"
+        ]
+      ],
+      "calendar_status": "TESTED_CONDITIONAL_BOUNDS",
+      "flags": [],
+      "source": "study/data/cuiyan-s5-disease-litigation-crosswalk-2743-r1.json"
+    },
+    {
+      "profile": "2743-J05",
+      "narrative": "2743-J05",
+      "line": [
+        780,
+        796
+      ],
+      "title_raw_or_components": "丙子三月己酉卯时戌将",
+      "visible_trans": "亥午丑",
+      "candidate_trans": "亥午丑",
+      "guide_trans": "亥午丑",
+      "read_status": "exact",
+      "calendar_tests": [
+        [
+          "S",
+          "1636-04-09"
+        ]
+      ],
+      "calendar_status": "TESTED_CONDITIONAL_BOUNDS",
+      "flags": [],
+      "source": "study/data/cuiyan-s5-disease-litigation-crosswalk-2743-r1.json"
+    },
+    {
+      "profile": "2743-J06",
+      "narrative": "2743-J06",
+      "line": [
+        797,
+        807
+      ],
+      "title_raw_or_components": "丁丑正月癸未日卯时子将",
+      "visible_trans": "戌未辰",
+      "candidate_trans": "戌未辰",
+      "guide_trans": "戌未辰",
+      "read_status": "exact",
+      "calendar_tests": [
+        [
+          "S",
+          null
+        ],
+        [
+          "Guide-diagram",
+          "1638-01-03"
+        ],
+        [
+          "Guide-literal-title",
+          "1638-01-07"
+        ]
+      ],
+      "calendar_status": "TESTED_CONDITIONAL_BOUNDS",
+      "flags": [],
+      "source": "study/data/cuiyan-s5-disease-litigation-crosswalk-2743-r1.json"
+    },
+    {
+      "profile": "2743-J07",
+      "narrative": "2743-J07",
+      "line": [
+        809,
+        821
+      ],
+      "title_raw_or_components": "丁丑五月甲子巳时申将",
+      "visible_trans": "申亥寅",
+      "candidate_trans": "申亥寅",
+      "guide_trans": "申亥寅",
+      "read_status": "exact",
+      "calendar_tests": [
+        [
+          "S",
+          null
+        ],
+        [
+          "adjacent-leap4",
+          "1637-06-18"
+        ]
+      ],
+      "calendar_status": "TESTED_CONDITIONAL_BOUNDS",
+      "flags": [],
+      "source": "study/data/cuiyan-s5-disease-litigation-crosswalk-2743-r1.json"
+    },
+    {
+      "profile": "2743-J08",
+      "narrative": "2743-J08",
+      "line": [
+        823,
+        834
+      ],
+      "title_raw_or_components": "七月丁丑丁亥日辰时已将",
+      "visible_trans": "申酉戌",
+      "candidate_trans": "申酉戌",
+      "guide_trans": "申酉戌",
+      "read_status": "exact",
+      "calendar_tests": [
+        [
+          "S",
+          "1637-09-09"
+        ]
+      ],
+      "calendar_status": "TESTED_CONDITIONAL_BOUNDS",
+      "flags": [],
+      "source": "study/data/cuiyan-s5-disease-litigation-crosswalk-2743-r1.json"
+    },
+    {
+      "profile": "2743-J09",
+      "narrative": "2743-J09",
+      "line": [
+        836,
+        848
+      ],
+      "title_raw_or_components": "壬午七甲午午时已将",
+      "visible_trans": "子戌",
+      "candidate_trans": "子亥戌",
+      "guide_trans": "子亥戌",
+      "read_status": "partial",
+      "calendar_tests": [
+        [
+          "S",
+          "1642-08-21"
+        ]
+      ],
+      "calendar_status": "TESTED_CONDITIONAL_BOUNDS",
+      "flags": [],
+      "source": "study/data/cuiyan-s5-disease-litigation-crosswalk-2743-r1.json"
+    },
+    {
+      "profile": "2743-J10",
+      "narrative": "2743-J10",
+      "line": [
+        850,
+        862
+      ],
+      "title_raw_or_components": "癸未九丁未未时辰将",
+      "visible_trans": "亥辰辰",
+      "candidate_trans": "亥辰辰",
+      "guide_trans": "亥辰辰",
+      "read_status": "exact",
+      "calendar_tests": [
+        [
+          "S",
+          "1643-10-28"
+        ],
+        [
+          "Guide",
+          "1643-08-29"
+        ]
+      ],
+      "calendar_status": "TESTED_CONDITIONAL_BOUNDS",
+      "flags": [],
+      "source": "study/data/cuiyan-s5-disease-litigation-crosswalk-2743-r1.json"
+    },
+    {
+      "profile": "2744-01",
+      "narrative": "2744-01",
+      "line": [
+        864,
+        875
+      ],
+      "title_raw_or_components": "甲午五月己丑午时申将",
+      "visible_trans": "卯巳未",
+      "candidate_trans": "卯巳未",
+      "guide_trans": "卯巳未",
+      "read_status": "exact",
+      "calendar_tests": [
+        [
+          "S_literal_1654",
+          null
+        ],
+        [
+          "Guide_literal_1644",
+          null
+        ],
+        [
+          "combined_candidate_1644",
+          "1644-06-06"
+        ]
+      ],
+      "calendar_status": "TESTED_CONDITIONAL_BOUNDS",
+      "flags": [],
+      "source": "study/data/cuiyan-s5-remainder-crosswalk-2744-r1.json"
+    },
+    {
+      "profile": "2744-02",
+      "narrative": "2744-02",
+      "line": [
+        877,
+        889
+      ],
+      "title_raw_or_components": "己丑三月乙丑亥时戌将",
+      "visible_trans": "亥戌",
+      "candidate_trans": "子亥戌",
+      "guide_trans": "子亥戌",
+      "read_status": "partial",
+      "calendar_tests": [
+        [
+          "shared_candidate",
+          "1649-04-17"
+        ]
+      ],
+      "calendar_status": "TESTED_CONDITIONAL_BOUNDS",
+      "flags": [],
+      "source": "study/data/cuiyan-s5-remainder-crosswalk-2744-r1.json"
+    },
+    {
+      "profile": "2744-03",
+      "narrative": "2744-03",
+      "line": [
+        891,
+        902
+      ],
+      "title_raw_or_components": "己丑六月乙未亥时未将",
+      "visible_trans": "卯亥未",
+      "candidate_trans": "卯亥未",
+      "guide_trans": "卯亥未",
+      "read_status": "exact",
+      "calendar_tests": [
+        [
+          "S_year_1649",
+          "1649-07-16"
+        ],
+        [
+          "Guide_year_1625",
+          "1625-07-22"
+        ]
+      ],
+      "calendar_status": "TESTED_CONDITIONAL_BOUNDS",
+      "flags": [],
+      "source": "study/data/cuiyan-s5-remainder-crosswalk-2744-r1.json"
+    },
+    {
+      "profile": "2744-04",
+      "narrative": "2744-04",
+      "line": [
+        904,
+        916
+      ],
+      "title_raw_or_components": "丙寅四月丙寅寅时酉将",
+      "visible_trans": "子未寅",
+      "candidate_trans": "子未寅",
+      "guide_trans": "子未寅",
+      "read_status": "exact",
+      "calendar_tests": [
+        [
+          "shared_candidate",
+          null
+        ]
+      ],
+      "calendar_status": "TESTED_CONDITIONAL_BOUNDS",
+      "flags": [],
+      "source": "study/data/cuiyan-s5-remainder-crosswalk-2744-r1.json"
+    },
+    {
+      "profile": "2744-05",
+      "narrative": "2744-05",
+      "line": [
+        918,
+        930
+      ],
+      "title_raw_or_components": "庚寅四酉巳时酉将",
+      "visible_trans": "申子辰",
+      "candidate_trans": "申子辰",
+      "guide_trans": "申子辰",
+      "read_status": "exact",
+      "calendar_tests": [
+        [
+          "Guide_day_candidate",
+          "1650-05-02"
+        ]
+      ],
+      "calendar_status": "TESTED_CONDITIONAL_BOUNDS",
+      "flags": [],
+      "source": "study/data/cuiyan-s5-remainder-crosswalk-2744-r1.json"
+    },
+    {
+      "profile": "2744-06",
+      "narrative": "2744-06",
+      "line": [
+        931,
+        937
+      ],
+      "title_raw_or_components": "庚寅十月癸卯申时卯将",
+      "visible_trans": "卯戌巳",
+      "candidate_trans": "卯戌巳",
+      "guide_trans": "卯戌巳",
+      "read_status": "exact",
+      "calendar_tests": [
+        [
+          "Qing_candidate",
+          "1650-11-16"
+        ],
+        [
+          "SouthernMing_candidate",
+          "1650-11-16"
+        ]
+      ],
+      "calendar_status": "TESTED_CONDITIONAL_BOUNDS",
+      "flags": [],
+      "source": "study/data/cuiyan-s5-remainder-crosswalk-2744-r1.json"
+    },
+    {
+      "profile": "2744-07",
+      "narrative": "2744-07",
+      "line": [
+        939,
+        953
+      ],
+      "title_raw_or_components": "己巳十一丁酉戌时丑将",
+      "visible_trans": "子卯午",
+      "candidate_trans": "子卯午",
+      "guide_trans": "子卯午",
+      "read_status": "exact",
+      "calendar_tests": [
+        [
+          "shared_candidate",
+          "1629-12-30"
+        ]
+      ],
+      "calendar_status": "TESTED_CONDITIONAL_BOUNDS",
+      "flags": [],
+      "source": "study/data/cuiyan-s5-remainder-crosswalk-2744-r1.json"
+    },
+    {
+      "profile": "2744-08",
+      "narrative": "2744-08",
+      "line": [
+        955,
+        966
+      ],
+      "title_raw_or_components": "辛未正戊申未时亥将",
+      "visible_trans": "辰申子",
+      "candidate_trans": "辰申子",
+      "guide_trans": "辰申子",
+      "read_status": "exact",
+      "calendar_tests": [
+        [
+          "shared_candidate",
+          null
+        ]
+      ],
+      "calendar_status": "TESTED_CONDITIONAL_BOUNDS",
+      "flags": [],
+      "source": "study/data/cuiyan-s5-remainder-crosswalk-2744-r1.json"
+    },
+    {
+      "profile": "2744-09",
+      "narrative": "2744-09",
+      "line": [
+        968,
+        976
+      ],
+      "title_raw_or_components": "壬午五丙戌丑时申将",
+      "visible_trans": "子未寅",
+      "candidate_trans": "子未寅",
+      "guide_trans": "子未寅",
+      "read_status": "exact",
+      "calendar_tests": [
+        [
+          "shared_candidate",
+          "1642-06-14"
+        ]
+      ],
+      "calendar_status": "TESTED_CONDITIONAL_BOUNDS",
+      "flags": [],
+      "source": "study/data/cuiyan-s5-remainder-crosswalk-2744-r1.json"
+    },
+    {
+      "profile": "2744-10",
+      "narrative": "2744-10",
+      "line": [
+        978,
+        989
+      ],
+      "title_raw_or_components": "午十己亥未时卯将",
+      "visible_trans": "未卯亥",
+      "candidate_trans": "未卯亥",
+      "guide_trans": "未卯亥",
+      "read_status": "exact",
+      "calendar_tests": [
+        [
+          "Guide_year_candidate",
+          "1642-10-25"
+        ]
+      ],
+      "calendar_status": "TESTED_CONDITIONAL_BOUNDS",
+      "flags": [],
+      "source": "study/data/cuiyan-s5-remainder-crosswalk-2744-r1.json"
+    },
+    {
+      "profile": "2744-11",
+      "narrative": "2744-11",
+      "line": [
+        991,
+        1003
+      ],
+      "title_raw_or_components": "丁丑十二丁酉卯时丑将",
+      "visible_trans": "丑己巳",
+      "candidate_trans": "丑巳巳",
+      "guide_trans": "丑巳巳",
+      "read_status": "glyph",
+      "calendar_tests": [
+        [
+          "shared_candidate",
+          "1638-01-17"
+        ]
+      ],
+      "calendar_status": "TESTED_CONDITIONAL_BOUNDS",
+      "flags": [],
+      "source": "study/data/cuiyan-s5-remainder-crosswalk-2744-r1.json"
+    },
+    {
+      "profile": "2744-12",
+      "narrative": "2744-12",
+      "line": [
+        1005,
+        1013
+      ],
+      "title_raw_or_components": "戊寅三己巳丑时戌将",
+      "visible_trans": "寅亥申",
+      "candidate_trans": "寅亥申",
+      "guide_trans": "寅亥申",
+      "read_status": "exact",
+      "calendar_tests": [
+        [
+          "shared_candidate",
+          "1638-04-19"
+        ]
+      ],
+      "calendar_status": "TESTED_CONDITIONAL_BOUNDS",
+      "flags": [],
+      "source": "study/data/cuiyan-s5-remainder-crosswalk-2744-r1.json"
+    },
+    {
+      "profile": "2744-13",
+      "narrative": "2744-13",
+      "line": [
+        1014,
+        1028
+      ],
+      "title_raw_or_components": "庚寅四月甲寅卯时申将",
+      "visible_trans": "子巳戌",
+      "candidate_trans": "子巳戌",
+      "guide_trans": "子巳戌",
+      "read_status": "exact",
+      "calendar_tests": [
+        [
+          "S_fourth_month",
+          null
+        ],
+        [
+          "Guide_fifth_month",
+          "1650-05-31"
+        ]
+      ],
+      "calendar_status": "TESTED_CONDITIONAL_BOUNDS",
+      "flags": [],
+      "source": "study/data/cuiyan-s5-remainder-crosswalk-2744-r1.json"
+    },
+    {
+      "profile": "2744-14",
+      "narrative": "2744-14",
+      "line": [
+        1030,
+        1042
+      ],
+      "title_raw_or_components": "庚寅五月甲戌未时申将",
+      "visible_trans": "辰巳午",
+      "candidate_trans": "辰巳午",
+      "guide_trans": "辰巳午",
+      "read_status": "exact",
+      "calendar_tests": [
+        [
+          "shared_candidate",
+          "1650-06-20"
+        ]
+      ],
+      "calendar_status": "TESTED_CONDITIONAL_BOUNDS",
+      "flags": [],
+      "source": "study/data/cuiyan-s5-remainder-crosswalk-2744-r1.json"
+    },
+    {
+      "profile": "2744-15",
+      "narrative": "2744-15",
+      "line": [
+        1044,
+        1056
+      ],
+      "title_raw_or_components": "辛未四丙子酉时酉将",
+      "visible_trans": "巳申寅",
+      "candidate_trans": "巳申寅",
+      "guide_trans": "巳申寅",
+      "read_status": "exact",
+      "calendar_tests": [],
+      "calendar_status": "NOT_IN_PRIOR_MONTH_BOUND_TESTS",
+      "flags": [],
+      "source": "study/data/cuiyan-s5-remainder-crosswalk-2744-r1.json"
+    },
+    {
+      "profile": "2744-16",
+      "narrative": "2744-16",
+      "line": [
+        1057,
+        1069
+      ],
+      "title_raw_or_components": "甲申三丙午午时酉将",
+      "visible_trans": "申寅",
+      "candidate_trans": "申亥寅",
+      "guide_trans": "申亥寅",
+      "read_status": "partial",
+      "calendar_tests": [],
+      "calendar_status": "NOT_IN_PRIOR_MONTH_BOUND_TESTS",
+      "flags": [],
+      "source": "study/data/cuiyan-s5-remainder-crosswalk-2744-r1.json"
+    },
+    {
+      "profile": "2744-17",
+      "narrative": "2744-17",
+      "line": [
+        1071,
+        1081
+      ],
+      "title_raw_or_components": "甲申四庚申辰时酉将",
+      "visible_trans": "卯丑丑",
+      "candidate_trans": "卯丑丑",
+      "guide_trans": "卯丑丑",
+      "read_status": "exact",
+      "calendar_tests": [],
+      "calendar_status": "NOT_IN_PRIOR_MONTH_BOUND_TESTS",
+      "flags": [],
+      "source": "study/data/cuiyan-s5-remainder-crosswalk-2744-r1.json"
+    },
+    {
+      "profile": "2744-18",
+      "narrative": "2744-18",
+      "line": [
+        1083,
+        1095
+      ],
+      "title_raw_or_components": "甲申五庚巳时申将",
+      "visible_trans": "午酉",
+      "candidate_trans": "午酉子",
+      "guide_trans": "午酉子",
+      "read_status": "partial",
+      "calendar_tests": [],
+      "calendar_status": "NOT_IN_PRIOR_MONTH_BOUND_TESTS",
+      "flags": [],
+      "source": "study/data/cuiyan-s5-remainder-crosswalk-2744-r1.json"
+    },
+    {
+      "profile": "2744-19",
+      "narrative": "2744-19",
+      "line": [
+        1096,
+        1112
+      ],
+      "title_raw_or_components": "乙酉四辛酉申时酉将",
+      "visible_trans": "亥子丑",
+      "candidate_trans": "亥子丑",
+      "guide_trans": "亥子丑",
+      "read_status": "exact",
+      "calendar_tests": [],
+      "calendar_status": "NOT_IN_PRIOR_MONTH_BOUND_TESTS",
+      "flags": [],
+      "source": "study/data/cuiyan-s5-remainder-crosswalk-2744-r1.json"
+    },
+    {
+      "profile": "2744-20",
+      "narrative": "2744-20",
+      "line": [
+        1114,
+        1126
+      ],
+      "title_raw_or_components": "乙酉四丁丑辰时酉将",
+      "visible_trans": "巳戌卯",
+      "candidate_trans": "巳戌卯",
+      "guide_trans": "巳戌卯",
+      "read_status": "exact",
+      "calendar_tests": [],
+      "calendar_status": "NOT_IN_PRIOR_MONTH_BOUND_TESTS",
+      "flags": [],
+      "source": "study/data/cuiyan-s5-remainder-crosswalk-2744-r1.json"
+    },
+    {
+      "profile": "2744-21",
+      "narrative": "2744-21",
+      "line": [
+        1128,
+        1139
+      ],
+      "title_raw_or_components": "乙酉五月乙酉辰时申将",
+      "visible_trans": "申子辰",
+      "candidate_trans": "申子辰",
+      "guide_trans": "申子辰",
+      "read_status": "exact",
+      "calendar_tests": [],
+      "calendar_status": "NOT_IN_PRIOR_MONTH_BOUND_TESTS",
+      "flags": [],
+      "source": "study/data/cuiyan-s5-remainder-crosswalk-2744-r1.json"
+    },
+    {
+      "profile": "2744-22",
+      "narrative": "2744-22",
+      "line": [
+        1141,
+        1151
+      ],
+      "title_raw_or_components": "戊三乙亥未时亥将",
+      "visible_trans": "未亥卯",
+      "candidate_trans": "未亥卯",
+      "guide_trans": "未亥卯",
+      "read_status": "exact",
+      "calendar_tests": [],
+      "calendar_status": "NOT_IN_PRIOR_MONTH_BOUND_TESTS",
+      "flags": [],
+      "source": "study/data/cuiyan-s5-remainder-crosswalk-2744-r1.json"
+    },
+    {
+      "profile": "2745-01",
+      "narrative": "2745-01",
+      "line": [
+        1153,
+        1167
+      ],
+      "title_raw_or_components": null,
+      "visible_trans": "寅未子",
+      "candidate_trans": "寅未子",
+      "guide_trans": "",
+      "read_status": "SEE_PINNED_SOURCE",
+      "calendar_tests": [
+        [
+          "CONDITIONAL",
+          "1640-12-27"
+        ]
+      ],
+      "calendar_status": "TESTED_CONDITIONAL_BOUNDS",
+      "flags": [
+        "GUIDE_PRIMARY_UNLINKED"
+      ],
+      "source": "study/data/cuiyan-s5-corpus-2745-r1.json",
+      "attribution": [
+        "郭御青",
+        "Hui4064,4071",
+        "题干脱壬；酉/寅与申/丑同D5，昼夜候选不同"
+      ]
+    },
+    {
+      "profile": "2745-02",
+      "narrative": "2745-02",
+      "line": [
+        1169,
+        1180
+      ],
+      "title_raw_or_components": null,
+      "visible_trans": "未亥卯",
+      "candidate_trans": "未亥卯",
+      "guide_trans": "",
+      "read_status": "SEE_PINNED_SOURCE",
+      "calendar_tests": [
+        [
+          "CONDITIONAL",
+          "1642-01-01"
+        ]
+      ],
+      "calendar_status": "TESTED_CONDITIONAL_BOUNDS",
+      "flags": [
+        "GUIDE_PRIMARY_UNLINKED"
+      ],
+      "source": "study/data/cuiyan-s5-corpus-2745-r1.json",
+      "attribution": [
+        "郭御青",
+        "Hui5186,5193",
+        "题干脱壬；Hui丑将酉时"
+      ]
+    },
+    {
+      "profile": "2745-03",
+      "narrative": "2745-03",
+      "line": [
+        1182,
+        1194
+      ],
+      "title_raw_or_components": null,
+      "visible_trans": "卯亥未",
+      "candidate_trans": "卯亥未",
+      "guide_trans": "",
+      "read_status": "SEE_PINNED_SOURCE",
+      "calendar_tests": [
+        [
+          "CONDITIONAL",
+          "1642-01-18"
+        ]
+      ],
+      "calendar_status": "TESTED_CONDITIONAL_BOUNDS",
+      "flags": [
+        "GUIDE_PRIMARY_UNLINKED"
+      ],
+      "source": "study/data/cuiyan-s5-corpus-2745-r1.json",
+      "attribution": [
+        "郭御青",
+        "Hui7228,7235",
+        "巳未疑为己未；S辰时子将/Hui巳时丑将同D8；OFF-30同盘异事"
+      ]
+    },
+    {
+      "profile": "2745-04",
+      "narrative": "2745-04",
+      "line": [
+        1196,
+        1208
+      ],
+      "title_raw_or_components": null,
+      "visible_trans": "酉辰亥",
+      "candidate_trans": "酉辰亥",
+      "guide_trans": "",
+      "read_status": "SEE_PINNED_SOURCE",
+      "calendar_tests": [
+        [
+          "CONDITIONAL",
+          "1642-01-13"
+        ]
+      ],
+      "calendar_status": "TESTED_CONDITIONAL_BOUNDS",
+      "flags": [
+        "GUIDE_PRIMARY_UNLINKED"
+      ],
+      "source": "study/data/cuiyan-s5-corpus-2745-r1.json",
+      "attribution": [
+        "郭御青",
+        "Hui6633,6640",
+        "S十后疑脱，Hui十二月；只作条件历日比较"
+      ]
+    },
+    {
+      "profile": "2745-05",
+      "narrative": "2745-05",
+      "line": [
+        1210,
+        1221
+      ],
+      "title_raw_or_components": null,
+      "visible_trans": "未卯亥",
+      "candidate_trans": "未卯亥",
+      "guide_trans": "",
+      "read_status": "SEE_PINNED_SOURCE",
+      "calendar_tests": [
+        [
+          "CONDITIONAL",
+          "1642-01-14"
+        ]
+      ],
+      "calendar_status": "TESTED_CONDITIONAL_BOUNDS",
+      "flags": [
+        "GUIDE_PRIMARY_UNLINKED"
+      ],
+      "source": "study/data/cuiyan-s5-corpus-2745-r1.json",
+      "attribution": [
+        "郭御青关联候选",
+        "Hui6640附叙",
+        "Hui与04同段连续叙述；S另立课图，独立事件未证"
+      ]
+    },
+    {
+      "profile": "2745-06",
+      "narrative": "2745-06",
+      "line": [
+        1223,
+        1235
+      ],
+      "title_raw_or_components": null,
+      "visible_trans": "戌午寅",
+      "candidate_trans": "戌午寅",
+      "guide_trans": "",
+      "read_status": "SEE_PINNED_SOURCE",
+      "calendar_tests": [
+        [
+          "CONDITIONAL",
+          "1642-02-06"
+        ]
+      ],
+      "calendar_status": "TESTED_CONDITIONAL_BOUNDS",
+      "flags": [
+        "GUIDE_PRIMARY_UNLINKED"
+      ],
+      "source": "study/data/cuiyan-s5-corpus-2745-r1.json",
+      "attribution": [
+        "郭御青",
+        "Hui1496,1499",
+        "同叙事，异本非独立事前证明"
+      ]
+    },
+    {
+      "profile": "2745-07",
+      "narrative": "2745-07",
+      "line": [
+        1237,
+        1251
+      ],
+      "title_raw_or_components": null,
+      "visible_trans": "午未申",
+      "candidate_trans": "午未申",
+      "guide_trans": "午未申",
+      "read_status": "SEE_PINNED_SOURCE",
+      "calendar_tests": [
+        [
+          "CONDITIONAL",
+          "1651-10-20"
+        ]
+      ],
+      "calendar_status": "TESTED_CONDITIONAL_BOUNDS",
+      "flags": [],
+      "source": "study/data/cuiyan-s5-corpus-2745-r1.json",
+      "attribution": [
+        "庄公远",
+        "Guide0777原印署公远",
+        "S第一人称未署名；Guide题面署名支持"
+      ]
+    },
+    {
+      "profile": "2745-08",
+      "narrative": "2745-08",
+      "line": [
+        1253,
+        1264
+      ],
+      "title_raw_or_components": null,
+      "visible_trans": "未子",
+      "candidate_trans": "未子巳",
+      "guide_trans": "未子巳",
+      "read_status": "SEE_PINNED_SOURCE",
+      "calendar_tests": [
+        [
+          "CONDITIONAL",
+          "1641-02-18"
+        ]
+      ],
+      "calendar_status": "TESTED_CONDITIONAL_BOUNDS",
+      "flags": [],
+      "source": "study/data/cuiyan-s5-corpus-2745-r1.json",
+      "attribution": [
+        "程翔云为占者，断者异读",
+        "Guide0788；Hui2760题名，2768陈公献曰",
+        "不把Hui断者标签和Guide题名无条件合并；S末传不全"
+      ]
+    },
+    {
+      "profile": "2745-09",
+      "narrative": "2745-09",
+      "line": [
+        1266,
+        1280
+      ],
+      "title_raw_or_components": null,
+      "visible_trans": "午戌寅",
+      "candidate_trans": "午戌寅",
+      "guide_trans": "午戌寅",
+      "read_status": "SEE_PINNED_SOURCE",
+      "calendar_tests": [
+        [
+          "CONDITIONAL",
+          null
+        ]
+      ],
+      "calendar_status": "TESTED_CONDITIONAL_BOUNDS",
+      "flags": [],
+      "source": "study/data/cuiyan-s5-corpus-2745-r1.json",
+      "attribution": [
+        "程翔云",
+        "Guide0771原印署翔云；Hui3289,3296",
+        "原题农历正月缺丁亥，节月候选不改原字"
+      ]
+    }
+  ],
+  "S_batch_counts": [
+    [
+      2740,
+      8,
+      5,
+      3
+    ],
+    [
+      2741,
+      11,
+      10,
+      1
+    ],
+    [
+      2742,
+      13,
+      12,
+      1
+    ],
+    [
+      2743,
+      21,
+      16,
+      5
+    ],
+    [
+      2744,
+      19,
+      14,
+      5
+    ],
+    [
+      2745,
+      9,
+      8,
+      1
+    ]
+  ],
+  "S_solar_raw_by_batch": [
+    {
+      "session": 2740,
+      "path": "study/data/cuiyan-s5-office-memorial-crosswalk-2740-r1.json",
+      "rows": [
+        [
+          "02-S",
+          "1627-12-08",
+          [
+            255.77192,
+            255.85674
+          ],
+          "寅"
+        ],
+        [
+          "02-adjacent",
+          "1637-12-15",
+          [
+            263.48966,
+            263.57459
+          ],
+          "寅"
+        ],
+        [
+          "05-S",
+          "1631-04-24",
+          [
+            33.31887,
+            33.3998
+          ],
+          "酉"
+        ],
+        [
+          "18-S",
+          "1643-02-22",
+          [
+            333.48859,
+            333.57232
+          ],
+          "亥"
+        ],
+        [
+          "18-Guide",
+          "1623-02-07",
+          [
+            318.22845,
+            318.3127
+          ],
+          "子"
+        ],
+        [
+          "20-Guide",
+          "1648-05-03",
+          [
+            42.98258,
+            43.06311
+          ],
+          "酉"
+        ],
+        [
+          "19-Guide",
+          "1648-07-21",
+          [
+            118.79338,
+            118.87304
+          ],
+          "未"
+        ]
+      ],
+      "scope": "27 probable shared narratives, not new independent events. Controlled title normalization, not original-image restoration. Guide diagram projections and old-table comparison are separate. S21 raw 酉丑 with next OCR line 己巳, S23 申辰, S25 己亥; no invented complete raw transcript. Calendar candidates use historical index dates and conditional modern middle-term mapping; independent prediction evidence not established.",
+      "summary": {
+        "records": 27,
+        "office": 20,
+        "memorial": 7,
+        "projected_match": 27,
+        "exact_transcription": 20,
+        "glyph_candidate": 4,
+        "partial": 3,
+        "old_match": 25,
+        "raw_invalid_days": [
+          "07",
+          "15"
+        ],
+        "raw_invalid_generals": [
+          "11",
+          "15",
+          "27"
+        ],
+        "year_month_difference_or_truncation": [
+          "02",
+          "05",
+          "18",
+          "19",
+          "20"
+        ],
+        "paired_hour_general_difference": [
+          "06"
+        ],
+        "old_variants": [
+          [
+            "18",
+            "未亥卯",
+            "亥卯未"
+          ],
+          [
+            "24",
+            "亥卯未",
+            "亥卯午"
+          ]
+        ]
+      }
+    },
+    {
+      "session": 2741,
+      "path": "study/data/cuiyan-s5-commission-exam-crosswalk-2741-r1.json",
+      "rows": [
+        [
+          "01",
+          "1629-03-13",
+          "巳",
+          [
+            352.70537005,
+            352.78818222
+          ],
+          "亥"
+        ],
+        [
+          "02",
+          "1651-03-01",
+          "午",
+          [
+            340.4851281,
+            340.56852351
+          ],
+          "亥"
+        ],
+        [
+          "03",
+          "1633-08-05",
+          "寅",
+          [
+            132.39736348,
+            132.47733219
+          ],
+          "午"
+        ],
+        [
+          "04",
+          "1637-02-23",
+          "巳",
+          [
+            334.78988501,
+            334.87355638
+          ],
+          "亥"
+        ],
+        [
+          "05",
+          "1637-03-21",
+          "戌",
+          [
+            1.11776874,
+            1.20022549
+          ],
+          "戌"
+        ],
+        [
+          "06",
+          "1637-03-21",
+          "巳",
+          [
+            0.70543117,
+            0.78790584
+          ],
+          "戌"
+        ],
+        [
+          "07",
+          "1637-03-09",
+          "午",
+          [
+            348.87547205,
+            348.95846129
+          ],
+          "亥"
+        ],
+        [
+          "08",
+          "1643-03-20",
+          "卯",
+          [
+            359.09413896,
+            359.17671717
+          ],
+          "亥"
+        ],
+        [
+          "09a",
+          "1648-10-10",
+          "辰",
+          [
+            197.21534794,
+            197.29802414
+          ],
+          "辰"
+        ],
+        [
+          "09b",
+          "1648-10-10",
+          "酉",
+          [
+            197.62877374,
+            197.71147231
+          ],
+          "辰"
+        ],
+        [
+          "10-prev",
+          "1650-06-30",
+          "寅",
+          [
+            97.89862949,
+            97.97808417
+          ],
+          "未"
+        ],
+        [
+          "10-next",
+          "1650-08-29",
+          "寅",
+          [
+            155.41300808,
+            155.4937684
+          ],
+          "巳"
+        ]
+      ],
+      "scope": "Ten shared narrative candidates and eleven projections, not new independent cases. Reconstructed titles and partial visible transcriptions are labeled; no original S manuscript image. Modern UTC+8 middle-term calculation does not reconstruct historical calendar or actual observation. Two independent implementations on pinned historical candidate table, not new nine-gate transmission solver or efficacy testing.",
+      "summary": {
+        "narratives": 10,
+        "profiles": 11,
+        "guide_narrative_links": 10,
+        "exact_visible_vs_guide": 6,
+        "glyph_candidate": 2,
+        "partial": 2,
+        "explicit_variant": 1,
+        "old_S_candidate_match": 10,
+        "old_guide_narrative_match": 9,
+        "date_candidates": 10,
+        "distinct_narratives_with_candidate": 9,
+        "modern_general_match": 5,
+        "modern_general_mismatch": 5,
+        "original_month_conflict": 1,
+        "independent_prediction_pairs": 0
+      }
+    },
+    {
+      "session": 2742,
+      "path": "study/data/cuiyan-s5-family-travel-crosswalk-2742-r1.json",
+      "rows": [
+        [
+          "01",
+          "1649-06-24",
+          "酉",
+          [
+            92.9676226,
+            93.04702239
+          ],
+          "未"
+        ],
+        [
+          "02",
+          "1624-06-05",
+          "午",
+          [
+            74.64776273,
+            74.7273613
+          ],
+          "申"
+        ],
+        [
+          "03",
+          "1637-12-04",
+          "酉",
+          [
+            252.63244752,
+            252.71714862
+          ],
+          "寅"
+        ],
+        [
+          "04",
+          "1640-04-30",
+          "戌",
+          [
+            40.51627909,
+            40.59690442
+          ],
+          "酉"
+        ],
+        [
+          "05",
+          "1649-03-24",
+          "亥",
+          [
+            4.24850522,
+            4.33078391
+          ],
+          "戌"
+        ],
+        [
+          "06",
+          "1644-06-12",
+          "未",
+          [
+            81.57250937,
+            81.65203625
+          ],
+          "申"
+        ],
+        [
+          "07",
+          "1645-05-06",
+          "午",
+          [
+            45.77798023,
+            45.85840111
+          ],
+          "酉"
+        ],
+        [
+          "08",
+          "1644-03-14",
+          "申",
+          [
+            354.30463253,
+            354.38741815
+          ],
+          "亥"
+        ],
+        [
+          "09",
+          "1650-06-06",
+          "丑",
+          [
+            74.92842937,
+            75.00805719
+          ],
+          "申"
+        ],
+        [
+          "10",
+          "1628-11-30",
+          "巳",
+          [
+            248.40788166,
+            248.49254277
+          ],
+          "寅"
+        ],
+        [
+          "11",
+          "1650-03-21",
+          "子",
+          [
+            0.1770267,
+            0.21825821,
+            1.1251332,
+            1.16634499
+          ],
+          "戌"
+        ],
+        [
+          "12",
+          "1650-08-22",
+          "巳",
+          [
+            148.88208406,
+            148.96257883
+          ],
+          "午"
+        ]
+      ],
+      "scope": "Historical textual crosswalk. Date bounds from Guide title candidates and modern calendar tables, not confirmed original dates. S 04 month and transmission differ; S 05 year glyph uncertain. Guide labels and S chapter labels retained separately. Solar endpoints Swiss Ephemeris 2.10.03 Moshier, approximate UTC+8, both Zi intervals. No original image or independent pre/post prediction pair. No real-world clinical, safety or travel advice.",
+      "summary": {
+        "narratives": 12,
+        "guide_links": 12,
+        "unique_guide_archives": 11,
+        "direct_trans_match": 9,
+        "glyph_candidate": 2,
+        "explicit_visible_variant": 1,
+        "old_match_guide": 10,
+        "old_match_S_normalized": 11,
+        "guide_month_candidates": 12,
+        "modern_general_matches_guide_candidates": 9,
+        "modern_general_mismatches": 3,
+        "S_month_conflict": "04",
+        "independent_prediction_pairs": 0,
+        "cumulative_S5_narratives": 49,
+        "cumulative_S5_profiles": 50
+      }
+    },
+    {
+      "session": 2743,
+      "path": "study/data/cuiyan-s5-disease-litigation-crosswalk-2743-r1.json",
+      "rows": [
+        [
+          "D02",
+          "S",
+          "1645-02-11",
+          "巳",
+          [
+            322.76183706,
+            322.84591171
+          ],
+          "子"
+        ],
+        [
+          "D03",
+          "S",
+          "1649-09-14",
+          "卯",
+          [
+            171.29838746,
+            171.37982218
+          ],
+          "巳"
+        ],
+        [
+          "D03",
+          "Guide",
+          "1649-09-14",
+          "巳",
+          [
+            171.4612601,
+            171.54270122
+          ],
+          "巳"
+        ],
+        [
+          "D04",
+          "S-Qing",
+          "1651-03-20",
+          "卯",
+          [
+            359.15343358,
+            359.23600433
+          ],
+          "亥"
+        ],
+        [
+          "J01",
+          "S",
+          "1631-05-13",
+          "午",
+          [
+            51.93061146,
+            52.01079531
+          ],
+          "酉"
+        ],
+        [
+          "J02",
+          "S",
+          "1631-05-20",
+          "午",
+          [
+            58.65720464,
+            58.73719001
+          ],
+          "酉"
+        ],
+        [
+          "J03",
+          "S",
+          "1636-03-16",
+          "巳",
+          [
+            355.98764237,
+            356.07031717
+          ],
+          "亥"
+        ],
+        [
+          "J04",
+          "Guide-secondary",
+          "1636-03-26",
+          "卯",
+          [
+            5.71398949,
+            5.79618664
+          ],
+          "戌"
+        ],
+        [
+          "J05",
+          "S",
+          "1636-04-09",
+          "卯",
+          [
+            19.47362073,
+            19.55520708
+          ],
+          "戌"
+        ],
+        [
+          "J06",
+          "Guide-diagram",
+          "1638-01-03",
+          "辰",
+          [
+            282.77324587,
+            282.85817003
+          ],
+          "丑"
+        ],
+        [
+          "J06",
+          "Guide-literal-title",
+          "1638-01-07",
+          "申",
+          [
+            287.18913365,
+            287.27405205
+          ],
+          "丑"
+        ],
+        [
+          "J07",
+          "adjacent-leap4",
+          "1637-06-18",
+          "巳",
+          [
+            86.84120559,
+            86.92068302
+          ],
+          "申"
+        ],
+        [
+          "J08",
+          "S",
+          "1637-09-09",
+          "辰",
+          [
+            166.41070591,
+            166.49190539
+          ],
+          "巳"
+        ],
+        [
+          "J09",
+          "S",
+          "1642-08-21",
+          "午",
+          [
+            147.94313649,
+            148.02360121
+          ],
+          "午"
+        ],
+        [
+          "J10",
+          "S",
+          "1643-10-28",
+          "未",
+          [
+            214.63000466,
+            214.71343864
+          ],
+          "卯"
+        ],
+        [
+          "J10",
+          "Guide",
+          "1643-08-29",
+          "未",
+          [
+            155.53131821,
+            155.61202252
+          ],
+          "巳"
+        ]
+      ],
+      "scope": "Crosswalk of historical texts and symbolic structures only; not real-world clinical or legal judgment. S fields are electronic readings, candidates are marked. No original image restored or independent contemporaneous prediction/outcome pair obtained. Date bounds conditional on chosen years and calendars. Solar longitude via local Swiss Ephemeris 2.10.03 Moshier apparent geocentric Sun with approximate UTC+8 hour endpoints, not original almanac evidence. Guide diagram candidate differs from literal header J06. No identity merge solely by geometry.",
+      "summary": {
+        "primary_narratives": 14,
+        "guide_links": 15,
+        "primary_projections": 14,
+        "direct_visible_trans": 11,
+        "glyph_candidate": 1,
+        "partial": 2,
+        "old_match": 14,
+        "primary_month_candidates": 10,
+        "primary_month_conflicts": 4,
+        "solar_matches_primary_candidates": 5,
+        "solar_mismatches_primary_candidates": 5,
+        "alternative_and_primary_month_bounds": 21,
+        "valid_bounds": 16,
+        "cumulative_primary_narratives": 63,
+        "cumulative_primary_projections": 64,
+        "independent_prediction_pairs": 0
+      }
+    },
+    {
+      "session": 2744,
+      "path": "study/data/cuiyan-s5-remainder-crosswalk-2744-r1.json",
+      "rows": [
+        [
+          "01",
+          "combined_candidate_1644",
+          "1644-06-06",
+          "午",
+          [
+            75.76258598,
+            75.84223417
+          ],
+          [
+            "申"
+          ],
+          "申",
+          true
+        ],
+        [
+          "02",
+          "shared_candidate",
+          "1649-04-17",
+          "亥",
+          [
+            27.78884118,
+            27.87004264
+          ],
+          [
+            "戌"
+          ],
+          "戌",
+          true
+        ],
+        [
+          "03",
+          "S_year_1649",
+          "1649-07-16",
+          "亥",
+          [
+            114.10470053,
+            114.18424665
+          ],
+          [
+            "未"
+          ],
+          "未",
+          true
+        ],
+        [
+          "03",
+          "Guide_year_1625",
+          "1625-07-22",
+          "亥",
+          [
+            119.64591898,
+            119.72553253
+          ],
+          [
+            "未"
+          ],
+          "未",
+          true
+        ],
+        [
+          "05",
+          "Guide_day_candidate",
+          "1650-05-02",
+          "巳",
+          [
+            41.62683179,
+            41.70745795
+          ],
+          [
+            "酉"
+          ],
+          "酉",
+          true
+        ],
+        [
+          "06",
+          "Qing_candidate",
+          "1650-11-16",
+          "申",
+          [
+            234.13169604,
+            234.21592199
+          ],
+          [
+            "卯"
+          ],
+          "卯",
+          true
+        ],
+        [
+          "06",
+          "SouthernMing_candidate",
+          "1650-11-16",
+          "申",
+          [
+            234.13169604,
+            234.21592199
+          ],
+          [
+            "卯"
+          ],
+          "卯",
+          true
+        ],
+        [
+          "07",
+          "shared_candidate",
+          "1629-12-30",
+          "戌",
+          [
+            279.13348189,
+            279.21842113
+          ],
+          [
+            "丑"
+          ],
+          "丑",
+          true
+        ],
+        [
+          "09",
+          "shared_candidate",
+          "1642-06-14",
+          "丑",
+          [
+            82.51075121,
+            82.5902261
+          ],
+          [
+            "申"
+          ],
+          "申",
+          true
+        ],
+        [
+          "10",
+          "Guide_year_candidate",
+          "1642-10-25",
+          "未",
+          [
+            211.86894526,
+            211.95232598
+          ],
+          [
+            "卯"
+          ],
+          "卯",
+          true
+        ],
+        [
+          "11",
+          "shared_candidate",
+          "1638-01-17",
+          "卯",
+          [
+            296.95101988,
+            297.03584092
+          ],
+          [
+            "丑"
+          ],
+          "丑",
+          true
+        ],
+        [
+          "12",
+          "shared_candidate",
+          "1638-04-19",
+          "丑",
+          [
+            28.60532881,
+            28.68648617
+          ],
+          [
+            "戌"
+          ],
+          "戌",
+          true
+        ],
+        [
+          "13",
+          "Guide_fifth_month",
+          "1650-05-31",
+          "卯",
+          [
+            69.34961349,
+            69.4293755
+          ],
+          [
+            "申"
+          ],
+          "申",
+          true
+        ],
+        [
+          "14",
+          "shared_candidate",
+          "1650-06-20",
+          "未",
+          [
+            88.76202645,
+            88.8414678
+          ],
+          [
+            "申"
+          ],
+          "申",
+          true
+        ]
+      ],
+      "scope": "Historical textual and bibliographic crosswalk, normalized symbolic projections and bounded calendar arithmetic, not independently verified predictions. Conflict and loss narratives catalogued without operational interpretations, event-time inference or decision rules. Solar endpoints calculated locally with Swiss Ephemeris 2.10.03 Moshier and approximate UTC+8, not ancient almanac certification.",
+      "summary": {
+        "primary_narratives": 22,
+        "guide_links": 22,
+        "projected_four_uppers": 22,
+        "exact_visible_trans": 18,
+        "glyph_candidate": 1,
+        "partial": 3,
+        "old_match": 22,
+        "conditional_month_tests": 19,
+        "valid_bounds": 14,
+        "missing_dates": 5,
+        "solar_match_by_valid_bounds": 14,
+        "distinct_valid_date_hour_pairs": 13,
+        "cumulative_S5_primary_narratives": 85,
+        "cumulative_S5_primary_projections": 86,
+        "cumulative_guide_links": 86,
+        "independent_prediction_pairs": 0
+      }
+    },
+    {
+      "session": 2745,
+      "path": "study/data/cuiyan-s5-corpus-2745-r1.json",
+      "rows": [
+        [
+          "01",
+          "1640-12-27",
+          "酉",
+          [
+            276.33313273,
+            276.41807713
+          ],
+          [
+            "丑"
+          ]
+        ],
+        [
+          "02",
+          "1642-01-01",
+          "酉",
+          [
+            281.1839537,
+            281.26895413
+          ],
+          [
+            "丑"
+          ]
+        ],
+        [
+          "03",
+          "1642-01-18",
+          "辰",
+          [
+            298.0765876,
+            298.16133777
+          ],
+          [
+            "丑"
+          ]
+        ],
+        [
+          "04",
+          "1642-01-13",
+          "午",
+          [
+            293.15864405,
+            293.2434772
+          ],
+          [
+            "丑"
+          ]
+        ],
+        [
+          "05",
+          "1642-01-14",
+          "巳",
+          [
+            294.09172937,
+            294.17654665
+          ],
+          [
+            "丑"
+          ]
+        ],
+        [
+          "06",
+          "1642-02-06",
+          "辰",
+          [
+            317.3587575,
+            317.4430578
+          ],
+          [
+            "子"
+          ]
+        ],
+        [
+          "07",
+          "1651-10-20",
+          "卯",
+          [
+            206.36032373,
+            206.44343594
+          ],
+          [
+            "辰"
+          ]
+        ],
+        [
+          "08",
+          "1641-02-18",
+          "未",
+          [
+            329.96413877,
+            330.0479832
+          ],
+          [
+            "子",
+            "亥"
+          ]
+        ]
+      ],
+      "scope": "94 electronic main narrative units in S5, 95 expanded chart projections, not 94 independent events. Six unmatched main narratives against the pinned Guide index; one has a same-geometry distinct narrative. Five explicit parallel Guo attributions and one linked sequel; probable author boundary at L1153 and L1237, not confirmed manuscript headings. No original-image restoration or independent pre/post prediction pair. Calendar arithmetic and modern solar comparison only, not historical official calendar or practical decisions.",
+      "summary": {
+        "primary_narratives": 94,
+        "projections": 95,
+        "primary_linked_narratives": 88,
+        "unlinked_narratives": 6,
+        "unique_Guide_IDs_including_secondary": 89,
+        "geometry_keys": 87,
+        "S_normalized_fixed_matches": 91,
+        "Guide_fixed_matches": 83,
+        "S_normalized_variants": [
+          [
+            "2740-18",
+            "未亥卯",
+            "亥卯未"
+          ],
+          [
+            "2740-24",
+            "亥卯未",
+            "亥卯午"
+          ],
+          [
+            "2741-03",
+            "未亥卯",
+            "亥卯未"
+          ],
+          [
+            "2742-11",
+            "丑亥酉",
+            "亥酉未"
+          ]
+        ],
+        "Guide_variants": [
+          [
+            "2740-18",
+            "未亥卯",
+            "亥卯未"
+          ],
+          [
+            "2740-24",
+            "亥卯未",
+            "亥卯午"
+          ],
+          [
+            "2741-03",
+            "未亥卯",
+            "亥卯未"
+          ],
+          [
+            "2741-09b",
+            "子未寅",
+            "午丑申"
+          ],
+          [
+            "2742-04",
+            "卯子卯",
+            "卯子午"
+          ],
+          [
+            "2742-11",
+            "丑亥酉",
+            "亥酉未"
+          ]
+        ],
+        "same_geometry_groups": [
+          [
+            "2740-04",
+            "2741-10"
+          ],
+          [
+            "2740-11",
+            "2742-10"
+          ],
+          [
+            "2740-22",
+            "2744-20"
+          ],
+          [
+            "2741-05",
+            "2742-06",
+            "2743-D03"
+          ],
+          [
+            "2742-07",
+            "2743-J02"
+          ],
+          [
+            "2743-J03",
+            "2745-08"
+          ],
+          [
+            "2744-05",
+            "2744-21"
+          ]
+        ]
+      }
+    }
+  ],
+  "M_month_fields": [
+    "id",
+    "start",
+    "end_exclusive",
+    "first_day",
+    "target_day",
+    "month_length",
+    "offset",
+    "date_or_null",
+    "original_month_missing"
+  ],
+  "M_month_tests": [
+    [
+      "O01",
+      "1820-04-13",
+      "1820-05-12",
+      "丁巳",
+      "庚辰",
+      29,
+      23,
+      "1820-05-06",
+      false
+    ],
+    [
+      "O02",
+      "1821-01-04",
+      "1821-02-03",
+      "癸未",
+      "丁未",
+      30,
+      24,
+      "1821-01-28",
+      false
+    ],
+    [
+      "O03",
+      "1821-02-03",
+      "1821-03-04",
+      "癸丑",
+      "丙辰",
+      29,
+      3,
+      "1821-02-06",
+      false
+    ],
+    [
+      "O04",
+      "1821-02-03",
+      "1821-03-04",
+      "癸丑",
+      "丁卯",
+      29,
+      14,
+      "1821-02-17",
+      false
+    ],
+    [
+      "O05",
+      "1821-02-03",
+      "1821-03-04",
+      "癸丑",
+      "丙子",
+      29,
+      23,
+      "1821-02-26",
+      false
+    ],
+    [
+      "O06",
+      "1821-03-04",
+      "1821-04-02",
+      "壬午",
+      "丁亥",
+      29,
+      5,
+      "1821-03-09",
+      false
+    ],
+    [
+      "O07",
+      "1821-09-26",
+      "1821-10-26",
+      "戊申",
+      "己卯",
+      30,
+      31,
+      null,
+      false
+    ],
+    [
+      "O08",
+      "1822-02-22",
+      "1822-03-23",
+      "丁丑",
+      "甲辰",
+      29,
+      27,
+      "1822-03-21",
+      false
+    ],
+    [
+      "O09",
+      "1823-07-08",
+      "1823-08-06",
+      "戊戌",
+      "乙巳",
+      29,
+      7,
+      "1823-07-15",
+      false
+    ],
+    [
+      "O10",
+      "1823-03-13",
+      "1823-04-11",
+      "辛丑",
+      "己亥",
+      29,
+      58,
+      null,
+      false
+    ],
+    [
+      "O11",
+      "1825-05-18",
+      "1825-06-16",
+      "戊午",
+      "丁巳",
+      29,
+      59,
+      null,
+      false
+    ],
+    [
+      "O12",
+      "1826-02-07",
+      "1826-03-09",
+      "癸未",
+      "癸未",
+      30,
+      0,
+      "1826-02-07",
+      false
+    ],
+    [
+      "EX01",
+      "1820-05-12",
+      "1820-06-11",
+      "丙戌",
+      "庚子",
+      30,
+      14,
+      "1820-05-26",
+      false
+    ],
+    [
+      "EX02",
+      "1820-05-12",
+      "1820-06-11",
+      "丙戌",
+      "庚子",
+      30,
+      14,
+      "1820-05-26",
+      false
+    ],
+    [
+      "EX03",
+      "1820-11-06",
+      "1820-12-06",
+      "甲申",
+      "辛亥",
+      30,
+      27,
+      "1820-12-03",
+      false
+    ],
+    [
+      "M01",
+      "1821-05-31",
+      "1821-06-29",
+      "庚戌",
+      "甲寅",
+      29,
+      4,
+      "1821-06-04",
+      false
+    ],
+    [
+      "P01",
+      "1820-10-07",
+      "1820-11-06",
+      "甲寅",
+      "甲子",
+      30,
+      10,
+      "1820-10-17",
+      false
+    ],
+    [
+      "P02",
+      "1821-10-26",
+      "1821-11-25",
+      "戊寅",
+      "壬辰",
+      30,
+      14,
+      "1821-11-09",
+      false
+    ],
+    [
+      "P03",
+      "1822-03-23",
+      "1822-04-22",
+      "丙午",
+      "乙酉",
+      30,
+      39,
+      null,
+      false
+    ],
+    [
+      "F01",
+      "1819-01-26",
+      "1819-02-24",
+      "甲午",
+      "辛酉",
+      29,
+      27,
+      "1819-02-22",
+      false
+    ],
+    [
+      "F02",
+      "1819-06-22",
+      "1819-07-22",
+      "辛酉",
+      "丙辰",
+      30,
+      55,
+      null,
+      false
+    ],
+    [
+      "F03",
+      "1820-06-11",
+      "1820-07-10",
+      "丙辰",
+      "己未",
+      29,
+      3,
+      "1820-06-14",
+      false
+    ],
+    [
+      "F04",
+      "1820-10-07",
+      "1820-11-06",
+      "甲寅",
+      "丁巳",
+      30,
+      3,
+      "1820-10-10",
+      false
+    ],
+    [
+      "F05",
+      "1820-10-07",
+      "1820-11-06",
+      "甲寅",
+      "癸亥",
+      30,
+      9,
+      "1820-10-16",
+      false
+    ],
+    [
+      "F06",
+      "1821-05-02",
+      "1821-05-31",
+      "辛巳",
+      "己酉",
+      29,
+      28,
+      "1821-05-30",
+      false
+    ],
+    [
+      "T01",
+      "1821-02-03",
+      "1821-03-04",
+      "癸丑",
+      "己未",
+      29,
+      6,
+      "1821-02-09",
+      false
+    ],
+    [
+      "T02",
+      "1823-08-06",
+      "1823-09-05",
+      "丁卯",
+      "戊戌",
+      30,
+      31,
+      null,
+      false
+    ],
+    [
+      "R01",
+      "1820-12-06",
+      "1821-01-04",
+      "甲寅",
+      "戊辰",
+      29,
+      14,
+      "1820-12-20",
+      false
+    ],
+    [
+      "R02",
+      "1821-10-26",
+      "1821-11-25",
+      "戊寅",
+      "戊戌",
+      30,
+      20,
+      "1821-11-15",
+      false
+    ],
+    [
+      "R03",
+      "1822-02-22",
+      "1822-03-23",
+      "丁丑",
+      "甲辰",
+      29,
+      27,
+      "1822-03-21",
+      false
+    ],
+    [
+      "R04",
+      "1822-03-23",
+      "1822-04-22",
+      "丙午",
+      "戊寅",
+      30,
+      32,
+      null,
+      false
+    ],
+    [
+      "R05",
+      "1821-06-29",
+      "1821-07-29",
+      "己卯",
+      "乙巳",
+      30,
+      26,
+      "1821-07-25",
+      false
+    ],
+    [
+      "R06",
+      "1821-10-26",
+      "1821-11-25",
+      "戊寅",
+      "戊午",
+      30,
+      40,
+      null,
+      false
+    ],
+    [
+      "N01",
+      "1821-10-26",
+      "1821-11-25",
+      "戊寅",
+      "壬寅",
+      30,
+      24,
+      "1821-11-19",
+      false
+    ],
+    [
+      "N02",
+      "1823-07-08",
+      "1823-08-06",
+      "戊戌",
+      "戊辰",
+      29,
+      30,
+      null,
+      true
+    ],
+    [
+      "V01",
+      "1821-02-03",
+      "1821-03-04",
+      "癸丑",
+      "乙卯",
+      29,
+      2,
+      "1821-02-05",
+      false
+    ],
+    [
+      "V02",
+      "1823-08-06",
+      "1823-09-05",
+      "丁卯",
+      "戊戌",
+      30,
+      31,
+      null,
+      false
+    ],
+    [
+      "C01",
+      "1819-06-22",
+      "1819-07-22",
+      "辛酉",
+      "乙亥",
+      30,
+      14,
+      "1819-07-06",
+      false
+    ],
+    [
+      "C02",
+      "1822-05-21",
+      "1822-06-19",
+      "乙巳",
+      "癸卯",
+      29,
+      58,
+      null,
+      false
+    ],
+    [
+      "D01",
+      "1821-01-04",
+      "1821-02-03",
+      "癸未",
+      "辛亥",
+      30,
+      28,
+      "1821-02-01",
+      false
+    ],
+    [
+      "D02",
+      "1821-08-27",
+      "1821-09-26",
+      "戊寅",
+      "庚寅",
+      30,
+      12,
+      "1821-09-08",
+      false
+    ],
+    [
+      "D03",
+      "1821-11-25",
+      "1821-12-24",
+      "戊申",
+      "辛未",
+      29,
+      23,
+      "1821-12-18",
+      false
+    ],
+    [
+      "D04",
+      "1822-02-22",
+      "1822-03-23",
+      "丁丑",
+      "辛卯",
+      29,
+      14,
+      "1822-03-08",
+      false
+    ],
+    [
+      "D05",
+      "1823-08-06",
+      "1823-09-05",
+      "丁卯",
+      "癸未",
+      30,
+      16,
+      "1823-08-22",
+      false
+    ],
+    [
+      "D06",
+      "1823-10-04",
+      "1823-11-03",
+      "丙寅",
+      "庚辰",
+      30,
+      14,
+      "1823-10-18",
+      false
+    ],
+    [
+      "J01",
+      "1821-03-04",
+      "1821-04-02",
+      "壬午",
+      "己酉",
+      29,
+      27,
+      "1821-03-31",
+      false
+    ],
+    [
+      "J02",
+      "1822-03-23",
+      "1822-04-22",
+      "丙午",
+      "戊寅",
+      30,
+      32,
+      null,
+      false
+    ],
+    [
+      "J03",
+      "1822-05-21",
+      "1822-06-19",
+      "乙巳",
+      "丙午",
+      29,
+      1,
+      "1822-05-22",
+      false
+    ],
+    [
+      "B01",
+      "1823-04-11",
+      "1823-05-11",
+      "庚午",
+      "丙申",
+      30,
+      26,
+      "1823-05-07",
+      false
+    ],
+    [
+      "B02",
+      "1823-08-06",
+      "1823-09-05",
+      "丁卯",
+      "壬申",
+      30,
+      5,
+      "1823-08-11",
+      false
+    ],
+    [
+      "B03",
+      "1824-01-31",
+      "1824-03-01",
+      "乙丑",
+      "己亥",
+      30,
+      34,
+      null,
+      false
+    ],
+    [
+      "G01",
+      "1821-02-03",
+      "1821-03-04",
+      "癸丑",
+      "甲戌",
+      29,
+      21,
+      "1821-02-24",
+      false
+    ],
+    [
+      "G02",
+      "1821-11-25",
+      "1821-12-24",
+      "戊申",
+      "辛未",
+      29,
+      23,
+      "1821-12-18",
+      false
+    ],
+    [
+      "W01",
+      "1819-08-21",
+      "1819-09-19",
+      "辛酉",
+      "戊辰",
+      29,
+      7,
+      "1819-08-28",
+      false
+    ],
+    [
+      "W02",
+      "1821-05-02",
+      "1821-05-31",
+      "辛巳",
+      "乙酉",
+      29,
+      4,
+      "1821-05-06",
+      false
+    ],
+    [
+      "W03",
+      "1821-12-24",
+      "1822-01-23",
+      "丁丑",
+      "壬子",
+      30,
+      35,
+      null,
+      false
+    ],
+    [
+      "W04",
+      "1825-06-16",
+      "1825-07-16",
+      "丁亥",
+      "庚戌",
+      30,
+      23,
+      "1825-07-09",
+      false
+    ],
+    [
+      "M16-01",
+      "1825-05-18",
+      "1825-06-16",
+      "戊午",
+      "丁巳",
+      29,
+      59,
+      null,
+      false
+    ],
+    [
+      "M16-02",
+      "1825-11-10",
+      "1825-12-10",
+      "甲寅",
+      "丁卯",
+      30,
+      13,
+      "1825-11-23",
+      false
+    ],
+    [
+      "S17-01",
+      "1819-01-26",
+      "1819-02-24",
+      "甲午",
+      "丙子",
+      29,
+      42,
+      null,
+      false
+    ],
+    [
+      "S17-02",
+      "1823-10-04",
+      "1823-11-03",
+      "丙寅",
+      "戊戌",
+      30,
+      32,
+      null,
+      false
+    ]
+  ],
+  "summary": {
+    "S_tests": 81,
+    "S_dates": 65,
+    "S_null": 16,
+    "S_profiles": 95,
+    "M_tests": 61,
+    "M_dates": 44,
+    "M_null": 17,
+    "combined_arithmetic_checks": 142
+  },
+  "theory": {
+    "Q_url": "https://www.qiwentop.com/yizang/shu-shu/liu-ren-cui-yan/1/",
+    "S1_url": "https://www.shidianguji.com/book/NCL06574A/chapter/1lytk81lo2b03",
+    "S2_url": "https://www.shidianguji.com/book/NCL06574A/chapter/1mjycluwkr3t5",
+    "S4_url": "https://www.shidianguji.com/book/NCL06574A/chapter/1lytk89jbj3mu",
+    "S6_url": "https://www.shidianguji.com/book/NCL06574A/chapter/1lytk8dw7rfux",
+    "fields": [
+      "topic",
+      "Q_start",
+      "Q_end",
+      "S_anchor",
+      "comparison",
+      "classification"
+    ],
+    "rows": [
+      [
+        "月将",
+        35,
+        37,
+        "S1 144–146",
+        "共同以太阳中气为月将；Q反驳月建合神及姚广孝河图数法，S对应立课非同篇。",
+        "SHARED_RULE_NOT_SAME_SECTION"
+      ],
+      [
+        "十干贵人",
+        39,
+        41,
+        "S1 291–292",
+        "甲戊庚丑未、辛午寅同；S中乙巳字形待原叶，不能擅定己。",
+        "SHARED_RULE_GLYPH_OPEN"
+      ],
+      [
+        "旦暮贵人",
+        43,
+        45,
+        "S1 291–292",
+        "均分卯至申与酉至寅；Q明确反对以实际日出入划分，不能推为普遍六壬共识。",
+        "SHARED_RULE_COMPETING_BOUNDARY"
+      ],
+      [
+        "五行十干生墓",
+        46,
+        48,
+        "S1 419,453,455–459；S4 320",
+        "Q区分五行顺行与子平十干顺逆；S阴干禄绝按五行、土长生寅；S1 419录文水土生于寅等断句异常保留。",
+        "PARTIAL_CORROBORATION_GLYPH_OPEN"
+      ],
+      [
+        "土墓从火",
+        50,
+        52,
+        "S1 455–459；S4 320",
+        "Q明确戊己墓戌；S1列丙戊墓戌，S4称火土长生寅。S尚未独立定位戊己全句。",
+        "PARTIAL_CORROBORATION"
+      ],
+      [
+        "涉害",
+        54,
+        56,
+        "S1 194",
+        "历数归本家、克深、同深孟仲、近世不用等高度同义；不据此认定整段来源。",
+        "STRONG_PARALLEL"
+      ],
+      [
+        "别责",
+        58,
+        60,
+        "S1 228–233",
+        "刚日取干合上神，柔日取三合前位神本支；Q反驳柔取其上神。",
+        "SHARED_RULE"
+      ],
+      [
+        "八专",
+        61,
+        63,
+        "S1 235–247",
+        "Q不取遥克；S1 240电子字面又复取遥矣，与上下文顺逆数及Q形成张力，不补不字。",
+        "VISIBLE_CONFLICT_OR_OCR"
+      ],
+      [
+        "行年",
+        65,
+        67,
+        "S2 815–818",
+        "男起丙寅、女起壬申同；Q另批旬首起法，S相应说明非同篇。",
+        "SHARED_RULE"
+      ],
+      [
+        "列宿分野",
+        68,
+        97,
+        "S2 806–809；S4 277–279",
+        "Q自述古今宿度与岁差、保留古法；S对应古宿分野与风伯会箕雨师会毕。新旧坐标不能混用；S未独立见Q新表。",
+        "HISTORICAL_VS_UPDATED_COORDINATE_LAYER"
+      ]
+    ],
+    "S4_extra": [
+      [
+        "田蚕",
+        305,
+        334
+      ],
+      [
+        "畜牧",
+        336,
+        341
+      ],
+      [
+        "象与义杂说",
+        343,
+        357
+      ]
+    ],
+    "S6_heading_extra": "L16探差；Q目录没有同名独立章，不据标题判新增独立案例；S全文逐条补索引仍待。"
+  },
+  "limits": [
+    "复算只检查既有朔日边界和六十甲子偏移算术，不独立验证古历朔日来源或太阳星历。",
+    "S81为假设测试，不是81个案例，65有候选日期不等65真实占日；M原月缺N02即使存在备选月界亦不恢复原题。",
+    "太阳黄经逐批原结构保留，不汇总异分母、邻日、重复日期/时辰及跨界候选。",
+    "十则为原文立场与分章锚点，非全字校对、非效验。原钞、书源、S6新增正文边界未闭。"
+  ]
+}
