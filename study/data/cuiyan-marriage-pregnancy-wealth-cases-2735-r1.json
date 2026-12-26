@@ -1,0 +1,812 @@
+{
+  "schema": "DLR_CUIYAN_MARRIAGE_PREGNANCY_WEALTH_2735_R1",
+  "baseline": "f1f99f596a0afae6895fdb834e1bcdedd39d4d27",
+  "prior_table_pin": {
+    "path": "study/data/traveller-xuanwu-audience-2725-r1.json",
+    "sha": "e1088bb2539d101427b01b928f995941993b5d8e"
+  },
+  "helper_pin": {
+    "path": "study/research/cuiyan-office-cases-2733-r1.py",
+    "sha": "9e0c943c96f1a8d2c093b5bc709180802764c441"
+  },
+  "compact_sha256": "681bce6c74abcfe64645c13c9e7d714bc92c239b782c2bdccb15fb7fb7de7cec",
+  "sources": {
+    "Q": "https://www.qiwentop.com/yizang/shu-shu/liu-ren-cui-yan/13/",
+    "L": "https://libokang.com/zh-hans/classics/liuren/essential-words-on-liuren/",
+    "S6": "https://www.shidianguji.com/book/NCL06574A/chapter/1lytk8dw7rfux",
+    "calendar_index": "https://ytliu0.github.io/ChineseCalendar/table_period_simp.html?period=qing",
+    "calendar_index_chinese": "https://ytliu0.github.io/ChineseCalendar/table_period_chinese.html?period=qing",
+    "S5": "https://www.shidianguji.com/book/NCL06574A/chapter/1lytk8bztg0lm",
+    "guide_index": "study/GUIDE-1925-VOL4-COMPLETE-CASE-INDEX-R1.json"
+  },
+  "fields": [
+    "id",
+    "person",
+    "year_month",
+    "day",
+    "hour",
+    "general",
+    "uppers",
+    "lowers",
+    "trans",
+    "Q_lines",
+    "L_lines",
+    "S_lines",
+    "start",
+    "end",
+    "first_day"
+  ],
+  "rows": [
+    [
+      "M01",
+      "陶永成",
+      "辛巳五月",
+      "甲寅",
+      "子",
+      "申",
+      "戌午戌午",
+      "甲戌寅戌",
+      "戌午寅",
+      [
+        246,
+        257
+      ],
+      [
+        2323,
+        2323
+      ],
+      [
+        255,
+        267
+      ],
+      "1821-05-31",
+      "1821-06-29",
+      "庚戌"
+    ],
+    [
+      "P01",
+      "吴益三",
+      "庚辰九月",
+      "甲子",
+      "寅",
+      "辰",
+      "辰午寅辰",
+      "甲辰子寅",
+      "辰午申",
+      [
+        261,
+        273
+      ],
+      [
+        2328,
+        2328
+      ],
+      [
+        271,
+        282
+      ],
+      "1820-10-07",
+      "1820-11-06",
+      "甲寅"
+    ],
+    [
+      "P02",
+      "崔仲和",
+      "辛巳十月",
+      "壬辰",
+      "巳",
+      "卯",
+      "酉未寅子",
+      "壬酉辰寅",
+      "寅子戌",
+      [
+        275,
+        287
+      ],
+      [
+        2331,
+        2331
+      ],
+      [
+        284,
+        296
+      ],
+      "1821-10-26",
+      "1821-11-25",
+      "戊寅"
+    ],
+    [
+      "P03",
+      "崔仲和代谢为珉妻",
+      "壬午三月",
+      "乙酉",
+      "辰",
+      "酉",
+      "酉寅寅未",
+      "乙酉酉寅",
+      "未子巳",
+      [
+        289,
+        300
+      ],
+      [
+        2334,
+        2334
+      ],
+      [
+        298,
+        310
+      ],
+      "1822-03-23",
+      "1822-04-22",
+      "丙午"
+    ],
+    [
+      "F01",
+      "宋占鳌",
+      "己卯正月",
+      "辛酉",
+      "辰",
+      "亥",
+      "巳子辰亥",
+      "辛巳酉辰",
+      "亥午丑",
+      [
+        304,
+        316
+      ],
+      [
+        2339,
+        2339
+      ],
+      [
+        314,
+        327
+      ],
+      "1819-01-26",
+      "1819-02-24",
+      "甲午"
+    ],
+    [
+      "F02",
+      "邵云亭",
+      "己卯五月",
+      "丙辰",
+      "丑",
+      "申",
+      "子未亥午",
+      "丙子辰亥",
+      "午丑申",
+      [
+        318,
+        330
+      ],
+      [
+        2343,
+        2343
+      ],
+      [
+        329,
+        345
+      ],
+      "1819-06-22",
+      "1819-07-22",
+      "辛酉"
+    ],
+    [
+      "F03",
+      "柳耘圃／金粹然",
+      "庚辰五月",
+      "己未",
+      "酉",
+      "申",
+      "午巳午巳",
+      "己午未午",
+      "卯午午",
+      [
+        332,
+        343
+      ],
+      [
+        2346,
+        2346
+      ],
+      [
+        347,
+        361
+      ],
+      "1820-06-11",
+      "1820-07-10",
+      "丙辰"
+    ],
+    [
+      "F04",
+      "柳耘圃",
+      "庚辰九月",
+      "丁巳",
+      "酉",
+      "辰",
+      "寅酉子未",
+      "丁寅巳子",
+      "酉辰亥",
+      [
+        345,
+        357
+      ],
+      [
+        2349,
+        2349
+      ],
+      [
+        363,
+        376
+      ],
+      "1820-10-07",
+      "1820-11-06",
+      "甲寅"
+    ],
+    [
+      "F05",
+      "余九如",
+      "庚辰九月",
+      "癸亥",
+      "未",
+      "辰",
+      "戌未申巳",
+      "癸戌亥申",
+      "巳寅亥",
+      [
+        359,
+        371
+      ],
+      [
+        2352,
+        2352
+      ],
+      [
+        378,
+        390
+      ],
+      "1820-10-07",
+      "1820-11-06",
+      "甲寅"
+    ],
+    [
+      "F06",
+      "蔡光德",
+      "辛巳四月",
+      "己酉",
+      "戌",
+      "申",
+      "巳卯未巳",
+      "己巳酉未",
+      "卯丑亥",
+      [
+        373,
+        384
+      ],
+      [
+        2355,
+        2355
+      ],
+      [
+        390,
+        406
+      ],
+      "1821-05-02",
+      "1821-05-31",
+      "辛巳"
+    ]
+  ],
+  "replay_fields": [
+    "D",
+    "uppers",
+    "lowers",
+    "fixed_trans",
+    "noble",
+    "noble_earth",
+    "Q_trans_generals",
+    "Q_trans_dun",
+    "Q_trans_void",
+    "Q_trans_earth",
+    "general_over_carrier"
+  ],
+  "expected": [
+    {
+      "id": "M01",
+      "chart": [
+        8,
+        "戌午戌午",
+        "甲戌寅戌",
+        "戌午寅",
+        "未",
+        "亥",
+        "合后虎",
+        "壬戊甲",
+        "000",
+        "寅戌午",
+        "111"
+      ],
+      "calendar": {
+        "offset": 4,
+        "date": "1821-06-04",
+        "month_days": 29,
+        "solar_lons": [
+          72.66841,
+          72.70829,
+          73.58553,
+          73.6254
+        ],
+        "modern_generals": "申"
+      }
+    },
+    {
+      "id": "P01",
+      "chart": [
+        2,
+        "辰午寅辰",
+        "甲辰子寅",
+        "辰午申",
+        "未",
+        "巳",
+        "合蛇后",
+        "戊庚壬",
+        "000",
+        "寅辰午",
+        "100"
+      ],
+      "calendar": {
+        "offset": 10,
+        "date": "1820-10-17",
+        "month_days": 30,
+        "solar_lons": [
+          203.33703,
+          203.41983
+        ],
+        "modern_generals": "辰"
+      }
+    },
+    {
+      "id": "P02",
+      "chart": [
+        10,
+        "酉未寅子",
+        "壬酉辰寅",
+        "寅子戌",
+        "巳",
+        "未",
+        "合龙虎",
+        "庚戊丙",
+        "000",
+        "辰寅子",
+        "000"
+      ],
+      "calendar": {
+        "offset": 14,
+        "date": "1821-11-09",
+        "month_days": 30,
+        "solar_lons": [
+          226.34336,
+          226.42715
+        ],
+        "modern_generals": "卯"
+      }
+    },
+    {
+      "id": "P03",
+      "chart": [
+        5,
+        "酉寅寅未",
+        "乙酉酉寅",
+        "未子巳",
+        "子",
+        "未",
+        "龙贵虎",
+        "空戊癸",
+        "120",
+        "寅未子",
+        "110"
+      ],
+      "calendar": {
+        "offset": 39,
+        "date": null,
+        "month_days": 30,
+        "previous": "1822-03-02",
+        "next": "1822-05-01"
+      }
+    },
+    {
+      "id": "F01",
+      "chart": [
+        7,
+        "巳子辰亥",
+        "辛巳酉辰",
+        "亥午丑",
+        "午",
+        "亥",
+        "龙贵虎",
+        "癸戊空",
+        "001",
+        "辰亥午",
+        "000"
+      ],
+      "calendar": {
+        "offset": 27,
+        "date": "1819-02-22",
+        "month_days": 29,
+        "solar_lons": [
+          332.53636,
+          332.62025
+        ],
+        "modern_generals": "亥"
+      }
+    },
+    {
+      "id": "F02",
+      "chart": [
+        7,
+        "子未亥午",
+        "丙子辰亥",
+        "午丑申",
+        "酉",
+        "寅",
+        "玄勾后",
+        "戊空庚",
+        "012",
+        "亥午丑",
+        "100"
+      ],
+      "calendar": {
+        "offset": 55,
+        "date": null,
+        "month_days": 30,
+        "previous": "1819-06-17",
+        "next": "1819-08-16"
+      }
+    },
+    {
+      "id": "F03",
+      "chart": [
+        11,
+        "午巳午巳",
+        "己午未午",
+        "卯午午",
+        "申",
+        "酉",
+        "龙朱朱",
+        "乙戊戊",
+        "000",
+        "辰未未",
+        "000"
+      ],
+      "calendar": {
+        "offset": 3,
+        "date": "1820-06-14",
+        "month_days": 29,
+        "solar_lons": [
+          83.13406,
+          83.21363
+        ],
+        "modern_generals": "申"
+      }
+    },
+    {
+      "id": "F04",
+      "chart": [
+        7,
+        "寅酉子未",
+        "丁寅巳子",
+        "酉辰亥",
+        "酉",
+        "寅",
+        "贵虎朱",
+        "辛丙癸",
+        "000",
+        "寅酉辰",
+        "000"
+      ],
+      "calendar": {
+        "offset": 3,
+        "date": "1820-10-10",
+        "month_days": 30,
+        "solar_lons": [
+          196.97122,
+          197.05376
+        ],
+        "modern_generals": "辰"
+      }
+    },
+    {
+      "id": "F05",
+      "chart": [
+        9,
+        "戌未申巳",
+        "癸戌亥申",
+        "巳寅亥",
+        "巳",
+        "申",
+        "贵合空",
+        "丁甲癸",
+        "000",
+        "申巳寅",
+        "001"
+      ],
+      "calendar": {
+        "offset": 9,
+        "date": "1820-10-16",
+        "month_days": 30,
+        "solar_lons": [
+          202.7575,
+          202.84028
+        ],
+        "modern_generals": "辰"
+      }
+    },
+    {
+      "id": "F06",
+      "chart": [
+        10,
+        "巳卯未巳",
+        "己巳酉未",
+        "卯丑亥",
+        "申",
+        "戌",
+        "龙虎玄",
+        "空癸辛",
+        "120",
+        "巳卯丑",
+        "000"
+      ],
+      "calendar": {
+        "offset": 28,
+        "date": "1821-05-30",
+        "month_days": 29,
+        "solar_lons": [
+          68.63771,
+          68.71758
+        ],
+        "modern_generals": "申"
+      }
+    }
+  ],
+  "focus": {
+    "M01_first_clamp": true,
+    "M01_same_self_punishing_yins": true,
+    "M01_general_over_carrier_all": true,
+    "P02_both_cross_harmony": true,
+    "F03_both_cross_harmony": true,
+    "P03_void_states": "120",
+    "F01_xun_head_branch": "寅",
+    "F01_hai_marker_initial": true,
+    "F01_hai_marker_final": false,
+    "F04_xun_head_branch": "寅",
+    "F04_hai_marker_initial": false,
+    "F04_hai_marker_final": true,
+    "F02_forward_generation": true,
+    "F02_void_states": "012",
+    "F02_metal_sits_chou_tomb": true,
+    "F05_initial_ding_and_day_horse": true,
+    "F05_final_overcomes_initial_and_clashes": true,
+    "F06_wood_trine_completed_by_branch_upper": true
+  },
+  "primary_month_bounds": [
+    {
+      "case": "P03",
+      "first": "丙午",
+      "next": "丙子",
+      "target": "乙酉",
+      "length": 30,
+      "offset": 39,
+      "fits": false
+    },
+    {
+      "case": "P03-leap",
+      "first": "丙子",
+      "next": "乙巳",
+      "target": "乙酉",
+      "length": 29,
+      "offset": 9,
+      "fits": true
+    },
+    {
+      "case": "F02",
+      "first": "辛酉",
+      "next": "辛卯",
+      "target": "丙辰",
+      "length": 30,
+      "offset": 55,
+      "fits": false
+    }
+  ],
+  "primary_sources": [
+    {
+      "case": "F02",
+      "url": "https://zh.wikisource.org/zh/仁宗睿皇帝實錄/卷358",
+      "line": 116,
+      "month": "嘉庆二十四年五月",
+      "day": "辛酉"
+    },
+    {
+      "case": "F02",
+      "url": "https://zh.wikisource.org/zh-hans/仁宗睿皇帝实录/卷359",
+      "line": 116,
+      "month": "嘉庆二十四年六月",
+      "day": "辛卯"
+    },
+    {
+      "case": "P03",
+      "url": "https://zh.wikisource.org/zh-hans/宣宗成皇帝实录/卷31",
+      "line": 114,
+      "month": "道光二年三月",
+      "day": "丙午"
+    },
+    {
+      "case": "P03-leap",
+      "url": "https://zh.wikisource.org/zh-hant/宣宗成皇帝實錄/卷32",
+      "line": 121,
+      "month": "道光二年闰三月",
+      "day": "丙子"
+    },
+    {
+      "case": "P03-leap",
+      "url": "https://zh.wikisource.org/zh-hant/宣宗成皇帝實錄/卷33",
+      "line": 114,
+      "month": "道光二年四月",
+      "day": "乙巳"
+    }
+  ],
+  "calendar_alternatives": [
+    {
+      "id": "P03",
+      "hypothesis": "闰三月",
+      "date": "1822-05-01",
+      "solar_lons": [
+        39.98739,
+        40.06817
+      ],
+      "modern_generals": "酉",
+      "status": "CANDIDATE_NOT_EMENDATION"
+    },
+    {
+      "id": "F02",
+      "hypothesis": "邻日前",
+      "date": "1819-06-17",
+      "solar_lons": [
+        84.63356,
+        84.7131
+      ],
+      "modern_generals": "申",
+      "status": "CANDIDATE_NOT_EMENDATION"
+    },
+    {
+      "id": "F02",
+      "hypothesis": "邻日后",
+      "date": "1819-08-16",
+      "solar_lons": [
+        141.95981,
+        142.03997
+      ],
+      "modern_generals": "午",
+      "status": "CANDIDATE_NOT_EMENDATION"
+    }
+  ],
+  "case_notes_fields": [
+    "id",
+    "cluster",
+    "question_axes",
+    "book_response_and_feedback_scope",
+    "variants_and_missing_inputs",
+    "external_event_status"
+  ],
+  "case_notes": [
+    [
+      "M01",
+      "TAO",
+      "婚事是否成立",
+      "原断不成，后附概称相符；无独立婚约或具体反馈日期",
+      "Q/L初期传疑衍字，S初传；双方行年与本命无完整输入",
+      "NOT_VERIFIED"
+    ],
+    [
+      "P01",
+      "WU",
+      "历史孕产：出生时间及后续",
+      "书载具体时间关系及后续事件；无原始家族或医事文书，未独立核性别",
+      "甲午／甲木、炎／先等字疑；年命上神非完整输入",
+      "NOT_VERIFIED_HISTORICAL_ONLY"
+    ],
+    [
+      "P02",
+      "CUI_REQUESTER",
+      "历史孕产：出生时间及后续",
+      "书载具体后续事件，未单列证实所断月份与性别",
+      "午月不得读作公历五月；胎财／胎方异文，行年缺项",
+      "NOT_VERIFIED_HISTORICAL_ONLY"
+    ],
+    [
+      "P03",
+      "CUI_REQUESTER",
+      "代占另一家庭的历史孕产事件",
+      "书载具体严重结局，未独立核实",
+      "S末传OCR缺，三月缺日，闰三月仅候选；年月及年命缺项",
+      "NOT_VERIFIED_HISTORICAL_ONLY"
+    ],
+    [
+      "F01",
+      "SONG",
+      "借银是否得到同意",
+      "书载概称相符，无交割日期、金额或实收凭据",
+      "旬奇亥发用可复现；命年及财煞缺完整输入",
+      "NOT_VERIFIED"
+    ],
+    [
+      "F02",
+      "SHAO",
+      "求财及书中附带风险叙述",
+      "书载概称相符；没有独立财务、任免、处分记录；不确认附带行为指控",
+      "原题五月缺日；申坐丑与空态分列",
+      "NOT_VERIFIED"
+    ],
+    [
+      "F03",
+      "LIU_SHARED_SUBJECT",
+      "担保是否同意",
+      "书载概称相符；未证签保、履约、资金到账",
+      "Q五月、S午月；未自动等同农历与月建；年命缺项",
+      "NOT_VERIFIED"
+    ],
+    [
+      "F04",
+      "LIU_SHARED_SUBJECT",
+      "借款获准、金额、到款方式与时间",
+      "书载概称相符；多个结果轴没有分别反馈，六数单位未明",
+      "末亥旬奇入传不发用，不能直接作狭义格",
+      "NOT_VERIFIED"
+    ],
+    [
+      "F05",
+      "YU",
+      "求财是否得到",
+      "书载概称果验，缺金额、日期、独立凭证",
+      "初巳丁马，末亥冲克初；年命与其他附加煞缺输入",
+      "NOT_VERIFIED"
+    ],
+    [
+      "F06",
+      "CAI",
+      "即付、别处兑交、次数",
+      "书载概称相符；未取得债权、券据或实际交款记录",
+      "Q灾民星、S官星；未入三传而为支上补木局",
+      "NOT_VERIFIED"
+    ]
+  ],
+  "S5_dedup": {
+    "guide_index_blob": "96bcc29bd6372b118c5a7c87410b44e4c06f64b6",
+    "rows": [
+      {
+        "name": "朱西昆",
+        "S5_lines": [
+          61,
+          73
+        ],
+        "guide_id": "G1925-V4-OFF-34",
+        "guide": "study/SESSION-0725-GUIDE-VOL4-OFFICIAL-ZHU-GUODONG-SON-ACADEMY-R1.md",
+        "blob": "a8f51dbd8a13cf90b3f29ced989281be49365577",
+        "match": "庚午十一月己丑未时寅将，卯戌巳；同一考选叙事"
+      },
+      {
+        "name": "梁大司马",
+        "S5_lines": [
+          87,
+          98
+        ],
+        "guide_id": "G1925-V4-OFF-16",
+        "guide": "study/SESSION-0707-GUIDE-VOL4-OFFICIAL-LIANG-TINGDONG-ZHANGUAN-GENERAL-ERRATA-R1.md",
+        "blob": "30befb05746c284350e63b7b5a865147d698f5d8d",
+        "match": "同丁酉卯时戌将，亥午丑；S三月、指南四月，保留月份差"
+      }
+    ],
+    "status": "TWO_ADDITIONAL_NARRATIVE_LINKS_NOT_NEW_INDEPENDENT_CASES"
+  },
+  "scope": "Q/L/S电子见证非独立古本；固定旧三传候选而非独立取传。清代年代和公历日期条件化；月份采用搜索索引朔闰表，两个缺日用实录相邻月朔直接复证。Swiss Ephemeris 2.10.03 apparent geocentric Sun, UTC+8 approximation and selected hour endpoints, not original local solar time or historical official almanac. All outcomes book reports; no independent contemporaneous prediction/outcome pair. Historical medical, relationship and financial narratives are not actual decision rules."
+}
