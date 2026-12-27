@@ -1,0 +1,102 @@
+{
+  "schema": "D8-ZHIZHI-ONLINE-TEXT-TRIAGE-R1",
+  "created_on": "2026-12-27",
+  "summary": {
+    "remaining_high_priority_cases": 40,
+    "explicit_online_sequence_matches": 4,
+    "textual_clue_not_counted_as_sequence": 1,
+    "high_priority_cases_without_this_round_online_text_check": 35,
+    "already_resolved_乙酉六_by_417_same_slot": 1,
+    "original_417_new_same_slot_images_this_session": 0
+  },
+  "cases": [
+    {
+      "key": "甲子2",
+      "page": 65,
+      "half": "下",
+      "parity_first": "子",
+      "rank_then_parity": "丑",
+      "online_reading": "子亥戌",
+      "online_initial": "子",
+      "witness_id": "DLR-WIT-6376",
+      "status": "ONLINE_IMAGE_AND_TEXT_SUPPORT_PARITY",
+      "note": "识典配图可辨三传子亥戌；未绑定417原图。"
+    },
+    {
+      "key": "庚寅6",
+      "page": 223,
+      "half": "下",
+      "parity_first": "戌",
+      "rank_then_parity": "卯",
+      "online_reading": "戌巳子",
+      "online_initial": "戌",
+      "witness_id": "DLR-WIT-6377",
+      "status": "ONLINE_TEXT_SEQUENCE_EXPLICIT",
+      "note": "正文首句列丙戌、丙子，中传逢巳。"
+    },
+    {
+      "key": "庚寅2",
+      "page": 221,
+      "half": "下",
+      "parity_first": "子",
+      "rank_then_parity": "丑",
+      "online_reading": "子亥戌",
+      "online_initial": "子",
+      "witness_id": "DLR-WIT-6378",
+      "status": "ONLINE_TEXT_SEQUENCE_EXPLICIT",
+      "note": "解文明确三传子亥戌。"
+    },
+    {
+      "key": "戊子12",
+      "page": 214,
+      "half": "下",
+      "parity_first": "寅",
+      "rank_then_parity": "丑",
+      "online_reading": "寅卯辰",
+      "online_initial": "寅",
+      "witness_id": "DLR-WIT-6379",
+      "status": "ONLINE_TEXT_SEQUENCE_EXPLICIT",
+      "note": "解文明确三传寅卯辰。"
+    },
+    {
+      "key": "甲申2",
+      "page": 185,
+      "half": "下",
+      "parity_first": "子",
+      "rank_then_parity": "丑",
+      "online_reading": null,
+      "online_initial": null,
+      "witness_id": "DLR-WIT-6380",
+      "status": "TEXTUAL_CLUE_ONLY",
+      "note": "正文释子亥与戌的水象，但未见配图，不据此裁定传序。"
+    },
+    {
+      "key": "乙酉6",
+      "page": 193,
+      "half": "下",
+      "parity_first": "亥",
+      "rank_then_parity": "午",
+      "jingwei_JG": "午",
+      "witness_id": "DLR-WIT-6293",
+      "status": "DIRECT_417_SAME_SLOT",
+      "note": "417第193面下栏图列亥午丑，解文亥水乘丁发用。"
+    }
+  ],
+  "interpretation": [
+    "四个高区分度案例的识典在线录文或配图与比用优先结果一致。",
+    "甲申二只记文本线索，不计入四个明确传序案例。",
+    "识典在线录文与配图未绑定用户实体版或417原图，不是独立版本证据。",
+    "四个在线一致案例只能用于优先级分流，不能替代40局417同栏原图核验。",
+    "乙酉六由已登记的417同课位证据解决，不再作为剩余40局之一。"
+  ],
+  "unresolved": {
+    "high_priority_417_same_slot_checks": 40,
+    "controls_same_slot_checks": 56,
+    "z226_z300_z306_missing_readings": [
+      "庚寅11",
+      "癸卯3",
+      "甲辰3"
+    ],
+    "xianjian_start_point": "仍回到82个比用后多支案例，不由单支组推定。"
+  }
+}
