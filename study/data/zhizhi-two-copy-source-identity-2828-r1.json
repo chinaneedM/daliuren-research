@@ -1,0 +1,73 @@
+{
+  "schema": "D8-TWO-COPY-IDENTITY-AND-PAGINATION-AUDIT-R1",
+  "created_on": "2026-12-27",
+  "objects": {
+    "UW_000BF1868C5Y821662": {
+      "work_title": "御定六壬直指",
+      "holding_institution": "University of Washington Libraries (catalog/file metadata attribution)",
+      "shelfmark": "BF1868.C5 Y82 1662",
+      "volumes": 7,
+      "pdf_pages": 854,
+      "pdf_pixels": [
+        487,
+        435
+      ],
+      "page_unit": "landscape two-page spread",
+      "shuge_image02": "title leaf 御定六壬直指卷上; facing blank leaf handwritten shelfmark BF1868.C5 Y82 1662 V1",
+      "identity_assessment": "Commons PDF and Shuge sample correspond to the same UW shelfmarked physical copy; digitization/transfer lineage unclear."
+    },
+    "NCL_06570": {
+      "work_title": "六壬直指析義",
+      "holding_institution": "National Central Library, Taiwan",
+      "shelfmark": "306.4 06570",
+      "edition": "舊鈔本",
+      "volumes": 6,
+      "stitched_booklets": 24,
+      "other_title": "六壬",
+      "line_layout": "10行、行24字、上方記六壬",
+      "dimensions_cm": [
+        29.4,
+        18.7
+      ],
+      "pdf_pages": 901,
+      "pdf_file_size": "113.65 MB",
+      "pdf_pixels": [
+        429,
+        441
+      ],
+      "page_unit": "open two-page spread",
+      "initial_pages_observed": {
+        "1": "NCL collection seal and colour chart",
+        "2": "blank opening spread with NCL watermark",
+        "3": "blank opening spread with NCL watermark",
+        "4": "title leaf 玉課",
+        "6": "handwritten content",
+        "7": "handwritten content",
+        "8": "handwritten content"
+      },
+      "identity_assessment": "A separate NCL physical holding from the UW shelfmarked copy; Commons PDF is its digital scan."
+    }
+  },
+  "relationship_to_417": {
+    "catalogued_contents": "故宮珍本叢刊417目录同时列《御定六壬直指》与《析義》。",
+    "hypothesis": "UW的《御定六壬直指》与NCL-06570《六壬直指析義》可能分别对应417合刊中的两个来源部分。",
+    "status": "PLAUSIBLE_BUT_UNVERIFIED"
+  },
+  "daizhige_blocks": {
+    "A_block": "第340–423行位于丁卯日十二局之后；A块12/12课体对应戊辰日。",
+    "B_block": "第1180–1263行位于丁丑日十二局之后，顺序上为戊寅日十二局。",
+    "unresolved": "尚无原页证据将A/B分别归入UW《直指》或NCL《析义》，不得按题名或在线文本位置分派。"
+  },
+  "pagination_rules": [
+    "UW 854页与NCL 901页均为对开摊开扫描的PDF图像页，不能把PDF页码当作印刷叶码。",
+    "417的425页、1047×1510像素扫描是另一数字对象，不能用PDF页数比例映射。",
+    "跨版本定位须使用卷册标记、版心题签、印刷叶码、行文锚点和图像特征；缺失叶码时保留候选范围，不插值。"
+  ],
+  "next_actions": [
+    "建立NCL-06570 24册/6卷分界。",
+    "定位NCL-06570中戊辰二、戊寅二及至少两个控制课。",
+    "定位UW七册/13卷中的相同课目，核对版心、卷题、课体与三传。",
+    "回到417第149面及《直指》《析义》分部，建立三者精确页码/叶码映射。",
+    "A/B块在得到至少两处以上原叶共同特征前，保持不分派。"
+  ]
+}
