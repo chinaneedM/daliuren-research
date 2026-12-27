@@ -57,11 +57,13 @@ def main():
         assert row['audit']['page'] == 65 + day_index * 6 + (lesson - 1) // 2
         assert row['audit']['half'] == ('上' if lesson % 2 else '下')
     summary = audit['summary']
+    assert summary['cases'] == 97
     assert summary['parity_first_matches_JG'] == 96
     assert summary['rank_then_parity_matches_JG'] == 57
     assert summary['order_differences'] == 41
     assert summary['divergent_parity_matches'] == 40
     assert summary['divergent_rank_matches'] == 1
+    assert summary['parity_exception'] == ['乙酉6']
     assert summary['priority_after_乙酉六'] == 40
     assert summary['controls'] == 56
     assert len(audit['priority_cases']) == 40

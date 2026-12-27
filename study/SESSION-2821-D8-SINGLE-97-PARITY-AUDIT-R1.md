@@ -77,3 +77,8 @@ Z226、Z300、Z306缺字不以旁本替填。Z226已有识典庚寅十一课配�
 逐局表、页次映射与覆盖矩阵：study/data/zhizhi-single-97-audit-2821-r1.json
 
 本轮不改OPEN/P0、不改历史NEXT主体、不改共同研习或独立复读边界、不解冻软件算法、不准入第三书。只推进D8研究导航与位置归档。
+
+
+## 复算脚本验收纠错（2026-12-27）
+
+首次加入的复算脚本引用了早期草案字段名，与逐局JSON实际采用的字段名不一致；Windows 3.14 的 runtime-parity 测试发现该问题。逐局数据与计算结果本身未改。现已按实际schema统一校验 parity_first、rank_pool_before_parity、rank_then_parity、observed、page、half 及 summary 字段，并保留独立测试入口。以修正提交的新同头CI为最终验收依据；此前失败不得计作通过。
