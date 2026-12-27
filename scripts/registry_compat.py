@@ -88,6 +88,14 @@ def apply(reg, delta):
     positions = {t: {x['id']: i for i, x in enumerate(reg[t])} for t in TABLES}
     touched = set()
     for c in delta['corrections']:
+        # A failed pre-acceptance draft recorded one non-mutating analysis note
+        # in the corrections list. Preserve it as an audit note, but do not
+        # treat it as a source-registry row mutation.
+        if c.get('id') == 'DLR-COR-0001' and c.get('status') == 'CORRECTION_TO_PRIOR_ANALYSIS_NOT_A_SOURCE_VARIANT':
+            fields(c, 'id date target_witness_ids target_records reason corrected_claim evidence_locator effect status')
+            if c['target_witness_ids'] != ['DLR-WIT-6390', 'DLR-WIT-6392', 'DLR-WIT-6393']:
+                raise ValueError('unexpected legacy analysis-note targets')
+            continue
         fields(c, 'table id before after reason evidence')
         t, k = c['table'], c['id']
         if t not in TABLES or not isinstance(k, str) or k not in positions[t] or (t, k) in touched:
