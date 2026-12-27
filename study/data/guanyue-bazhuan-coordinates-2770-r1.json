@@ -1,0 +1,293 @@
+{
+  "schema": "DLR_GUANYUE_BAZHUAN_COORDINATE_EQUIVALENCE_2770_R1",
+  "date": "2026-12-27",
+  "baseline": {
+    "head": "d751fbaa65c6da6839e1bd6708b204d167397c7e",
+    "tree": "a5820a6002aec4e1487932065fcec22ba0b6712f",
+    "ci_run": 51994837163
+  },
+  "pins": [
+    {
+      "path": "study/data/tongshen-zhiyi-zuanyi-2752-r1.json",
+      "sha": "426aa99d88bf411601222c21466b1a1792f56918"
+    },
+    {
+      "path": "study/data/kejing-bazhuan-duchuan-2767-r1.json",
+      "sha": "5dda15f4c159b4e29222c7bb84482ea3b0c6d667"
+    },
+    {
+      "path": "study/data/wuyi-bazhuan-ming-witness-2769-r1.json",
+      "sha": "037d27322c17b409cdf4499127d9417e0a8dd2bf"
+    }
+  ],
+  "sources": {
+    "korean": {
+      "source_id": "DLR-SRC-0038",
+      "url": "https://commons.wikimedia.org/wiki/File:CNTS-00047981958_6_六壬大全.pdf",
+      "lines": [
+        123,
+        144
+      ],
+      "catalog": "CNTS-00047981958 / KOL000021720，目录1–5善本、6–9课经、10–11毕法；第6册118扫描页。1704为著录纪年，非亲验刊记。",
+      "images": [
+        {
+          "page": 1,
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/CNTS-00047981958_6_%E5%85%AD%E5%A3%AC%E5%A4%A7%E5%85%A8.pdf/page1-500px-CNTS-00047981958_6_%E5%85%AD%E5%A3%AC%E5%A4%A7%E5%85%A8.pdf.jpg",
+          "observed": "封面课经二字可辨；实际返回图像"
+        },
+        {
+          "page": 2,
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/CNTS-00047981958_6_%E5%85%AD%E5%A3%AC%E5%A4%A7%E5%85%A8.pdf/page2-500px-CNTS-00047981958_6_%E5%85%AD%E5%A3%AC%E5%A4%A7%E5%85%A8.pdf.jpg",
+          "observed": "第一个正文页见元首课、诸事起例断章法；实际返回图像"
+        }
+      ],
+      "failed": "完整PDF、第30及60面直接缩略和页选择入口失败；目标无依叶未定位。第5册不是目录所指课经部分，转6–9册；未证明5册无相关文字。"
+    },
+    "ming": {
+      "source_id": "DLR-SRC-0101",
+      "url": "https://www.shidianguji.com/book/CADAL02033440/chapter/1l6uqtt61uuqw",
+      "lines": [
+        309,
+        356,
+        385,
+        425
+      ],
+      "observed": "同一章节L337、414重复明载丁未无依巳丑丑及己未同；L342、346、422列辛丑（己/巳疑字），与标准寄宫同宫五日及四库癸丑读法不同。L348庚申亥将申时丑亥亥、L350疑巳未申将戌时丑巳巳。重复段落只计同一载体，不证原刻重出。",
+      "limits": "国图26册文件详情及完整PDF本轮失败，未得目标原影；不确认具体刻年。"
+    },
+    "siku": {
+      "source_id": "DLR-SRC-0004",
+      "url": "https://zh.wikisource.org/wiki/六壬大全_(四庫全書本)/卷05",
+      "lines": [
+        366,
+        450
+      ],
+      "observed": "卷五八专列癸丑；无依L450无标点的初日上丑等原录保留，句读假说与算法分立。"
+    },
+    "variant": {
+      "url": "https://www.zhaosir.online/Books/BookChapterDetail.aspx?did=1651",
+      "grade": "DIRECT_MODERN_COMPILATION_TEXT",
+      "observed": "现代录文标点作初传日上，丑辰上，亦是丑作中末也；并非清楚的三传串，也不是独立古刻。说明不能以一个现代断句定丑丑丑为原书实载。"
+    },
+    "cadal": {
+      "url": "https://commons.wikimedia.org/wiki/File:CADAL06054171_六壬大全·卷四~卷五.djvu",
+      "grade": "DIRECT_FILE_METADATA",
+      "observed": "浙大CADAL06054171卷四至五，184面；与此前仅卷一、八至十二等目录分开记录。130、165面入口及IA06054171.cn失败，目标叶未见。"
+    }
+  },
+  "model": {
+    "domain": "60合法日柱×11非零盘移；同寄、无直接克贼；保留D6，不裁遥克或特殊课体优先级",
+    "counts": {
+      "all": 18,
+      "ordinary": 16,
+      "D6": 2,
+      "yin": 12,
+      "yang": 6,
+      "equivalent": 18,
+      "omitted_mapping_changes": 12
+    },
+    "identity": "U(x)=x+D mod12；u4=U(u3)，所以u4−2=U(u3−2)。阳日U(a)+2=U(a+2)。阴日若将u3−2直接作初传则省略U，D≠0时必不同。",
+    "rows": [
+      {
+        "id": "丁未D3",
+        "yin": true,
+        "upper": "戌丑戌丑",
+        "first": "亥",
+        "equivalent": "亥",
+        "no_second_mapping": "申",
+        "trans": "亥戌戌",
+        "wrong_trans": "申戌戌"
+      },
+      {
+        "id": "丁未D6",
+        "yin": true,
+        "upper": "丑未丑未",
+        "first": "巳",
+        "equivalent": "巳",
+        "no_second_mapping": "亥",
+        "trans": "巳丑丑",
+        "wrong_trans": "亥丑丑"
+      },
+      {
+        "id": "丁未D9",
+        "yin": true,
+        "upper": "辰丑辰丑",
+        "first": "亥",
+        "equivalent": "亥",
+        "no_second_mapping": "寅",
+        "trans": "亥辰辰",
+        "wrong_trans": "寅辰辰"
+      },
+      {
+        "id": "丁未D10",
+        "yin": true,
+        "upper": "巳卯巳卯",
+        "first": "丑",
+        "equivalent": "丑",
+        "no_second_mapping": "卯",
+        "trans": "丑巳巳",
+        "wrong_trans": "卯巳巳"
+      },
+      {
+        "id": "丁未D11",
+        "yin": true,
+        "upper": "午巳午巳",
+        "first": "卯",
+        "equivalent": "卯",
+        "no_second_mapping": "辰",
+        "trans": "卯午午",
+        "wrong_trans": "辰午午"
+      },
+      {
+        "id": "甲寅D4",
+        "yin": false,
+        "upper": "午戌午戌",
+        "first": "申",
+        "equivalent": "申",
+        "no_second_mapping": "申",
+        "trans": "申午午",
+        "wrong_trans": "申午午"
+      },
+      {
+        "id": "甲寅D9",
+        "yin": false,
+        "upper": "亥申亥申",
+        "first": "丑",
+        "equivalent": "丑",
+        "no_second_mapping": "丑",
+        "trans": "丑亥亥",
+        "wrong_trans": "丑亥亥"
+      },
+      {
+        "id": "己未D1",
+        "yin": true,
+        "upper": "申酉申酉",
+        "first": "未",
+        "equivalent": "未",
+        "no_second_mapping": "午",
+        "trans": "未申申",
+        "wrong_trans": "午申申"
+      },
+      {
+        "id": "己未D2",
+        "yin": true,
+        "upper": "酉亥酉亥",
+        "first": "酉",
+        "equivalent": "酉",
+        "no_second_mapping": "未",
+        "trans": "酉酉酉",
+        "wrong_trans": "未酉酉"
+      },
+      {
+        "id": "己未D3",
+        "yin": true,
+        "upper": "戌丑戌丑",
+        "first": "亥",
+        "equivalent": "亥",
+        "no_second_mapping": "申",
+        "trans": "亥戌戌",
+        "wrong_trans": "申戌戌"
+      },
+      {
+        "id": "己未D6",
+        "yin": true,
+        "upper": "丑未丑未",
+        "first": "巳",
+        "equivalent": "巳",
+        "no_second_mapping": "亥",
+        "trans": "巳丑丑",
+        "wrong_trans": "亥丑丑"
+      },
+      {
+        "id": "己未D9",
+        "yin": true,
+        "upper": "辰丑辰丑",
+        "first": "亥",
+        "equivalent": "亥",
+        "no_second_mapping": "寅",
+        "trans": "亥辰辰",
+        "wrong_trans": "寅辰辰"
+      },
+      {
+        "id": "己未D10",
+        "yin": true,
+        "upper": "巳卯巳卯",
+        "first": "丑",
+        "equivalent": "丑",
+        "no_second_mapping": "卯",
+        "trans": "丑巳巳",
+        "wrong_trans": "卯巳巳"
+      },
+      {
+        "id": "己未D11",
+        "yin": true,
+        "upper": "午巳午巳",
+        "first": "卯",
+        "equivalent": "卯",
+        "no_second_mapping": "辰",
+        "trans": "卯午午",
+        "wrong_trans": "辰午午"
+      },
+      {
+        "id": "庚申D1",
+        "yin": false,
+        "upper": "酉戌酉戌",
+        "first": "亥",
+        "equivalent": "亥",
+        "no_second_mapping": "亥",
+        "trans": "亥酉酉",
+        "wrong_trans": "亥酉酉"
+      },
+      {
+        "id": "庚申D3",
+        "yin": false,
+        "upper": "亥寅亥寅",
+        "first": "丑",
+        "equivalent": "丑",
+        "no_second_mapping": "丑",
+        "trans": "丑亥亥",
+        "wrong_trans": "丑亥亥"
+      },
+      {
+        "id": "庚申D5",
+        "yin": false,
+        "upper": "丑午丑午",
+        "first": "卯",
+        "equivalent": "卯",
+        "no_second_mapping": "卯",
+        "trans": "卯丑丑",
+        "wrong_trans": "卯丑丑"
+      },
+      {
+        "id": "庚申D11",
+        "yin": false,
+        "upper": "未午未午",
+        "first": "酉",
+        "equivalent": "酉",
+        "no_second_mapping": "酉",
+        "trans": "酉未未",
+        "wrong_trans": "酉未未"
+      }
+    ],
+    "actual_same_lodge": [
+      "甲寅",
+      "丁未",
+      "己未",
+      "庚申",
+      "癸丑"
+    ],
+    "limits": "比较几何表达，不裁古籍所有阴日通则；丑丑丑为既有文字异读候选，与遗漏映射得到亥丑丑不同。"
+  },
+  "execution": {
+    "script": "study/research/guanyue-bazhuan-coordinates-2770-r1.py",
+    "git_blob_sha1": "d650b991de17c05d6c085ce2de9111ba70e99466",
+    "utf8_bytes": 1406,
+    "python_exit_code": 0,
+    "js_independent": true
+  },
+  "limits": [
+    "新增实见2图为同一韩国藏本第6册封面及首正文面，不是目标无依原叶或独立两本。",
+    "明代数字文本重出不证明古本重复；辛/癸、己/巳待原影，不静默改字。",
+    "不新增SRC，不全库URL去重；原NEXT、189 OPEN/P0、历史前沿、第三书、案例预注册及生产冻结不变。"
+  ]
+}
