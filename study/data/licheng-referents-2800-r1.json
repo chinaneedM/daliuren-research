@@ -1,0 +1,169 @@
+{
+  "rows": [
+    {
+      "day": "己卯",
+      "ju": 2,
+      "licheng": 5732,
+      "jiying": 5929,
+      "following": 5930,
+      "upper": "午巳寅丑",
+      "lower": "己午卯寅",
+      "thieves": "4",
+      "attacks": "",
+      "head": "寅卯",
+      "end_pair": "蛇虎",
+      "head_positions": "3",
+      "initial_positions": "4",
+      "head_pair": "朱空",
+      "triple": "丑子亥",
+      "initial_seat": "寅",
+      "ink": [
+        "蛇虎",
+        "贵常",
+        "后玄"
+      ],
+      "calculated": [
+        "蛇虎",
+        "贵常",
+        "后玄"
+      ],
+      "matches": [
+        "initial"
+      ],
+      "hidden": "丁丙乙",
+      "void": "申酉"
+    },
+    {
+      "day": "己未",
+      "ju": 8,
+      "licheng": 5915,
+      "jiying": 5951,
+      "following": 5952,
+      "upper": "子巳子巳",
+      "lower": "己子未子",
+      "thieves": "1234",
+      "attacks": "",
+      "head": "子未",
+      "end_pair": "贵勾",
+      "head_positions": "13",
+      "initial_positions": "24",
+      "head_pair": "贵勾",
+      "triple": "巳戌卯",
+      "initial_seat": "子",
+      "ink": [
+        "虎玄",
+        "朱朱",
+        "玄虎"
+      ],
+      "calculated": [
+        "虎玄",
+        "朱朱",
+        "玄虎"
+      ],
+      "matches": [
+        "phrase"
+      ],
+      "hidden": "丁壬乙",
+      "void": "子丑"
+    },
+    {
+      "day": "己卯",
+      "ju": 8,
+      "licheng": 5852,
+      "jiying": 5935,
+      "following": 5975,
+      "upper": "子巳申丑",
+      "lower": "己子卯申",
+      "thieves": "12",
+      "attacks": "3",
+      "head": "巳子",
+      "end_pair": "虎玄",
+      "head_positions": "2",
+      "initial_positions": "2",
+      "head_pair": "虎玄",
+      "triple": "巳戌卯",
+      "initial_seat": "子",
+      "ink": [
+        "玄",
+        "朱",
+        "虎"
+      ],
+      "calculated": [
+        "虎玄",
+        "朱朱",
+        "玄虎"
+      ],
+      "matches": [
+        "phrase",
+        "initial"
+      ],
+      "hidden": "辛甲己",
+      "void": "申酉"
+    }
+  ],
+  "links": [
+    {
+      "source": "己卯2",
+      "target": "乙丑4",
+      "witness": 5885,
+      "target_phrase": "丑辰",
+      "calculated": "蛇青",
+      "text_pair": "蛇青",
+      "cited_for": "昼蛇"
+    },
+    {
+      "source": "己未8",
+      "target": "甲子8",
+      "witness": 5976,
+      "target_phrase": "子未",
+      "calculated": "蛇青",
+      "text_pair": "蛇青",
+      "cited_for": "加临"
+    },
+    {
+      "source": "己未8",
+      "target": "乙丑2",
+      "witness": 5885,
+      "target_phrase": "子丑",
+      "calculated": "贵常",
+      "text_pair": "贵常",
+      "cited_for": "昼贵"
+    },
+    {
+      "source": "己未8",
+      "target": "己丑4",
+      "witness": 5738,
+      "target_phrase": "子卯",
+      "calculated": "贵勾",
+      "text_pair": "贵勾",
+      "cited_for": "夜勾"
+    },
+    {
+      "source": "己卯8",
+      "target": "丁卯8",
+      "witness": 5885,
+      "target_phrase": "巳子",
+      "calculated": "空常",
+      "text_pair": "空常",
+      "cited_for": "加临"
+    },
+    {
+      "source": "己卯8",
+      "target": "己巳7",
+      "witness": 5886,
+      "target_phrase": "巳亥",
+      "calculated": "虎玄",
+      "text_pair": "虎玄",
+      "cited_for": "昼虎"
+    },
+    {
+      "source": "己卯8",
+      "target": "乙丑5",
+      "witness": 5752,
+      "target_phrase": "巳酉",
+      "calculated": "青玄",
+      "text_pair": "青蛇",
+      "cited_for": "夜玄"
+    }
+  ]
+}
