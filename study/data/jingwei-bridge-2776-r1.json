@@ -1,0 +1,917 @@
+{
+  "schema": "DLR_JINGWEI_BRIDGE_2776_R1",
+  "table": "https://wap.bjoshop.com/library/detail.asp?id=392364",
+  "accessed": "2026-12-27",
+  "normalized_300_lines_sha256": "0ff67608e9a8cc5deaeab9ebb029f89b3e36ae2638cb89cf2243226420442a07",
+  "pins": {
+    "SESSION-2524-JINGWEI-720-DIFFERENCE-INDEX-R1.json": "70833b31fd95d968b0885875f7afbddaa14567ef6ee65e94880a39ba2028686e",
+    "SESSION-2524-JINGWEI-JIAZI-XUN-120-TEXT-AUDIT-R1.json": "2432f921dddeeeb712c929196a6506bc63544e06769ce53ab40fc8ded1a22bfb",
+    "SESSION-2524-JINGWEI-JIAXU-XUN-120-TEXT-AUDIT-R1.json": "c4d62764b7fb590516fffc1c8cf0da36284c770bbb7ee531a17470ac95048057",
+    "SESSION-2524-JINGWEI-JIASHEN-XUN-120-TEXT-AUDIT-R1.json": "0553430b19c7d52a924fe87810cbd57a3bed8e53daf40c3d2203e43f7e12f922",
+    "SESSION-2524-JINGWEI-JIAWU-XUN-120-TEXT-AUDIT-R1.json": "d641290a5140e9668376a012d88d7e73df10c064ecf2656364c183f228a0a6df",
+    "SESSION-2524-JINGWEI-JIACHEN-XUN-120-TEXT-AUDIT-R1.json": "39e648a7d042cd2b01c416b23be62a7ca78553d335bec727d1be246cfe3edd7a",
+    "SESSION-2524-JINGWEI-JIAYIN-XUN-120-TEXT-AUDIT-R1.json": "ecfda68b18372a9f500f1aeb4859da013a55fe2f8f42e54c76c69eb591cac470",
+    "SESSION-1261-JINGWEI-FUYIN-PUNISHMENT-VARIANT-R1.md": "4dc196f2957265edf9514590524c1d708db53fb96ea168fa08516c0985edb386",
+    "SESSION-1262-JINGWEI-ORDINARY-CHAIN-DIVERGENCE-R1.md": "150125a980e24d5602c31fa69f3ed06197fb96c068b1beea85e44b25d38c78f8",
+    "SESSION-1263-JINGWEI-INITIAL-PRIORITY-DIVERGENCE-R1.md": "0992faf658936f0c9fa8cbd7e8bf0ec3fa7d04098da374125d7aaac49849c2ef",
+    "SESSION-1264-JINGWEI-SEVEN-UNRESOLVED-CROSSBOOK-R1.md": "214f2751b202166982aeba83419d34556aac66577a71cbf0499fd54caeaef6f2",
+    "SESSION-1266-JINGWEI-JIAZI-XUN-FOUR-LESSONS-R1.md": "5cfe15f9bda6d94fe4c88d658e061e7ca5ec7460dabf9f26cab2cfa26d9f8f78",
+    "SESSION-1267-JINGWEI-JIAXU-XUN-FOUR-LESSONS-R1.md": "b52f5ffbd3a8d3959f46af0fc4a876713178d82b2a8df17b16ec3756280ba039",
+    "SESSION-1268-JINGWEI-JIASHEN-XUN-FOUR-LESSONS-R1.md": "06bfcfee8eccd9f4785fa3d69e3744f33bc2ed34bace70d628ed0016ee30017f",
+    "SESSION-1269-JINGWEI-JIAWU-XUN-FOUR-LESSONS-R1.md": "0832cfd94626537a64ac76c7ceb98129bd05e3a5ea2c070b5e24318b557aba97",
+    "SESSION-1270-JINGWEI-JIACHEN-XUN-FOUR-LESSONS-R1.md": "4a524bc4c16b2bcbd4f1cf66a72731b9ed6f10510fafae0ccc77006bbcad917d",
+    "SESSION-1271-JINGWEI-JIAYIN-XUN-FOUR-LESSONS-R1.md": "f0276367a4bd70357424d60833023250fe8c1cad739acd54d1e7db93cd6fae83",
+    "SESSION-1287-JINGWEI-ANOMALY-KEY-ORIGINAL-TARGET-MAP-R1.md": "831b6d42f6f9a308d114429f0495d2eab30119c04e8b8419cd9590cd35e4b63c"
+  },
+  "lesson_counts_per_xun": [
+    [
+      2,
+      2
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      6,
+      8
+    ],
+    [
+      8,
+      8
+    ],
+    [
+      5,
+      8
+    ],
+    [
+      4,
+      4
+    ]
+  ],
+  "changes": {
+    "->-": 659,
+    "L>L": 21,
+    "T>T": 5,
+    "T>-": 3,
+    "->T": 22,
+    "U>-": 3,
+    "U>T": 2,
+    "L>LT": 1,
+    "LT>LT": 2,
+    "LU>LT": 1,
+    "LU>L": 1
+  },
+  "rows": [
+    {
+      "day": "甲子",
+      "ju": 10,
+      "d": 3,
+      "first_line": 19,
+      "old": "L",
+      "new": "L",
+      "observed": "申亥寅",
+      "old_selected": null,
+      "model_2524": "申亥寅",
+      "group": null,
+      "lesson_diffs": [
+        "下2午/子"
+      ]
+    },
+    {
+      "day": "乙丑",
+      "ju": 1,
+      "d": 0,
+      "first_line": 29,
+      "old": "T",
+      "new": "T",
+      "observed": "辰丑辰",
+      "old_selected": "辰丑戌",
+      "model_2524": "辰丑戌",
+      "group": "residual",
+      "lesson_diffs": []
+    },
+    {
+      "day": "乙丑",
+      "ju": 3,
+      "d": 10,
+      "first_line": 29,
+      "old": "L",
+      "new": "L",
+      "observed": "亥酉未",
+      "old_selected": null,
+      "model_2524": "亥酉未",
+      "group": null,
+      "lesson_diffs": [
+        "上3辰/子"
+      ]
+    },
+    {
+      "day": "丁卯",
+      "ju": 1,
+      "d": 0,
+      "first_line": 49,
+      "old": "T",
+      "new": "",
+      "observed": "卯子午",
+      "old_selected": "卯子卯",
+      "model_2524": "卯子午",
+      "group": null,
+      "lesson_diffs": []
+    },
+    {
+      "day": "丁卯",
+      "ju": 3,
+      "d": 10,
+      "first_line": 49,
+      "old": "",
+      "new": "T",
+      "observed": "丑亥酉",
+      "old_selected": null,
+      "model_2524": "亥酉未",
+      "group": "crosswalk",
+      "lesson_diffs": []
+    },
+    {
+      "day": "丁卯",
+      "ju": 9,
+      "d": 4,
+      "first_line": 49,
+      "old": "",
+      "new": "T",
+      "observed": "未亥卯",
+      "old_selected": null,
+      "model_2524": "亥卯未",
+      "group": "crosswalk",
+      "lesson_diffs": []
+    },
+    {
+      "day": "丁卯",
+      "ju": 12,
+      "d": 1,
+      "first_line": 49,
+      "old": "U",
+      "new": "",
+      "observed": "辰巳午",
+      "old_selected": null,
+      "model_2524": "辰巳午",
+      "group": null,
+      "lesson_diffs": []
+    },
+    {
+      "day": "戊辰",
+      "ju": 7,
+      "d": 6,
+      "first_line": 59,
+      "old": "U",
+      "new": "T",
+      "observed": "巳亥巳",
+      "old_selected": null,
+      "model_2524": "亥巳亥",
+      "group": "residual",
+      "lesson_diffs": []
+    },
+    {
+      "day": "庚午",
+      "ju": 3,
+      "d": 10,
+      "first_line": 79,
+      "old": "",
+      "new": "T",
+      "observed": "午辰寅",
+      "old_selected": null,
+      "model_2524": "寅子戌",
+      "group": "crosswalk",
+      "lesson_diffs": []
+    },
+    {
+      "day": "庚午",
+      "ju": 5,
+      "d": 8,
+      "first_line": 79,
+      "old": "",
+      "new": "T",
+      "observed": "戌午寅",
+      "old_selected": null,
+      "model_2524": "子申辰",
+      "group": "crosswalk",
+      "lesson_diffs": []
+    },
+    {
+      "day": "癸酉",
+      "ju": 4,
+      "d": 9,
+      "first_line": 109,
+      "old": "U",
+      "new": "",
+      "observed": "午卯子",
+      "old_selected": null,
+      "model_2524": "午卯子",
+      "group": null,
+      "lesson_diffs": []
+    },
+    {
+      "day": "癸酉",
+      "ju": 6,
+      "d": 7,
+      "first_line": 109,
+      "old": "",
+      "new": "T",
+      "observed": "卯戌巳",
+      "old_selected": null,
+      "model_2524": "亥午丑",
+      "group": "crosswalk",
+      "lesson_diffs": []
+    },
+    {
+      "day": "甲戌",
+      "ju": 6,
+      "d": 7,
+      "first_line": 119,
+      "old": "T",
+      "new": "T",
+      "observed": "子子寅",
+      "old_selected": "子未寅",
+      "model_2524": "子未寅",
+      "group": "residual",
+      "lesson_diffs": []
+    },
+    {
+      "day": "己卯",
+      "ju": 1,
+      "d": 0,
+      "first_line": 169,
+      "old": "T",
+      "new": "",
+      "observed": "卯子午",
+      "old_selected": "卯子卯",
+      "model_2524": "卯子午",
+      "group": null,
+      "lesson_diffs": []
+    },
+    {
+      "day": "己卯",
+      "ju": 3,
+      "d": 10,
+      "first_line": 169,
+      "old": "",
+      "new": "T",
+      "observed": "丑亥酉",
+      "old_selected": null,
+      "model_2524": "亥酉未",
+      "group": "crosswalk",
+      "lesson_diffs": []
+    },
+    {
+      "day": "己卯",
+      "ju": 9,
+      "d": 4,
+      "first_line": 169,
+      "old": "",
+      "new": "T",
+      "observed": "未亥卯",
+      "old_selected": null,
+      "model_2524": "亥卯未",
+      "group": "crosswalk",
+      "lesson_diffs": []
+    },
+    {
+      "day": "庚辰",
+      "ju": 3,
+      "d": 10,
+      "first_line": 179,
+      "old": "",
+      "new": "T",
+      "observed": "午辰寅",
+      "old_selected": null,
+      "model_2524": "寅子戌",
+      "group": "crosswalk",
+      "lesson_diffs": []
+    },
+    {
+      "day": "壬午",
+      "ju": 1,
+      "d": 0,
+      "first_line": 199,
+      "old": "L",
+      "new": "L",
+      "observed": "亥午子",
+      "old_selected": null,
+      "model_2524": "亥午子",
+      "group": null,
+      "lesson_diffs": [
+        "下2亥/午"
+      ]
+    },
+    {
+      "day": "癸未",
+      "ju": 5,
+      "d": 8,
+      "first_line": 209,
+      "old": "",
+      "new": "T",
+      "observed": "巳丑酉",
+      "old_selected": null,
+      "model_2524": "卯亥未",
+      "group": "crosswalk",
+      "lesson_diffs": []
+    },
+    {
+      "day": "甲申",
+      "ju": 5,
+      "d": 8,
+      "first_line": 219,
+      "old": "",
+      "new": "T",
+      "observed": "戌午寅",
+      "old_selected": null,
+      "model_2524": "子申辰",
+      "group": "crosswalk",
+      "lesson_diffs": []
+    },
+    {
+      "day": "乙酉",
+      "ju": 4,
+      "d": 9,
+      "first_line": 229,
+      "old": "L",
+      "new": "L",
+      "observed": "丑戌未",
+      "old_selected": null,
+      "model_2524": "丑戌未",
+      "group": null,
+      "lesson_diffs": [
+        "下3辰/丑"
+      ]
+    },
+    {
+      "day": "乙酉",
+      "ju": 6,
+      "d": 7,
+      "first_line": 229,
+      "old": "T",
+      "new": "T",
+      "observed": "午丑申",
+      "old_selected": "亥午丑",
+      "model_2524": "亥午丑",
+      "group": "residual",
+      "lesson_diffs": []
+    },
+    {
+      "day": "戊子",
+      "ju": 1,
+      "d": 0,
+      "first_line": 259,
+      "old": "L",
+      "new": "L",
+      "observed": "巳申寅",
+      "old_selected": null,
+      "model_2524": "巳申寅",
+      "group": null,
+      "lesson_diffs": [
+        "下4丙/戊"
+      ]
+    },
+    {
+      "day": "己丑",
+      "ju": 2,
+      "d": 11,
+      "first_line": 269,
+      "old": "L",
+      "new": "L",
+      "observed": "子亥戌",
+      "old_selected": null,
+      "model_2524": "子亥戌",
+      "group": null,
+      "lesson_diffs": [
+        "下4巳/己"
+      ]
+    },
+    {
+      "day": "己丑",
+      "ju": 5,
+      "d": 8,
+      "first_line": 269,
+      "old": "",
+      "new": "T",
+      "observed": "巳丑酉",
+      "old_selected": null,
+      "model_2524": "卯亥未",
+      "group": "crosswalk",
+      "lesson_diffs": []
+    },
+    {
+      "day": "庚寅",
+      "ju": 5,
+      "d": 8,
+      "first_line": 279,
+      "old": "L",
+      "new": "LT",
+      "observed": "戌午寅",
+      "old_selected": null,
+      "model_2524": "子申辰",
+      "group": "crosswalk",
+      "lesson_diffs": [
+        "下1辰/戌"
+      ]
+    },
+    {
+      "day": "庚寅",
+      "ju": 7,
+      "d": 6,
+      "first_line": 279,
+      "old": "L",
+      "new": "L",
+      "observed": "寅申寅",
+      "old_selected": null,
+      "model_2524": "寅申寅",
+      "group": null,
+      "lesson_diffs": [
+        "下1寅/申",
+        "下2申/寅"
+      ]
+    },
+    {
+      "day": "辛卯",
+      "ju": 1,
+      "d": 0,
+      "first_line": 289,
+      "old": "T",
+      "new": "",
+      "observed": "卯子午",
+      "old_selected": "卯子卯",
+      "model_2524": "卯子午",
+      "group": null,
+      "lesson_diffs": []
+    },
+    {
+      "day": "辛卯",
+      "ju": 3,
+      "d": 10,
+      "first_line": 289,
+      "old": "",
+      "new": "T",
+      "observed": "丑亥酉",
+      "old_selected": null,
+      "model_2524": "亥酉未",
+      "group": "crosswalk",
+      "lesson_diffs": []
+    },
+    {
+      "day": "辛卯",
+      "ju": 9,
+      "d": 4,
+      "first_line": 289,
+      "old": "",
+      "new": "T",
+      "observed": "未亥卯",
+      "old_selected": null,
+      "model_2524": "亥卯未",
+      "group": "crosswalk",
+      "lesson_diffs": []
+    },
+    {
+      "day": "壬辰",
+      "ju": 8,
+      "d": 5,
+      "first_line": 299,
+      "old": "LT",
+      "new": "LT",
+      "observed": "酉寅未",
+      "old_selected": "寅未子",
+      "model_2524": "寅未子",
+      "group": "residual",
+      "lesson_diffs": [
+        "上1子/寅",
+        "上2寅/酉"
+      ]
+    },
+    {
+      "day": "甲午",
+      "ju": 3,
+      "d": 10,
+      "first_line": 319,
+      "old": "",
+      "new": "T",
+      "observed": "戌申午",
+      "old_selected": null,
+      "model_2524": "寅子戌",
+      "group": "crosswalk",
+      "lesson_diffs": []
+    },
+    {
+      "day": "甲午",
+      "ju": 7,
+      "d": 6,
+      "first_line": 319,
+      "old": "T",
+      "new": "T",
+      "observed": "申寅申",
+      "old_selected": "寅申寅",
+      "model_2524": "寅申寅",
+      "group": "residual",
+      "lesson_diffs": []
+    },
+    {
+      "day": "乙未",
+      "ju": 4,
+      "d": 9,
+      "first_line": 329,
+      "old": "LT",
+      "new": "LT",
+      "observed": "丑未未",
+      "old_selected": "丑戌未",
+      "model_2524": "丑戌未",
+      "group": "residual",
+      "lesson_diffs": [
+        "下1戌/辰"
+      ]
+    },
+    {
+      "day": "丁酉",
+      "ju": 4,
+      "d": 9,
+      "first_line": 349,
+      "old": "L",
+      "new": "L",
+      "observed": "午卯子",
+      "old_selected": null,
+      "model_2524": "午卯子",
+      "group": null,
+      "lesson_diffs": [
+        "下4己/丁"
+      ]
+    },
+    {
+      "day": "丁酉",
+      "ju": 8,
+      "d": 5,
+      "first_line": 349,
+      "old": "L",
+      "new": "L",
+      "observed": "未子巳",
+      "old_selected": null,
+      "model_2524": "未子巳",
+      "group": null,
+      "lesson_diffs": [
+        "下4己/丁"
+      ]
+    },
+    {
+      "day": "戊戌",
+      "ju": 3,
+      "d": 10,
+      "first_line": 359,
+      "old": "L",
+      "new": "L",
+      "observed": "丑亥酉",
+      "old_selected": null,
+      "model_2524": "丑亥酉",
+      "group": null,
+      "lesson_diffs": [
+        "下3辰/卯"
+      ]
+    },
+    {
+      "day": "戊戌",
+      "ju": 7,
+      "d": 6,
+      "first_line": 359,
+      "old": "LU",
+      "new": "LT",
+      "observed": "巳亥巳",
+      "old_selected": null,
+      "model_2524": "亥巳亥",
+      "group": "residual",
+      "lesson_diffs": [
+        "下4巳/戊"
+      ]
+    },
+    {
+      "day": "己亥",
+      "ju": 9,
+      "d": 4,
+      "first_line": 369,
+      "old": "",
+      "new": "T",
+      "observed": "未亥卯",
+      "old_selected": null,
+      "model_2524": "亥卯未",
+      "group": "crosswalk",
+      "lesson_diffs": []
+    },
+    {
+      "day": "己亥",
+      "ju": 12,
+      "d": 1,
+      "first_line": 369,
+      "old": "T",
+      "new": "T",
+      "observed": "丑寅寅",
+      "old_selected": "丑寅卯",
+      "model_2524": "丑寅卯",
+      "group": "residual",
+      "lesson_diffs": []
+    },
+    {
+      "day": "庚子",
+      "ju": 1,
+      "d": 0,
+      "first_line": 379,
+      "old": "L",
+      "new": "L",
+      "observed": "申寅巳",
+      "old_selected": null,
+      "model_2524": "申寅巳",
+      "group": null,
+      "lesson_diffs": [
+        "下3庚/申"
+      ]
+    },
+    {
+      "day": "庚子",
+      "ju": 8,
+      "d": 5,
+      "first_line": 379,
+      "old": "L",
+      "new": "L",
+      "observed": "巳戌卯",
+      "old_selected": null,
+      "model_2524": "巳戌卯",
+      "group": null,
+      "lesson_diffs": [
+        "下1戌/巳"
+      ]
+    },
+    {
+      "day": "辛丑",
+      "ju": 9,
+      "d": 4,
+      "first_line": 389,
+      "old": "L",
+      "new": "L",
+      "observed": "酉丑巳",
+      "old_selected": null,
+      "model_2524": "酉丑巳",
+      "group": null,
+      "lesson_diffs": [
+        "下3卯/寅"
+      ]
+    },
+    {
+      "day": "癸卯",
+      "ju": 3,
+      "d": 10,
+      "first_line": 409,
+      "old": "",
+      "new": "T",
+      "observed": "丑亥酉",
+      "old_selected": null,
+      "model_2524": "亥酉未",
+      "group": "crosswalk",
+      "lesson_diffs": []
+    },
+    {
+      "day": "甲辰",
+      "ju": 3,
+      "d": 10,
+      "first_line": 419,
+      "old": "",
+      "new": "T",
+      "observed": "戌申午",
+      "old_selected": null,
+      "model_2524": "寅子戌",
+      "group": "crosswalk",
+      "lesson_diffs": []
+    },
+    {
+      "day": "甲辰",
+      "ju": 5,
+      "d": 8,
+      "first_line": 419,
+      "old": "",
+      "new": "T",
+      "observed": "戌午寅",
+      "old_selected": null,
+      "model_2524": "子申辰",
+      "group": "crosswalk",
+      "lesson_diffs": []
+    },
+    {
+      "day": "甲辰",
+      "ju": 7,
+      "d": 6,
+      "first_line": 419,
+      "old": "L",
+      "new": "L",
+      "observed": "寅申寅",
+      "old_selected": null,
+      "model_2524": "寅申寅",
+      "group": null,
+      "lesson_diffs": [
+        "下4寅/甲"
+      ]
+    },
+    {
+      "day": "甲辰",
+      "ju": 8,
+      "d": 5,
+      "first_line": 419,
+      "old": "",
+      "new": "T",
+      "observed": "寅未子",
+      "old_selected": null,
+      "model_2524": "子巳戌",
+      "group": "crosswalk",
+      "lesson_diffs": []
+    },
+    {
+      "day": "乙巳",
+      "ju": 8,
+      "d": 5,
+      "first_line": 429,
+      "old": "L",
+      "new": "L",
+      "observed": "寅未子",
+      "old_selected": null,
+      "model_2524": "寅未子",
+      "group": null,
+      "lesson_diffs": [
+        "上3定/寅",
+        "下3戌/酉"
+      ]
+    },
+    {
+      "day": "丁未",
+      "ju": 2,
+      "d": 11,
+      "first_line": 449,
+      "old": "L",
+      "new": "L",
+      "observed": "卯午午",
+      "old_selected": null,
+      "model_2524": "卯午午",
+      "group": null,
+      "lesson_diffs": [
+        "下1巳/午",
+        "下2午/未",
+        "下3巳/午"
+      ]
+    },
+    {
+      "day": "己酉",
+      "ju": 5,
+      "d": 8,
+      "first_line": 469,
+      "old": "",
+      "new": "T",
+      "observed": "巳丑酉",
+      "old_selected": null,
+      "model_2524": "卯亥未",
+      "group": "crosswalk",
+      "lesson_diffs": []
+    },
+    {
+      "day": "辛亥",
+      "ju": 3,
+      "d": 10,
+      "first_line": 489,
+      "old": "L",
+      "new": "L",
+      "observed": "午辰寅",
+      "old_selected": null,
+      "model_2524": "午辰寅",
+      "group": null,
+      "lesson_diffs": [
+        "下4庚/辛"
+      ]
+    },
+    {
+      "day": "壬子",
+      "ju": 5,
+      "d": 8,
+      "first_line": 499,
+      "old": "LU",
+      "new": "L",
+      "observed": "未卯亥",
+      "old_selected": null,
+      "model_2524": "未卯亥",
+      "group": null,
+      "lesson_diffs": [
+        "上4亥/未"
+      ]
+    },
+    {
+      "day": "乙卯",
+      "ju": 3,
+      "d": 10,
+      "first_line": 529,
+      "old": "",
+      "new": "T",
+      "observed": "丑亥酉",
+      "old_selected": null,
+      "model_2524": "亥酉未",
+      "group": "crosswalk",
+      "lesson_diffs": []
+    },
+    {
+      "day": "乙卯",
+      "ju": 6,
+      "d": 7,
+      "first_line": 529,
+      "old": "U",
+      "new": "T",
+      "observed": "戌巳子",
+      "old_selected": null,
+      "model_2524": "午丑申",
+      "group": "crosswalk",
+      "lesson_diffs": []
+    },
+    {
+      "day": "乙卯",
+      "ju": 9,
+      "d": 4,
+      "first_line": 529,
+      "old": "",
+      "new": "T",
+      "observed": "未亥卯",
+      "old_selected": null,
+      "model_2524": "亥卯未",
+      "group": "crosswalk",
+      "lesson_diffs": []
+    },
+    {
+      "day": "丙辰",
+      "ju": 2,
+      "d": 11,
+      "first_line": 539,
+      "old": "L",
+      "new": "L",
+      "observed": "卯寅丑",
+      "old_selected": null,
+      "model_2524": "卯寅丑",
+      "group": null,
+      "lesson_diffs": [
+        "下2寅/辰"
+      ]
+    },
+    {
+      "day": "丁巳",
+      "ju": 8,
+      "d": 5,
+      "first_line": 549,
+      "old": "L",
+      "new": "L",
+      "observed": "巳戌卯",
+      "old_selected": null,
+      "model_2524": "巳戌卯",
+      "group": null,
+      "lesson_diffs": [
+        "下2亥/巳"
+      ]
+    },
+    {
+      "day": "戊午",
+      "ju": 2,
+      "d": 11,
+      "first_line": 559,
+      "old": "L",
+      "new": "L",
+      "observed": "卯寅丑",
+      "old_selected": null,
+      "model_2524": "卯寅丑",
+      "group": null,
+      "lesson_diffs": [
+        "下4丙/戊"
+      ]
+    },
+    {
+      "day": "壬戌",
+      "ju": 5,
+      "d": 8,
+      "first_line": 599,
+      "old": "U",
+      "new": "",
+      "observed": "未卯亥",
+      "old_selected": null,
+      "model_2524": "未卯亥",
+      "group": null,
+      "lesson_diffs": []
+    },
+    {
+      "day": "癸亥",
+      "ju": 4,
+      "d": 9,
+      "first_line": 609,
+      "old": "L",
+      "new": "L",
+      "observed": "巳寅亥",
+      "old_selected": null,
+      "model_2524": "巳寅亥",
+      "group": null,
+      "lesson_diffs": [
+        "上4辰/戌"
+      ]
+    }
+  ]
+}
