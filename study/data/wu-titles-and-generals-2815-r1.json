@@ -1,0 +1,125 @@
+{
+  "witnesses": {
+    "B97": 6193,
+    "B98": 6194,
+    "B99": 6195,
+    "B100": 6196,
+    "L77": 5862,
+    "L78": 6197,
+    "L79": 6198,
+    "L18": 6199,
+    "L19": 6200,
+    "N1-209": 6201,
+    "N1-210": 6202,
+    "N1-211": 6203,
+    "N1-212": 6204
+  },
+  "blue": [
+    {
+      "key": "戊辰6",
+      "page": 6193,
+      "heading": "见机",
+      "upper": "子未亥午",
+      "lower": "戊子辰亥",
+      "thief": "134",
+      "attack": "2",
+      "eligible": "子午",
+      "seq": "子未寅",
+      "raw_pairs": "蛇青玄贵后虎",
+      "calculated": "蛇青空贵后虎"
+    },
+    {
+      "key": "戊戌6",
+      "page": 5862,
+      "heading": "重审",
+      "upper": "子未巳子",
+      "lower": "戊子戌巳",
+      "thief": "1",
+      "attack": "24",
+      "eligible": "子",
+      "seq": "子未寅",
+      "raw_pairs": "蛇青空贵后虎",
+      "calculated": "蛇青空贵后虎"
+    },
+    {
+      "key": "戊辰7",
+      "page": 6195,
+      "heading": "无依",
+      "upper": "亥巳戌辰",
+      "lower": "戊亥辰戌",
+      "thief": "12",
+      "attack": "",
+      "eligible": "亥巳",
+      "seq": "巳亥巳",
+      "raw_pairs": "常阴朱勾常阴",
+      "calculated": "常阴朱勾常阴"
+    },
+    {
+      "key": "戊戌7",
+      "page": 6197,
+      "heading": "无依",
+      "upper": "亥巳辰戌",
+      "lower": "戊亥戌辰",
+      "thief": "12",
+      "attack": "",
+      "eligible": "亥巳",
+      "seq": "巳亥巳",
+      "raw_pairs": "常阴朱勾常阴",
+      "calculated": "常阴朱勾常阴"
+    },
+    {
+      "key": "甲午11",
+      "page": 6199,
+      "heading": "见机",
+      "upper": "辰午申戌",
+      "lower": "甲辰午申",
+      "thief": "13",
+      "attack": "",
+      "eligible": "辰申",
+      "seq": "辰午申",
+      "raw_pairs": "合合青蛇虎后",
+      "calculated": "合合青蛇虎后"
+    }
+  ],
+  "taipei": {
+    "witness": 6201,
+    "upper": "子未亥午",
+    "lower": "戊子辰亥",
+    "heading": "见机",
+    "seq": "子未寅",
+    "raw_pairs": "蛇青空贵后虎"
+  },
+  "mismatches": [
+    [
+      "戊辰6",
+      2,
+      "右",
+      "玄",
+      "空"
+    ]
+  ],
+  "from_endpoints": [
+    [
+      {
+        "zero": 1,
+        "step": -1,
+        "middle": "空"
+      }
+    ],
+    [
+      {
+        "zero": 5,
+        "step": 1,
+        "middle": "贵"
+      }
+    ]
+  ],
+  "guide": {
+    "witness": "DLR-WIT-0919",
+    "day": "戊辰",
+    "hour": "辰",
+    "chart": "巳亥巳",
+    "pairs_day": "常朱常",
+    "inferred_general": "戌"
+  }
+}
