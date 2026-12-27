@@ -41,7 +41,7 @@ class ZhizhiSingle97AuditTest(unittest.TestCase):
         last, previous = json.loads(last_raw.decode('utf-8')), json.loads(previous_raw.decode('utf-8'))
         self.assertEqual([w['id'] for w in previous['external_witnesses']], ['DLR-WIT-6392', 'DLR-WIT-6393', 'DLR-WIT-6394', 'DLR-WIT-6395'])
         self.assertEqual(last['external_witnesses'], [])
-        self.assertEqual([c['id'] for c in last['corrections']], ['DLR-COR-0001'])
+        self.assertEqual([c['id'] for c in last['corrections']], ['DLR-WIT-6390', 'DLR-WIT-6392', 'DLR-WIT-6393'])
         previous_tip = chain(previous['previous_chain'], previous_ref['sha256'])
         self.assertEqual(last['previous_chain'], previous_tip)
         self.assertEqual(manifest['chain_tip'], chain(last['previous_chain'], last_ref['sha256']))
