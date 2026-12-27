@@ -136,5 +136,19 @@ class ZhizhiSingle97AuditTest(unittest.TestCase):
         self.assertFalse(data['ncl_page_access']['pages_101_150_visually_inspected'])
         self.assertFalse(data['ncl_page_access']['page49_cover_title_read'])
 
+    def test_session_2835_dual_ze_cun_catalogues_and_transfer_chronology(self):
+        data = json.loads((ROOT / 'study' / 'data' / 'zhizhi-dual-zecun-catalogues-transfer-chronology-2835-r1.json').read_text(encoding='utf-8'))
+        self.assertEqual(data['catalogue_comparison']['shared_record']['volumes'], 6)
+        self.assertEqual(data['catalogue_comparison']['shared_record']['booklets'], 24)
+        self.assertEqual(data['catalogue_comparison']['assessment'], 'TWO_CATALOGUE_OBJECTS_SHARED_BIBLIOGRAPHIC_ENTRY_ITEM_IDENTITY_UNPROVEN')
+        self.assertEqual(data['timeline']['initial_sealing_date'], '1945-09-17')
+        self.assertEqual(data['timeline']['formal_handover_date'], '1946-05-18')
+        self.assertEqual(data['timeline']['transfer_completion_date'], '1946-10-23')
+        self.assertEqual(data['timeline']['conflicting_2010_report_date'], '1946-01')
+        self.assertFalse(data['jinan_catalogue_identity']['relationship_to_chen_qun_nanjing_library_proven'])
+        self.assertEqual(data['source_registry_delta']['new_source_ids'], ['DLR-SRC-0686', 'DLR-SRC-0687', 'DLR-SRC-0688', 'DLR-SRC-0689', 'DLR-SRC-0690'])
+        self.assertEqual(data['source_registry_delta']['new_witness_ids'], ['DLR-WIT-6417', 'DLR-WIT-6418', 'DLR-WIT-6419', 'DLR-WIT-6420', 'DLR-WIT-6421', 'DLR-WIT-6422'])
+        self.assertEqual(data['source_registry_delta']['rebound_witnesses']['DLR-WIT-6413'], 'DLR-SRC-0686')
+
 if __name__ == '__main__':
     unittest.main()

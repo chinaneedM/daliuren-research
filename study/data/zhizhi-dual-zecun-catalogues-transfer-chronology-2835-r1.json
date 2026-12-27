@@ -1,0 +1,197 @@
+{
+  "schema": "D8-DUAL-ZECUN-CATALOGUES-AND-TRANSFER-CHRONOLOGY-R1",
+  "session": "SESSION-2835",
+  "baseline": {
+    "head": "7968373813f29ead3a5a160b4c7da47806667482",
+    "tree": "4164471d692ad866f54276f66afe4cbb7ebb6822"
+  },
+  "catalogue_comparison": {
+    "assessment": "TWO_CATALOGUE_OBJECTS_SHARED_BIBLIOGRAPHIC_ENTRY_ITEM_IDENTITY_UNPROVEN",
+    "nanking": {
+      "file_id": "NLC416-08jh010363-9341",
+      "metadata_title": "南京澤存書庫圖書目錄",
+      "title_page": "南京澤存書庫圖書目錄",
+      "catalogue_page": {
+        "pdf_page": 40,
+        "printed_page": 39,
+        "category": "術數類",
+        "inspection": "DIRECT_PAGE_IMAGE_OBSERVED"
+      },
+      "target_entry": {
+        "title": "六壬直指析義",
+        "volumes": 6,
+        "author": "不著撰人",
+        "edition": "舊抄本",
+        "booklets": 24
+      },
+      "neighboring_entries": [
+        "大六壬黃帝龍首經二卷",
+        "大六壬翠羽歌三卷",
+        "六壬集應鈐六十卷",
+        "六壬統宗十卷",
+        "大六壬王維經八卷"
+      ]
+    },
+    "second": {
+      "file_id": "NLC416-09jh001745-29337",
+      "commons_metadata_title": "南京澤存書庫圖書目錄",
+      "scan_title_page_extraction": "濟南澤存書庫圖書目錄第三編",
+      "title_page_status": "VISUAL_TEXT_EXTRACTION_ONLY; DIRECT_SCREENSHOT_NOT_RETRIEVED",
+      "catalogue_page": {
+        "pdf_page": 40,
+        "printed_page": 39,
+        "category": "術數類",
+        "inspection": "SEARCHABLE_TEXT_LAYER_READ"
+      },
+      "target_entry": {
+        "title": "六壬直指析義",
+        "volumes": 6,
+        "author": "不著撰人",
+        "edition": "舊抄本",
+        "booklets": 24
+      },
+      "neighboring_entries": [
+        "大六壬黃帝鶴書經二卷",
+        "大六壬翠羽歌二卷",
+        "六壬集應鈐六十卷",
+        "六壬統宗十卷",
+        "大六壬雜釋八卷"
+      ]
+    },
+    "shared_record": {
+      "title": "六壬直指析義",
+      "volumes": 6,
+      "author": "不著撰人",
+      "edition": "舊抄本",
+      "booklets": 24
+    },
+    "differences": [
+      "第一项六壬书名：南京目录作黃帝龍首經，第二目录文字层作黃帝鶴書經。",
+      "翠羽歌：南京目录作三卷，第二目录作二卷。",
+      "第五项：南京目录作王維經八卷，第二目录作雜釋八卷。"
+    ],
+    "limits": [
+      "第二目录题名页读法尚待原图人工复核。",
+      "两目录的共同条目不能证明同一部实物、同一藏书机构或相互转录。",
+      "第二目录的扫描文件名/Commons元数据仍标南京，须调查元数据错误或标题页错配可能。"
+    ]
+  },
+  "jinan_catalogue_identity": {
+    "relationship_to_chen_qun_nanjing_library_proven": false,
+    "possible_explanations": [
+      "济南另有同名澤存书库",
+      "南京书库的异地分库或关联目录",
+      "目录转录/复制关系",
+      "数字化文件元数据与扫描件混配"
+    ],
+    "status": "UNRESOLVED"
+  },
+  "timeline": {
+    "initial_sealing_date": "1945-09-17",
+    "formal_handover_date": "1946-05-18",
+    "transfer_completion_date": "1946-10-23",
+    "conflicting_2010_report_date": "1946-01",
+    "events": [
+      {
+        "date": "1945-09-17",
+        "event": "2015机构编年称接收封存南京山西路澤存书库；陆华深代表出席教育善后复员会议。",
+        "source": "DLR-WIT-6420",
+        "status": "INSTITUTIONAL_CHRONOLOGY"
+      },
+      {
+        "date": "1945-09-28",
+        "event": "接收封存南京成贤街48号旧馆址；这是央图原馆舍，不与澤存书库混同。",
+        "source": "DLR-WIT-6420",
+        "status": "INSTITUTIONAL_CHRONOLOGY"
+      },
+      {
+        "date": "1946-01",
+        "event": "2010研究报告称央图工作人员进入南京接收陈群澤存文库等图书；与后续分阶段编年关系未解。",
+        "source": "DLR-WIT-6421",
+        "status": "UNRECONCILED_REPORT_CLAIM"
+      },
+      {
+        "date": "1946-04",
+        "event": "行政院令准将南京颐和路陈群澤存书库拨交本馆。",
+        "source": "DLR-WIT-6419",
+        "status": "OFFICIAL_CHRONICLE"
+      },
+      {
+        "date": "1946-05-01",
+        "event": "本馆迁返首都。",
+        "source": "DLR-WIT-6420",
+        "status": "INSTITUTIONAL_CHRONOLOGY"
+      },
+      {
+        "date": "1946-05-18",
+        "event": "正式接收澤存书库，改为北城阅览室并开放。",
+        "source": "DLR-WIT-6419/DLR-WIT-6420",
+        "status": "CONCORDANT_OFFICIAL_CHRONOLOGY"
+      },
+      {
+        "date": "1946-06-24",
+        "event": "南京总馆阅览室正式开放。",
+        "source": "DLR-WIT-6419/DLR-WIT-6420",
+        "status": "CONCORDANT_OFFICIAL_CHRONOLOGY"
+      },
+      {
+        "date": "1946-10-23",
+        "event": "澤存书库移交办理完成，计接收图书35万7千余册。",
+        "source": "DLR-WIT-6419",
+        "status": "OFFICIAL_CHRONICLE"
+      }
+    ],
+    "archival_reference_to_retrieve": "《馆史史料选辑》p.67，见2010研究报告脚注52"
+  },
+  "memoir_location": {
+    "location": "南京山西路与颐和路交会处",
+    "building": "U形、三层、有高墙；一楼阅览室与书库，二楼书库及办公室，三楼宿舍",
+    "custodian": "丁宁（名怀枫）",
+    "source": "DLR-WIT-6422",
+    "limits": "事后馆员回忆；部分细节由丁宁口述给作者；十月封条与官方九月初次封存可能属不同阶段。"
+  },
+  "source_registry_delta": {
+    "path": "docs/source-registry/objects/fe9de8edffe6c22bbe5a0d2234c30f8f1dce92de4f4ce836c1a179a6428c1b29.part",
+    "sha256": "fe9de8edffe6c22bbe5a0d2234c30f8f1dce92de4f4ce836c1a179a6428c1b29",
+    "bytes": 19798,
+    "previous_chain": "ab5ec8599e6949dbe8ca7baf710d2f2e482e0f391e9680b5e35af26c31724c9c",
+    "chain_tip": "e0300be6ac7e6e89bedb9015295cdf83bb9afb0747b47a2ee99a595627821924",
+    "added_sources": 5,
+    "added_witnesses": 6,
+    "corrections": 3,
+    "new_source_ids": [
+      "DLR-SRC-0686",
+      "DLR-SRC-0687",
+      "DLR-SRC-0688",
+      "DLR-SRC-0689",
+      "DLR-SRC-0690"
+    ],
+    "new_witness_ids": [
+      "DLR-WIT-6417",
+      "DLR-WIT-6418",
+      "DLR-WIT-6419",
+      "DLR-WIT-6420",
+      "DLR-WIT-6421",
+      "DLR-WIT-6422"
+    ],
+    "rebound_witnesses": {
+      "DLR-WIT-6413": "DLR-SRC-0686"
+    },
+    "corrected_date_precision": [
+      "DLR-SRC-0685",
+      "DLR-WIT-6412"
+    ],
+    "expected_counts_after_replay": {
+      "sources": 690,
+      "witnesses": 6419
+    }
+  },
+  "unresolved": [
+    "NLC416-09jh001745-29337题名页原图未人工目验，济南读法待复核。",
+    "济南澤存书库与南京澤存书库是否同一机构、分库或同名异库未证。",
+    "2010报告1946年1月说法与2015/2025官方分阶段编年尚未调和。",
+    "《馆史史料选辑》p67及原始单册接收清册未取得。",
+    "NCL-06570与1943年南京目录具体条目是否同一实物未证。",
+    "NCL-06570第101–150页、第49页题签、24册/6卷映射及戊辰二/戊寅二未完成。"
+  ]
+}
