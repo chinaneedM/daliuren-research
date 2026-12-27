@@ -1,0 +1,1779 @@
+{
+  "order": "two rows, each 4321 in the scan and 1234 in calculation",
+  "trial_order": "omit start False/True, include end False/True, each/place/branch",
+  "trial_sign": "printed relative to prior initial",
+  "rows": [
+    {
+      "key": "丁卯3",
+      "d": 10,
+      "kind": "rank_vs_depth",
+      "observed_JG": [
+        "亥丑卯巳丑卯巳丁",
+        "亥丑□巳丑卯□丁"
+      ],
+      "plate_JG": [
+        6046,
+        6033
+      ],
+      "printed": "丑亥酉",
+      "prior_model": "亥酉未",
+      "calculation": {
+        "upper": "巳卯丑亥",
+        "lower": "丁巳卯丑",
+        "thief": "34",
+        "attack": "",
+        "raw": "丑亥",
+        "same_positions": [
+          3,
+          4
+        ],
+        "eligible": "丑亥",
+        "choices": {
+          "丑": {
+            "positions": [
+              3
+            ],
+            "ground": "卯",
+            "rank": "仲",
+            "marks": [
+              "卯=卯",
+              "辰=乙"
+            ],
+            "depth": 2
+          },
+          "亥": {
+            "positions": [
+              4
+            ],
+            "ground": "丑",
+            "rank": "季",
+            "marks": [
+              "丑=丑",
+              "辰=辰",
+              "巳=戊",
+              "未=未己",
+              "戌=戌"
+            ],
+            "depth": 6
+          }
+        },
+        "by_rank": "丑",
+        "by_depth": "亥"
+      },
+      "lc_diagram": "亥酉未",
+      "lc_image": "DLR-WIT-5729",
+      "lc_phrase": [
+        733,
+        741,
+        "丑卯"
+      ],
+      "depth_trials": "<<<<<<<<<<<<"
+    },
+    {
+      "key": "丁卯9",
+      "d": 4,
+      "kind": "rank_vs_depth",
+      "observed_JG": [
+        "亥未卯亥未卯亥丁",
+        "亥未卯亥未卯亥丁"
+      ],
+      "plate_JG": [
+        6047,
+        6033
+      ],
+      "printed": "未亥卯",
+      "prior_model": "亥卯未",
+      "calculation": {
+        "upper": "亥卯未亥",
+        "lower": "丁亥卯未",
+        "thief": "34",
+        "attack": "1",
+        "raw": "未亥",
+        "same_positions": [
+          3,
+          4
+        ],
+        "eligible": "未亥",
+        "choices": {
+          "未": {
+            "positions": [
+              3
+            ],
+            "ground": "卯",
+            "rank": "仲",
+            "marks": [
+              "卯=卯",
+              "辰=乙"
+            ],
+            "depth": 2
+          },
+          "亥": {
+            "positions": [
+              4
+            ],
+            "ground": "未",
+            "rank": "季",
+            "marks": [
+              "未=未己",
+              "戌=戌"
+            ],
+            "depth": 3
+          }
+        },
+        "by_rank": "未",
+        "by_depth": "亥"
+      },
+      "lc_diagram": "未亥卯",
+      "lc_image": "DLR-WIT-5730",
+      "lc_phrase": [
+        733,
+        832,
+        "未卯"
+      ],
+      "depth_trials": "<=<<=<==<==<"
+    },
+    {
+      "key": "戊辰7",
+      "d": 6,
+      "kind": "both_tie",
+      "observed_JG": [
+        "辰戌巳亥戌辰亥戊",
+        "辰戌巳亥戌辰亥戊"
+      ],
+      "plate_JG": [
+        6011,
+        6034
+      ],
+      "printed": "巳亥巳",
+      "prior_model": "亥巳亥",
+      "calculation": {
+        "upper": "亥巳戌辰",
+        "lower": "戊亥辰戌",
+        "thief": "12",
+        "attack": "",
+        "raw": "亥巳",
+        "same_positions": [],
+        "eligible": "亥巳",
+        "choices": {
+          "亥": {
+            "positions": [
+              1
+            ],
+            "ground": "巳",
+            "rank": "孟",
+            "marks": [
+              "巳=戊",
+              "未=未己",
+              "戌=戌"
+            ],
+            "depth": 4
+          },
+          "巳": {
+            "positions": [
+              2
+            ],
+            "ground": "亥",
+            "rank": "孟",
+            "marks": [
+              "亥=亥壬",
+              "子=子",
+              "丑=癸"
+            ],
+            "depth": 4
+          }
+        },
+        "by_rank": "亥巳",
+        "by_depth": "亥巳"
+      },
+      "lc_diagram": "巳亥巳",
+      "lc_image": "DLR-WIT-5765",
+      "lc_phrase": [
+        733,
+        983,
+        "巳亥"
+      ],
+      "depth_trials": "======<=<<=<"
+    },
+    {
+      "key": "庚午3",
+      "d": 10,
+      "kind": "rank_vs_depth",
+      "observed_JG": [
+        "寅辰辰午辰午午庚",
+        "寅辰□午辰午□庚"
+      ],
+      "plate_JG": [
+        6048,
+        6034
+      ],
+      "printed": "午辰寅",
+      "prior_model": "寅子戌",
+      "calculation": {
+        "upper": "午辰辰寅",
+        "lower": "庚午午辰",
+        "thief": "",
+        "attack": "14",
+        "raw": "午寅",
+        "same_positions": [
+          1,
+          4
+        ],
+        "eligible": "午寅",
+        "choices": {
+          "午": {
+            "positions": [
+              1
+            ],
+            "ground": "申",
+            "rank": "孟",
+            "marks": [
+              "申=申庚",
+              "酉=酉",
+              "戌=辛"
+            ],
+            "depth": 4
+          },
+          "寅": {
+            "positions": [
+              4
+            ],
+            "ground": "辰",
+            "rank": "季",
+            "marks": [
+              "辰=辰",
+              "巳=戊",
+              "未=未己",
+              "戌=戌",
+              "丑=丑"
+            ],
+            "depth": 6
+          }
+        },
+        "by_rank": "午",
+        "by_depth": "寅"
+      },
+      "lc_diagram": "午辰寅",
+      "lc_image": "DLR-WIT-5731",
+      "lc_phrase": [
+        734,
+        360,
+        "午申"
+      ],
+      "depth_trials": "<<<<<<<<<<<<"
+    },
+    {
+      "key": "庚午5",
+      "d": 8,
+      "kind": "rank_vs_depth",
+      "observed_JG": [
+        "戌寅子辰寅午辰庚",
+        "戌寅子辰寅午辰庚"
+      ],
+      "plate_JG": [
+        6048,
+        6034
+      ],
+      "printed": "戌午寅",
+      "prior_model": "子申辰",
+      "calculation": {
+        "upper": "辰子寅戌",
+        "lower": "庚辰午寅",
+        "thief": "24",
+        "attack": "",
+        "raw": "子戌",
+        "same_positions": [
+          2,
+          4
+        ],
+        "eligible": "子戌",
+        "choices": {
+          "子": {
+            "positions": [
+              2
+            ],
+            "ground": "辰",
+            "rank": "季",
+            "marks": [
+              "辰=辰",
+              "巳=戊",
+              "未=未己",
+              "戌=戌"
+            ],
+            "depth": 5
+          },
+          "戌": {
+            "positions": [
+              4
+            ],
+            "ground": "寅",
+            "rank": "孟",
+            "marks": [
+              "寅=寅甲",
+              "卯=卯",
+              "辰=乙"
+            ],
+            "depth": 4
+          }
+        },
+        "by_rank": "戌",
+        "by_depth": "子"
+      },
+      "lc_diagram": "戌午寅",
+      "lc_image": "DLR-WIT-5731",
+      "lc_phrase": [
+        734,
+        390,
+        "戌寅"
+      ],
+      "depth_trials": "<<<<<<<<<<<<"
+    },
+    {
+      "key": "癸酉6",
+      "d": 7,
+      "kind": "rank_vs_depth",
+      "observed_JG": [
+        "亥辰卯申辰酉申癸",
+        "亥辰卯申辰酉申癸"
+      ],
+      "plate_JG": [
+        6049,
+        6036
+      ],
+      "printed": "卯戌巳",
+      "prior_model": "亥午丑",
+      "calculation": {
+        "upper": "申卯辰亥",
+        "lower": "癸申酉辰",
+        "thief": "24",
+        "attack": "",
+        "raw": "卯亥",
+        "same_positions": [
+          2,
+          4
+        ],
+        "eligible": "卯亥",
+        "choices": {
+          "卯": {
+            "positions": [
+              2
+            ],
+            "ground": "申",
+            "rank": "孟",
+            "marks": [
+              "申=申庚",
+              "酉=酉",
+              "戌=辛"
+            ],
+            "depth": 4
+          },
+          "亥": {
+            "positions": [
+              4
+            ],
+            "ground": "辰",
+            "rank": "季",
+            "marks": [
+              "辰=辰",
+              "巳=戊",
+              "未=未己",
+              "戌=戌"
+            ],
+            "depth": 5
+          }
+        },
+        "by_rank": "卯",
+        "by_depth": "亥"
+      },
+      "lc_diagram": "卯戌巳",
+      "lc_image": "DLR-WIT-5652",
+      "lc_phrase": [
+        734,
+        942,
+        "卯申"
+      ],
+      "depth_trials": "<<<<<<<<<<<<"
+    },
+    {
+      "key": "己卯3",
+      "d": 10,
+      "kind": "rank_vs_depth",
+      "observed_JG": [
+        "亥丑卯巳丑卯巳己",
+        "亥丑卯巳丑卯巳己"
+      ],
+      "plate_JG": [
+        6018,
+        6039
+      ],
+      "printed": "丑亥酉",
+      "prior_model": "亥酉未",
+      "calculation": {
+        "upper": "巳卯丑亥",
+        "lower": "己巳卯丑",
+        "thief": "34",
+        "attack": "",
+        "raw": "丑亥",
+        "same_positions": [
+          3,
+          4
+        ],
+        "eligible": "丑亥",
+        "choices": {
+          "丑": {
+            "positions": [
+              3
+            ],
+            "ground": "卯",
+            "rank": "仲",
+            "marks": [
+              "卯=卯",
+              "辰=乙"
+            ],
+            "depth": 2
+          },
+          "亥": {
+            "positions": [
+              4
+            ],
+            "ground": "丑",
+            "rank": "季",
+            "marks": [
+              "丑=丑",
+              "辰=辰",
+              "巳=戊",
+              "未=未己",
+              "戌=戌"
+            ],
+            "depth": 6
+          }
+        },
+        "by_rank": "丑",
+        "by_depth": "亥"
+      },
+      "lc_diagram": "丑亥酉",
+      "lc_image": "DLR-WIT-5732",
+      "lc_phrase": [
+        736,
+        176,
+        "丑卯"
+      ],
+      "depth_trials": "<<<<<<<<<<<<"
+    },
+    {
+      "key": "己卯9",
+      "d": 4,
+      "kind": "rank_vs_depth",
+      "observed_JG": [
+        "亥未卯亥未卯亥己",
+        "亥未卯亥未卯亥己"
+      ],
+      "plate_JG": [
+        6019,
+        6039
+      ],
+      "printed": "未亥卯",
+      "prior_model": "亥卯未",
+      "calculation": {
+        "upper": "亥卯未亥",
+        "lower": "己亥卯未",
+        "thief": "134",
+        "attack": "",
+        "raw": "亥未亥",
+        "same_positions": [
+          1,
+          3,
+          4
+        ],
+        "eligible": "亥未",
+        "choices": {
+          "亥": {
+            "positions": [
+              1,
+              4
+            ],
+            "ground": "未",
+            "rank": "季",
+            "marks": [
+              "未=未己",
+              "戌=戌"
+            ],
+            "depth": 3
+          },
+          "未": {
+            "positions": [
+              3
+            ],
+            "ground": "卯",
+            "rank": "仲",
+            "marks": [
+              "卯=卯",
+              "辰=乙"
+            ],
+            "depth": 2
+          }
+        },
+        "by_rank": "未",
+        "by_depth": "亥"
+      },
+      "lc_diagram": "未亥卯",
+      "lc_image": "DLR-WIT-5733",
+      "lc_phrase": [
+        736,
+        259,
+        "未卯"
+      ],
+      "depth_trials": "<=<<=<==<==<"
+    },
+    {
+      "key": "庚辰3",
+      "d": 10,
+      "kind": "rank_vs_depth",
+      "observed_JG": [
+        "子寅辰午寅辰午庚",
+        "子寅辰午寅辰午庚"
+      ],
+      "plate_JG": [
+        6050,
+        6039
+      ],
+      "printed": "午辰寅",
+      "prior_model": "寅子戌",
+      "calculation": {
+        "upper": "午辰寅子",
+        "lower": "庚午辰寅",
+        "thief": "",
+        "attack": "13",
+        "raw": "午寅",
+        "same_positions": [
+          1,
+          3
+        ],
+        "eligible": "午寅",
+        "choices": {
+          "午": {
+            "positions": [
+              1
+            ],
+            "ground": "申",
+            "rank": "孟",
+            "marks": [
+              "申=申庚",
+              "酉=酉",
+              "戌=辛"
+            ],
+            "depth": 4
+          },
+          "寅": {
+            "positions": [
+              3
+            ],
+            "ground": "辰",
+            "rank": "季",
+            "marks": [
+              "辰=辰",
+              "巳=戊",
+              "未=未己",
+              "戌=戌",
+              "丑=丑"
+            ],
+            "depth": 6
+          }
+        },
+        "by_rank": "午",
+        "by_depth": "寅"
+      },
+      "lc_diagram": "午辰寅",
+      "lc_image": "DLR-WIT-5734",
+      "lc_phrase": [
+        736,
+        349,
+        "午申"
+      ],
+      "depth_trials": "<<<<<<<<<<<<"
+    },
+    {
+      "key": "癸未5",
+      "d": 8,
+      "kind": "rank_vs_depth",
+      "observed_JG": [
+        "亥卯巳酉卯未酉癸",
+        "亥卯巳酉卯未酉癸"
+      ],
+      "plate_JG": [
+        6052,
+        6087
+      ],
+      "printed": "巳丑酉",
+      "prior_model": "卯亥未",
+      "calculation": {
+        "upper": "酉巳卯亥",
+        "lower": "癸酉未卯",
+        "thief": "",
+        "attack": "23",
+        "raw": "巳卯",
+        "same_positions": [
+          2,
+          3
+        ],
+        "eligible": "巳卯",
+        "choices": {
+          "巳": {
+            "positions": [
+              2
+            ],
+            "ground": "酉",
+            "rank": "仲",
+            "marks": [
+              "酉=酉",
+              "戌=辛"
+            ],
+            "depth": 2
+          },
+          "卯": {
+            "positions": [
+              3
+            ],
+            "ground": "未",
+            "rank": "季",
+            "marks": [
+              "未=未己",
+              "戌=戌",
+              "丑=丑"
+            ],
+            "depth": 4
+          }
+        },
+        "by_rank": "巳",
+        "by_depth": "卯"
+      },
+      "lc_diagram": "巳丑酉",
+      "lc_image": "DLR-WIT-5735",
+      "lc_phrase": [
+        736,
+        888,
+        "巳酉"
+      ],
+      "depth_trials": "<<<<<<<<<<<<"
+    },
+    {
+      "key": "甲申5",
+      "d": 8,
+      "kind": "rank_vs_depth",
+      "observed_JG": [
+        "子辰午戌辰申戌甲",
+        "子辰午戌辰申戌甲"
+      ],
+      "plate_JG": [
+        6053,
+        6087
+      ],
+      "printed": "戌午寅",
+      "prior_model": "子申辰",
+      "calculation": {
+        "upper": "戌午辰子",
+        "lower": "甲戌申辰",
+        "thief": "14",
+        "attack": "",
+        "raw": "戌子",
+        "same_positions": [
+          1,
+          4
+        ],
+        "eligible": "戌子",
+        "choices": {
+          "戌": {
+            "positions": [
+              1
+            ],
+            "ground": "寅",
+            "rank": "孟",
+            "marks": [
+              "寅=寅甲",
+              "卯=卯",
+              "辰=乙"
+            ],
+            "depth": 4
+          },
+          "子": {
+            "positions": [
+              4
+            ],
+            "ground": "辰",
+            "rank": "季",
+            "marks": [
+              "辰=辰",
+              "巳=戊",
+              "未=未己",
+              "戌=戌"
+            ],
+            "depth": 5
+          }
+        },
+        "by_rank": "戌",
+        "by_depth": "子"
+      },
+      "lc_diagram": "戌午寅",
+      "lc_image": "DLR-WIT-5736",
+      "lc_phrase": [
+        737,
+        202,
+        "戌寅"
+      ],
+      "depth_trials": "<<<<<<<<<<<<"
+    },
+    {
+      "key": "乙酉6",
+      "d": 7,
+      "kind": "outside_parity",
+      "observed_JG": [
+        "亥辰午亥辰酉亥乙",
+        "亥辰午亥辰酉亥乙"
+      ],
+      "plate_JG": [
+        6054,
+        6088
+      ],
+      "printed": "午丑申",
+      "prior_model": "亥午丑",
+      "calculation": {
+        "upper": "亥午辰亥",
+        "lower": "乙亥酉辰",
+        "thief": "24",
+        "attack": "",
+        "raw": "午亥",
+        "same_positions": [
+          4
+        ],
+        "eligible": "亥",
+        "choices": {
+          "午": {
+            "positions": [
+              2
+            ],
+            "ground": "亥",
+            "rank": "孟",
+            "marks": [
+              "亥=亥壬",
+              "子=子",
+              "丑=癸"
+            ],
+            "depth": 4
+          },
+          "亥": {
+            "positions": [
+              4
+            ],
+            "ground": "辰",
+            "rank": "季",
+            "marks": [
+              "辰=辰",
+              "巳=戊",
+              "未=未己",
+              "戌=戌"
+            ],
+            "depth": 5
+          }
+        },
+        "by_rank": "亥",
+        "by_depth": "亥"
+      },
+      "lc_diagram": "午丑申",
+      "lc_image": "DLR-WIT-5769",
+      "lc_phrase": [
+        737,
+        373,
+        "午亥"
+      ],
+      "depth_trials": null
+    },
+    {
+      "key": "己丑5",
+      "d": 8,
+      "kind": "rank_vs_depth",
+      "observed_JG": [
+        "巳酉亥卯酉丑卯己",
+        "巳酉亥卯酉丑卯己"
+      ],
+      "plate_JG": [
+        6056,
+        6090
+      ],
+      "printed": "巳丑酉",
+      "prior_model": "卯亥未",
+      "calculation": {
+        "upper": "卯亥酉巳",
+        "lower": "己卯丑酉",
+        "thief": "",
+        "attack": "14",
+        "raw": "卯巳",
+        "same_positions": [
+          1,
+          4
+        ],
+        "eligible": "卯巳",
+        "choices": {
+          "卯": {
+            "positions": [
+              1
+            ],
+            "ground": "未",
+            "rank": "季",
+            "marks": [
+              "未=未己",
+              "戌=戌",
+              "丑=丑"
+            ],
+            "depth": 4
+          },
+          "巳": {
+            "positions": [
+              4
+            ],
+            "ground": "酉",
+            "rank": "仲",
+            "marks": [
+              "酉=酉",
+              "戌=辛"
+            ],
+            "depth": 2
+          }
+        },
+        "by_rank": "巳",
+        "by_depth": "卯"
+      },
+      "lc_diagram": "巳丑酉",
+      "lc_image": "DLR-WIT-5738",
+      "lc_phrase": [
+        738,
+        201,
+        "巳酉"
+      ],
+      "depth_trials": "<<<<<<<<<<<<"
+    },
+    {
+      "key": "庚寅5",
+      "d": 8,
+      "kind": "rank_vs_depth",
+      "observed_JG": [
+        "午戌子辰戌寅辰庚",
+        "午戌子辰戌寅辰庚"
+      ],
+      "plate_JG": [
+        6057,
+        6090
+      ],
+      "printed": "戌午寅",
+      "prior_model": "子申辰",
+      "calculation": {
+        "upper": "辰子戌午",
+        "lower": "庚辰寅戌",
+        "thief": "23",
+        "attack": "",
+        "raw": "子戌",
+        "same_positions": [
+          2,
+          3
+        ],
+        "eligible": "子戌",
+        "choices": {
+          "子": {
+            "positions": [
+              2
+            ],
+            "ground": "辰",
+            "rank": "季",
+            "marks": [
+              "辰=辰",
+              "巳=戊",
+              "未=未己",
+              "戌=戌"
+            ],
+            "depth": 5
+          },
+          "戌": {
+            "positions": [
+              3
+            ],
+            "ground": "寅",
+            "rank": "孟",
+            "marks": [
+              "寅=寅甲",
+              "卯=卯",
+              "辰=乙"
+            ],
+            "depth": 4
+          }
+        },
+        "by_rank": "戌",
+        "by_depth": "子"
+      },
+      "lc_diagram": "戌午寅",
+      "lc_image": "DLR-WIT-5739",
+      "lc_phrase": [
+        738,
+        374,
+        "戌寅"
+      ],
+      "depth_trials": "<<<<<<<<<<<<"
+    },
+    {
+      "key": "辛卯3",
+      "d": 10,
+      "kind": "rank_vs_depth",
+      "observed_JG": [
+        "亥丑午申丑卯申辛",
+        "亥丑午申丑卯申辛"
+      ],
+      "plate_JG": [
+        6022,
+        6041
+      ],
+      "printed": "丑亥酉",
+      "prior_model": "亥酉未",
+      "calculation": {
+        "upper": "申午丑亥",
+        "lower": "辛申卯丑",
+        "thief": "34",
+        "attack": "2",
+        "raw": "丑亥",
+        "same_positions": [
+          3,
+          4
+        ],
+        "eligible": "丑亥",
+        "choices": {
+          "丑": {
+            "positions": [
+              3
+            ],
+            "ground": "卯",
+            "rank": "仲",
+            "marks": [
+              "卯=卯",
+              "辰=乙"
+            ],
+            "depth": 2
+          },
+          "亥": {
+            "positions": [
+              4
+            ],
+            "ground": "丑",
+            "rank": "季",
+            "marks": [
+              "丑=丑",
+              "辰=辰",
+              "巳=戊",
+              "未=未己",
+              "戌=戌"
+            ],
+            "depth": 6
+          }
+        },
+        "by_rank": "丑",
+        "by_depth": "亥"
+      },
+      "lc_diagram": "丑亥酉",
+      "lc_image": "DLR-WIT-5740",
+      "lc_phrase": [
+        738,
+        502,
+        "丑卯"
+      ],
+      "depth_trials": "<<<<<<<<<<<<"
+    },
+    {
+      "key": "辛卯9",
+      "d": 4,
+      "kind": "rank_vs_depth",
+      "observed_JG": [
+        "亥未□寅未卯寅辛",
+        "亥未午寅未卯寅辛"
+      ],
+      "plate_JG": [
+        6023,
+        6041
+      ],
+      "printed": "未亥卯",
+      "prior_model": "亥卯未",
+      "calculation": {
+        "upper": "寅午未亥",
+        "lower": "辛寅卯未",
+        "thief": "134",
+        "attack": "",
+        "raw": "寅未亥",
+        "same_positions": [
+          3,
+          4
+        ],
+        "eligible": "未亥",
+        "choices": {
+          "寅": {
+            "positions": [
+              1
+            ],
+            "ground": "戌",
+            "rank": "季",
+            "marks": [
+              "戌=辛"
+            ],
+            "depth": 1
+          },
+          "未": {
+            "positions": [
+              3
+            ],
+            "ground": "卯",
+            "rank": "仲",
+            "marks": [
+              "卯=卯",
+              "辰=乙"
+            ],
+            "depth": 2
+          },
+          "亥": {
+            "positions": [
+              4
+            ],
+            "ground": "未",
+            "rank": "季",
+            "marks": [
+              "未=未己",
+              "戌=戌"
+            ],
+            "depth": 3
+          }
+        },
+        "by_rank": "未",
+        "by_depth": "亥"
+      },
+      "lc_diagram": "未亥卯",
+      "lc_image": "DLR-WIT-5741",
+      "lc_phrase": [
+        738,
+        594,
+        "未卯"
+      ],
+      "depth_trials": "<=<<=<==<==<"
+    },
+    {
+      "key": "甲午3",
+      "d": 10,
+      "kind": "rank_vs_depth",
+      "observed_JG": [
+        "寅辰戌子辰午子甲",
+        "寅辰□子辰午子甲"
+      ],
+      "plate_JG": [
+        6061,
+        6091
+      ],
+      "printed": "戌申午",
+      "prior_model": "寅子戌",
+      "calculation": {
+        "upper": "子戌辰寅",
+        "lower": "甲子午辰",
+        "thief": "",
+        "attack": "24",
+        "raw": "戌寅",
+        "same_positions": [
+          2,
+          4
+        ],
+        "eligible": "戌寅",
+        "choices": {
+          "戌": {
+            "positions": [
+              2
+            ],
+            "ground": "子",
+            "rank": "仲",
+            "marks": [
+              "子=子",
+              "丑=癸"
+            ],
+            "depth": 2
+          },
+          "寅": {
+            "positions": [
+              4
+            ],
+            "ground": "辰",
+            "rank": "季",
+            "marks": [
+              "辰=辰",
+              "巳=戊",
+              "未=未己",
+              "戌=戌",
+              "丑=丑"
+            ],
+            "depth": 6
+          }
+        },
+        "by_rank": "戌",
+        "by_depth": "寅"
+      },
+      "lc_diagram": "戌申午",
+      "lc_image": "DLR-WIT-5742",
+      "lc_phrase": [
+        739,
+        182,
+        "戌子"
+      ],
+      "depth_trials": "<<<<<<<<<<<<"
+    },
+    {
+      "key": "戊戌7",
+      "d": 6,
+      "kind": "both_tie",
+      "observed_JG": [
+        "戌辰巳亥辰戌亥戊",
+        "戌辰巳亥辰戌亥戊"
+      ],
+      "plate_JG": [
+        6067,
+        6094
+      ],
+      "printed": "巳亥巳",
+      "prior_model": "亥巳亥",
+      "calculation": {
+        "upper": "亥巳辰戌",
+        "lower": "戊亥戌辰",
+        "thief": "12",
+        "attack": "",
+        "raw": "亥巳",
+        "same_positions": [],
+        "eligible": "亥巳",
+        "choices": {
+          "亥": {
+            "positions": [
+              1
+            ],
+            "ground": "巳",
+            "rank": "孟",
+            "marks": [
+              "巳=戊",
+              "未=未己",
+              "戌=戌"
+            ],
+            "depth": 4
+          },
+          "巳": {
+            "positions": [
+              2
+            ],
+            "ground": "亥",
+            "rank": "孟",
+            "marks": [
+              "亥=亥壬",
+              "子=子",
+              "丑=癸"
+            ],
+            "depth": 4
+          }
+        },
+        "by_rank": "亥巳",
+        "by_depth": "亥巳"
+      },
+      "lc_diagram": "巳亥巳",
+      "lc_image": "DLR-WIT-5779",
+      "lc_phrase": [
+        739,
+        927,
+        "巳亥"
+      ],
+      "depth_trials": "======<=<<=<"
+    },
+    {
+      "key": "己亥9",
+      "d": 4,
+      "kind": "rank_vs_depth",
+      "observed_JG": [
+        "未卯卯亥卯亥亥己",
+        "未卯卯亥卯亥亥己"
+      ],
+      "plate_JG": [
+        6069,
+        6094
+      ],
+      "printed": "未亥卯",
+      "prior_model": "亥卯未",
+      "calculation": {
+        "upper": "亥卯卯未",
+        "lower": "己亥亥卯",
+        "thief": "14",
+        "attack": "",
+        "raw": "亥未",
+        "same_positions": [
+          1,
+          4
+        ],
+        "eligible": "亥未",
+        "choices": {
+          "亥": {
+            "positions": [
+              1
+            ],
+            "ground": "未",
+            "rank": "季",
+            "marks": [
+              "未=未己",
+              "戌=戌"
+            ],
+            "depth": 3
+          },
+          "未": {
+            "positions": [
+              4
+            ],
+            "ground": "卯",
+            "rank": "仲",
+            "marks": [
+              "卯=卯",
+              "辰=乙"
+            ],
+            "depth": 2
+          }
+        },
+        "by_rank": "未",
+        "by_depth": "亥"
+      },
+      "lc_diagram": "未亥卯",
+      "lc_image": "DLR-WIT-5744",
+      "lc_phrase": [
+        740,
+        264,
+        "未卯"
+      ],
+      "depth_trials": "<=<<=<==<==<"
+    },
+    {
+      "key": "癸卯3",
+      "d": 10,
+      "kind": "rank_vs_depth",
+      "observed_JG": [
+        "亥丑酉亥丑卯亥癸",
+        "亥丑酉亥丑卯□癸"
+      ],
+      "plate_JG": [
+        6072,
+        6095
+      ],
+      "printed": "丑亥酉",
+      "prior_model": "亥酉未",
+      "calculation": {
+        "upper": "亥酉丑亥",
+        "lower": "癸亥卯丑",
+        "thief": "34",
+        "attack": "",
+        "raw": "丑亥",
+        "same_positions": [
+          3,
+          4
+        ],
+        "eligible": "丑亥",
+        "choices": {
+          "丑": {
+            "positions": [
+              3
+            ],
+            "ground": "卯",
+            "rank": "仲",
+            "marks": [
+              "卯=卯",
+              "辰=乙"
+            ],
+            "depth": 2
+          },
+          "亥": {
+            "positions": [
+              4
+            ],
+            "ground": "丑",
+            "rank": "季",
+            "marks": [
+              "丑=丑",
+              "辰=辰",
+              "巳=戊",
+              "未=未己",
+              "戌=戌"
+            ],
+            "depth": 6
+          }
+        },
+        "by_rank": "丑",
+        "by_depth": "亥"
+      },
+      "lc_diagram": "丑亥酉",
+      "lc_image": "DLR-WIT-5745",
+      "lc_phrase": [
+        740,
+        880,
+        "丑卯"
+      ],
+      "depth_trials": "<<<<<<<<<<<<"
+    },
+    {
+      "key": "甲辰3",
+      "d": 10,
+      "kind": "rank_vs_depth",
+      "observed_JG": [
+        "子寅戌子寅辰子甲",
+        "子寅戌子寅辰□甲"
+      ],
+      "plate_JG": [
+        6073,
+        6095
+      ],
+      "printed": "戌申午",
+      "prior_model": "寅子戌",
+      "calculation": {
+        "upper": "子戌寅子",
+        "lower": "甲子辰寅",
+        "thief": "",
+        "attack": "23",
+        "raw": "戌寅",
+        "same_positions": [
+          2,
+          3
+        ],
+        "eligible": "戌寅",
+        "choices": {
+          "戌": {
+            "positions": [
+              2
+            ],
+            "ground": "子",
+            "rank": "仲",
+            "marks": [
+              "子=子",
+              "丑=癸"
+            ],
+            "depth": 2
+          },
+          "寅": {
+            "positions": [
+              3
+            ],
+            "ground": "辰",
+            "rank": "季",
+            "marks": [
+              "辰=辰",
+              "巳=戊",
+              "未=未己",
+              "戌=戌",
+              "丑=丑"
+            ],
+            "depth": 6
+          }
+        },
+        "by_rank": "戌",
+        "by_depth": "寅"
+      },
+      "lc_diagram": "戌申午",
+      "lc_image": "DLR-WIT-5746",
+      "lc_phrase": [
+        741,
+        182,
+        "戌子"
+      ],
+      "depth_trials": "<<<<<<<<<<<<"
+    },
+    {
+      "key": "甲辰5",
+      "d": 8,
+      "kind": "rank_vs_depth",
+      "observed_JG": [
+        "申子午戌子辰戌甲",
+        "申子午戌子辰戌甲"
+      ],
+      "plate_JG": [
+        6073,
+        6095
+      ],
+      "printed": "戌午寅",
+      "prior_model": "子申辰",
+      "calculation": {
+        "upper": "戌午子申",
+        "lower": "甲戌辰子",
+        "thief": "13",
+        "attack": "",
+        "raw": "戌子",
+        "same_positions": [
+          1,
+          3
+        ],
+        "eligible": "戌子",
+        "choices": {
+          "戌": {
+            "positions": [
+              1
+            ],
+            "ground": "寅",
+            "rank": "孟",
+            "marks": [
+              "寅=寅甲",
+              "卯=卯",
+              "辰=乙"
+            ],
+            "depth": 4
+          },
+          "子": {
+            "positions": [
+              3
+            ],
+            "ground": "辰",
+            "rank": "季",
+            "marks": [
+              "辰=辰",
+              "巳=戊",
+              "未=未己",
+              "戌=戌"
+            ],
+            "depth": 5
+          }
+        },
+        "by_rank": "戌",
+        "by_depth": "子"
+      },
+      "lc_diagram": "戌午寅",
+      "lc_image": "DLR-WIT-3473",
+      "lc_phrase": [
+        741,
+        208,
+        "戌寅"
+      ],
+      "depth_trials": "<<<<<<<<<<<<"
+    },
+    {
+      "key": "甲辰8",
+      "d": 5,
+      "kind": "rank_vs_depth",
+      "observed_JG": [
+        "寅酉子未酉辰未甲",
+        "寅酉子未酉辰未甲"
+      ],
+      "plate_JG": [
+        6074,
+        6096
+      ],
+      "printed": "寅未子",
+      "prior_model": "子巳戌",
+      "calculation": {
+        "upper": "未子酉寅",
+        "lower": "甲未辰酉",
+        "thief": "124",
+        "attack": "",
+        "raw": "未子寅",
+        "same_positions": [
+          2,
+          4
+        ],
+        "eligible": "子寅",
+        "choices": {
+          "未": {
+            "positions": [
+              1
+            ],
+            "ground": "寅",
+            "rank": "孟",
+            "marks": [
+              "寅=寅甲",
+              "卯=卯",
+              "辰=乙"
+            ],
+            "depth": 4
+          },
+          "子": {
+            "positions": [
+              2
+            ],
+            "ground": "未",
+            "rank": "季",
+            "marks": [
+              "未=未己",
+              "戌=戌"
+            ],
+            "depth": 3
+          },
+          "寅": {
+            "positions": [
+              4
+            ],
+            "ground": "酉",
+            "rank": "仲",
+            "marks": [
+              "酉=酉",
+              "戌=辛"
+            ],
+            "depth": 2
+          }
+        },
+        "by_rank": "寅",
+        "by_depth": "子"
+      },
+      "lc_diagram": "寅未子",
+      "lc_image": "DLR-WIT-3473",
+      "lc_phrase": [
+        741,
+        247,
+        "寅酉"
+      ],
+      "depth_trials": "<=<<=<==<==<"
+    },
+    {
+      "key": "己酉5",
+      "d": 8,
+      "kind": "rank_vs_depth",
+      "observed_JG": [
+        "丑巳亥卯巳酉卯己",
+        "丑巳亥卯巳酉卯己"
+      ],
+      "plate_JG": [
+        6077,
+        6097
+      ],
+      "printed": "巳丑酉",
+      "prior_model": "卯亥未",
+      "calculation": {
+        "upper": "卯亥巳丑",
+        "lower": "己卯酉巳",
+        "thief": "",
+        "attack": "13",
+        "raw": "卯巳",
+        "same_positions": [
+          1,
+          3
+        ],
+        "eligible": "卯巳",
+        "choices": {
+          "卯": {
+            "positions": [
+              1
+            ],
+            "ground": "未",
+            "rank": "季",
+            "marks": [
+              "未=未己",
+              "戌=戌",
+              "丑=丑"
+            ],
+            "depth": 4
+          },
+          "巳": {
+            "positions": [
+              3
+            ],
+            "ground": "酉",
+            "rank": "仲",
+            "marks": [
+              "酉=酉",
+              "戌=辛"
+            ],
+            "depth": 2
+          }
+        },
+        "by_rank": "巳",
+        "by_depth": "卯"
+      },
+      "lc_diagram": "巳丑酉",
+      "lc_image": "DLR-WIT-5748",
+      "lc_phrase": [
+        742,
+        201,
+        "巳酉"
+      ],
+      "depth_trials": "<<<<<<<<<<<<"
+    },
+    {
+      "key": "乙卯3",
+      "d": 10,
+      "kind": "rank_vs_depth",
+      "observed_JG": [
+        "亥丑子寅丑卯寅乙",
+        "亥丑子寅丑卯寅乙"
+      ],
+      "plate_JG": [
+        6079,
+        6098
+      ],
+      "printed": "丑亥酉",
+      "prior_model": "亥酉未",
+      "calculation": {
+        "upper": "寅子丑亥",
+        "lower": "乙寅卯丑",
+        "thief": "34",
+        "attack": "",
+        "raw": "丑亥",
+        "same_positions": [
+          3,
+          4
+        ],
+        "eligible": "丑亥",
+        "choices": {
+          "丑": {
+            "positions": [
+              3
+            ],
+            "ground": "卯",
+            "rank": "仲",
+            "marks": [
+              "卯=卯",
+              "辰=乙"
+            ],
+            "depth": 2
+          },
+          "亥": {
+            "positions": [
+              4
+            ],
+            "ground": "丑",
+            "rank": "季",
+            "marks": [
+              "丑=丑",
+              "辰=辰",
+              "巳=戊",
+              "未=未己",
+              "戌=戌"
+            ],
+            "depth": 6
+          }
+        },
+        "by_rank": "丑",
+        "by_depth": "亥"
+      },
+      "lc_diagram": "丑亥酉",
+      "lc_image": "DLR-WIT-3474",
+      "lc_phrase": [
+        743,
+        346,
+        "丑卯"
+      ],
+      "depth_trials": "<<<<<<<<<<<<"
+    },
+    {
+      "key": "乙卯6",
+      "d": 7,
+      "kind": "neither",
+      "observed_JG": [
+        "巳戌午亥戌卯亥乙",
+        "巳戌午亥戌卯亥乙"
+      ],
+      "plate_JG": [
+        6079,
+        6098
+      ],
+      "printed": "戌巳子",
+      "prior_model": "午丑申",
+      "calculation": {
+        "upper": "亥午戌巳",
+        "lower": "乙亥卯戌",
+        "thief": "23",
+        "attack": "",
+        "raw": "午戌",
+        "same_positions": [],
+        "eligible": "午戌",
+        "choices": {
+          "午": {
+            "positions": [
+              2
+            ],
+            "ground": "亥",
+            "rank": "孟",
+            "marks": [
+              "亥=亥壬",
+              "子=子",
+              "丑=癸"
+            ],
+            "depth": 4
+          },
+          "戌": {
+            "positions": [
+              3
+            ],
+            "ground": "卯",
+            "rank": "仲",
+            "marks": [
+              "卯=卯",
+              "辰=乙"
+            ],
+            "depth": 2
+          }
+        },
+        "by_rank": "午",
+        "by_depth": "午"
+      },
+      "lc_diagram": "午丑申",
+      "lc_image": "DLR-WIT-5749",
+      "lc_phrase": [
+        743,
+        393,
+        "午亥"
+      ],
+      "depth_trials": "<<<<<<<<<<<<"
+    },
+    {
+      "key": "乙卯9",
+      "d": 4,
+      "kind": "rank_vs_depth",
+      "observed_JG": [
+        "亥未子申未卯申乙",
+        "亥未子申未卯申乙"
+      ],
+      "plate_JG": [
+        6080,
+        6098
+      ],
+      "printed": "未亥卯",
+      "prior_model": "亥卯未",
+      "calculation": {
+        "upper": "申子未亥",
+        "lower": "乙申卯未",
+        "thief": "34",
+        "attack": "1",
+        "raw": "未亥",
+        "same_positions": [
+          3,
+          4
+        ],
+        "eligible": "未亥",
+        "choices": {
+          "未": {
+            "positions": [
+              3
+            ],
+            "ground": "卯",
+            "rank": "仲",
+            "marks": [
+              "卯=卯",
+              "辰=乙"
+            ],
+            "depth": 2
+          },
+          "亥": {
+            "positions": [
+              4
+            ],
+            "ground": "未",
+            "rank": "季",
+            "marks": [
+              "未=未己",
+              "戌=戌"
+            ],
+            "depth": 3
+          }
+        },
+        "by_rank": "未",
+        "by_depth": "亥"
+      },
+      "lc_diagram": "未亥卯",
+      "lc_image": "DLR-WIT-5749",
+      "lc_phrase": [
+        743,
+        429,
+        "未卯"
+      ],
+      "depth_trials": "<=<<=<==<==<"
+    }
+  ]
+}
