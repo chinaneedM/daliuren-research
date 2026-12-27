@@ -1,0 +1,707 @@
+{
+  "samples": [
+    {
+      "witness": "DLR-WIT-5898",
+      "day": "壬辰",
+      "ju": 8,
+      "anchors": "辰酉",
+      "diagram": "寅未子",
+      "direction": "贼",
+      "written_count": 1,
+      "side": "日",
+      "upper": "辰酉酉寅",
+      "lower": "壬辰辰酉",
+      "computed": {
+        "drop": 0,
+        "direction": "贼",
+        "positions": "4",
+        "branches": "寅",
+        "same": "寅",
+        "filtered": "寅"
+      }
+    },
+    {
+      "witness": "DLR-WIT-5899",
+      "day": "癸巳",
+      "ju": 5,
+      "anchors": "酉丑",
+      "diagram": "巳丑酉",
+      "direction": "克",
+      "written_count": 1,
+      "side": "辰",
+      "upper": "酉巳丑酉",
+      "lower": "癸酉巳丑",
+      "computed": {
+        "drop": 0,
+        "direction": "克",
+        "positions": "2",
+        "branches": "巳",
+        "same": "巳",
+        "filtered": "巳"
+      }
+    },
+    {
+      "witness": "DLR-WIT-5901",
+      "day": "癸巳",
+      "ju": 9,
+      "anchors": "巳酉",
+      "diagram": "酉丑巳",
+      "direction": "贼",
+      "written_count": 2,
+      "side": "日",
+      "upper": "巳酉酉丑",
+      "lower": "癸巳巳酉",
+      "computed": {
+        "drop": 0,
+        "direction": "贼",
+        "positions": "123",
+        "branches": "巳酉",
+        "same": "巳酉",
+        "filtered": "巳酉"
+      }
+    },
+    {
+      "witness": "DLR-WIT-5903",
+      "day": "辛巳",
+      "ju": 6,
+      "anchors": "巳子",
+      "diagram": "未寅酉",
+      "direction": "克",
+      "written_count": 3,
+      "side": "日",
+      "upper": "巳子子未",
+      "lower": "辛巳巳子",
+      "computed": {
+        "drop": 0,
+        "direction": "克",
+        "positions": "1234",
+        "branches": "子巳未",
+        "same": "巳未",
+        "filtered": "巳未"
+      }
+    }
+  ],
+  "positions": {
+    "F": 34,
+    "S": 32,
+    "Y": 34
+  },
+  "pre_filter": {
+    "F": 8,
+    "S": 6,
+    "Y": 8
+  },
+  "filtered": {
+    "F": 8,
+    "S": 5,
+    "Y": 8
+  },
+  "changed": [
+    {
+      "day": "乙丑",
+      "ju": 10,
+      "upper": "未戌辰未",
+      "lower": "乙未丑辰",
+      "results": {
+        "R": {
+          "drop": 0,
+          "direction": "贼",
+          "positions": "1",
+          "branches": "未",
+          "same": "未",
+          "filtered": "未"
+        },
+        "F": {
+          "drop": 4,
+          "direction": "贼",
+          "positions": "1",
+          "branches": "未",
+          "same": "未",
+          "filtered": "未"
+        },
+        "S": {
+          "drop": 1,
+          "direction": "无",
+          "positions": "",
+          "branches": "",
+          "same": "",
+          "filtered": ""
+        },
+        "Y": {
+          "drop": 4,
+          "direction": "贼",
+          "positions": "1",
+          "branches": "未",
+          "same": "未",
+          "filtered": "未"
+        }
+      }
+    },
+    {
+      "day": "丁卯",
+      "ju": 9,
+      "upper": "亥卯未亥",
+      "lower": "丁亥卯未",
+      "results": {
+        "R": {
+          "drop": 0,
+          "direction": "贼",
+          "positions": "34",
+          "branches": "未亥",
+          "same": "未亥",
+          "filtered": "未亥"
+        },
+        "F": {
+          "drop": 4,
+          "direction": "贼",
+          "positions": "3",
+          "branches": "未",
+          "same": "未",
+          "filtered": "未"
+        },
+        "S": {
+          "drop": 1,
+          "direction": "贼",
+          "positions": "34",
+          "branches": "未亥",
+          "same": "未亥",
+          "filtered": "未亥"
+        },
+        "Y": {
+          "drop": 4,
+          "direction": "贼",
+          "positions": "3",
+          "branches": "未",
+          "same": "未",
+          "filtered": "未"
+        }
+      }
+    },
+    {
+      "day": "癸酉",
+      "ju": 9,
+      "upper": "巳酉丑巳",
+      "lower": "癸巳酉丑",
+      "results": {
+        "R": {
+          "drop": 0,
+          "direction": "贼",
+          "positions": "12",
+          "branches": "巳酉",
+          "same": "巳酉",
+          "filtered": "巳酉"
+        },
+        "F": {
+          "drop": 4,
+          "direction": "贼",
+          "positions": "12",
+          "branches": "巳酉",
+          "same": "巳酉",
+          "filtered": "巳酉"
+        },
+        "S": {
+          "drop": 1,
+          "direction": "贼",
+          "positions": "2",
+          "branches": "酉",
+          "same": "酉",
+          "filtered": "酉"
+        },
+        "Y": {
+          "drop": 4,
+          "direction": "贼",
+          "positions": "12",
+          "branches": "巳酉",
+          "same": "巳酉",
+          "filtered": "巳酉"
+        }
+      }
+    },
+    {
+      "day": "戊寅",
+      "ju": 10,
+      "upper": "申亥巳申",
+      "lower": "戊申寅巳",
+      "results": {
+        "R": {
+          "drop": 0,
+          "direction": "贼",
+          "positions": "4",
+          "branches": "申",
+          "same": "申",
+          "filtered": "申"
+        },
+        "F": {
+          "drop": 4,
+          "direction": "无",
+          "positions": "",
+          "branches": "",
+          "same": "",
+          "filtered": ""
+        },
+        "S": {
+          "drop": 4,
+          "direction": "无",
+          "positions": "",
+          "branches": "",
+          "same": "",
+          "filtered": ""
+        },
+        "Y": {
+          "drop": 4,
+          "direction": "无",
+          "positions": "",
+          "branches": "",
+          "same": "",
+          "filtered": ""
+        }
+      }
+    },
+    {
+      "day": "辛巳",
+      "ju": 8,
+      "upper": "卯申戌卯",
+      "lower": "辛卯巳戌",
+      "results": {
+        "R": {
+          "drop": 0,
+          "direction": "贼",
+          "positions": "1",
+          "branches": "卯",
+          "same": "卯",
+          "filtered": "卯"
+        },
+        "F": {
+          "drop": 4,
+          "direction": "贼",
+          "positions": "1",
+          "branches": "卯",
+          "same": "卯",
+          "filtered": "卯"
+        },
+        "S": {
+          "drop": 1,
+          "direction": "克",
+          "positions": "24",
+          "branches": "卯申",
+          "same": "卯",
+          "filtered": "卯"
+        },
+        "Y": {
+          "drop": 4,
+          "direction": "贼",
+          "positions": "1",
+          "branches": "卯",
+          "same": "卯",
+          "filtered": "卯"
+        }
+      }
+    },
+    {
+      "day": "乙酉",
+      "ju": 6,
+      "upper": "亥午辰亥",
+      "lower": "乙亥酉辰",
+      "results": {
+        "R": {
+          "drop": 0,
+          "direction": "贼",
+          "positions": "24",
+          "branches": "午亥",
+          "same": "亥",
+          "filtered": "亥"
+        },
+        "F": {
+          "drop": 4,
+          "direction": "贼",
+          "positions": "2",
+          "branches": "午",
+          "same": "",
+          "filtered": "午"
+        },
+        "S": {
+          "drop": 1,
+          "direction": "贼",
+          "positions": "24",
+          "branches": "午亥",
+          "same": "亥",
+          "filtered": "亥"
+        },
+        "Y": {
+          "drop": 4,
+          "direction": "贼",
+          "positions": "2",
+          "branches": "午",
+          "same": "",
+          "filtered": "午"
+        }
+      }
+    },
+    {
+      "day": "丁亥",
+      "ju": 5,
+      "upper": "卯亥未卯",
+      "lower": "丁卯亥未",
+      "results": {
+        "R": {
+          "drop": 0,
+          "direction": "克",
+          "positions": "34",
+          "branches": "卯未",
+          "same": "卯未",
+          "filtered": "卯未"
+        },
+        "F": {
+          "drop": 4,
+          "direction": "克",
+          "positions": "3",
+          "branches": "未",
+          "same": "未",
+          "filtered": "未"
+        },
+        "S": {
+          "drop": 1,
+          "direction": "克",
+          "positions": "34",
+          "branches": "卯未",
+          "same": "卯未",
+          "filtered": "卯未"
+        },
+        "Y": {
+          "drop": 4,
+          "direction": "克",
+          "positions": "3",
+          "branches": "未",
+          "same": "未",
+          "filtered": "未"
+        }
+      }
+    },
+    {
+      "day": "乙未",
+      "ju": 4,
+      "upper": "丑戌辰丑",
+      "lower": "乙丑未辰",
+      "results": {
+        "R": {
+          "drop": 0,
+          "direction": "贼",
+          "positions": "1",
+          "branches": "丑",
+          "same": "丑",
+          "filtered": "丑"
+        },
+        "F": {
+          "drop": 4,
+          "direction": "贼",
+          "positions": "1",
+          "branches": "丑",
+          "same": "丑",
+          "filtered": "丑"
+        },
+        "S": {
+          "drop": 1,
+          "direction": "无",
+          "positions": "",
+          "branches": "",
+          "same": "",
+          "filtered": ""
+        },
+        "Y": {
+          "drop": 4,
+          "direction": "贼",
+          "positions": "1",
+          "branches": "丑",
+          "same": "丑",
+          "filtered": "丑"
+        }
+      }
+    },
+    {
+      "day": "癸卯",
+      "ju": 3,
+      "upper": "亥酉丑亥",
+      "lower": "癸亥卯丑",
+      "results": {
+        "R": {
+          "drop": 0,
+          "direction": "贼",
+          "positions": "34",
+          "branches": "丑亥",
+          "same": "丑亥",
+          "filtered": "丑亥"
+        },
+        "F": {
+          "drop": 4,
+          "direction": "贼",
+          "positions": "3",
+          "branches": "丑",
+          "same": "丑",
+          "filtered": "丑"
+        },
+        "S": {
+          "drop": 1,
+          "direction": "贼",
+          "positions": "34",
+          "branches": "丑亥",
+          "same": "丑亥",
+          "filtered": "丑亥"
+        },
+        "Y": {
+          "drop": 4,
+          "direction": "贼",
+          "positions": "3",
+          "branches": "丑",
+          "same": "丑",
+          "filtered": "丑"
+        }
+      }
+    },
+    {
+      "day": "乙巳",
+      "ju": 2,
+      "upper": "卯寅辰卯",
+      "lower": "乙卯巳辰",
+      "results": {
+        "R": {
+          "drop": 0,
+          "direction": "克",
+          "positions": "4",
+          "branches": "卯",
+          "same": "卯",
+          "filtered": "卯"
+        },
+        "F": {
+          "drop": 4,
+          "direction": "无",
+          "positions": "",
+          "branches": "",
+          "same": "",
+          "filtered": ""
+        },
+        "S": {
+          "drop": 1,
+          "direction": "克",
+          "positions": "4",
+          "branches": "卯",
+          "same": "卯",
+          "filtered": "卯"
+        },
+        "Y": {
+          "drop": 4,
+          "direction": "无",
+          "positions": "",
+          "branches": "",
+          "same": "",
+          "filtered": ""
+        }
+      }
+    },
+    {
+      "day": "丁巳",
+      "ju": 11,
+      "upper": "酉亥未酉",
+      "lower": "丁酉巳未",
+      "results": {
+        "R": {
+          "drop": 0,
+          "direction": "贼",
+          "positions": "1",
+          "branches": "酉",
+          "same": "酉",
+          "filtered": "酉"
+        },
+        "F": {
+          "drop": 4,
+          "direction": "贼",
+          "positions": "1",
+          "branches": "酉",
+          "same": "酉",
+          "filtered": "酉"
+        },
+        "S": {
+          "drop": 1,
+          "direction": "无",
+          "positions": "",
+          "branches": "",
+          "same": "",
+          "filtered": ""
+        },
+        "Y": {
+          "drop": 4,
+          "direction": "贼",
+          "positions": "1",
+          "branches": "酉",
+          "same": "酉",
+          "filtered": "酉"
+        }
+      }
+    },
+    {
+      "day": "辛酉",
+      "ju": 12,
+      "upper": "亥子戌亥",
+      "lower": "辛亥酉戌",
+      "results": {
+        "R": {
+          "drop": 0,
+          "direction": "贼",
+          "positions": "4",
+          "branches": "亥",
+          "same": "亥",
+          "filtered": "亥"
+        },
+        "F": {
+          "drop": 4,
+          "direction": "无",
+          "positions": "",
+          "branches": "",
+          "same": "",
+          "filtered": ""
+        },
+        "S": {
+          "drop": 1,
+          "direction": "贼",
+          "positions": "4",
+          "branches": "亥",
+          "same": "亥",
+          "filtered": "亥"
+        },
+        "Y": {
+          "drop": 4,
+          "direction": "无",
+          "positions": "",
+          "branches": "",
+          "same": "",
+          "filtered": ""
+        }
+      }
+    },
+    {
+      "day": "癸亥",
+      "ju": 11,
+      "upper": "卯巳丑卯",
+      "lower": "癸卯亥丑",
+      "results": {
+        "R": {
+          "drop": 0,
+          "direction": "克",
+          "positions": "34",
+          "branches": "丑卯",
+          "same": "丑卯",
+          "filtered": "丑卯"
+        },
+        "F": {
+          "drop": 4,
+          "direction": "克",
+          "positions": "3",
+          "branches": "丑",
+          "same": "丑",
+          "filtered": "丑"
+        },
+        "S": {
+          "drop": 1,
+          "direction": "克",
+          "positions": "34",
+          "branches": "丑卯",
+          "same": "丑卯",
+          "filtered": "丑卯"
+        },
+        "Y": {
+          "drop": 4,
+          "direction": "克",
+          "positions": "3",
+          "branches": "丑",
+          "same": "丑",
+          "filtered": "丑"
+        }
+      }
+    }
+  ],
+  "prior_2120": [
+    [
+      "乙丑",
+      3,
+      "未",
+      "未",
+      "无"
+    ],
+    [
+      "丁卯",
+      4,
+      "未亥",
+      "未",
+      "未亥"
+    ],
+    [
+      "癸酉",
+      4,
+      "巳酉",
+      "巳酉",
+      "酉"
+    ],
+    [
+      "戊寅",
+      3,
+      "申",
+      "无",
+      "无"
+    ],
+    [
+      "乙酉",
+      7,
+      "亥",
+      "午",
+      "亥"
+    ],
+    [
+      "丁亥",
+      8,
+      "卯未",
+      "未",
+      "卯未"
+    ],
+    [
+      "乙未",
+      9,
+      "丑",
+      "丑",
+      "无"
+    ],
+    [
+      "癸卯",
+      10,
+      "丑亥",
+      "丑",
+      "丑亥"
+    ],
+    [
+      "乙巳",
+      11,
+      "卯",
+      "无",
+      "卯"
+    ],
+    [
+      "丁巳",
+      2,
+      "酉",
+      "酉",
+      "无"
+    ],
+    [
+      "辛酉",
+      1,
+      "亥",
+      "无",
+      "亥"
+    ],
+    [
+      "癸亥",
+      2,
+      "丑卯",
+      "丑",
+      "丑卯"
+    ]
+  ]
+}
