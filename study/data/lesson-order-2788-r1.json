@@ -1,0 +1,290 @@
+{
+  "scope": 100,
+  "counts": {
+    "1234_23": 26,
+    "raw_positions": 38,
+    "priority_positions": 32,
+    "1234_14": 26,
+    "3412_23": 24,
+    "3412_14": 24
+  },
+  "columns": [
+    "thieves",
+    "upper_attacks",
+    "priority_branches"
+  ],
+  "controls": [
+    {
+      "day": "乙丑",
+      "ju": 10,
+      "upper": "未戌辰未",
+      "lower": "乙未丑辰",
+      "order": "3412",
+      "keep": "4",
+      "omit": "1",
+      "before": [
+        "1",
+        "",
+        "未"
+      ],
+      "after": [
+        "",
+        "",
+        ""
+      ],
+      "set_changed": true,
+      "jingwei": "未戌丑"
+    },
+    {
+      "day": "癸酉",
+      "ju": 9,
+      "upper": "巳酉丑巳",
+      "lower": "癸巳酉丑",
+      "order": "3412",
+      "keep": "4",
+      "omit": "1",
+      "before": [
+        "12",
+        "",
+        "巳酉"
+      ],
+      "after": [
+        "2",
+        "",
+        "酉"
+      ],
+      "set_changed": true,
+      "jingwei": "酉丑巳"
+    },
+    {
+      "day": "乙亥",
+      "ju": 6,
+      "upper": "亥午午丑",
+      "lower": "乙亥亥午",
+      "order": "3412",
+      "keep": "3",
+      "omit": "2",
+      "before": [
+        "23",
+        "",
+        "午"
+      ],
+      "after": [
+        "3",
+        "",
+        "午"
+      ],
+      "set_changed": false,
+      "jingwei": "午丑申"
+    },
+    {
+      "day": "戊寅",
+      "ju": 10,
+      "upper": "申亥巳申",
+      "lower": "戊申寅巳",
+      "order": "1234",
+      "keep": "1",
+      "omit": "4",
+      "before": [
+        "4",
+        "",
+        "申"
+      ],
+      "after": [
+        "",
+        "",
+        ""
+      ],
+      "set_changed": true,
+      "jingwei": "申亥寅"
+    },
+    {
+      "day": "辛巳",
+      "ju": 8,
+      "upper": "卯申戌卯",
+      "lower": "辛卯巳戌",
+      "order": "3412",
+      "keep": "4",
+      "omit": "1",
+      "before": [
+        "1",
+        "24",
+        "卯"
+      ],
+      "after": [
+        "",
+        "24",
+        "申卯"
+      ],
+      "set_changed": true,
+      "jingwei": "卯申丑"
+    },
+    {
+      "day": "乙酉",
+      "ju": 6,
+      "upper": "亥午辰亥",
+      "lower": "乙亥酉辰",
+      "order": "3412",
+      "keep": "4",
+      "omit": "1",
+      "before": [
+        "24",
+        "",
+        "午亥"
+      ],
+      "after": [
+        "24",
+        "",
+        "午亥"
+      ],
+      "set_changed": false,
+      "jingwei": "午丑申"
+    },
+    {
+      "day": "乙未",
+      "ju": 4,
+      "upper": "丑戌辰丑",
+      "lower": "乙丑未辰",
+      "order": "3412",
+      "keep": "4",
+      "omit": "1",
+      "before": [
+        "1",
+        "",
+        "丑"
+      ],
+      "after": [
+        "",
+        "",
+        ""
+      ],
+      "set_changed": true,
+      "jingwei": "丑未未"
+    },
+    {
+      "day": "乙巳",
+      "ju": 2,
+      "upper": "卯寅辰卯",
+      "lower": "乙卯巳辰",
+      "order": "3412",
+      "keep": "4",
+      "omit": "1",
+      "before": [
+        "",
+        "4",
+        "卯"
+      ],
+      "after": [
+        "",
+        "4",
+        "卯"
+      ],
+      "set_changed": false,
+      "jingwei": "卯寅丑"
+    },
+    {
+      "day": "乙卯",
+      "ju": 12,
+      "upper": "巳午辰巳",
+      "lower": "乙巳卯辰",
+      "order": "3412",
+      "keep": "4",
+      "omit": "1",
+      "before": [
+        "3",
+        "",
+        "辰"
+      ],
+      "after": [
+        "3",
+        "",
+        "辰"
+      ],
+      "set_changed": false,
+      "jingwei": "辰巳午"
+    },
+    {
+      "day": "丁巳",
+      "ju": 11,
+      "upper": "酉亥未酉",
+      "lower": "丁酉巳未",
+      "order": "3412",
+      "keep": "4",
+      "omit": "1",
+      "before": [
+        "1",
+        "",
+        "酉"
+      ],
+      "after": [
+        "",
+        "",
+        ""
+      ],
+      "set_changed": true,
+      "jingwei": "酉亥丑"
+    }
+  ],
+  "left_to_right": [
+    {
+      "day": "壬辰",
+      "ju": 8,
+      "witness": "DLR-WIT-5774",
+      "jingwei": [
+        "子寅酉辰",
+        "酉辰辰壬",
+        "酉寅未"
+      ],
+      "licheng": [
+        "寅酉酉辰",
+        "酉辰辰壬",
+        "寅未子"
+      ]
+    },
+    {
+      "day": "乙未",
+      "ju": 4,
+      "witness": "DLR-WIT-5760",
+      "jingwei": [
+        "丑辰戌丑",
+        "戌未丑乙",
+        "丑未未"
+      ],
+      "licheng": [
+        "丑辰戌丑",
+        "辰未丑乙",
+        "丑戌未"
+      ]
+    },
+    {
+      "day": "丙辰",
+      "ju": 2,
+      "witness": "DLR-WIT-5785",
+      "jingwei": [
+        "寅卯卯辰",
+        "卯寅辰丙",
+        "卯寅丑"
+      ],
+      "licheng": [
+        "寅卯卯辰",
+        "卯辰辰丙",
+        "卯寅?"
+      ]
+    },
+    {
+      "day": "戊午",
+      "ju": 2,
+      "witness": "DLR-WIT-5787",
+      "jingwei": [
+        "辰巳卯辰",
+        "巳午辰丙",
+        "卯寅丑"
+      ],
+      "licheng": [
+        "辰巳卯辰",
+        "巳午辰戊",
+        "卯寅丑"
+      ]
+    }
+  ]
+}

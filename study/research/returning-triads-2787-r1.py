@@ -94,7 +94,10 @@ def replay():
                 return sum(mode == "all" or c in m["B"] for c in "".join(hits))
             modes[("include_" if start else "omit_") + mode] = [count(x) for x in "未亥"]
     assert [2, 1] not in modes.values() and modes["include_all"] == [2, 3]
-    return dict(rows=rows, harm_paths=paths, counts_wei_hai=modes)
+    return dict(table_source={"id": "DLR-SRC-0016", "work": "六壬经纬", "layer": "卷二定式网络录表",
+                              "url": "https://wap.bjoshop.com/library/detail.asp?id=392364",
+                              "field": "observed_trans", "inputs": "SESSION-2524", "audit": "SESSION-2776"},
+                rows=rows, harm_paths=paths, counts_wei_hai=modes)
 
 
 if __name__ == "__main__":

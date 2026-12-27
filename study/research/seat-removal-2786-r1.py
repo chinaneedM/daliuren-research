@@ -72,7 +72,10 @@ def replay():
     u, l, t, a = m["analyze"]("辛酉", 11)
     assert not (t or a) and u == "酉申申未" and len(set(u)) == 3
     assert hypothetical("辛酉", 11, u, "")[1] == source["辛酉", 11]["observed_trans"] == "丑酉酉"
-    return dict(counts=dict(counts), changed=sorted(rows, key=lambda x: x["ju"]),
+    return dict(table_source={"id": "DLR-SRC-0016", "work": "六壬经纬", "layer": "卷二定式网络录表",
+                              "url": "https://wap.bjoshop.com/library/detail.asp?id=392364",
+                              "field": "observed_trans", "inputs": "SESSION-2524", "audit": "SESSION-2776"},
+                counts=dict(counts), changed=sorted(rows, key=lambda x: x["ju"]),
                 control=dict(day="辛酉", ju=2, upper=u, lower=l, table="丑酉酉"))
 
 
