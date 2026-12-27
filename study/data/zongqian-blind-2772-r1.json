@@ -1,0 +1,1039 @@
+{
+  "schema": "DLR_ZONGQIAN_BLIND_2772_R1",
+  "source": "SESSION-2524-ZONGQIAN-TRANSCRIPTION-PILOT-R1.json",
+  "sha256": "c1b964843db8f506b14f3ecc5b81530acb90762acdccb48a23d50b29e82697df",
+  "scope": "给定组次、容量和传组完备性，遮去支名验证。未分配处只查相容性，不回填。",
+  "columns": {
+    "甲戌": {
+      "capacity": [
+        4,
+        2
+      ],
+      "trans": [
+        "戌午寅",
+        "子申辰"
+      ],
+      "D": 8,
+      "allowed": {
+        "甲子": [
+          "戌午寅"
+        ],
+        "甲戌": [
+          "戌午寅"
+        ],
+        "甲申": [
+          "戌午寅",
+          "子申辰"
+        ],
+        "甲午": [
+          "戌午寅"
+        ],
+        "甲辰": [
+          "戌午寅",
+          "子申辰"
+        ],
+        "甲寅": [
+          "戌午寅"
+        ]
+      },
+      "counts": {
+        "size_only": 15,
+        "conflicts_only": 4,
+        "nonempty_and_conflicts": 3,
+        "both": 1
+      },
+      "answers": [
+        {
+          "甲子": "戌午寅",
+          "甲戌": "戌午寅",
+          "甲申": "子申辰",
+          "甲午": "戌午寅",
+          "甲辰": "子申辰",
+          "甲寅": "戌午寅"
+        }
+      ],
+      "open_count": 3,
+      "open_support": {
+        "甲子": [
+          "戌午寅"
+        ],
+        "甲戌": [
+          "戌午寅"
+        ],
+        "甲申": [
+          "子申辰",
+          "戌午寅"
+        ],
+        "甲午": [
+          "戌午寅"
+        ],
+        "甲辰": [
+          "子申辰",
+          "戌午寅"
+        ],
+        "甲寅": [
+          "戌午寅"
+        ]
+      }
+    },
+    "辛卯": {
+      "capacity": [
+        1,
+        4,
+        1
+      ],
+      "trans": [
+        "巳戌卯",
+        "卯申丑",
+        "未子巳"
+      ],
+      "D": 5,
+      "allowed": {
+        "辛未": [
+          "卯申丑",
+          "巳戌卯"
+        ],
+        "辛巳": [
+          "卯申丑"
+        ],
+        "辛卯": [
+          "卯申丑"
+        ],
+        "辛丑": [
+          "卯申丑"
+        ],
+        "辛亥": [
+          "卯申丑"
+        ],
+        "辛酉": [
+          "卯申丑",
+          "未子巳"
+        ]
+      },
+      "counts": {
+        "size_only": 30,
+        "conflicts_only": 4,
+        "nonempty_and_conflicts": 1,
+        "both": 1
+      },
+      "answers": [
+        {
+          "辛未": "巳戌卯",
+          "辛巳": "卯申丑",
+          "辛卯": "卯申丑",
+          "辛丑": "卯申丑",
+          "辛亥": "卯申丑",
+          "辛酉": "未子巳"
+        }
+      ],
+      "open_count": 1,
+      "open_support": {
+        "辛未": [
+          "巳戌卯"
+        ],
+        "辛巳": [
+          "卯申丑"
+        ],
+        "辛卯": [
+          "卯申丑"
+        ],
+        "辛丑": [
+          "卯申丑"
+        ],
+        "辛亥": [
+          "卯申丑"
+        ],
+        "辛酉": [
+          "未子巳"
+        ]
+      }
+    },
+    "甲未": {
+      "capacity": [
+        5,
+        1
+      ],
+      "trans": [
+        "子巳戌",
+        "寅未子"
+      ],
+      "D": 5,
+      "allowed": {
+        "甲子": [
+          "子巳戌"
+        ],
+        "甲戌": [
+          "子巳戌"
+        ],
+        "甲申": [
+          "子巳戌"
+        ],
+        "甲午": [
+          "子巳戌"
+        ],
+        "甲辰": [
+          "子巳戌",
+          "寅未子"
+        ],
+        "甲寅": [
+          "子巳戌"
+        ]
+      },
+      "counts": {
+        "size_only": 6,
+        "conflicts_only": 2,
+        "nonempty_and_conflicts": 1,
+        "both": 1
+      },
+      "answers": [
+        {
+          "甲子": "子巳戌",
+          "甲戌": "子巳戌",
+          "甲申": "子巳戌",
+          "甲午": "子巳戌",
+          "甲辰": "寅未子",
+          "甲寅": "子巳戌"
+        }
+      ],
+      "open_count": 1,
+      "open_support": {
+        "甲子": [
+          "子巳戌"
+        ],
+        "甲戌": [
+          "子巳戌"
+        ],
+        "甲申": [
+          "子巳戌"
+        ],
+        "甲午": [
+          "子巳戌"
+        ],
+        "甲辰": [
+          "寅未子"
+        ],
+        "甲寅": [
+          "子巳戌"
+        ]
+      }
+    },
+    "甲子": {
+      "capacity": [
+        2,
+        4
+      ],
+      "trans": [
+        "午辰寅",
+        "戌申午"
+      ],
+      "D": 10,
+      "allowed": {
+        "甲子": [
+          "戌申午"
+        ],
+        "甲戌": [
+          "戌申午",
+          "午辰寅"
+        ],
+        "甲申": [
+          "戌申午",
+          "午辰寅"
+        ],
+        "甲午": [
+          "戌申午",
+          "寅子戌"
+        ],
+        "甲辰": [
+          "戌申午",
+          "寅子戌"
+        ],
+        "甲寅": [
+          "戌申午"
+        ]
+      },
+      "counts": {
+        "size_only": 15,
+        "conflicts_only": 4,
+        "nonempty_and_conflicts": 3,
+        "both": 1
+      },
+      "answers": [
+        {
+          "甲子": "戌申午",
+          "甲戌": "午辰寅",
+          "甲申": "午辰寅",
+          "甲午": "戌申午",
+          "甲辰": "戌申午",
+          "甲寅": "戌申午"
+        }
+      ],
+      "open_count": 12,
+      "open_support": {
+        "甲子": [
+          "戌申午"
+        ],
+        "甲戌": [
+          "午辰寅",
+          "戌申午"
+        ],
+        "甲申": [
+          "午辰寅",
+          "戌申午"
+        ],
+        "甲午": [
+          "寅子戌",
+          "戌申午"
+        ],
+        "甲辰": [
+          "寅子戌",
+          "戌申午"
+        ],
+        "甲寅": [
+          "戌申午"
+        ]
+      }
+    }
+  },
+  "products": {
+    "size_only": 40500,
+    "conflicts_only": 128,
+    "nonempty_and_conflicts": 9,
+    "both": 1
+  },
+  "explicit": 7,
+  "inferred": 17,
+  "unassigned": [
+    {
+      "cell": "甲寅",
+      "day": "甲子",
+      "D": 0,
+      "visible": "寅巳申",
+      "possible": null,
+      "status": "伏吟另列"
+    },
+    {
+      "cell": "甲寅",
+      "day": "甲戌",
+      "D": 0,
+      "visible": "寅巳申",
+      "possible": null,
+      "status": "伏吟另列"
+    },
+    {
+      "cell": "甲寅",
+      "day": "甲申",
+      "D": 0,
+      "visible": "寅巳申",
+      "possible": null,
+      "status": "伏吟另列"
+    },
+    {
+      "cell": "甲寅",
+      "day": "甲午",
+      "D": 0,
+      "visible": "寅巳申",
+      "possible": null,
+      "status": "伏吟另列"
+    },
+    {
+      "cell": "甲寅",
+      "day": "甲辰",
+      "D": 0,
+      "visible": "寅巳申",
+      "possible": null,
+      "status": "伏吟另列"
+    },
+    {
+      "cell": "甲寅",
+      "day": "甲寅",
+      "D": 0,
+      "visible": "寅巳申",
+      "possible": null,
+      "status": "伏吟另列"
+    },
+    {
+      "cell": "甲卯",
+      "day": "甲子",
+      "D": 1,
+      "visible": "辰巳午",
+      "possible": [
+        "辰巳午"
+      ],
+      "status": "唯一候选相容"
+    },
+    {
+      "cell": "甲卯",
+      "day": "甲戌",
+      "D": 1,
+      "visible": "辰巳午",
+      "possible": [
+        "辰巳午"
+      ],
+      "status": "唯一候选相容"
+    },
+    {
+      "cell": "甲卯",
+      "day": "甲申",
+      "D": 1,
+      "visible": "辰巳午",
+      "possible": [
+        "辰巳午"
+      ],
+      "status": "唯一候选相容"
+    },
+    {
+      "cell": "甲卯",
+      "day": "甲午",
+      "D": 1,
+      "visible": "辰巳午",
+      "possible": [
+        "辰巳午"
+      ],
+      "status": "唯一候选相容"
+    },
+    {
+      "cell": "甲卯",
+      "day": "甲辰",
+      "D": 1,
+      "visible": "辰巳午",
+      "possible": [
+        "辰巳午"
+      ],
+      "status": "唯一候选相容"
+    },
+    {
+      "cell": "甲卯",
+      "day": "甲寅",
+      "D": 1,
+      "visible": "辰巳午",
+      "possible": [
+        "辰巳午"
+      ],
+      "status": "唯一候选相容"
+    },
+    {
+      "cell": "甲辰",
+      "day": "甲子",
+      "D": 2,
+      "visible": "辰午申",
+      "possible": [
+        "辰午申"
+      ],
+      "status": "唯一候选相容"
+    },
+    {
+      "cell": "甲辰",
+      "day": "甲戌",
+      "D": 2,
+      "visible": "辰午申",
+      "possible": [
+        "辰午申",
+        "子寅辰"
+      ],
+      "status": "多候选相容"
+    },
+    {
+      "cell": "甲辰",
+      "day": "甲申",
+      "D": 2,
+      "visible": "辰午申",
+      "possible": [
+        "辰午申",
+        "子寅辰"
+      ],
+      "status": "多候选相容"
+    },
+    {
+      "cell": "甲辰",
+      "day": "甲午",
+      "D": 2,
+      "visible": "辰午申",
+      "possible": [
+        "辰午申",
+        "申戌子"
+      ],
+      "status": "多候选相容"
+    },
+    {
+      "cell": "甲辰",
+      "day": "甲辰",
+      "D": 2,
+      "visible": "辰午申",
+      "possible": [
+        "辰午申",
+        "申戌子"
+      ],
+      "status": "多候选相容"
+    },
+    {
+      "cell": "甲辰",
+      "day": "甲寅",
+      "D": 2,
+      "visible": "辰午申",
+      "possible": [
+        "辰午申"
+      ],
+      "status": "唯一候选相容"
+    },
+    {
+      "cell": "甲巳",
+      "day": "甲子",
+      "D": 3,
+      "visible": "申亥寅",
+      "possible": [
+        "申亥寅"
+      ],
+      "status": "唯一候选相容"
+    },
+    {
+      "cell": "甲巳",
+      "day": "甲戌",
+      "D": 3,
+      "visible": "申亥寅",
+      "possible": [
+        "申亥寅"
+      ],
+      "status": "唯一候选相容"
+    },
+    {
+      "cell": "甲巳",
+      "day": "甲申",
+      "D": 3,
+      "visible": "申亥寅",
+      "possible": [
+        "申亥寅"
+      ],
+      "status": "唯一候选相容"
+    },
+    {
+      "cell": "甲巳",
+      "day": "甲午",
+      "D": 3,
+      "visible": "申亥寅",
+      "possible": [
+        "申亥寅"
+      ],
+      "status": "唯一候选相容"
+    },
+    {
+      "cell": "甲巳",
+      "day": "甲辰",
+      "D": 3,
+      "visible": "申亥寅",
+      "possible": [
+        "申亥寅"
+      ],
+      "status": "唯一候选相容"
+    },
+    {
+      "cell": "甲巳",
+      "day": "甲寅",
+      "D": 3,
+      "visible": "申亥寅",
+      "possible": [
+        "申亥寅"
+      ],
+      "status": "唯一候选相容"
+    },
+    {
+      "cell": "甲申",
+      "day": "甲子",
+      "D": 6,
+      "visible": "寅申寅",
+      "possible": null,
+      "status": "返吟另列"
+    },
+    {
+      "cell": "甲申",
+      "day": "甲戌",
+      "D": 6,
+      "visible": "寅申寅",
+      "possible": null,
+      "status": "返吟另列"
+    },
+    {
+      "cell": "甲申",
+      "day": "甲申",
+      "D": 6,
+      "visible": "寅申寅",
+      "possible": null,
+      "status": "返吟另列"
+    },
+    {
+      "cell": "甲申",
+      "day": "甲午",
+      "D": 6,
+      "visible": "寅申寅",
+      "possible": null,
+      "status": "返吟另列"
+    },
+    {
+      "cell": "甲申",
+      "day": "甲辰",
+      "D": 6,
+      "visible": "寅申寅",
+      "possible": null,
+      "status": "返吟另列"
+    },
+    {
+      "cell": "甲申",
+      "day": "甲寅",
+      "D": 6,
+      "visible": "寅申寅",
+      "possible": null,
+      "status": "返吟另列"
+    },
+    {
+      "cell": "甲丑",
+      "day": "甲子",
+      "D": 11,
+      "visible": "子亥戌",
+      "possible": [
+        "子亥戌"
+      ],
+      "status": "唯一候选相容"
+    },
+    {
+      "cell": "甲丑",
+      "day": "甲戌",
+      "D": 11,
+      "visible": "子亥戌",
+      "possible": [
+        "子亥戌"
+      ],
+      "status": "唯一候选相容"
+    },
+    {
+      "cell": "甲丑",
+      "day": "甲申",
+      "D": 11,
+      "visible": "子亥戌",
+      "possible": [
+        "子亥戌"
+      ],
+      "status": "唯一候选相容"
+    },
+    {
+      "cell": "甲丑",
+      "day": "甲午",
+      "D": 11,
+      "visible": "子亥戌",
+      "possible": [
+        "子亥戌"
+      ],
+      "status": "唯一候选相容"
+    },
+    {
+      "cell": "甲丑",
+      "day": "甲辰",
+      "D": 11,
+      "visible": "子亥戌",
+      "possible": [
+        "子亥戌"
+      ],
+      "status": "唯一候选相容"
+    },
+    {
+      "cell": "甲丑",
+      "day": "甲寅",
+      "D": 11,
+      "visible": "子亥戌",
+      "possible": [
+        "子亥戌"
+      ],
+      "status": "唯一候选相容"
+    },
+    {
+      "cell": "乙午",
+      "day": "乙丑",
+      "D": 2,
+      "visible": "申戌子",
+      "possible": [
+        "申戌子"
+      ],
+      "status": "唯一候选相容"
+    },
+    {
+      "cell": "乙午",
+      "day": "乙亥",
+      "D": 2,
+      "visible": "申戌子",
+      "possible": [
+        "申戌子"
+      ],
+      "status": "唯一候选相容"
+    },
+    {
+      "cell": "乙午",
+      "day": "乙酉",
+      "D": 2,
+      "visible": "申戌子",
+      "possible": [
+        "申戌子"
+      ],
+      "status": "唯一候选相容"
+    },
+    {
+      "cell": "乙午",
+      "day": "乙未",
+      "D": 2,
+      "visible": "申戌子",
+      "possible": [
+        "申戌子"
+      ],
+      "status": "唯一候选相容"
+    },
+    {
+      "cell": "乙午",
+      "day": "乙巳",
+      "D": 2,
+      "visible": "申戌子",
+      "possible": [
+        "申戌子"
+      ],
+      "status": "唯一候选相容"
+    },
+    {
+      "cell": "乙午",
+      "day": "乙卯",
+      "D": 2,
+      "visible": "申戌子",
+      "possible": [
+        "申戌子"
+      ],
+      "status": "唯一候选相容"
+    },
+    {
+      "cell": "乙丑",
+      "day": "乙丑",
+      "D": 9,
+      "visible": "丑戌未",
+      "possible": [
+        "丑戌未"
+      ],
+      "status": "唯一候选相容"
+    },
+    {
+      "cell": "乙丑",
+      "day": "乙亥",
+      "D": 9,
+      "visible": "丑戌未",
+      "possible": [
+        "丑戌未"
+      ],
+      "status": "唯一候选相容"
+    },
+    {
+      "cell": "乙丑",
+      "day": "乙酉",
+      "D": 9,
+      "visible": "丑戌未",
+      "possible": [
+        "丑戌未"
+      ],
+      "status": "唯一候选相容"
+    },
+    {
+      "cell": "乙丑",
+      "day": "乙未",
+      "D": 9,
+      "visible": "丑戌未",
+      "possible": [
+        "丑戌未"
+      ],
+      "status": "唯一候选相容"
+    },
+    {
+      "cell": "乙丑",
+      "day": "乙巳",
+      "D": 9,
+      "visible": "丑戌未",
+      "possible": [
+        "丑戌未"
+      ],
+      "status": "唯一候选相容"
+    },
+    {
+      "cell": "乙丑",
+      "day": "乙卯",
+      "D": 9,
+      "visible": "丑戌未",
+      "possible": [
+        "丑戌未"
+      ],
+      "status": "唯一候选相容"
+    },
+    {
+      "cell": "丙巳",
+      "day": "丙寅",
+      "D": 0,
+      "visible": "巳申寅",
+      "possible": null,
+      "status": "伏吟另列"
+    },
+    {
+      "cell": "丙巳",
+      "day": "丙子",
+      "D": 0,
+      "visible": "巳申寅",
+      "possible": null,
+      "status": "伏吟另列"
+    },
+    {
+      "cell": "丙巳",
+      "day": "丙戌",
+      "D": 0,
+      "visible": "巳申寅",
+      "possible": null,
+      "status": "伏吟另列"
+    },
+    {
+      "cell": "丙巳",
+      "day": "丙申",
+      "D": 0,
+      "visible": "巳申寅",
+      "possible": null,
+      "status": "伏吟另列"
+    },
+    {
+      "cell": "丙巳",
+      "day": "丙午",
+      "D": 0,
+      "visible": "巳申寅",
+      "possible": null,
+      "status": "伏吟另列"
+    },
+    {
+      "cell": "丙巳",
+      "day": "丙辰",
+      "D": 0,
+      "visible": "巳申寅",
+      "possible": null,
+      "status": "伏吟另列"
+    },
+    {
+      "cell": "丙申",
+      "day": "丙寅",
+      "D": 3,
+      "visible": "申亥寅",
+      "possible": [
+        "申亥寅"
+      ],
+      "status": "唯一候选相容"
+    },
+    {
+      "cell": "丙申",
+      "day": "丙子",
+      "D": 3,
+      "visible": "申亥寅",
+      "possible": [
+        "申亥寅"
+      ],
+      "status": "唯一候选相容"
+    },
+    {
+      "cell": "丙申",
+      "day": "丙戌",
+      "D": 3,
+      "visible": "申亥寅",
+      "possible": [
+        "申亥寅"
+      ],
+      "status": "唯一候选相容"
+    },
+    {
+      "cell": "丙申",
+      "day": "丙申",
+      "D": 3,
+      "visible": "申亥寅",
+      "possible": [
+        "申亥寅"
+      ],
+      "status": "唯一候选相容"
+    },
+    {
+      "cell": "丙申",
+      "day": "丙午",
+      "D": 3,
+      "visible": "申亥寅",
+      "possible": [
+        "申亥寅"
+      ],
+      "status": "唯一候选相容"
+    },
+    {
+      "cell": "丙申",
+      "day": "丙辰",
+      "D": 3,
+      "visible": "申亥寅",
+      "possible": [
+        "申亥寅"
+      ],
+      "status": "唯一候选相容"
+    },
+    {
+      "cell": "丙酉",
+      "day": "丙寅",
+      "D": 4,
+      "visible": "酉丑巳",
+      "possible": [
+        "酉丑巳"
+      ],
+      "status": "唯一候选相容"
+    },
+    {
+      "cell": "丙酉",
+      "day": "丙子",
+      "D": 4,
+      "visible": "酉丑巳",
+      "possible": [
+        "酉丑巳"
+      ],
+      "status": "唯一候选相容"
+    },
+    {
+      "cell": "丙酉",
+      "day": "丙戌",
+      "D": 4,
+      "visible": "酉丑巳",
+      "possible": [
+        "酉丑巳"
+      ],
+      "status": "唯一候选相容"
+    },
+    {
+      "cell": "丙酉",
+      "day": "丙申",
+      "D": 4,
+      "visible": "酉丑巳",
+      "possible": [
+        "酉丑巳"
+      ],
+      "status": "唯一候选相容"
+    },
+    {
+      "cell": "丙酉",
+      "day": "丙午",
+      "D": 4,
+      "visible": "酉丑巳",
+      "possible": [
+        "酉丑巳"
+      ],
+      "status": "唯一候选相容"
+    },
+    {
+      "cell": "丙酉",
+      "day": "丙辰",
+      "D": 4,
+      "visible": "酉丑巳",
+      "possible": [
+        "酉丑巳"
+      ],
+      "status": "唯一候选相容"
+    },
+    {
+      "cell": "丙卯",
+      "day": "丙寅",
+      "D": 10,
+      "visible": "丑亥酉",
+      "possible": [
+        "丑亥酉"
+      ],
+      "status": "唯一候选相容"
+    },
+    {
+      "cell": "丙卯",
+      "day": "丙子",
+      "D": 10,
+      "visible": "丑亥酉",
+      "possible": [
+        "丑亥酉"
+      ],
+      "status": "唯一候选相容"
+    },
+    {
+      "cell": "丙卯",
+      "day": "丙戌",
+      "D": 10,
+      "visible": "丑亥酉",
+      "possible": [
+        "丑亥酉"
+      ],
+      "status": "唯一候选相容"
+    },
+    {
+      "cell": "丙卯",
+      "day": "丙申",
+      "D": 10,
+      "visible": "丑亥酉",
+      "possible": [
+        "丑亥酉"
+      ],
+      "status": "唯一候选相容"
+    },
+    {
+      "cell": "丙卯",
+      "day": "丙午",
+      "D": 10,
+      "visible": "丑亥酉",
+      "possible": [
+        "丑亥酉"
+      ],
+      "status": "唯一候选相容"
+    },
+    {
+      "cell": "丙卯",
+      "day": "丙辰",
+      "D": 10,
+      "visible": "丑亥酉",
+      "possible": [
+        "丑亥酉"
+      ],
+      "status": "唯一候选相容"
+    },
+    {
+      "cell": "丁巳",
+      "day": "丁丑",
+      "D": 10,
+      "visible": "亥酉未",
+      "possible": [
+        "亥酉未"
+      ],
+      "status": "唯一候选相容"
+    },
+    {
+      "cell": "丁巳",
+      "day": "丁亥",
+      "D": 10,
+      "visible": "亥酉未",
+      "possible": [],
+      "status": "无直接克贼"
+    },
+    {
+      "cell": "丁巳",
+      "day": "丁酉",
+      "D": 10,
+      "visible": "亥酉未",
+      "possible": [],
+      "status": "无直接克贼"
+    },
+    {
+      "cell": "丁巳",
+      "day": "丁未",
+      "D": 10,
+      "visible": "亥酉未",
+      "possible": [],
+      "status": "无直接克贼"
+    },
+    {
+      "cell": "丁巳",
+      "day": "丁巳",
+      "D": 10,
+      "visible": "亥酉未",
+      "possible": [
+        "丑亥酉"
+      ],
+      "status": "与可见传不合"
+    }
+  ]
+}
