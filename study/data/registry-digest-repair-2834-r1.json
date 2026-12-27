@@ -1,0 +1,31 @@
+{
+  "schema": "D8-REGISTRY-DIGEST-FORWARD-REPAIR-R1",
+  "session": "SESSION-2834",
+  "parent_head": "b2b2dfcfc831f0c4d6622e2a90f2339c2d0fc6fb",
+  "previous_object_path": "docs/source-registry/objects/eef9dafdcffe5556e6ab9d539bb3122e9b822bcfb19e6eab513e4958e26e1985.part",
+  "corrected_object_path": "docs/source-registry/objects/04e4dd09dd14d781a8e8139e9da677d7f4153d4e74f8efbd2b547590aec23b65.part",
+  "sha256": "04e4dd09dd14d781a8e8139e9da677d7f4153d4e74f8efbd2b547590aec23b65",
+  "utf8_bytes": 15673,
+  "previous_manifest_chain_tip": "a02a8fbd8cb8a9291d9bfe67c933ca274ba5354c57dabcd3fe1a0728675b9aeb",
+  "corrected_chain_tip": "ab5ec8599e6949dbe8ca7baf710d2f2e482e0f391e9680b5e35af26c31724c9c",
+  "correction_scope": [
+    "delta object path",
+    "manifest last delta sha256 and bytes",
+    "manifest chain_tip",
+    "SESSION-2833 data path/hash/chain tip",
+    "current_work_files path index",
+    "remove bad-address path"
+  ],
+  "source_payload_changed": false,
+  "history_rewritten": false,
+  "sha256_self_tests": {
+    "abc": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+    "million_a": "cdc76e5c9914fb9281a1c7e284d73e67f1809a48a497200e046d39ccc7112cd0"
+  },
+  "expected_registry_counts": {
+    "sources": 685,
+    "witnesses": 6413
+  },
+  "open_issues": 189,
+  "p0": 1
+}
