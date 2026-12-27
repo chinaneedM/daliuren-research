@@ -70,7 +70,7 @@ class PinnedRegistryTests(unittest.TestCase):
                   evidence_locator='source locator',effect='no row mutation',
                   status='CORRECTION_TO_PRIOR_ANALYSIS_NOT_A_SOURCE_VARIANT')
         d=dict(previous_chain=m['chain_tip'],updated_on='2026-12-27',entries=[],external_witnesses=[],corrections=[note])
-        a=self.put(encode(d));m['deltas'].append(a);m['chain_tip']=digest(('DLR-REGISTRY-R2\n'+m['chain_tip']+'\\n'+a['sha256']+'\\n').encode())
+        a=self.put(encode(d));m['deltas'].append(a);m['chain_tip']=digest(('DLR-REGISTRY-R2\n'+m['chain_tip']+'\n'+a['sha256']+'\n').encode())
         self.write(REGISTRY,encode(m));h=self.commit()
         self.assertEqual(self.node(h)['registry'],self.reg)
         self.assertEqual(len(self.compare(h)),3)
