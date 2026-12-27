@@ -1,0 +1,6849 @@
+{
+  "sensitivity": {
+    "J_readable": {
+      "n": 176,
+      "parity_first": [
+        174,
+        171
+      ],
+      "rank_first": [
+        135,
+        132
+      ],
+      "depth_after_parity": [
+        152,
+        137
+      ]
+    },
+    "G_readable": {
+      "n": 178,
+      "parity_first": [
+        176,
+        173
+      ],
+      "rank_first": [
+        136,
+        133
+      ],
+      "depth_after_parity": [
+        153,
+        138
+      ]
+    },
+    "both_readable": {
+      "n": 175,
+      "parity_first": [
+        173,
+        170
+      ],
+      "rank_first": [
+        135,
+        132
+      ],
+      "depth_after_parity": [
+        151,
+        136
+      ]
+    },
+    "outside_27": {
+      "n": 152,
+      "parity_first": [
+        152,
+        151
+      ],
+      "rank_first": [
+        111,
+        110
+      ],
+      "depth_after_parity": [
+        152,
+        139
+      ]
+    },
+    "exclude_ju_7": {
+      "n": 157,
+      "parity_first": [
+        155,
+        154
+      ],
+      "rank_first": [
+        120,
+        119
+      ],
+      "depth_after_parity": [
+        132,
+        119
+      ]
+    }
+  },
+  "score_order": [
+    "compatible",
+    "unique_match"
+  ],
+  "scores": {
+    "97": {
+      "parity_first": [
+        96,
+        96
+      ],
+      "rank_first": [
+        57,
+        57
+      ],
+      "depth_after_parity": [
+        96,
+        96
+      ]
+    },
+    "82": {
+      "parity_first": [
+        81,
+        78
+      ],
+      "rank_first": [
+        79,
+        76
+      ],
+      "depth_after_parity": [
+        58,
+        43
+      ]
+    },
+    "all": {
+      "parity_first": [
+        177,
+        174
+      ],
+      "rank_first": [
+        136,
+        133
+      ],
+      "depth_after_parity": [
+        154,
+        139
+      ]
+    },
+    "disagree": {
+      "parity_first": [
+        42,
+        42
+      ],
+      "rank_first": [
+        1,
+        1
+      ],
+      "depth_after_parity": [
+        41,
+        41
+      ]
+    }
+  },
+  "orders": {
+    "孟仲季": {
+      "parity_first": [
+        177,
+        174
+      ],
+      "rank_first": [
+        136,
+        133
+      ]
+    },
+    "孟季仲": {
+      "parity_first": [
+        152,
+        149
+      ],
+      "rank_first": [
+        100,
+        97
+      ]
+    },
+    "仲孟季": {
+      "parity_first": [
+        155,
+        152
+      ],
+      "rank_first": [
+        117,
+        114
+      ]
+    },
+    "仲季孟": {
+      "parity_first": [
+        125,
+        122
+      ],
+      "rank_first": [
+        92,
+        90
+      ]
+    },
+    "季孟仲": {
+      "parity_first": [
+        119,
+        116
+      ],
+      "rank_first": [
+        65,
+        63
+      ]
+    },
+    "季仲孟": {
+      "parity_first": [
+        100,
+        97
+      ],
+      "rank_first": [
+        56,
+        54
+      ]
+    }
+  },
+  "witnesses_for_97": {
+    "J40": 6007,
+    "J41": 6008,
+    "J42": 6009,
+    "J44": 6156,
+    "J45": 6157,
+    "J50": 6123,
+    "J51": 6124,
+    "J52": 6048,
+    "J53": 6125,
+    "J54": 6012,
+    "J55": 6013,
+    "J56": 6126,
+    "J57": 6158,
+    "J58": 6049,
+    "J59": 6127,
+    "J60": 6014,
+    "J61": 6015,
+    "J62": 6128,
+    "J63": 6159,
+    "J64": 6129,
+    "J65": 6160,
+    "J68": 6016,
+    "J69": 6017,
+    "J70": 6018,
+    "J71": 6019,
+    "J74": 6020,
+    "J75": 6021,
+    "J76": 6051,
+    "J77": 6161,
+    "J78": 6052,
+    "J79": 6131,
+    "J80": 6053,
+    "J81": 6132,
+    "J82": 6054,
+    "J83": 6162,
+    "J84": 6163,
+    "J85": 6164,
+    "J88": 6055,
+    "J89": 6165,
+    "J90": 6056,
+    "J91": 6134,
+    "J92": 6057,
+    "J93": 6058,
+    "J94": 6022,
+    "J96": 6059,
+    "J100": 6061,
+    "J101": 6062,
+    "J102": 6063,
+    "J103": 6166,
+    "J104": 6167,
+    "J105": 6168,
+    "J106": 6064,
+    "J107": 6065,
+    "J108": 6066,
+    "J109": 6067,
+    "J110": 6068,
+    "J111": 6069,
+    "J112": 6070,
+    "J113": 6071,
+    "J114": 6024,
+    "J115": 6025,
+    "J116": 6169,
+    "J117": 6170,
+    "J118": 6072,
+    "J120": 6073,
+    "J122": 6075,
+    "J123": 6076,
+    "J124": 6171,
+    "J125": 6172,
+    "J126": 6026,
+    "J127": 6027,
+    "J128": 6138,
+    "J129": 6173,
+    "J132": 6140,
+    "J133": 6141,
+    "J134": 6028,
+    "J135": 6029,
+    "J136": 6078,
+    "J137": 6174,
+    "J140": 6175,
+    "J141": 6176,
+    "J142": 6079,
+    "J143": 6080,
+    "J144": 6081,
+    "J148": 6084,
+    "J149": 6177,
+    "J150": 6178,
+    "J151": 6179,
+    "J152": 6180,
+    "J154": 6030,
+    "J158": 6086,
+    "G13": 2808,
+    "G14": 6032,
+    "G15": 6033,
+    "G16": 6034,
+    "G17": 6035,
+    "G18": 6036,
+    "G19": 6037,
+    "G20": 6038,
+    "G21": 6039,
+    "G22": 6040,
+    "G23": 6087,
+    "G24": 6088,
+    "G25": 6089,
+    "G26": 6090,
+    "G27": 6041,
+    "G28": 6091,
+    "G29": 6092,
+    "G30": 6093,
+    "G31": 6094,
+    "G32": 6042,
+    "G33": 6095,
+    "G34": 6096,
+    "G35": 6043,
+    "G36": 6097,
+    "G37": 6044,
+    "G38": 6144,
+    "G39": 6098,
+    "G40": 6099,
+    "G41": 6181,
+    "G42": 6045,
+    "G43": 6100
+  },
+  "rows": [
+    {
+      "key": "甲子2",
+      "location": {
+        "j_title": 40,
+        "j": 40,
+        "g": 13,
+        "g_quarter": "下左",
+        "cell": "右中"
+      },
+      "title_JG": [
+        6007,
+        2808
+      ],
+      "plate_JG": [
+        6007,
+        2808
+      ],
+      "J": "子",
+      "G": "子",
+      "observed": "子",
+      "positions": "12",
+      "layer": "贼",
+      "raw": "丑子",
+      "ground": {
+        "丑": "寅",
+        "子": "丑"
+      },
+      "ranks": {
+        "丑": "孟",
+        "子": "季"
+      },
+      "eligible": "子",
+      "parity_first": "子",
+      "rank_first": "丑",
+      "depth_after_parity": "子"
+    },
+    {
+      "key": "甲子6",
+      "location": {
+        "j_title": 40,
+        "j": 40,
+        "g": 13,
+        "g_quarter": "下左",
+        "cell": "左下"
+      },
+      "title_JG": [
+        6007,
+        2808
+      ],
+      "plate_JG": [
+        6007,
+        2808
+      ],
+      "J": "寅",
+      "G": "□",
+      "observed": "寅",
+      "positions": "134",
+      "layer": "克",
+      "raw": "酉未寅",
+      "ground": {
+        "酉": "寅",
+        "未": "子",
+        "寅": "未"
+      },
+      "ranks": {
+        "酉": "孟",
+        "未": "仲",
+        "寅": "季"
+      },
+      "eligible": "寅",
+      "parity_first": "寅",
+      "rank_first": "酉",
+      "depth_after_parity": "寅"
+    },
+    {
+      "key": "甲子7",
+      "location": {
+        "j_title": 40,
+        "j": 41,
+        "g": 14,
+        "g_quarter": "上右",
+        "cell": "右上"
+      },
+      "title_JG": [
+        6007,
+        2808
+      ],
+      "plate_JG": [
+        6008,
+        6032
+      ],
+      "J": "寅",
+      "G": "寅",
+      "observed": "寅",
+      "positions": "23",
+      "layer": "贼",
+      "raw": "寅午",
+      "ground": {
+        "寅": "申",
+        "午": "子"
+      },
+      "ranks": {
+        "寅": "孟",
+        "午": "仲"
+      },
+      "eligible": "寅午",
+      "parity_first": "寅",
+      "rank_first": "寅",
+      "depth_after_parity": "寅"
+    },
+    {
+      "key": "甲子8",
+      "location": {
+        "j_title": 40,
+        "j": 41,
+        "g": 14,
+        "g_quarter": "上右",
+        "cell": "右中"
+      },
+      "title_JG": [
+        6007,
+        2808
+      ],
+      "plate_JG": [
+        6008,
+        6032
+      ],
+      "J": "子",
+      "G": "子",
+      "observed": "子",
+      "positions": "123",
+      "layer": "贼",
+      "raw": "未子巳",
+      "ground": {
+        "未": "寅",
+        "子": "未",
+        "巳": "子"
+      },
+      "ranks": {
+        "未": "孟",
+        "子": "季",
+        "巳": "仲"
+      },
+      "eligible": "子",
+      "parity_first": "子",
+      "rank_first": "未",
+      "depth_after_parity": "子"
+    },
+    {
+      "key": "乙丑6",
+      "location": {
+        "j_title": 42,
+        "j": 42,
+        "g": 14,
+        "g_quarter": "上左",
+        "cell": "左下"
+      },
+      "title_JG": [
+        6009,
+        6032
+      ],
+      "plate_JG": [
+        6009,
+        6032
+      ],
+      "J": "卯",
+      "G": "卯",
+      "observed": "卯",
+      "positions": "24",
+      "layer": "贼",
+      "raw": "午卯",
+      "ground": {
+        "午": "亥",
+        "卯": "申"
+      },
+      "ranks": {
+        "午": "孟",
+        "卯": "孟"
+      },
+      "eligible": "卯",
+      "parity_first": "卯",
+      "rank_first": "卯",
+      "depth_after_parity": "卯"
+    },
+    {
+      "key": "丙寅2",
+      "location": {
+        "j_title": 44,
+        "j": 44,
+        "g": 14,
+        "g_quarter": "下左",
+        "cell": "右中"
+      },
+      "title_JG": [
+        6156,
+        6032
+      ],
+      "plate_JG": [
+        6156,
+        6032
+      ],
+      "J": "子",
+      "G": "子",
+      "observed": "子",
+      "positions": "34",
+      "layer": "贼",
+      "raw": "丑子",
+      "ground": {
+        "丑": "寅",
+        "子": "丑"
+      },
+      "ranks": {
+        "丑": "孟",
+        "子": "季"
+      },
+      "eligible": "子",
+      "parity_first": "子",
+      "rank_first": "丑",
+      "depth_after_parity": "子"
+    },
+    {
+      "key": "丙寅6",
+      "location": {
+        "j_title": 44,
+        "j": 44,
+        "g": 14,
+        "g_quarter": "下左",
+        "cell": "左下"
+      },
+      "title_JG": [
+        6156,
+        6032
+      ],
+      "plate_JG": [
+        6156,
+        6032
+      ],
+      "J": "子",
+      "G": "子",
+      "observed": "子",
+      "positions": "123",
+      "layer": "克",
+      "raw": "子未酉",
+      "ground": {
+        "子": "巳",
+        "未": "子",
+        "酉": "寅"
+      },
+      "ranks": {
+        "子": "孟",
+        "未": "仲",
+        "酉": "孟"
+      },
+      "eligible": "子",
+      "parity_first": "子",
+      "rank_first": "子",
+      "depth_after_parity": "子"
+    },
+    {
+      "key": "丙寅7",
+      "location": {
+        "j_title": 44,
+        "j": 45,
+        "g": 15,
+        "g_quarter": "上右",
+        "cell": "右上"
+      },
+      "title_JG": [
+        6156,
+        6032
+      ],
+      "plate_JG": [
+        6157,
+        6033
+      ],
+      "J": "寅",
+      "G": "寅",
+      "observed": "寅",
+      "positions": "24",
+      "layer": "贼",
+      "raw": "巳寅",
+      "ground": {
+        "巳": "亥",
+        "寅": "申"
+      },
+      "ranks": {
+        "巳": "孟",
+        "寅": "孟"
+      },
+      "eligible": "寅",
+      "parity_first": "寅",
+      "rank_first": "寅",
+      "depth_after_parity": "寅"
+    },
+    {
+      "key": "丙寅8",
+      "location": {
+        "j_title": 44,
+        "j": 45,
+        "g": 15,
+        "g_quarter": "上右",
+        "cell": "右中"
+      },
+      "title_JG": [
+        6156,
+        6032
+      ],
+      "plate_JG": [
+        6157,
+        6033
+      ],
+      "J": "子",
+      "G": "子",
+      "observed": "子",
+      "positions": "34",
+      "layer": "贼",
+      "raw": "未子",
+      "ground": {
+        "未": "寅",
+        "子": "未"
+      },
+      "ranks": {
+        "未": "孟",
+        "子": "季"
+      },
+      "eligible": "子",
+      "parity_first": "子",
+      "rank_first": "未",
+      "depth_after_parity": "子"
+    },
+    {
+      "key": "丁卯3",
+      "location": {
+        "j_title": 46,
+        "j": 46,
+        "g": 15,
+        "g_quarter": "上左",
+        "cell": "右下"
+      },
+      "title_JG": [
+        6046,
+        6033
+      ],
+      "plate_JG": [
+        6046,
+        6033
+      ],
+      "J": "丑",
+      "G": "丑",
+      "observed": "丑",
+      "positions": "34",
+      "layer": "贼",
+      "raw": "丑亥",
+      "ground": {
+        "丑": "卯",
+        "亥": "丑"
+      },
+      "ranks": {
+        "丑": "仲",
+        "亥": "季"
+      },
+      "eligible": "丑亥",
+      "parity_first": "丑",
+      "rank_first": "丑",
+      "depth_after_parity": "亥"
+    },
+    {
+      "key": "丁卯9",
+      "location": {
+        "j_title": 46,
+        "j": 47,
+        "g": 15,
+        "g_quarter": "下右",
+        "cell": "右下"
+      },
+      "title_JG": [
+        6046,
+        6033
+      ],
+      "plate_JG": [
+        6047,
+        6033
+      ],
+      "J": "未",
+      "G": "未",
+      "observed": "未",
+      "positions": "34",
+      "layer": "贼",
+      "raw": "未亥",
+      "ground": {
+        "未": "卯",
+        "亥": "未"
+      },
+      "ranks": {
+        "未": "仲",
+        "亥": "季"
+      },
+      "eligible": "未亥",
+      "parity_first": "未",
+      "rank_first": "未",
+      "depth_after_parity": "亥"
+    },
+    {
+      "key": "丁卯12",
+      "location": {
+        "j_title": 46,
+        "j": 47,
+        "g": 15,
+        "g_quarter": "下右",
+        "cell": "左下"
+      },
+      "title_JG": [
+        6046,
+        6033
+      ],
+      "plate_JG": [
+        6047,
+        6033
+      ],
+      "J": "辰",
+      "G": "辰",
+      "observed": "辰",
+      "positions": "13",
+      "layer": "贼",
+      "raw": "申辰",
+      "ground": {
+        "申": "未",
+        "辰": "卯"
+      },
+      "ranks": {
+        "申": "季",
+        "辰": "仲"
+      },
+      "eligible": "申辰",
+      "parity_first": "辰",
+      "rank_first": "辰",
+      "depth_after_parity": "申辰"
+    },
+    {
+      "key": "戊辰6",
+      "location": {
+        "j_title": 48,
+        "j": 48,
+        "g": 15,
+        "g_quarter": "下左",
+        "cell": "左下"
+      },
+      "title_JG": [
+        6010,
+        6033
+      ],
+      "plate_JG": [
+        6010,
+        6033
+      ],
+      "J": "子",
+      "G": "子",
+      "observed": "子",
+      "positions": "134",
+      "layer": "贼",
+      "raw": "子亥午",
+      "ground": {
+        "子": "巳",
+        "亥": "辰",
+        "午": "亥"
+      },
+      "ranks": {
+        "子": "孟",
+        "亥": "季",
+        "午": "孟"
+      },
+      "eligible": "子午",
+      "parity_first": "子午",
+      "rank_first": "子午",
+      "depth_after_parity": "子午"
+    },
+    {
+      "key": "戊辰7",
+      "location": {
+        "j_title": 48,
+        "j": 49,
+        "g": 16,
+        "g_quarter": "上右",
+        "cell": "右上"
+      },
+      "title_JG": [
+        6010,
+        6033
+      ],
+      "plate_JG": [
+        6011,
+        6034
+      ],
+      "J": "巳",
+      "G": "巳",
+      "observed": "巳",
+      "positions": "12",
+      "layer": "贼",
+      "raw": "亥巳",
+      "ground": {
+        "亥": "巳",
+        "巳": "亥"
+      },
+      "ranks": {
+        "亥": "孟",
+        "巳": "孟"
+      },
+      "eligible": "亥巳",
+      "parity_first": "亥巳",
+      "rank_first": "亥巳",
+      "depth_after_parity": "亥巳"
+    },
+    {
+      "key": "己巳6",
+      "location": {
+        "j_title": 50,
+        "j": 50,
+        "g": 16,
+        "g_quarter": "上左",
+        "cell": "左下"
+      },
+      "title_JG": [
+        6123,
+        6034
+      ],
+      "plate_JG": [
+        6123,
+        6034
+      ],
+      "J": "酉",
+      "G": "酉",
+      "observed": "酉",
+      "positions": "1234",
+      "layer": "克",
+      "raw": "寅酉子未",
+      "ground": {
+        "寅": "未",
+        "酉": "寅",
+        "子": "巳",
+        "未": "子"
+      },
+      "ranks": {
+        "寅": "季",
+        "酉": "孟",
+        "子": "孟",
+        "未": "仲"
+      },
+      "eligible": "酉未",
+      "parity_first": "酉",
+      "rank_first": "酉",
+      "depth_after_parity": "酉"
+    },
+    {
+      "key": "己巳8",
+      "location": {
+        "j_title": 50,
+        "j": 51,
+        "g": 16,
+        "g_quarter": "下右",
+        "cell": "右中"
+      },
+      "title_JG": [
+        6123,
+        6034
+      ],
+      "plate_JG": [
+        6124,
+        6034
+      ],
+      "J": "巳",
+      "G": "巳",
+      "observed": "巳",
+      "positions": "12",
+      "layer": "贼",
+      "raw": "子巳",
+      "ground": {
+        "子": "未",
+        "巳": "子"
+      },
+      "ranks": {
+        "子": "季",
+        "巳": "仲"
+      },
+      "eligible": "巳",
+      "parity_first": "巳",
+      "rank_first": "巳",
+      "depth_after_parity": "巳"
+    },
+    {
+      "key": "己巳9",
+      "location": {
+        "j_title": 50,
+        "j": 51,
+        "g": 16,
+        "g_quarter": "下右",
+        "cell": "右下"
+      },
+      "title_JG": [
+        6123,
+        6034
+      ],
+      "plate_JG": [
+        6124,
+        6034
+      ],
+      "J": "酉",
+      "G": "酉",
+      "observed": "酉",
+      "positions": "13",
+      "layer": "贼",
+      "raw": "亥酉",
+      "ground": {
+        "亥": "未",
+        "酉": "巳"
+      },
+      "ranks": {
+        "亥": "季",
+        "酉": "孟"
+      },
+      "eligible": "亥酉",
+      "parity_first": "酉",
+      "rank_first": "酉",
+      "depth_after_parity": "酉"
+    },
+    {
+      "key": "庚午3",
+      "location": {
+        "j_title": 52,
+        "j": 52,
+        "g": 16,
+        "g_quarter": "下左",
+        "cell": "右下"
+      },
+      "title_JG": [
+        6048,
+        6034
+      ],
+      "plate_JG": [
+        6048,
+        6034
+      ],
+      "J": "午",
+      "G": "午",
+      "observed": "午",
+      "positions": "14",
+      "layer": "克",
+      "raw": "午寅",
+      "ground": {
+        "午": "申",
+        "寅": "辰"
+      },
+      "ranks": {
+        "午": "孟",
+        "寅": "季"
+      },
+      "eligible": "午寅",
+      "parity_first": "午",
+      "rank_first": "午",
+      "depth_after_parity": "寅"
+    },
+    {
+      "key": "庚午5",
+      "location": {
+        "j_title": 52,
+        "j": 52,
+        "g": 16,
+        "g_quarter": "下左",
+        "cell": "左中"
+      },
+      "title_JG": [
+        6048,
+        6034
+      ],
+      "plate_JG": [
+        6048,
+        6034
+      ],
+      "J": "戌",
+      "G": "戌",
+      "observed": "戌",
+      "positions": "24",
+      "layer": "贼",
+      "raw": "子戌",
+      "ground": {
+        "子": "辰",
+        "戌": "寅"
+      },
+      "ranks": {
+        "子": "季",
+        "戌": "孟"
+      },
+      "eligible": "子戌",
+      "parity_first": "戌",
+      "rank_first": "戌",
+      "depth_after_parity": "子"
+    },
+    {
+      "key": "庚午6",
+      "location": {
+        "j_title": 52,
+        "j": 52,
+        "g": 16,
+        "g_quarter": "下左",
+        "cell": "左下"
+      },
+      "title_JG": [
+        6048,
+        6034
+      ],
+      "plate_JG": [
+        6048,
+        6034
+      ],
+      "J": "戌",
+      "G": "戌",
+      "observed": "戌",
+      "positions": "12",
+      "layer": "贼",
+      "raw": "卯戌",
+      "ground": {
+        "卯": "申",
+        "戌": "卯"
+      },
+      "ranks": {
+        "卯": "孟",
+        "戌": "仲"
+      },
+      "eligible": "戌",
+      "parity_first": "戌",
+      "rank_first": "卯",
+      "depth_after_parity": "戌"
+    },
+    {
+      "key": "庚午7",
+      "location": {
+        "j_title": 52,
+        "j": 53,
+        "g": 17,
+        "g_quarter": "上右",
+        "cell": "右上"
+      },
+      "title_JG": [
+        6048,
+        6034
+      ],
+      "plate_JG": [
+        6125,
+        6035
+      ],
+      "J": "寅",
+      "G": "寅",
+      "observed": "寅",
+      "positions": "14",
+      "layer": "贼",
+      "raw": "寅午",
+      "ground": {
+        "寅": "申",
+        "午": "子"
+      },
+      "ranks": {
+        "寅": "孟",
+        "午": "仲"
+      },
+      "eligible": "寅午",
+      "parity_first": "寅",
+      "rank_first": "寅",
+      "depth_after_parity": "寅"
+    },
+    {
+      "key": "庚午8",
+      "location": {
+        "j_title": 52,
+        "j": 53,
+        "g": 17,
+        "g_quarter": "上右",
+        "cell": "右中"
+      },
+      "title_JG": [
+        6048,
+        6034
+      ],
+      "plate_JG": [
+        6125,
+        6035
+      ],
+      "J": "辰",
+      "G": "辰",
+      "observed": "辰",
+      "positions": "34",
+      "layer": "克",
+      "raw": "亥辰",
+      "ground": {
+        "亥": "午",
+        "辰": "亥"
+      },
+      "ranks": {
+        "亥": "仲",
+        "辰": "孟"
+      },
+      "eligible": "辰",
+      "parity_first": "辰",
+      "rank_first": "辰",
+      "depth_after_parity": "辰"
+    },
+    {
+      "key": "庚午9",
+      "location": {
+        "j_title": 52,
+        "j": 53,
+        "g": 17,
+        "g_quarter": "上右",
+        "cell": "右下"
+      },
+      "title_JG": [
+        6048,
+        6034
+      ],
+      "plate_JG": [
+        6125,
+        6035
+      ],
+      "J": "辰",
+      "G": "辰",
+      "observed": "辰",
+      "positions": "24",
+      "layer": "克",
+      "raw": "辰寅",
+      "ground": {
+        "辰": "子",
+        "寅": "戌"
+      },
+      "ranks": {
+        "辰": "仲",
+        "寅": "季"
+      },
+      "eligible": "辰寅",
+      "parity_first": "辰",
+      "rank_first": "辰",
+      "depth_after_parity": "辰寅"
+    },
+    {
+      "key": "庚午11",
+      "location": {
+        "j_title": 52,
+        "j": 53,
+        "g": 17,
+        "g_quarter": "上右",
+        "cell": "左中"
+      },
+      "title_JG": [
+        6048,
+        6034
+      ],
+      "plate_JG": [
+        6125,
+        6035
+      ],
+      "J": "申",
+      "G": "申",
+      "observed": "申",
+      "positions": "23",
+      "layer": "贼",
+      "raw": "子申",
+      "ground": {
+        "子": "戌",
+        "申": "午"
+      },
+      "ranks": {
+        "子": "季",
+        "申": "仲"
+      },
+      "eligible": "子申",
+      "parity_first": "申",
+      "rank_first": "申",
+      "depth_after_parity": "申"
+    },
+    {
+      "key": "辛未5",
+      "location": {
+        "j_title": 54,
+        "j": 54,
+        "g": 17,
+        "g_quarter": "上左",
+        "cell": "左中"
+      },
+      "title_JG": [
+        6012,
+        6035
+      ],
+      "plate_JG": [
+        6012,
+        6035
+      ],
+      "J": "卯",
+      "G": "卯",
+      "observed": "卯",
+      "positions": "13",
+      "layer": "克",
+      "raw": "午卯",
+      "ground": {
+        "午": "戌",
+        "卯": "未"
+      },
+      "ranks": {
+        "午": "季",
+        "卯": "季"
+      },
+      "eligible": "卯",
+      "parity_first": "卯",
+      "rank_first": "卯",
+      "depth_after_parity": "卯"
+    },
+    {
+      "key": "辛未6",
+      "location": {
+        "j_title": 54,
+        "j": 54,
+        "g": 17,
+        "g_quarter": "上左",
+        "cell": "左下"
+      },
+      "title_JG": [
+        6012,
+        6035
+      ],
+      "plate_JG": [
+        6012,
+        6035
+      ],
+      "J": "酉",
+      "G": "酉",
+      "observed": "酉",
+      "positions": "1234",
+      "layer": "克",
+      "raw": "巳子寅酉",
+      "ground": {
+        "巳": "戌",
+        "子": "巳",
+        "寅": "未",
+        "酉": "寅"
+      },
+      "ranks": {
+        "巳": "季",
+        "子": "孟",
+        "寅": "季",
+        "酉": "孟"
+      },
+      "eligible": "巳酉",
+      "parity_first": "酉",
+      "rank_first": "酉",
+      "depth_after_parity": "酉"
+    },
+    {
+      "key": "辛未8",
+      "location": {
+        "j_title": 54,
+        "j": 55,
+        "g": 17,
+        "g_quarter": "下右",
+        "cell": "右中"
+      },
+      "title_JG": [
+        6012,
+        6035
+      ],
+      "plate_JG": [
+        6013,
+        6035
+      ],
+      "J": "巳",
+      "G": "巳",
+      "observed": "巳",
+      "positions": "134",
+      "layer": "贼",
+      "raw": "卯子巳",
+      "ground": {
+        "卯": "戌",
+        "子": "未",
+        "巳": "子"
+      },
+      "ranks": {
+        "卯": "季",
+        "子": "季",
+        "巳": "仲"
+      },
+      "eligible": "卯巳",
+      "parity_first": "巳",
+      "rank_first": "巳",
+      "depth_after_parity": "巳"
+    },
+    {
+      "key": "辛未9",
+      "location": {
+        "j_title": 54,
+        "j": 55,
+        "g": 17,
+        "g_quarter": "下右",
+        "cell": "右下"
+      },
+      "title_JG": [
+        6012,
+        6035
+      ],
+      "plate_JG": [
+        6013,
+        6035
+      ],
+      "J": "亥",
+      "G": "亥",
+      "observed": "亥",
+      "positions": "13",
+      "layer": "贼",
+      "raw": "寅亥",
+      "ground": {
+        "寅": "戌",
+        "亥": "未"
+      },
+      "ranks": {
+        "寅": "季",
+        "亥": "季"
+      },
+      "eligible": "亥",
+      "parity_first": "亥",
+      "rank_first": "亥",
+      "depth_after_parity": "亥"
+    },
+    {
+      "key": "壬申6",
+      "location": {
+        "j_title": 56,
+        "j": 56,
+        "g": 17,
+        "g_quarter": "下左",
+        "cell": "左下"
+      },
+      "title_JG": [
+        6126,
+        6035
+      ],
+      "plate_JG": [
+        6126,
+        6035
+      ],
+      "J": "午",
+      "G": "午",
+      "observed": "午",
+      "positions": "134",
+      "layer": "贼",
+      "raw": "午卯戌",
+      "ground": {
+        "午": "亥",
+        "卯": "申",
+        "戌": "卯"
+      },
+      "ranks": {
+        "午": "孟",
+        "卯": "孟",
+        "戌": "仲"
+      },
+      "eligible": "午戌",
+      "parity_first": "午",
+      "rank_first": "午",
+      "depth_after_parity": "午"
+    },
+    {
+      "key": "壬申7",
+      "location": {
+        "j_title": 56,
+        "j": 57,
+        "g": 18,
+        "g_quarter": "上右",
+        "cell": "右上"
+      },
+      "title_JG": [
+        6126,
+        6035
+      ],
+      "plate_JG": [
+        6158,
+        6036
+      ],
+      "J": "寅",
+      "G": "寅",
+      "observed": "寅",
+      "positions": "13",
+      "layer": "贼",
+      "raw": "巳寅",
+      "ground": {
+        "巳": "亥",
+        "寅": "申"
+      },
+      "ranks": {
+        "巳": "孟",
+        "寅": "孟"
+      },
+      "eligible": "寅",
+      "parity_first": "寅",
+      "rank_first": "寅",
+      "depth_after_parity": "寅"
+    },
+    {
+      "key": "癸酉4",
+      "location": {
+        "j_title": 58,
+        "j": 58,
+        "g": 18,
+        "g_quarter": "上左",
+        "cell": "左上"
+      },
+      "title_JG": [
+        6049,
+        6036
+      ],
+      "plate_JG": [
+        6049,
+        6036
+      ],
+      "J": "午",
+      "G": "午",
+      "observed": "午",
+      "positions": "13",
+      "layer": "克",
+      "raw": "戌午",
+      "ground": {
+        "戌": "丑",
+        "午": "酉"
+      },
+      "ranks": {
+        "戌": "季",
+        "午": "仲"
+      },
+      "eligible": "戌午",
+      "parity_first": "午",
+      "rank_first": "午",
+      "depth_after_parity": "午"
+    },
+    {
+      "key": "癸酉6",
+      "location": {
+        "j_title": 58,
+        "j": 58,
+        "g": 18,
+        "g_quarter": "上左",
+        "cell": "左下"
+      },
+      "title_JG": [
+        6049,
+        6036
+      ],
+      "plate_JG": [
+        6049,
+        6036
+      ],
+      "J": "卯",
+      "G": "卯",
+      "observed": "卯",
+      "positions": "24",
+      "layer": "贼",
+      "raw": "卯亥",
+      "ground": {
+        "卯": "申",
+        "亥": "辰"
+      },
+      "ranks": {
+        "卯": "孟",
+        "亥": "季"
+      },
+      "eligible": "卯亥",
+      "parity_first": "卯",
+      "rank_first": "卯",
+      "depth_after_parity": "亥"
+    },
+    {
+      "key": "癸酉8",
+      "location": {
+        "j_title": 58,
+        "j": 59,
+        "g": 18,
+        "g_quarter": "下右",
+        "cell": "右中"
+      },
+      "title_JG": [
+        6049,
+        6036
+      ],
+      "plate_JG": [
+        6127,
+        6036
+      ],
+      "J": "未",
+      "G": "未",
+      "observed": "未",
+      "positions": "134",
+      "layer": "贼",
+      "raw": "午寅未",
+      "ground": {
+        "午": "丑",
+        "寅": "酉",
+        "未": "寅"
+      },
+      "ranks": {
+        "午": "季",
+        "寅": "仲",
+        "未": "孟"
+      },
+      "eligible": "未",
+      "parity_first": "未",
+      "rank_first": "未",
+      "depth_after_parity": "未"
+    },
+    {
+      "key": "癸酉9",
+      "location": {
+        "j_title": 58,
+        "j": 59,
+        "g": 18,
+        "g_quarter": "下右",
+        "cell": "右下"
+      },
+      "title_JG": [
+        6049,
+        6036
+      ],
+      "plate_JG": [
+        6127,
+        6036
+      ],
+      "J": "酉",
+      "G": "酉",
+      "observed": "酉",
+      "positions": "12",
+      "layer": "贼",
+      "raw": "巳酉",
+      "ground": {
+        "巳": "丑",
+        "酉": "巳"
+      },
+      "ranks": {
+        "巳": "季",
+        "酉": "孟"
+      },
+      "eligible": "巳酉",
+      "parity_first": "酉",
+      "rank_first": "酉",
+      "depth_after_parity": "酉"
+    },
+    {
+      "key": "甲戌2",
+      "location": {
+        "j_title": 60,
+        "j": 60,
+        "g": 18,
+        "g_quarter": "下左",
+        "cell": "右中"
+      },
+      "title_JG": [
+        6014,
+        6036
+      ],
+      "plate_JG": [
+        6014,
+        6036
+      ],
+      "J": "子",
+      "G": "子",
+      "observed": "子",
+      "positions": "12",
+      "layer": "贼",
+      "raw": "丑子",
+      "ground": {
+        "丑": "寅",
+        "子": "丑"
+      },
+      "ranks": {
+        "丑": "孟",
+        "子": "季"
+      },
+      "eligible": "子",
+      "parity_first": "子",
+      "rank_first": "丑",
+      "depth_after_parity": "子"
+    },
+    {
+      "key": "甲戌3",
+      "location": {
+        "j_title": 60,
+        "j": 60,
+        "g": 18,
+        "g_quarter": "下左",
+        "cell": "右下"
+      },
+      "title_JG": [
+        6014,
+        6036
+      ],
+      "plate_JG": [
+        6014,
+        6036
+      ],
+      "J": "午",
+      "G": "午",
+      "observed": "午",
+      "positions": "24",
+      "layer": "克",
+      "raw": "戌午",
+      "ground": {
+        "戌": "子",
+        "午": "申"
+      },
+      "ranks": {
+        "戌": "仲",
+        "午": "孟"
+      },
+      "eligible": "戌午",
+      "parity_first": "午",
+      "rank_first": "午",
+      "depth_after_parity": "午"
+    },
+    {
+      "key": "甲戌6",
+      "location": {
+        "j_title": 60,
+        "j": 60,
+        "g": 18,
+        "g_quarter": "下左",
+        "cell": "左下"
+      },
+      "title_JG": [
+        6014,
+        6036
+      ],
+      "plate_JG": [
+        6014,
+        6036
+      ],
+      "J": "子",
+      "G": "子",
+      "observed": "子",
+      "positions": "14",
+      "layer": "克",
+      "raw": "酉子",
+      "ground": {
+        "酉": "寅",
+        "子": "巳"
+      },
+      "ranks": {
+        "酉": "孟",
+        "子": "孟"
+      },
+      "eligible": "子",
+      "parity_first": "子",
+      "rank_first": "子",
+      "depth_after_parity": "子"
+    },
+    {
+      "key": "甲戌8",
+      "location": {
+        "j_title": 60,
+        "j": 61,
+        "g": 19,
+        "g_quarter": "上右",
+        "cell": "右中"
+      },
+      "title_JG": [
+        6014,
+        6036
+      ],
+      "plate_JG": [
+        6015,
+        6037
+      ],
+      "J": "子",
+      "G": "子",
+      "observed": "子",
+      "positions": "12",
+      "layer": "贼",
+      "raw": "未子",
+      "ground": {
+        "未": "寅",
+        "子": "未"
+      },
+      "ranks": {
+        "未": "孟",
+        "子": "季"
+      },
+      "eligible": "子",
+      "parity_first": "子",
+      "rank_first": "未",
+      "depth_after_parity": "子"
+    },
+    {
+      "key": "甲戌11",
+      "location": {
+        "j_title": 60,
+        "j": 61,
+        "g": 19,
+        "g_quarter": "上右",
+        "cell": "左中"
+      },
+      "title_JG": [
+        6014,
+        6036
+      ],
+      "plate_JG": [
+        6015,
+        6037
+      ],
+      "J": "辰",
+      "G": "辰",
+      "observed": "辰",
+      "positions": "13",
+      "layer": "贼",
+      "raw": "辰子",
+      "ground": {
+        "辰": "寅",
+        "子": "戌"
+      },
+      "ranks": {
+        "辰": "孟",
+        "子": "季"
+      },
+      "eligible": "辰子",
+      "parity_first": "辰",
+      "rank_first": "辰",
+      "depth_after_parity": "辰"
+    },
+    {
+      "key": "甲戌12",
+      "location": {
+        "j_title": 60,
+        "j": 61,
+        "g": 19,
+        "g_quarter": "上右",
+        "cell": "左下"
+      },
+      "title_JG": [
+        6014,
+        6036
+      ],
+      "plate_JG": [
+        6015,
+        6037
+      ],
+      "J": "辰",
+      "G": "辰",
+      "observed": "辰",
+      "positions": "23",
+      "layer": "贼",
+      "raw": "辰亥",
+      "ground": {
+        "辰": "卯",
+        "亥": "戌"
+      },
+      "ranks": {
+        "辰": "仲",
+        "亥": "季"
+      },
+      "eligible": "辰",
+      "parity_first": "辰",
+      "rank_first": "辰",
+      "depth_after_parity": "辰"
+    },
+    {
+      "key": "乙亥5",
+      "location": {
+        "j_title": 62,
+        "j": 62,
+        "g": 19,
+        "g_quarter": "上左",
+        "cell": "左中"
+      },
+      "title_JG": [
+        6128,
+        6037
+      ],
+      "plate_JG": [
+        6128,
+        6037
+      ],
+      "J": "未",
+      "G": "未",
+      "observed": "未",
+      "positions": "34",
+      "layer": "克",
+      "raw": "未卯",
+      "ground": {
+        "未": "亥",
+        "卯": "未"
+      },
+      "ranks": {
+        "未": "孟",
+        "卯": "季"
+      },
+      "eligible": "未卯",
+      "parity_first": "未",
+      "rank_first": "未",
+      "depth_after_parity": "未卯"
+    },
+    {
+      "key": "乙亥7",
+      "location": {
+        "j_title": 62,
+        "j": 63,
+        "g": 19,
+        "g_quarter": "下右",
+        "cell": "右上"
+      },
+      "title_JG": [
+        6128,
+        6037
+      ],
+      "plate_JG": [
+        6159,
+        6037
+      ],
+      "J": "巳",
+      "G": "巳",
+      "observed": "巳",
+      "positions": "13",
+      "layer": "贼",
+      "raw": "戌巳",
+      "ground": {
+        "戌": "辰",
+        "巳": "亥"
+      },
+      "ranks": {
+        "戌": "季",
+        "巳": "孟"
+      },
+      "eligible": "巳",
+      "parity_first": "巳",
+      "rank_first": "巳",
+      "depth_after_parity": "巳"
+    },
+    {
+      "key": "丙子2",
+      "location": {
+        "j_title": 64,
+        "j": 64,
+        "g": 19,
+        "g_quarter": "下左",
+        "cell": "右中"
+      },
+      "title_JG": [
+        6129,
+        6037
+      ],
+      "plate_JG": [
+        6129,
+        6037
+      ],
+      "J": "戌",
+      "G": "戌",
+      "observed": "戌",
+      "positions": "24",
+      "layer": "克",
+      "raw": "卯戌",
+      "ground": {
+        "卯": "辰",
+        "戌": "亥"
+      },
+      "ranks": {
+        "卯": "季",
+        "戌": "孟"
+      },
+      "eligible": "戌",
+      "parity_first": "戌",
+      "rank_first": "戌",
+      "depth_after_parity": "戌"
+    },
+    {
+      "key": "丙子6",
+      "location": {
+        "j_title": 64,
+        "j": 64,
+        "g": 19,
+        "g_quarter": "下左",
+        "cell": "左下"
+      },
+      "title_JG": [
+        6129,
+        6037
+      ],
+      "plate_JG": [
+        6129,
+        6037
+      ],
+      "J": "子",
+      "G": "子",
+      "observed": "子",
+      "positions": "1234",
+      "layer": "克",
+      "raw": "子未未寅",
+      "ground": {
+        "子": "巳",
+        "未": "子",
+        "寅": "未"
+      },
+      "ranks": {
+        "子": "孟",
+        "未": "仲",
+        "寅": "季"
+      },
+      "eligible": "子寅",
+      "parity_first": "子",
+      "rank_first": "子",
+      "depth_after_parity": "子寅"
+    },
+    {
+      "key": "丙子7",
+      "location": {
+        "j_title": 64,
+        "j": 65,
+        "g": 20,
+        "g_quarter": "上右",
+        "cell": "右上"
+      },
+      "title_JG": [
+        6129,
+        6037
+      ],
+      "plate_JG": [
+        6160,
+        6038
+      ],
+      "J": "午",
+      "G": "午",
+      "observed": "午",
+      "positions": "23",
+      "layer": "贼",
+      "raw": "巳午",
+      "ground": {
+        "巳": "亥",
+        "午": "子"
+      },
+      "ranks": {
+        "巳": "孟",
+        "午": "仲"
+      },
+      "eligible": "午",
+      "parity_first": "午",
+      "rank_first": "巳",
+      "depth_after_parity": "午"
+    },
+    {
+      "key": "丙子12",
+      "location": {
+        "j_title": 64,
+        "j": 65,
+        "g": 20,
+        "g_quarter": "上右",
+        "cell": "左下"
+      },
+      "title_JG": [
+        6129,
+        6037
+      ],
+      "plate_JG": [
+        6160,
+        6038
+      ],
+      "J": "寅",
+      "G": "寅",
+      "observed": "寅",
+      "positions": "34",
+      "layer": "克",
+      "raw": "丑寅",
+      "ground": {
+        "丑": "子",
+        "寅": "丑"
+      },
+      "ranks": {
+        "丑": "仲",
+        "寅": "季"
+      },
+      "eligible": "寅",
+      "parity_first": "寅",
+      "rank_first": "丑",
+      "depth_after_parity": "寅"
+    },
+    {
+      "key": "戊寅2",
+      "location": {
+        "j_title": 68,
+        "j": 68,
+        "g": 20,
+        "g_quarter": "下左",
+        "cell": "右中"
+      },
+      "title_JG": [
+        6016,
+        6038
+      ],
+      "plate_JG": [
+        6016,
+        6038
+      ],
+      "J": "子",
+      "G": "子",
+      "observed": "子",
+      "positions": "34",
+      "layer": "贼",
+      "raw": "丑子",
+      "ground": {
+        "丑": "寅",
+        "子": "丑"
+      },
+      "ranks": {
+        "丑": "孟",
+        "子": "季"
+      },
+      "eligible": "子",
+      "parity_first": "子",
+      "rank_first": "丑",
+      "depth_after_parity": "子"
+    },
+    {
+      "key": "戊寅7",
+      "location": {
+        "j_title": 68,
+        "j": 69,
+        "g": 21,
+        "g_quarter": "上右",
+        "cell": "右上"
+      },
+      "title_JG": [
+        6016,
+        6038
+      ],
+      "plate_JG": [
+        6017,
+        6039
+      ],
+      "J": "寅",
+      "G": "寅",
+      "observed": "寅",
+      "positions": "124",
+      "layer": "贼",
+      "raw": "亥巳寅",
+      "ground": {
+        "亥": "巳",
+        "巳": "亥",
+        "寅": "申"
+      },
+      "ranks": {
+        "亥": "孟",
+        "巳": "孟",
+        "寅": "孟"
+      },
+      "eligible": "寅",
+      "parity_first": "寅",
+      "rank_first": "寅",
+      "depth_after_parity": "寅"
+    },
+    {
+      "key": "戊寅8",
+      "location": {
+        "j_title": 68,
+        "j": 69,
+        "g": 21,
+        "g_quarter": "上右",
+        "cell": "右中"
+      },
+      "title_JG": [
+        6016,
+        6038
+      ],
+      "plate_JG": [
+        6017,
+        6039
+      ],
+      "J": "子",
+      "G": "子",
+      "observed": "子",
+      "positions": "34",
+      "layer": "贼",
+      "raw": "未子",
+      "ground": {
+        "未": "寅",
+        "子": "未"
+      },
+      "ranks": {
+        "未": "孟",
+        "子": "季"
+      },
+      "eligible": "子",
+      "parity_first": "子",
+      "rank_first": "未",
+      "depth_after_parity": "子"
+    },
+    {
+      "key": "己卯3",
+      "location": {
+        "j_title": 70,
+        "j": 70,
+        "g": 21,
+        "g_quarter": "上左",
+        "cell": "右下"
+      },
+      "title_JG": [
+        6018,
+        6039
+      ],
+      "plate_JG": [
+        6018,
+        6039
+      ],
+      "J": "丑",
+      "G": "丑",
+      "observed": "丑",
+      "positions": "34",
+      "layer": "贼",
+      "raw": "丑亥",
+      "ground": {
+        "丑": "卯",
+        "亥": "丑"
+      },
+      "ranks": {
+        "丑": "仲",
+        "亥": "季"
+      },
+      "eligible": "丑亥",
+      "parity_first": "丑",
+      "rank_first": "丑",
+      "depth_after_parity": "亥"
+    },
+    {
+      "key": "己卯5",
+      "location": {
+        "j_title": 70,
+        "j": 70,
+        "g": 21,
+        "g_quarter": "上左",
+        "cell": "左中"
+      },
+      "title_JG": [
+        6018,
+        6039
+      ],
+      "plate_JG": [
+        6018,
+        6039
+      ],
+      "J": "未",
+      "G": "未",
+      "observed": "未",
+      "positions": "14",
+      "layer": "克",
+      "raw": "卯未",
+      "ground": {
+        "卯": "未",
+        "未": "亥"
+      },
+      "ranks": {
+        "卯": "季",
+        "未": "孟"
+      },
+      "eligible": "卯未",
+      "parity_first": "未",
+      "rank_first": "未",
+      "depth_after_parity": "卯未"
+    },
+    {
+      "key": "己卯8",
+      "location": {
+        "j_title": 70,
+        "j": 71,
+        "g": 21,
+        "g_quarter": "下右",
+        "cell": "右中"
+      },
+      "title_JG": [
+        6018,
+        6039
+      ],
+      "plate_JG": [
+        6019,
+        6039
+      ],
+      "J": "巳",
+      "G": "巳",
+      "observed": "巳",
+      "positions": "12",
+      "layer": "贼",
+      "raw": "子巳",
+      "ground": {
+        "子": "未",
+        "巳": "子"
+      },
+      "ranks": {
+        "子": "季",
+        "巳": "仲"
+      },
+      "eligible": "巳",
+      "parity_first": "巳",
+      "rank_first": "巳",
+      "depth_after_parity": "巳"
+    },
+    {
+      "key": "己卯9",
+      "location": {
+        "j_title": 70,
+        "j": 71,
+        "g": 21,
+        "g_quarter": "下右",
+        "cell": "右下"
+      },
+      "title_JG": [
+        6018,
+        6039
+      ],
+      "plate_JG": [
+        6019,
+        6039
+      ],
+      "J": "未",
+      "G": "未",
+      "observed": "未",
+      "positions": "134",
+      "layer": "贼",
+      "raw": "亥未亥",
+      "ground": {
+        "亥": "未",
+        "未": "卯"
+      },
+      "ranks": {
+        "亥": "季",
+        "未": "仲"
+      },
+      "eligible": "亥未",
+      "parity_first": "未",
+      "rank_first": "未",
+      "depth_after_parity": "亥"
+    },
+    {
+      "key": "庚辰3",
+      "location": {
+        "j_title": 72,
+        "j": 72,
+        "g": 21,
+        "g_quarter": "下左",
+        "cell": "右下"
+      },
+      "title_JG": [
+        6050,
+        6039
+      ],
+      "plate_JG": [
+        6050,
+        6039
+      ],
+      "J": "午",
+      "G": "午",
+      "observed": "午",
+      "positions": "13",
+      "layer": "克",
+      "raw": "午寅",
+      "ground": {
+        "午": "申",
+        "寅": "辰"
+      },
+      "ranks": {
+        "午": "孟",
+        "寅": "季"
+      },
+      "eligible": "午寅",
+      "parity_first": "午",
+      "rank_first": "午",
+      "depth_after_parity": "寅"
+    },
+    {
+      "key": "庚辰6",
+      "location": {
+        "j_title": 72,
+        "j": 72,
+        "g": 21,
+        "g_quarter": "下左",
+        "cell": "左下"
+      },
+      "title_JG": [
+        6050,
+        6039
+      ],
+      "plate_JG": [
+        6050,
+        6039
+      ],
+      "J": "午",
+      "G": "午",
+      "observed": "午",
+      "positions": "1234",
+      "layer": "贼",
+      "raw": "卯戌亥午",
+      "ground": {
+        "卯": "申",
+        "戌": "卯",
+        "亥": "辰",
+        "午": "亥"
+      },
+      "ranks": {
+        "卯": "孟",
+        "戌": "仲",
+        "亥": "季",
+        "午": "孟"
+      },
+      "eligible": "戌午",
+      "parity_first": "午",
+      "rank_first": "午",
+      "depth_after_parity": "午"
+    },
+    {
+      "key": "庚辰11",
+      "location": {
+        "j_title": 72,
+        "j": 73,
+        "g": 22,
+        "g_quarter": "上右",
+        "cell": "左中"
+      },
+      "title_JG": [
+        6050,
+        6039
+      ],
+      "plate_JG": [
+        6130,
+        6040
+      ],
+      "J": "申",
+      "G": "申",
+      "observed": "申",
+      "positions": "24",
+      "layer": "贼",
+      "raw": "子申",
+      "ground": {
+        "子": "戌",
+        "申": "午"
+      },
+      "ranks": {
+        "子": "季",
+        "申": "仲"
+      },
+      "eligible": "子申",
+      "parity_first": "申",
+      "rank_first": "申",
+      "depth_after_parity": "申"
+    },
+    {
+      "key": "辛巳6",
+      "location": {
+        "j_title": 74,
+        "j": 74,
+        "g": 22,
+        "g_quarter": "上左",
+        "cell": "左下"
+      },
+      "title_JG": [
+        6020,
+        6040
+      ],
+      "plate_JG": [
+        6020,
+        6040
+      ],
+      "J": "未",
+      "G": "未",
+      "observed": "未",
+      "positions": "1234",
+      "layer": "克",
+      "raw": "巳子子未",
+      "ground": {
+        "巳": "戌",
+        "子": "巳",
+        "未": "子"
+      },
+      "ranks": {
+        "巳": "季",
+        "子": "孟",
+        "未": "仲"
+      },
+      "eligible": "巳未",
+      "parity_first": "未",
+      "rank_first": "子",
+      "depth_after_parity": "未"
+    },
+    {
+      "key": "辛巳9",
+      "location": {
+        "j_title": 74,
+        "j": 75,
+        "g": 22,
+        "g_quarter": "下右",
+        "cell": "右下"
+      },
+      "title_JG": [
+        6020,
+        6040
+      ],
+      "plate_JG": [
+        6021,
+        6040
+      ],
+      "J": "酉",
+      "G": "酉",
+      "observed": "酉",
+      "positions": "13",
+      "layer": "贼",
+      "raw": "寅酉",
+      "ground": {
+        "寅": "戌",
+        "酉": "巳"
+      },
+      "ranks": {
+        "寅": "季",
+        "酉": "孟"
+      },
+      "eligible": "酉",
+      "parity_first": "酉",
+      "rank_first": "酉",
+      "depth_after_parity": "酉"
+    },
+    {
+      "key": "壬午7",
+      "location": {
+        "j_title": 76,
+        "j": 77,
+        "g": 23,
+        "g_quarter": "上右",
+        "cell": "右上"
+      },
+      "title_JG": [
+        6051,
+        6040
+      ],
+      "plate_JG": [
+        6161,
+        6087
+      ],
+      "J": "午",
+      "G": "午",
+      "observed": "午",
+      "positions": "14",
+      "layer": "贼",
+      "raw": "巳午",
+      "ground": {
+        "巳": "亥",
+        "午": "子"
+      },
+      "ranks": {
+        "巳": "孟",
+        "午": "仲"
+      },
+      "eligible": "午",
+      "parity_first": "午",
+      "rank_first": "巳",
+      "depth_after_parity": "午"
+    },
+    {
+      "key": "壬午8",
+      "location": {
+        "j_title": 76,
+        "j": 77,
+        "g": 23,
+        "g_quarter": "上右",
+        "cell": "右中"
+      },
+      "title_JG": [
+        6051,
+        6040
+      ],
+      "plate_JG": [
+        6161,
+        6087
+      ],
+      "J": "辰",
+      "G": "辰",
+      "observed": "辰",
+      "positions": "134",
+      "layer": "克",
+      "raw": "辰亥辰",
+      "ground": {
+        "辰": "亥",
+        "亥": "午"
+      },
+      "ranks": {
+        "辰": "孟",
+        "亥": "仲"
+      },
+      "eligible": "辰",
+      "parity_first": "辰",
+      "rank_first": "辰",
+      "depth_after_parity": "辰"
+    },
+    {
+      "key": "癸未5",
+      "location": {
+        "j_title": 78,
+        "j": 78,
+        "g": 23,
+        "g_quarter": "上左",
+        "cell": "左中"
+      },
+      "title_JG": [
+        6052,
+        6087
+      ],
+      "plate_JG": [
+        6052,
+        6087
+      ],
+      "J": "巳",
+      "G": "巳",
+      "observed": "巳",
+      "positions": "23",
+      "layer": "克",
+      "raw": "巳卯",
+      "ground": {
+        "巳": "酉",
+        "卯": "未"
+      },
+      "ranks": {
+        "巳": "仲",
+        "卯": "季"
+      },
+      "eligible": "巳卯",
+      "parity_first": "巳",
+      "rank_first": "巳",
+      "depth_after_parity": "卯"
+    },
+    {
+      "key": "癸未8",
+      "location": {
+        "j_title": 78,
+        "j": 79,
+        "g": 23,
+        "g_quarter": "下右",
+        "cell": "右中"
+      },
+      "title_JG": [
+        6052,
+        6087
+      ],
+      "plate_JG": [
+        6131,
+        6087
+      ],
+      "J": "巳",
+      "G": "巳",
+      "observed": "巳",
+      "positions": "134",
+      "layer": "贼",
+      "raw": "午子巳",
+      "ground": {
+        "午": "丑",
+        "子": "未",
+        "巳": "子"
+      },
+      "ranks": {
+        "午": "季",
+        "子": "季",
+        "巳": "仲"
+      },
+      "eligible": "巳",
+      "parity_first": "巳",
+      "rank_first": "巳",
+      "depth_after_parity": "巳"
+    },
+    {
+      "key": "癸未9",
+      "location": {
+        "j_title": 78,
+        "j": 79,
+        "g": 23,
+        "g_quarter": "下右",
+        "cell": "右下"
+      },
+      "title_JG": [
+        6052,
+        6087
+      ],
+      "plate_JG": [
+        6131,
+        6087
+      ],
+      "J": "酉",
+      "G": "酉",
+      "observed": "酉",
+      "positions": "123",
+      "layer": "贼",
+      "raw": "巳酉亥",
+      "ground": {
+        "巳": "丑",
+        "酉": "巳",
+        "亥": "未"
+      },
+      "ranks": {
+        "巳": "季",
+        "酉": "孟",
+        "亥": "季"
+      },
+      "eligible": "巳酉亥",
+      "parity_first": "酉",
+      "rank_first": "酉",
+      "depth_after_parity": "酉"
+    },
+    {
+      "key": "甲申2",
+      "location": {
+        "j_title": 80,
+        "j": 80,
+        "g": 23,
+        "g_quarter": "下左",
+        "cell": "右中"
+      },
+      "title_JG": [
+        6053,
+        6087
+      ],
+      "plate_JG": [
+        6053,
+        6087
+      ],
+      "J": "子",
+      "G": "子",
+      "observed": "子",
+      "positions": "12",
+      "layer": "贼",
+      "raw": "丑子",
+      "ground": {
+        "丑": "寅",
+        "子": "丑"
+      },
+      "ranks": {
+        "丑": "孟",
+        "子": "季"
+      },
+      "eligible": "子",
+      "parity_first": "子",
+      "rank_first": "丑",
+      "depth_after_parity": "子"
+    },
+    {
+      "key": "甲申3",
+      "location": {
+        "j_title": 80,
+        "j": 80,
+        "g": 23,
+        "g_quarter": "下左",
+        "cell": "右下"
+      },
+      "title_JG": [
+        6053,
+        6087
+      ],
+      "plate_JG": [
+        6053,
+        6087
+      ],
+      "J": "午",
+      "G": "午",
+      "observed": "午",
+      "positions": "23",
+      "layer": "克",
+      "raw": "戌午",
+      "ground": {
+        "戌": "子",
+        "午": "申"
+      },
+      "ranks": {
+        "戌": "仲",
+        "午": "孟"
+      },
+      "eligible": "戌午",
+      "parity_first": "午",
+      "rank_first": "午",
+      "depth_after_parity": "午"
+    },
+    {
+      "key": "甲申5",
+      "location": {
+        "j_title": 80,
+        "j": 80,
+        "g": 23,
+        "g_quarter": "下左",
+        "cell": "左中"
+      },
+      "title_JG": [
+        6053,
+        6087
+      ],
+      "plate_JG": [
+        6053,
+        6087
+      ],
+      "J": "戌",
+      "G": "戌",
+      "observed": "戌",
+      "positions": "14",
+      "layer": "贼",
+      "raw": "戌子",
+      "ground": {
+        "戌": "寅",
+        "子": "辰"
+      },
+      "ranks": {
+        "戌": "孟",
+        "子": "季"
+      },
+      "eligible": "戌子",
+      "parity_first": "戌",
+      "rank_first": "戌",
+      "depth_after_parity": "子"
+    },
+    {
+      "key": "甲申6",
+      "location": {
+        "j_title": 80,
+        "j": 80,
+        "g": 23,
+        "g_quarter": "下左",
+        "cell": "左下"
+      },
+      "title_JG": [
+        6053,
+        6087
+      ],
+      "plate_JG": [
+        6053,
+        6087
+      ],
+      "J": "戌",
+      "G": "戌",
+      "observed": "戌",
+      "positions": "34",
+      "layer": "贼",
+      "raw": "卯戌",
+      "ground": {
+        "卯": "申",
+        "戌": "卯"
+      },
+      "ranks": {
+        "卯": "孟",
+        "戌": "仲"
+      },
+      "eligible": "戌",
+      "parity_first": "戌",
+      "rank_first": "卯",
+      "depth_after_parity": "戌"
+    },
+    {
+      "key": "甲申8",
+      "location": {
+        "j_title": 80,
+        "j": 81,
+        "g": 24,
+        "g_quarter": "上右",
+        "cell": "右中"
+      },
+      "title_JG": [
+        6053,
+        6087
+      ],
+      "plate_JG": [
+        6132,
+        6088
+      ],
+      "J": "子",
+      "G": "子",
+      "observed": "子",
+      "positions": "12",
+      "layer": "贼",
+      "raw": "未子",
+      "ground": {
+        "未": "寅",
+        "子": "未"
+      },
+      "ranks": {
+        "未": "孟",
+        "子": "季"
+      },
+      "eligible": "子",
+      "parity_first": "子",
+      "rank_first": "未",
+      "depth_after_parity": "子"
+    },
+    {
+      "key": "甲申11",
+      "location": {
+        "j_title": 80,
+        "j": 81,
+        "g": 24,
+        "g_quarter": "上右",
+        "cell": "左中"
+      },
+      "title_JG": [
+        6053,
+        6087
+      ],
+      "plate_JG": [
+        6132,
+        6088
+      ],
+      "J": "辰",
+      "G": "辰",
+      "observed": "辰",
+      "positions": "14",
+      "layer": "贼",
+      "raw": "辰子",
+      "ground": {
+        "辰": "寅",
+        "子": "戌"
+      },
+      "ranks": {
+        "辰": "孟",
+        "子": "季"
+      },
+      "eligible": "辰子",
+      "parity_first": "辰",
+      "rank_first": "辰",
+      "depth_after_parity": "辰"
+    },
+    {
+      "key": "乙酉6",
+      "location": {
+        "j_title": 82,
+        "j": 82,
+        "g": 24,
+        "g_quarter": "上左",
+        "cell": "左下"
+      },
+      "title_JG": [
+        6054,
+        6088
+      ],
+      "plate_JG": [
+        6054,
+        6088
+      ],
+      "J": "午",
+      "G": "午",
+      "observed": "午",
+      "positions": "24",
+      "layer": "贼",
+      "raw": "午亥",
+      "ground": {
+        "午": "亥",
+        "亥": "辰"
+      },
+      "ranks": {
+        "午": "孟",
+        "亥": "季"
+      },
+      "eligible": "亥",
+      "parity_first": "亥",
+      "rank_first": "午",
+      "depth_after_parity": "亥"
+    },
+    {
+      "key": "乙酉7",
+      "location": {
+        "j_title": 82,
+        "j": 83,
+        "g": 24,
+        "g_quarter": "下右",
+        "cell": "右上"
+      },
+      "title_JG": [
+        6054,
+        6088
+      ],
+      "plate_JG": [
+        6162,
+        6088
+      ],
+      "J": "卯",
+      "G": "卯",
+      "observed": "卯",
+      "positions": "13",
+      "layer": "贼",
+      "raw": "戌卯",
+      "ground": {
+        "戌": "辰",
+        "卯": "酉"
+      },
+      "ranks": {
+        "戌": "季",
+        "卯": "仲"
+      },
+      "eligible": "卯",
+      "parity_first": "卯",
+      "rank_first": "卯",
+      "depth_after_parity": "卯"
+    },
+    {
+      "key": "乙酉8",
+      "location": {
+        "j_title": 82,
+        "j": 83,
+        "g": 24,
+        "g_quarter": "下右",
+        "cell": "右中"
+      },
+      "title_JG": [
+        6054,
+        6088
+      ],
+      "plate_JG": [
+        6162,
+        6088
+      ],
+      "J": "未",
+      "G": "未",
+      "observed": "未",
+      "positions": "234",
+      "layer": "贼",
+      "raw": "寅寅未",
+      "ground": {
+        "寅": "酉",
+        "未": "寅"
+      },
+      "ranks": {
+        "寅": "仲",
+        "未": "孟"
+      },
+      "eligible": "未",
+      "parity_first": "未",
+      "rank_first": "未",
+      "depth_after_parity": "未"
+    },
+    {
+      "key": "丙戌6",
+      "location": {
+        "j_title": 84,
+        "j": 84,
+        "g": 24,
+        "g_quarter": "下左",
+        "cell": "左下"
+      },
+      "title_JG": [
+        6163,
+        6088
+      ],
+      "plate_JG": [
+        6163,
+        6088
+      ],
+      "J": "子",
+      "G": "子",
+      "observed": "子",
+      "positions": "124",
+      "layer": "克",
+      "raw": "子未子",
+      "ground": {
+        "子": "巳",
+        "未": "子"
+      },
+      "ranks": {
+        "子": "孟",
+        "未": "仲"
+      },
+      "eligible": "子",
+      "parity_first": "子",
+      "rank_first": "子",
+      "depth_after_parity": "子"
+    },
+    {
+      "key": "丙戌8",
+      "location": {
+        "j_title": 84,
+        "j": 85,
+        "g": 25,
+        "g_quarter": "上右",
+        "cell": "右中"
+      },
+      "title_JG": [
+        6163,
+        6088
+      ],
+      "plate_JG": [
+        6164,
+        6089
+      ],
+      "J": "申",
+      "G": "申",
+      "observed": "申",
+      "positions": "234",
+      "layer": "克",
+      "raw": "卯卯申",
+      "ground": {
+        "卯": "戌",
+        "申": "卯"
+      },
+      "ranks": {
+        "卯": "季",
+        "申": "仲"
+      },
+      "eligible": "申",
+      "parity_first": "申",
+      "rank_first": "申",
+      "depth_after_parity": "申"
+    },
+    {
+      "key": "丁亥5",
+      "location": {
+        "j_title": 86,
+        "j": 86,
+        "g": 25,
+        "g_quarter": "上左",
+        "cell": "左中"
+      },
+      "title_JG": [
+        6133,
+        6089
+      ],
+      "plate_JG": [
+        6133,
+        6089
+      ],
+      "J": "未",
+      "G": "未",
+      "observed": "未",
+      "positions": "34",
+      "layer": "克",
+      "raw": "未卯",
+      "ground": {
+        "未": "亥",
+        "卯": "未"
+      },
+      "ranks": {
+        "未": "孟",
+        "卯": "季"
+      },
+      "eligible": "未卯",
+      "parity_first": "未",
+      "rank_first": "未",
+      "depth_after_parity": "未卯"
+    },
+    {
+      "key": "戊子2",
+      "location": {
+        "j_title": 88,
+        "j": 88,
+        "g": 25,
+        "g_quarter": "下左",
+        "cell": "右中"
+      },
+      "title_JG": [
+        6055,
+        6089
+      ],
+      "plate_JG": [
+        6055,
+        6089
+      ],
+      "J": "戌",
+      "G": "戌",
+      "observed": "戌",
+      "positions": "24",
+      "layer": "克",
+      "raw": "卯戌",
+      "ground": {
+        "卯": "辰",
+        "戌": "亥"
+      },
+      "ranks": {
+        "卯": "季",
+        "戌": "孟"
+      },
+      "eligible": "戌",
+      "parity_first": "戌",
+      "rank_first": "戌",
+      "depth_after_parity": "戌"
+    },
+    {
+      "key": "戊子4",
+      "location": {
+        "j_title": 88,
+        "j": 88,
+        "g": 25,
+        "g_quarter": "下左",
+        "cell": "左上"
+      },
+      "title_JG": [
+        6055,
+        6089
+      ],
+      "plate_JG": [
+        6055,
+        6089
+      ],
+      "J": "寅",
+      "G": "寅",
+      "observed": "寅",
+      "positions": "14",
+      "layer": "克",
+      "raw": "寅午",
+      "ground": {
+        "寅": "巳",
+        "午": "酉"
+      },
+      "ranks": {
+        "寅": "孟",
+        "午": "仲"
+      },
+      "eligible": "寅午",
+      "parity_first": "寅",
+      "rank_first": "寅",
+      "depth_after_parity": "寅"
+    },
+    {
+      "key": "戊子7",
+      "location": {
+        "j_title": 88,
+        "j": 89,
+        "g": 26,
+        "g_quarter": "上右",
+        "cell": "右上"
+      },
+      "title_JG": [
+        6055,
+        6089
+      ],
+      "plate_JG": [
+        6165,
+        6090
+      ],
+      "J": "□",
+      "G": "午",
+      "observed": "午",
+      "positions": "123",
+      "layer": "贼",
+      "raw": "亥巳午",
+      "ground": {
+        "亥": "巳",
+        "巳": "亥",
+        "午": "子"
+      },
+      "ranks": {
+        "亥": "孟",
+        "巳": "孟",
+        "午": "仲"
+      },
+      "eligible": "午",
+      "parity_first": "午",
+      "rank_first": "亥巳",
+      "depth_after_parity": "午"
+    },
+    {
+      "key": "戊子12",
+      "location": {
+        "j_title": 88,
+        "j": 89,
+        "g": 26,
+        "g_quarter": "上右",
+        "cell": "左下"
+      },
+      "title_JG": [
+        6055,
+        6089
+      ],
+      "plate_JG": [
+        6165,
+        6090
+      ],
+      "J": "寅",
+      "G": "寅",
+      "observed": "寅",
+      "positions": "34",
+      "layer": "克",
+      "raw": "丑寅",
+      "ground": {
+        "丑": "子",
+        "寅": "丑"
+      },
+      "ranks": {
+        "丑": "仲",
+        "寅": "季"
+      },
+      "eligible": "寅",
+      "parity_first": "寅",
+      "rank_first": "丑",
+      "depth_after_parity": "寅"
+    },
+    {
+      "key": "己丑5",
+      "location": {
+        "j_title": 90,
+        "j": 90,
+        "g": 26,
+        "g_quarter": "上左",
+        "cell": "左中"
+      },
+      "title_JG": [
+        6056,
+        6090
+      ],
+      "plate_JG": [
+        6056,
+        6090
+      ],
+      "J": "巳",
+      "G": "巳",
+      "observed": "巳",
+      "positions": "14",
+      "layer": "克",
+      "raw": "卯巳",
+      "ground": {
+        "卯": "未",
+        "巳": "酉"
+      },
+      "ranks": {
+        "卯": "季",
+        "巳": "仲"
+      },
+      "eligible": "卯巳",
+      "parity_first": "巳",
+      "rank_first": "巳",
+      "depth_after_parity": "卯"
+    },
+    {
+      "key": "己丑8",
+      "location": {
+        "j_title": 90,
+        "j": 91,
+        "g": 26,
+        "g_quarter": "下右",
+        "cell": "右中"
+      },
+      "title_JG": [
+        6056,
+        6090
+      ],
+      "plate_JG": [
+        6134,
+        6090
+      ],
+      "J": "巳",
+      "G": "巳",
+      "observed": "巳",
+      "positions": "12",
+      "layer": "贼",
+      "raw": "子巳",
+      "ground": {
+        "子": "未",
+        "巳": "子"
+      },
+      "ranks": {
+        "子": "季",
+        "巳": "仲"
+      },
+      "eligible": "巳",
+      "parity_first": "巳",
+      "rank_first": "巳",
+      "depth_after_parity": "巳"
+    },
+    {
+      "key": "己丑9",
+      "location": {
+        "j_title": 90,
+        "j": 91,
+        "g": 26,
+        "g_quarter": "下右",
+        "cell": "右下"
+      },
+      "title_JG": [
+        6056,
+        6090
+      ],
+      "plate_JG": [
+        6134,
+        6090
+      ],
+      "J": "酉",
+      "G": "酉",
+      "observed": "酉",
+      "positions": "14",
+      "layer": "贼",
+      "raw": "亥酉",
+      "ground": {
+        "亥": "未",
+        "酉": "巳"
+      },
+      "ranks": {
+        "亥": "季",
+        "酉": "孟"
+      },
+      "eligible": "亥酉",
+      "parity_first": "酉",
+      "rank_first": "酉",
+      "depth_after_parity": "酉"
+    },
+    {
+      "key": "庚寅2",
+      "location": {
+        "j_title": 92,
+        "j": 92,
+        "g": 26,
+        "g_quarter": "下左",
+        "cell": "右中"
+      },
+      "title_JG": [
+        6057,
+        6090
+      ],
+      "plate_JG": [
+        6057,
+        6090
+      ],
+      "J": "子",
+      "G": "子",
+      "observed": "子",
+      "positions": "34",
+      "layer": "贼",
+      "raw": "丑子",
+      "ground": {
+        "丑": "寅",
+        "子": "丑"
+      },
+      "ranks": {
+        "丑": "孟",
+        "子": "季"
+      },
+      "eligible": "子",
+      "parity_first": "子",
+      "rank_first": "丑",
+      "depth_after_parity": "子"
+    },
+    {
+      "key": "庚寅3",
+      "location": {
+        "j_title": 92,
+        "j": 92,
+        "g": 26,
+        "g_quarter": "下左",
+        "cell": "右下"
+      },
+      "title_JG": [
+        6057,
+        6090
+      ],
+      "plate_JG": [
+        6057,
+        6090
+      ],
+      "J": "午",
+      "G": "午",
+      "observed": "午",
+      "positions": "14",
+      "layer": "克",
+      "raw": "午戌",
+      "ground": {
+        "午": "申",
+        "戌": "子"
+      },
+      "ranks": {
+        "午": "孟",
+        "戌": "仲"
+      },
+      "eligible": "午戌",
+      "parity_first": "午",
+      "rank_first": "午",
+      "depth_after_parity": "午"
+    },
+    {
+      "key": "庚寅5",
+      "location": {
+        "j_title": 92,
+        "j": 92,
+        "g": 26,
+        "g_quarter": "下左",
+        "cell": "左中"
+      },
+      "title_JG": [
+        6057,
+        6090
+      ],
+      "plate_JG": [
+        6057,
+        6090
+      ],
+      "J": "戌",
+      "G": "戌",
+      "observed": "戌",
+      "positions": "23",
+      "layer": "贼",
+      "raw": "子戌",
+      "ground": {
+        "子": "辰",
+        "戌": "寅"
+      },
+      "ranks": {
+        "子": "季",
+        "戌": "孟"
+      },
+      "eligible": "子戌",
+      "parity_first": "戌",
+      "rank_first": "戌",
+      "depth_after_parity": "子"
+    },
+    {
+      "key": "庚寅6",
+      "location": {
+        "j_title": 92,
+        "j": 92,
+        "g": 26,
+        "g_quarter": "下左",
+        "cell": "左下"
+      },
+      "title_JG": [
+        6057,
+        6090
+      ],
+      "plate_JG": [
+        6057,
+        6090
+      ],
+      "J": "戌",
+      "G": "戌",
+      "observed": "戌",
+      "positions": "12",
+      "layer": "贼",
+      "raw": "卯戌",
+      "ground": {
+        "卯": "申",
+        "戌": "卯"
+      },
+      "ranks": {
+        "卯": "孟",
+        "戌": "仲"
+      },
+      "eligible": "戌",
+      "parity_first": "戌",
+      "rank_first": "卯",
+      "depth_after_parity": "戌"
+    },
+    {
+      "key": "庚寅8",
+      "location": {
+        "j_title": 92,
+        "j": 93,
+        "g": 27,
+        "g_quarter": "上右",
+        "cell": "右中"
+      },
+      "title_JG": [
+        6057,
+        6090
+      ],
+      "plate_JG": [
+        6058,
+        6041
+      ],
+      "J": "子",
+      "G": "子",
+      "observed": "子",
+      "positions": "34",
+      "layer": "贼",
+      "raw": "未子",
+      "ground": {
+        "未": "寅",
+        "子": "未"
+      },
+      "ranks": {
+        "未": "孟",
+        "子": "季"
+      },
+      "eligible": "子",
+      "parity_first": "子",
+      "rank_first": "未",
+      "depth_after_parity": "子"
+    },
+    {
+      "key": "庚寅11",
+      "location": {
+        "j_title": 92,
+        "j": 93,
+        "g": 27,
+        "g_quarter": "上右",
+        "cell": "左中"
+      },
+      "title_JG": [
+        6057,
+        6090
+      ],
+      "plate_JG": [
+        6058,
+        6041
+      ],
+      "J": "辰",
+      "G": "辰",
+      "observed": "辰",
+      "positions": "23",
+      "layer": "贼",
+      "raw": "子辰",
+      "ground": {
+        "子": "戌",
+        "辰": "寅"
+      },
+      "ranks": {
+        "子": "季",
+        "辰": "孟"
+      },
+      "eligible": "子辰",
+      "parity_first": "辰",
+      "rank_first": "辰",
+      "depth_after_parity": "辰"
+    },
+    {
+      "key": "辛卯3",
+      "location": {
+        "j_title": 94,
+        "j": 94,
+        "g": 27,
+        "g_quarter": "上左",
+        "cell": "右下"
+      },
+      "title_JG": [
+        6022,
+        6041
+      ],
+      "plate_JG": [
+        6022,
+        6041
+      ],
+      "J": "丑",
+      "G": "丑",
+      "observed": "丑",
+      "positions": "34",
+      "layer": "贼",
+      "raw": "丑亥",
+      "ground": {
+        "丑": "卯",
+        "亥": "丑"
+      },
+      "ranks": {
+        "丑": "仲",
+        "亥": "季"
+      },
+      "eligible": "丑亥",
+      "parity_first": "丑",
+      "rank_first": "丑",
+      "depth_after_parity": "亥"
+    },
+    {
+      "key": "辛卯5",
+      "location": {
+        "j_title": 94,
+        "j": 94,
+        "g": 27,
+        "g_quarter": "上左",
+        "cell": "左中"
+      },
+      "title_JG": [
+        6022,
+        6041
+      ],
+      "plate_JG": [
+        6022,
+        6041
+      ],
+      "J": "未",
+      "G": "未",
+      "observed": "未",
+      "positions": "14",
+      "layer": "克",
+      "raw": "午未",
+      "ground": {
+        "午": "戌",
+        "未": "亥"
+      },
+      "ranks": {
+        "午": "季",
+        "未": "孟"
+      },
+      "eligible": "未",
+      "parity_first": "未",
+      "rank_first": "未",
+      "depth_after_parity": "未"
+    },
+    {
+      "key": "辛卯9",
+      "location": {
+        "j_title": 94,
+        "j": 95,
+        "g": 27,
+        "g_quarter": "下右",
+        "cell": "右下"
+      },
+      "title_JG": [
+        6022,
+        6041
+      ],
+      "plate_JG": [
+        6023,
+        6041
+      ],
+      "J": "□",
+      "G": "未",
+      "observed": "未",
+      "positions": "134",
+      "layer": "贼",
+      "raw": "寅未亥",
+      "ground": {
+        "寅": "戌",
+        "未": "卯",
+        "亥": "未"
+      },
+      "ranks": {
+        "寅": "季",
+        "未": "仲",
+        "亥": "季"
+      },
+      "eligible": "未亥",
+      "parity_first": "未",
+      "rank_first": "未",
+      "depth_after_parity": "亥"
+    },
+    {
+      "key": "壬辰2",
+      "location": {
+        "j_title": 96,
+        "j": 96,
+        "g": 27,
+        "g_quarter": "下左",
+        "cell": "右中"
+      },
+      "title_JG": [
+        6059,
+        6041
+      ],
+      "plate_JG": [
+        6059,
+        6041
+      ],
+      "J": "戌",
+      "G": "戌",
+      "observed": "戌",
+      "positions": "13",
+      "layer": "克",
+      "raw": "戌卯",
+      "ground": {
+        "戌": "亥",
+        "卯": "辰"
+      },
+      "ranks": {
+        "戌": "孟",
+        "卯": "季"
+      },
+      "eligible": "戌",
+      "parity_first": "戌",
+      "rank_first": "戌",
+      "depth_after_parity": "戌"
+    },
+    {
+      "key": "壬辰6",
+      "location": {
+        "j_title": 96,
+        "j": 96,
+        "g": 27,
+        "g_quarter": "下左",
+        "cell": "左下"
+      },
+      "title_JG": [
+        6059,
+        6041
+      ],
+      "plate_JG": [
+        6059,
+        6041
+      ],
+      "J": "午",
+      "G": "午",
+      "observed": "午",
+      "positions": "134",
+      "layer": "贼",
+      "raw": "午亥午",
+      "ground": {
+        "午": "亥",
+        "亥": "辰"
+      },
+      "ranks": {
+        "午": "孟",
+        "亥": "季"
+      },
+      "eligible": "午",
+      "parity_first": "午",
+      "rank_first": "午",
+      "depth_after_parity": "午"
+    },
+    {
+      "key": "癸巳9",
+      "location": {
+        "j_title": 98,
+        "j": 99,
+        "g": 28,
+        "g_quarter": "下右",
+        "cell": "右下"
+      },
+      "title_JG": [
+        6135,
+        6091
+      ],
+      "plate_JG": [
+        6136,
+        6091
+      ],
+      "J": "酉",
+      "G": "酉",
+      "observed": "酉",
+      "positions": "123",
+      "layer": "贼",
+      "raw": "巳酉酉",
+      "ground": {
+        "巳": "丑",
+        "酉": "巳"
+      },
+      "ranks": {
+        "巳": "季",
+        "酉": "孟"
+      },
+      "eligible": "巳酉",
+      "parity_first": "酉",
+      "rank_first": "酉",
+      "depth_after_parity": "酉"
+    },
+    {
+      "key": "甲午2",
+      "location": {
+        "j_title": 100,
+        "j": 100,
+        "g": 28,
+        "g_quarter": "下左",
+        "cell": "右中"
+      },
+      "title_JG": [
+        6061,
+        6091
+      ],
+      "plate_JG": [
+        6061,
+        6091
+      ],
+      "J": "子",
+      "G": "子",
+      "observed": "子",
+      "positions": "12",
+      "layer": "贼",
+      "raw": "丑子",
+      "ground": {
+        "丑": "寅",
+        "子": "丑"
+      },
+      "ranks": {
+        "丑": "孟",
+        "子": "季"
+      },
+      "eligible": "子",
+      "parity_first": "子",
+      "rank_first": "丑",
+      "depth_after_parity": "子"
+    },
+    {
+      "key": "甲午3",
+      "location": {
+        "j_title": 100,
+        "j": 100,
+        "g": 28,
+        "g_quarter": "下左",
+        "cell": "右下"
+      },
+      "title_JG": [
+        6061,
+        6091
+      ],
+      "plate_JG": [
+        6061,
+        6091
+      ],
+      "J": "戌",
+      "G": "戌",
+      "observed": "戌",
+      "positions": "24",
+      "layer": "克",
+      "raw": "戌寅",
+      "ground": {
+        "戌": "子",
+        "寅": "辰"
+      },
+      "ranks": {
+        "戌": "仲",
+        "寅": "季"
+      },
+      "eligible": "戌寅",
+      "parity_first": "戌",
+      "rank_first": "戌",
+      "depth_after_parity": "寅"
+    },
+    {
+      "key": "甲午7",
+      "location": {
+        "j_title": 100,
+        "j": 101,
+        "g": 29,
+        "g_quarter": "上右",
+        "cell": "右上"
+      },
+      "title_JG": [
+        6061,
+        6091
+      ],
+      "plate_JG": [
+        6062,
+        6092
+      ],
+      "J": "寅",
+      "G": "寅",
+      "observed": "寅",
+      "positions": "24",
+      "layer": "贼",
+      "raw": "寅午",
+      "ground": {
+        "寅": "申",
+        "午": "子"
+      },
+      "ranks": {
+        "寅": "孟",
+        "午": "仲"
+      },
+      "eligible": "寅午",
+      "parity_first": "寅",
+      "rank_first": "寅",
+      "depth_after_parity": "寅"
+    },
+    {
+      "key": "甲午8",
+      "location": {
+        "j_title": 100,
+        "j": 101,
+        "g": 29,
+        "g_quarter": "上右",
+        "cell": "右中"
+      },
+      "title_JG": [
+        6061,
+        6091
+      ],
+      "plate_JG": [
+        6062,
+        6092
+      ],
+      "J": "子",
+      "G": "子",
+      "observed": "子",
+      "positions": "12",
+      "layer": "贼",
+      "raw": "未子",
+      "ground": {
+        "未": "寅",
+        "子": "未"
+      },
+      "ranks": {
+        "未": "孟",
+        "子": "季"
+      },
+      "eligible": "子",
+      "parity_first": "子",
+      "rank_first": "未",
+      "depth_after_parity": "子"
+    },
+    {
+      "key": "甲午10",
+      "location": {
+        "j_title": 100,
+        "j": 101,
+        "g": 29,
+        "g_quarter": "上右",
+        "cell": "左上"
+      },
+      "title_JG": [
+        6061,
+        6091
+      ],
+      "plate_JG": [
+        6062,
+        6092
+      ],
+      "J": "申",
+      "G": "申",
+      "observed": "申",
+      "positions": "23",
+      "layer": "贼",
+      "raw": "申酉",
+      "ground": {
+        "申": "巳",
+        "酉": "午"
+      },
+      "ranks": {
+        "申": "孟",
+        "酉": "仲"
+      },
+      "eligible": "申",
+      "parity_first": "申",
+      "rank_first": "申",
+      "depth_after_parity": "申"
+    },
+    {
+      "key": "甲午11",
+      "location": {
+        "j_title": 100,
+        "j": 101,
+        "g": 29,
+        "g_quarter": "上右",
+        "cell": "左中"
+      },
+      "title_JG": [
+        6061,
+        6091
+      ],
+      "plate_JG": [
+        6062,
+        6092
+      ],
+      "J": "辰",
+      "G": "辰",
+      "observed": "辰",
+      "positions": "13",
+      "layer": "贼",
+      "raw": "辰申",
+      "ground": {
+        "辰": "寅",
+        "申": "午"
+      },
+      "ranks": {
+        "辰": "孟",
+        "申": "仲"
+      },
+      "eligible": "辰申",
+      "parity_first": "辰",
+      "rank_first": "辰",
+      "depth_after_parity": "辰"
+    },
+    {
+      "key": "乙未8",
+      "location": {
+        "j_title": 102,
+        "j": 103,
+        "g": 29,
+        "g_quarter": "下右",
+        "cell": "右中"
+      },
+      "title_JG": [
+        6063,
+        6092
+      ],
+      "plate_JG": [
+        6166,
+        6092
+      ],
+      "J": "巳",
+      "G": "巳",
+      "observed": "巳",
+      "positions": "234",
+      "layer": "贼",
+      "raw": "寅子巳",
+      "ground": {
+        "寅": "酉",
+        "子": "未",
+        "巳": "子"
+      },
+      "ranks": {
+        "寅": "仲",
+        "子": "季",
+        "巳": "仲"
+      },
+      "eligible": "巳",
+      "parity_first": "巳",
+      "rank_first": "巳",
+      "depth_after_parity": "巳"
+    },
+    {
+      "key": "丙申6",
+      "location": {
+        "j_title": 104,
+        "j": 104,
+        "g": 29,
+        "g_quarter": "下左",
+        "cell": "左下"
+      },
+      "title_JG": [
+        6167,
+        6092
+      ],
+      "plate_JG": [
+        6167,
+        6092
+      ],
+      "J": "戌",
+      "G": "戌",
+      "observed": "戌",
+      "positions": "34",
+      "layer": "贼",
+      "raw": "卯戌",
+      "ground": {
+        "卯": "申",
+        "戌": "卯"
+      },
+      "ranks": {
+        "卯": "孟",
+        "戌": "仲"
+      },
+      "eligible": "戌",
+      "parity_first": "戌",
+      "rank_first": "卯",
+      "depth_after_parity": "戌"
+    },
+    {
+      "key": "丙申7",
+      "location": {
+        "j_title": 104,
+        "j": 105,
+        "g": 30,
+        "g_quarter": "上右",
+        "cell": "右上"
+      },
+      "title_JG": [
+        6167,
+        6092
+      ],
+      "plate_JG": [
+        6168,
+        6093
+      ],
+      "J": "寅",
+      "G": "寅",
+      "observed": "寅",
+      "positions": "23",
+      "layer": "贼",
+      "raw": "巳寅",
+      "ground": {
+        "巳": "亥",
+        "寅": "申"
+      },
+      "ranks": {
+        "巳": "孟",
+        "寅": "孟"
+      },
+      "eligible": "寅",
+      "parity_first": "寅",
+      "rank_first": "寅",
+      "depth_after_parity": "寅"
+    },
+    {
+      "key": "丁酉8",
+      "location": {
+        "j_title": 106,
+        "j": 107,
+        "g": 30,
+        "g_quarter": "下右",
+        "cell": "右中"
+      },
+      "title_JG": [
+        6064,
+        6093
+      ],
+      "plate_JG": [
+        6065,
+        6093
+      ],
+      "J": "未",
+      "G": "未",
+      "observed": "未",
+      "positions": "234",
+      "layer": "贼",
+      "raw": "巳寅未",
+      "ground": {
+        "巳": "子",
+        "寅": "酉",
+        "未": "寅"
+      },
+      "ranks": {
+        "巳": "仲",
+        "寅": "仲",
+        "未": "孟"
+      },
+      "eligible": "巳未",
+      "parity_first": "未",
+      "rank_first": "未",
+      "depth_after_parity": "未"
+    },
+    {
+      "key": "丁酉12",
+      "location": {
+        "j_title": 106,
+        "j": 107,
+        "g": 30,
+        "g_quarter": "下右",
+        "cell": "左下"
+      },
+      "title_JG": [
+        6064,
+        6093
+      ],
+      "plate_JG": [
+        6065,
+        6093
+      ],
+      "J": "亥",
+      "G": "亥",
+      "observed": "亥",
+      "positions": "14",
+      "layer": "贼",
+      "raw": "申亥",
+      "ground": {
+        "申": "未",
+        "亥": "戌"
+      },
+      "ranks": {
+        "申": "季",
+        "亥": "季"
+      },
+      "eligible": "亥",
+      "parity_first": "亥",
+      "rank_first": "亥",
+      "depth_after_parity": "亥"
+    },
+    {
+      "key": "戊戌7",
+      "location": {
+        "j_title": 108,
+        "j": 109,
+        "g": 31,
+        "g_quarter": "上右",
+        "cell": "右上"
+      },
+      "title_JG": [
+        6066,
+        6093
+      ],
+      "plate_JG": [
+        6067,
+        6094
+      ],
+      "J": "巳",
+      "G": "巳",
+      "observed": "巳",
+      "positions": "12",
+      "layer": "贼",
+      "raw": "亥巳",
+      "ground": {
+        "亥": "巳",
+        "巳": "亥"
+      },
+      "ranks": {
+        "亥": "孟",
+        "巳": "孟"
+      },
+      "eligible": "亥巳",
+      "parity_first": "亥巳",
+      "rank_first": "亥巳",
+      "depth_after_parity": "亥巳"
+    },
+    {
+      "key": "戊戌8",
+      "location": {
+        "j_title": 108,
+        "j": 109,
+        "g": 31,
+        "g_quarter": "上右",
+        "cell": "右中"
+      },
+      "title_JG": [
+        6066,
+        6093
+      ],
+      "plate_JG": [
+        6067,
+        6094
+      ],
+      "J": "申",
+      "G": "申",
+      "observed": "申",
+      "positions": "234",
+      "layer": "克",
+      "raw": "卯卯申",
+      "ground": {
+        "卯": "戌",
+        "申": "卯"
+      },
+      "ranks": {
+        "卯": "季",
+        "申": "仲"
+      },
+      "eligible": "申",
+      "parity_first": "申",
+      "rank_first": "申",
+      "depth_after_parity": "申"
+    },
+    {
+      "key": "己亥5",
+      "location": {
+        "j_title": 110,
+        "j": 110,
+        "g": 31,
+        "g_quarter": "上左",
+        "cell": "左中"
+      },
+      "title_JG": [
+        6068,
+        6094
+      ],
+      "plate_JG": [
+        6068,
+        6094
+      ],
+      "J": "未",
+      "G": "未",
+      "observed": "未",
+      "positions": "134",
+      "layer": "克",
+      "raw": "卯未卯",
+      "ground": {
+        "卯": "未",
+        "未": "亥"
+      },
+      "ranks": {
+        "卯": "季",
+        "未": "孟"
+      },
+      "eligible": "卯未",
+      "parity_first": "未",
+      "rank_first": "未",
+      "depth_after_parity": "卯未"
+    },
+    {
+      "key": "己亥8",
+      "location": {
+        "j_title": 110,
+        "j": 111,
+        "g": 31,
+        "g_quarter": "下右",
+        "cell": "右中"
+      },
+      "title_JG": [
+        6068,
+        6094
+      ],
+      "plate_JG": [
+        6069,
+        6094
+      ],
+      "J": "巳",
+      "G": "巳",
+      "observed": "巳",
+      "positions": "12",
+      "layer": "贼",
+      "raw": "子巳",
+      "ground": {
+        "子": "未",
+        "巳": "子"
+      },
+      "ranks": {
+        "子": "季",
+        "巳": "仲"
+      },
+      "eligible": "巳",
+      "parity_first": "巳",
+      "rank_first": "巳",
+      "depth_after_parity": "巳"
+    },
+    {
+      "key": "己亥9",
+      "location": {
+        "j_title": 110,
+        "j": 111,
+        "g": 31,
+        "g_quarter": "下右",
+        "cell": "右下"
+      },
+      "title_JG": [
+        6068,
+        6094
+      ],
+      "plate_JG": [
+        6069,
+        6094
+      ],
+      "J": "未",
+      "G": "未",
+      "observed": "未",
+      "positions": "14",
+      "layer": "贼",
+      "raw": "亥未",
+      "ground": {
+        "亥": "未",
+        "未": "卯"
+      },
+      "ranks": {
+        "亥": "季",
+        "未": "仲"
+      },
+      "eligible": "亥未",
+      "parity_first": "未",
+      "rank_first": "未",
+      "depth_after_parity": "亥"
+    },
+    {
+      "key": "己亥11",
+      "location": {
+        "j_title": 110,
+        "j": 111,
+        "g": 31,
+        "g_quarter": "下右",
+        "cell": "左中"
+      },
+      "title_JG": [
+        6068,
+        6094
+      ],
+      "plate_JG": [
+        6069,
+        6094
+      ],
+      "J": "丑",
+      "G": "丑",
+      "observed": "丑",
+      "positions": "34",
+      "layer": "克",
+      "raw": "丑卯",
+      "ground": {
+        "丑": "亥",
+        "卯": "丑"
+      },
+      "ranks": {
+        "丑": "孟",
+        "卯": "季"
+      },
+      "eligible": "丑卯",
+      "parity_first": "丑",
+      "rank_first": "丑",
+      "depth_after_parity": "丑"
+    },
+    {
+      "key": "庚子3",
+      "location": {
+        "j_title": 112,
+        "j": 112,
+        "g": 31,
+        "g_quarter": "下左",
+        "cell": "右下"
+      },
+      "title_JG": [
+        6070,
+        6094
+      ],
+      "plate_JG": [
+        6070,
+        6094
+      ],
+      "J": "午",
+      "G": "午",
+      "observed": "午",
+      "positions": "13",
+      "layer": "克",
+      "raw": "午戌",
+      "ground": {
+        "午": "申",
+        "戌": "子"
+      },
+      "ranks": {
+        "午": "孟",
+        "戌": "仲"
+      },
+      "eligible": "午戌",
+      "parity_first": "午",
+      "rank_first": "午",
+      "depth_after_parity": "午"
+    },
+    {
+      "key": "庚子4",
+      "location": {
+        "j_title": 112,
+        "j": 112,
+        "g": 31,
+        "g_quarter": "下左",
+        "cell": "左上"
+      },
+      "title_JG": [
+        6070,
+        6094
+      ],
+      "plate_JG": [
+        6070,
+        6094
+      ],
+      "J": "午",
+      "G": "午",
+      "observed": "午",
+      "positions": "14",
+      "layer": "克",
+      "raw": "巳午",
+      "ground": {
+        "巳": "申",
+        "午": "酉"
+      },
+      "ranks": {
+        "巳": "孟",
+        "午": "仲"
+      },
+      "eligible": "午",
+      "parity_first": "午",
+      "rank_first": "巳",
+      "depth_after_parity": "午"
+    },
+    {
+      "key": "庚子6",
+      "location": {
+        "j_title": 112,
+        "j": 112,
+        "g": 31,
+        "g_quarter": "下左",
+        "cell": "左下"
+      },
+      "title_JG": [
+        6070,
+        6094
+      ],
+      "plate_JG": [
+        6070,
+        6094
+      ],
+      "J": "戌",
+      "G": "戌",
+      "observed": "戌",
+      "positions": "12",
+      "layer": "贼",
+      "raw": "卯戌",
+      "ground": {
+        "卯": "申",
+        "戌": "卯"
+      },
+      "ranks": {
+        "卯": "孟",
+        "戌": "仲"
+      },
+      "eligible": "戌",
+      "parity_first": "戌",
+      "rank_first": "卯",
+      "depth_after_parity": "戌"
+    },
+    {
+      "key": "庚子7",
+      "location": {
+        "j_title": 112,
+        "j": 113,
+        "g": 32,
+        "g_quarter": "上右",
+        "cell": "右上"
+      },
+      "title_JG": [
+        6070,
+        6094
+      ],
+      "plate_JG": [
+        6071,
+        6042
+      ],
+      "J": "寅",
+      "G": "寅",
+      "observed": "寅",
+      "positions": "13",
+      "layer": "贼",
+      "raw": "寅午",
+      "ground": {
+        "寅": "申",
+        "午": "子"
+      },
+      "ranks": {
+        "寅": "孟",
+        "午": "仲"
+      },
+      "eligible": "寅午",
+      "parity_first": "寅",
+      "rank_first": "寅",
+      "depth_after_parity": "寅"
+    },
+    {
+      "key": "庚子11",
+      "location": {
+        "j_title": 112,
+        "j": 113,
+        "g": 32,
+        "g_quarter": "上右",
+        "cell": "左中"
+      },
+      "title_JG": [
+        6070,
+        6094
+      ],
+      "plate_JG": [
+        6071,
+        6042
+      ],
+      "J": "辰",
+      "G": "辰",
+      "observed": "辰",
+      "positions": "24",
+      "layer": "贼",
+      "raw": "子辰",
+      "ground": {
+        "子": "戌",
+        "辰": "寅"
+      },
+      "ranks": {
+        "子": "季",
+        "辰": "孟"
+      },
+      "eligible": "子辰",
+      "parity_first": "辰",
+      "rank_first": "辰",
+      "depth_after_parity": "辰"
+    },
+    {
+      "key": "庚子12",
+      "location": {
+        "j_title": 112,
+        "j": 113,
+        "g": 32,
+        "g_quarter": "上右",
+        "cell": "左下"
+      },
+      "title_JG": [
+        6070,
+        6094
+      ],
+      "plate_JG": [
+        6071,
+        6042
+      ],
+      "J": "寅",
+      "G": "寅",
+      "observed": "寅",
+      "positions": "34",
+      "layer": "克",
+      "raw": "丑寅",
+      "ground": {
+        "丑": "子",
+        "寅": "丑"
+      },
+      "ranks": {
+        "丑": "仲",
+        "寅": "季"
+      },
+      "eligible": "寅",
+      "parity_first": "寅",
+      "rank_first": "丑",
+      "depth_after_parity": "寅"
+    },
+    {
+      "key": "辛丑5",
+      "location": {
+        "j_title": 114,
+        "j": 114,
+        "g": 32,
+        "g_quarter": "上左",
+        "cell": "左中"
+      },
+      "title_JG": [
+        6024,
+        6042
+      ],
+      "plate_JG": [
+        6024,
+        6042
+      ],
+      "J": "巳",
+      "G": "巳",
+      "observed": "巳",
+      "positions": "14",
+      "layer": "克",
+      "raw": "午巳",
+      "ground": {
+        "午": "戌",
+        "巳": "酉"
+      },
+      "ranks": {
+        "午": "季",
+        "巳": "仲"
+      },
+      "eligible": "巳",
+      "parity_first": "巳",
+      "rank_first": "巳",
+      "depth_after_parity": "巳"
+    },
+    {
+      "key": "辛丑9",
+      "location": {
+        "j_title": 114,
+        "j": 115,
+        "g": 32,
+        "g_quarter": "下右",
+        "cell": "右下"
+      },
+      "title_JG": [
+        6024,
+        6042
+      ],
+      "plate_JG": [
+        6025,
+        6042
+      ],
+      "J": "酉",
+      "G": "酉",
+      "observed": "酉",
+      "positions": "14",
+      "layer": "贼",
+      "raw": "寅酉",
+      "ground": {
+        "寅": "戌",
+        "酉": "巳"
+      },
+      "ranks": {
+        "寅": "季",
+        "酉": "孟"
+      },
+      "eligible": "酉",
+      "parity_first": "酉",
+      "rank_first": "酉",
+      "depth_after_parity": "酉"
+    },
+    {
+      "key": "壬寅2",
+      "location": {
+        "j_title": 116,
+        "j": 116,
+        "g": 32,
+        "g_quarter": "下左",
+        "cell": "右中"
+      },
+      "title_JG": [
+        6169,
+        6042
+      ],
+      "plate_JG": [
+        6169,
+        6042
+      ],
+      "J": "子",
+      "G": "子",
+      "observed": "子",
+      "positions": "34",
+      "layer": "贼",
+      "raw": "丑子",
+      "ground": {
+        "丑": "寅",
+        "子": "丑"
+      },
+      "ranks": {
+        "丑": "孟",
+        "子": "季"
+      },
+      "eligible": "子",
+      "parity_first": "子",
+      "rank_first": "丑",
+      "depth_after_parity": "子"
+    },
+    {
+      "key": "壬寅7",
+      "location": {
+        "j_title": 116,
+        "j": 117,
+        "g": 33,
+        "g_quarter": "上右",
+        "cell": "右上"
+      },
+      "title_JG": [
+        6169,
+        6042
+      ],
+      "plate_JG": [
+        6170,
+        6095
+      ],
+      "J": "寅",
+      "G": "寅",
+      "observed": "寅",
+      "positions": "14",
+      "layer": "贼",
+      "raw": "巳寅",
+      "ground": {
+        "巳": "亥",
+        "寅": "申"
+      },
+      "ranks": {
+        "巳": "孟",
+        "寅": "孟"
+      },
+      "eligible": "寅",
+      "parity_first": "寅",
+      "rank_first": "寅",
+      "depth_after_parity": "寅"
+    },
+    {
+      "key": "壬寅8",
+      "location": {
+        "j_title": 116,
+        "j": 117,
+        "g": 33,
+        "g_quarter": "上右",
+        "cell": "右中"
+      },
+      "title_JG": [
+        6169,
+        6042
+      ],
+      "plate_JG": [
+        6170,
+        6095
+      ],
+      "J": "子",
+      "G": "子",
+      "observed": "子",
+      "positions": "34",
+      "layer": "贼",
+      "raw": "未子",
+      "ground": {
+        "未": "寅",
+        "子": "未"
+      },
+      "ranks": {
+        "未": "孟",
+        "子": "季"
+      },
+      "eligible": "子",
+      "parity_first": "子",
+      "rank_first": "未",
+      "depth_after_parity": "子"
+    },
+    {
+      "key": "癸卯3",
+      "location": {
+        "j_title": 118,
+        "j": 118,
+        "g": 33,
+        "g_quarter": "上左",
+        "cell": "右下"
+      },
+      "title_JG": [
+        6072,
+        6095
+      ],
+      "plate_JG": [
+        6072,
+        6095
+      ],
+      "J": "丑",
+      "G": "丑",
+      "observed": "丑",
+      "positions": "34",
+      "layer": "贼",
+      "raw": "丑亥",
+      "ground": {
+        "丑": "卯",
+        "亥": "丑"
+      },
+      "ranks": {
+        "丑": "仲",
+        "亥": "季"
+      },
+      "eligible": "丑亥",
+      "parity_first": "丑",
+      "rank_first": "丑",
+      "depth_after_parity": "亥"
+    },
+    {
+      "key": "癸卯5",
+      "location": {
+        "j_title": 118,
+        "j": 118,
+        "g": 33,
+        "g_quarter": "上左",
+        "cell": "左中"
+      },
+      "title_JG": [
+        6072,
+        6095
+      ],
+      "plate_JG": [
+        6072,
+        6095
+      ],
+      "J": "未",
+      "G": "未",
+      "observed": "未",
+      "positions": "24",
+      "layer": "克",
+      "raw": "巳未",
+      "ground": {
+        "巳": "酉",
+        "未": "亥"
+      },
+      "ranks": {
+        "巳": "仲",
+        "未": "孟"
+      },
+      "eligible": "巳未",
+      "parity_first": "未",
+      "rank_first": "未",
+      "depth_after_parity": "未"
+    },
+    {
+      "key": "癸卯6",
+      "location": {
+        "j_title": 118,
+        "j": 118,
+        "g": 33,
+        "g_quarter": "上左",
+        "cell": "左下"
+      },
+      "title_JG": [
+        6072,
+        6095
+      ],
+      "plate_JG": [
+        6072,
+        6095
+      ],
+      "J": "卯",
+      "G": "卯",
+      "observed": "卯",
+      "positions": "23",
+      "layer": "贼",
+      "raw": "卯戌",
+      "ground": {
+        "卯": "申",
+        "戌": "卯"
+      },
+      "ranks": {
+        "卯": "孟",
+        "戌": "仲"
+      },
+      "eligible": "卯",
+      "parity_first": "卯",
+      "rank_first": "卯",
+      "depth_after_parity": "卯"
+    },
+    {
+      "key": "癸卯9",
+      "location": {
+        "j_title": 118,
+        "j": 119,
+        "g": 33,
+        "g_quarter": "下右",
+        "cell": "右下"
+      },
+      "title_JG": [
+        6072,
+        6095
+      ],
+      "plate_JG": [
+        6137,
+        6095
+      ],
+      "J": "酉",
+      "G": "酉",
+      "observed": "酉",
+      "positions": "1234",
+      "layer": "贼",
+      "raw": "巳酉未亥",
+      "ground": {
+        "巳": "丑",
+        "酉": "巳",
+        "未": "卯",
+        "亥": "未"
+      },
+      "ranks": {
+        "巳": "季",
+        "酉": "孟",
+        "未": "仲",
+        "亥": "季"
+      },
+      "eligible": "巳酉未亥",
+      "parity_first": "酉",
+      "rank_first": "酉",
+      "depth_after_parity": "酉"
+    },
+    {
+      "key": "甲辰2",
+      "location": {
+        "j_title": 120,
+        "j": 120,
+        "g": 33,
+        "g_quarter": "下左",
+        "cell": "右中"
+      },
+      "title_JG": [
+        6073,
+        6095
+      ],
+      "plate_JG": [
+        6073,
+        6095
+      ],
+      "J": "子",
+      "G": "子",
+      "observed": "子",
+      "positions": "12",
+      "layer": "贼",
+      "raw": "丑子",
+      "ground": {
+        "丑": "寅",
+        "子": "丑"
+      },
+      "ranks": {
+        "丑": "孟",
+        "子": "季"
+      },
+      "eligible": "子",
+      "parity_first": "子",
+      "rank_first": "丑",
+      "depth_after_parity": "子"
+    },
+    {
+      "key": "甲辰3",
+      "location": {
+        "j_title": 120,
+        "j": 120,
+        "g": 33,
+        "g_quarter": "下左",
+        "cell": "右下"
+      },
+      "title_JG": [
+        6073,
+        6095
+      ],
+      "plate_JG": [
+        6073,
+        6095
+      ],
+      "J": "戌",
+      "G": "戌",
+      "observed": "戌",
+      "positions": "23",
+      "layer": "克",
+      "raw": "戌寅",
+      "ground": {
+        "戌": "子",
+        "寅": "辰"
+      },
+      "ranks": {
+        "戌": "仲",
+        "寅": "季"
+      },
+      "eligible": "戌寅",
+      "parity_first": "戌",
+      "rank_first": "戌",
+      "depth_after_parity": "寅"
+    },
+    {
+      "key": "甲辰5",
+      "location": {
+        "j_title": 120,
+        "j": 120,
+        "g": 33,
+        "g_quarter": "下左",
+        "cell": "左中"
+      },
+      "title_JG": [
+        6073,
+        6095
+      ],
+      "plate_JG": [
+        6073,
+        6095
+      ],
+      "J": "戌",
+      "G": "戌",
+      "observed": "戌",
+      "positions": "13",
+      "layer": "贼",
+      "raw": "戌子",
+      "ground": {
+        "戌": "寅",
+        "子": "辰"
+      },
+      "ranks": {
+        "戌": "孟",
+        "子": "季"
+      },
+      "eligible": "戌子",
+      "parity_first": "戌",
+      "rank_first": "戌",
+      "depth_after_parity": "子"
+    },
+    {
+      "key": "甲辰6",
+      "location": {
+        "j_title": 120,
+        "j": 120,
+        "g": 33,
+        "g_quarter": "下左",
+        "cell": "左下"
+      },
+      "title_JG": [
+        6073,
+        6095
+      ],
+      "plate_JG": [
+        6073,
+        6095
+      ],
+      "J": "午",
+      "G": "午",
+      "observed": "午",
+      "positions": "34",
+      "layer": "贼",
+      "raw": "亥午",
+      "ground": {
+        "亥": "辰",
+        "午": "亥"
+      },
+      "ranks": {
+        "亥": "季",
+        "午": "孟"
+      },
+      "eligible": "午",
+      "parity_first": "午",
+      "rank_first": "午",
+      "depth_after_parity": "午"
+    },
+    {
+      "key": "甲辰8",
+      "location": {
+        "j_title": 120,
+        "j": 121,
+        "g": 34,
+        "g_quarter": "上右",
+        "cell": "右中"
+      },
+      "title_JG": [
+        6073,
+        6095
+      ],
+      "plate_JG": [
+        6074,
+        6096
+      ],
+      "J": "寅",
+      "G": "寅",
+      "observed": "寅",
+      "positions": "124",
+      "layer": "贼",
+      "raw": "未子寅",
+      "ground": {
+        "未": "寅",
+        "子": "未",
+        "寅": "酉"
+      },
+      "ranks": {
+        "未": "孟",
+        "子": "季",
+        "寅": "仲"
+      },
+      "eligible": "子寅",
+      "parity_first": "寅",
+      "rank_first": "未",
+      "depth_after_parity": "子"
+    },
+    {
+      "key": "甲辰11",
+      "location": {
+        "j_title": 120,
+        "j": 121,
+        "g": 34,
+        "g_quarter": "上右",
+        "cell": "左中"
+      },
+      "title_JG": [
+        6073,
+        6095
+      ],
+      "plate_JG": [
+        6074,
+        6096
+      ],
+      "J": "辰",
+      "G": "辰",
+      "observed": "辰",
+      "positions": "14",
+      "layer": "贼",
+      "raw": "辰申",
+      "ground": {
+        "辰": "寅",
+        "申": "午"
+      },
+      "ranks": {
+        "辰": "孟",
+        "申": "仲"
+      },
+      "eligible": "辰申",
+      "parity_first": "辰",
+      "rank_first": "辰",
+      "depth_after_parity": "辰"
+    },
+    {
+      "key": "乙巳7",
+      "location": {
+        "j_title": 122,
+        "j": 123,
+        "g": 34,
+        "g_quarter": "下右",
+        "cell": "右上"
+      },
+      "title_JG": [
+        6075,
+        6096
+      ],
+      "plate_JG": [
+        6076,
+        6096
+      ],
+      "J": "巳",
+      "G": "巳",
+      "observed": "巳",
+      "positions": "14",
+      "layer": "贼",
+      "raw": "戌巳",
+      "ground": {
+        "戌": "辰",
+        "巳": "亥"
+      },
+      "ranks": {
+        "戌": "季",
+        "巳": "孟"
+      },
+      "eligible": "巳",
+      "parity_first": "巳",
+      "rank_first": "巳",
+      "depth_after_parity": "巳"
+    },
+    {
+      "key": "乙巳10",
+      "location": {
+        "j_title": 122,
+        "j": 123,
+        "g": 34,
+        "g_quarter": "下右",
+        "cell": "左上"
+      },
+      "title_JG": [
+        6075,
+        6096
+      ],
+      "plate_JG": [
+        6076,
+        6096
+      ],
+      "J": "未",
+      "G": "未",
+      "observed": "未",
+      "positions": "13",
+      "layer": "贼",
+      "raw": "未申",
+      "ground": {
+        "未": "辰",
+        "申": "巳"
+      },
+      "ranks": {
+        "未": "季",
+        "申": "孟"
+      },
+      "eligible": "未",
+      "parity_first": "未",
+      "rank_first": "申",
+      "depth_after_parity": "未"
+    },
+    {
+      "key": "丙午6",
+      "location": {
+        "j_title": 124,
+        "j": 124,
+        "g": 34,
+        "g_quarter": "下左",
+        "cell": "左下"
+      },
+      "title_JG": [
+        6171,
+        6096
+      ],
+      "plate_JG": [
+        6171,
+        6096
+      ],
+      "J": "子",
+      "G": "子",
+      "observed": "子",
+      "positions": "12",
+      "layer": "克",
+      "raw": "子未",
+      "ground": {
+        "子": "巳",
+        "未": "子"
+      },
+      "ranks": {
+        "子": "孟",
+        "未": "仲"
+      },
+      "eligible": "子",
+      "parity_first": "子",
+      "rank_first": "子",
+      "depth_after_parity": "子"
+    },
+    {
+      "key": "丙午7",
+      "location": {
+        "j_title": 124,
+        "j": 125,
+        "g": 35,
+        "g_quarter": "上右",
+        "cell": "右上"
+      },
+      "title_JG": [
+        6171,
+        6096
+      ],
+      "plate_JG": [
+        6172,
+        6043
+      ],
+      "J": "午",
+      "G": "午",
+      "observed": "午",
+      "positions": "24",
+      "layer": "贼",
+      "raw": "巳午",
+      "ground": {
+        "巳": "亥",
+        "午": "子"
+      },
+      "ranks": {
+        "巳": "孟",
+        "午": "仲"
+      },
+      "eligible": "午",
+      "parity_first": "午",
+      "rank_first": "巳",
+      "depth_after_parity": "午"
+    },
+    {
+      "key": "丙午8",
+      "location": {
+        "j_title": 124,
+        "j": 125,
+        "g": 35,
+        "g_quarter": "上右",
+        "cell": "右中"
+      },
+      "title_JG": [
+        6171,
+        6096
+      ],
+      "plate_JG": [
+        6172,
+        6043
+      ],
+      "J": "辰",
+      "G": "辰",
+      "observed": "辰",
+      "positions": "234",
+      "layer": "克",
+      "raw": "卯亥辰",
+      "ground": {
+        "卯": "戌",
+        "亥": "午",
+        "辰": "亥"
+      },
+      "ranks": {
+        "卯": "季",
+        "亥": "仲",
+        "辰": "孟"
+      },
+      "eligible": "辰",
+      "parity_first": "辰",
+      "rank_first": "辰",
+      "depth_after_parity": "辰"
+    },
+    {
+      "key": "丙午10",
+      "location": {
+        "j_title": 124,
+        "j": 125,
+        "g": 35,
+        "g_quarter": "上右",
+        "cell": "左上"
+      },
+      "title_JG": [
+        6171,
+        6096
+      ],
+      "plate_JG": [
+        6172,
+        6043
+      ],
+      "J": "申",
+      "G": "申",
+      "observed": "申",
+      "positions": "13",
+      "layer": "贼",
+      "raw": "申酉",
+      "ground": {
+        "申": "巳",
+        "酉": "午"
+      },
+      "ranks": {
+        "申": "孟",
+        "酉": "仲"
+      },
+      "eligible": "申",
+      "parity_first": "申",
+      "rank_first": "申",
+      "depth_after_parity": "申"
+    },
+    {
+      "key": "丁未6",
+      "location": {
+        "j_title": 126,
+        "j": 126,
+        "g": 35,
+        "g_quarter": "上左",
+        "cell": "左下"
+      },
+      "title_JG": [
+        6026,
+        6043
+      ],
+      "plate_JG": [
+        6026,
+        6043
+      ],
+      "J": "酉",
+      "G": "酉",
+      "observed": "酉",
+      "positions": "234",
+      "layer": "克",
+      "raw": "酉寅酉",
+      "ground": {
+        "酉": "寅",
+        "寅": "未"
+      },
+      "ranks": {
+        "酉": "孟",
+        "寅": "季"
+      },
+      "eligible": "酉",
+      "parity_first": "酉",
+      "rank_first": "酉",
+      "depth_after_parity": "酉"
+    },
+    {
+      "key": "丁未8",
+      "location": {
+        "j_title": 126,
+        "j": 127,
+        "g": 35,
+        "g_quarter": "下右",
+        "cell": "右中"
+      },
+      "title_JG": [
+        6026,
+        6043
+      ],
+      "plate_JG": [
+        6027,
+        6043
+      ],
+      "J": "巳",
+      "G": "巳",
+      "observed": "巳",
+      "positions": "234",
+      "layer": "贼",
+      "raw": "巳子巳",
+      "ground": {
+        "巳": "子",
+        "子": "未"
+      },
+      "ranks": {
+        "巳": "仲",
+        "子": "季"
+      },
+      "eligible": "巳",
+      "parity_first": "巳",
+      "rank_first": "巳",
+      "depth_after_parity": "巳"
+    },
+    {
+      "key": "戊申4",
+      "location": {
+        "j_title": 128,
+        "j": 128,
+        "g": 35,
+        "g_quarter": "下左",
+        "cell": "左上"
+      },
+      "title_JG": [
+        6138,
+        6043
+      ],
+      "plate_JG": [
+        6138,
+        6043
+      ],
+      "J": "寅",
+      "G": "寅",
+      "observed": "寅",
+      "positions": "13",
+      "layer": "克",
+      "raw": "寅巳",
+      "ground": {
+        "寅": "巳",
+        "巳": "申"
+      },
+      "ranks": {
+        "寅": "孟",
+        "巳": "孟"
+      },
+      "eligible": "寅",
+      "parity_first": "寅",
+      "rank_first": "寅",
+      "depth_after_parity": "寅"
+    },
+    {
+      "key": "戊申6",
+      "location": {
+        "j_title": 128,
+        "j": 128,
+        "g": 35,
+        "g_quarter": "下左",
+        "cell": "左下"
+      },
+      "title_JG": [
+        6138,
+        6043
+      ],
+      "plate_JG": [
+        6138,
+        6043
+      ],
+      "J": "子",
+      "G": "子",
+      "observed": "子",
+      "positions": "134",
+      "layer": "贼",
+      "raw": "子卯戌",
+      "ground": {
+        "子": "巳",
+        "卯": "申",
+        "戌": "卯"
+      },
+      "ranks": {
+        "子": "孟",
+        "卯": "孟",
+        "戌": "仲"
+      },
+      "eligible": "子戌",
+      "parity_first": "子",
+      "rank_first": "子",
+      "depth_after_parity": "子"
+    },
+    {
+      "key": "戊申7",
+      "location": {
+        "j_title": 128,
+        "j": 129,
+        "g": 36,
+        "g_quarter": "上右",
+        "cell": "右上"
+      },
+      "title_JG": [
+        6138,
+        6043
+      ],
+      "plate_JG": [
+        6173,
+        6097
+      ],
+      "J": "寅",
+      "G": "寅",
+      "observed": "寅",
+      "positions": "123",
+      "layer": "贼",
+      "raw": "亥巳寅",
+      "ground": {
+        "亥": "巳",
+        "巳": "亥",
+        "寅": "申"
+      },
+      "ranks": {
+        "亥": "孟",
+        "巳": "孟",
+        "寅": "孟"
+      },
+      "eligible": "寅",
+      "parity_first": "寅",
+      "rank_first": "寅",
+      "depth_after_parity": "寅"
+    },
+    {
+      "key": "己酉5",
+      "location": {
+        "j_title": 130,
+        "j": 130,
+        "g": 36,
+        "g_quarter": "上左",
+        "cell": "左中"
+      },
+      "title_JG": [
+        6077,
+        6097
+      ],
+      "plate_JG": [
+        6077,
+        6097
+      ],
+      "J": "巳",
+      "G": "巳",
+      "observed": "巳",
+      "positions": "13",
+      "layer": "克",
+      "raw": "卯巳",
+      "ground": {
+        "卯": "未",
+        "巳": "酉"
+      },
+      "ranks": {
+        "卯": "季",
+        "巳": "仲"
+      },
+      "eligible": "卯巳",
+      "parity_first": "巳",
+      "rank_first": "巳",
+      "depth_after_parity": "卯"
+    },
+    {
+      "key": "己酉8",
+      "location": {
+        "j_title": 130,
+        "j": 131,
+        "g": 36,
+        "g_quarter": "下右",
+        "cell": "右中"
+      },
+      "title_JG": [
+        6077,
+        6097
+      ],
+      "plate_JG": [
+        6139,
+        6097
+      ],
+      "J": "未",
+      "G": "未",
+      "observed": "未",
+      "positions": "1234",
+      "layer": "贼",
+      "raw": "子巳寅未",
+      "ground": {
+        "子": "未",
+        "巳": "子",
+        "寅": "酉",
+        "未": "寅"
+      },
+      "ranks": {
+        "子": "季",
+        "巳": "仲",
+        "寅": "仲",
+        "未": "孟"
+      },
+      "eligible": "巳未",
+      "parity_first": "未",
+      "rank_first": "未",
+      "depth_after_parity": "未"
+    },
+    {
+      "key": "庚戌6",
+      "location": {
+        "j_title": 132,
+        "j": 132,
+        "g": 36,
+        "g_quarter": "下左",
+        "cell": "左下"
+      },
+      "title_JG": [
+        6140,
+        6097
+      ],
+      "plate_JG": [
+        6140,
+        6097
+      ],
+      "J": "戌",
+      "G": "戌",
+      "observed": "戌",
+      "positions": "12",
+      "layer": "贼",
+      "raw": "卯戌",
+      "ground": {
+        "卯": "申",
+        "戌": "卯"
+      },
+      "ranks": {
+        "卯": "孟",
+        "戌": "仲"
+      },
+      "eligible": "戌",
+      "parity_first": "戌",
+      "rank_first": "卯",
+      "depth_after_parity": "戌"
+    },
+    {
+      "key": "庚戌8",
+      "location": {
+        "j_title": 132,
+        "j": 133,
+        "g": 37,
+        "g_quarter": "上右",
+        "cell": "右中"
+      },
+      "title_JG": [
+        6140,
+        6097
+      ],
+      "plate_JG": [
+        6141,
+        6044
+      ],
+      "J": "申",
+      "G": "申",
+      "observed": "申",
+      "positions": "34",
+      "layer": "克",
+      "raw": "卯申",
+      "ground": {
+        "卯": "戌",
+        "申": "卯"
+      },
+      "ranks": {
+        "卯": "季",
+        "申": "仲"
+      },
+      "eligible": "申",
+      "parity_first": "申",
+      "rank_first": "申",
+      "depth_after_parity": "申"
+    },
+    {
+      "key": "庚戌9",
+      "location": {
+        "j_title": 132,
+        "j": 133,
+        "g": 37,
+        "g_quarter": "上右",
+        "cell": "右下"
+      },
+      "title_JG": [
+        6140,
+        6097
+      ],
+      "plate_JG": [
+        6141,
+        6044
+      ],
+      "J": "辰",
+      "G": "辰",
+      "observed": "辰",
+      "positions": "23",
+      "layer": "克",
+      "raw": "辰寅",
+      "ground": {
+        "辰": "子",
+        "寅": "戌"
+      },
+      "ranks": {
+        "辰": "仲",
+        "寅": "季"
+      },
+      "eligible": "辰寅",
+      "parity_first": "辰",
+      "rank_first": "辰",
+      "depth_after_parity": "辰寅"
+    },
+    {
+      "key": "辛亥5",
+      "location": {
+        "j_title": 134,
+        "j": 134,
+        "g": 37,
+        "g_quarter": "上左",
+        "cell": "左中"
+      },
+      "title_JG": [
+        6028,
+        6044
+      ],
+      "plate_JG": [
+        6028,
+        6044
+      ],
+      "J": "未",
+      "G": "未",
+      "observed": "未",
+      "positions": "134",
+      "layer": "克",
+      "raw": "午未卯",
+      "ground": {
+        "午": "戌",
+        "未": "亥",
+        "卯": "未"
+      },
+      "ranks": {
+        "午": "季",
+        "未": "孟",
+        "卯": "季"
+      },
+      "eligible": "未卯",
+      "parity_first": "未",
+      "rank_first": "未",
+      "depth_after_parity": "未卯"
+    },
+    {
+      "key": "辛亥9",
+      "location": {
+        "j_title": 134,
+        "j": 135,
+        "g": 37,
+        "g_quarter": "下右",
+        "cell": "右下"
+      },
+      "title_JG": [
+        6028,
+        6044
+      ],
+      "plate_JG": [
+        6029,
+        6044
+      ],
+      "J": "未",
+      "G": "未",
+      "observed": "未",
+      "positions": "14",
+      "layer": "贼",
+      "raw": "寅未",
+      "ground": {
+        "寅": "戌",
+        "未": "卯"
+      },
+      "ranks": {
+        "寅": "季",
+        "未": "仲"
+      },
+      "eligible": "未",
+      "parity_first": "未",
+      "rank_first": "未",
+      "depth_after_parity": "未"
+    },
+    {
+      "key": "辛亥11",
+      "location": {
+        "j_title": 134,
+        "j": 135,
+        "g": 37,
+        "g_quarter": "下右",
+        "cell": "左中"
+      },
+      "title_JG": [
+        6028,
+        6044
+      ],
+      "plate_JG": [
+        6029,
+        6044
+      ],
+      "J": "丑",
+      "G": "丑",
+      "observed": "丑",
+      "positions": "34",
+      "layer": "克",
+      "raw": "丑卯",
+      "ground": {
+        "丑": "亥",
+        "卯": "丑"
+      },
+      "ranks": {
+        "丑": "孟",
+        "卯": "季"
+      },
+      "eligible": "丑卯",
+      "parity_first": "丑",
+      "rank_first": "丑",
+      "depth_after_parity": "丑"
+    },
+    {
+      "key": "壬子4",
+      "location": {
+        "j_title": 136,
+        "j": 136,
+        "g": 37,
+        "g_quarter": "下左",
+        "cell": "左上"
+      },
+      "title_JG": [
+        6078,
+        6044
+      ],
+      "plate_JG": [
+        6078,
+        6044
+      ],
+      "J": "午",
+      "G": "午",
+      "observed": "午",
+      "positions": "24",
+      "layer": "克",
+      "raw": "巳午",
+      "ground": {
+        "巳": "申",
+        "午": "酉"
+      },
+      "ranks": {
+        "巳": "孟",
+        "午": "仲"
+      },
+      "eligible": "午",
+      "parity_first": "午",
+      "rank_first": "巳",
+      "depth_after_parity": "午"
+    },
+    {
+      "key": "壬子5",
+      "location": {
+        "j_title": 136,
+        "j": 136,
+        "g": 37,
+        "g_quarter": "下左",
+        "cell": "左中"
+      },
+      "title_JG": [
+        6078,
+        6044
+      ],
+      "plate_JG": [
+        6078,
+        6044
+      ],
+      "J": "未",
+      "G": "未",
+      "observed": "未",
+      "positions": "12",
+      "layer": "克",
+      "raw": "未卯",
+      "ground": {
+        "未": "亥",
+        "卯": "未"
+      },
+      "ranks": {
+        "未": "孟",
+        "卯": "季"
+      },
+      "eligible": "未卯",
+      "parity_first": "未",
+      "rank_first": "未",
+      "depth_after_parity": "未卯"
+    },
+    {
+      "key": "壬子7",
+      "location": {
+        "j_title": 136,
+        "j": 137,
+        "g": 38,
+        "g_quarter": "上右",
+        "cell": "右上"
+      },
+      "title_JG": [
+        6078,
+        6044
+      ],
+      "plate_JG": [
+        6174,
+        6144
+      ],
+      "J": "□",
+      "G": "午",
+      "observed": "午",
+      "positions": "13",
+      "layer": "贼",
+      "raw": "巳午",
+      "ground": {
+        "巳": "亥",
+        "午": "子"
+      },
+      "ranks": {
+        "巳": "孟",
+        "午": "仲"
+      },
+      "eligible": "午",
+      "parity_first": "午",
+      "rank_first": "巳",
+      "depth_after_parity": "午"
+    },
+    {
+      "key": "壬子12",
+      "location": {
+        "j_title": 136,
+        "j": 137,
+        "g": 38,
+        "g_quarter": "上右",
+        "cell": "左下"
+      },
+      "title_JG": [
+        6078,
+        6044
+      ],
+      "plate_JG": [
+        6174,
+        6144
+      ],
+      "J": "寅",
+      "G": "寅",
+      "observed": "寅",
+      "positions": "234",
+      "layer": "克",
+      "raw": "丑丑寅",
+      "ground": {
+        "丑": "子",
+        "寅": "丑"
+      },
+      "ranks": {
+        "丑": "仲",
+        "寅": "季"
+      },
+      "eligible": "寅",
+      "parity_first": "寅",
+      "rank_first": "丑",
+      "depth_after_parity": "寅"
+    },
+    {
+      "key": "癸丑9",
+      "location": {
+        "j_title": 138,
+        "j": 139,
+        "g": 38,
+        "g_quarter": "下右",
+        "cell": "右下"
+      },
+      "title_JG": [
+        6142,
+        6144
+      ],
+      "plate_JG": [
+        6143,
+        6144
+      ],
+      "J": "酉",
+      "G": "酉",
+      "observed": "酉",
+      "positions": "124",
+      "layer": "贼",
+      "raw": "巳酉酉",
+      "ground": {
+        "巳": "丑",
+        "酉": "巳"
+      },
+      "ranks": {
+        "巳": "季",
+        "酉": "孟"
+      },
+      "eligible": "巳酉",
+      "parity_first": "酉",
+      "rank_first": "酉",
+      "depth_after_parity": "酉"
+    },
+    {
+      "key": "甲寅2",
+      "location": {
+        "j_title": 140,
+        "j": 140,
+        "g": 38,
+        "g_quarter": "下左",
+        "cell": "右中"
+      },
+      "title_JG": [
+        6175,
+        6144
+      ],
+      "plate_JG": [
+        6175,
+        6144
+      ],
+      "J": "子",
+      "G": "子",
+      "observed": "子",
+      "positions": "1234",
+      "layer": "贼",
+      "raw": "丑子丑子",
+      "ground": {
+        "丑": "寅",
+        "子": "丑"
+      },
+      "ranks": {
+        "丑": "孟",
+        "子": "季"
+      },
+      "eligible": "子",
+      "parity_first": "子",
+      "rank_first": "丑",
+      "depth_after_parity": "子"
+    },
+    {
+      "key": "甲寅8",
+      "location": {
+        "j_title": 140,
+        "j": 141,
+        "g": 39,
+        "g_quarter": "上右",
+        "cell": "右中"
+      },
+      "title_JG": [
+        6175,
+        6144
+      ],
+      "plate_JG": [
+        6176,
+        6098
+      ],
+      "J": "子",
+      "G": "子",
+      "observed": "子",
+      "positions": "1234",
+      "layer": "贼",
+      "raw": "未子未子",
+      "ground": {
+        "未": "寅",
+        "子": "未"
+      },
+      "ranks": {
+        "未": "孟",
+        "子": "季"
+      },
+      "eligible": "子",
+      "parity_first": "子",
+      "rank_first": "未",
+      "depth_after_parity": "子"
+    },
+    {
+      "key": "乙卯3",
+      "location": {
+        "j_title": 142,
+        "j": 142,
+        "g": 39,
+        "g_quarter": "上左",
+        "cell": "右下"
+      },
+      "title_JG": [
+        6079,
+        6098
+      ],
+      "plate_JG": [
+        6079,
+        6098
+      ],
+      "J": "丑",
+      "G": "丑",
+      "observed": "丑",
+      "positions": "34",
+      "layer": "贼",
+      "raw": "丑亥",
+      "ground": {
+        "丑": "卯",
+        "亥": "丑"
+      },
+      "ranks": {
+        "丑": "仲",
+        "亥": "季"
+      },
+      "eligible": "丑亥",
+      "parity_first": "丑",
+      "rank_first": "丑",
+      "depth_after_parity": "亥"
+    },
+    {
+      "key": "乙卯6",
+      "location": {
+        "j_title": 142,
+        "j": 142,
+        "g": 39,
+        "g_quarter": "上左",
+        "cell": "左下"
+      },
+      "title_JG": [
+        6079,
+        6098
+      ],
+      "plate_JG": [
+        6079,
+        6098
+      ],
+      "J": "戌",
+      "G": "戌",
+      "observed": "戌",
+      "positions": "23",
+      "layer": "贼",
+      "raw": "午戌",
+      "ground": {
+        "午": "亥",
+        "戌": "卯"
+      },
+      "ranks": {
+        "午": "孟",
+        "戌": "仲"
+      },
+      "eligible": "午戌",
+      "parity_first": "午",
+      "rank_first": "午",
+      "depth_after_parity": "午"
+    },
+    {
+      "key": "乙卯7",
+      "location": {
+        "j_title": 142,
+        "j": 143,
+        "g": 39,
+        "g_quarter": "下右",
+        "cell": "右上"
+      },
+      "title_JG": [
+        6079,
+        6098
+      ],
+      "plate_JG": [
+        6080,
+        6098
+      ],
+      "J": "卯",
+      "G": "卯",
+      "observed": "卯",
+      "positions": "14",
+      "layer": "贼",
+      "raw": "戌卯",
+      "ground": {
+        "戌": "辰",
+        "卯": "酉"
+      },
+      "ranks": {
+        "戌": "季",
+        "卯": "仲"
+      },
+      "eligible": "卯",
+      "parity_first": "卯",
+      "rank_first": "卯",
+      "depth_after_parity": "卯"
+    },
+    {
+      "key": "乙卯9",
+      "location": {
+        "j_title": 142,
+        "j": 143,
+        "g": 39,
+        "g_quarter": "下右",
+        "cell": "右下"
+      },
+      "title_JG": [
+        6079,
+        6098
+      ],
+      "plate_JG": [
+        6080,
+        6098
+      ],
+      "J": "未",
+      "G": "未",
+      "observed": "未",
+      "positions": "34",
+      "layer": "贼",
+      "raw": "未亥",
+      "ground": {
+        "未": "卯",
+        "亥": "未"
+      },
+      "ranks": {
+        "未": "仲",
+        "亥": "季"
+      },
+      "eligible": "未亥",
+      "parity_first": "未",
+      "rank_first": "未",
+      "depth_after_parity": "亥"
+    },
+    {
+      "key": "乙卯10",
+      "location": {
+        "j_title": 142,
+        "j": 143,
+        "g": 39,
+        "g_quarter": "下右",
+        "cell": "左上"
+      },
+      "title_JG": [
+        6079,
+        6098
+      ],
+      "plate_JG": [
+        6080,
+        6098
+      ],
+      "J": "酉",
+      "G": "酉",
+      "observed": "酉",
+      "positions": "14",
+      "layer": "贼",
+      "raw": "未酉",
+      "ground": {
+        "未": "辰",
+        "酉": "午"
+      },
+      "ranks": {
+        "未": "季",
+        "酉": "仲"
+      },
+      "eligible": "未酉",
+      "parity_first": "酉",
+      "rank_first": "酉",
+      "depth_after_parity": "酉"
+    },
+    {
+      "key": "丙辰6",
+      "location": {
+        "j_title": 144,
+        "j": 144,
+        "g": 39,
+        "g_quarter": "下左",
+        "cell": "左下"
+      },
+      "title_JG": [
+        6081,
+        6098
+      ],
+      "plate_JG": [
+        6081,
+        6098
+      ],
+      "J": "午",
+      "G": "午",
+      "observed": "午",
+      "positions": "34",
+      "layer": "贼",
+      "raw": "亥午",
+      "ground": {
+        "亥": "辰",
+        "午": "亥"
+      },
+      "ranks": {
+        "亥": "季",
+        "午": "孟"
+      },
+      "eligible": "午",
+      "parity_first": "午",
+      "rank_first": "午",
+      "depth_after_parity": "午"
+    },
+    {
+      "key": "丁巳6",
+      "location": {
+        "j_title": 146,
+        "j": 146,
+        "g": 40,
+        "g_quarter": "上左",
+        "cell": "左下"
+      },
+      "title_JG": [
+        6082,
+        6099
+      ],
+      "plate_JG": [
+        6082,
+        6099
+      ],
+      "J": "酉",
+      "G": "酉",
+      "observed": "酉",
+      "positions": "234",
+      "layer": "克",
+      "raw": "酉子未",
+      "ground": {
+        "酉": "寅",
+        "子": "巳",
+        "未": "子"
+      },
+      "ranks": {
+        "酉": "孟",
+        "子": "孟",
+        "未": "仲"
+      },
+      "eligible": "酉未",
+      "parity_first": "酉",
+      "rank_first": "酉",
+      "depth_after_parity": "酉"
+    },
+    {
+      "key": "戊午7",
+      "location": {
+        "j_title": 148,
+        "j": 149,
+        "g": 41,
+        "g_quarter": "上右",
+        "cell": "右上"
+      },
+      "title_JG": [
+        6084,
+        6099
+      ],
+      "plate_JG": [
+        6177,
+        6181
+      ],
+      "J": "午",
+      "G": "午",
+      "observed": "午",
+      "positions": "124",
+      "layer": "贼",
+      "raw": "亥巳午",
+      "ground": {
+        "亥": "巳",
+        "巳": "亥",
+        "午": "子"
+      },
+      "ranks": {
+        "亥": "孟",
+        "巳": "孟",
+        "午": "仲"
+      },
+      "eligible": "午",
+      "parity_first": "午",
+      "rank_first": "亥巳",
+      "depth_after_parity": "午"
+    },
+    {
+      "key": "戊午8",
+      "location": {
+        "j_title": 148,
+        "j": 149,
+        "g": 41,
+        "g_quarter": "上右",
+        "cell": "右中"
+      },
+      "title_JG": [
+        6084,
+        6099
+      ],
+      "plate_JG": [
+        6177,
+        6181
+      ],
+      "J": "辰",
+      "G": "辰",
+      "observed": "辰",
+      "positions": "234",
+      "layer": "克",
+      "raw": "卯亥辰",
+      "ground": {
+        "卯": "戌",
+        "亥": "午",
+        "辰": "亥"
+      },
+      "ranks": {
+        "卯": "季",
+        "亥": "仲",
+        "辰": "孟"
+      },
+      "eligible": "辰",
+      "parity_first": "辰",
+      "rank_first": "辰",
+      "depth_after_parity": "辰"
+    },
+    {
+      "key": "己未6",
+      "location": {
+        "j_title": 150,
+        "j": 150,
+        "g": 41,
+        "g_quarter": "上左",
+        "cell": "左下"
+      },
+      "title_JG": [
+        6178,
+        6181
+      ],
+      "plate_JG": [
+        6178,
+        6181
+      ],
+      "J": "酉",
+      "G": "酉",
+      "observed": "酉",
+      "positions": "1234",
+      "layer": "克",
+      "raw": "寅酉寅酉",
+      "ground": {
+        "寅": "未",
+        "酉": "寅"
+      },
+      "ranks": {
+        "寅": "季",
+        "酉": "孟"
+      },
+      "eligible": "酉",
+      "parity_first": "酉",
+      "rank_first": "酉",
+      "depth_after_parity": "酉"
+    },
+    {
+      "key": "己未8",
+      "location": {
+        "j_title": 150,
+        "j": 151,
+        "g": 41,
+        "g_quarter": "下右",
+        "cell": "右中"
+      },
+      "title_JG": [
+        6178,
+        6181
+      ],
+      "plate_JG": [
+        6179,
+        6181
+      ],
+      "J": "巳",
+      "G": "巳",
+      "observed": "巳",
+      "positions": "1234",
+      "layer": "贼",
+      "raw": "子巳子巳",
+      "ground": {
+        "子": "未",
+        "巳": "子"
+      },
+      "ranks": {
+        "子": "季",
+        "巳": "仲"
+      },
+      "eligible": "巳",
+      "parity_first": "巳",
+      "rank_first": "巳",
+      "depth_after_parity": "巳"
+    },
+    {
+      "key": "庚申6",
+      "location": {
+        "j_title": 152,
+        "j": 152,
+        "g": 41,
+        "g_quarter": "下左",
+        "cell": "左下"
+      },
+      "title_JG": [
+        6180,
+        6181
+      ],
+      "plate_JG": [
+        6180,
+        6181
+      ],
+      "J": "戌",
+      "G": "戌",
+      "observed": "戌",
+      "positions": "1234",
+      "layer": "贼",
+      "raw": "卯戌卯戌",
+      "ground": {
+        "卯": "申",
+        "戌": "卯"
+      },
+      "ranks": {
+        "卯": "孟",
+        "戌": "仲"
+      },
+      "eligible": "戌",
+      "parity_first": "戌",
+      "rank_first": "卯",
+      "depth_after_parity": "戌"
+    },
+    {
+      "key": "辛酉5",
+      "location": {
+        "j_title": 154,
+        "j": 154,
+        "g": 42,
+        "g_quarter": "上左",
+        "cell": "左中"
+      },
+      "title_JG": [
+        6030,
+        6045
+      ],
+      "plate_JG": [
+        6030,
+        6045
+      ],
+      "J": "巳",
+      "G": "巳",
+      "observed": "巳",
+      "positions": "13",
+      "layer": "克",
+      "raw": "午巳",
+      "ground": {
+        "午": "戌",
+        "巳": "酉"
+      },
+      "ranks": {
+        "午": "季",
+        "巳": "仲"
+      },
+      "eligible": "巳",
+      "parity_first": "巳",
+      "rank_first": "巳",
+      "depth_after_parity": "巳"
+    },
+    {
+      "key": "辛酉8",
+      "location": {
+        "j_title": 154,
+        "j": 155,
+        "g": 42,
+        "g_quarter": "下右",
+        "cell": "右中"
+      },
+      "title_JG": [
+        6030,
+        6045
+      ],
+      "plate_JG": [
+        6031,
+        6045
+      ],
+      "J": "未",
+      "G": "未",
+      "observed": "未",
+      "positions": "134",
+      "layer": "贼",
+      "raw": "卯寅未",
+      "ground": {
+        "卯": "戌",
+        "寅": "酉",
+        "未": "寅"
+      },
+      "ranks": {
+        "卯": "季",
+        "寅": "仲",
+        "未": "孟"
+      },
+      "eligible": "卯未",
+      "parity_first": "未",
+      "rank_first": "未",
+      "depth_after_parity": "未"
+    },
+    {
+      "key": "壬戌5",
+      "location": {
+        "j_title": 156,
+        "j": 156,
+        "g": 42,
+        "g_quarter": "下左",
+        "cell": "左中"
+      },
+      "title_JG": [
+        6085,
+        6045
+      ],
+      "plate_JG": [
+        6085,
+        6045
+      ],
+      "J": "未",
+      "G": "未",
+      "observed": "未",
+      "positions": "12",
+      "layer": "克",
+      "raw": "未卯",
+      "ground": {
+        "未": "亥",
+        "卯": "未"
+      },
+      "ranks": {
+        "未": "孟",
+        "卯": "季"
+      },
+      "eligible": "未卯",
+      "parity_first": "未",
+      "rank_first": "未",
+      "depth_after_parity": "未卯"
+    },
+    {
+      "key": "壬戌8",
+      "location": {
+        "j_title": 156,
+        "j": 157,
+        "g": 43,
+        "g_quarter": "上右",
+        "cell": "右中"
+      },
+      "title_JG": [
+        6085,
+        6045
+      ],
+      "plate_JG": [
+        6145,
+        6100
+      ],
+      "J": "辰",
+      "G": "辰",
+      "observed": "辰",
+      "positions": "134",
+      "layer": "克",
+      "raw": "辰卯申",
+      "ground": {
+        "辰": "亥",
+        "卯": "戌",
+        "申": "卯"
+      },
+      "ranks": {
+        "辰": "孟",
+        "卯": "季",
+        "申": "仲"
+      },
+      "eligible": "辰申",
+      "parity_first": "辰",
+      "rank_first": "辰",
+      "depth_after_parity": "辰"
+    },
+    {
+      "key": "癸亥4",
+      "location": {
+        "j_title": 158,
+        "j": 158,
+        "g": 43,
+        "g_quarter": "上左",
+        "cell": "左上"
+      },
+      "title_JG": [
+        6086,
+        6100
+      ],
+      "plate_JG": [
+        6086,
+        6100
+      ],
+      "J": "巳",
+      "G": "巳",
+      "observed": "巳",
+      "positions": "14",
+      "layer": "克",
+      "raw": "戌巳",
+      "ground": {
+        "戌": "丑",
+        "巳": "申"
+      },
+      "ranks": {
+        "戌": "季",
+        "巳": "孟"
+      },
+      "eligible": "巳",
+      "parity_first": "巳",
+      "rank_first": "巳",
+      "depth_after_parity": "巳"
+    },
+    {
+      "key": "癸亥5",
+      "location": {
+        "j_title": 158,
+        "j": 158,
+        "g": 43,
+        "g_quarter": "上左",
+        "cell": "左中"
+      },
+      "title_JG": [
+        6086,
+        6100
+      ],
+      "plate_JG": [
+        6086,
+        6100
+      ],
+      "J": "未",
+      "G": "未",
+      "observed": "未",
+      "positions": "234",
+      "layer": "克",
+      "raw": "巳未卯",
+      "ground": {
+        "巳": "酉",
+        "未": "亥",
+        "卯": "未"
+      },
+      "ranks": {
+        "巳": "仲",
+        "未": "孟",
+        "卯": "季"
+      },
+      "eligible": "巳未卯",
+      "parity_first": "未",
+      "rank_first": "未",
+      "depth_after_parity": "未卯"
+    },
+    {
+      "key": "癸亥6",
+      "location": {
+        "j_title": 158,
+        "j": 158,
+        "g": 43,
+        "g_quarter": "上左",
+        "cell": "左下"
+      },
+      "title_JG": [
+        6086,
+        6100
+      ],
+      "plate_JG": [
+        6086,
+        6100
+      ],
+      "J": "卯",
+      "G": "卯",
+      "observed": "卯",
+      "positions": "23",
+      "layer": "贼",
+      "raw": "卯午",
+      "ground": {
+        "卯": "申",
+        "午": "亥"
+      },
+      "ranks": {
+        "卯": "孟",
+        "午": "孟"
+      },
+      "eligible": "卯",
+      "parity_first": "卯",
+      "rank_first": "卯",
+      "depth_after_parity": "卯"
+    },
+    {
+      "key": "癸亥9",
+      "location": {
+        "j_title": 158,
+        "j": 159,
+        "g": 43,
+        "g_quarter": "下右",
+        "cell": "右下"
+      },
+      "title_JG": [
+        6086,
+        6100
+      ],
+      "plate_JG": [
+        6146,
+        6100
+      ],
+      "J": "酉",
+      "G": "酉",
+      "observed": "酉",
+      "positions": "124",
+      "layer": "贼",
+      "raw": "巳酉未",
+      "ground": {
+        "巳": "丑",
+        "酉": "巳",
+        "未": "卯"
+      },
+      "ranks": {
+        "巳": "季",
+        "酉": "孟",
+        "未": "仲"
+      },
+      "eligible": "巳酉未",
+      "parity_first": "酉",
+      "rank_first": "酉",
+      "depth_after_parity": "酉"
+    },
+    {
+      "key": "癸亥11",
+      "location": {
+        "j_title": 158,
+        "j": 159,
+        "g": 43,
+        "g_quarter": "下右",
+        "cell": "左中"
+      },
+      "title_JG": [
+        6086,
+        6100
+      ],
+      "plate_JG": [
+        6146,
+        6100
+      ],
+      "J": "丑",
+      "G": "丑",
+      "observed": "丑",
+      "positions": "34",
+      "layer": "克",
+      "raw": "丑卯",
+      "ground": {
+        "丑": "亥",
+        "卯": "丑"
+      },
+      "ranks": {
+        "丑": "孟",
+        "卯": "季"
+      },
+      "eligible": "丑卯",
+      "parity_first": "丑",
+      "rank_first": "丑",
+      "depth_after_parity": "丑"
+    }
+  ]
+}
