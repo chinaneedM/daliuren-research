@@ -1,0 +1,219 @@
+{
+  "witnesses": {
+    "N1-923": 6147,
+    "N1-924": 6148,
+    "N1-925": 6149,
+    "N1-926": 6150,
+    "N1-927": 6151,
+    "N3-152": 6152,
+    "N3-153": 6153,
+    "N3-154": 6154,
+    "N3-155": 6155
+  },
+  "rows": [
+    {
+      "day": "乙酉",
+      "comparison": {
+        "upper": "亥午辰亥",
+        "lower": "乙亥酉辰",
+        "thief": "24",
+        "attack": "",
+        "raw": "午亥",
+        "same_positions": [
+          4
+        ],
+        "eligible": "亥",
+        "choices": {
+          "午": {
+            "positions": [
+              2
+            ],
+            "ground": "亥",
+            "rank": "孟",
+            "marks": [
+              "亥=亥壬",
+              "子=子",
+              "丑=癸"
+            ],
+            "depth": 4
+          },
+          "亥": {
+            "positions": [
+              4
+            ],
+            "ground": "辰",
+            "rank": "季",
+            "marks": [
+              "辰=辰",
+              "巳=戊",
+              "未=未己",
+              "戌=戌"
+            ],
+            "depth": 5
+          }
+        },
+        "by_rank": "亥",
+        "by_depth": "亥"
+      },
+      "NCL_title": "比用知一",
+      "NCL_pages": [
+        6147,
+        6148,
+        6149,
+        6150,
+        6151
+      ],
+      "NCL": {
+        "chart_923": "亥午丑",
+        "Ling_924": "午丑申",
+        "final_over_initial_924": "亥午丑",
+        "middle_empty_924": "亥午丑"
+      },
+      "NLC": "午丑申",
+      "NLC_location": "NLC 4/70",
+      "JG": [
+        6054,
+        6088
+      ],
+      "J": "午丑□",
+      "J_mark": "上加亥，末圈。连读可得亥午丑。",
+      "G": "午丑申",
+      "tests": {
+        "午丑申": {
+          "empty": "午未",
+          "hidden": "空己甲",
+          "ground": "亥午丑",
+          "pairs": [
+            "空阴",
+            "后青",
+            "勾贵"
+          ],
+          "intrinsic": [
+            1
+          ],
+          "seated": [
+            2
+          ],
+          "end_over_start": false,
+          "start_over_end": true
+        },
+        "亥午丑": {
+          "empty": "午未",
+          "hidden": "丁空己",
+          "ground": "辰亥午",
+          "pairs": [
+            "蛇合",
+            "空阴",
+            "后青"
+          ],
+          "intrinsic": [
+            2
+          ],
+          "seated": [
+            3
+          ],
+          "end_over_start": true,
+          "start_over_end": false
+        }
+      }
+    },
+    {
+      "day": "乙卯",
+      "comparison": {
+        "upper": "亥午戌巳",
+        "lower": "乙亥卯戌",
+        "thief": "23",
+        "attack": "",
+        "raw": "午戌",
+        "same_positions": [],
+        "eligible": "午戌",
+        "choices": {
+          "午": {
+            "positions": [
+              2
+            ],
+            "ground": "亥",
+            "rank": "孟",
+            "marks": [
+              "亥=亥壬",
+              "子=子",
+              "丑=癸"
+            ],
+            "depth": 4
+          },
+          "戌": {
+            "positions": [
+              3
+            ],
+            "ground": "卯",
+            "rank": "仲",
+            "marks": [
+              "卯=卯",
+              "辰=乙"
+            ],
+            "depth": 2
+          }
+        },
+        "by_rank": "午",
+        "by_depth": "午"
+      },
+      "NCL_title": "涉害四绝",
+      "NCL_pages": [
+        6152,
+        6153,
+        6154,
+        6155
+      ],
+      "NCL": {
+        "chart_152": "午丑申",
+        "three_distinct_voids_154": "午丑申"
+      },
+      "NLC": "午丑申",
+      "NLC_location": "1loxcytrii0be L1687",
+      "JG": [
+        6079,
+        6098
+      ],
+      "J": "戌巳子",
+      "J_mark": "右侧另写午丑申。",
+      "G": "戌巳子",
+      "tests": {
+        "戌巳子": {
+          "empty": "子丑",
+          "hidden": "壬丁空",
+          "ground": "卯戌巳",
+          "pairs": [
+            "朱朱",
+            "虎玄",
+            "贵勾"
+          ],
+          "intrinsic": [
+            3
+          ],
+          "seated": [],
+          "end_over_start": false,
+          "start_over_end": true
+        },
+        "午丑申": {
+          "empty": "子丑",
+          "hidden": "戊空庚",
+          "ground": "亥午丑",
+          "pairs": [
+            "空阴",
+            "后青",
+            "勾贵"
+          ],
+          "intrinsic": [
+            2
+          ],
+          "seated": [
+            3
+          ],
+          "end_over_start": false,
+          "start_over_end": true
+        }
+      }
+    }
+  ],
+  "scope": "Transcription and conditional comparison only"
+}
