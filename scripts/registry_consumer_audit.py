@@ -21,6 +21,7 @@ KNOWN = {
     'tests/test_registry_pinned.py': 'pinned dual-runtime fixtures',
     'scripts/registry_transition.py': 'compatible dual-runtime replay and endpoint transition',
     'tests/test_registry_transition.py': 'transition fixtures',
+    'tests/test_zhizhi_single_97_audit_2821.py': '97-case parity audit and source registry integrity',
 }
 
 
