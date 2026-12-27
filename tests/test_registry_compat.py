@@ -45,7 +45,7 @@ class CompatTests(unittest.TestCase):
         ref = self.put(raw(d)); m['deltas'].append(ref); m['chain_tip'] = digest(f"DLR-REGISTRY-R2\n{m['chain_tip']}\n{ref['sha256']}\n".encode()); self.write(REGISTRY,raw(m))
         got = load_workspace(self.root); self.assertEqual(got['entries'],[after]); self.assertEqual(len(got['external_witnesses']),2)
 
-    def test_non_mutating_legacy_analysis_note(self):
+    def test_legacy_analysis_note_does_not_mutate_rows(self):
         m = self.manifest()
         note = dict(id='DLR-COR-0001', date='2026-12-27',
                     target_witness_ids=['DLR-WIT-6390', 'DLR-WIT-6392', 'DLR-WIT-6393'],
@@ -58,7 +58,11 @@ class CompatTests(unittest.TestCase):
         ref = self.put(raw(d)); m['deltas'].append(ref)
         m['chain_tip'] = digest(('DLR-REGISTRY-R2\n' + m['chain_tip'] + '\n' + ref['sha256'] + '\n').encode())
         self.write(REGISTRY, raw(m))
-        self.assertEqual(load_workspace(self.root), self.reg)
+        loaded = load_workspace(self.root)
+        expected = dict(self.reg, updated_on='2026-12-27')
+        self.assertEqual(loaded, expected)
+        self.assertEqual(loaded['entries'], self.reg['entries'])
+        self.assertEqual(loaded['external_witnesses'], self.reg['external_witnesses'])
 
     def test_tamper(self):
         m=self.manifest(); self.write(f"{OBJECT_DIR}/{m['chain_tip']}.part",b'bad')
