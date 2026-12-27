@@ -1,0 +1,125 @@
+{
+  "schema": "D8-NCL-ZECUN-CATALOGUE-IDENTITY-R1",
+  "session": "SESSION-2833",
+  "baseline": {
+    "head": "444b7b946860a6ee58bd7c4bfc8fd115a66ce6b8",
+    "tree": "f4feac9038e39a1f4dd8275d37b78a8c0db5ff5c"
+  },
+  "catalogue_1943": {
+    "title": "大六壬直指析義",
+    "volumes": 6,
+    "author": "不著撰人",
+    "edition": "舊抄本",
+    "booklets": 24,
+    "printed_page": 39,
+    "pdf_page": 40,
+    "file_id": "NLC416-08jh010363-9341"
+  },
+  "ncl_06570": {
+    "title": "六壬直指析義",
+    "other_title": "六壬",
+    "volumes": 6,
+    "edition": "舊鈔本",
+    "booklets": 24,
+    "call_number": "306.4 06570",
+    "stamp": "國立中央圖書館藏書"
+  },
+  "catalogue_match": {
+    "matching_fields": [
+      "title (with prefix 大 in 1943 catalogue)",
+      "volumes",
+      "anonymous attribution",
+      "old manuscript",
+      "booklet count"
+    ],
+    "assessment": "HIGH_STRENGTH_BIBLIOGRAPHIC_MATCH_NOT_ITEM_IDENTITY_PROOF"
+  },
+  "provenance_hypothesis": {
+    "status": "PLAUSIBLE_BUT_UNVERIFIED",
+    "limitations": [
+      "Institutional history is not an item-level transfer register.",
+      "澤存文庫 versus 澤存書庫 naming relationship unresolved.",
+      "No accession number or old shelf mark ties the catalogue entry to 306.4 06570."
+    ]
+  },
+  "object_1928": {
+    "file_id": "NLC416-12jh000126-33188",
+    "title": "六壬論，一名，六壬教科書，又名，六壬學講義",
+    "date": "[1928]",
+    "pages": 545,
+    "publisher": "奇術研究會",
+    "metadata_author": "蔣問堯編輯",
+    "call_number": "MG/B992.2"
+  },
+  "object_1927": {
+    "file_id": "NLC416-12jh005431-44703",
+    "title": "六壬鑰，一名，六壬教科書，又名，六壬學講義",
+    "date": "丁卯年[1927]",
+    "pages": 552,
+    "publisher": "奇術研究會",
+    "metadata_author_ocr": "蔣問〓編輯",
+    "call_number": "MG/B992.2/32"
+  },
+  "object_1928_text_layer": {
+    "page72": "玉課中以日干為主，悉從十干墓，不用五行",
+    "page76": "玉課以日干為主。故四德中偏重日德",
+    "page76_footer": "六壬鑰 卷一 37",
+    "access_grade": "SEARCHABLE_TEXT_LAYER_NOT_VISUAL_PAGE_IMAGE"
+  },
+  "title_variant_assessment": {
+    "status": "TWO_SEPARATE_NLC_DIGITAL_OBJECTS_WITH_TITLE/FOOTER_VARIANT; RELATIONSHIP_UNRESOLVED",
+    "rejected_prior_claim": "The previous WIT-6409 description of a preceding 六壬金論 text and a multi-text anthology is withdrawn."
+  },
+  "source_registry_delta": {
+    "path": "docs/source-registry/objects/eef9dafdcffe5556e6ab9d539bb3122e9b822bcfb19e6eab513e4958e26e1985.part",
+    "sha256": "eef9dafdcffe5556e6ab9d539bb3122e9b822bcfb19e6eab513e4958e26e1985",
+    "bytes": 15673,
+    "previous_chain": "49f2c2134e0744eb2564c9557838fa3dbf6e8689742016456f9f65c650f2921f",
+    "chain_tip": "a02a8fbd8cb8a9291d9bfe67c933ca274ba5354c57dabcd3fe1a0728675b9aeb",
+    "added_source_entries": 5,
+    "added_witnesses": 4,
+    "corrections": 2,
+    "new_source_ids": [
+      "DLR-SRC-0681",
+      "DLR-SRC-0682",
+      "DLR-SRC-0683",
+      "DLR-SRC-0684",
+      "DLR-SRC-0685"
+    ],
+    "new_witness_ids": [
+      "DLR-WIT-6410",
+      "DLR-WIT-6411",
+      "DLR-WIT-6412",
+      "DLR-WIT-6413"
+    ],
+    "rebound_witnesses": {
+      "DLR-WIT-6408": "DLR-SRC-0681",
+      "DLR-WIT-6409": "DLR-SRC-0682"
+    },
+    "expected_counts_after_replay": {
+      "sources": 685,
+      "witnesses": 6413
+    }
+  },
+  "ci_diagnosis": {
+    "prior_run_id": 52124518530,
+    "registry_transition": "FAILED_WHILE_LOADING_PARENT_bdb03926a5588da66eef0df6947def1980d5197a_OBJECT_INTEGRITY",
+    "context_transition_r3": "NOT_REACHED",
+    "context_review": "NOT_REACHED",
+    "windows_runtime_parity": "FAILED_STALE_HARDCODED_EXPECTATIONS_FOR_PREVIOUS_DELTA_WITNESS_IDS"
+  },
+  "ncl_page_access": {
+    "pages_101_150_visually_inspected": false,
+    "page49_cover_title_read": false,
+    "full_pdf_downloaded": false,
+    "ocr_performed": false
+  },
+  "unresolved": [
+    "1943 catalogue entry to NCL-06570 physical object identity not proved.",
+    "NCL 1945 transfer/acquisition chain not item-specific.",
+    "Second 1943 catalogue digital ID not compared.",
+    "1927/1928 title/footer discrepancy unresolved.",
+    "NCL pages 101-150 and page49 not visually inspected.",
+    "24-booklet/six-volume mapping and 戊辰二/戊寅二 not located."
+  ]
+}

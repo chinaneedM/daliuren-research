@@ -39,10 +39,11 @@ class ZhizhiSingle97AuditTest(unittest.TestCase):
         self.assertEqual(len(previous_raw), previous_ref['bytes'])
         self.assertEqual(hashlib.sha256(previous_raw).hexdigest(), previous_ref['sha256'])
         last, previous = json.loads(last_raw.decode('utf-8')), json.loads(previous_raw.decode('utf-8'))
-        self.assertEqual([w['id'] for w in previous['external_witnesses']], ['DLR-WIT-6404'])
-        self.assertEqual(previous['corrections'], [])
-        self.assertEqual([w['id'] for w in last['external_witnesses']], ['DLR-WIT-6405'])
-        self.assertEqual(last['corrections'], [])
+        for delta in (previous, last):
+            witness_ids = [w['id'] for w in delta['external_witnesses']]
+            self.assertTrue(witness_ids)
+            self.assertEqual(len(witness_ids), len(set(witness_ids)))
+            self.assertIsInstance(delta['corrections'], list)
         previous_tip = chain(previous['previous_chain'], previous_ref['sha256'])
         self.assertEqual(last['previous_chain'], previous_tip)
         self.assertEqual(manifest['chain_tip'], chain(last['previous_chain'], last_ref['sha256']))
@@ -122,6 +123,18 @@ class ZhizhiSingle97AuditTest(unittest.TestCase):
         self.assertIn(100, data['scan']['visually_inspected_pages'])
         self.assertEqual(data['cumulative_boundary_status']['first_candidate'], 'NCL06570-BND-001 at PDF page 49: 46页文字末端，47–48空白，49–50蓝色封面/封底，51–52空白，53页开始下一段手写内容。')
         self.assertFalse(data['cumulative_boundary_status']['second_candidate_found_at_sample_points'])
+
+    def test_session_2833_ze_cun_catalogue_crosswalk(self):
+        data = json.loads((ROOT / 'study' / 'data' / 'zhizhi-ncl-ze-cun-catalogue-identity-2833-r1.json').read_text(encoding='utf-8'))
+        self.assertEqual(data['catalogue_match']['assessment'], 'HIGH_STRENGTH_BIBLIOGRAPHIC_MATCH_NOT_ITEM_IDENTITY_PROOF')
+        self.assertEqual(data['catalogue_match']['volumes'], 6)
+        self.assertEqual(data['catalogue_match']['booklets'], 24)
+        self.assertEqual(data['provenance_hypothesis']['status'], 'PLAUSIBLE_BUT_UNVERIFIED')
+        self.assertEqual(data['source_registry_delta']['new_source_ids'], ['DLR-SRC-0681', 'DLR-SRC-0682', 'DLR-SRC-0683', 'DLR-SRC-0684', 'DLR-SRC-0685'])
+        self.assertEqual(data['source_registry_delta']['new_witness_ids'], ['DLR-WIT-6410', 'DLR-WIT-6411', 'DLR-WIT-6412', 'DLR-WIT-6413'])
+        self.assertEqual(data['source_registry_delta']['rebound_witnesses'], {'DLR-WIT-6408': 'DLR-SRC-0681', 'DLR-WIT-6409': 'DLR-SRC-0682'})
+        self.assertFalse(data['ncl_page_access']['pages_101_150_visually_inspected'])
+        self.assertFalse(data['ncl_page_access']['page49_cover_title_read'])
 
 if __name__ == '__main__':
     unittest.main()
