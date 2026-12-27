@@ -91,13 +91,13 @@ class ZhizhiSingle97AuditTest(unittest.TestCase):
 
     def test_session_2828_two_copy_source_identity(self):
         data = json.loads((ROOT / 'study' / 'data' / 'zhizhi-two-copy-source-identity-2828-r1.json').read_text(encoding='utf-8'))
-        self.assertEqual(data['objects']['NCL_06570']['catalog']['stitched_booklets'], 24)
-        self.assertEqual(data['objects']['NCL_06570']['catalog']['volumes'], 6)
-        self.assertEqual(data['objects']['NCL_06570']['digital_object']['file_pages'], 901)
-        self.assertEqual(data['objects']['UW_000BF1868C5Y821662']['physical_description']['volumes'], 7)
-        self.assertEqual(data['objects']['UW_000BF1868C5Y821662']['digital_objects'][0]['file_pages'], 854)
+        self.assertEqual(data['objects']['NCL_06570']['stitched_booklets'], 24)
+        self.assertEqual(data['objects']['NCL_06570']['volumes'], 6)
+        self.assertEqual(data['objects']['NCL_06570']['pdf_pages'], 901)
+        self.assertEqual(data['objects']['UW_000BF1868C5Y821662']['volumes'], 7)
+        self.assertEqual(data['objects']['UW_000BF1868C5Y821662']['pdf_pages'], 854)
         self.assertEqual(data['relationship_to_417']['status'], 'PLAUSIBLE_BUT_UNVERIFIED')
-        self.assertIn('A/B块在得到至少两处以上原叶共同特征前，保持不分派。', data['next_actions'])
+        self.assertIn('尚无原页证据将A/B分别归入UW《直指》或NCL《析义》', data['daizhige_blocks']['unresolved'])
 
 if __name__ == '__main__':
     unittest.main()
