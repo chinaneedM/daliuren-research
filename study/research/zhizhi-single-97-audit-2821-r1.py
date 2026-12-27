@@ -78,7 +78,7 @@ def main():
     assert '亥水乘丁发用' in ' '.join(direct['facts_checked'])
     assert [r['key'] for r in rows if r['J'] == '□'] == ['戊子7', '壬子7']
     assert [r['key'] for r in rows if r['G'] == '□'] == ['甲子6']
-    print(json.dumps(summary, ensure_ascii=False, sort_keys=True))
+    print(json.dumps(summary, ensure_ascii=True, sort_keys=True))
 
 if __name__ == '__main__':
     main()

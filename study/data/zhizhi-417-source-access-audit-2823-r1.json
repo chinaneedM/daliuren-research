@@ -1,0 +1,48 @@
+{
+  "schema": "D8-ZHIZHI-417-SOURCE-ACCESS-AUDIT-R1",
+  "created_on": "2026-12-27",
+  "source": {
+    "title": "GGZBCK417 御定六壬直指.pdf",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:GGZBCK417_%E5%BE%A1%E5%AE%9A%E5%85%AD%E5%A3%AC%E7%9B%B4%E6%8C%87.pdf",
+    "direct_file_url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/GGZBCK417_%E5%BE%A1%E5%AE%9A%E5%85%AD%E5%A3%AC%E7%9B%B4%E6%8C%87.pdf",
+    "pixel_dimensions": [
+      1047,
+      1510
+    ],
+    "pages": 425,
+    "bytes": 202894810,
+    "size_label": "193.5 MB",
+    "sha1": "965192c2c003e5fadb5cfd137909f39848119e63",
+    "collection": "故宫珍本丛刊",
+    "catalog_description": "《御定六壬直指》二卷、《御定六壬直指析义》六卷，不著撰人名氏，康熙中内府精钞本",
+    "commons_license_label": "PD-scan / Public Domain Mark"
+  },
+  "verification": {
+    "file_page_metadata_verified": true,
+    "pdf_bytes_downloaded": false,
+    "target_folio_images_read": [],
+    "target_folios_pending": [
+      65,
+      214,
+      221,
+      223
+    ],
+    "ocr_performed": false,
+    "manual_visual_verification_performed": false,
+    "unverified_claims_withdrawn": [
+      "此前口头声称的四个417页OCR结果；没有对应已提交数据、图像或可复现运行记录，全部撤回，不登记为证据。"
+    ],
+    "registered_witness": "DLR-WIT-6381"
+  },
+  "access_observations": [
+    "Commons文件说明页和第1页预览可访问。",
+    "本轮直接PDF端点未能经当前读取通道取得字节；不将文件页元数据或第1页预览替代目标课页。",
+    "Shuge另有华盛顿大学藏《御定六壬直指》图像/文件入口，属于另一数字化副本候选；后续可作为独立实物见证候选，但不得混同417。"
+  ],
+  "next_actions": [
+    "先完成main状态路径、来源增量和Windows测试修复，取得同头CI验收。",
+    "尝试通过Commons逐页导航或可访问的馆藏入口取得65、214、221、223面；取得失败则记录精确阻点。",
+    "若使用Shuge/华盛顿大学副本，先建立实体版本与叶码映射，再与417分列比较。",
+    "不对未读取的页码推定三传，不以OCR/网络转录替代原图目验。"
+  ]
+}
