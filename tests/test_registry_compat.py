@@ -56,7 +56,7 @@ class CompatTests(unittest.TestCase):
         d = dict(previous_chain=m['chain_tip'], updated_on='2026-12-27',
                  entries=[], external_witnesses=[], corrections=[note])
         ref = self.put(raw(d)); m['deltas'].append(ref)
-        m['chain_tip'] = digest(('DLR-REGISTRY-R2\\n' + m['chain_tip'] + '\\n' + ref['sha256'] + '\\n').encode())
+        m['chain_tip'] = digest(('DLR-REGISTRY-R2\n' + m['chain_tip'] + '\\n' + ref['sha256'] + '\\n').encode())
         self.write(REGISTRY, raw(m))
         self.assertEqual(load_workspace(self.root), self.reg)
 
