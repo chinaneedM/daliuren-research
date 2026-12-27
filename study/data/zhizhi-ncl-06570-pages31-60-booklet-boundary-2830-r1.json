@@ -1,0 +1,51 @@
+{
+  "schema": "D8-NCL-06570-PAGES-31-60-BOOKLET-BOUNDARY-AUDIT-R1",
+  "created_on": "2026-12-27",
+  "scan": {
+    "witness": "DLR-WIT-6398",
+    "file_pages": 901,
+    "inspected_range": [
+      31,
+      60
+    ],
+    "page_unit": "PDF image page; generally two-page spread"
+  },
+  "sequence": {
+    "46": "一侧空白、另一侧有文字的末端候选版面。",
+    "49": "新出现蓝色封面。",
+    "50": "该蓝色封面背面。",
+    "53": "重新出现手写内容；左侧有文字，右侧为空白并可见水印。",
+    "31-45": "延续第6–30页相同手写版式，未见明确卷题/册界。",
+    "47-48": "连续空白对开叶，可见NCL水印。",
+    "51-52": "继续为空白对开叶。",
+    "54-60": "延续相同手写版式。"
+  },
+  "boundary_candidate": {
+    "id": "NCL06570-BND-001",
+    "first_clear_boundary_candidate_at_pdf_page": 49,
+    "transition": "PDF图像第46页之后，经47–48空白叶，49–50蓝色封面/封底，再经51–52空白叶，于53页进入下一段手写材料。",
+    "assessment": "STRONG_BINDING_UNIT_TRANSITION_CANDIDATE",
+    "possible_interpretation": "可能是前一册末尾与下一册封面/开头；与目录24册著录相容。",
+    "not_yet_proven": [
+      "不能正式编号为第1册/第2册。",
+      "不能判定为卷界。",
+      "第49页封面题名未能从缩略图识读。",
+      "第53页起始文本未确认是否属于《析义》主文或另一合订篇章。"
+    ]
+  },
+  "updated_scope": {
+    "inspected_pages_total": [
+      1,
+      60
+    ],
+    "first_clear_boundary_candidate_at_pdf_page": 49,
+    "target_cases_found": [],
+    "volume_booklet_map_complete": false
+  },
+  "next_actions": [
+    "继续检查PDF图像第61–100页，寻找下一处封面/空白叶/册界候选。",
+    "比较第49页蓝色封面与后续封面是否同一式样，尝试识别题签。",
+    "在每个边界候选后定位卷题和目标课，判断24册是否按六卷各四册装订。",
+    "找到戊辰二、戊寅二及两个控制课后，再与UW及417原页对照。"
+  ]
+}

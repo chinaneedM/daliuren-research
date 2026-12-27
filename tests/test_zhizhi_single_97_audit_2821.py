@@ -39,9 +39,9 @@ class ZhizhiSingle97AuditTest(unittest.TestCase):
         self.assertEqual(len(previous_raw), previous_ref['bytes'])
         self.assertEqual(hashlib.sha256(previous_raw).hexdigest(), previous_ref['sha256'])
         last, previous = json.loads(last_raw.decode('utf-8')), json.loads(previous_raw.decode('utf-8'))
-        self.assertEqual([w['id'] for w in previous['external_witnesses']], ['DLR-WIT-6396', 'DLR-WIT-6397', 'DLR-WIT-6398', 'DLR-WIT-6399'])
-        self.assertEqual([c['id'] for c in previous['corrections']], ['DLR-WIT-6394', 'DLR-WIT-6395'])
-        self.assertEqual([w['id'] for w in last['external_witnesses']], ['DLR-WIT-6400', 'DLR-WIT-6401', 'DLR-WIT-6402', 'DLR-WIT-6403'])
+        self.assertEqual([w['id'] for w in previous['external_witnesses']], ['DLR-WIT-6400', 'DLR-WIT-6401', 'DLR-WIT-6402', 'DLR-WIT-6403'])
+        self.assertEqual(previous['corrections'], [])
+        self.assertEqual([w['id'] for w in last['external_witnesses']], ['DLR-WIT-6404'])
         self.assertEqual(last['corrections'], [])
         previous_tip = chain(previous['previous_chain'], previous_ref['sha256'])
         self.assertEqual(last['previous_chain'], previous_tip)
@@ -107,6 +107,14 @@ class ZhizhiSingle97AuditTest(unittest.TestCase):
         self.assertEqual(data['li_shaoyan_1911_catalogue']['pdf_page'], 84)
         self.assertIn('折義', data['li_shaoyan_1911_catalogue']['title_variant'])
         self.assertEqual(data['uw_digitization_identity']['physical_holder'], 'University of Washington Libraries')
+
+    def test_session_2830_ncl_first_booklet_boundary_candidate(self):
+        data = json.loads((ROOT / 'study' / 'data' / 'zhizhi-ncl-06570-pages31-60-booklet-boundary-2830-r1.json').read_text(encoding='utf-8'))
+        self.assertEqual(data['scan']['inspected_range'], [31, 60])
+        self.assertEqual(data['boundary_candidate']['first_clear_boundary_candidate_at_pdf_page'], 49)
+        self.assertEqual(data['boundary_candidate']['assessment'], 'STRONG_BINDING_UNIT_TRANSITION_CANDIDATE')
+        self.assertFalse(data['updated_scope']['volume_booklet_map_complete'])
+        self.assertEqual(data['updated_scope']['target_cases_found'], [])
 
 if __name__ == '__main__':
     unittest.main()
