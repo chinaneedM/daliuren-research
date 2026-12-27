@@ -1,0 +1,246 @@
+{
+  "strict": 657,
+  "jiying": [
+    {
+      "witness": "DLR-WIT-5979",
+      "triple": "寅酉辰",
+      "single_names": "后勾玄"
+    },
+    {
+      "witness": "DLR-WIT-5982",
+      "triple": "寅申寅",
+      "single_names": "后青后"
+    }
+  ],
+  "unmatched_first": 54,
+  "checked_nonfirst": [
+    {
+      "day": "甲子",
+      "ju": 6,
+      "witness": "DLR-WIT-5976",
+      "at": [
+        733,
+        228
+      ],
+      "literal": "寅卯未",
+      "diagram": "寅酉辰",
+      "clause_pair": "后虎",
+      "upper": "酉辰未寅",
+      "lower": "甲酉子未",
+      "thieves": "",
+      "attacks": "134",
+      "route": "上克",
+      "depth": {},
+      "remote_if_no_direct": null,
+      "calculated": "寅酉辰",
+      "below_initial": "未",
+      "hidden": "丙癸戊"
+    },
+    {
+      "day": "甲子",
+      "ju": 7,
+      "witness": "DLR-WIT-5976",
+      "at": [
+        733,
+        245
+      ],
+      "literal": "申寅相加",
+      "diagram": "寅申寅",
+      "clause_pair": "后虎",
+      "upper": "申寅午子",
+      "lower": "甲申子午",
+      "thieves": "23",
+      "attacks": "14",
+      "route": "下贼",
+      "depth": {
+        "寅": [
+          "申庚",
+          "酉",
+          "辛",
+          "",
+          "",
+          ""
+        ],
+        "午": [
+          "子",
+          "癸",
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "remote_if_no_direct": null,
+      "calculated": "寅申寅",
+      "below_initial": "申",
+      "hidden": "丙壬丙"
+    },
+    {
+      "day": "戊寅",
+      "ju": 12,
+      "witness": "DLR-WIT-5800",
+      "at": [
+        735,
+        986
+      ],
+      "literal": "辰加卯用",
+      "diagram": "辰巳午",
+      "clause_pair": "合合",
+      "upper": "午未卯辰",
+      "lower": "戊午寅卯",
+      "thieves": "4",
+      "attacks": "",
+      "route": "下贼",
+      "depth": {},
+      "remote_if_no_direct": null,
+      "calculated": "辰巳午",
+      "below_initial": "卯",
+      "hidden": "庚辛壬"
+    },
+    {
+      "day": "癸未",
+      "ju": 12,
+      "witness": "DLR-WIT-5977",
+      "at": [
+        736,
+        986
+      ],
+      "literal": null,
+      "diagram": "申寅申",
+      "clause_pair": null,
+      "upper": "寅卯申酉",
+      "lower": "癸寅未申",
+      "thieves": "",
+      "attacks": "",
+      "route": "阴昴星",
+      "depth": {},
+      "remote_if_no_direct": [
+        "",
+        ""
+      ],
+      "calculated": "申寅申",
+      "below_initial": "未",
+      "hidden": "空戊空"
+    },
+    {
+      "day": "癸巳",
+      "ju": 12,
+      "witness": "DLR-WIT-5978",
+      "at": [
+        738,
+        973
+      ],
+      "literal": "蒿矢",
+      "diagram": "未申酉",
+      "clause_pair": null,
+      "upper": "寅卯午未",
+      "lower": "癸寅巳午",
+      "thieves": "",
+      "attacks": "",
+      "route": "遥克日",
+      "depth": {},
+      "remote_if_no_direct": [
+        "未",
+        "午"
+      ],
+      "calculated": "未申酉",
+      "below_initial": "午",
+      "hidden": "空甲乙"
+    },
+    {
+      "day": "庚子",
+      "ju": 8,
+      "witness": "DLR-WIT-5780",
+      "at": [
+        740,
+        420
+      ],
+      "literal": "己加子",
+      "diagram": "巳戌卯",
+      "clause_pair": "常阴",
+      "upper": "丑午巳戌",
+      "lower": "庚丑子巳",
+      "thieves": "3",
+      "attacks": "",
+      "route": "下贼",
+      "depth": {},
+      "remote_if_no_direct": null,
+      "calculated": "巳戌卯",
+      "below_initial": "子",
+      "hidden": "空戊癸"
+    },
+    {
+      "day": "乙巳",
+      "ju": 7,
+      "witness": "DLR-WIT-5655",
+      "at": [
+        741,
+        389
+      ],
+      "literal": "已加亥",
+      "diagram": "巳亥巳",
+      "clause_pair": "虎玄",
+      "upper": "戌辰亥巳",
+      "lower": "乙戌巳亥",
+      "thieves": "14",
+      "attacks": "3",
+      "route": "下贼",
+      "depth": {},
+      "remote_if_no_direct": null,
+      "calculated": "巳亥巳",
+      "below_initial": "亥",
+      "hidden": "乙辛乙"
+    },
+    {
+      "day": "丁未",
+      "ju": 7,
+      "witness": "DLR-WIT-5919",
+      "at": [
+        741,
+        712
+      ],
+      "literal": "晝空",
+      "diagram": "巳丑丑",
+      "clause_pair": "空常",
+      "upper": "丑未丑未",
+      "lower": "丁丑未丑",
+      "thieves": "",
+      "attacks": "",
+      "route": "无克返吟",
+      "depth": {},
+      "remote_if_no_direct": [
+        "",
+        ""
+      ],
+      "calculated": "巳丑丑",
+      "below_initial": "亥",
+      "hidden": "乙癸癸"
+    },
+    {
+      "day": "庚戌",
+      "ju": 2,
+      "witness": "DLR-WIT-5821",
+      "at": [
+        742,
+        333
+      ],
+      "literal": "干加未",
+      "diagram": "午巳辰",
+      "clause_pair": "青蛇",
+      "upper": "未午酉申",
+      "lower": "庚未戌酉",
+      "thieves": "",
+      "attacks": "",
+      "route": "遥克日",
+      "depth": {},
+      "remote_if_no_direct": [
+        "午",
+        ""
+      ],
+      "calculated": "午巳辰",
+      "below_initial": "未",
+      "hidden": "丙乙甲"
+    }
+  ],
+  "keep_separate": "定式命中、图读、按位复算"
+}
