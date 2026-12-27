@@ -1,0 +1,1228 @@
+{
+  "witnesses": {
+    "C27": 6185,
+    "C28": 6186,
+    "C29": 6187,
+    "C40": 6188,
+    "C41": 6189,
+    "F114": 6190,
+    "F115": 6191,
+    "F121": 6192
+  },
+  "count_readings": {
+    "C28": "□三",
+    "transcript": "十三",
+    "F115": "三"
+  },
+  "examples": [
+    {
+      "key": "癸未9",
+      "heading": "见机",
+      "seq": "酉丑巳",
+      "witnesses": [
+        6185,
+        6190
+      ],
+      "upper": "巳酉亥卯",
+      "lower": "癸巳未亥",
+      "thief": "123",
+      "eligible": "巳酉亥",
+      "Jingwei": [
+        6131,
+        6087
+      ]
+    },
+    {
+      "key": "庚辰11",
+      "heading": "察微",
+      "seq": "申戌子",
+      "witnesses": [
+        6186,
+        6190
+      ],
+      "upper": "戌子午申",
+      "lower": "庚戌辰午",
+      "thief": "24",
+      "eligible": "子申",
+      "Jingwei": [
+        6130,
+        6040
+      ]
+    },
+    {
+      "key": "戊辰6",
+      "heading": "复等",
+      "seq": "子未寅",
+      "witnesses": [
+        6186,
+        6191
+      ],
+      "upper": "子未亥午",
+      "lower": "戊子辰亥",
+      "thief": "134",
+      "eligible": "子午",
+      "Jingwei": [
+        6010,
+        6033
+      ]
+    },
+    {
+      "key": "戊戌7",
+      "heading": "返吟段",
+      "seq": "巳亥巳",
+      "witnesses": [
+        6188,
+        6192
+      ],
+      "upper": "亥巳辰戌",
+      "lower": "戊亥戌辰",
+      "thief": "12",
+      "eligible": "亥巳",
+      "Jingwei": [
+        6067,
+        6094
+      ]
+    }
+  ],
+  "gloss_only": {
+    "key": "丁卯3",
+    "counts_with_without_start": {
+      "丑": [
+        2,
+        1
+      ],
+      "亥": [
+        6,
+        5
+      ]
+    },
+    "explicit_initial": "亥",
+    "Jingwei": "丑亥酉"
+  },
+  "projected_counts": {
+    "default": {
+      "见机": 54,
+      "察微": 25,
+      "复等": 3
+    },
+    "prior": {
+      "见机": 52,
+      "察微": 26,
+      "复等": 3,
+      "候选外": 1
+    },
+    "scan": {
+      "见机": 53,
+      "察微": 26,
+      "复等": 3
+    }
+  },
+  "hypothetical_single_changes": [
+    {
+      "key": "甲子7",
+      "instead_of": "寅",
+      "candidate": "午"
+    },
+    {
+      "key": "己巳6",
+      "instead_of": "酉",
+      "candidate": "未"
+    },
+    {
+      "key": "庚午7",
+      "instead_of": "寅",
+      "candidate": "午"
+    },
+    {
+      "key": "壬申6",
+      "instead_of": "午",
+      "candidate": "戌"
+    },
+    {
+      "key": "甲戌3",
+      "instead_of": "午",
+      "candidate": "戌"
+    },
+    {
+      "key": "庚辰6",
+      "instead_of": "午",
+      "candidate": "戌"
+    },
+    {
+      "key": "甲申3",
+      "instead_of": "午",
+      "candidate": "戌"
+    },
+    {
+      "key": "戊子4",
+      "instead_of": "寅",
+      "candidate": "午"
+    },
+    {
+      "key": "庚寅3",
+      "instead_of": "午",
+      "candidate": "戌"
+    },
+    {
+      "key": "甲午7",
+      "instead_of": "寅",
+      "candidate": "午"
+    },
+    {
+      "key": "甲午11",
+      "instead_of": "辰",
+      "candidate": "申"
+    },
+    {
+      "key": "丁酉8",
+      "instead_of": "未",
+      "candidate": "巳"
+    },
+    {
+      "key": "庚子3",
+      "instead_of": "午",
+      "candidate": "戌"
+    },
+    {
+      "key": "庚子7",
+      "instead_of": "寅",
+      "candidate": "午"
+    },
+    {
+      "key": "癸卯5",
+      "instead_of": "未",
+      "candidate": "巳"
+    },
+    {
+      "key": "癸卯9",
+      "instead_of": "酉",
+      "candidate": "未"
+    },
+    {
+      "key": "甲辰11",
+      "instead_of": "辰",
+      "candidate": "申"
+    },
+    {
+      "key": "戊申6",
+      "instead_of": "子",
+      "candidate": "戌"
+    },
+    {
+      "key": "己酉8",
+      "instead_of": "未",
+      "candidate": "巳"
+    },
+    {
+      "key": "乙卯6",
+      "instead_of": "午",
+      "candidate": "戌"
+    },
+    {
+      "key": "丁巳6",
+      "instead_of": "酉",
+      "candidate": "未"
+    },
+    {
+      "key": "壬戌8",
+      "instead_of": "辰",
+      "candidate": "申"
+    },
+    {
+      "key": "癸亥5",
+      "instead_of": "未",
+      "candidate": "巳"
+    },
+    {
+      "key": "癸亥9",
+      "instead_of": "酉",
+      "candidate": "未"
+    }
+  ],
+  "rows": [
+    {
+      "key": "甲子7",
+      "page_JG": [
+        6008,
+        6032
+      ],
+      "default": "见机",
+      "prior": "见机",
+      "scan": "见机",
+      "G": "寅申寅",
+      "prior_text": "寅申寅"
+    },
+    {
+      "key": "丁卯3",
+      "page_JG": [
+        6046,
+        6033
+      ],
+      "default": "察微",
+      "prior": "察微",
+      "scan": "察微",
+      "G": "丑亥酉",
+      "prior_text": "丑亥酉"
+    },
+    {
+      "key": "丁卯9",
+      "page_JG": [
+        6047,
+        6033
+      ],
+      "default": "察微",
+      "prior": "察微",
+      "scan": "察微",
+      "G": "未亥卯",
+      "prior_text": "未亥卯"
+    },
+    {
+      "key": "丁卯12",
+      "page_JG": [
+        6047,
+        6033
+      ],
+      "default": "察微",
+      "prior": "察微",
+      "scan": "察微",
+      "G": "辰巳午",
+      "prior_text": "辰巳午"
+    },
+    {
+      "key": "戊辰6",
+      "page_JG": [
+        6010,
+        6033
+      ],
+      "default": "复等",
+      "prior": "复等",
+      "scan": "复等",
+      "G": "子未寅",
+      "prior_text": "子未寅"
+    },
+    {
+      "key": "戊辰7",
+      "page_JG": [
+        6011,
+        6034
+      ],
+      "default": "复等",
+      "prior": "复等",
+      "scan": "复等",
+      "G": "巳亥巳",
+      "prior_text": "巳亥巳"
+    },
+    {
+      "key": "己巳6",
+      "page_JG": [
+        6123,
+        6034
+      ],
+      "default": "见机",
+      "prior": "见机",
+      "scan": "见机",
+      "G": "酉辰亥",
+      "prior_text": "酉辰亥"
+    },
+    {
+      "key": "己巳9",
+      "page_JG": [
+        6124,
+        6034
+      ],
+      "default": "见机",
+      "prior": "见机",
+      "scan": "见机",
+      "G": "酉丑巳",
+      "prior_text": "酉丑巳"
+    },
+    {
+      "key": "庚午3",
+      "page_JG": [
+        6048,
+        6034
+      ],
+      "default": "见机",
+      "prior": "见机",
+      "scan": "见机",
+      "G": "午辰寅",
+      "prior_text": "午辰寅"
+    },
+    {
+      "key": "庚午5",
+      "page_JG": [
+        6048,
+        6034
+      ],
+      "default": "见机",
+      "prior": "见机",
+      "scan": "见机",
+      "G": "戌午寅",
+      "prior_text": "戌午寅"
+    },
+    {
+      "key": "庚午7",
+      "page_JG": [
+        6125,
+        6035
+      ],
+      "default": "见机",
+      "prior": "见机",
+      "scan": "见机",
+      "G": "寅申寅",
+      "prior_text": "寅申寅"
+    },
+    {
+      "key": "庚午9",
+      "page_JG": [
+        6125,
+        6035
+      ],
+      "default": "察微",
+      "prior": "察微",
+      "scan": "察微",
+      "G": "辰申子",
+      "prior_text": "辰申子"
+    },
+    {
+      "key": "庚午11",
+      "page_JG": [
+        6125,
+        6035
+      ],
+      "default": "察微",
+      "prior": "察微",
+      "scan": "察微",
+      "G": "申戌子",
+      "prior_text": "申戌子"
+    },
+    {
+      "key": "辛未6",
+      "page_JG": [
+        6012,
+        6035
+      ],
+      "default": "见机",
+      "prior": "见机",
+      "scan": "见机",
+      "G": "酉辰亥",
+      "prior_text": "酉辰亥"
+    },
+    {
+      "key": "辛未8",
+      "page_JG": [
+        6013,
+        6035
+      ],
+      "default": "察微",
+      "prior": "察微",
+      "scan": "察微",
+      "G": "巳戌卯",
+      "prior_text": "巳戌卯"
+    },
+    {
+      "key": "壬申6",
+      "page_JG": [
+        6126,
+        6035
+      ],
+      "default": "见机",
+      "prior": "见机",
+      "scan": "见机",
+      "G": "午丑申",
+      "prior_text": "午丑申"
+    },
+    {
+      "key": "癸酉4",
+      "page_JG": [
+        6049,
+        6036
+      ],
+      "default": "察微",
+      "prior": "察微",
+      "scan": "察微",
+      "G": "午卯子",
+      "prior_text": "午卯子"
+    },
+    {
+      "key": "癸酉6",
+      "page_JG": [
+        6049,
+        6036
+      ],
+      "default": "见机",
+      "prior": "见机",
+      "scan": "见机",
+      "G": "卯戌巳",
+      "prior_text": "卯戌巳"
+    },
+    {
+      "key": "癸酉9",
+      "page_JG": [
+        6127,
+        6036
+      ],
+      "default": "见机",
+      "prior": "见机",
+      "scan": "见机",
+      "G": "酉丑巳",
+      "prior_text": "酉丑巳"
+    },
+    {
+      "key": "甲戌3",
+      "page_JG": [
+        6014,
+        6036
+      ],
+      "default": "见机",
+      "prior": "见机",
+      "scan": "见机",
+      "G": "午辰寅",
+      "prior_text": "午辰寅"
+    },
+    {
+      "key": "甲戌11",
+      "page_JG": [
+        6015,
+        6037
+      ],
+      "default": "见机",
+      "prior": "见机",
+      "scan": "见机",
+      "G": "辰午申",
+      "prior_text": "辰午申"
+    },
+    {
+      "key": "乙亥5",
+      "page_JG": [
+        6128,
+        6037
+      ],
+      "default": "见机",
+      "prior": "见机",
+      "scan": "见机",
+      "G": "未卯亥",
+      "prior_text": "未卯亥"
+    },
+    {
+      "key": "丙子6",
+      "page_JG": [
+        6129,
+        6037
+      ],
+      "default": "见机",
+      "prior": "见机",
+      "scan": "见机",
+      "G": "子未寅",
+      "prior_text": "子未寅"
+    },
+    {
+      "key": "己卯3",
+      "page_JG": [
+        6018,
+        6039
+      ],
+      "default": "察微",
+      "prior": "察微",
+      "scan": "察微",
+      "G": "丑亥酉",
+      "prior_text": "丑亥酉"
+    },
+    {
+      "key": "己卯5",
+      "page_JG": [
+        6018,
+        6039
+      ],
+      "default": "见机",
+      "prior": "见机",
+      "scan": "见机",
+      "G": "未卯亥",
+      "prior_text": "未卯亥"
+    },
+    {
+      "key": "己卯9",
+      "page_JG": [
+        6019,
+        6039
+      ],
+      "default": "察微",
+      "prior": "察微",
+      "scan": "察微",
+      "G": "未亥卯",
+      "prior_text": "未亥卯"
+    },
+    {
+      "key": "庚辰3",
+      "page_JG": [
+        6050,
+        6039
+      ],
+      "default": "见机",
+      "prior": "见机",
+      "scan": "见机",
+      "G": "午辰寅",
+      "prior_text": "午辰寅"
+    },
+    {
+      "key": "庚辰6",
+      "page_JG": [
+        6050,
+        6039
+      ],
+      "default": "见机",
+      "prior": "见机",
+      "scan": "见机",
+      "G": "午丑申",
+      "prior_text": "午丑申"
+    },
+    {
+      "key": "庚辰11",
+      "page_JG": [
+        6130,
+        6040
+      ],
+      "default": "察微",
+      "prior": "察微",
+      "scan": "察微",
+      "G": "申戌子",
+      "prior_text": "申戌子"
+    },
+    {
+      "key": "辛巳6",
+      "page_JG": [
+        6020,
+        6040
+      ],
+      "default": "察微",
+      "prior": "察微",
+      "scan": "察微",
+      "G": "未寅酉",
+      "prior_text": "未寅酉"
+    },
+    {
+      "key": "癸未5",
+      "page_JG": [
+        6052,
+        6087
+      ],
+      "default": "察微",
+      "prior": "察微",
+      "scan": "察微",
+      "G": "巳丑酉",
+      "prior_text": "巳丑酉"
+    },
+    {
+      "key": "癸未9",
+      "page_JG": [
+        6131,
+        6087
+      ],
+      "default": "见机",
+      "prior": "见机",
+      "scan": "见机",
+      "G": "酉丑巳",
+      "prior_text": "酉丑巳"
+    },
+    {
+      "key": "甲申3",
+      "page_JG": [
+        6053,
+        6087
+      ],
+      "default": "见机",
+      "prior": "见机",
+      "scan": "见机",
+      "G": "午辰寅",
+      "prior_text": "午辰寅"
+    },
+    {
+      "key": "甲申5",
+      "page_JG": [
+        6053,
+        6087
+      ],
+      "default": "见机",
+      "prior": "见机",
+      "scan": "见机",
+      "G": "戌午寅",
+      "prior_text": "戌午寅"
+    },
+    {
+      "key": "甲申11",
+      "page_JG": [
+        6132,
+        6088
+      ],
+      "default": "见机",
+      "prior": "见机",
+      "scan": "见机",
+      "G": "辰午申",
+      "prior_text": "辰午申"
+    },
+    {
+      "key": "丁亥5",
+      "page_JG": [
+        6133,
+        6089
+      ],
+      "default": "见机",
+      "prior": "见机",
+      "scan": "见机",
+      "G": "未卯亥",
+      "prior_text": "未卯亥"
+    },
+    {
+      "key": "戊子4",
+      "page_JG": [
+        6055,
+        6089
+      ],
+      "default": "见机",
+      "prior": "见机",
+      "scan": "见机",
+      "G": "寅亥申",
+      "prior_text": "寅亥申"
+    },
+    {
+      "key": "己丑5",
+      "page_JG": [
+        6056,
+        6090
+      ],
+      "default": "察微",
+      "prior": "察微",
+      "scan": "察微",
+      "G": "巳丑酉",
+      "prior_text": "巳丑酉"
+    },
+    {
+      "key": "己丑9",
+      "page_JG": [
+        6134,
+        6090
+      ],
+      "default": "见机",
+      "prior": "见机",
+      "scan": "见机",
+      "G": "酉丑巳",
+      "prior_text": "酉丑巳"
+    },
+    {
+      "key": "庚寅3",
+      "page_JG": [
+        6057,
+        6090
+      ],
+      "default": "见机",
+      "prior": "见机",
+      "scan": "见机",
+      "G": "午辰寅",
+      "prior_text": "午辰寅"
+    },
+    {
+      "key": "庚寅5",
+      "page_JG": [
+        6057,
+        6090
+      ],
+      "default": "见机",
+      "prior": "见机",
+      "scan": "见机",
+      "G": "戌午寅",
+      "prior_text": "戌午寅"
+    },
+    {
+      "key": "庚寅11",
+      "page_JG": [
+        6058,
+        6041
+      ],
+      "default": "见机",
+      "prior": "见机",
+      "scan": "见机",
+      "G": "辰午申",
+      "prior_text": "辰午申"
+    },
+    {
+      "key": "辛卯3",
+      "page_JG": [
+        6022,
+        6041
+      ],
+      "default": "察微",
+      "prior": "察微",
+      "scan": "察微",
+      "G": "丑亥酉",
+      "prior_text": "丑亥酉"
+    },
+    {
+      "key": "辛卯9",
+      "page_JG": [
+        6023,
+        6041
+      ],
+      "default": "察微",
+      "prior": "察微",
+      "scan": "察微",
+      "G": "未亥卯",
+      "prior_text": "未亥卯"
+    },
+    {
+      "key": "癸巳9",
+      "page_JG": [
+        6136,
+        6091
+      ],
+      "default": "见机",
+      "prior": "见机",
+      "scan": "见机",
+      "G": "酉丑巳",
+      "prior_text": "酉丑巳"
+    },
+    {
+      "key": "甲午3",
+      "page_JG": [
+        6061,
+        6091
+      ],
+      "default": "察微",
+      "prior": "察微",
+      "scan": "察微",
+      "G": "戌申午",
+      "prior_text": "戌申午"
+    },
+    {
+      "key": "甲午7",
+      "page_JG": [
+        6062,
+        6092
+      ],
+      "default": "见机",
+      "prior": "候选外",
+      "scan": "见机",
+      "G": "寅申寅",
+      "prior_text": "申寅申"
+    },
+    {
+      "key": "甲午11",
+      "page_JG": [
+        6062,
+        6092
+      ],
+      "default": "见机",
+      "prior": "见机",
+      "scan": "见机",
+      "G": "辰午申",
+      "prior_text": "辰午申"
+    },
+    {
+      "key": "丁酉8",
+      "page_JG": [
+        6065,
+        6093
+      ],
+      "default": "见机",
+      "prior": "见机",
+      "scan": "见机",
+      "G": "未子巳",
+      "prior_text": "未子巳"
+    },
+    {
+      "key": "戊戌7",
+      "page_JG": [
+        6067,
+        6094
+      ],
+      "default": "复等",
+      "prior": "复等",
+      "scan": "复等",
+      "G": "巳亥巳",
+      "prior_text": "巳亥巳"
+    },
+    {
+      "key": "己亥5",
+      "page_JG": [
+        6068,
+        6094
+      ],
+      "default": "见机",
+      "prior": "见机",
+      "scan": "见机",
+      "G": "未卯亥",
+      "prior_text": "未卯亥"
+    },
+    {
+      "key": "己亥9",
+      "page_JG": [
+        6069,
+        6094
+      ],
+      "default": "察微",
+      "prior": "察微",
+      "scan": "察微",
+      "G": "未亥卯",
+      "prior_text": "未亥卯"
+    },
+    {
+      "key": "己亥11",
+      "page_JG": [
+        6069,
+        6094
+      ],
+      "default": "见机",
+      "prior": "见机",
+      "scan": "见机",
+      "G": "丑卯巳",
+      "prior_text": "丑卯巳"
+    },
+    {
+      "key": "庚子3",
+      "page_JG": [
+        6070,
+        6094
+      ],
+      "default": "见机",
+      "prior": "见机",
+      "scan": "见机",
+      "G": "午辰寅",
+      "prior_text": "午辰寅"
+    },
+    {
+      "key": "庚子7",
+      "page_JG": [
+        6071,
+        6042
+      ],
+      "default": "见机",
+      "prior": "见机",
+      "scan": "见机",
+      "G": "寅申寅",
+      "prior_text": "寅申寅"
+    },
+    {
+      "key": "庚子11",
+      "page_JG": [
+        6071,
+        6042
+      ],
+      "default": "见机",
+      "prior": "见机",
+      "scan": "见机",
+      "G": "辰午申",
+      "prior_text": "辰午申"
+    },
+    {
+      "key": "癸卯3",
+      "page_JG": [
+        6072,
+        6095
+      ],
+      "default": "察微",
+      "prior": "察微",
+      "scan": "察微",
+      "G": "丑亥酉",
+      "prior_text": "丑亥酉"
+    },
+    {
+      "key": "癸卯5",
+      "page_JG": [
+        6072,
+        6095
+      ],
+      "default": "见机",
+      "prior": "见机",
+      "scan": "见机",
+      "G": "未卯亥",
+      "prior_text": "未卯亥"
+    },
+    {
+      "key": "癸卯9",
+      "page_JG": [
+        6137,
+        6095
+      ],
+      "default": "见机",
+      "prior": "见机",
+      "scan": "见机",
+      "G": "酉丑巳",
+      "prior_text": "酉丑巳"
+    },
+    {
+      "key": "甲辰3",
+      "page_JG": [
+        6073,
+        6095
+      ],
+      "default": "察微",
+      "prior": "察微",
+      "scan": "察微",
+      "G": "戌申午",
+      "prior_text": "戌申午"
+    },
+    {
+      "key": "甲辰5",
+      "page_JG": [
+        6073,
+        6095
+      ],
+      "default": "见机",
+      "prior": "见机",
+      "scan": "见机",
+      "G": "戌午寅",
+      "prior_text": "戌午寅"
+    },
+    {
+      "key": "甲辰8",
+      "page_JG": [
+        6074,
+        6096
+      ],
+      "default": "察微",
+      "prior": "察微",
+      "scan": "察微",
+      "G": "寅未子",
+      "prior_text": "寅未子"
+    },
+    {
+      "key": "甲辰11",
+      "page_JG": [
+        6074,
+        6096
+      ],
+      "default": "见机",
+      "prior": "见机",
+      "scan": "见机",
+      "G": "辰午申",
+      "prior_text": "辰午申"
+    },
+    {
+      "key": "戊申6",
+      "page_JG": [
+        6138,
+        6043
+      ],
+      "default": "见机",
+      "prior": "见机",
+      "scan": "见机",
+      "G": "子未寅",
+      "prior_text": "子未寅"
+    },
+    {
+      "key": "己酉5",
+      "page_JG": [
+        6077,
+        6097
+      ],
+      "default": "察微",
+      "prior": "察微",
+      "scan": "察微",
+      "G": "巳丑酉",
+      "prior_text": "巳丑酉"
+    },
+    {
+      "key": "己酉8",
+      "page_JG": [
+        6139,
+        6097
+      ],
+      "default": "见机",
+      "prior": "见机",
+      "scan": "见机",
+      "G": "未子巳",
+      "prior_text": "未子巳"
+    },
+    {
+      "key": "庚戌9",
+      "page_JG": [
+        6141,
+        6044
+      ],
+      "default": "察微",
+      "prior": "察微",
+      "scan": "察微",
+      "G": "辰申子",
+      "prior_text": "辰申子"
+    },
+    {
+      "key": "辛亥5",
+      "page_JG": [
+        6028,
+        6044
+      ],
+      "default": "见机",
+      "prior": "见机",
+      "scan": "见机",
+      "G": "未卯亥",
+      "prior_text": "未卯亥"
+    },
+    {
+      "key": "辛亥11",
+      "page_JG": [
+        6029,
+        6044
+      ],
+      "default": "见机",
+      "prior": "见机",
+      "scan": "见机",
+      "G": "丑卯巳",
+      "prior_text": "丑卯巳"
+    },
+    {
+      "key": "壬子5",
+      "page_JG": [
+        6078,
+        6044
+      ],
+      "default": "见机",
+      "prior": "见机",
+      "scan": "见机",
+      "G": "未卯亥",
+      "prior_text": "未卯亥"
+    },
+    {
+      "key": "癸丑9",
+      "page_JG": [
+        6143,
+        6144
+      ],
+      "default": "见机",
+      "prior": "见机",
+      "scan": "见机",
+      "G": "酉丑巳",
+      "prior_text": "酉丑巳"
+    },
+    {
+      "key": "乙卯3",
+      "page_JG": [
+        6079,
+        6098
+      ],
+      "default": "察微",
+      "prior": "察微",
+      "scan": "察微",
+      "G": "丑亥酉",
+      "prior_text": "丑亥酉"
+    },
+    {
+      "key": "乙卯6",
+      "page_JG": [
+        6079,
+        6098
+      ],
+      "default": "见机",
+      "prior": "察微",
+      "scan": "察微",
+      "G": "戌巳子",
+      "prior_text": "戌巳子"
+    },
+    {
+      "key": "乙卯9",
+      "page_JG": [
+        6080,
+        6098
+      ],
+      "default": "察微",
+      "prior": "察微",
+      "scan": "察微",
+      "G": "未亥卯",
+      "prior_text": "未亥卯"
+    },
+    {
+      "key": "乙卯10",
+      "page_JG": [
+        6080,
+        6098
+      ],
+      "default": "察微",
+      "prior": "察微",
+      "scan": "察微",
+      "G": "酉子卯",
+      "prior_text": "酉子卯"
+    },
+    {
+      "key": "丁巳6",
+      "page_JG": [
+        6082,
+        6099
+      ],
+      "default": "见机",
+      "prior": "见机",
+      "scan": "见机",
+      "G": "酉辰亥",
+      "prior_text": "酉辰亥"
+    },
+    {
+      "key": "辛酉8",
+      "page_JG": [
+        6031,
+        6045
+      ],
+      "default": "见机",
+      "prior": "见机",
+      "scan": "见机",
+      "G": "未子巳",
+      "prior_text": "未子巳"
+    },
+    {
+      "key": "壬戌5",
+      "page_JG": [
+        6085,
+        6045
+      ],
+      "default": "见机",
+      "prior": "见机",
+      "scan": "见机",
+      "G": "未卯亥",
+      "prior_text": "未卯亥"
+    },
+    {
+      "key": "壬戌8",
+      "page_JG": [
+        6145,
+        6100
+      ],
+      "default": "见机",
+      "prior": "见机",
+      "scan": "见机",
+      "G": "辰酉寅",
+      "prior_text": "辰酉寅"
+    },
+    {
+      "key": "癸亥5",
+      "page_JG": [
+        6086,
+        6100
+      ],
+      "default": "见机",
+      "prior": "见机",
+      "scan": "见机",
+      "G": "未卯亥",
+      "prior_text": "未卯亥"
+    },
+    {
+      "key": "癸亥9",
+      "page_JG": [
+        6146,
+        6100
+      ],
+      "default": "见机",
+      "prior": "见机",
+      "scan": "见机",
+      "G": "酉丑巳",
+      "prior_text": "酉丑巳"
+    },
+    {
+      "key": "癸亥11",
+      "page_JG": [
+        6146,
+        6100
+      ],
+      "default": "见机",
+      "prior": "见机",
+      "scan": "见机",
+      "G": "丑卯巳",
+      "prior_text": "丑卯巳"
+    }
+  ]
+}
