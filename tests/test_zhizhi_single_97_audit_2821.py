@@ -39,11 +39,8 @@ class ZhizhiSingle97AuditTest(unittest.TestCase):
         self.assertEqual(len(previous_raw), previous_ref['bytes'])
         self.assertEqual(hashlib.sha256(previous_raw).hexdigest(), previous_ref['sha256'])
         last, previous = json.loads(last_raw.decode('utf-8')), json.loads(previous_raw.decode('utf-8'))
-        self.assertEqual([w['id'] for w in previous['external_witnesses']], ['DLR-WIT-6381'])
-        self.assertEqual([w['id'] for w in last['external_witnesses']], [
-            'DLR-WIT-6382', 'DLR-WIT-6383', 'DLR-WIT-6384', 'DLR-WIT-6385',
-            'DLR-WIT-6386', 'DLR-WIT-6387', 'DLR-WIT-6388', 'DLR-WIT-6389'
-        ])
+        self.assertEqual([w['id'] for w in previous['external_witnesses']], ['DLR-WIT-6390', 'DLR-WIT-6391'])
+        self.assertEqual([w['id'] for w in last['external_witnesses']], ['DLR-WIT-6392', 'DLR-WIT-6393', 'DLR-WIT-6394', 'DLR-WIT-6395'])
         previous_tip = chain(previous['previous_chain'], previous_ref['sha256'])
         self.assertEqual(last['previous_chain'], previous_tip)
         self.assertEqual(manifest['chain_tip'], chain(last['previous_chain'], last_ref['sha256']))
@@ -67,10 +64,20 @@ class ZhizhiSingle97AuditTest(unittest.TestCase):
         self.assertEqual(data['summary']['cases'], 40)
         self.assertEqual(data['summary']['explicit_full_sequences'], 10)
         self.assertEqual(data['summary']['reconstructed_sequences'], 6)
-        self.assertEqual(data['summary']['partial_positions_or_branch_sets'], 18)
+        self.assertEqual(data['summary']['partial_positions_or_branch_sets'], 19)
         self.assertEqual(data['summary']['insufficient_text'], 5)
-        self.assertEqual(data['summary']['duplicate_conflict'], 1)
+        self.assertEqual(data['summary']['duplicate_conflict'], 0)
         self.assertEqual(len(data['cases']), 40)
+
+    def test_session_2826_wuyin_wuchen_reconciliation(self):
+        data = json.loads((ROOT / 'study' / 'data' / 'zhizhi-wuyin-wuchen-mislabel-reconciliation-2826-r1.json').read_text(encoding='utf-8'))
+        self.assertEqual(data['alignment']['match_count'], 10)
+        self.assertEqual(data['alignment']['copied_row_count'], 2)
+        self.assertEqual(data['alignment']['A_rows_matching_wuyin_B_instead'], ['四', '五'])
+        self.assertFalse(data['wuyin_second_case']['A_block_entry']['valid_as_wuyin_evidence'])
+        self.assertTrue(data['wuyin_second_case']['B_block_entry']['valid_as_wuyin_evidence'])
+        self.assertEqual(data['wuyin_second_case']['B_block_entry']['course_type'], '知一，退茹，斩关，重阴，三奇')
+        self.assertEqual(data['uw_alternative_scan']['pages'], 854)
 
 if __name__ == '__main__':
     unittest.main()

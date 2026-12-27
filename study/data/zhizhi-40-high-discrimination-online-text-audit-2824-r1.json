@@ -12,14 +12,19 @@
     "daizhige_targeted_entries_found": 40,
     "explicit_full_sequences": 10,
     "reconstructed_sequences": 6,
-    "partial_positions_or_branch_sets": 18,
+    "partial_positions_or_branch_sets": 19,
     "insufficient_text": 5,
-    "duplicate_conflict": 1,
+    "duplicate_conflict": 0,
     "shidianguji_chart_sequences": 2,
     "shidianguji_additional_text_clues": 4,
     "panquan_cross_platform_text_checks": 1,
     "original_417_target_page_images_read_this_session": 0,
-    "all_40_JG_observed_match_parity_first": true
+    "all_40_JG_observed_match_parity_first": true,
+    "mislabelled_block_case_count": 1,
+    "mislabelled_A_block_rows": 12,
+    "A_block_rows_matching_correct_Wuchen": 10,
+    "A_block_rows_copied_from_true_Wuyin": 2,
+    "original_417_target_folio_images_read_this_session": 0
   },
   "method": {
     "cohort": "SESSION-2821 40个比用优先与简化孟仲季先筛结果不同、且《经纬》J/G均支持比用优先的案例。",
@@ -198,12 +203,17 @@
       "parity": "子",
       "rank_then_parity": "丑",
       "observed_JG": "子",
-      "status": "DUPLICATE_CONFLICT",
+      "status": "PARTIAL_BRANCH_SET",
       "sequence": null,
-      "summary": "同一在线全文出现两条同题、同干上辰记录：一条课体比用退茹不备天罡，另一条知一退茹斩关重阴三奇。属于网页文本内部重复异文，不能择一代替J/G。",
+      "summary": "A块第347行虽标“戊寅日第二局”，但该块在六十甲子顺序上应为戊辰日；WIT-6392/6393确认A二为戊辰二，故不得作为戊寅二证据。真实戊寅二是B块第1187行，课体知一、退茹、斩关、重阴、三奇；解文只说三传四课凡历戌亥子丑寅卯辰，未明确三传全序。",
       "source_witnesses": [
-        "DLR-WIT-6382"
-      ]
+        "DLR-WIT-6382",
+        "DLR-WIT-6390",
+        "DLR-WIT-6391",
+        "DLR-WIT-6392",
+        "DLR-WIT-6393"
+      ],
+      "branch_set": "戌亥子丑寅卯辰"
     },
     {
       "key": "戊寅8",
@@ -646,16 +656,19 @@
     }
   ],
   "key_findings": [
-    "40个高区分度课题均在Daizhige全文中定位到对应标题，但只有部分条目明确三传。",
-    "10局达到明确全序；另7局可从已标出的初/中/末位或连茹条件复原；其余23局保留部分线索、不足或重复冲突状态。",
-    "甲子六图像读寅酉辰，丙寅八图像读子巳戌，均与比用优先候选相合。",
-    "戊寅二在Daizhige同一页面出现两条同题、同干上辰而课体标签不同的记录，必须保留为文本内部重复异文。",
-    "Panquan甲午二与Daizhige甲午二段落近乎相同，不能视为独立版本重复验证。"
+    "40个高区分度课题均已在在线全文中定位，但网络文本中的日期题头必须先做六十甲子顺序校验。",
+    "10局明确全序、6局位置复原、19局部分传位/支集合、5局文本不足；原先“戊寅二重复冲突”已撤回，改为日期题头误标并归入部分支集合。",
+    "Daizhige A块在丁卯日第十二局之后，依六十甲子应为戊辰日。太极阁明确指出Daizhige录本将戊辰日十二局误标为戊寅日。",
+    "A块12局中，第一至三局及第六至十二局共10局与戊辰日校录对应；第四、第五局却与真实戊寅日B块相同，显示A块存在两条戊寅条目的混入/复制。",
+    "B块在丁丑日第十二局之后，符合戊寅日顺序；真正戊寅二仅见B块知一、退茹、斩关、重阴、三奇，正文列出七支但未明确三传全序。",
+    "戊辰日第四、第五局的校录分别为元首、奇化、元胎、地结，以及重审、润下、旬化；与A块第四、第五局不同。",
+    "UW-000BF1868C5Y821662是另一个华盛顿大学馆藏数字对象，854页、173.7MB；需先完成卷册与叶码映射，不能直接当作417的同页替代。"
   ],
   "limitations": [
-    "所有Daizhige/识典/磐泉文字或图像都不是417第65–421面目标原图。",
-    "10个明确全序来自网络转录或在线图像，仍需417目标叶目验。",
-    "7个复原序列不是原文逐字明列，必须保留推导标记。",
-    "不得将网络来源命中数等同独立版本数或算法准确率。"
+    "Daizhige、Wap、Taiji、Shuyuan等均是网络转录/图像入口；除非核对实体底本，不把网站数当作独立版本数。",
+    "A块的日期题头被太极阁校录说明指出误标；A4/A5与B4/B5相同，不得作为第二个戊寅日版本。",
+    "真实戊寅二B块的“戌亥子丑寅卯辰”是三传四课所历支集合，未明确标出三传顺序。",
+    "40局的网络文本分类不能替代417原图逐叶目验，也不能据此宣称算法准确率。",
+    "本轮未读取417第149面，也未读取UW扫描中的对应叶。"
   ]
 }
