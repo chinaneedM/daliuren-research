@@ -1,0 +1,197 @@
+{
+  "schema": "D8-WUYIN-TWO-BLOCK-COMPARISON-R1",
+  "created_on": "2026-12-27",
+  "source": {
+    "daizhige_url": "https://daizhige.org/%E6%98%93%E8%97%8F/%E6%9C%AF%E6%95%B0/%E5%85%AD%E5%A3%AC%E7%9B%B4%E6%8C%87%E5%BE%A1%E5%AE%9A.html",
+    "panquan_url": "https://www.panquan.net/post/437/2",
+    "daizhige_total_lines": 5059,
+    "commons_catalogue_metadata": "同一417扫描文件的文件页说明同时著录《御定六壬直指》二卷及《御定六壬直指析义》六卷；该组合书目元数据不足以把Daizhige的A/B文本块分派到具体书名。"
+  },
+  "occurrences": [
+    {
+      "block": "A",
+      "line_start": 340,
+      "line_end": 423,
+      "preceded_by": "丁卯日第十二局",
+      "chronological_position": false,
+      "entries": [
+        {
+          "lesson": "一",
+          "course_type": "伏吟、天罗、斩关、泆女、元胎"
+        },
+        {
+          "lesson": "二",
+          "course_type": "比用、退茹、不备、天罡"
+        },
+        {
+          "lesson": "三",
+          "course_type": "重审、间传、极阴、龙德"
+        },
+        {
+          "lesson": "四",
+          "course_type": "元首、元胎、不备、乱首"
+        },
+        {
+          "lesson": "五",
+          "course_type": "重审、炎上、泆女、斩关"
+        },
+        {
+          "lesson": "六",
+          "course_type": "缀瑕、四绝、度厄"
+        },
+        {
+          "lesson": "七",
+          "course_type": "反吟、元胎、见机、斩关"
+        },
+        {
+          "lesson": "八",
+          "course_type": "重审、斩关、天罗、飞魂"
+        },
+        {
+          "lesson": "九",
+          "course_type": "弹射、润下、斩关、励德"
+        },
+        {
+          "lesson": "十",
+          "course_type": "弹射、元胎、孤寡"
+        },
+        {
+          "lesson": "十一",
+          "course_type": "重审、间传、泆女、涉三渊"
+        },
+        {
+          "lesson": "十二",
+          "course_type": "别责、不备、进退"
+        }
+      ]
+    },
+    {
+      "block": "B",
+      "line_start": 1180,
+      "line_end": 1263,
+      "preceded_by": "丁丑日第十二局",
+      "chronological_position": true,
+      "entries": [
+        {
+          "lesson": "一",
+          "course_type": "伏吟、自任、元胎"
+        },
+        {
+          "lesson": "二",
+          "course_type": "知一、退茹、斩关、重阴、三奇"
+        },
+        {
+          "lesson": "三",
+          "course_type": "重审、间传、极阴、三奇、龙战、励德"
+        },
+        {
+          "lesson": "四",
+          "course_type": "元首、元胎、不备、乱首"
+        },
+        {
+          "lesson": "五",
+          "course_type": "重审、炎上、泆女、斩关"
+        },
+        {
+          "lesson": "六",
+          "course_type": "重审、四绝"
+        },
+        {
+          "lesson": "七",
+          "course_type": "无依、元胎、度厄"
+        },
+        {
+          "lesson": "八",
+          "course_type": "知一、斩关、铸印、蓦越"
+        },
+        {
+          "lesson": "九",
+          "course_type": "昴星、虎视、三光、转蓬、励德"
+        },
+        {
+          "lesson": "十",
+          "course_type": "重审、元胎、不备"
+        },
+        {
+          "lesson": "十一",
+          "course_type": "重审、间传、斩关、登三天、狡童"
+        },
+        {
+          "lesson": "十二",
+          "course_type": "重审、进茹"
+        }
+      ]
+    }
+  ],
+  "comparison": {
+    "total_entries_per_block": 12,
+    "same_course_type_lessons": [
+      "四",
+      "五"
+    ],
+    "different_course_type_lessons": [
+      "一",
+      "二",
+      "三",
+      "六",
+      "七",
+      "八",
+      "九",
+      "十",
+      "十一",
+      "十二"
+    ],
+    "differing_count": 10,
+    "note": "两块均从戊寅日第一局连续列到第十二局；并非仅第二局孤立重复。第四、第五局课体标签相同，其余十局不同。"
+  },
+  "focused_case": {
+    "key": "戊寅日第二局",
+    "jingwei_J": "子",
+    "jingwei_G": "子",
+    "parity_first": "子",
+    "simplified_rank_then_parity": "丑",
+    "block_A": {
+      "line": 347,
+      "course_type": "比用、退茹、不备、天罡"
+    },
+    "block_B": {
+      "line": 1187,
+      "course_type": "知一、退茹、斩关、重阴、三奇"
+    },
+    "panquan": {
+      "line": 723,
+      "course_type": "知一、退茹、斩关、重阴、三奇",
+      "matches_block": "B"
+    },
+    "interpretation": "J/G原读与比用优先候选均为子；A块课体标签“比用”与之相容。B块“知一”是不同课体标签，但文本未直接列出初传支，不能仅凭标签推断其初传为丑或判定规则反例。"
+  },
+  "evidence": {
+    "daizhige_block_A": "戊寅日第一至十二局在第340–423行；第二局在第347行。",
+    "daizhige_block_B": "戊寅日第一至十二局在第1180–1263行；第二局在第1187行。",
+    "panquan_block": "磐泉驿站第2页出现戊寅日第二局B块课体，位于丁丑日第十二局之后。",
+    "status": "ONLINE_TRANSCRIPTION_STRUCTURAL_COMPARISON_NOT_FACSIMILE"
+  },
+  "hypotheses": [
+    {
+      "id": "H1",
+      "claim": "Daizhige网页可能汇入两种文本层或两部相关作品，形成两个戊寅日十二局块。",
+      "status": "PLAUSIBLE_NOT_PROVEN"
+    },
+    {
+      "id": "H2",
+      "claim": "B块是较符合六十甲子顺序的连续主序文本，A块是插入或另一层文本。",
+      "status": "ORDER_OBSERVATION_ONLY"
+    },
+    {
+      "id": "H3",
+      "claim": "A/B块分别对应《御定六壬直指》与《御定六壬直指析义》。",
+      "status": "UNVERIFIED_NO_ASSIGNMENT"
+    }
+  ],
+  "limitations": [
+    "网页行号只对应当前Daizhige转录页，不是纸本叶码。",
+    "Panquan与Daizhige的B块措辞相同，不能计为两个独立版本。",
+    "尚未获得417原始扫描第149面同课位图像；不裁定A/B哪一块对应417。",
+    "课体标签不等于具体初传读数，不能据“知一/比用”直接反推三传。"
+  ]
+}
