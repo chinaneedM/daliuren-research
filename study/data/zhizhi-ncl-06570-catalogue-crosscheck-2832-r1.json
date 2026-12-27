@@ -1,0 +1,111 @@
+{
+  "schema": "D8-NCL-06570-CATALOGUE-CROSSCHECK-R1",
+  "session": "SESSION-2832",
+  "baseline": {
+    "head": "2ce85767c4c9b87ac69656531ae07f42b63a7066",
+    "tree": "b6fcb2bc4a8e8f956aade7edc4e8c3c6b5ab6e22"
+  },
+  "source_registry_delta": {
+    "path": "docs/source-registry/objects/baa5406bff1d9e1d0f44c0bab145cb3ed918318390d393f3c89972ca70f801a9.part",
+    "sha256": "baa5406bff1d9e1d0f44c0bab145cb3ed918318390d393f3c89972ca70f801a9",
+    "bytes": 4966,
+    "previous_chain": "60e99cfd0587a729959d4dad317c39a8f96491a692b8a7f7b920c0821f314aea",
+    "chain_tip": "100702b35a0c5720f6b80191616c65135a05e02499a159756fcf51ccc8a37f3b",
+    "added_source_entries": 0,
+    "added_witnesses": [
+      "DLR-WIT-6406",
+      "DLR-WIT-6407",
+      "DLR-WIT-6408",
+      "DLR-WIT-6409"
+    ],
+    "expected_counts_after_replay": {
+      "sources": 680,
+      "witnesses": 6409
+    }
+  },
+  "scan_access": {
+    "target": "NCL-06570 六壬直指析義 PDF",
+    "pdf_pages": 901,
+    "requested_page_range": [
+      101,
+      150
+    ],
+    "prior_cover_target": 49,
+    "page49_status": "UNREAD",
+    "visually_inspected_pages_this_session": [],
+    "access_attempts": [
+      {
+        "target": "Commons page parameter page=101",
+        "result": "NOT_ACCESSIBLE_VIA_CURRENT_WEB_TOOL"
+      },
+      {
+        "target": "Commons page parameter page=49",
+        "result": "NOT_ACCESSIBLE_VIA_CURRENT_WEB_TOOL"
+      },
+      {
+        "target": "Commons direct PDF/thumb URLs",
+        "result": "NOT_ACCESSIBLE_VIA_CURRENT_WEB_TOOL"
+      },
+      {
+        "target": "National Central Library image viewer",
+        "result": "JavaScript-required viewer not available through current retrieval path"
+      }
+    ],
+    "full_pdf_downloaded": false,
+    "ocr_performed": false,
+    "bypassed_access_controls": false,
+    "interpretation": "Retrieval-path limitation only; no inference about unseen pages."
+  },
+  "catalogue_crosswalk": [
+    {
+      "witness": "NCL-06570",
+      "title": "六壬直指析義",
+      "edition": "舊鈔本",
+      "juan": 6,
+      "booklets": 24,
+      "other_title": "六壬",
+      "status": "separate physical item; booklet-to-volume mapping unresolved"
+    },
+    {
+      "witness": "DLR-WIT-6406",
+      "catalogue": "中國古籍善本書目 子部三, entry 409",
+      "description": "御定六壬直指二卷 + 析義六卷; 清康熙內府抄本",
+      "distinction": "separate catalogue object; not identified with NCL-06570"
+    },
+    {
+      "witness": "DLR-WIT-6407",
+      "catalogue": "北京大學圖書館藏李氏書目, page 84",
+      "description": "two-volume 御定六壬直指, OCR reads 宜統三年(1911)李紹顏抄本, front has a six-volume 折義目; same page separately lists six-volume 折義 and one-volume 六王直指",
+      "distinction": "separate Li-family catalogue evidence; original page image and binding relation unverified"
+    },
+    {
+      "witness": "DLR-WIT-6408",
+      "catalogue": "徐氏家藏書目 卷三",
+      "description": "六壬玉課要十卷 appears twice in the extracted catalogue text",
+      "distinction": "separate title lead; not identified with NCL page-4 玉課 inscription"
+    },
+    {
+      "witness": "DLR-WIT-6409",
+      "source": "NLC416-12jh000126-33188 composite scan",
+      "description": "two extracted passages use 玉課中以日干為主 / 玉課以日干為主",
+      "distinction": "later lexical parallel only; anthology boundaries and some OCR remain uncertain"
+    }
+  ],
+  "conclusions": [
+    "The NCL-06570 6-volume/24-booklet physical item must remain distinct from the Kangxi imperial and 1911 Li Shaoyan catalogue records.",
+    "玉課 is ambiguous: it appears as an independent title in another catalogue and as a generic term in later 六壬 text; the NCL page-4 inscription cannot yet be identified.",
+    "No volume-to-booklet mapping or target case identification was achieved this session."
+  ],
+  "unresolved": [
+    "NCL-06570 PDF pages 101-150 not visually inspected.",
+    "Page-49 blue cover title unread.",
+    "24 booklets to six volumes mapping unresolved.",
+    "戊辰二、戊寅二 and control cases not located in the NCL object."
+  ],
+  "next_actions": [
+    "Find a lawful, accessible page-level image route for the same NCL-06570 physical object or a separately identified catalogue copy.",
+    "When page images are available, inspect pages 101-150 and page 49 without extrapolating unseen pages.",
+    "Continue the catalogue crosswalk while keeping the NCL, Kangxi imperial, and 1911 Li Shaoyan objects distinct.",
+    "Only after page evidence, map 24 booklets to six volumes and locate 戊辰二、戊寅二 plus controls."
+  ]
+}
