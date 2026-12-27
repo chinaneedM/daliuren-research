@@ -28,15 +28,24 @@ class ZhizhiSingle97AuditTest(unittest.TestCase):
         self.assertEqual(summary['latest_batch_anchor'], 1)
         self.assertEqual(summary['latest_batch_other_half'], 14)
 
-    def test_source_registry_last_delta_integrity(self):
+    def test_source_registry_recent_delta_chain(self):
         manifest = json.loads((ROOT / 'docs' / 'SOURCE-REGISTRY-R1.json').read_text(encoding='utf-8'))
-        last_ref = manifest['deltas'][-1]
+        refs = manifest['deltas']
+        last_ref, previous_ref = refs[-1], refs[-2]
         last_raw = (ROOT / 'docs' / 'source-registry' / 'objects' / (last_ref['sha256'] + '.part')).read_bytes()
+        previous_raw = (ROOT / 'docs' / 'source-registry' / 'objects' / (previous_ref['sha256'] + '.part')).read_bytes()
         self.assertEqual(len(last_raw), last_ref['bytes'])
         self.assertEqual(hashlib.sha256(last_raw).hexdigest(), last_ref['sha256'])
-        last = json.loads(last_raw.decode('utf-8'))
-        self.assertEqual([w['id'] for w in last['external_witnesses']], ['DLR-WIT-6381'])
-        self.assertEqual(last['previous_chain'], '36cd9a02d750c4667b9b1ace62b9a4cab819ec3dcd36336e61f30cb1fa92c5ea')
+        self.assertEqual(len(previous_raw), previous_ref['bytes'])
+        self.assertEqual(hashlib.sha256(previous_raw).hexdigest(), previous_ref['sha256'])
+        last, previous = json.loads(last_raw.decode('utf-8')), json.loads(previous_raw.decode('utf-8'))
+        self.assertEqual([w['id'] for w in previous['external_witnesses']], ['DLR-WIT-6381'])
+        self.assertEqual([w['id'] for w in last['external_witnesses']], [
+            'DLR-WIT-6382', 'DLR-WIT-6383', 'DLR-WIT-6384', 'DLR-WIT-6385',
+            'DLR-WIT-6386', 'DLR-WIT-6387', 'DLR-WIT-6388', 'DLR-WIT-6389'
+        ])
+        previous_tip = chain(previous['previous_chain'], previous_ref['sha256'])
+        self.assertEqual(last['previous_chain'], previous_tip)
         self.assertEqual(manifest['chain_tip'], chain(last['previous_chain'], last_ref['sha256']))
 
     def test_session_2822_triage_scope(self):
@@ -52,6 +61,16 @@ class ZhizhiSingle97AuditTest(unittest.TestCase):
         self.assertFalse(data['verification']['ocr_performed'])
         self.assertEqual(data['verification']['target_folios_pending'], [65, 214, 221, 223])
         self.assertEqual(data['verification']['registered_witness'], 'DLR-WIT-6381')
+
+    def test_session_2824_online_case_matrix(self):
+        data = json.loads((ROOT / 'study' / 'data' / 'zhizhi-40-high-discrimination-online-text-audit-2824-r1.json').read_text(encoding='utf-8'))
+        self.assertEqual(data['summary']['cases'], 40)
+        self.assertEqual(data['summary']['explicit_full_sequences'], 10)
+        self.assertEqual(data['summary']['reconstructed_sequences'], 6)
+        self.assertEqual(data['summary']['partial_positions_or_branch_sets'], 18)
+        self.assertEqual(data['summary']['insufficient_text'], 5)
+        self.assertEqual(data['summary']['duplicate_conflict'], 1)
+        self.assertEqual(len(data['cases']), 40)
 
 if __name__ == '__main__':
     unittest.main()
