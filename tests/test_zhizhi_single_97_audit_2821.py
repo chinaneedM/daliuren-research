@@ -40,9 +40,9 @@ class ZhizhiSingle97AuditTest(unittest.TestCase):
         self.assertEqual(hashlib.sha256(previous_raw).hexdigest(), previous_ref['sha256'])
         last, previous = json.loads(last_raw.decode('utf-8')), json.loads(previous_raw.decode('utf-8'))
         self.assertEqual(previous['external_witnesses'], [])
-        self.assertEqual([c['id'] for c in previous['corrections']], ['DLR-COR-0001'])
-        self.assertEqual(last['external_witnesses'], [])
-        self.assertEqual([c['id'] for c in last['corrections']], ['DLR-WIT-6390', 'DLR-WIT-6392', 'DLR-WIT-6393'])
+        self.assertEqual([c['id'] for c in previous['corrections']], ['DLR-WIT-6390', 'DLR-WIT-6392', 'DLR-WIT-6393'])
+        self.assertEqual([w['id'] for w in last['external_witnesses']], ['DLR-WIT-6396', 'DLR-WIT-6397', 'DLR-WIT-6398', 'DLR-WIT-6399'])
+        self.assertEqual([c['id'] for c in last['corrections']], ['DLR-WIT-6394', 'DLR-WIT-6395'])
         previous_tip = chain(previous['previous_chain'], previous_ref['sha256'])
         self.assertEqual(last['previous_chain'], previous_tip)
         self.assertEqual(manifest['chain_tip'], chain(last['previous_chain'], last_ref['sha256']))
@@ -88,6 +88,16 @@ class ZhizhiSingle97AuditTest(unittest.TestCase):
         self.assertEqual(data['alignment']['copied_row_count'], 0)
         self.assertEqual(data['blocks']['A']['rows'][3]['course_type'], '元首，奇化，元胎，地结')
         self.assertEqual(data['blocks']['A']['rows'][4]['course_type'], '重审，润下，旬化')
+
+    def test_session_2828_two_copy_source_identity(self):
+        data = json.loads((ROOT / 'study' / 'data' / 'zhizhi-two-copy-source-identity-2828-r1.json').read_text(encoding='utf-8'))
+        self.assertEqual(data['objects']['NCL_06570']['catalog']['stitched_booklets'], 24)
+        self.assertEqual(data['objects']['NCL_06570']['catalog']['volumes'], 6)
+        self.assertEqual(data['objects']['NCL_06570']['digital_object']['file_pages'], 901)
+        self.assertEqual(data['objects']['UW_000BF1868C5Y821662']['physical_description']['volumes'], 7)
+        self.assertEqual(data['objects']['UW_000BF1868C5Y821662']['digital_objects'][0]['file_pages'], 854)
+        self.assertEqual(data['relationship_to_417']['status'], 'PLAUSIBLE_BUT_UNVERIFIED')
+        self.assertIn('A/B块在得到至少两处以上原叶共同特征前，保持不分派。', data['next_actions'])
 
 if __name__ == '__main__':
     unittest.main()
