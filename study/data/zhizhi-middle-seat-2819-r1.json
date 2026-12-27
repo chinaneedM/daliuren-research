@@ -1,0 +1,515 @@
+{
+  "witnesses": {
+    "Z6": 3783,
+    "Z13": 6289,
+    "Z65": 6290,
+    "Z91": 6291,
+    "Z92": 6292,
+    "Z193": 6293,
+    "Z210": 6294,
+    "Z271": 6295,
+    "Z272": 6296,
+    "Z373": 6297
+  },
+  "affected_prior_inferences": [
+    2594,
+    3767,
+    3775
+  ],
+  "old_inferred": "亥巳亥",
+  "Z272_read": "巳亥巳",
+  "policies": {
+    "all": {
+      "fixed": [],
+      "rings": [],
+      "ground_from_day": "子亥巳"
+    },
+    "side_first": {
+      "fixed": [],
+      "rings": [],
+      "ground_from_day": "子亥巳"
+    }
+  },
+  "rows": {
+    "戊辰6": {
+      "site": [
+        91,
+        "下"
+      ],
+      "witness": 6291,
+      "raw": "子戊未子亥辰午亥",
+      "Z": "子未寅",
+      "blue": "子未寅",
+      "choices": {
+        "子": {
+          "seq": "子未寅",
+          "ground": "巳子未",
+          "void": "戌亥",
+          "states": "实实实",
+          "middle_equals_home": false,
+          "middle_sits_on_home": false
+        },
+        "亥": {
+          "seq": "亥午丑",
+          "ground": "辰亥午",
+          "void": "戌亥",
+          "states": "本临实",
+          "middle_equals_home": false,
+          "middle_sits_on_home": false
+        },
+        "午": {
+          "seq": "午丑申",
+          "ground": "亥午丑",
+          "void": "戌亥",
+          "states": "临实实",
+          "middle_equals_home": false,
+          "middle_sits_on_home": false
+        }
+      },
+      "calculation": {
+        "upper": "子未亥午",
+        "lower": "戊子辰亥",
+        "thief": "134",
+        "attack": "2",
+        "raw": "子亥午",
+        "same_positions": [
+          1,
+          4
+        ],
+        "eligible": "子午",
+        "choices": {
+          "子": {
+            "positions": [
+              1
+            ],
+            "ground": "巳",
+            "rank": "孟",
+            "marks": [
+              "巳=戊",
+              "未=未己",
+              "戌=戌"
+            ],
+            "depth": 4
+          },
+          "亥": {
+            "positions": [
+              3
+            ],
+            "ground": "辰",
+            "rank": "季",
+            "marks": [
+              "辰=辰",
+              "巳=戊",
+              "未=未己",
+              "戌=戌"
+            ],
+            "depth": 5
+          },
+          "午": {
+            "positions": [
+              4
+            ],
+            "ground": "亥",
+            "rank": "孟",
+            "marks": [
+              "亥=亥壬",
+              "子=子",
+              "丑=癸"
+            ],
+            "depth": 4
+          }
+        },
+        "by_rank": "子午",
+        "by_depth": "子午"
+      }
+    },
+    "戊辰7": {
+      "site": [
+        92,
+        "上"
+      ],
+      "witness": 6292,
+      "raw": "亥戊巳亥戌辰辰戌",
+      "Z": "亥巳亥",
+      "blue": "巳亥巳",
+      "choices": {
+        "亥": {
+          "seq": "亥巳亥",
+          "ground": "巳亥巳",
+          "void": "戌亥",
+          "states": "本临本",
+          "middle_equals_home": true,
+          "middle_sits_on_home": false
+        },
+        "巳": {
+          "seq": "巳亥巳",
+          "ground": "亥巳亥",
+          "void": "戌亥",
+          "states": "临本临",
+          "middle_equals_home": false,
+          "middle_sits_on_home": true
+        }
+      },
+      "calculation": {
+        "upper": "亥巳戌辰",
+        "lower": "戊亥辰戌",
+        "thief": "12",
+        "attack": "",
+        "raw": "亥巳",
+        "same_positions": [],
+        "eligible": "亥巳",
+        "choices": {
+          "亥": {
+            "positions": [
+              1
+            ],
+            "ground": "巳",
+            "rank": "孟",
+            "marks": [
+              "巳=戊",
+              "未=未己",
+              "戌=戌"
+            ],
+            "depth": 4
+          },
+          "巳": {
+            "positions": [
+              2
+            ],
+            "ground": "亥",
+            "rank": "孟",
+            "marks": [
+              "亥=亥壬",
+              "子=子",
+              "丑=癸"
+            ],
+            "depth": 4
+          }
+        },
+        "by_rank": "亥巳",
+        "by_depth": "亥巳"
+      }
+    },
+    "戊戌6": {
+      "site": [
+        271,
+        "下"
+      ],
+      "witness": 6295,
+      "raw": "子戊未子巳戌子巳",
+      "Z": "子未寅",
+      "blue": "子未寅",
+      "choices": {
+        "子": {
+          "seq": "子未寅",
+          "ground": "巳子未",
+          "void": "辰巳",
+          "states": "临实实",
+          "middle_equals_home": false,
+          "middle_sits_on_home": false
+        }
+      },
+      "calculation": {
+        "upper": "子未巳子",
+        "lower": "戊子戌巳",
+        "thief": "1",
+        "attack": "24",
+        "raw": "子",
+        "same_positions": [
+          1
+        ],
+        "eligible": "子",
+        "choices": {
+          "子": {
+            "positions": [
+              1
+            ],
+            "ground": "巳",
+            "rank": "孟",
+            "marks": [
+              "巳=戊",
+              "未=未己",
+              "戌=戌"
+            ],
+            "depth": 4
+          }
+        },
+        "by_rank": "子",
+        "by_depth": "子"
+      }
+    },
+    "戊戌7": {
+      "site": [
+        272,
+        "上"
+      ],
+      "witness": 6296,
+      "raw": "亥戊巳亥辰戌戌辰",
+      "Z": "巳亥巳",
+      "blue": "巳亥巳",
+      "choices": {
+        "亥": {
+          "seq": "亥巳亥",
+          "ground": "巳亥巳",
+          "void": "辰巳",
+          "states": "临本临",
+          "middle_equals_home": true,
+          "middle_sits_on_home": false
+        },
+        "巳": {
+          "seq": "巳亥巳",
+          "ground": "亥巳亥",
+          "void": "辰巳",
+          "states": "本临本",
+          "middle_equals_home": false,
+          "middle_sits_on_home": true
+        }
+      },
+      "calculation": {
+        "upper": "亥巳辰戌",
+        "lower": "戊亥戌辰",
+        "thief": "12",
+        "attack": "",
+        "raw": "亥巳",
+        "same_positions": [],
+        "eligible": "亥巳",
+        "choices": {
+          "亥": {
+            "positions": [
+              1
+            ],
+            "ground": "巳",
+            "rank": "孟",
+            "marks": [
+              "巳=戊",
+              "未=未己",
+              "戌=戌"
+            ],
+            "depth": 4
+          },
+          "巳": {
+            "positions": [
+              2
+            ],
+            "ground": "亥",
+            "rank": "孟",
+            "marks": [
+              "亥=亥壬",
+              "子=子",
+              "丑=癸"
+            ],
+            "depth": 4
+          }
+        },
+        "by_rank": "亥巳",
+        "by_depth": "亥巳"
+      }
+    },
+    "乙酉6": {
+      "site": [
+        193,
+        "下"
+      ],
+      "witness": 6293,
+      "raw": "亥乙午亥辰酉亥辰",
+      "Z": "亥午丑",
+      "blue": null,
+      "choices": {
+        "午": {
+          "seq": "午丑申",
+          "ground": "亥午丑",
+          "void": "午未",
+          "states": "本临实",
+          "middle_equals_home": false,
+          "middle_sits_on_home": false
+        },
+        "亥": {
+          "seq": "亥午丑",
+          "ground": "辰亥午",
+          "void": "午未",
+          "states": "实本临",
+          "middle_equals_home": false,
+          "middle_sits_on_home": false
+        }
+      },
+      "calculation": {
+        "upper": "亥午辰亥",
+        "lower": "乙亥酉辰",
+        "thief": "24",
+        "attack": "",
+        "raw": "午亥",
+        "same_positions": [
+          4
+        ],
+        "eligible": "亥",
+        "choices": {
+          "午": {
+            "positions": [
+              2
+            ],
+            "ground": "亥",
+            "rank": "孟",
+            "marks": [
+              "亥=亥壬",
+              "子=子",
+              "丑=癸"
+            ],
+            "depth": 4
+          },
+          "亥": {
+            "positions": [
+              4
+            ],
+            "ground": "辰",
+            "rank": "季",
+            "marks": [
+              "辰=辰",
+              "巳=戊",
+              "未=未己",
+              "戌=戌"
+            ],
+            "depth": 5
+          }
+        },
+        "by_rank": "亥",
+        "by_depth": "亥"
+      }
+    },
+    "乙卯6": {
+      "site": [
+        373,
+        "下"
+      ],
+      "witness": 6297,
+      "raw": "亥乙午亥戌卯巳戌",
+      "Z": "午丑申",
+      "blue": null,
+      "choices": {
+        "午": {
+          "seq": "午丑申",
+          "ground": "亥午丑",
+          "void": "子丑",
+          "states": "实本临",
+          "middle_equals_home": false,
+          "middle_sits_on_home": false
+        },
+        "戌": {
+          "seq": "戌巳子",
+          "ground": "卯戌巳",
+          "void": "子丑",
+          "states": "实实本",
+          "middle_equals_home": false,
+          "middle_sits_on_home": false
+        }
+      },
+      "calculation": {
+        "upper": "亥午戌巳",
+        "lower": "乙亥卯戌",
+        "thief": "23",
+        "attack": "",
+        "raw": "午戌",
+        "same_positions": [],
+        "eligible": "午戌",
+        "choices": {
+          "午": {
+            "positions": [
+              2
+            ],
+            "ground": "亥",
+            "rank": "孟",
+            "marks": [
+              "亥=亥壬",
+              "子=子",
+              "丑=癸"
+            ],
+            "depth": 4
+          },
+          "戌": {
+            "positions": [
+              3
+            ],
+            "ground": "卯",
+            "rank": "仲",
+            "marks": [
+              "卯=卯",
+              "辰=乙"
+            ],
+            "depth": 2
+          }
+        },
+        "by_rank": "午",
+        "by_depth": "午"
+      }
+    },
+    "戊子4": {
+      "site": [
+        210,
+        "下"
+      ],
+      "witness": 6294,
+      "raw": "寅戊亥寅酉子午酉",
+      "Z": "寅亥申",
+      "blue": null,
+      "choices": {
+        "寅": {
+          "seq": "寅亥申",
+          "ground": "巳寅亥",
+          "void": "午未",
+          "states": "实实实",
+          "middle_equals_home": false,
+          "middle_sits_on_home": false
+        },
+        "午": {
+          "seq": "午卯子",
+          "ground": "酉午卯",
+          "void": "午未",
+          "states": "本临实",
+          "middle_equals_home": false,
+          "middle_sits_on_home": false
+        }
+      },
+      "calculation": {
+        "upper": "寅亥酉午",
+        "lower": "戊寅子酉",
+        "thief": "",
+        "attack": "14",
+        "raw": "寅午",
+        "same_positions": [
+          1,
+          4
+        ],
+        "eligible": "寅午",
+        "choices": {
+          "寅": {
+            "positions": [
+              1
+            ],
+            "ground": "巳",
+            "rank": "孟",
+            "marks": [
+              "巳=戊",
+              "未=未己",
+              "戌=戌",
+              "丑=丑"
+            ],
+            "depth": 5
+          },
+          "午": {
+            "positions": [
+              4
+            ],
+            "ground": "酉",
+            "rank": "仲",
+            "marks": [
+              "酉=酉",
+              "戌=辛"
+            ],
+            "depth": 2
+          }
+        },
+        "by_rank": "寅",
+        "by_depth": "寅"
+      }
+    }
+  }
+}
