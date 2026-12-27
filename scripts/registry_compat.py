@@ -93,8 +93,11 @@ def apply(reg, delta):
         # treat it as a source-registry row mutation.
         if c.get('id') == 'DLR-COR-0001' and c.get('status') == 'CORRECTION_TO_PRIOR_ANALYSIS_NOT_A_SOURCE_VARIANT':
             fields(c, 'id date target_witness_ids target_records reason corrected_claim evidence_locator effect status')
-            if c['target_witness_ids'] != ['DLR-WIT-6390', 'DLR-WIT-6392', 'DLR-WIT-6393']:
-                raise ValueError('unexpected legacy analysis-note targets')
+            if (not date(c['date'])
+                    or c['target_witness_ids'] != ['DLR-WIT-6390', 'DLR-WIT-6392', 'DLR-WIT-6393']
+                    or c['target_records'] != ['SESSION-2824', 'SESSION-2825', 'SESSION-2826']
+                    or not all(isinstance(c[k], str) and c[k].strip() for k in ('reason', 'corrected_claim', 'evidence_locator', 'effect'))):
+                raise ValueError('invalid legacy non-mutating analysis note')
             continue
         fields(c, 'table id before after reason evidence')
         t, k = c['table'], c['id']

@@ -45,6 +45,21 @@ class CompatTests(unittest.TestCase):
         ref = self.put(raw(d)); m['deltas'].append(ref); m['chain_tip'] = digest(f"DLR-REGISTRY-R2\n{m['chain_tip']}\n{ref['sha256']}\n".encode()); self.write(REGISTRY,raw(m))
         got = load_workspace(self.root); self.assertEqual(got['entries'],[after]); self.assertEqual(len(got['external_witnesses']),2)
 
+    def test_non_mutating_legacy_analysis_note(self):
+        m = self.manifest()
+        note = dict(id='DLR-COR-0001', date='2026-12-27',
+                    target_witness_ids=['DLR-WIT-6390', 'DLR-WIT-6392', 'DLR-WIT-6393'],
+                    target_records=['SESSION-2824', 'SESSION-2825', 'SESSION-2826'],
+                    reason='historical analysis correction', corrected_claim='corrected claim',
+                    evidence_locator='source locator', effect='no row mutation',
+                    status='CORRECTION_TO_PRIOR_ANALYSIS_NOT_A_SOURCE_VARIANT')
+        d = dict(previous_chain=m['chain_tip'], updated_on='2026-12-27',
+                 entries=[], external_witnesses=[], corrections=[note])
+        ref = self.put(raw(d)); m['deltas'].append(ref)
+        m['chain_tip'] = digest(('DLR-REGISTRY-R2\\n' + m['chain_tip'] + '\\n' + ref['sha256'] + '\\n').encode())
+        self.write(REGISTRY, raw(m))
+        self.assertEqual(load_workspace(self.root), self.reg)
+
     def test_tamper(self):
         m=self.manifest(); self.write(f"{OBJECT_DIR}/{m['chain_tip']}.part",b'bad')
         with self.assertRaises(ValueError): load_workspace(self.root)

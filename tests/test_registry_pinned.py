@@ -61,6 +61,20 @@ class PinnedRegistryTests(unittest.TestCase):
     def test_delta_pinned(self):
         m=self.manifest(); d=dict(previous_chain=m['chain_tip'],updated_on='2026-12-21',entries=[],external_witnesses=[dict(self.reg['external_witnesses'][0],id='new')],corrections=[])
         a=self.put(encode(d));m['deltas'].append(a);m['chain_tip']=digest(f"DLR-REGISTRY-R2\n{m['chain_tip']}\n{a['sha256']}\n".encode());self.write(REGISTRY,encode(m));h=self.commit();self.assertEqual(len(self.compare(h)),3)
+    def test_non_mutating_legacy_analysis_note_pinned(self):
+        m=self.manifest()
+        note=dict(id='DLR-COR-0001',date='2026-12-27',
+                  target_witness_ids=['DLR-WIT-6390','DLR-WIT-6392','DLR-WIT-6393'],
+                  target_records=['SESSION-2824','SESSION-2825','SESSION-2826'],
+                  reason='historical analysis correction',corrected_claim='corrected claim',
+                  evidence_locator='source locator',effect='no row mutation',
+                  status='CORRECTION_TO_PRIOR_ANALYSIS_NOT_A_SOURCE_VARIANT')
+        d=dict(previous_chain=m['chain_tip'],updated_on='2026-12-27',entries=[],external_witnesses=[],corrections=[note])
+        a=self.put(encode(d));m['deltas'].append(a);m['chain_tip']=digest(('DLR-REGISTRY-R2\\n'+m['chain_tip']+'\\n'+a['sha256']+'\\n').encode())
+        self.write(REGISTRY,encode(m));h=self.commit()
+        self.assertEqual(self.node(h)['registry'],self.reg)
+        self.assertEqual(len(self.compare(h)),3)
+
     def test_missing_pinned(self):
         m=self.manifest();(self.root/f"{OBJECT_DIR}/{m['chain_tip']}.part").unlink();h=self.commit()
         with self.assertRaises(ValueError):load_pinned(self.git,h)

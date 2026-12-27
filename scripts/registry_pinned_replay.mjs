@@ -35,7 +35,18 @@ function row(t,r){
 export function validate(r){keys(r,'schema_version updated_on evidence_note entries external_witnesses');assert.equal(r.schema_version,'1.0.0');assert.ok(date(r.updated_on)&&str(r.evidence_note));
  const ids=new Set();for(const t of tables){assert.ok(Array.isArray(r[t]));const local=new Set();for(const x of r[t]){row(t,x);assert.ok(!local.has(x.id),'duplicate id');local.add(x.id);if(t==='entries')ids.add(x.id);else assert.ok(ids.has(x.related_source),'missing source');}}return r;}
 function apply(r,d){keys(d,'previous_chain updated_on entries external_witnesses corrections');assert.ok(date(d.updated_on));for(const t of [...tables,'corrections'])assert.ok(Array.isArray(d[t]));assert.ok([...tables,'corrections'].some(t=>d[t].length));
- const touched=new Set();for(const c of d.corrections){keys(c,'table id before after reason evidence');assert.ok(tables.includes(c.table));row(c.table,c.before);row(c.table,c.after);const k=JSON.stringify([c.table,c.id]);assert.ok(!touched.has(k));touched.add(k);assert.ok(str(c.reason)&&c.reason.trim()&&str(c.evidence)&&c.evidence.trim());const i=r[c.table].findIndex(x=>x.id===c.id);assert.ok(i>=0);assert.deepEqual(r[c.table][i],c.before);assert.equal(c.after.id,c.id);assert.notDeepEqual(c.before,c.after);r[c.table][i]=c.after;}
+ const touched=new Set();for(const c of d.corrections){
+  // One pre-acceptance analysis note was mistakenly placed in the corrections array.
+  // Validate its exact legacy shape and preserve it without mutating registry rows.
+  if(c?.id==='DLR-COR-0001'&&c?.status==='CORRECTION_TO_PRIOR_ANALYSIS_NOT_A_SOURCE_VARIANT'){
+   keys(c,'id date target_witness_ids target_records reason corrected_claim evidence_locator effect status');
+   assert.ok(date(c.date));
+   assert.deepEqual(c.target_witness_ids,['DLR-WIT-6390','DLR-WIT-6392','DLR-WIT-6393']);
+   assert.deepEqual(c.target_records,['SESSION-2824','SESSION-2825','SESSION-2826']);
+   for(const k of ['reason','corrected_claim','evidence_locator','effect'])assert.ok(str(c[k])&&c[k].trim());
+   continue;
+  }
+  keys(c,'table id before after reason evidence');assert.ok(tables.includes(c.table));row(c.table,c.before);row(c.table,c.after);const k=JSON.stringify([c.table,c.id]);assert.ok(!touched.has(k));touched.add(k);assert.ok(str(c.reason)&&c.reason.trim()&&str(c.evidence)&&c.evidence.trim());const i=r[c.table].findIndex(x=>x.id===c.id);assert.ok(i>=0);assert.deepEqual(r[c.table][i],c.before);assert.equal(c.after.id,c.id);assert.notDeepEqual(c.before,c.after);r[c.table][i]=c.after;}
  for(const t of tables){for(const x of d[t])row(t,x);r[t].push(...d[t]);}r.updated_on=d.updated_on;return validate(r);}
 export function replay(m,read){keys(m,'schema snapshot deltas chain_tip');assert.equal(m.schema,'DALIUREN-SOURCE-REGISTRY-PILOT-R2');assert.ok(Array.isArray(m.deltas));const s=m.snapshot;keys(s,'sha256 bytes parts source_count witness_count');assert.ok(hex(s.sha256)&&Array.isArray(s.parts)&&s.parts.length);for(const k of ['bytes','source_count','witness_count'])assert.ok(Number.isSafeInteger(s[k])&&s[k]>=0);
  const checked=ref=>{keys(ref,'sha256 bytes');assert.ok(hex(ref.sha256)&&Number.isSafeInteger(ref.bytes)&&ref.bytes>0&&ref.bytes<=131072);const b=read(ref.sha256);assert.ok(Buffer.isBuffer(b));assert.equal(b.length,ref.bytes);assert.equal(sha(b),ref.sha256);return b;};
