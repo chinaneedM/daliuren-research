@@ -1,0 +1,1733 @@
+{
+  "witnesses": {
+    "C245": 6230,
+    "C251": 6231,
+    "C252": 6232,
+    "C253": 6233,
+    "C258": 6234,
+    "C259": 6235,
+    "C260": 6236,
+    "C261": 6237,
+    "C262": 6238,
+    "C267": 6239,
+    "C268": 6240,
+    "C269": 6241,
+    "C271": 6242,
+    "C273": 6243,
+    "C277": 6244,
+    "C280": 6245,
+    "C281": 6246,
+    "C283": 6247,
+    "C284": 6248,
+    "C286": 6249,
+    "C287": 6250,
+    "C294": 6251,
+    "C296": 6252,
+    "F221": 6253,
+    "F227": 6254,
+    "F228": 6255,
+    "F243": 6256,
+    "S5a": 5700,
+    "S5b": 5704,
+    "Guide": 931,
+    "month_table": 2249
+  },
+  "F": {
+    "2740-08": [
+      "F221",
+      "寅申寅"
+    ],
+    "2741-03": [
+      "F227",
+      "未亥卯"
+    ],
+    "2741-04": [
+      "F227",
+      "酉辰亥"
+    ],
+    "2741-07": [
+      "F228",
+      "酉丑巳"
+    ],
+    "2741-09a": [
+      "F228",
+      "巳申寅"
+    ],
+    "2741-09b": [
+      "F228",
+      "午丑申"
+    ],
+    "2745-05": [
+      "F243",
+      "未卯亥"
+    ],
+    "2745-08": [
+      "F243",
+      "未子巳"
+    ]
+  },
+  "sun": {
+    "title_month": {
+      "C260": 3,
+      "F228": 3,
+      "Guide": 2,
+      "S5": null
+    },
+    "month_trials": [
+      {
+        "month": 2,
+        "first": "辛未",
+        "size": 29,
+        "offset": 12,
+        "lunar_day": 13
+      },
+      {
+        "month": 3,
+        "first": "庚子",
+        "size": 30,
+        "offset": 43,
+        "lunar_day": null
+      }
+    ],
+    "prior_solar_for_month_two": [
+      "07",
+      "1637-03-09",
+      "午",
+      [
+        348.87547205,
+        348.95846129
+      ],
+      "亥"
+    ]
+  },
+  "matches": {
+    "2740-07": "己未8",
+    "2740-08": "甲子7",
+    "2740-18": "己亥9",
+    "2740-20": "丙子7",
+    "2740-21": "癸卯9",
+    "2741-03": "辛卯9",
+    "2741-04": "己巳6",
+    "2741-07": "癸未9",
+    "2741-09b": "丙辰6",
+    "2742-09": "庚申6",
+    "2742-11": "癸卯3",
+    "2743-D04": "丁未6",
+    "2743-J03": "乙酉8",
+    "2743-J09": "甲午2",
+    "2744-04": "丙寅6",
+    "2744-06": "癸卯6",
+    "2744-09": "丙戌6",
+    "2744-10": "己亥5",
+    "2744-13": "甲寅8",
+    "2744-14": "甲戌12",
+    "2744-16": "丙午10",
+    "2745-08": "乙酉8"
+  },
+  "reading_pairs": {
+    "2740-07": [
+      "己戌卯",
+      "巳戌卯"
+    ],
+    "2740-21": [
+      "酉丑",
+      "酉丑巳"
+    ],
+    "2741-03": [
+      "亥卯",
+      "未亥卯"
+    ],
+    "2741-07": [
+      "酉丑",
+      "酉丑巳"
+    ],
+    "2742-09": [
+      "戌己子",
+      "戌巳子"
+    ],
+    "2743-J03": [
+      "未子",
+      "未子巳"
+    ],
+    "2743-J09": [
+      "子戌",
+      "子亥戌"
+    ],
+    "2744-16": [
+      "申寅",
+      "申亥寅"
+    ],
+    "2745-05": [
+      "未卯亥",
+      "未卯未"
+    ],
+    "2745-08": [
+      "未子",
+      "未子巳"
+    ]
+  },
+  "tested_choices": {
+    "rank_first": [
+      "2740-20",
+      "2742-09",
+      "2743-J09",
+      "2744-13"
+    ],
+    "depth_after_parity": [
+      "2740-18",
+      "2741-03",
+      "2742-11"
+    ]
+  },
+  "shared_with_munong": [
+    "丙子7",
+    "丙辰6",
+    "乙酉8",
+    "甲戌12",
+    "癸未9"
+  ],
+  "rows": {
+    "2740-07": {
+      "site": "245右",
+      "witnesses": [
+        6230
+      ],
+      "lines": [
+        112,
+        124
+      ],
+      "key": "己未8",
+      "hour": "辰",
+      "general": "酉",
+      "kind": "diagram",
+      "upper": "子巳子巳",
+      "lower": "己子未子",
+      "scan": "巳戌卯",
+      "visible_S": "己戌卯",
+      "prior_normalized": "巳戌卯",
+      "prior_guide": "巳戌卯",
+      "calculation": {
+        "upper": "子巳子巳",
+        "lower": "己子未子",
+        "thief": "1234",
+        "attack": "",
+        "raw": "子巳子巳",
+        "same_positions": [
+          2,
+          4
+        ],
+        "eligible": "巳",
+        "choices": {
+          "子": {
+            "positions": [
+              1,
+              3
+            ],
+            "ground": "未",
+            "rank": "季",
+            "marks": [
+              "未=未己",
+              "戌=戌"
+            ],
+            "depth": 3
+          },
+          "巳": {
+            "positions": [
+              2,
+              4
+            ],
+            "ground": "子",
+            "rank": "仲",
+            "marks": [
+              "子=子",
+              "丑=癸"
+            ],
+            "depth": 2
+          }
+        },
+        "by_rank": "巳",
+        "by_depth": "巳"
+      },
+      "offset": 5
+    },
+    "2740-08": {
+      "site": "245左",
+      "witnesses": [
+        6230
+      ],
+      "lines": [
+        126,
+        137
+      ],
+      "key": "甲子7",
+      "hour": "巳",
+      "general": "亥",
+      "kind": "diagram",
+      "upper": "申寅午子",
+      "lower": "甲申子午",
+      "scan": "寅申寅",
+      "visible_S": "寅申寅",
+      "prior_normalized": "寅申寅",
+      "prior_guide": "寅申寅",
+      "calculation": {
+        "upper": "申寅午子",
+        "lower": "甲申子午",
+        "thief": "23",
+        "attack": "14",
+        "raw": "寅午",
+        "same_positions": [
+          2,
+          3
+        ],
+        "eligible": "寅午",
+        "choices": {
+          "寅": {
+            "positions": [
+              2
+            ],
+            "ground": "申",
+            "rank": "孟",
+            "marks": [
+              "申=申庚",
+              "酉=酉",
+              "戌=辛"
+            ],
+            "depth": 4
+          },
+          "午": {
+            "positions": [
+              3
+            ],
+            "ground": "子",
+            "rank": "仲",
+            "marks": [
+              "子=子",
+              "丑=癸"
+            ],
+            "depth": 2
+          }
+        },
+        "by_rank": "寅",
+        "by_depth": "寅"
+      },
+      "offset": 6
+    },
+    "2740-18": {
+      "site": "251左",
+      "witnesses": [
+        6231
+      ],
+      "lines": [
+        260,
+        271
+      ],
+      "key": "己亥9",
+      "hour": "未",
+      "general": "亥",
+      "kind": "diagram",
+      "upper": "亥卯卯未",
+      "lower": "己亥亥卯",
+      "scan": "未亥卯",
+      "visible_S": "未亥卯",
+      "prior_normalized": "未亥卯",
+      "prior_guide": "未亥卯",
+      "calculation": {
+        "upper": "亥卯卯未",
+        "lower": "己亥亥卯",
+        "thief": "14",
+        "attack": "",
+        "raw": "亥未",
+        "same_positions": [
+          1,
+          4
+        ],
+        "eligible": "亥未",
+        "choices": {
+          "亥": {
+            "positions": [
+              1
+            ],
+            "ground": "未",
+            "rank": "季",
+            "marks": [
+              "未=未己",
+              "戌=戌"
+            ],
+            "depth": 3
+          },
+          "未": {
+            "positions": [
+              4
+            ],
+            "ground": "卯",
+            "rank": "仲",
+            "marks": [
+              "卯=卯",
+              "辰=乙"
+            ],
+            "depth": 2
+          }
+        },
+        "by_rank": "未",
+        "by_depth": "亥"
+      },
+      "offset": 4
+    },
+    "2740-20": {
+      "site": "252左",
+      "witnesses": [
+        6232
+      ],
+      "lines": [
+        287,
+        299
+      ],
+      "key": "丙子7",
+      "hour": "辰",
+      "general": "戌",
+      "kind": "diagram",
+      "upper": "亥巳午子",
+      "lower": "丙亥子午",
+      "scan": "午子午",
+      "visible_S": "午子午",
+      "prior_normalized": "午子午",
+      "prior_guide": "午子午",
+      "calculation": {
+        "upper": "亥巳午子",
+        "lower": "丙亥子午",
+        "thief": "23",
+        "attack": "14",
+        "raw": "巳午",
+        "same_positions": [
+          3
+        ],
+        "eligible": "午",
+        "choices": {
+          "巳": {
+            "positions": [
+              2
+            ],
+            "ground": "亥",
+            "rank": "孟",
+            "marks": [
+              "亥=亥壬",
+              "子=子",
+              "丑=癸"
+            ],
+            "depth": 4
+          },
+          "午": {
+            "positions": [
+              3
+            ],
+            "ground": "子",
+            "rank": "仲",
+            "marks": [
+              "子=子",
+              "丑=癸"
+            ],
+            "depth": 2
+          }
+        },
+        "by_rank": "午",
+        "by_depth": "午"
+      },
+      "offset": 6
+    },
+    "2740-21": {
+      "site": "253右",
+      "witnesses": [
+        6233
+      ],
+      "lines": [
+        301,
+        306
+      ],
+      "key": "癸卯9",
+      "hour": "卯",
+      "general": "未",
+      "kind": "diagram",
+      "upper": "巳酉未亥",
+      "lower": "癸巳卯未",
+      "scan": "酉丑巳",
+      "visible_S": "酉丑",
+      "prior_normalized": "酉丑巳",
+      "prior_guide": "酉丑巳",
+      "calculation": {
+        "upper": "巳酉未亥",
+        "lower": "癸巳卯未",
+        "thief": "1234",
+        "attack": "",
+        "raw": "巳酉未亥",
+        "same_positions": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "eligible": "巳酉未亥",
+        "choices": {
+          "巳": {
+            "positions": [
+              1
+            ],
+            "ground": "丑",
+            "rank": "季",
+            "marks": [
+              "丑=癸"
+            ],
+            "depth": 1
+          },
+          "酉": {
+            "positions": [
+              2
+            ],
+            "ground": "巳",
+            "rank": "孟",
+            "marks": [
+              "巳=巳丙",
+              "午=午",
+              "未=丁"
+            ],
+            "depth": 4
+          },
+          "未": {
+            "positions": [
+              3
+            ],
+            "ground": "卯",
+            "rank": "仲",
+            "marks": [
+              "卯=卯",
+              "辰=乙"
+            ],
+            "depth": 2
+          },
+          "亥": {
+            "positions": [
+              4
+            ],
+            "ground": "未",
+            "rank": "季",
+            "marks": [
+              "未=未己",
+              "戌=戌"
+            ],
+            "depth": 3
+          }
+        },
+        "by_rank": "酉",
+        "by_depth": "酉"
+      },
+      "offset": 4
+    },
+    "2741-03": {
+      "site": "258左",
+      "witnesses": [
+        6234
+      ],
+      "lines": [
+        421,
+        433
+      ],
+      "key": "辛卯9",
+      "hour": "寅",
+      "general": "午",
+      "kind": "diagram",
+      "upper": "寅午未亥",
+      "lower": "辛寅卯未",
+      "scan": "未亥卯",
+      "visible_S": "亥卯",
+      "prior_normalized": "未亥卯",
+      "prior_guide": "未亥卯",
+      "calculation": {
+        "upper": "寅午未亥",
+        "lower": "辛寅卯未",
+        "thief": "134",
+        "attack": "",
+        "raw": "寅未亥",
+        "same_positions": [
+          3,
+          4
+        ],
+        "eligible": "未亥",
+        "choices": {
+          "寅": {
+            "positions": [
+              1
+            ],
+            "ground": "戌",
+            "rank": "季",
+            "marks": [
+              "戌=辛"
+            ],
+            "depth": 1
+          },
+          "未": {
+            "positions": [
+              3
+            ],
+            "ground": "卯",
+            "rank": "仲",
+            "marks": [
+              "卯=卯",
+              "辰=乙"
+            ],
+            "depth": 2
+          },
+          "亥": {
+            "positions": [
+              4
+            ],
+            "ground": "未",
+            "rank": "季",
+            "marks": [
+              "未=未己",
+              "戌=戌"
+            ],
+            "depth": 3
+          }
+        },
+        "by_rank": "未",
+        "by_depth": "亥"
+      },
+      "offset": 4
+    },
+    "2741-04": {
+      "site": "259右",
+      "witnesses": [
+        6235
+      ],
+      "lines": [
+        435,
+        447
+      ],
+      "key": "己巳6",
+      "hour": "巳",
+      "general": "子",
+      "kind": "diagram",
+      "upper": "寅酉子未",
+      "lower": "己寅巳子",
+      "scan": "酉辰亥",
+      "visible_S": "酉辰亥",
+      "prior_normalized": "酉辰亥",
+      "prior_guide": "酉辰亥",
+      "calculation": {
+        "upper": "寅酉子未",
+        "lower": "己寅巳子",
+        "thief": "",
+        "attack": "1234",
+        "raw": "寅酉子未",
+        "same_positions": [
+          2,
+          4
+        ],
+        "eligible": "酉未",
+        "choices": {
+          "寅": {
+            "positions": [
+              1
+            ],
+            "ground": "未",
+            "rank": "季",
+            "marks": [
+              "未=未己",
+              "戌=戌",
+              "丑=丑"
+            ],
+            "depth": 4
+          },
+          "酉": {
+            "positions": [
+              2
+            ],
+            "ground": "寅",
+            "rank": "孟",
+            "marks": [
+              "寅=寅甲",
+              "卯=卯",
+              "辰=乙"
+            ],
+            "depth": 4
+          },
+          "子": {
+            "positions": [
+              3
+            ],
+            "ground": "巳",
+            "rank": "孟",
+            "marks": [
+              "巳=巳丙",
+              "午=午",
+              "未=丁"
+            ],
+            "depth": 4
+          },
+          "未": {
+            "positions": [
+              4
+            ],
+            "ground": "子",
+            "rank": "仲",
+            "marks": [
+              "子=子",
+              "丑=癸"
+            ],
+            "depth": 2
+          }
+        },
+        "by_rank": "酉",
+        "by_depth": "酉"
+      },
+      "offset": 7
+    },
+    "2741-07": {
+      "site": "260左",
+      "witnesses": [
+        6236
+      ],
+      "lines": [
+        476,
+        488
+      ],
+      "key": "癸未9",
+      "hour": "午",
+      "general": "戌",
+      "kind": "diagram",
+      "upper": "巳酉亥卯",
+      "lower": "癸巳未亥",
+      "scan": "酉丑巳",
+      "visible_S": "酉丑",
+      "prior_normalized": "酉丑巳",
+      "prior_guide": "酉丑巳",
+      "calculation": {
+        "upper": "巳酉亥卯",
+        "lower": "癸巳未亥",
+        "thief": "123",
+        "attack": "",
+        "raw": "巳酉亥",
+        "same_positions": [
+          1,
+          2,
+          3
+        ],
+        "eligible": "巳酉亥",
+        "choices": {
+          "巳": {
+            "positions": [
+              1
+            ],
+            "ground": "丑",
+            "rank": "季",
+            "marks": [
+              "丑=癸"
+            ],
+            "depth": 1
+          },
+          "酉": {
+            "positions": [
+              2
+            ],
+            "ground": "巳",
+            "rank": "孟",
+            "marks": [
+              "巳=巳丙",
+              "午=午",
+              "未=丁"
+            ],
+            "depth": 4
+          },
+          "亥": {
+            "positions": [
+              3
+            ],
+            "ground": "未",
+            "rank": "季",
+            "marks": [
+              "未=未己",
+              "戌=戌"
+            ],
+            "depth": 3
+          }
+        },
+        "by_rank": "酉",
+        "by_depth": "酉"
+      },
+      "offset": 4
+    },
+    "2741-09a": {
+      "site": "261左262右",
+      "witnesses": [
+        6237,
+        6238
+      ],
+      "lines": [
+        501,
+        513
+      ],
+      "key": "丙辰1",
+      "hour": "辰",
+      "general": "辰",
+      "kind": "diagram",
+      "upper": "巳巳辰辰",
+      "lower": "丙巳辰辰",
+      "scan": "巳申寅",
+      "visible_S": "巳申寅",
+      "prior_normalized": "巳申寅",
+      "prior_guide": "巳申寅",
+      "calculation": {
+        "upper": "巳巳辰辰",
+        "lower": "丙巳辰辰",
+        "thief": "",
+        "attack": "",
+        "raw": "",
+        "same_positions": [],
+        "eligible": "",
+        "choices": {},
+        "by_rank": "",
+        "by_depth": ""
+      },
+      "offset": 0
+    },
+    "2741-09b": {
+      "site": "261左262右",
+      "witnesses": [
+        6237,
+        6238
+      ],
+      "lines": [
+        501,
+        513
+      ],
+      "key": "丙辰6",
+      "hour": "酉",
+      "general": "辰",
+      "kind": "prose",
+      "upper": "—",
+      "lower": "—",
+      "scan": "午丑申",
+      "visible_S": "午丑申",
+      "prior_normalized": "午丑申",
+      "prior_guide": "子未寅",
+      "calculation": {
+        "upper": "子未亥午",
+        "lower": "丙子辰亥",
+        "thief": "34",
+        "attack": "12",
+        "raw": "亥午",
+        "same_positions": [
+          4
+        ],
+        "eligible": "午",
+        "choices": {
+          "亥": {
+            "positions": [
+              3
+            ],
+            "ground": "辰",
+            "rank": "季",
+            "marks": [
+              "辰=辰",
+              "巳=戊",
+              "未=未己",
+              "戌=戌"
+            ],
+            "depth": 5
+          },
+          "午": {
+            "positions": [
+              4
+            ],
+            "ground": "亥",
+            "rank": "孟",
+            "marks": [
+              "亥=亥壬",
+              "子=子",
+              "丑=癸"
+            ],
+            "depth": 4
+          }
+        },
+        "by_rank": "午",
+        "by_depth": "午"
+      },
+      "offset": 7
+    },
+    "2742-09": {
+      "site": "267左",
+      "witnesses": [
+        6239
+      ],
+      "lines": [
+        630,
+        642
+      ],
+      "key": "庚申6",
+      "hour": "丑",
+      "general": "申",
+      "kind": "diagram",
+      "upper": "卯戌卯戌",
+      "lower": "庚卯申卯",
+      "scan": "戌巳子",
+      "visible_S": "戌己子",
+      "prior_normalized": "戌巳子",
+      "prior_guide": "戌巳子",
+      "calculation": {
+        "upper": "卯戌卯戌",
+        "lower": "庚卯申卯",
+        "thief": "1234",
+        "attack": "",
+        "raw": "卯戌卯戌",
+        "same_positions": [
+          2,
+          4
+        ],
+        "eligible": "戌",
+        "choices": {
+          "卯": {
+            "positions": [
+              1,
+              3
+            ],
+            "ground": "申",
+            "rank": "孟",
+            "marks": [
+              "申=申庚",
+              "酉=酉",
+              "戌=辛"
+            ],
+            "depth": 4
+          },
+          "戌": {
+            "positions": [
+              2,
+              4
+            ],
+            "ground": "卯",
+            "rank": "仲",
+            "marks": [
+              "卯=卯",
+              "辰=乙"
+            ],
+            "depth": 2
+          }
+        },
+        "by_rank": "戌",
+        "by_depth": "戌"
+      },
+      "offset": 7
+    },
+    "2742-11": {
+      "site": "268左269右",
+      "witnesses": [
+        6240,
+        6241
+      ],
+      "lines": [
+        655,
+        669
+      ],
+      "key": "癸卯3",
+      "hour": "子",
+      "general": "戌",
+      "kind": "diagram",
+      "upper": "亥酉丑亥",
+      "lower": "癸亥卯丑",
+      "scan": "丑亥酉",
+      "visible_S": "丑亥酉",
+      "prior_normalized": "丑亥酉",
+      "prior_guide": "丑亥酉",
+      "calculation": {
+        "upper": "亥酉丑亥",
+        "lower": "癸亥卯丑",
+        "thief": "34",
+        "attack": "",
+        "raw": "丑亥",
+        "same_positions": [
+          3,
+          4
+        ],
+        "eligible": "丑亥",
+        "choices": {
+          "丑": {
+            "positions": [
+              3
+            ],
+            "ground": "卯",
+            "rank": "仲",
+            "marks": [
+              "卯=卯",
+              "辰=乙"
+            ],
+            "depth": 2
+          },
+          "亥": {
+            "positions": [
+              4
+            ],
+            "ground": "丑",
+            "rank": "季",
+            "marks": [
+              "丑=丑",
+              "辰=辰",
+              "巳=戊",
+              "未=未己",
+              "戌=戌"
+            ],
+            "depth": 6
+          }
+        },
+        "by_rank": "丑",
+        "by_depth": "亥"
+      },
+      "offset": 10
+    },
+    "2743-D04": {
+      "site": "271左",
+      "witnesses": [
+        6242
+      ],
+      "lines": [
+        718,
+        729
+      ],
+      "key": "丁未6",
+      "hour": "卯",
+      "general": "戌",
+      "kind": "diagram",
+      "upper": "寅酉寅酉",
+      "lower": "丁寅未寅",
+      "scan": "酉辰亥",
+      "visible_S": "酉辰亥",
+      "prior_normalized": "酉辰亥",
+      "prior_guide": "酉辰亥",
+      "calculation": {
+        "upper": "寅酉寅酉",
+        "lower": "丁寅未寅",
+        "thief": "",
+        "attack": "234",
+        "raw": "酉寅酉",
+        "same_positions": [
+          2,
+          4
+        ],
+        "eligible": "酉",
+        "choices": {
+          "酉": {
+            "positions": [
+              2,
+              4
+            ],
+            "ground": "寅",
+            "rank": "孟",
+            "marks": [
+              "寅=寅甲",
+              "卯=卯",
+              "辰=乙"
+            ],
+            "depth": 4
+          },
+          "寅": {
+            "positions": [
+              3
+            ],
+            "ground": "未",
+            "rank": "季",
+            "marks": [
+              "未=未己",
+              "戌=戌",
+              "丑=丑"
+            ],
+            "depth": 4
+          }
+        },
+        "by_rank": "酉",
+        "by_depth": "酉"
+      },
+      "offset": 7
+    },
+    "2743-J03": {
+      "site": "273左右",
+      "witnesses": [
+        6243
+      ],
+      "lines": [
+        757,
+        764
+      ],
+      "key": "乙酉8",
+      "hour": "巳",
+      "general": "戌",
+      "kind": "diagram",
+      "upper": "酉寅寅未",
+      "lower": "乙酉酉寅",
+      "scan": "未子巳",
+      "visible_S": "未子",
+      "prior_normalized": "未子巳",
+      "prior_guide": "未子巳",
+      "calculation": {
+        "upper": "酉寅寅未",
+        "lower": "乙酉酉寅",
+        "thief": "234",
+        "attack": "1",
+        "raw": "寅寅未",
+        "same_positions": [
+          4
+        ],
+        "eligible": "未",
+        "choices": {
+          "寅": {
+            "positions": [
+              2,
+              3
+            ],
+            "ground": "酉",
+            "rank": "仲",
+            "marks": [
+              "酉=酉",
+              "戌=辛"
+            ],
+            "depth": 2
+          },
+          "未": {
+            "positions": [
+              4
+            ],
+            "ground": "寅",
+            "rank": "孟",
+            "marks": [
+              "寅=寅甲",
+              "卯=卯",
+              "辰=乙"
+            ],
+            "depth": 4
+          }
+        },
+        "by_rank": "未",
+        "by_depth": "未"
+      },
+      "offset": 5
+    },
+    "2743-J09": {
+      "site": "277右",
+      "witnesses": [
+        6244
+      ],
+      "lines": [
+        836,
+        848
+      ],
+      "key": "甲午2",
+      "hour": "午",
+      "general": "巳",
+      "kind": "diagram",
+      "upper": "丑子巳辰",
+      "lower": "甲丑午巳",
+      "scan": "子亥戌",
+      "visible_S": "子戌",
+      "prior_normalized": "子亥戌",
+      "prior_guide": "子亥戌",
+      "calculation": {
+        "upper": "丑子巳辰",
+        "lower": "甲丑午巳",
+        "thief": "12",
+        "attack": "",
+        "raw": "丑子",
+        "same_positions": [
+          2
+        ],
+        "eligible": "子",
+        "choices": {
+          "丑": {
+            "positions": [
+              1
+            ],
+            "ground": "寅",
+            "rank": "孟",
+            "marks": [
+              "寅=寅甲",
+              "卯=卯",
+              "辰=乙"
+            ],
+            "depth": 4
+          },
+          "子": {
+            "positions": [
+              2
+            ],
+            "ground": "丑",
+            "rank": "季",
+            "marks": [
+              "丑=丑",
+              "辰=辰",
+              "巳=戊",
+              "未=未己",
+              "戌=戌"
+            ],
+            "depth": 6
+          }
+        },
+        "by_rank": "子",
+        "by_depth": "子"
+      },
+      "offset": 11
+    },
+    "2744-04": {
+      "site": "280右",
+      "witnesses": [
+        6245
+      ],
+      "lines": [
+        904,
+        916
+      ],
+      "key": "丙寅6",
+      "hour": "寅",
+      "general": "酉",
+      "kind": "diagram",
+      "upper": "子未酉辰",
+      "lower": "丙子寅酉",
+      "scan": "子未寅",
+      "visible_S": "子未寅",
+      "prior_normalized": "子未寅",
+      "prior_guide": "子未寅",
+      "calculation": {
+        "upper": "子未酉辰",
+        "lower": "丙子寅酉",
+        "thief": "",
+        "attack": "123",
+        "raw": "子未酉",
+        "same_positions": [
+          1
+        ],
+        "eligible": "子",
+        "choices": {
+          "子": {
+            "positions": [
+              1
+            ],
+            "ground": "巳",
+            "rank": "孟",
+            "marks": [
+              "巳=巳丙",
+              "午=午",
+              "未=丁"
+            ],
+            "depth": 4
+          },
+          "未": {
+            "positions": [
+              2
+            ],
+            "ground": "子",
+            "rank": "仲",
+            "marks": [
+              "子=子",
+              "丑=癸"
+            ],
+            "depth": 2
+          },
+          "酉": {
+            "positions": [
+              3
+            ],
+            "ground": "寅",
+            "rank": "孟",
+            "marks": [
+              "寅=寅甲",
+              "卯=卯",
+              "辰=乙"
+            ],
+            "depth": 4
+          }
+        },
+        "by_rank": "子",
+        "by_depth": "子"
+      },
+      "offset": 7
+    },
+    "2744-06": {
+      "site": "281左",
+      "witnesses": [
+        6246
+      ],
+      "lines": [
+        931,
+        937
+      ],
+      "key": "癸卯6",
+      "hour": "申",
+      "general": "卯",
+      "kind": "diagram",
+      "upper": "申卯戌巳",
+      "lower": "癸申卯戌",
+      "scan": "卯戌巳",
+      "visible_S": "卯戌巳",
+      "prior_normalized": "卯戌巳",
+      "prior_guide": "卯戌巳",
+      "calculation": {
+        "upper": "申卯戌巳",
+        "lower": "癸申卯戌",
+        "thief": "23",
+        "attack": "",
+        "raw": "卯戌",
+        "same_positions": [
+          2
+        ],
+        "eligible": "卯",
+        "choices": {
+          "卯": {
+            "positions": [
+              2
+            ],
+            "ground": "申",
+            "rank": "孟",
+            "marks": [
+              "申=申庚",
+              "酉=酉",
+              "戌=辛"
+            ],
+            "depth": 4
+          },
+          "戌": {
+            "positions": [
+              3
+            ],
+            "ground": "卯",
+            "rank": "仲",
+            "marks": [
+              "卯=卯",
+              "辰=乙"
+            ],
+            "depth": 2
+          }
+        },
+        "by_rank": "卯",
+        "by_depth": "卯"
+      },
+      "offset": 7
+    },
+    "2744-09": {
+      "site": "283左",
+      "witnesses": [
+        6247
+      ],
+      "lines": [
+        968,
+        976
+      ],
+      "key": "丙戌6",
+      "hour": "丑",
+      "general": "申",
+      "kind": "diagram",
+      "upper": "子未巳子",
+      "lower": "丙子戌巳",
+      "scan": "子未寅",
+      "visible_S": "子未寅",
+      "prior_normalized": "子未寅",
+      "prior_guide": "子未寅",
+      "calculation": {
+        "upper": "子未巳子",
+        "lower": "丙子戌巳",
+        "thief": "",
+        "attack": "124",
+        "raw": "子未子",
+        "same_positions": [
+          1,
+          4
+        ],
+        "eligible": "子",
+        "choices": {
+          "子": {
+            "positions": [
+              1,
+              4
+            ],
+            "ground": "巳",
+            "rank": "孟",
+            "marks": [
+              "巳=巳丙",
+              "午=午",
+              "未=丁"
+            ],
+            "depth": 4
+          },
+          "未": {
+            "positions": [
+              2
+            ],
+            "ground": "子",
+            "rank": "仲",
+            "marks": [
+              "子=子",
+              "丑=癸"
+            ],
+            "depth": 2
+          }
+        },
+        "by_rank": "子",
+        "by_depth": "子"
+      },
+      "offset": 7
+    },
+    "2744-10": {
+      "site": "284右",
+      "witnesses": [
+        6248
+      ],
+      "lines": [
+        978,
+        989
+      ],
+      "key": "己亥5",
+      "hour": "未",
+      "general": "卯",
+      "kind": "diagram",
+      "upper": "卯亥未卯",
+      "lower": "己卯亥未",
+      "scan": "未卯亥",
+      "visible_S": "未卯亥",
+      "prior_normalized": "未卯亥",
+      "prior_guide": "未卯亥",
+      "calculation": {
+        "upper": "卯亥未卯",
+        "lower": "己卯亥未",
+        "thief": "",
+        "attack": "134",
+        "raw": "卯未卯",
+        "same_positions": [
+          1,
+          3,
+          4
+        ],
+        "eligible": "卯未",
+        "choices": {
+          "卯": {
+            "positions": [
+              1,
+              4
+            ],
+            "ground": "未",
+            "rank": "季",
+            "marks": [
+              "未=未己",
+              "戌=戌",
+              "丑=丑"
+            ],
+            "depth": 4
+          },
+          "未": {
+            "positions": [
+              3
+            ],
+            "ground": "亥",
+            "rank": "孟",
+            "marks": [
+              "亥=亥壬",
+              "子=子",
+              "丑=癸"
+            ],
+            "depth": 4
+          }
+        },
+        "by_rank": "未",
+        "by_depth": "卯未"
+      },
+      "offset": 8
+    },
+    "2744-13": {
+      "site": "286右",
+      "witnesses": [
+        6249
+      ],
+      "lines": [
+        1014,
+        1028
+      ],
+      "key": "甲寅8",
+      "hour": "卯",
+      "general": "申",
+      "kind": "diagram",
+      "upper": "未子未子",
+      "lower": "甲未寅未",
+      "scan": "子巳戌",
+      "visible_S": "子巳戌",
+      "prior_normalized": "子巳戌",
+      "prior_guide": "子巳戌",
+      "calculation": {
+        "upper": "未子未子",
+        "lower": "甲未寅未",
+        "thief": "1234",
+        "attack": "",
+        "raw": "未子未子",
+        "same_positions": [
+          2,
+          4
+        ],
+        "eligible": "子",
+        "choices": {
+          "未": {
+            "positions": [
+              1,
+              3
+            ],
+            "ground": "寅",
+            "rank": "孟",
+            "marks": [
+              "寅=寅甲",
+              "卯=卯",
+              "辰=乙"
+            ],
+            "depth": 4
+          },
+          "子": {
+            "positions": [
+              2,
+              4
+            ],
+            "ground": "未",
+            "rank": "季",
+            "marks": [
+              "未=未己",
+              "戌=戌"
+            ],
+            "depth": 3
+          }
+        },
+        "by_rank": "子",
+        "by_depth": "子"
+      },
+      "offset": 5
+    },
+    "2744-14": {
+      "site": "286左",
+      "witnesses": [
+        6249
+      ],
+      "lines": [
+        1030,
+        1042
+      ],
+      "key": "甲戌12",
+      "hour": "未",
+      "general": "申",
+      "kind": "diagram",
+      "upper": "卯辰亥子",
+      "lower": "甲卯戌亥",
+      "scan": "辰巳午",
+      "visible_S": "辰巳午",
+      "prior_normalized": "辰巳午",
+      "prior_guide": "辰巳午",
+      "calculation": {
+        "upper": "卯辰亥子",
+        "lower": "甲卯戌亥",
+        "thief": "23",
+        "attack": "",
+        "raw": "辰亥",
+        "same_positions": [
+          2
+        ],
+        "eligible": "辰",
+        "choices": {
+          "辰": {
+            "positions": [
+              2
+            ],
+            "ground": "卯",
+            "rank": "仲",
+            "marks": [
+              "卯=卯"
+            ],
+            "depth": 1
+          },
+          "亥": {
+            "positions": [
+              3
+            ],
+            "ground": "戌",
+            "rank": "季",
+            "marks": [
+              "戌=戌"
+            ],
+            "depth": 1
+          }
+        },
+        "by_rank": "辰",
+        "by_depth": "辰"
+      },
+      "offset": 1
+    },
+    "2744-16": {
+      "site": "287左",
+      "witnesses": [
+        6250
+      ],
+      "lines": [
+        1057,
+        1069
+      ],
+      "key": "丙午10",
+      "hour": "午",
+      "general": "酉",
+      "kind": "diagram",
+      "upper": "申亥酉子",
+      "lower": "丙申午酉",
+      "scan": "申亥寅",
+      "visible_S": "申寅",
+      "prior_normalized": "申亥寅",
+      "prior_guide": "申亥寅",
+      "calculation": {
+        "upper": "申亥酉子",
+        "lower": "丙申午酉",
+        "thief": "13",
+        "attack": "",
+        "raw": "申酉",
+        "same_positions": [
+          1
+        ],
+        "eligible": "申",
+        "choices": {
+          "申": {
+            "positions": [
+              1
+            ],
+            "ground": "巳",
+            "rank": "孟",
+            "marks": [
+              "巳=巳丙",
+              "午=午",
+              "未=丁"
+            ],
+            "depth": 4
+          },
+          "酉": {
+            "positions": [
+              3
+            ],
+            "ground": "午",
+            "rank": "仲",
+            "marks": [
+              "午=午",
+              "未=丁"
+            ],
+            "depth": 2
+          }
+        },
+        "by_rank": "申",
+        "by_depth": "申"
+      },
+      "offset": 3
+    },
+    "2745-05": {
+      "site": "294左右",
+      "witnesses": [
+        6251
+      ],
+      "lines": [
+        1210,
+        1221
+      ],
+      "key": "乙卯5",
+      "hour": "巳",
+      "general": "丑",
+      "kind": "diagram",
+      "upper": "子申亥未",
+      "lower": "乙子卯亥",
+      "scan": "未卯未",
+      "visible_S": "未卯亥",
+      "prior_normalized": "未卯亥",
+      "prior_guide": "",
+      "calculation": {
+        "upper": "子申亥未",
+        "lower": "乙子卯亥",
+        "thief": "",
+        "attack": "4",
+        "raw": "未",
+        "same_positions": [
+          4
+        ],
+        "eligible": "未",
+        "choices": {
+          "未": {
+            "positions": [
+              4
+            ],
+            "ground": "亥",
+            "rank": "孟",
+            "marks": [
+              "亥=亥壬",
+              "子=子",
+              "丑=癸"
+            ],
+            "depth": 4
+          }
+        },
+        "by_rank": "未",
+        "by_depth": "未"
+      },
+      "offset": 8
+    },
+    "2745-08": {
+      "site": "296右",
+      "witnesses": [
+        6252
+      ],
+      "lines": [
+        1253,
+        1264
+      ],
+      "key": "乙酉8",
+      "hour": "未",
+      "general": "子",
+      "kind": "diagram",
+      "upper": "酉寅寅未",
+      "lower": "乙酉酉寅",
+      "scan": "未子巳",
+      "visible_S": "未子",
+      "prior_normalized": "未子巳",
+      "prior_guide": "未子巳",
+      "calculation": {
+        "upper": "酉寅寅未",
+        "lower": "乙酉酉寅",
+        "thief": "234",
+        "attack": "1",
+        "raw": "寅寅未",
+        "same_positions": [
+          4
+        ],
+        "eligible": "未",
+        "choices": {
+          "寅": {
+            "positions": [
+              2,
+              3
+            ],
+            "ground": "酉",
+            "rank": "仲",
+            "marks": [
+              "酉=酉",
+              "戌=辛"
+            ],
+            "depth": 2
+          },
+          "未": {
+            "positions": [
+              4
+            ],
+            "ground": "寅",
+            "rank": "孟",
+            "marks": [
+              "寅=寅甲",
+              "卯=卯",
+              "辰=乙"
+            ],
+            "depth": 4
+          }
+        },
+        "by_rank": "未",
+        "by_depth": "未"
+      },
+      "offset": 5
+    }
+  }
+}
