@@ -1,0 +1,375 @@
+{
+  "page_witnesses": {
+    "602": 6101,
+    "603": 6102,
+    "604": 6103,
+    "605": 6104,
+    "606": 6105,
+    "616": 6106,
+    "617": 6107,
+    "618": 6108,
+    "619": 6109,
+    "620": 6110,
+    "621": 6111
+  },
+  "rows": [
+    {
+      "ju": 7,
+      "page": 603,
+      "witness": 6102,
+      "ordinal": 451,
+      "slot_in_81": 19,
+      "upper": "辰戌未丑",
+      "lower": "辛辰丑未",
+      "triple": "亥未辰",
+      "ink": [
+        "青六",
+        "螣白",
+        "陰陰"
+      ],
+      "fits_from_clear_ink": [
+        [
+          "午顺"
+        ],
+        [
+          "寅逆"
+        ]
+      ],
+      "computed": [
+        "青合",
+        "蛇虎",
+        "阴阴"
+      ],
+      "under": "巳丑戌",
+      "empty_self_and_ground": [
+        [
+          false,
+          true
+        ],
+        [
+          false,
+          false
+        ],
+        [
+          true,
+          false
+        ]
+      ],
+      "jingwei": [
+        6025,
+        6042
+      ]
+    },
+    {
+      "ju": 11,
+      "page": 617,
+      "witness": 6107,
+      "ordinal": 455,
+      "slot_in_81": 23,
+      "upper": "子寅卯巳",
+      "lower": "辛子丑卯",
+      "triple": "卯巳未",
+      "ink": [
+        "玄□",
+        "后□",
+        "□青"
+      ],
+      "fits_from_clear_ink": [
+        [
+          "午顺"
+        ],
+        [
+          "子逆",
+          "寅顺"
+        ]
+      ],
+      "computed": [
+        "玄蛇",
+        "后合",
+        "蛇青"
+      ],
+      "under": "丑卯巳",
+      "empty_self_and_ground": [
+        [
+          false,
+          false
+        ],
+        [
+          true,
+          false
+        ],
+        [
+          false,
+          true
+        ]
+      ],
+      "jingwei": [
+        6025,
+        6042
+      ]
+    }
+  ],
+  "next_charts": [
+    {
+      "page": 606,
+      "next_ju": 8,
+      "upper": "卯申午亥",
+      "triple": "卯申丑"
+    },
+    {
+      "page": 621,
+      "next_ju": 12,
+      "upper": "亥子寅卯",
+      "triple": "寅卯辰"
+    }
+  ],
+  "seven": {
+    "candidates": [
+      {
+        "upper": "子",
+        "lower": "午",
+        "pair": "空朱",
+        "empty": [
+          false,
+          false
+        ],
+        "tests": {
+          "last_controls": true,
+          "over_void": false,
+          "either_void": false,
+          "taipei_initial_pair": false,
+          "above_si": false,
+          "licheng_first_word": false,
+          "licheng_general_pair": false
+        }
+      },
+      {
+        "upper": "丑",
+        "lower": "未",
+        "pair": "虎蛇",
+        "empty": [
+          false,
+          false
+        ],
+        "tests": {
+          "last_controls": false,
+          "over_void": false,
+          "either_void": false,
+          "taipei_initial_pair": false,
+          "above_si": false,
+          "licheng_first_word": false,
+          "licheng_general_pair": false
+        }
+      },
+      {
+        "upper": "寅",
+        "lower": "申",
+        "pair": "常贵",
+        "empty": [
+          false,
+          false
+        ],
+        "tests": {
+          "last_controls": false,
+          "over_void": false,
+          "either_void": false,
+          "taipei_initial_pair": false,
+          "above_si": false,
+          "licheng_first_word": false,
+          "licheng_general_pair": false
+        }
+      },
+      {
+        "upper": "卯",
+        "lower": "酉",
+        "pair": "玄后",
+        "empty": [
+          false,
+          false
+        ],
+        "tests": {
+          "last_controls": false,
+          "over_void": false,
+          "either_void": false,
+          "taipei_initial_pair": false,
+          "above_si": false,
+          "licheng_first_word": false,
+          "licheng_general_pair": false
+        }
+      },
+      {
+        "upper": "辰",
+        "lower": "戌",
+        "pair": "阴阴",
+        "empty": [
+          true,
+          false
+        ],
+        "tests": {
+          "last_controls": false,
+          "over_void": false,
+          "either_void": true,
+          "taipei_initial_pair": false,
+          "above_si": false,
+          "licheng_first_word": false,
+          "licheng_general_pair": false
+        }
+      },
+      {
+        "upper": "巳",
+        "lower": "亥",
+        "pair": "后玄",
+        "empty": [
+          true,
+          false
+        ],
+        "tests": {
+          "last_controls": false,
+          "over_void": false,
+          "either_void": true,
+          "taipei_initial_pair": false,
+          "above_si": false,
+          "licheng_first_word": false,
+          "licheng_general_pair": false
+        }
+      },
+      {
+        "upper": "午",
+        "lower": "子",
+        "pair": "贵常",
+        "empty": [
+          false,
+          false
+        ],
+        "tests": {
+          "last_controls": false,
+          "over_void": false,
+          "either_void": false,
+          "taipei_initial_pair": false,
+          "above_si": false,
+          "licheng_first_word": false,
+          "licheng_general_pair": false
+        }
+      },
+      {
+        "upper": "未",
+        "lower": "丑",
+        "pair": "蛇虎",
+        "empty": [
+          false,
+          false
+        ],
+        "tests": {
+          "last_controls": false,
+          "over_void": false,
+          "either_void": false,
+          "taipei_initial_pair": false,
+          "above_si": false,
+          "licheng_first_word": true,
+          "licheng_general_pair": true
+        }
+      },
+      {
+        "upper": "申",
+        "lower": "寅",
+        "pair": "朱空",
+        "empty": [
+          false,
+          false
+        ],
+        "tests": {
+          "last_controls": false,
+          "over_void": false,
+          "either_void": false,
+          "taipei_initial_pair": false,
+          "above_si": false,
+          "licheng_first_word": false,
+          "licheng_general_pair": false
+        }
+      },
+      {
+        "upper": "酉",
+        "lower": "卯",
+        "pair": "合青",
+        "empty": [
+          false,
+          false
+        ],
+        "tests": {
+          "last_controls": false,
+          "over_void": false,
+          "either_void": false,
+          "taipei_initial_pair": false,
+          "above_si": false,
+          "licheng_first_word": false,
+          "licheng_general_pair": false
+        }
+      },
+      {
+        "upper": "戌",
+        "lower": "辰",
+        "pair": "勾勾",
+        "empty": [
+          false,
+          true
+        ],
+        "tests": {
+          "last_controls": false,
+          "over_void": true,
+          "either_void": true,
+          "taipei_initial_pair": false,
+          "above_si": false,
+          "licheng_first_word": false,
+          "licheng_general_pair": false
+        }
+      },
+      {
+        "upper": "亥",
+        "lower": "巳",
+        "pair": "青合",
+        "empty": [
+          false,
+          true
+        ],
+        "tests": {
+          "last_controls": true,
+          "over_void": true,
+          "either_void": true,
+          "taipei_initial_pair": true,
+          "above_si": true,
+          "licheng_first_word": false,
+          "licheng_general_pair": false
+        }
+      }
+    ],
+    "survivors": {
+      "last_controls": "子亥",
+      "over_void": "戌亥",
+      "either_void": "辰巳戌亥",
+      "taipei_initial_pair": "亥",
+      "above_si": "亥",
+      "licheng_first_word": "未",
+      "licheng_general_pair": "未"
+    }
+  },
+  "seven_text": {
+    "604": "日上克用，末克初",
+    "605": "昼青龙发用，夜六合，初传马落空"
+  },
+  "eleven_text": {
+    "617": "蛇在支，中传空亡",
+    "618": "卯上玄武，蛇加宅，分昼夜",
+    "619": "一克下",
+    "620": "初卯乘蛇克宅，中末空陷"
+  },
+  "eleven_night_with_gloss": [
+    "寅顺"
+  ],
+  "licheng_7": [
+    5918,
+    5781
+  ],
+  "licheng_11": [
+    5781
+  ]
+}
