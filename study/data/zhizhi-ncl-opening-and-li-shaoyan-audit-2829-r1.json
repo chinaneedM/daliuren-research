@@ -1,0 +1,122 @@
+{
+  "schema": "D8-NCL-06570-OPENING-SCAN-AND-LI-SHAOYAN-1911-CATALOGUE-AUDIT-R1",
+  "created_on": "2026-12-27",
+  "ncl_06570": {
+    "physical_copy": {
+      "holding_institution": "National Central Library, Taiwan",
+      "shelfmark": "306.4 06570",
+      "catalogued_as": "六壬直指析義",
+      "edition": "舊鈔本",
+      "volumes": 6,
+      "stitched_booklets": 24
+    },
+    "digital_file": {
+      "witness": "DLR-WIT-6398",
+      "commons_pdf_pages": 901,
+      "file_size": "113.65 MB",
+      "upload_note": "07187_1.pdf",
+      "scan_unit": "most sampled pages are open two-page spreads",
+      "page_numbers_are_printed_leaf_numbers": false
+    },
+    "inspected_preview_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "opening_page_observations": {
+      "1": "封面/館藏標記與色卡。",
+      "2": "空白對開葉，見NCL水印。",
+      "3": "空白對開葉，見NCL水印。",
+      "4": {
+        "title_leaf": "玉課",
+        "date_reading_candidate": "同治歲次壬申",
+        "date_confidence": "LOW; not fully legible in thumbnail"
+      },
+      "5": "題簽背面/空白頁。",
+      "14": "手寫內容及紅色印記。",
+      "6-13": "連續手寫文字，含表格或圖式。",
+      "15-16": "縮略圖外觀高度相似，疑似重複掃描候選，未做像素級比較。",
+      "17-30": "延續相近的手寫版式，抽查範圍內未見明確卷題或冊界。"
+    },
+    "preliminary_findings": [
+      "前30个PDF图像页未出现可确认的六卷/24册分界。",
+      "“玉課”题签及其后手写材料是否为《析义》卷首、独立篇章或合订异书，尚不能判断。",
+      "“同治歲次壬申”是低分辨率候选读法，不得用来给整部六卷定年。",
+      "第15/16页重复仅是缩略图层面的疑似情况，不计入确定重复页统计。"
+    ],
+    "limits": [
+      "未下载完整PDF。",
+      "未OCR。",
+      "未检查高清原图。",
+      "未定位戊辰二、戊寅二。",
+      "未确认24册与6卷的映射。"
+    ]
+  },
+  "uw_digitization_identity": {
+    "physical_holder": "University of Washington Libraries",
+    "shelfmark": "BF1868.C5 Y82 1662",
+    "digitization_project": "NCL Rare Books & Special Collections Library Back Up Project",
+    "verified_project_listing": "UW-000BF1868C5Y821662 is listed under the project's University of Washington Libraries subdirectory.",
+    "conclusion": "NCL is the digitization/backup-project context; UW remains the physical holding institution. NCL-06570 is a separate NCL physical copy."
+  },
+  "li_shaoyan_1911_catalogue": {
+    "source": "北京大學圖書館藏李氏書目（中）",
+    "pdf_page": 84,
+    "printed_catalogue_page": "八二",
+    "primary_catalogue_entry": "御定六壬直指二卷　清宣統三年（一九一一）李紹顏抄本（前有御定六壬直指折義六卷目）",
+    "related_separate_entry": "御定六壬直指折義六卷　清抄本（其后第二书名的OCR识读不稳定）",
+    "title_variant": "折義 (Peking University catalogue) vs 析義 (417/NCL catalogue)",
+    "related_1911_li_shaoyan_items": [
+      "大六壬一字訣玉連環一卷",
+      "大六壬銀河棹全書一卷"
+    ],
+    "guoxuedashi_cross_index": {
+      "title": "御定六壬直指二卷析義六卷",
+      "version": "清宣統三年李紹顏抄本",
+      "holding": "北京大學圖書館",
+      "related_record_note": "另一条记录标注“无析义”。",
+      "status": "SECONDARY_INDEX_ONLY"
+    },
+    "assessment": "这是一条不同于NCL-06570的北大李氏藏书目录线索，显示1911年李绍颜抄本及六卷折义目录/另列折义本；但未目验原抄本，不能确认它是完整六卷析义本，也不能确认“折义/析义”是否同名异写。",
+    "limits": [
+      "原抄本未取得。",
+      "目录条目的实际索书号未可靠映射。",
+      "两卷直指、六卷折义及前置目录的实体关系未决。",
+      "Guoxuedashi可能转录同一《中国古籍总目》，不作为独立版本见证。"
+    ]
+  },
+  "next_actions": [
+    "继续抽查NCL-06570第31–60页，寻找卷题、册界、印刷叶码或明显篇章转折。",
+    "在可访问的缩略图范围内对15/16页及后续疑似重复页作视觉复核；未获原始PDF前不做像素哈希。",
+    "定位NCL-06570戊辰二、戊寅二及至少两个控制课，确认目标课是否实际收入该抄本。",
+    "追查北大李氏书目中李绍颜1911年两卷《直指》及六卷《折义》原抄本的索书号、册数和影像入口。",
+    "继续映射UW七册/十三卷、NCL六卷/24册与故宫417的分部和叶码。"
+  ]
+}

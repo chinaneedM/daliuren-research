@@ -39,10 +39,10 @@ class ZhizhiSingle97AuditTest(unittest.TestCase):
         self.assertEqual(len(previous_raw), previous_ref['bytes'])
         self.assertEqual(hashlib.sha256(previous_raw).hexdigest(), previous_ref['sha256'])
         last, previous = json.loads(last_raw.decode('utf-8')), json.loads(previous_raw.decode('utf-8'))
-        self.assertEqual(previous['external_witnesses'], [])
-        self.assertEqual([c['id'] for c in previous['corrections']], ['DLR-WIT-6390', 'DLR-WIT-6392', 'DLR-WIT-6393'])
-        self.assertEqual([w['id'] for w in last['external_witnesses']], ['DLR-WIT-6396', 'DLR-WIT-6397', 'DLR-WIT-6398', 'DLR-WIT-6399'])
-        self.assertEqual([c['id'] for c in last['corrections']], ['DLR-WIT-6394', 'DLR-WIT-6395'])
+        self.assertEqual([w['id'] for w in previous['external_witnesses']], ['DLR-WIT-6396', 'DLR-WIT-6397', 'DLR-WIT-6398', 'DLR-WIT-6399'])
+        self.assertEqual([c['id'] for c in previous['corrections']], ['DLR-WIT-6394', 'DLR-WIT-6395'])
+        self.assertEqual([w['id'] for w in last['external_witnesses']], ['DLR-WIT-6400', 'DLR-WIT-6401', 'DLR-WIT-6402', 'DLR-WIT-6403'])
+        self.assertEqual(last['corrections'], [])
         previous_tip = chain(previous['previous_chain'], previous_ref['sha256'])
         self.assertEqual(last['previous_chain'], previous_tip)
         self.assertEqual(manifest['chain_tip'], chain(last['previous_chain'], last_ref['sha256']))
@@ -98,6 +98,15 @@ class ZhizhiSingle97AuditTest(unittest.TestCase):
         self.assertEqual(data['objects']['UW_000BF1868C5Y821662']['pdf_pages'], 854)
         self.assertEqual(data['relationship_to_417']['status'], 'PLAUSIBLE_BUT_UNVERIFIED')
         self.assertIn('尚无原页证据将A/B分别归入UW《直指》或NCL《析义》', data['daizhige_blocks']['unresolved'])
+
+    def test_session_2829_ncl_opening_and_li_shaoyan_lead(self):
+        data = json.loads((ROOT / 'study' / 'data' / 'zhizhi-ncl-opening-and-li-shaoyan-audit-2829-r1.json').read_text(encoding='utf-8'))
+        self.assertEqual(data['ncl_06570']['inspected_preview_pages'], list(range(1, 31)))
+        self.assertEqual(data['ncl_06570']['opening_page_observations']['4']['title_leaf'], '玉課')
+        self.assertIn('同治歲次壬申', data['ncl_06570']['opening_page_observations']['4']['date_reading_candidate'])
+        self.assertEqual(data['li_shaoyan_1911_catalogue']['pdf_page'], 84)
+        self.assertIn('折義', data['li_shaoyan_1911_catalogue']['title_variant'])
+        self.assertEqual(data['uw_digitization_identity']['physical_holder'], 'University of Washington Libraries')
 
 if __name__ == '__main__':
     unittest.main()
