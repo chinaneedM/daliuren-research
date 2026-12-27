@@ -1,0 +1,1666 @@
+{
+  "witnesses": {
+    "C299": 6205,
+    "C302": 6206,
+    "C304": 6207,
+    "C305": 6208,
+    "C306": 6209,
+    "C308": 6210,
+    "C309": 6211,
+    "C310": 6212,
+    "C311": 6213,
+    "C314": 6214,
+    "C316": 6215,
+    "C318": 6216,
+    "C319": 6217,
+    "C320": 6218,
+    "C322": 6219,
+    "C324": 6220,
+    "C325": 6221,
+    "C326": 6222,
+    "C327": 6223,
+    "C329": 6224,
+    "C303": 6225,
+    "F245": 6226,
+    "F246": 6227,
+    "F255": 6228,
+    "F259": 6229,
+    "Q14": 5697,
+    "S6": 5707,
+    "hefung": 5663,
+    "libokang": 5673
+  },
+  "keys_from_uppers": {
+    "O01": "庚辰3",
+    "O02": "丁未3",
+    "O03": "丙辰7",
+    "O04": "丁卯5",
+    "O05": "丙子10",
+    "O06": "丁亥8",
+    "O07": "己卯8",
+    "O08": "甲辰4",
+    "O09": "乙巳5",
+    "O10": "己亥8",
+    "O11": "丁巳9",
+    "O12": "癸未9",
+    "EX01": "庚子2",
+    "EX02": "庚子4",
+    "EX03": "辛亥4",
+    "M01": "甲寅5",
+    "P01": "甲子11",
+    "P02": "壬辰3",
+    "P03": "乙酉8",
+    "F01": "辛酉6",
+    "F02": "丙辰6",
+    "F03": "己未2",
+    "F04": "丁巳6",
+    "F05": "癸亥4",
+    "F06": "己酉3",
+    "T01": "己未10",
+    "T02": "戊戌5",
+    "R01": "戊辰8",
+    "R02": "戊戌6",
+    "R03": "甲辰11",
+    "R04": "戊寅4",
+    "R05": "乙巳2",
+    "R06": "戊午3",
+    "N01": "壬寅2",
+    "N02": "戊辰8",
+    "V01": "乙卯4",
+    "V02": "戊戌12",
+    "C01": "乙亥7",
+    "C02": "癸卯10",
+    "D01": "辛亥3",
+    "D02": "庚寅5",
+    "D03": "辛未8",
+    "D04": "辛卯4",
+    "D05": "癸未7",
+    "D06": "庚辰5",
+    "J01": "己酉8",
+    "J02": "戊寅7",
+    "J03": "丙午9",
+    "B01": "丙申5",
+    "B02": "壬申12",
+    "B03": "己亥8",
+    "G01": "甲戌12",
+    "G02": "辛未3",
+    "W01": "戊辰7",
+    "W02": "乙酉6",
+    "W03": "壬子2",
+    "W04": "庚戌2",
+    "M16-01": "丁巳10",
+    "M16-02": "丁卯4",
+    "S17-01": "丙子7",
+    "S17-02": "戊戌4"
+  },
+  "raw_title_matches": [
+    "O01",
+    "O10",
+    "O12",
+    "EX02",
+    "P03",
+    "F02",
+    "F04",
+    "F05",
+    "R03",
+    "N01",
+    "C01",
+    "D02",
+    "D03",
+    "J01",
+    "J02",
+    "B03",
+    "G01",
+    "W01",
+    "W02",
+    "S17-01"
+  ],
+  "flags": [
+    "C01",
+    "D02",
+    "O01",
+    "O07",
+    "W01",
+    "W02"
+  ],
+  "second_copy": {
+    "O01": [
+      "F245上右",
+      "午辰寅"
+    ],
+    "O07": [
+      "F246下右",
+      "巳戌卯"
+    ],
+    "C01": [
+      "F255上右",
+      "巳亥巳"
+    ],
+    "D02": [
+      "F255下左",
+      "戌午寅"
+    ],
+    "W01": [
+      "F259下右",
+      "巳亥巳"
+    ],
+    "W02": [
+      "F259下左",
+      "亥午丑"
+    ]
+  },
+  "differences": {
+    "O07": {
+      "general": [
+        "戌",
+        "卯"
+      ]
+    },
+    "C01": {
+      "lowers": [
+        "辰戌亥巳",
+        "乙戌亥巳"
+      ]
+    },
+    "W02": {
+      "trans": [
+        "亥子丑",
+        "亥午丑"
+      ]
+    }
+  },
+  "legacy_on_variant": [
+    "O01",
+    "D02",
+    "W01"
+  ],
+  "scores": {
+    "parity_first": {
+      "excluded": [],
+      "multiple": [
+        "W01"
+      ],
+      "compatible_cases": 21,
+      "compatible_keys": 20
+    },
+    "rank_first": {
+      "excluded": [
+        "EX02",
+        "N01",
+        "W02",
+        "S17-01"
+      ],
+      "multiple": [
+        "W01"
+      ],
+      "compatible_cases": 17,
+      "compatible_keys": 16
+    },
+    "depth_after_parity": {
+      "excluded": [
+        "O01",
+        "D02"
+      ],
+      "multiple": [
+        "W01"
+      ],
+      "compatible_cases": 19,
+      "compatible_keys": 18
+    },
+    "jingwei_main": {
+      "excluded": [
+        "W02"
+      ],
+      "multiple": [],
+      "compatible_cases": 20,
+      "compatible_keys": 19
+    }
+  },
+  "touched": [
+    {
+      "key": "甲辰11",
+      "instead_of": "辰",
+      "candidate": "申"
+    },
+    {
+      "key": "己酉8",
+      "instead_of": "未",
+      "candidate": "巳"
+    },
+    {
+      "key": "丁巳6",
+      "instead_of": "酉",
+      "candidate": "未"
+    }
+  ],
+  "weather": {
+    "丙丁地位": [
+      "申酉",
+      "午未"
+    ],
+    "乙酉地位": {
+      "亥": "辰",
+      "辰": "酉",
+      "子": "巳",
+      "巳": "戌"
+    },
+    "乙酉旬遁": {
+      "申": "甲",
+      "酉": "乙",
+      "戌": "丙",
+      "亥": "丁",
+      "子": "戊",
+      "丑": "己",
+      "寅": "庚",
+      "卯": "辛",
+      "辰": "壬",
+      "巳": "癸"
+    },
+    "旬空": [
+      "戌亥",
+      "午未"
+    ],
+    "tests": {
+      "W01": {
+        "chains": [
+          "亥巳亥",
+          "巳亥巳"
+        ],
+        "text_initial": "巳"
+      },
+      "W02": {
+        "chains": [
+          "午丑申",
+          "亥午丑"
+        ],
+        "text_initial": "亥"
+      }
+    },
+    "亥子丑可行盘差": [
+      1
+    ],
+    "readings": {
+      "Q14/hefung/libokang": [
+        "仙相",
+        "保日",
+        "亥子丑"
+      ],
+      "C/F": [
+        "丙丁",
+        "何日",
+        "亥午丑"
+      ],
+      "S6": [
+        "丙丁",
+        null,
+        "亥午丑"
+      ]
+    }
+  },
+  "rows": [
+    {
+      "id": "O01",
+      "key": "庚辰3",
+      "offset": 10,
+      "scan": {
+        "page": "299左",
+        "witness": 6205,
+        "day": "庚辰",
+        "hour": "子",
+        "general": "戌",
+        "uppers": "午辰寅子",
+        "lowers": "庚午辰寅",
+        "trans": "午辰寅"
+      },
+      "calculation": {
+        "upper": "午辰寅子",
+        "lower": "庚午辰寅",
+        "thief": "",
+        "attack": "13",
+        "raw": "午寅",
+        "same_positions": [
+          1,
+          3
+        ],
+        "eligible": "午寅",
+        "choices": {
+          "午": {
+            "positions": [
+              1
+            ],
+            "ground": "申",
+            "rank": "孟",
+            "marks": [
+              "申=申庚",
+              "酉=酉",
+              "戌=辛"
+            ],
+            "depth": 4
+          },
+          "寅": {
+            "positions": [
+              3
+            ],
+            "ground": "辰",
+            "rank": "季",
+            "marks": [
+              "辰=辰",
+              "巳=戊",
+              "未=未己",
+              "戌=戌",
+              "丑=丑"
+            ],
+            "depth": 6
+          }
+        },
+        "by_rank": "午",
+        "by_depth": "寅"
+      },
+      "jingwei": "午",
+      "plate_JG": [
+        6050,
+        6039
+      ],
+      "rank_first": "午"
+    },
+    {
+      "id": "O07",
+      "key": "己卯8",
+      "offset": 5,
+      "scan": {
+        "page": "302左",
+        "witness": 6206,
+        "day": "己卯",
+        "hour": "戌",
+        "general": "卯",
+        "uppers": "子巳申丑",
+        "lowers": "己子卯申",
+        "trans": "巳戌卯"
+      },
+      "calculation": {
+        "upper": "子巳申丑",
+        "lower": "己子卯申",
+        "thief": "12",
+        "attack": "3",
+        "raw": "子巳",
+        "same_positions": [
+          2
+        ],
+        "eligible": "巳",
+        "choices": {
+          "子": {
+            "positions": [
+              1
+            ],
+            "ground": "未",
+            "rank": "季",
+            "marks": [
+              "未=未己",
+              "戌=戌"
+            ],
+            "depth": 3
+          },
+          "巳": {
+            "positions": [
+              2
+            ],
+            "ground": "子",
+            "rank": "仲",
+            "marks": [
+              "子=子",
+              "丑=癸"
+            ],
+            "depth": 2
+          }
+        },
+        "by_rank": "巳",
+        "by_depth": "巳"
+      },
+      "jingwei": "巳",
+      "plate_JG": [
+        6019,
+        6039
+      ],
+      "rank_first": "巳"
+    },
+    {
+      "id": "O10",
+      "key": "己亥8",
+      "offset": 5,
+      "scan": {
+        "page": "304右",
+        "witness": 6207,
+        "day": "己亥",
+        "hour": "午",
+        "general": "亥",
+        "uppers": "子巳辰酉",
+        "lowers": "己子亥辰",
+        "trans": "巳戌卯"
+      },
+      "calculation": {
+        "upper": "子巳辰酉",
+        "lower": "己子亥辰",
+        "thief": "12",
+        "attack": "3",
+        "raw": "子巳",
+        "same_positions": [
+          2
+        ],
+        "eligible": "巳",
+        "choices": {
+          "子": {
+            "positions": [
+              1
+            ],
+            "ground": "未",
+            "rank": "季",
+            "marks": [
+              "未=未己",
+              "戌=戌"
+            ],
+            "depth": 3
+          },
+          "巳": {
+            "positions": [
+              2
+            ],
+            "ground": "子",
+            "rank": "仲",
+            "marks": [
+              "子=子",
+              "丑=癸"
+            ],
+            "depth": 2
+          }
+        },
+        "by_rank": "巳",
+        "by_depth": "巳"
+      },
+      "jingwei": "巳",
+      "plate_JG": [
+        6069,
+        6094
+      ],
+      "rank_first": "巳"
+    },
+    {
+      "id": "O12",
+      "key": "癸未9",
+      "offset": 4,
+      "scan": {
+        "page": "305右",
+        "witness": 6208,
+        "day": "癸未",
+        "hour": "申",
+        "general": "子",
+        "uppers": "巳酉亥卯",
+        "lowers": "癸巳未亥",
+        "trans": "酉丑巳"
+      },
+      "calculation": {
+        "upper": "巳酉亥卯",
+        "lower": "癸巳未亥",
+        "thief": "123",
+        "attack": "",
+        "raw": "巳酉亥",
+        "same_positions": [
+          1,
+          2,
+          3
+        ],
+        "eligible": "巳酉亥",
+        "choices": {
+          "巳": {
+            "positions": [
+              1
+            ],
+            "ground": "丑",
+            "rank": "季",
+            "marks": [
+              "丑=癸"
+            ],
+            "depth": 1
+          },
+          "酉": {
+            "positions": [
+              2
+            ],
+            "ground": "巳",
+            "rank": "孟",
+            "marks": [
+              "巳=巳丙",
+              "午=午",
+              "未=丁"
+            ],
+            "depth": 4
+          },
+          "亥": {
+            "positions": [
+              3
+            ],
+            "ground": "未",
+            "rank": "季",
+            "marks": [
+              "未=未己",
+              "戌=戌"
+            ],
+            "depth": 3
+          }
+        },
+        "by_rank": "酉",
+        "by_depth": "酉"
+      },
+      "jingwei": "酉",
+      "plate_JG": [
+        6131,
+        6087
+      ],
+      "rank_first": "酉"
+    },
+    {
+      "id": "EX02",
+      "key": "庚子4",
+      "offset": 9,
+      "scan": {
+        "page": "306右",
+        "witness": 6209,
+        "day": "庚子",
+        "hour": "亥",
+        "general": "申",
+        "uppers": "巳寅酉午",
+        "lowers": "庚巳子酉",
+        "trans": "午卯子"
+      },
+      "calculation": {
+        "upper": "巳寅酉午",
+        "lower": "庚巳子酉",
+        "thief": "",
+        "attack": "14",
+        "raw": "巳午",
+        "same_positions": [
+          4
+        ],
+        "eligible": "午",
+        "choices": {
+          "巳": {
+            "positions": [
+              1
+            ],
+            "ground": "申",
+            "rank": "孟",
+            "marks": [
+              "申=申庚",
+              "酉=酉",
+              "戌=辛"
+            ],
+            "depth": 4
+          },
+          "午": {
+            "positions": [
+              4
+            ],
+            "ground": "酉",
+            "rank": "仲",
+            "marks": [
+              "酉=酉",
+              "戌=辛"
+            ],
+            "depth": 2
+          }
+        },
+        "by_rank": "午",
+        "by_depth": "午"
+      },
+      "jingwei": "午",
+      "plate_JG": [
+        6070,
+        6094
+      ],
+      "rank_first": "巳"
+    },
+    {
+      "id": "P03",
+      "key": "乙酉8",
+      "offset": 5,
+      "scan": {
+        "page": "308左",
+        "witness": 6210,
+        "day": "乙酉",
+        "hour": "辰",
+        "general": "酉",
+        "uppers": "酉寅寅未",
+        "lowers": "乙酉酉寅",
+        "trans": "未子巳"
+      },
+      "calculation": {
+        "upper": "酉寅寅未",
+        "lower": "乙酉酉寅",
+        "thief": "234",
+        "attack": "1",
+        "raw": "寅寅未",
+        "same_positions": [
+          4
+        ],
+        "eligible": "未",
+        "choices": {
+          "寅": {
+            "positions": [
+              2,
+              3
+            ],
+            "ground": "酉",
+            "rank": "仲",
+            "marks": [
+              "酉=酉",
+              "戌=辛"
+            ],
+            "depth": 2
+          },
+          "未": {
+            "positions": [
+              4
+            ],
+            "ground": "寅",
+            "rank": "孟",
+            "marks": [
+              "寅=寅甲",
+              "卯=卯",
+              "辰=乙"
+            ],
+            "depth": 4
+          }
+        },
+        "by_rank": "未",
+        "by_depth": "未"
+      },
+      "jingwei": "未",
+      "plate_JG": [
+        6162,
+        6088
+      ],
+      "rank_first": "未"
+    },
+    {
+      "id": "F02",
+      "key": "丙辰6",
+      "offset": 7,
+      "scan": {
+        "page": "309左",
+        "witness": 6211,
+        "day": "丙辰",
+        "hour": "丑",
+        "general": "申",
+        "uppers": "子未亥午",
+        "lowers": "丙子辰亥",
+        "trans": "午丑申"
+      },
+      "calculation": {
+        "upper": "子未亥午",
+        "lower": "丙子辰亥",
+        "thief": "34",
+        "attack": "12",
+        "raw": "亥午",
+        "same_positions": [
+          4
+        ],
+        "eligible": "午",
+        "choices": {
+          "亥": {
+            "positions": [
+              3
+            ],
+            "ground": "辰",
+            "rank": "季",
+            "marks": [
+              "辰=辰",
+              "巳=戊",
+              "未=未己",
+              "戌=戌"
+            ],
+            "depth": 5
+          },
+          "午": {
+            "positions": [
+              4
+            ],
+            "ground": "亥",
+            "rank": "孟",
+            "marks": [
+              "亥=亥壬",
+              "子=子",
+              "丑=癸"
+            ],
+            "depth": 4
+          }
+        },
+        "by_rank": "午",
+        "by_depth": "午"
+      },
+      "jingwei": "午",
+      "plate_JG": [
+        6081,
+        6098
+      ],
+      "rank_first": "午"
+    },
+    {
+      "id": "F04",
+      "key": "丁巳6",
+      "offset": 7,
+      "scan": {
+        "page": "310左",
+        "witness": 6212,
+        "day": "丁巳",
+        "hour": "酉",
+        "general": "辰",
+        "uppers": "寅酉子未",
+        "lowers": "丁寅巳子",
+        "trans": "酉辰亥"
+      },
+      "calculation": {
+        "upper": "寅酉子未",
+        "lower": "丁寅巳子",
+        "thief": "",
+        "attack": "234",
+        "raw": "酉子未",
+        "same_positions": [
+          2,
+          4
+        ],
+        "eligible": "酉未",
+        "choices": {
+          "酉": {
+            "positions": [
+              2
+            ],
+            "ground": "寅",
+            "rank": "孟",
+            "marks": [
+              "寅=寅甲",
+              "卯=卯",
+              "辰=乙"
+            ],
+            "depth": 4
+          },
+          "子": {
+            "positions": [
+              3
+            ],
+            "ground": "巳",
+            "rank": "孟",
+            "marks": [
+              "巳=巳丙",
+              "午=午",
+              "未=丁"
+            ],
+            "depth": 4
+          },
+          "未": {
+            "positions": [
+              4
+            ],
+            "ground": "子",
+            "rank": "仲",
+            "marks": [
+              "子=子",
+              "丑=癸"
+            ],
+            "depth": 2
+          }
+        },
+        "by_rank": "酉",
+        "by_depth": "酉"
+      },
+      "jingwei": "酉",
+      "plate_JG": [
+        6082,
+        6099
+      ],
+      "rank_first": "酉"
+    },
+    {
+      "id": "F05",
+      "key": "癸亥4",
+      "offset": 9,
+      "scan": {
+        "page": "311右",
+        "witness": 6213,
+        "day": "癸亥",
+        "hour": "未",
+        "general": "辰",
+        "uppers": "戌未申巳",
+        "lowers": "癸戌亥申",
+        "trans": "巳寅亥"
+      },
+      "calculation": {
+        "upper": "戌未申巳",
+        "lower": "癸戌亥申",
+        "thief": "",
+        "attack": "14",
+        "raw": "戌巳",
+        "same_positions": [
+          4
+        ],
+        "eligible": "巳",
+        "choices": {
+          "戌": {
+            "positions": [
+              1
+            ],
+            "ground": "丑",
+            "rank": "季",
+            "marks": [
+              "丑=癸"
+            ],
+            "depth": 1
+          },
+          "巳": {
+            "positions": [
+              4
+            ],
+            "ground": "申",
+            "rank": "孟",
+            "marks": [
+              "申=申庚",
+              "酉=酉",
+              "戌=辛"
+            ],
+            "depth": 4
+          }
+        },
+        "by_rank": "巳",
+        "by_depth": "巳"
+      },
+      "jingwei": "巳",
+      "plate_JG": [
+        6086,
+        6100
+      ],
+      "rank_first": "巳"
+    },
+    {
+      "id": "R03",
+      "key": "甲辰11",
+      "offset": 2,
+      "scan": {
+        "page": "314右",
+        "witness": 6214,
+        "day": "甲辰",
+        "hour": "申",
+        "general": "戌",
+        "uppers": "辰午午申",
+        "lowers": "甲辰辰午",
+        "trans": "辰午申"
+      },
+      "calculation": {
+        "upper": "辰午午申",
+        "lower": "甲辰辰午",
+        "thief": "14",
+        "attack": "",
+        "raw": "辰申",
+        "same_positions": [
+          1,
+          4
+        ],
+        "eligible": "辰申",
+        "choices": {
+          "辰": {
+            "positions": [
+              1
+            ],
+            "ground": "寅",
+            "rank": "孟",
+            "marks": [
+              "寅=寅甲",
+              "卯=卯"
+            ],
+            "depth": 3
+          },
+          "申": {
+            "positions": [
+              4
+            ],
+            "ground": "午",
+            "rank": "仲",
+            "marks": [
+              "午=午",
+              "未=丁"
+            ],
+            "depth": 2
+          }
+        },
+        "by_rank": "辰",
+        "by_depth": "辰"
+      },
+      "jingwei": "辰",
+      "plate_JG": [
+        6074,
+        6096
+      ],
+      "rank_first": "辰"
+    },
+    {
+      "id": "N01",
+      "key": "壬寅2",
+      "offset": 11,
+      "scan": {
+        "page": "316右",
+        "witness": 6215,
+        "day": "壬寅",
+        "hour": "卯",
+        "general": "寅",
+        "uppers": "戌酉丑子",
+        "lowers": "壬戌寅丑",
+        "trans": "子亥戌"
+      },
+      "calculation": {
+        "upper": "戌酉丑子",
+        "lower": "壬戌寅丑",
+        "thief": "34",
+        "attack": "1",
+        "raw": "丑子",
+        "same_positions": [
+          4
+        ],
+        "eligible": "子",
+        "choices": {
+          "丑": {
+            "positions": [
+              3
+            ],
+            "ground": "寅",
+            "rank": "孟",
+            "marks": [
+              "寅=寅甲",
+              "卯=卯",
+              "辰=乙"
+            ],
+            "depth": 4
+          },
+          "子": {
+            "positions": [
+              4
+            ],
+            "ground": "丑",
+            "rank": "季",
+            "marks": [
+              "丑=丑",
+              "辰=辰",
+              "巳=戊",
+              "未=未己",
+              "戌=戌"
+            ],
+            "depth": 6
+          }
+        },
+        "by_rank": "子",
+        "by_depth": "子"
+      },
+      "jingwei": "子",
+      "plate_JG": [
+        6169,
+        6042
+      ],
+      "rank_first": "丑"
+    },
+    {
+      "id": "C01",
+      "key": "乙亥7",
+      "offset": 6,
+      "scan": {
+        "page": "318右",
+        "witness": 6216,
+        "day": "乙亥",
+        "hour": "丑",
+        "general": "未",
+        "uppers": "戌辰巳亥",
+        "lowers": "乙戌亥巳",
+        "trans": "巳亥巳"
+      },
+      "calculation": {
+        "upper": "戌辰巳亥",
+        "lower": "乙戌亥巳",
+        "thief": "13",
+        "attack": "4",
+        "raw": "戌巳",
+        "same_positions": [
+          3
+        ],
+        "eligible": "巳",
+        "choices": {
+          "戌": {
+            "positions": [
+              1
+            ],
+            "ground": "辰",
+            "rank": "季",
+            "marks": [
+              "辰=乙"
+            ],
+            "depth": 1
+          },
+          "巳": {
+            "positions": [
+              3
+            ],
+            "ground": "亥",
+            "rank": "孟",
+            "marks": [
+              "亥=亥壬",
+              "子=子",
+              "丑=癸"
+            ],
+            "depth": 4
+          }
+        },
+        "by_rank": "巳",
+        "by_depth": "巳"
+      },
+      "jingwei": "巳",
+      "plate_JG": [
+        6159,
+        6037
+      ],
+      "rank_first": "巳"
+    },
+    {
+      "id": "D02",
+      "key": "庚寅5",
+      "offset": 8,
+      "scan": {
+        "page": "319左",
+        "witness": 6217,
+        "day": "庚寅",
+        "hour": "酉",
+        "general": "巳",
+        "uppers": "辰子戌午",
+        "lowers": "庚辰寅戌",
+        "trans": "戌午寅"
+      },
+      "calculation": {
+        "upper": "辰子戌午",
+        "lower": "庚辰寅戌",
+        "thief": "23",
+        "attack": "",
+        "raw": "子戌",
+        "same_positions": [
+          2,
+          3
+        ],
+        "eligible": "子戌",
+        "choices": {
+          "子": {
+            "positions": [
+              2
+            ],
+            "ground": "辰",
+            "rank": "季",
+            "marks": [
+              "辰=辰",
+              "巳=戊",
+              "未=未己",
+              "戌=戌"
+            ],
+            "depth": 5
+          },
+          "戌": {
+            "positions": [
+              3
+            ],
+            "ground": "寅",
+            "rank": "孟",
+            "marks": [
+              "寅=寅甲",
+              "卯=卯",
+              "辰=乙"
+            ],
+            "depth": 4
+          }
+        },
+        "by_rank": "戌",
+        "by_depth": "子"
+      },
+      "jingwei": "戌",
+      "plate_JG": [
+        6057,
+        6090
+      ],
+      "rank_first": "戌"
+    },
+    {
+      "id": "D03",
+      "key": "辛未8",
+      "offset": 5,
+      "scan": {
+        "page": "320右",
+        "witness": 6218,
+        "day": "辛未",
+        "hour": "酉",
+        "general": "寅",
+        "uppers": "卯申子巳",
+        "lowers": "辛卯未子",
+        "trans": "巳戌卯"
+      },
+      "calculation": {
+        "upper": "卯申子巳",
+        "lower": "辛卯未子",
+        "thief": "134",
+        "attack": "2",
+        "raw": "卯子巳",
+        "same_positions": [
+          1,
+          4
+        ],
+        "eligible": "卯巳",
+        "choices": {
+          "卯": {
+            "positions": [
+              1
+            ],
+            "ground": "戌",
+            "rank": "季",
+            "marks": [
+              "戌=辛"
+            ],
+            "depth": 1
+          },
+          "子": {
+            "positions": [
+              3
+            ],
+            "ground": "未",
+            "rank": "季",
+            "marks": [
+              "未=未己",
+              "戌=戌"
+            ],
+            "depth": 3
+          },
+          "巳": {
+            "positions": [
+              4
+            ],
+            "ground": "子",
+            "rank": "仲",
+            "marks": [
+              "子=子",
+              "丑=癸"
+            ],
+            "depth": 2
+          }
+        },
+        "by_rank": "巳",
+        "by_depth": "巳"
+      },
+      "jingwei": "巳",
+      "plate_JG": [
+        6013,
+        6035
+      ],
+      "rank_first": "巳"
+    },
+    {
+      "id": "J01",
+      "key": "己酉8",
+      "offset": 5,
+      "scan": {
+        "page": "322右",
+        "witness": 6219,
+        "day": "己酉",
+        "hour": "巳",
+        "general": "戌",
+        "uppers": "子巳寅未",
+        "lowers": "己子酉寅",
+        "trans": "未子巳"
+      },
+      "calculation": {
+        "upper": "子巳寅未",
+        "lower": "己子酉寅",
+        "thief": "1234",
+        "attack": "",
+        "raw": "子巳寅未",
+        "same_positions": [
+          2,
+          4
+        ],
+        "eligible": "巳未",
+        "choices": {
+          "子": {
+            "positions": [
+              1
+            ],
+            "ground": "未",
+            "rank": "季",
+            "marks": [
+              "未=未己",
+              "戌=戌"
+            ],
+            "depth": 3
+          },
+          "巳": {
+            "positions": [
+              2
+            ],
+            "ground": "子",
+            "rank": "仲",
+            "marks": [
+              "子=子",
+              "丑=癸"
+            ],
+            "depth": 2
+          },
+          "寅": {
+            "positions": [
+              3
+            ],
+            "ground": "酉",
+            "rank": "仲",
+            "marks": [
+              "酉=酉",
+              "戌=辛"
+            ],
+            "depth": 2
+          },
+          "未": {
+            "positions": [
+              4
+            ],
+            "ground": "寅",
+            "rank": "孟",
+            "marks": [
+              "寅=寅甲",
+              "卯=卯",
+              "辰=乙"
+            ],
+            "depth": 4
+          }
+        },
+        "by_rank": "未",
+        "by_depth": "未"
+      },
+      "jingwei": "未",
+      "plate_JG": [
+        6139,
+        6097
+      ],
+      "rank_first": "未"
+    },
+    {
+      "id": "J02",
+      "key": "戊寅7",
+      "offset": 6,
+      "scan": {
+        "page": "322左",
+        "witness": 6219,
+        "day": "戊寅",
+        "hour": "卯",
+        "general": "酉",
+        "uppers": "亥巳申寅",
+        "lowers": "戊亥寅申",
+        "trans": "寅申寅"
+      },
+      "calculation": {
+        "upper": "亥巳申寅",
+        "lower": "戊亥寅申",
+        "thief": "124",
+        "attack": "3",
+        "raw": "亥巳寅",
+        "same_positions": [
+          4
+        ],
+        "eligible": "寅",
+        "choices": {
+          "亥": {
+            "positions": [
+              1
+            ],
+            "ground": "巳",
+            "rank": "孟",
+            "marks": [
+              "巳=戊",
+              "未=未己",
+              "戌=戌"
+            ],
+            "depth": 4
+          },
+          "巳": {
+            "positions": [
+              2
+            ],
+            "ground": "亥",
+            "rank": "孟",
+            "marks": [
+              "亥=亥壬",
+              "子=子",
+              "丑=癸"
+            ],
+            "depth": 4
+          },
+          "寅": {
+            "positions": [
+              4
+            ],
+            "ground": "申",
+            "rank": "孟",
+            "marks": [
+              "申=申庚",
+              "酉=酉",
+              "戌=辛"
+            ],
+            "depth": 4
+          }
+        },
+        "by_rank": "寅",
+        "by_depth": "寅"
+      },
+      "jingwei": "寅",
+      "plate_JG": [
+        6017,
+        6039
+      ],
+      "rank_first": "寅"
+    },
+    {
+      "id": "B03",
+      "key": "己亥8",
+      "offset": 5,
+      "scan": {
+        "page": "324左",
+        "witness": 6220,
+        "day": "己亥",
+        "hour": "午",
+        "general": "亥",
+        "uppers": "子巳辰酉",
+        "lowers": "己子亥辰",
+        "trans": "巳戌卯"
+      },
+      "calculation": {
+        "upper": "子巳辰酉",
+        "lower": "己子亥辰",
+        "thief": "12",
+        "attack": "3",
+        "raw": "子巳",
+        "same_positions": [
+          2
+        ],
+        "eligible": "巳",
+        "choices": {
+          "子": {
+            "positions": [
+              1
+            ],
+            "ground": "未",
+            "rank": "季",
+            "marks": [
+              "未=未己",
+              "戌=戌"
+            ],
+            "depth": 3
+          },
+          "巳": {
+            "positions": [
+              2
+            ],
+            "ground": "子",
+            "rank": "仲",
+            "marks": [
+              "子=子",
+              "丑=癸"
+            ],
+            "depth": 2
+          }
+        },
+        "by_rank": "巳",
+        "by_depth": "巳"
+      },
+      "jingwei": "巳",
+      "plate_JG": [
+        6069,
+        6094
+      ],
+      "rank_first": "巳"
+    },
+    {
+      "id": "G01",
+      "key": "甲戌12",
+      "offset": 1,
+      "scan": {
+        "page": "325右",
+        "witness": 6221,
+        "day": "甲戌",
+        "hour": "戌",
+        "general": "亥",
+        "uppers": "卯辰亥子",
+        "lowers": "甲卯戌亥",
+        "trans": "辰巳午"
+      },
+      "calculation": {
+        "upper": "卯辰亥子",
+        "lower": "甲卯戌亥",
+        "thief": "23",
+        "attack": "",
+        "raw": "辰亥",
+        "same_positions": [
+          2
+        ],
+        "eligible": "辰",
+        "choices": {
+          "辰": {
+            "positions": [
+              2
+            ],
+            "ground": "卯",
+            "rank": "仲",
+            "marks": [
+              "卯=卯"
+            ],
+            "depth": 1
+          },
+          "亥": {
+            "positions": [
+              3
+            ],
+            "ground": "戌",
+            "rank": "季",
+            "marks": [
+              "戌=戌"
+            ],
+            "depth": 1
+          }
+        },
+        "by_rank": "辰",
+        "by_depth": "辰"
+      },
+      "jingwei": "辰",
+      "plate_JG": [
+        6015,
+        6037
+      ],
+      "rank_first": "辰"
+    },
+    {
+      "id": "W01",
+      "key": "戊辰7",
+      "offset": 6,
+      "scan": {
+        "page": "326左",
+        "witness": 6222,
+        "day": "戊辰",
+        "hour": "亥",
+        "general": "巳",
+        "uppers": "亥巳戌辰",
+        "lowers": "戊亥辰戌",
+        "trans": "巳亥巳"
+      },
+      "calculation": {
+        "upper": "亥巳戌辰",
+        "lower": "戊亥辰戌",
+        "thief": "12",
+        "attack": "",
+        "raw": "亥巳",
+        "same_positions": [],
+        "eligible": "亥巳",
+        "choices": {
+          "亥": {
+            "positions": [
+              1
+            ],
+            "ground": "巳",
+            "rank": "孟",
+            "marks": [
+              "巳=戊",
+              "未=未己",
+              "戌=戌"
+            ],
+            "depth": 4
+          },
+          "巳": {
+            "positions": [
+              2
+            ],
+            "ground": "亥",
+            "rank": "孟",
+            "marks": [
+              "亥=亥壬",
+              "子=子",
+              "丑=癸"
+            ],
+            "depth": 4
+          }
+        },
+        "by_rank": "亥巳",
+        "by_depth": "亥巳"
+      },
+      "jingwei": "巳",
+      "plate_JG": [
+        6011,
+        6034
+      ],
+      "rank_first": "亥巳"
+    },
+    {
+      "id": "W02",
+      "key": "乙酉6",
+      "offset": 7,
+      "scan": {
+        "page": "327右",
+        "witness": 6223,
+        "day": "乙酉",
+        "hour": "寅",
+        "general": "酉",
+        "uppers": "亥午辰亥",
+        "lowers": "乙亥酉辰",
+        "trans": "亥午丑"
+      },
+      "calculation": {
+        "upper": "亥午辰亥",
+        "lower": "乙亥酉辰",
+        "thief": "24",
+        "attack": "",
+        "raw": "午亥",
+        "same_positions": [
+          4
+        ],
+        "eligible": "亥",
+        "choices": {
+          "午": {
+            "positions": [
+              2
+            ],
+            "ground": "亥",
+            "rank": "孟",
+            "marks": [
+              "亥=亥壬",
+              "子=子",
+              "丑=癸"
+            ],
+            "depth": 4
+          },
+          "亥": {
+            "positions": [
+              4
+            ],
+            "ground": "辰",
+            "rank": "季",
+            "marks": [
+              "辰=辰",
+              "巳=戊",
+              "未=未己",
+              "戌=戌"
+            ],
+            "depth": 5
+          }
+        },
+        "by_rank": "亥",
+        "by_depth": "亥"
+      },
+      "jingwei": "午",
+      "plate_JG": [
+        6054,
+        6088
+      ],
+      "rank_first": "午"
+    },
+    {
+      "id": "S17-01",
+      "key": "丙子7",
+      "offset": 6,
+      "scan": {
+        "page": "329左",
+        "witness": 6224,
+        "day": "丙子",
+        "hour": "巳",
+        "general": "亥",
+        "uppers": "亥巳午子",
+        "lowers": "丙亥子午",
+        "trans": "午子午"
+      },
+      "calculation": {
+        "upper": "亥巳午子",
+        "lower": "丙亥子午",
+        "thief": "23",
+        "attack": "14",
+        "raw": "巳午",
+        "same_positions": [
+          3
+        ],
+        "eligible": "午",
+        "choices": {
+          "巳": {
+            "positions": [
+              2
+            ],
+            "ground": "亥",
+            "rank": "孟",
+            "marks": [
+              "亥=亥壬",
+              "子=子",
+              "丑=癸"
+            ],
+            "depth": 4
+          },
+          "午": {
+            "positions": [
+              3
+            ],
+            "ground": "子",
+            "rank": "仲",
+            "marks": [
+              "子=子",
+              "丑=癸"
+            ],
+            "depth": 2
+          }
+        },
+        "by_rank": "午",
+        "by_depth": "午"
+      },
+      "jingwei": "午",
+      "plate_JG": [
+        6160,
+        6038
+      ],
+      "rank_first": "巳"
+    }
+  ]
+}
