@@ -1,0 +1,714 @@
+{
+  "session": 2842,
+  "date": "2026-12-28",
+  "schema": "D8-BIFA-93-R1",
+  "scope": "第九十三法甲辰、甲戌两例及后列14式。前面反问等不纳入。先读名单后提出，探索性，不作发用规则。",
+  "scans": {
+    "c11": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/8/8f/CNTS-00047981958_11_%E5%85%AD%E5%A3%AC%E5%A4%A7%E5%85%A8.pdf",
+      "pages": 95,
+      "bytes": 17205425,
+      "sha256": "011e9277f9d5115de93bf0903383b1c86027733c119db5397cc1877ee1e087bd"
+    },
+    "t11": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/b/b2/NLC892-GBZX0301010256-249530_%E5%A4%A7%E5%85%AD%E5%A3%AC%E5%A4%A7%E5%85%A8_%E5%8D%81%E4%B8%89%E5%8D%B7_%E7%AC%AC11%E5%86%8A.pdf",
+      "pages": 45,
+      "bytes": 18767625,
+      "sha256": "b2d4aa666b865ee2b778bd8e99d820ad399d79247dc51595817c90065a82ce20"
+    },
+    "ia76": {
+      "source": "https://archive.org/download/06054176.cn/06054176.cn.pdf",
+      "pages": 132,
+      "bytes": 4497262,
+      "sha256": "11c28de2c32368cde01271fc02635dd28925262747323486e43199b6bcc86016"
+    },
+    "c6": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/a/ad/CNTS-00047981958_6_%E5%85%AD%E5%A3%AC%E5%A4%A7%E5%85%A8.pdf",
+      "pages": 118,
+      "bytes": 23454064,
+      "sha256": "999ac697df5a2e28c303af55d39b917def039dd1c893ff166e4e76709044da5f"
+    },
+    "t6": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/f/f2/NLC892-GBZX0301010256-249471_%E5%A4%A7%E5%85%AD%E5%A3%AC%E5%A4%A7%E5%85%A8_%E5%8D%81%E4%B8%89%E5%8D%B7_%E7%AC%AC6%E5%86%8A.pdf",
+      "pages": 55,
+      "bytes": 22540182,
+      "sha256": "1bc135d63a3d7f241297a472715acb43ddc269b2557a22d36eb344941833836e"
+    },
+    "ia71": {
+      "source": "https://archive.org/download/06054171.cn/06054171.cn.pdf",
+      "pages": 184,
+      "bytes": 6522261,
+      "sha256": "c6d44be2234c62d514550ec7d37a7c2f06d3bc1e7dcc8b624665edf74485bc07"
+    }
+  },
+  "pages": {
+    "c11": [
+      78,
+      79,
+      80
+    ],
+    "t11": [
+      36,
+      37
+    ],
+    "ia76": [
+      108,
+      109
+    ],
+    "c6": [
+      29
+    ],
+    "t6": [
+      15
+    ],
+    "ia71": [
+      72
+    ]
+  },
+  "baseline": "shehai-three-scans-82-2838-r1.json",
+  "fields": {
+    "top": "干上神或明称返吟",
+    "G": "故宫419经纬",
+    "NCL": "国图析义主图",
+    "M": "民国六壬鑰表",
+    "support": "生干上神",
+    "same": "同干五行上神",
+    "rank": "比后按所临孟仲季",
+    "depth": "比后计深含起处"
+  },
+  "terms": [
+    {
+      "day": "甲辰",
+      "top": "戌",
+      "role": "explicit",
+      "preferred_initial": "子",
+      "preferred_sequence": "子申辰"
+    },
+    {
+      "day": "甲戌",
+      "top": "辰",
+      "role": "explicit",
+      "preferred_initial": "子",
+      "preferred_sequence": null
+    },
+    {
+      "day": "戊辰",
+      "top": "返吟",
+      "role": "listed",
+      "preferred_initial": null,
+      "preferred_sequence": null
+    },
+    {
+      "day": "戊戌",
+      "top": "返吟",
+      "role": "listed",
+      "preferred_initial": null,
+      "preferred_sequence": null
+    },
+    {
+      "day": "丙子",
+      "top": "子",
+      "role": "listed",
+      "preferred_initial": null,
+      "preferred_sequence": null
+    },
+    {
+      "day": "戊辰",
+      "top": "子",
+      "role": "listed",
+      "preferred_initial": null,
+      "preferred_sequence": null
+    },
+    {
+      "day": "戊子",
+      "top": "寅",
+      "role": "listed",
+      "preferred_initial": null,
+      "preferred_sequence": null
+    },
+    {
+      "day": "庚辰",
+      "top": "卯",
+      "role": "listed",
+      "preferred_initial": null,
+      "preferred_sequence": null
+    },
+    {
+      "day": "丁亥",
+      "top": "卯",
+      "role": "listed",
+      "preferred_initial": null,
+      "preferred_sequence": null
+    },
+    {
+      "day": "壬戌",
+      "top": "辰",
+      "role": "listed",
+      "preferred_initial": null,
+      "preferred_sequence": null
+    },
+    {
+      "day": "甲申",
+      "top": "辰",
+      "role": "listed",
+      "preferred_initial": null,
+      "preferred_sequence": null
+    },
+    {
+      "day": "庚子",
+      "top": "午",
+      "role": "listed",
+      "preferred_initial": null,
+      "preferred_sequence": null
+    },
+    {
+      "day": "乙卯",
+      "top": "申",
+      "role": "listed",
+      "preferred_initial": null,
+      "preferred_sequence": null
+    },
+    {
+      "day": "乙卯",
+      "top": "寅",
+      "role": "listed",
+      "preferred_initial": null,
+      "preferred_sequence": null
+    },
+    {
+      "day": "庚寅",
+      "top": "午",
+      "role": "listed",
+      "preferred_initial": null,
+      "preferred_sequence": null
+    },
+    {
+      "day": "甲申",
+      "top": "戌",
+      "role": "listed",
+      "preferred_initial": null,
+      "preferred_sequence": null
+    }
+  ],
+  "result": {
+    "partition": {
+      "none": 44,
+      "tied": 3,
+      "support": 20,
+      "other": 13,
+      "same": 2
+    },
+    "comparisons": {
+      "rank": {
+        "n": 16,
+        "shared": 16,
+        "extra": [],
+        "missed": []
+      },
+      "rank_exclude_same_pool": {
+        "n": 16,
+        "shared": 16,
+        "extra": [],
+        "missed": []
+      },
+      "rank_without_same_adjustment": {
+        "n": 18,
+        "shared": 16,
+        "extra": [
+          "甲辰8",
+          "己酉8"
+        ],
+        "missed": []
+      },
+      "rank_no_ties": {
+        "n": 13,
+        "shared": 13,
+        "extra": [],
+        "missed": [
+          "戊辰7",
+          "戊戌7",
+          "戊辰6"
+        ]
+      },
+      "rank_expand_to_same": {
+        "n": 24,
+        "shared": 16,
+        "extra": [
+          "己巳6",
+          "癸酉6",
+          "乙亥5",
+          "甲午3",
+          "丁酉8",
+          "癸卯3",
+          "甲辰3",
+          "戊申6"
+        ],
+        "missed": []
+      },
+      "depth": {
+        "n": 21,
+        "shared": 12,
+        "extra": [
+          "庚午5",
+          "庚午9",
+          "己丑5",
+          "庚寅5",
+          "辛卯3",
+          "辛卯9",
+          "己酉5",
+          "庚戌9",
+          "辛亥5"
+        ],
+        "missed": [
+          "甲辰5",
+          "乙卯9",
+          "乙卯3",
+          "甲申5"
+        ]
+      },
+      "depth_without_same_adjustment": {
+        "n": 22,
+        "shared": 12,
+        "extra": [
+          "庚午5",
+          "庚午9",
+          "己丑5",
+          "庚寅5",
+          "辛卯3",
+          "辛卯9",
+          "己酉5",
+          "己酉8",
+          "庚戌9",
+          "辛亥5"
+        ],
+        "missed": [
+          "甲辰5",
+          "乙卯9",
+          "乙卯3",
+          "甲申5"
+        ]
+      }
+    },
+    "focus": [
+      {
+        "key": "甲辰5",
+        "eligible": "戌子",
+        "support": "子",
+        "same": "",
+        "rank": "戌",
+        "depth": "子",
+        "category": "other",
+        "G": "戌午寅",
+        "NCL": "戌午寅",
+        "M": "子申辰"
+      },
+      {
+        "key": "甲戌11",
+        "eligible": "辰子",
+        "support": "子",
+        "same": "",
+        "rank": "辰",
+        "depth": "辰",
+        "category": "other",
+        "G": "辰午申",
+        "NCL": "辰午申",
+        "M": "辰午申"
+      },
+      {
+        "key": "戊辰7",
+        "eligible": "亥巳",
+        "support": "巳",
+        "same": "",
+        "rank": "亥巳",
+        "depth": "亥巳",
+        "category": "tied",
+        "G": "巳亥巳",
+        "NCL": "亥巳亥",
+        "M": "巳亥巳"
+      },
+      {
+        "key": "戊戌7",
+        "eligible": "亥巳",
+        "support": "巳",
+        "same": "",
+        "rank": "亥巳",
+        "depth": "亥巳",
+        "category": "tied",
+        "G": "巳亥巳",
+        "NCL": "巳亥巳",
+        "M": "巳亥巳"
+      },
+      {
+        "key": "丙子6",
+        "eligible": "子寅",
+        "support": "寅",
+        "same": "",
+        "rank": "子",
+        "depth": "子寅",
+        "category": "other",
+        "G": "子未寅",
+        "NCL": "子未寅",
+        "M": "子未寅"
+      },
+      {
+        "key": "戊辰6",
+        "eligible": "子午",
+        "support": "午",
+        "same": "",
+        "rank": "子午",
+        "depth": "子午",
+        "category": "tied",
+        "G": "子未寅",
+        "NCL": "子未寅",
+        "M": "子未寅"
+      },
+      {
+        "key": "戊子4",
+        "eligible": "寅午",
+        "support": "午",
+        "same": "",
+        "rank": "寅",
+        "depth": "寅",
+        "category": "other",
+        "G": "寅亥申",
+        "NCL": "寅亥申",
+        "M": "寅亥申"
+      },
+      {
+        "key": "庚辰6",
+        "eligible": "戌午",
+        "support": "戌",
+        "same": "",
+        "rank": "午",
+        "depth": "午",
+        "category": "other",
+        "G": "午丑申",
+        "NCL": "午丑申",
+        "M": "午丑申"
+      },
+      {
+        "key": "丁亥5",
+        "eligible": "未卯",
+        "support": "卯",
+        "same": "",
+        "rank": "未",
+        "depth": "未卯",
+        "category": "other",
+        "G": "未卯亥",
+        "NCL": "卯亥未",
+        "M": "未卯亥"
+      },
+      {
+        "key": "壬戌8",
+        "eligible": "辰申",
+        "support": "申",
+        "same": "",
+        "rank": "辰",
+        "depth": "辰",
+        "category": "other",
+        "G": "辰酉寅",
+        "NCL": "辰酉寅",
+        "M": "辰酉寅"
+      },
+      {
+        "key": "甲申11",
+        "eligible": "辰子",
+        "support": "子",
+        "same": "",
+        "rank": "辰",
+        "depth": "辰",
+        "category": "other",
+        "G": "辰午申",
+        "NCL": "辰午申",
+        "M": "辰午申"
+      },
+      {
+        "key": "庚子3",
+        "eligible": "午戌",
+        "support": "戌",
+        "same": "",
+        "rank": "午",
+        "depth": "午",
+        "category": "other",
+        "G": "午辰寅",
+        "NCL": "午辰寅",
+        "M": "午辰寅"
+      },
+      {
+        "key": "乙卯9",
+        "eligible": "未亥",
+        "support": "亥",
+        "same": "",
+        "rank": "未",
+        "depth": "亥",
+        "category": "other",
+        "G": "未亥卯",
+        "NCL": "未亥卯",
+        "M": "未亥卯"
+      },
+      {
+        "key": "乙卯3",
+        "eligible": "丑亥",
+        "support": "亥",
+        "same": "",
+        "rank": "丑",
+        "depth": "亥",
+        "category": "other",
+        "G": "丑亥酉",
+        "NCL": "丑亥酉",
+        "M": "亥酉未"
+      },
+      {
+        "key": "庚寅3",
+        "eligible": "午戌",
+        "support": "戌",
+        "same": "",
+        "rank": "午",
+        "depth": "午",
+        "category": "other",
+        "G": "午辰寅",
+        "NCL": "午辰寅",
+        "M": "午辰寅"
+      },
+      {
+        "key": "甲申5",
+        "eligible": "戌子",
+        "support": "子",
+        "same": "",
+        "rank": "戌",
+        "depth": "子",
+        "category": "other",
+        "G": "戌午寅",
+        "NCL": "戌午寅",
+        "M": "子申辰"
+      }
+    ],
+    "controls": [
+      {
+        "key": "庚午5",
+        "eligible": "子戌",
+        "support": "戌",
+        "same": "",
+        "rank": "戌",
+        "depth": "子",
+        "category": "support"
+      },
+      {
+        "key": "庚午9",
+        "eligible": "辰寅",
+        "support": "辰",
+        "same": "",
+        "rank": "辰",
+        "depth": "辰寅",
+        "category": "support"
+      },
+      {
+        "key": "癸酉9",
+        "eligible": "巳酉",
+        "support": "酉",
+        "same": "",
+        "rank": "酉",
+        "depth": "酉",
+        "category": "support"
+      },
+      {
+        "key": "辛巳6",
+        "eligible": "巳未",
+        "support": "未",
+        "same": "",
+        "rank": "未",
+        "depth": "未",
+        "category": "support"
+      },
+      {
+        "key": "癸未9",
+        "eligible": "巳酉亥",
+        "support": "酉",
+        "same": "亥",
+        "rank": "酉",
+        "depth": "酉",
+        "category": "support"
+      },
+      {
+        "key": "己丑5",
+        "eligible": "卯巳",
+        "support": "巳",
+        "same": "",
+        "rank": "巳",
+        "depth": "卯",
+        "category": "support"
+      },
+      {
+        "key": "庚寅5",
+        "eligible": "子戌",
+        "support": "戌",
+        "same": "",
+        "rank": "戌",
+        "depth": "子",
+        "category": "support"
+      },
+      {
+        "key": "庚寅11",
+        "eligible": "子辰",
+        "support": "辰",
+        "same": "",
+        "rank": "辰",
+        "depth": "辰",
+        "category": "support"
+      },
+      {
+        "key": "辛卯3",
+        "eligible": "丑亥",
+        "support": "丑",
+        "same": "",
+        "rank": "丑",
+        "depth": "亥",
+        "category": "support"
+      },
+      {
+        "key": "辛卯9",
+        "eligible": "未亥",
+        "support": "未",
+        "same": "",
+        "rank": "未",
+        "depth": "亥",
+        "category": "support"
+      },
+      {
+        "key": "癸巳9",
+        "eligible": "巳酉",
+        "support": "酉",
+        "same": "",
+        "rank": "酉",
+        "depth": "酉",
+        "category": "support"
+      },
+      {
+        "key": "庚子11",
+        "eligible": "子辰",
+        "support": "辰",
+        "same": "",
+        "rank": "辰",
+        "depth": "辰",
+        "category": "support"
+      },
+      {
+        "key": "癸卯9",
+        "eligible": "巳酉未亥",
+        "support": "酉",
+        "same": "亥",
+        "rank": "酉",
+        "depth": "酉",
+        "category": "support"
+      },
+      {
+        "key": "甲辰8",
+        "eligible": "子寅",
+        "support": "子",
+        "same": "寅",
+        "rank": "寅",
+        "depth": "子",
+        "category": "same"
+      },
+      {
+        "key": "己酉5",
+        "eligible": "卯巳",
+        "support": "巳",
+        "same": "",
+        "rank": "巳",
+        "depth": "卯",
+        "category": "support"
+      },
+      {
+        "key": "己酉8",
+        "eligible": "巳未",
+        "support": "巳",
+        "same": "未",
+        "rank": "未",
+        "depth": "未",
+        "category": "same"
+      },
+      {
+        "key": "庚戌9",
+        "eligible": "辰寅",
+        "support": "辰",
+        "same": "",
+        "rank": "辰",
+        "depth": "辰寅",
+        "category": "support"
+      },
+      {
+        "key": "辛亥5",
+        "eligible": "未卯",
+        "support": "未",
+        "same": "",
+        "rank": "未",
+        "depth": "未卯",
+        "category": "support"
+      },
+      {
+        "key": "辛亥11",
+        "eligible": "丑卯",
+        "support": "丑",
+        "same": "",
+        "rank": "丑",
+        "depth": "丑",
+        "category": "support"
+      },
+      {
+        "key": "癸丑9",
+        "eligible": "巳酉",
+        "support": "酉",
+        "same": "",
+        "rank": "酉",
+        "depth": "酉",
+        "category": "support"
+      },
+      {
+        "key": "辛酉8",
+        "eligible": "卯未",
+        "support": "未",
+        "same": "",
+        "rank": "未",
+        "depth": "未",
+        "category": "support"
+      },
+      {
+        "key": "癸亥9",
+        "eligible": "巳酉未",
+        "support": "酉",
+        "same": "",
+        "rank": "酉",
+        "depth": "酉",
+        "category": "support"
+      }
+    ],
+    "support_in_16": {
+      "G": [
+        "戊辰7",
+        "戊戌7"
+      ],
+      "NCL": [
+        "戊戌7",
+        "丁亥5"
+      ],
+      "M": [
+        "甲辰5",
+        "戊辰7",
+        "戊戌7",
+        "乙卯3",
+        "甲申5"
+      ]
+    }
+  },
+  "witness_ids": [
+    "DLR-WIT-6500",
+    "DLR-WIT-6501",
+    "DLR-WIT-6502",
+    "DLR-WIT-6503",
+    "DLR-WIT-6504",
+    "DLR-WIT-6505",
+    "DLR-WIT-6506",
+    "DLR-WIT-6507"
+  ]
+}
