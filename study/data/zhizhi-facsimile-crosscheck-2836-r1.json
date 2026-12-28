@@ -1,0 +1,3473 @@
+{
+  "schema": "D8-ZHIZHI-FACSIMILE-97-R1",
+  "session": 2836,
+  "checked_on": "2026-12-28",
+  "selection": "沿用2821全部97行和2824的40课子集。每项独立定位原图传栏，顺序为初中末。课序按数字记。J、G沿用诸暨本与故宫419本经纬主列初传，□为未读，不补字。",
+  "baseline": "zhizhi-single-97-audit-2821-r1.json",
+  "cohort_40": "zhizhi-40-high-discrimination-online-text-audit-2824-r1.json",
+  "files": {
+    "g417": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/GGZBCK417_%E5%BE%A1%E5%AE%9A%E5%85%AD%E5%A3%AC%E7%9B%B4%E6%8C%87.pdf",
+      "bytes": 202894810,
+      "pdf_pages": 425,
+      "sha256": "4e129b87491cb34d01d9dbf56f0bc2f4f73befc5c8841e59059e2626ee6a9ee6",
+      "witnesses": [
+        6436,
+        6439,
+        6442
+      ]
+    },
+    "ncl": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/NCL-06570_%E5%85%AD%E5%A3%AC%E7%9B%B4%E6%8C%87%E6%9E%90%E7%BE%A9.pdf",
+      "bytes": 119171854,
+      "pdf_pages": 901,
+      "sha256": "0c10deb8ddae075f92d962452f5b0dd1e77bfa307d284b68e7848b7b7e5abb10",
+      "witnesses": [
+        6434,
+        6435,
+        6437,
+        6441
+      ]
+    },
+    "uw": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/UW-000BF1868C5Y821662_%E5%BE%A1%E5%AE%9A%E5%85%AD%E5%A3%AC%E7%9B%B4%E6%8C%87.pdf",
+      "bytes": 182134072,
+      "pdf_pages": 854,
+      "sha256": "987ab0f6c557686c4e80f2b0e1f767612b88873708edeb1e6299bc2291498823",
+      "witnesses": [
+        6438,
+        6440
+      ]
+    },
+    "book1927": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/NLC416-12jh005431-44703_%E5%85%AD%E5%A3%AC%E9%91%B0%2C%E4%B8%80%E5%90%8D%2C%E5%85%AD%E5%A3%AC%E6%95%99%E7%A7%91%E6%9B%B8%2C%E5%8F%88%E5%90%8D%2C%E5%85%AD%E5%A3%AC%E5%AD%B8%E8%AC%9B%E7%BE%A9.pdf",
+      "bytes": 10569232,
+      "pdf_pages": 552,
+      "sha256": "0638691140d8a01fe519877968029af9ea5be820b47301f19bd63cb2d45325c9",
+      "witnesses": [
+        6443,
+        6445
+      ]
+    },
+    "book1928": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/NLC416-12jh000126-33188_%E5%85%AD%E5%A3%AC%E8%AB%96%EF%BC%8C%E4%B8%80%E5%90%8D%EF%BC%8C%E5%85%AD%E5%A3%AC%E6%95%99%E7%A7%91%E6%9B%B8%EF%BC%8C%E5%8F%88%E5%90%8D%EF%BC%8C%E5%85%AD%E5%A3%AC%E5%AD%B8%E8%AC%9B%E7%BE%A9.pdf",
+      "bytes": 12313170,
+      "pdf_pages": 545,
+      "sha256": "83e8193c3b33ddc6fceccafa5231a3602bd2aa216e3047163db3b0b5bb47c142",
+      "witnesses": [
+        6444,
+        6445
+      ]
+    }
+  },
+  "preservation": "本轮在隔离工作区临时核验五个完整PDF。按公开原件URL及SHA256复取，不持久保存私有工作路径或分发书影。哈希对应本次取得的文件，不保证远端内容永不变动。",
+  "page_units": {
+    "g417": "PDF一基、上下栏、三传原读",
+    "uw": "PDF一基左幅起课、三传原读。右半续文见下一幅。",
+    "ncl": "PDF一基左幅起课、三传原读。右半续文通常见下一幅。",
+    "leaf": "各卷内按课次排列的叶序，非逐一读过版心叶码。两目标均见五十。"
+  },
+  "uw_starts": [
+    129,
+    250,
+    371,
+    492,
+    613,
+    734
+  ],
+  "ncl_structure": {
+    "title_on_4": "壬課",
+    "inscription": "同治歲次壬申",
+    "toc": [
+      14,
+      15
+    ],
+    "title_in_toc": "六壬直指析義",
+    "volume_starts": [
+      16,
+      164,
+      312,
+      460,
+      608,
+      756
+    ],
+    "cover_criterion": "以幅宽/高小于1.05筛窄幅，复核蓝封。scan_order为重建序号，卷次另据总目、版心和课题。每册末课之后还有右幅续文。",
+    "duplicated_images": {
+      "pages": [
+        15,
+        16
+      ],
+      "canonical": 16,
+      "decoder": "PyMuPDF 1.26.6 Pixmap(doc,xref).samples",
+      "pixels": [
+        1252,
+        889
+      ],
+      "raw_dct_sha256": [
+        "c4031f0b6675146164a2086126e9a4b35777a4e1fd3b80c9c318d9f624d35fcc",
+        "fdfc8da3d1ae08e8946cd0f5af6073a87a65cde42a7568721f15c5c30bb8a149"
+      ],
+      "decoded_sha256": "f199cca62fdad878d6a3d39d3dd31765531f48186013c05c8738b64714133388",
+      "commons_500px_sha256": "a2ab416a3a3ec9a9a1be31922fba01faabb6f2dcd1589b1af9190c8eb4bc9fef"
+    },
+    "insert": {
+      "page": 814,
+      "side": "左",
+      "neighbors": [
+        [
+          813,
+          "戊午3"
+        ],
+        [
+          815,
+          "戊午4"
+        ]
+      ],
+      "status": "红格字纸，原由及年代未定。"
+    },
+    "units": [
+      {
+        "scan_order": 1,
+        "volume": 1,
+        "covers": [
+          1,
+          49
+        ],
+        "first": [
+          16,
+          "甲子1"
+        ],
+        "last": [
+          45,
+          "丙寅6"
+        ],
+        "closing_right": 46,
+        "exclude_left": [],
+        "lesson_count": 30
+      },
+      {
+        "scan_order": 2,
+        "volume": 1,
+        "covers": [
+          50,
+          86
+        ],
+        "first": [
+          53,
+          "丙寅7"
+        ],
+        "last": [
+          82,
+          "戊辰12"
+        ],
+        "closing_right": 83,
+        "exclude_left": [],
+        "lesson_count": 30
+      },
+      {
+        "scan_order": 3,
+        "volume": 1,
+        "covers": [
+          87,
+          123
+        ],
+        "first": [
+          90,
+          "己巳1"
+        ],
+        "last": [
+          119,
+          "辛未6"
+        ],
+        "closing_right": 120,
+        "exclude_left": [],
+        "lesson_count": 30
+      },
+      {
+        "scan_order": 4,
+        "volume": 1,
+        "covers": [
+          124,
+          160
+        ],
+        "first": [
+          127,
+          "辛未7"
+        ],
+        "last": [
+          156,
+          "癸酉12"
+        ],
+        "closing_right": 157,
+        "exclude_left": [],
+        "lesson_count": 30
+      },
+      {
+        "scan_order": 5,
+        "volume": 2,
+        "covers": [
+          161,
+          197
+        ],
+        "first": [
+          164,
+          "甲戌1"
+        ],
+        "last": [
+          193,
+          "丙子6"
+        ],
+        "closing_right": 194,
+        "exclude_left": [],
+        "lesson_count": 30
+      },
+      {
+        "scan_order": 6,
+        "volume": 2,
+        "covers": [
+          198,
+          234
+        ],
+        "first": [
+          201,
+          "丙子7"
+        ],
+        "last": [
+          230,
+          "戊寅12"
+        ],
+        "closing_right": 231,
+        "exclude_left": [],
+        "lesson_count": 30
+      },
+      {
+        "scan_order": 7,
+        "volume": 2,
+        "covers": [
+          235,
+          271
+        ],
+        "first": [
+          238,
+          "己卯1"
+        ],
+        "last": [
+          267,
+          "辛巳6"
+        ],
+        "closing_right": 268,
+        "exclude_left": [],
+        "lesson_count": 30
+      },
+      {
+        "scan_order": 8,
+        "volume": 2,
+        "covers": [
+          272,
+          308
+        ],
+        "first": [
+          275,
+          "辛巳7"
+        ],
+        "last": [
+          304,
+          "癸未12"
+        ],
+        "closing_right": 305,
+        "exclude_left": [],
+        "lesson_count": 30
+      },
+      {
+        "scan_order": 9,
+        "volume": 3,
+        "covers": [
+          309,
+          345
+        ],
+        "first": [
+          312,
+          "甲申1"
+        ],
+        "last": [
+          341,
+          "丙戌6"
+        ],
+        "closing_right": 342,
+        "exclude_left": [],
+        "lesson_count": 30
+      },
+      {
+        "scan_order": 10,
+        "volume": 3,
+        "covers": [
+          346,
+          382
+        ],
+        "first": [
+          349,
+          "丙戌7"
+        ],
+        "last": [
+          378,
+          "戊子12"
+        ],
+        "closing_right": 379,
+        "exclude_left": [],
+        "lesson_count": 30
+      },
+      {
+        "scan_order": 11,
+        "volume": 3,
+        "covers": [
+          383,
+          418
+        ],
+        "first": [
+          386,
+          "己丑1"
+        ],
+        "last": [
+          414,
+          "辛卯5"
+        ],
+        "closing_right": 415,
+        "exclude_left": [],
+        "lesson_count": 29
+      },
+      {
+        "scan_order": 12,
+        "volume": 3,
+        "covers": [
+          419,
+          456
+        ],
+        "first": [
+          422,
+          "辛卯6"
+        ],
+        "last": [
+          452,
+          "癸巳12"
+        ],
+        "closing_right": 453,
+        "exclude_left": [],
+        "lesson_count": 31
+      },
+      {
+        "scan_order": 13,
+        "volume": 4,
+        "covers": [
+          457,
+          493
+        ],
+        "first": [
+          460,
+          "甲午1"
+        ],
+        "last": [
+          489,
+          "丙申6"
+        ],
+        "closing_right": 490,
+        "exclude_left": [],
+        "lesson_count": 30
+      },
+      {
+        "scan_order": 14,
+        "volume": 4,
+        "covers": [
+          494,
+          530
+        ],
+        "first": [
+          497,
+          "丙申7"
+        ],
+        "last": [
+          526,
+          "戊戌12"
+        ],
+        "closing_right": 527,
+        "exclude_left": [],
+        "lesson_count": 30
+      },
+      {
+        "scan_order": 15,
+        "volume": 4,
+        "covers": [
+          531,
+          567
+        ],
+        "first": [
+          534,
+          "己亥1"
+        ],
+        "last": [
+          563,
+          "辛丑6"
+        ],
+        "closing_right": 564,
+        "exclude_left": [],
+        "lesson_count": 30
+      },
+      {
+        "scan_order": 16,
+        "volume": 4,
+        "covers": [
+          568,
+          604
+        ],
+        "first": [
+          571,
+          "辛丑7"
+        ],
+        "last": [
+          600,
+          "癸卯12"
+        ],
+        "closing_right": 601,
+        "exclude_left": [],
+        "lesson_count": 30
+      },
+      {
+        "scan_order": 17,
+        "volume": 5,
+        "covers": [
+          605,
+          641
+        ],
+        "first": [
+          608,
+          "甲辰1"
+        ],
+        "last": [
+          637,
+          "丙午6"
+        ],
+        "closing_right": 638,
+        "exclude_left": [],
+        "lesson_count": 30
+      },
+      {
+        "scan_order": 18,
+        "volume": 5,
+        "covers": [
+          642,
+          678
+        ],
+        "first": [
+          645,
+          "丙午7"
+        ],
+        "last": [
+          674,
+          "戊申12"
+        ],
+        "closing_right": 675,
+        "exclude_left": [],
+        "lesson_count": 30
+      },
+      {
+        "scan_order": 19,
+        "volume": 5,
+        "covers": [
+          679,
+          715
+        ],
+        "first": [
+          682,
+          "己酉1"
+        ],
+        "last": [
+          711,
+          "辛亥6"
+        ],
+        "closing_right": 712,
+        "exclude_left": [],
+        "lesson_count": 30
+      },
+      {
+        "scan_order": 20,
+        "volume": 5,
+        "covers": [
+          716,
+          752
+        ],
+        "first": [
+          719,
+          "辛亥7"
+        ],
+        "last": [
+          748,
+          "癸丑12"
+        ],
+        "closing_right": 749,
+        "exclude_left": [],
+        "lesson_count": 30
+      },
+      {
+        "scan_order": 21,
+        "volume": 6,
+        "covers": [
+          753,
+          789
+        ],
+        "first": [
+          756,
+          "甲寅1"
+        ],
+        "last": [
+          785,
+          "丙辰6"
+        ],
+        "closing_right": 786,
+        "exclude_left": [],
+        "lesson_count": 30
+      },
+      {
+        "scan_order": 22,
+        "volume": 6,
+        "covers": [
+          790,
+          827
+        ],
+        "first": [
+          793,
+          "丙辰7"
+        ],
+        "last": [
+          823,
+          "戊午12"
+        ],
+        "closing_right": 824,
+        "exclude_left": [
+          814
+        ],
+        "lesson_count": 30
+      },
+      {
+        "scan_order": 23,
+        "volume": 6,
+        "covers": [
+          828,
+          864
+        ],
+        "first": [
+          831,
+          "己未1"
+        ],
+        "last": [
+          860,
+          "辛酉6"
+        ],
+        "closing_right": 861,
+        "exclude_left": [],
+        "lesson_count": 30
+      },
+      {
+        "scan_order": 24,
+        "volume": 6,
+        "covers": [
+          865,
+          901
+        ],
+        "first": [
+          868,
+          "辛酉7"
+        ],
+        "last": [
+          897,
+          "癸亥12"
+        ],
+        "closing_right": 898,
+        "exclude_left": [],
+        "lesson_count": 30
+      }
+    ],
+    "checked_101_150": [
+      [
+        101,
+        101,
+        "己巳12"
+      ],
+      [
+        102,
+        113,
+        "庚午1–12"
+      ],
+      [
+        114,
+        119,
+        "辛未1–6"
+      ],
+      [
+        120,
+        126,
+        "续文、空白及123/124蓝封"
+      ],
+      [
+        127,
+        132,
+        "辛未7–12"
+      ],
+      [
+        133,
+        144,
+        "壬申1–12"
+      ],
+      [
+        145,
+        150,
+        "癸酉1–6"
+      ]
+    ],
+    "stamp_samples": [
+      6,
+      14,
+      53,
+      90,
+      127,
+      164,
+      201,
+      238,
+      275,
+      312,
+      349,
+      386,
+      422,
+      460,
+      497,
+      534,
+      571,
+      608,
+      645,
+      682,
+      719,
+      756,
+      793,
+      831,
+      868,
+      46,
+      83,
+      120,
+      157,
+      194,
+      231,
+      268,
+      305,
+      342,
+      379,
+      415,
+      453,
+      490,
+      527,
+      564,
+      601,
+      638,
+      675,
+      712,
+      749,
+      786,
+      824,
+      861,
+      898
+    ],
+    "stamp_limit": "49个首尾点见实体朱印，部分可识中央图书馆藏书印。非全书印数，不以数字水印认旧藏。"
+  },
+  "rows": [
+    {
+      "key": "甲子2",
+      "volume": 1,
+      "leaf": 2,
+      "g417": [
+        65,
+        "下",
+        "子亥戌"
+      ],
+      "ncl": [
+        17,
+        "子亥戌"
+      ],
+      "uw": [
+        130,
+        "子亥戌"
+      ],
+      "cohort": "40",
+      "raw": "丑子",
+      "parity_first": "子",
+      "rank_then_parity": "丑",
+      "J": "子",
+      "G": "子"
+    },
+    {
+      "key": "甲子6",
+      "volume": 1,
+      "leaf": 6,
+      "g417": [
+        67,
+        "下",
+        "寅酉辰"
+      ],
+      "ncl": [
+        21,
+        "寅酉辰"
+      ],
+      "uw": [
+        134,
+        "寅酉辰"
+      ],
+      "cohort": "40",
+      "raw": "酉未寅",
+      "parity_first": "寅",
+      "rank_then_parity": "酉",
+      "J": "寅",
+      "G": "□"
+    },
+    {
+      "key": "甲子8",
+      "volume": 1,
+      "leaf": 8,
+      "g417": [
+        68,
+        "下",
+        "子巳戌"
+      ],
+      "ncl": [
+        23,
+        "子巳戌"
+      ],
+      "uw": [
+        136,
+        "子巳戌"
+      ],
+      "cohort": "40",
+      "raw": "未子巳",
+      "parity_first": "子",
+      "rank_then_parity": "未",
+      "J": "子",
+      "G": "子"
+    },
+    {
+      "key": "乙丑6",
+      "volume": 1,
+      "leaf": 18,
+      "g417": [
+        73,
+        "下",
+        "卯戌巳"
+      ],
+      "ncl": [
+        33,
+        "卯戌巳"
+      ],
+      "uw": [
+        146,
+        "卯戌巳"
+      ],
+      "cohort": "control",
+      "raw": "午卯",
+      "parity_first": "卯",
+      "rank_then_parity": "卯",
+      "J": "卯",
+      "G": "卯"
+    },
+    {
+      "key": "丙寅2",
+      "volume": 1,
+      "leaf": 26,
+      "g417": [
+        77,
+        "下",
+        "子亥戌"
+      ],
+      "ncl": [
+        41,
+        "子亥戌"
+      ],
+      "uw": [
+        154,
+        "子亥戌"
+      ],
+      "cohort": "40",
+      "raw": "丑子",
+      "parity_first": "子",
+      "rank_then_parity": "丑",
+      "J": "子",
+      "G": "子"
+    },
+    {
+      "key": "丙寅6",
+      "volume": 1,
+      "leaf": 30,
+      "g417": [
+        79,
+        "下",
+        "子未寅"
+      ],
+      "ncl": [
+        45,
+        "子未寅"
+      ],
+      "uw": [
+        158,
+        "子未寅"
+      ],
+      "cohort": "control",
+      "raw": "子未酉",
+      "parity_first": "子",
+      "rank_then_parity": "子",
+      "J": "子",
+      "G": "子"
+    },
+    {
+      "key": "丙寅7",
+      "volume": 1,
+      "leaf": 31,
+      "g417": [
+        80,
+        "上",
+        "寅申寅"
+      ],
+      "ncl": [
+        53,
+        "寅申寅"
+      ],
+      "uw": [
+        159,
+        "寅申寅"
+      ],
+      "cohort": "control",
+      "raw": "巳寅",
+      "parity_first": "寅",
+      "rank_then_parity": "寅",
+      "J": "寅",
+      "G": "寅"
+    },
+    {
+      "key": "丙寅8",
+      "volume": 1,
+      "leaf": 32,
+      "g417": [
+        80,
+        "下",
+        "子巳戌"
+      ],
+      "ncl": [
+        54,
+        "子巳戌"
+      ],
+      "uw": [
+        160,
+        "子巳戌"
+      ],
+      "cohort": "40",
+      "raw": "未子",
+      "parity_first": "子",
+      "rank_then_parity": "未",
+      "J": "子",
+      "G": "子"
+    },
+    {
+      "key": "己巳8",
+      "volume": 1,
+      "leaf": 68,
+      "g417": [
+        98,
+        "下",
+        "巳戌卯"
+      ],
+      "ncl": [
+        97,
+        "巳戌卯"
+      ],
+      "uw": [
+        196,
+        "巳戌卯"
+      ],
+      "cohort": "control",
+      "raw": "子巳",
+      "parity_first": "巳",
+      "rank_then_parity": "巳",
+      "J": "巳",
+      "G": "巳"
+    },
+    {
+      "key": "庚午6",
+      "volume": 1,
+      "leaf": 78,
+      "g417": [
+        103,
+        "下",
+        "戌巳子"
+      ],
+      "ncl": [
+        107,
+        "戌巳子"
+      ],
+      "uw": [
+        206,
+        "戌巳子"
+      ],
+      "cohort": "40",
+      "raw": "卯戌",
+      "parity_first": "戌",
+      "rank_then_parity": "卯",
+      "J": "戌",
+      "G": "戌"
+    },
+    {
+      "key": "庚午8",
+      "volume": 1,
+      "leaf": 80,
+      "g417": [
+        104,
+        "下",
+        "辰酉寅"
+      ],
+      "ncl": [
+        109,
+        "辰酉寅"
+      ],
+      "uw": [
+        208,
+        "辰酉寅"
+      ],
+      "cohort": "control",
+      "raw": "亥辰",
+      "parity_first": "辰",
+      "rank_then_parity": "辰",
+      "J": "辰",
+      "G": "辰"
+    },
+    {
+      "key": "辛未5",
+      "volume": 1,
+      "leaf": 89,
+      "g417": [
+        109,
+        "上",
+        "卯亥未"
+      ],
+      "ncl": [
+        118,
+        "卯亥未"
+      ],
+      "uw": [
+        217,
+        "卯亥未"
+      ],
+      "cohort": "control",
+      "raw": "午卯",
+      "parity_first": "卯",
+      "rank_then_parity": "卯",
+      "J": "卯",
+      "G": "卯"
+    },
+    {
+      "key": "辛未9",
+      "volume": 1,
+      "leaf": 93,
+      "g417": [
+        111,
+        "上",
+        "亥卯未"
+      ],
+      "ncl": [
+        129,
+        "亥卯未"
+      ],
+      "uw": [
+        221,
+        "亥卯未"
+      ],
+      "cohort": "control",
+      "raw": "寅亥",
+      "parity_first": "亥",
+      "rank_then_parity": "亥",
+      "J": "亥",
+      "G": "亥"
+    },
+    {
+      "key": "壬申7",
+      "volume": 1,
+      "leaf": 103,
+      "g417": [
+        116,
+        "上",
+        "寅申寅"
+      ],
+      "ncl": [
+        139,
+        "寅申寅"
+      ],
+      "uw": [
+        231,
+        "寅申寅"
+      ],
+      "cohort": "control",
+      "raw": "巳寅",
+      "parity_first": "寅",
+      "rank_then_parity": "寅",
+      "J": "寅",
+      "G": "寅"
+    },
+    {
+      "key": "癸酉8",
+      "volume": 1,
+      "leaf": 116,
+      "g417": [
+        122,
+        "下",
+        "未子巳"
+      ],
+      "ncl": [
+        152,
+        "未子巳"
+      ],
+      "uw": [
+        244,
+        "未子巳"
+      ],
+      "cohort": "control",
+      "raw": "午寅未",
+      "parity_first": "未",
+      "rank_then_parity": "未",
+      "J": "未",
+      "G": "未"
+    },
+    {
+      "key": "甲戌2",
+      "volume": 2,
+      "leaf": 2,
+      "g417": [
+        125,
+        "下",
+        "子亥戌"
+      ],
+      "ncl": [
+        165,
+        "子亥戌"
+      ],
+      "uw": [
+        251,
+        "子亥戌"
+      ],
+      "cohort": "40",
+      "raw": "丑子",
+      "parity_first": "子",
+      "rank_then_parity": "丑",
+      "J": "子",
+      "G": "子"
+    },
+    {
+      "key": "甲戌6",
+      "volume": 2,
+      "leaf": 6,
+      "g417": [
+        127,
+        "下",
+        "子未寅"
+      ],
+      "ncl": [
+        169,
+        "子未寅"
+      ],
+      "uw": [
+        255,
+        "子未寅"
+      ],
+      "cohort": "control",
+      "raw": "酉子",
+      "parity_first": "子",
+      "rank_then_parity": "子",
+      "J": "子",
+      "G": "子"
+    },
+    {
+      "key": "甲戌8",
+      "volume": 2,
+      "leaf": 8,
+      "g417": [
+        128,
+        "下",
+        "子巳戌"
+      ],
+      "ncl": [
+        171,
+        "子巳戌"
+      ],
+      "uw": [
+        257,
+        "子巳戌"
+      ],
+      "cohort": "40",
+      "raw": "未子",
+      "parity_first": "子",
+      "rank_then_parity": "未",
+      "J": "子",
+      "G": "子"
+    },
+    {
+      "key": "甲戌12",
+      "volume": 2,
+      "leaf": 12,
+      "g417": [
+        130,
+        "下",
+        "辰巳午"
+      ],
+      "ncl": [
+        175,
+        "辰巳午"
+      ],
+      "uw": [
+        261,
+        "辰巳午"
+      ],
+      "cohort": "control",
+      "raw": "辰亥",
+      "parity_first": "辰",
+      "rank_then_parity": "辰",
+      "J": "辰",
+      "G": "辰"
+    },
+    {
+      "key": "乙亥7",
+      "volume": 2,
+      "leaf": 19,
+      "g417": [
+        134,
+        "上",
+        "巳亥巳"
+      ],
+      "ncl": [
+        182,
+        "巳亥巳"
+      ],
+      "uw": [
+        268,
+        "巳亥巳"
+      ],
+      "cohort": "control",
+      "raw": "戌巳",
+      "parity_first": "巳",
+      "rank_then_parity": "巳",
+      "J": "巳",
+      "G": "巳"
+    },
+    {
+      "key": "丙子2",
+      "volume": 2,
+      "leaf": 26,
+      "g417": [
+        137,
+        "下",
+        "戌酉申"
+      ],
+      "ncl": [
+        189,
+        "戌酉申"
+      ],
+      "uw": [
+        275,
+        "戌酉申"
+      ],
+      "cohort": "control",
+      "raw": "卯戌",
+      "parity_first": "戌",
+      "rank_then_parity": "戌",
+      "J": "戌",
+      "G": "戌"
+    },
+    {
+      "key": "丙子7",
+      "volume": 2,
+      "leaf": 31,
+      "g417": [
+        140,
+        "上",
+        "午子午"
+      ],
+      "ncl": [
+        201,
+        "午子午"
+      ],
+      "uw": [
+        280,
+        "午子午"
+      ],
+      "cohort": "40",
+      "raw": "巳午",
+      "parity_first": "午",
+      "rank_then_parity": "巳",
+      "J": "午",
+      "G": "午"
+    },
+    {
+      "key": "丙子12",
+      "volume": 2,
+      "leaf": 36,
+      "g417": [
+        142,
+        "下",
+        "寅辰卯"
+      ],
+      "ncl": [
+        206,
+        "寅卯辰"
+      ],
+      "uw": [
+        285,
+        "寅卯辰"
+      ],
+      "cohort": "40",
+      "raw": "丑寅",
+      "parity_first": "寅",
+      "rank_then_parity": "丑",
+      "J": "寅",
+      "G": "寅"
+    },
+    {
+      "key": "戊寅2",
+      "volume": 2,
+      "leaf": 50,
+      "g417": [
+        149,
+        "下",
+        "子亥戌"
+      ],
+      "ncl": [
+        220,
+        "子亥戌"
+      ],
+      "uw": [
+        299,
+        "子亥戌"
+      ],
+      "cohort": "40",
+      "raw": "丑子",
+      "parity_first": "子",
+      "rank_then_parity": "丑",
+      "J": "子",
+      "G": "子"
+    },
+    {
+      "key": "戊寅7",
+      "volume": 2,
+      "leaf": 55,
+      "g417": [
+        152,
+        "上",
+        "寅申寅"
+      ],
+      "ncl": [
+        225,
+        "寅申寅"
+      ],
+      "uw": [
+        304,
+        "寅申寅"
+      ],
+      "cohort": "control",
+      "raw": "亥巳寅",
+      "parity_first": "寅",
+      "rank_then_parity": "寅",
+      "J": "寅",
+      "G": "寅"
+    },
+    {
+      "key": "戊寅8",
+      "volume": 2,
+      "leaf": 56,
+      "g417": [
+        152,
+        "下",
+        "子巳戌"
+      ],
+      "ncl": [
+        226,
+        "子巳戌"
+      ],
+      "uw": [
+        305,
+        "子巳戌"
+      ],
+      "cohort": "40",
+      "raw": "未子",
+      "parity_first": "子",
+      "rank_then_parity": "未",
+      "J": "子",
+      "G": "子"
+    },
+    {
+      "key": "己卯8",
+      "volume": 2,
+      "leaf": 68,
+      "g417": [
+        158,
+        "下",
+        "巳戌卯"
+      ],
+      "ncl": [
+        245,
+        "巳戌卯"
+      ],
+      "uw": [
+        317,
+        "巳戌卯"
+      ],
+      "cohort": "control",
+      "raw": "子巳",
+      "parity_first": "巳",
+      "rank_then_parity": "巳",
+      "J": "巳",
+      "G": "巳"
+    },
+    {
+      "key": "辛巳9",
+      "volume": 2,
+      "leaf": 93,
+      "g417": [
+        171,
+        "上",
+        "酉丑巳"
+      ],
+      "ncl": [
+        277,
+        "酉丑巳"
+      ],
+      "uw": [
+        342,
+        "酉丑巳"
+      ],
+      "cohort": "control",
+      "raw": "寅酉",
+      "parity_first": "酉",
+      "rank_then_parity": "酉",
+      "J": "酉",
+      "G": "酉"
+    },
+    {
+      "key": "壬午7",
+      "volume": 2,
+      "leaf": 103,
+      "g417": [
+        176,
+        "上",
+        "午子午"
+      ],
+      "ncl": [
+        287,
+        "午子午"
+      ],
+      "uw": [
+        352,
+        "午子午"
+      ],
+      "cohort": "40",
+      "raw": "巳午",
+      "parity_first": "午",
+      "rank_then_parity": "巳",
+      "J": "午",
+      "G": "午"
+    },
+    {
+      "key": "壬午8",
+      "volume": 2,
+      "leaf": 104,
+      "g417": [
+        176,
+        "下",
+        "辰酉寅"
+      ],
+      "ncl": [
+        288,
+        "辰酉寅"
+      ],
+      "uw": [
+        353,
+        "辰酉寅"
+      ],
+      "cohort": "control",
+      "raw": "辰亥辰",
+      "parity_first": "辰",
+      "rank_then_parity": "辰",
+      "J": "辰",
+      "G": "辰"
+    },
+    {
+      "key": "癸未8",
+      "volume": 2,
+      "leaf": 116,
+      "g417": [
+        182,
+        "下",
+        "巳戌卯"
+      ],
+      "ncl": [
+        300,
+        "巳戌卯"
+      ],
+      "uw": [
+        365,
+        "巳戌卯"
+      ],
+      "cohort": "control",
+      "raw": "午子巳",
+      "parity_first": "巳",
+      "rank_then_parity": "巳",
+      "J": "巳",
+      "G": "巳"
+    },
+    {
+      "key": "甲申2",
+      "volume": 3,
+      "leaf": 2,
+      "g417": [
+        185,
+        "下",
+        "子亥戌"
+      ],
+      "ncl": [
+        313,
+        "子亥戌"
+      ],
+      "uw": [
+        372,
+        "子亥戌"
+      ],
+      "cohort": "40",
+      "raw": "丑子",
+      "parity_first": "子",
+      "rank_then_parity": "丑",
+      "J": "子",
+      "G": "子"
+    },
+    {
+      "key": "甲申6",
+      "volume": 3,
+      "leaf": 6,
+      "g417": [
+        187,
+        "下",
+        "戌巳子"
+      ],
+      "ncl": [
+        317,
+        "戌巳子"
+      ],
+      "uw": [
+        376,
+        "戌巳子"
+      ],
+      "cohort": "40",
+      "raw": "卯戌",
+      "parity_first": "戌",
+      "rank_then_parity": "卯",
+      "J": "戌",
+      "G": "戌"
+    },
+    {
+      "key": "甲申8",
+      "volume": 3,
+      "leaf": 8,
+      "g417": [
+        188,
+        "下",
+        "子巳戌"
+      ],
+      "ncl": [
+        319,
+        "子巳戌"
+      ],
+      "uw": [
+        378,
+        "子巳戌"
+      ],
+      "cohort": "40",
+      "raw": "未子",
+      "parity_first": "子",
+      "rank_then_parity": "未",
+      "J": "子",
+      "G": "子"
+    },
+    {
+      "key": "乙酉6",
+      "volume": 3,
+      "leaf": 18,
+      "g417": [
+        193,
+        "下",
+        "亥午丑"
+      ],
+      "ncl": [
+        329,
+        "亥午丑"
+      ],
+      "uw": [
+        388,
+        "亥午丑"
+      ],
+      "cohort": "exception",
+      "raw": "午亥",
+      "parity_first": "亥",
+      "rank_then_parity": "午",
+      "J": "午",
+      "G": "午"
+    },
+    {
+      "key": "乙酉7",
+      "volume": 3,
+      "leaf": 19,
+      "g417": [
+        194,
+        "上",
+        "卯酉卯"
+      ],
+      "ncl": [
+        330,
+        "卯酉卯"
+      ],
+      "uw": [
+        389,
+        "卯酉卯"
+      ],
+      "cohort": "control",
+      "raw": "戌卯",
+      "parity_first": "卯",
+      "rank_then_parity": "卯",
+      "J": "卯",
+      "G": "卯"
+    },
+    {
+      "key": "乙酉8",
+      "volume": 3,
+      "leaf": 20,
+      "g417": [
+        194,
+        "下",
+        "未子巳"
+      ],
+      "ncl": [
+        331,
+        "未子巳"
+      ],
+      "uw": [
+        390,
+        "未子巳"
+      ],
+      "cohort": "control",
+      "raw": "寅寅未",
+      "parity_first": "未",
+      "rank_then_parity": "未",
+      "J": "未",
+      "G": "未"
+    },
+    {
+      "key": "丙戌6",
+      "volume": 3,
+      "leaf": 30,
+      "g417": [
+        199,
+        "下",
+        "子未寅"
+      ],
+      "ncl": [
+        341,
+        "子未寅"
+      ],
+      "uw": [
+        400,
+        "子未寅"
+      ],
+      "cohort": "control",
+      "raw": "子未子",
+      "parity_first": "子",
+      "rank_then_parity": "子",
+      "J": "子",
+      "G": "子"
+    },
+    {
+      "key": "丙戌8",
+      "volume": 3,
+      "leaf": 32,
+      "g417": [
+        200,
+        "下",
+        "申丑午"
+      ],
+      "ncl": [
+        350,
+        "申丑午"
+      ],
+      "uw": [
+        402,
+        "申丑午"
+      ],
+      "cohort": "control",
+      "raw": "卯卯申",
+      "parity_first": "申",
+      "rank_then_parity": "申",
+      "J": "申",
+      "G": "申"
+    },
+    {
+      "key": "戊子2",
+      "volume": 3,
+      "leaf": 50,
+      "g417": [
+        209,
+        "下",
+        "戌酉申"
+      ],
+      "ncl": [
+        368,
+        "戌酉申"
+      ],
+      "uw": [
+        420,
+        "戌酉申"
+      ],
+      "cohort": "control",
+      "raw": "卯戌",
+      "parity_first": "戌",
+      "rank_then_parity": "戌",
+      "J": "戌",
+      "G": "戌"
+    },
+    {
+      "key": "戊子7",
+      "volume": 3,
+      "leaf": 55,
+      "g417": [
+        212,
+        "上",
+        "午子午"
+      ],
+      "ncl": [
+        373,
+        "午子午"
+      ],
+      "uw": [
+        425,
+        "午子午"
+      ],
+      "cohort": "40",
+      "raw": "亥巳午",
+      "parity_first": "午",
+      "rank_then_parity": "亥巳",
+      "J": "□",
+      "G": "午"
+    },
+    {
+      "key": "戊子12",
+      "volume": 3,
+      "leaf": 60,
+      "g417": [
+        214,
+        "下",
+        "寅卯辰"
+      ],
+      "ncl": [
+        378,
+        "寅卯辰"
+      ],
+      "uw": [
+        430,
+        "寅卯辰"
+      ],
+      "cohort": "40",
+      "raw": "丑寅",
+      "parity_first": "寅",
+      "rank_then_parity": "丑",
+      "J": "寅",
+      "G": "寅"
+    },
+    {
+      "key": "己丑8",
+      "volume": 3,
+      "leaf": 68,
+      "g417": [
+        218,
+        "下",
+        "巳戌卯"
+      ],
+      "ncl": [
+        393,
+        "巳戌卯"
+      ],
+      "uw": [
+        438,
+        "巳戌卯"
+      ],
+      "cohort": "control",
+      "raw": "子巳",
+      "parity_first": "巳",
+      "rank_then_parity": "巳",
+      "J": "巳",
+      "G": "巳"
+    },
+    {
+      "key": "庚寅2",
+      "volume": 3,
+      "leaf": 74,
+      "g417": [
+        221,
+        "下",
+        "子亥戌"
+      ],
+      "ncl": [
+        399,
+        "子亥戌"
+      ],
+      "uw": [
+        444,
+        "子亥戌"
+      ],
+      "cohort": "40",
+      "raw": "丑子",
+      "parity_first": "子",
+      "rank_then_parity": "丑",
+      "J": "子",
+      "G": "子"
+    },
+    {
+      "key": "庚寅6",
+      "volume": 3,
+      "leaf": 78,
+      "g417": [
+        223,
+        "下",
+        "戌巳子"
+      ],
+      "ncl": [
+        403,
+        "戌巳子"
+      ],
+      "uw": [
+        448,
+        "戌巳子"
+      ],
+      "cohort": "40",
+      "raw": "卯戌",
+      "parity_first": "戌",
+      "rank_then_parity": "卯",
+      "J": "戌",
+      "G": "戌"
+    },
+    {
+      "key": "庚寅8",
+      "volume": 3,
+      "leaf": 80,
+      "g417": [
+        224,
+        "下",
+        "子巳戌"
+      ],
+      "ncl": [
+        405,
+        "子巳戌"
+      ],
+      "uw": [
+        450,
+        "子巳戌"
+      ],
+      "cohort": "40",
+      "raw": "未子",
+      "parity_first": "子",
+      "rank_then_parity": "未",
+      "J": "子",
+      "G": "子"
+    },
+    {
+      "key": "辛卯5",
+      "volume": 3,
+      "leaf": 89,
+      "g417": [
+        229,
+        "上",
+        "未卯亥"
+      ],
+      "ncl": [
+        414,
+        "未卯亥"
+      ],
+      "uw": [
+        459,
+        "未卯亥"
+      ],
+      "cohort": "control",
+      "raw": "午未",
+      "parity_first": "未",
+      "rank_then_parity": "未",
+      "J": "未",
+      "G": "未"
+    },
+    {
+      "key": "壬辰2",
+      "volume": 3,
+      "leaf": 98,
+      "g417": [
+        233,
+        "下",
+        "戌酉申"
+      ],
+      "ncl": [
+        430,
+        "戌酉申"
+      ],
+      "uw": [
+        468,
+        "戌酉申"
+      ],
+      "cohort": "control",
+      "raw": "戌卯",
+      "parity_first": "戌",
+      "rank_then_parity": "戌",
+      "J": "戌",
+      "G": "戌"
+    },
+    {
+      "key": "壬辰6",
+      "volume": 3,
+      "leaf": 102,
+      "g417": [
+        235,
+        "下",
+        "午丑申"
+      ],
+      "ncl": [
+        434,
+        "午丑申"
+      ],
+      "uw": [
+        472,
+        "午丑申"
+      ],
+      "cohort": "control",
+      "raw": "午亥午",
+      "parity_first": "午",
+      "rank_then_parity": "午",
+      "J": "午",
+      "G": "午"
+    },
+    {
+      "key": "甲午2",
+      "volume": 4,
+      "leaf": 2,
+      "g417": [
+        245,
+        "下",
+        "子亥戌"
+      ],
+      "ncl": [
+        461,
+        "子亥戌"
+      ],
+      "uw": [
+        493,
+        "子亥戌"
+      ],
+      "cohort": "40",
+      "raw": "丑子",
+      "parity_first": "子",
+      "rank_then_parity": "丑",
+      "J": "子",
+      "G": "子"
+    },
+    {
+      "key": "甲午8",
+      "volume": 4,
+      "leaf": 8,
+      "g417": [
+        248,
+        "下",
+        "子巳戌"
+      ],
+      "ncl": [
+        467,
+        "子巳戌"
+      ],
+      "uw": [
+        499,
+        "子巳戌"
+      ],
+      "cohort": "40",
+      "raw": "未子",
+      "parity_first": "子",
+      "rank_then_parity": "未",
+      "J": "子",
+      "G": "子"
+    },
+    {
+      "key": "甲午10",
+      "volume": 4,
+      "leaf": 10,
+      "g417": [
+        249,
+        "下",
+        "申亥寅"
+      ],
+      "ncl": [
+        469,
+        "申亥寅"
+      ],
+      "uw": [
+        501,
+        "申亥寅"
+      ],
+      "cohort": "control",
+      "raw": "申酉",
+      "parity_first": "申",
+      "rank_then_parity": "申",
+      "J": "申",
+      "G": "申"
+    },
+    {
+      "key": "乙未8",
+      "volume": 4,
+      "leaf": 20,
+      "g417": [
+        254,
+        "下",
+        "巳戌卯"
+      ],
+      "ncl": [
+        479,
+        "巳戌卯"
+      ],
+      "uw": [
+        511,
+        "巳戌卯"
+      ],
+      "cohort": "control",
+      "raw": "寅子巳",
+      "parity_first": "巳",
+      "rank_then_parity": "巳",
+      "J": "巳",
+      "G": "巳"
+    },
+    {
+      "key": "丙申6",
+      "volume": 4,
+      "leaf": 30,
+      "g417": [
+        259,
+        "下",
+        "戌巳子"
+      ],
+      "ncl": [
+        489,
+        "戌巳子"
+      ],
+      "uw": [
+        521,
+        "戌巳子"
+      ],
+      "cohort": "40",
+      "raw": "卯戌",
+      "parity_first": "戌",
+      "rank_then_parity": "卯",
+      "J": "戌",
+      "G": "戌"
+    },
+    {
+      "key": "丙申7",
+      "volume": 4,
+      "leaf": 31,
+      "g417": [
+        260,
+        "上",
+        "寅申寅"
+      ],
+      "ncl": [
+        497,
+        "寅申寅"
+      ],
+      "uw": [
+        522,
+        "寅申寅"
+      ],
+      "cohort": "control",
+      "raw": "巳寅",
+      "parity_first": "寅",
+      "rank_then_parity": "寅",
+      "J": "寅",
+      "G": "寅"
+    },
+    {
+      "key": "丁酉12",
+      "volume": 4,
+      "leaf": 48,
+      "g417": [
+        268,
+        "下",
+        "亥子丑"
+      ],
+      "ncl": [
+        514,
+        "亥子丑"
+      ],
+      "uw": [
+        539,
+        "亥子丑"
+      ],
+      "cohort": "control",
+      "raw": "申亥",
+      "parity_first": "亥",
+      "rank_then_parity": "亥",
+      "J": "亥",
+      "G": "亥"
+    },
+    {
+      "key": "戊戌8",
+      "volume": 4,
+      "leaf": 56,
+      "g417": [
+        272,
+        "下",
+        "申丑午"
+      ],
+      "ncl": [
+        522,
+        "申丑午"
+      ],
+      "uw": [
+        547,
+        "申丑午"
+      ],
+      "cohort": "control",
+      "raw": "卯卯申",
+      "parity_first": "申",
+      "rank_then_parity": "申",
+      "J": "申",
+      "G": "申"
+    },
+    {
+      "key": "己亥8",
+      "volume": 4,
+      "leaf": 68,
+      "g417": [
+        278,
+        "下",
+        "巳戌卯"
+      ],
+      "ncl": [
+        541,
+        "巳戌卯"
+      ],
+      "uw": [
+        559,
+        "巳戌卯"
+      ],
+      "cohort": "control",
+      "raw": "子巳",
+      "parity_first": "巳",
+      "rank_then_parity": "巳",
+      "J": "巳",
+      "G": "巳"
+    },
+    {
+      "key": "庚子4",
+      "volume": 4,
+      "leaf": 76,
+      "g417": [
+        282,
+        "下",
+        "午卯子"
+      ],
+      "ncl": [
+        549,
+        "午卯子"
+      ],
+      "uw": [
+        567,
+        "午卯子"
+      ],
+      "cohort": "40",
+      "raw": "巳午",
+      "parity_first": "午",
+      "rank_then_parity": "巳",
+      "J": "午",
+      "G": "午"
+    },
+    {
+      "key": "庚子6",
+      "volume": 4,
+      "leaf": 78,
+      "g417": [
+        283,
+        "下",
+        "戌巳子"
+      ],
+      "ncl": [
+        551,
+        "戌巳子"
+      ],
+      "uw": [
+        569,
+        "戌巳子"
+      ],
+      "cohort": "40",
+      "raw": "卯戌",
+      "parity_first": "戌",
+      "rank_then_parity": "卯",
+      "J": "戌",
+      "G": "戌"
+    },
+    {
+      "key": "庚子12",
+      "volume": 4,
+      "leaf": 84,
+      "g417": [
+        286,
+        "下",
+        "寅卯辰"
+      ],
+      "ncl": [
+        557,
+        "寅卯辰"
+      ],
+      "uw": [
+        575,
+        "寅卯辰"
+      ],
+      "cohort": "40",
+      "raw": "丑寅",
+      "parity_first": "寅",
+      "rank_then_parity": "丑",
+      "J": "寅",
+      "G": "寅"
+    },
+    {
+      "key": "辛丑5",
+      "volume": 4,
+      "leaf": 89,
+      "g417": [
+        289,
+        "上",
+        "巳丑酉"
+      ],
+      "ncl": [
+        562,
+        "巳丑酉"
+      ],
+      "uw": [
+        580,
+        "巳丑酉"
+      ],
+      "cohort": "control",
+      "raw": "午巳",
+      "parity_first": "巳",
+      "rank_then_parity": "巳",
+      "J": "巳",
+      "G": "巳"
+    },
+    {
+      "key": "辛丑9",
+      "volume": 4,
+      "leaf": 93,
+      "g417": [
+        291,
+        "上",
+        "酉丑巳"
+      ],
+      "ncl": [
+        573,
+        "酉丑巳"
+      ],
+      "uw": [
+        584,
+        "酉丑巳"
+      ],
+      "cohort": "control",
+      "raw": "寅酉",
+      "parity_first": "酉",
+      "rank_then_parity": "酉",
+      "J": "酉",
+      "G": "酉"
+    },
+    {
+      "key": "壬寅2",
+      "volume": 4,
+      "leaf": 98,
+      "g417": [
+        293,
+        "下",
+        "子亥戌"
+      ],
+      "ncl": [
+        578,
+        "子亥戌"
+      ],
+      "uw": [
+        589,
+        "子亥戌"
+      ],
+      "cohort": "40",
+      "raw": "丑子",
+      "parity_first": "子",
+      "rank_then_parity": "丑",
+      "J": "子",
+      "G": "子"
+    },
+    {
+      "key": "壬寅7",
+      "volume": 4,
+      "leaf": 103,
+      "g417": [
+        296,
+        "上",
+        "寅申寅"
+      ],
+      "ncl": [
+        583,
+        "寅申寅"
+      ],
+      "uw": [
+        594,
+        "寅申寅"
+      ],
+      "cohort": "control",
+      "raw": "巳寅",
+      "parity_first": "寅",
+      "rank_then_parity": "寅",
+      "J": "寅",
+      "G": "寅"
+    },
+    {
+      "key": "壬寅8",
+      "volume": 4,
+      "leaf": 104,
+      "g417": [
+        296,
+        "下",
+        "子巳戌"
+      ],
+      "ncl": [
+        584,
+        "子巳戌"
+      ],
+      "uw": [
+        595,
+        "子巳戌"
+      ],
+      "cohort": "40",
+      "raw": "未子",
+      "parity_first": "子",
+      "rank_then_parity": "未",
+      "J": "子",
+      "G": "子"
+    },
+    {
+      "key": "癸卯6",
+      "volume": 4,
+      "leaf": 114,
+      "g417": [
+        301,
+        "下",
+        "卯戌巳"
+      ],
+      "ncl": [
+        594,
+        "卯戌巳"
+      ],
+      "uw": [
+        605,
+        "卯戌巳"
+      ],
+      "cohort": "control",
+      "raw": "卯戌",
+      "parity_first": "卯",
+      "rank_then_parity": "卯",
+      "J": "卯",
+      "G": "卯"
+    },
+    {
+      "key": "甲辰2",
+      "volume": 5,
+      "leaf": 2,
+      "g417": [
+        305,
+        "下",
+        "子亥戌"
+      ],
+      "ncl": [
+        609,
+        "子亥戌"
+      ],
+      "uw": [
+        614,
+        "子亥戌"
+      ],
+      "cohort": "40",
+      "raw": "丑子",
+      "parity_first": "子",
+      "rank_then_parity": "丑",
+      "J": "子",
+      "G": "子"
+    },
+    {
+      "key": "甲辰6",
+      "volume": 5,
+      "leaf": 6,
+      "g417": [
+        307,
+        "下",
+        "午丑申"
+      ],
+      "ncl": [
+        613,
+        "午丑申"
+      ],
+      "uw": [
+        618,
+        "午丑申"
+      ],
+      "cohort": "control",
+      "raw": "亥午",
+      "parity_first": "午",
+      "rank_then_parity": "午",
+      "J": "午",
+      "G": "午"
+    },
+    {
+      "key": "乙巳7",
+      "volume": 5,
+      "leaf": 19,
+      "g417": [
+        314,
+        "上",
+        "巳亥巳"
+      ],
+      "ncl": [
+        626,
+        "巳亥巳"
+      ],
+      "uw": [
+        631,
+        "巳亥巳"
+      ],
+      "cohort": "control",
+      "raw": "戌巳",
+      "parity_first": "巳",
+      "rank_then_parity": "巳",
+      "J": "巳",
+      "G": "巳"
+    },
+    {
+      "key": "乙巳10",
+      "volume": 5,
+      "leaf": 22,
+      "g417": [
+        315,
+        "下",
+        "未戌丑"
+      ],
+      "ncl": [
+        629,
+        "未戌丑"
+      ],
+      "uw": [
+        634,
+        "未戌丑"
+      ],
+      "cohort": "40",
+      "raw": "未申",
+      "parity_first": "未",
+      "rank_then_parity": "申",
+      "J": "未",
+      "G": "未"
+    },
+    {
+      "key": "丙午6",
+      "volume": 5,
+      "leaf": 30,
+      "g417": [
+        319,
+        "下",
+        "子未寅"
+      ],
+      "ncl": [
+        637,
+        "子未寅"
+      ],
+      "uw": [
+        642,
+        "子未寅"
+      ],
+      "cohort": "control",
+      "raw": "子未",
+      "parity_first": "子",
+      "rank_then_parity": "子",
+      "J": "子",
+      "G": "子"
+    },
+    {
+      "key": "丙午7",
+      "volume": 5,
+      "leaf": 31,
+      "g417": [
+        320,
+        "上",
+        "午子午"
+      ],
+      "ncl": [
+        645,
+        "午子午"
+      ],
+      "uw": [
+        643,
+        "午子午"
+      ],
+      "cohort": "40",
+      "raw": "巳午",
+      "parity_first": "午",
+      "rank_then_parity": "巳",
+      "J": "午",
+      "G": "午"
+    },
+    {
+      "key": "丙午8",
+      "volume": 5,
+      "leaf": 32,
+      "g417": [
+        320,
+        "下",
+        "辰酉寅"
+      ],
+      "ncl": [
+        646,
+        "辰酉寅"
+      ],
+      "uw": [
+        644,
+        "辰酉寅"
+      ],
+      "cohort": "control",
+      "raw": "卯亥辰",
+      "parity_first": "辰",
+      "rank_then_parity": "辰",
+      "J": "辰",
+      "G": "辰"
+    },
+    {
+      "key": "丙午10",
+      "volume": 5,
+      "leaf": 34,
+      "g417": [
+        321,
+        "下",
+        "申亥寅"
+      ],
+      "ncl": [
+        648,
+        "申亥寅"
+      ],
+      "uw": [
+        646,
+        "申亥寅"
+      ],
+      "cohort": "control",
+      "raw": "申酉",
+      "parity_first": "申",
+      "rank_then_parity": "申",
+      "J": "申",
+      "G": "申"
+    },
+    {
+      "key": "丁未6",
+      "volume": 5,
+      "leaf": 42,
+      "g417": [
+        325,
+        "下",
+        "酉辰亥"
+      ],
+      "ncl": [
+        656,
+        "酉辰亥"
+      ],
+      "uw": [
+        654,
+        "酉辰亥"
+      ],
+      "cohort": "control",
+      "raw": "酉寅酉",
+      "parity_first": "酉",
+      "rank_then_parity": "酉",
+      "J": "酉",
+      "G": "酉"
+    },
+    {
+      "key": "丁未8",
+      "volume": 5,
+      "leaf": 44,
+      "g417": [
+        326,
+        "下",
+        "巳戌卯"
+      ],
+      "ncl": [
+        658,
+        "巳戌卯"
+      ],
+      "uw": [
+        656,
+        "巳戌卯"
+      ],
+      "cohort": "control",
+      "raw": "巳子巳",
+      "parity_first": "巳",
+      "rank_then_parity": "巳",
+      "J": "巳",
+      "G": "巳"
+    },
+    {
+      "key": "戊申4",
+      "volume": 5,
+      "leaf": 52,
+      "g417": [
+        330,
+        "下",
+        "寅亥申"
+      ],
+      "ncl": [
+        666,
+        "寅亥申"
+      ],
+      "uw": [
+        664,
+        "寅亥申"
+      ],
+      "cohort": "control",
+      "raw": "寅巳",
+      "parity_first": "寅",
+      "rank_then_parity": "寅",
+      "J": "寅",
+      "G": "寅"
+    },
+    {
+      "key": "戊申7",
+      "volume": 5,
+      "leaf": 55,
+      "g417": [
+        332,
+        "上",
+        "寅申寅"
+      ],
+      "ncl": [
+        669,
+        "寅申寅"
+      ],
+      "uw": [
+        667,
+        "寅申寅"
+      ],
+      "cohort": "control",
+      "raw": "亥巳寅",
+      "parity_first": "寅",
+      "rank_then_parity": "寅",
+      "J": "寅",
+      "G": "寅"
+    },
+    {
+      "key": "庚戌6",
+      "volume": 5,
+      "leaf": 78,
+      "g417": [
+        343,
+        "下",
+        "戌巳子"
+      ],
+      "ncl": [
+        699,
+        "戌巳子"
+      ],
+      "uw": [
+        690,
+        "戌巳子"
+      ],
+      "cohort": "40",
+      "raw": "卯戌",
+      "parity_first": "戌",
+      "rank_then_parity": "卯",
+      "J": "戌",
+      "G": "戌"
+    },
+    {
+      "key": "庚戌8",
+      "volume": 5,
+      "leaf": 80,
+      "g417": [
+        344,
+        "下",
+        "申丑午"
+      ],
+      "ncl": [
+        701,
+        "申丑午"
+      ],
+      "uw": [
+        692,
+        "申丑午"
+      ],
+      "cohort": "control",
+      "raw": "卯申",
+      "parity_first": "申",
+      "rank_then_parity": "申",
+      "J": "申",
+      "G": "申"
+    },
+    {
+      "key": "辛亥9",
+      "volume": 5,
+      "leaf": 93,
+      "g417": [
+        351,
+        "上",
+        "未亥卯"
+      ],
+      "ncl": [
+        721,
+        "未亥卯"
+      ],
+      "uw": [
+        705,
+        "未亥卯"
+      ],
+      "cohort": "control",
+      "raw": "寅未",
+      "parity_first": "未",
+      "rank_then_parity": "未",
+      "J": "未",
+      "G": "未"
+    },
+    {
+      "key": "壬子4",
+      "volume": 5,
+      "leaf": 100,
+      "g417": [
+        354,
+        "下",
+        "午卯子"
+      ],
+      "ncl": [
+        728,
+        "午卯子"
+      ],
+      "uw": [
+        712,
+        "午卯子"
+      ],
+      "cohort": "40",
+      "raw": "巳午",
+      "parity_first": "午",
+      "rank_then_parity": "巳",
+      "J": "午",
+      "G": "午"
+    },
+    {
+      "key": "壬子7",
+      "volume": 5,
+      "leaf": 103,
+      "g417": [
+        356,
+        "上",
+        "午子午"
+      ],
+      "ncl": [
+        731,
+        "午子午"
+      ],
+      "uw": [
+        715,
+        "午子午"
+      ],
+      "cohort": "40",
+      "raw": "巳午",
+      "parity_first": "午",
+      "rank_then_parity": "巳",
+      "J": "□",
+      "G": "午"
+    },
+    {
+      "key": "壬子12",
+      "volume": 5,
+      "leaf": 108,
+      "g417": [
+        358,
+        "下",
+        "寅卯辰"
+      ],
+      "ncl": [
+        736,
+        "寅卯辰"
+      ],
+      "uw": [
+        720,
+        "寅卯辰"
+      ],
+      "cohort": "40",
+      "raw": "丑丑寅",
+      "parity_first": "寅",
+      "rank_then_parity": "丑",
+      "J": "寅",
+      "G": "寅"
+    },
+    {
+      "key": "甲寅2",
+      "volume": 6,
+      "leaf": 2,
+      "g417": [
+        365,
+        "下",
+        "子亥戌"
+      ],
+      "ncl": [
+        757,
+        "子亥戌"
+      ],
+      "uw": [
+        735,
+        "子亥戌"
+      ],
+      "cohort": "40",
+      "raw": "丑子丑子",
+      "parity_first": "子",
+      "rank_then_parity": "丑",
+      "J": "子",
+      "G": "子"
+    },
+    {
+      "key": "甲寅8",
+      "volume": 6,
+      "leaf": 8,
+      "g417": [
+        368,
+        "下",
+        "子巳戌"
+      ],
+      "ncl": [
+        763,
+        "子巳戌"
+      ],
+      "uw": [
+        741,
+        "子巳戌"
+      ],
+      "cohort": "40",
+      "raw": "未子未子",
+      "parity_first": "子",
+      "rank_then_parity": "未",
+      "J": "子",
+      "G": "子"
+    },
+    {
+      "key": "乙卯7",
+      "volume": 6,
+      "leaf": 19,
+      "g417": [
+        374,
+        "上",
+        "卯酉卯"
+      ],
+      "ncl": [
+        774,
+        "卯酉卯"
+      ],
+      "uw": [
+        752,
+        "卯酉卯"
+      ],
+      "cohort": "control",
+      "raw": "戌卯",
+      "parity_first": "卯",
+      "rank_then_parity": "卯",
+      "J": "卯",
+      "G": "卯"
+    },
+    {
+      "key": "丙辰6",
+      "volume": 6,
+      "leaf": 30,
+      "g417": [
+        379,
+        "下",
+        "午丑申"
+      ],
+      "ncl": [
+        785,
+        "午丑申"
+      ],
+      "uw": [
+        763,
+        "午丑申"
+      ],
+      "cohort": "control",
+      "raw": "亥午",
+      "parity_first": "午",
+      "rank_then_parity": "午",
+      "J": "午",
+      "G": "午"
+    },
+    {
+      "key": "戊午7",
+      "volume": 6,
+      "leaf": 55,
+      "g417": [
+        392,
+        "上",
+        "午子午"
+      ],
+      "ncl": [
+        818,
+        "午子午"
+      ],
+      "uw": [
+        788,
+        "午子午"
+      ],
+      "cohort": "40",
+      "raw": "亥巳午",
+      "parity_first": "午",
+      "rank_then_parity": "亥巳",
+      "J": "午",
+      "G": "午"
+    },
+    {
+      "key": "戊午8",
+      "volume": 6,
+      "leaf": 56,
+      "g417": [
+        392,
+        "下",
+        "辰酉寅"
+      ],
+      "ncl": [
+        819,
+        "辰酉寅"
+      ],
+      "uw": [
+        789,
+        "辰酉寅"
+      ],
+      "cohort": "control",
+      "raw": "卯亥辰",
+      "parity_first": "辰",
+      "rank_then_parity": "辰",
+      "J": "辰",
+      "G": "辰"
+    },
+    {
+      "key": "己未6",
+      "volume": 6,
+      "leaf": 66,
+      "g417": [
+        397,
+        "下",
+        "酉辰亥"
+      ],
+      "ncl": [
+        836,
+        "酉辰亥"
+      ],
+      "uw": [
+        799,
+        "酉辰亥"
+      ],
+      "cohort": "control",
+      "raw": "寅酉寅酉",
+      "parity_first": "酉",
+      "rank_then_parity": "酉",
+      "J": "酉",
+      "G": "酉"
+    },
+    {
+      "key": "己未8",
+      "volume": 6,
+      "leaf": 68,
+      "g417": [
+        398,
+        "下",
+        "巳戌卯"
+      ],
+      "ncl": [
+        838,
+        "巳戌卯"
+      ],
+      "uw": [
+        801,
+        "巳戌卯"
+      ],
+      "cohort": "control",
+      "raw": "子巳子巳",
+      "parity_first": "巳",
+      "rank_then_parity": "巳",
+      "J": "巳",
+      "G": "巳"
+    },
+    {
+      "key": "庚申6",
+      "volume": 6,
+      "leaf": 78,
+      "g417": [
+        403,
+        "下",
+        "戌巳子"
+      ],
+      "ncl": [
+        848,
+        "戌巳子"
+      ],
+      "uw": [
+        811,
+        "戌巳子"
+      ],
+      "cohort": "40",
+      "raw": "卯戌卯戌",
+      "parity_first": "戌",
+      "rank_then_parity": "卯",
+      "J": "戌",
+      "G": "戌"
+    },
+    {
+      "key": "辛酉5",
+      "volume": 6,
+      "leaf": 89,
+      "g417": [
+        409,
+        "上",
+        "巳丑酉"
+      ],
+      "ncl": [
+        859,
+        "巳丑酉"
+      ],
+      "uw": [
+        822,
+        "巳丑酉"
+      ],
+      "cohort": "control",
+      "raw": "午巳",
+      "parity_first": "巳",
+      "rank_then_parity": "巳",
+      "J": "巳",
+      "G": "巳"
+    },
+    {
+      "key": "癸亥4",
+      "volume": 6,
+      "leaf": 112,
+      "g417": [
+        420,
+        "下",
+        "巳寅亥"
+      ],
+      "ncl": [
+        889,
+        "巳寅亥"
+      ],
+      "uw": [
+        845,
+        "巳寅亥"
+      ],
+      "cohort": "control",
+      "raw": "戌巳",
+      "parity_first": "巳",
+      "rank_then_parity": "巳",
+      "J": "巳",
+      "G": "巳"
+    },
+    {
+      "key": "癸亥6",
+      "volume": 6,
+      "leaf": 114,
+      "g417": [
+        421,
+        "下",
+        "卯戌巳"
+      ],
+      "ncl": [
+        891,
+        "卯戌巳"
+      ],
+      "uw": [
+        847,
+        "卯戌巳"
+      ],
+      "cohort": "control",
+      "raw": "卯午",
+      "parity_first": "卯",
+      "rank_then_parity": "卯",
+      "J": "卯",
+      "G": "卯"
+    }
+  ],
+  "extra_controls": [
+    {
+      "key": "戊辰2",
+      "g417": [
+        89,
+        "下",
+        "卯寅丑"
+      ],
+      "uw": [
+        178,
+        "卯寅丑"
+      ],
+      "ncl": [
+        72,
+        "卯寅丑"
+      ]
+    },
+    {
+      "key": "戊辰4",
+      "g417": [
+        90,
+        "下",
+        "寅亥申"
+      ],
+      "uw": [
+        180,
+        "寅亥申"
+      ],
+      "ncl": [
+        74,
+        "寅亥申"
+      ]
+    },
+    {
+      "key": "戊辰5",
+      "g417": [
+        91,
+        "上",
+        "子申辰"
+      ],
+      "uw": [
+        181,
+        "子申辰"
+      ],
+      "ncl": [
+        75,
+        "子申辰"
+      ]
+    }
+  ],
+  "days": {
+    "戊辰2": {
+      "lessons_top_bottom": [
+        "辰戊",
+        "卯辰",
+        "卯辰",
+        "寅卯"
+      ],
+      "labels": [
+        "比用",
+        "退茹",
+        "不備",
+        "天罡"
+      ],
+      "sequence": "卯寅丑"
+    },
+    "戊寅2": {
+      "lessons_top_bottom": [
+        "辰戊",
+        "卯辰",
+        "丑寅",
+        "子丑"
+      ],
+      "labels": [
+        "知一",
+        "退茹",
+        "斬關",
+        "重陰",
+        "三奇"
+      ],
+      "sequence": "子亥戌"
+    },
+    "乙酉6": {
+      "lessons_top_bottom": [
+        "亥乙",
+        "午亥",
+        "辰酉",
+        "亥辰"
+      ],
+      "sequence": "亥午丑",
+      "jingwei_J": "午丑□",
+      "jingwei_G": "午丑申",
+      "related_witnesses": [
+        6054,
+        6088,
+        6293,
+        6442
+      ]
+    },
+    "丙子12": {
+      "lessons_top_bottom": [
+        "午丙",
+        "未午",
+        "丑子",
+        "寅丑"
+      ],
+      "sequence_by_field": {
+        "g417": [
+          "寅辰卯",
+          "寅卯辰",
+          "進茹",
+          "順茹"
+        ],
+        "ncl": [
+          "寅卯辰",
+          "寅卯辰",
+          "進茹",
+          "順茹"
+        ],
+        "uw": [
+          "寅卯辰",
+          "寅卯辰",
+          "退茹",
+          "順茹"
+        ]
+      },
+      "fields": [
+        "传栏",
+        "解文",
+        "课体",
+        "断文"
+      ],
+      "related_witnesses": [
+        6439,
+        6440,
+        6441
+      ]
+    }
+  },
+  "summary": {
+    "cohort": 97,
+    "priority": 40,
+    "controls": 56,
+    "exception": 1,
+    "images_by_slot": 291,
+    "distinct_417_pages": 90,
+    "first_all_agree": 97,
+    "three_all_agree": 96,
+    "three_conflicts": [
+      "丙子12"
+    ],
+    "parity_exact_first": 97,
+    "rank_then_parity_exact_first": 56,
+    "rank_then_parity_other_single": 39,
+    "rank_then_parity_multiple": [
+      "戊子7",
+      "戊午7"
+    ],
+    "jingwei_aggregated_same_first": 96,
+    "jingwei_different_first": [
+      "乙酉6"
+    ],
+    "jingwei_both_read": 94
+  },
+  "limits": [
+    "按既有模型筛选的97课，不能代表720课或占验效力。",
+    "不同数字件或载体不等于谱系独立，未核定抄写方向。",
+    "原图、解文和推算分存。旧网页证据等级、生产算法和第三书门禁不改。"
+  ],
+  "catalogue": {
+    "A": "https://upload.wikimedia.org/wikipedia/commons/4/4b/NLC416-08jh010363-9341_%E5%8D%97%E4%BA%AC%E6%BE%A4%E5%AD%98%E6%9B%B8%E5%BA%AB%E5%9C%96%E6%9B%B8%E7%9B%AE%E9%8C%84.pdf",
+    "B": "https://upload.wikimedia.org/wikipedia/commons/8/85/NLC416-09jh001745-29337_%E5%8D%97%E4%BA%AC%E6%BE%A4%E5%AD%98%E6%9B%B8%E5%BA%AB%E5%9C%96%E6%9B%B8%E7%9B%AE%E9%8C%84.pdf",
+    "title": "南京澤存書庫圖書目錄第二編",
+    "inside": "澤存書庫書目次編",
+    "pair_pages": [
+      1,
+      2,
+      39,
+      40,
+      41,
+      88,
+      173
+    ],
+    "extra_B": 174,
+    "print_39": [
+      "大六壬黃帝龍首經二卷",
+      "大六壬翠羽歌三卷",
+      "六壬集應鈐六十卷",
+      "六壬統宗十卷",
+      "大六壬雜釋八卷",
+      "六壬直指析義六卷"
+    ],
+    "booklets": [
+      1,
+      1,
+      30,
+      16,
+      10,
+      24
+    ],
+    "ncl_comparanda": [
+      "06551",
+      "06554",
+      "06558",
+      "06561",
+      "06562",
+      "06570"
+    ],
+    "independent_catalogue_entries": 1,
+    "same_physical_copy": null,
+    "seal_positive_control": "06472",
+    "item_provenance": null
+  },
+  "provenance": [
+    [
+      "1945-09-17",
+      "山西路封存留待清点",
+      6429
+    ],
+    [
+      "1945-10-09",
+      "目录19451001A",
+      6430
+    ],
+    [
+      "1945-10-11",
+      "目录19451002",
+      6430
+    ],
+    [
+      "1946-01",
+      "人员分批返宁",
+      6432
+    ],
+    [
+      "1946-03-04",
+      "目录19460301A/B，未了事务",
+      6431
+    ],
+    [
+      "1946-04",
+      "行政院令准",
+      6419
+    ],
+    [
+      "1946-05-18",
+      "接收及北城阅览室开放",
+      6419
+    ],
+    [
+      "1946-10-23",
+      "办理完毕，35万7千余册",
+      6419
+    ]
+  ],
+  "manual": {
+    "metadata_titles": [
+      "六壬鑰",
+      "六壬論"
+    ],
+    "internal_title": "六壬鑰",
+    "colophon": "丁卯年臘月中旬初版",
+    "calendar_range": [
+      "1928-01-03",
+      "1928-01-12"
+    ],
+    "calendar": "https://www.hko.gov.hk/tc/gts/time/calendar/pdf/files/1928.pdf",
+    "paired_anchors": [
+      [
+        6,
+        2,
+        "序一"
+      ],
+      [
+        17,
+        13,
+        "序四"
+      ],
+      [
+        24,
+        20,
+        "自序三"
+      ],
+      [
+        26,
+        22,
+        "凡例"
+      ],
+      [
+        44,
+        40,
+        "卷一"
+      ],
+      [
+        76,
+        72,
+        "印三三壬課"
+      ],
+      [
+        80,
+        76,
+        "印三七壬課"
+      ],
+      [
+        299,
+        295,
+        "卷三160"
+      ],
+      [
+        300,
+        296,
+        "卷三161"
+      ],
+      [
+        303,
+        297,
+        "卷三162"
+      ],
+      [
+        538,
+        532,
+        "課傳表"
+      ],
+      [
+        541,
+        535,
+        "乙日表"
+      ],
+      [
+        542,
+        536,
+        "丙日表"
+      ],
+      [
+        544,
+        538,
+        "戊日表"
+      ],
+      [
+        549,
+        543,
+        "癸日表"
+      ],
+      [
+        551,
+        544,
+        "刊记"
+      ],
+      [
+        552,
+        545,
+        "封底"
+      ]
+    ],
+    "repeats_in_first": [
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        299,
+        301
+      ],
+      [
+        300,
+        302
+      ]
+    ],
+    "insert_in_first": 550,
+    "coordinate_order": [
+      "课",
+      "干上別行",
+      "支別列",
+      "三传"
+    ],
+    "table_cells": [
+      [
+        "戊辰2",
+        "辰",
+        "辰",
+        "卯寅丑"
+      ],
+      [
+        "戊寅2",
+        "辰",
+        "寅",
+        "子亥戌"
+      ],
+      [
+        "戊寅8",
+        "戌",
+        "寅",
+        "子巳戌"
+      ],
+      [
+        "丙子12",
+        "午",
+        "子",
+        "寅卯辰"
+      ],
+      [
+        "乙酉6",
+        "亥",
+        "酉",
+        "亥午丑"
+      ]
+    ]
+  },
+  "source_ids": [
+    "DLR-SRC-0691",
+    "DLR-SRC-0692",
+    "DLR-SRC-0693",
+    "DLR-SRC-0694",
+    "DLR-SRC-0695"
+  ],
+  "witness_ids": [
+    "DLR-WIT-6423",
+    "DLR-WIT-6424",
+    "DLR-WIT-6425",
+    "DLR-WIT-6426",
+    "DLR-WIT-6427",
+    "DLR-WIT-6428",
+    "DLR-WIT-6429",
+    "DLR-WIT-6430",
+    "DLR-WIT-6431",
+    "DLR-WIT-6432",
+    "DLR-WIT-6433",
+    "DLR-WIT-6434",
+    "DLR-WIT-6435",
+    "DLR-WIT-6436",
+    "DLR-WIT-6437",
+    "DLR-WIT-6438",
+    "DLR-WIT-6439",
+    "DLR-WIT-6440",
+    "DLR-WIT-6441",
+    "DLR-WIT-6442",
+    "DLR-WIT-6443",
+    "DLR-WIT-6444",
+    "DLR-WIT-6445",
+    "DLR-WIT-6446"
+  ],
+  "corrected_ids": [
+    "DLR-SRC-0684",
+    "DLR-SRC-0686",
+    "DLR-WIT-6411",
+    "DLR-WIT-6413",
+    "DLR-WIT-6417",
+    "DLR-WIT-6418",
+    "DLR-SRC-0689",
+    "DLR-WIT-6421",
+    "DLR-WIT-6398",
+    "DLR-WIT-6401",
+    "DLR-SRC-0681",
+    "DLR-WIT-6408",
+    "DLR-WIT-6404",
+    "DLR-WIT-6405",
+    "DLR-SRC-0682",
+    "DLR-WIT-6409",
+    "DLR-SRC-0683",
+    "DLR-WIT-6410"
+  ]
+}
