@@ -1,0 +1,897 @@
+{
+  "session": 2840,
+  "date": "2026-12-28",
+  "schema": "D8-MANUAL-SHEHAI-R1",
+  "baseline": "manual-choices-179-2839-r1.json",
+  "columns": {
+    "files": [
+      "1927_label",
+      "1928_label"
+    ],
+    "agreement": [
+      "同初",
+      "异初"
+    ],
+    "M": "六壬鑰附表印字",
+    "NCL": "国图析义图",
+    "E": "经纬互校初传",
+    "single": "比后单支",
+    "both": "计深和按孟仲季均唯一并相同",
+    "split": "均唯一且不同",
+    "tie": "计深平手"
+  },
+  "examples": [
+    {
+      "key": "丁卯3",
+      "time": "丑",
+      "general": "亥",
+      "sequence": "亥酉未",
+      "pages": [
+        [
+          109,
+          110
+        ],
+        [
+          105,
+          106
+        ]
+      ],
+      "reason": "逐列二六，末句一六",
+      "printed_count": "2/6；末句1/6",
+      "recount": {
+        "丑": 2,
+        "亥": 6
+      },
+      "path": {
+        "丑": [
+          "卯=卯",
+          "辰=乙"
+        ],
+        "亥": [
+          "丑=丑",
+          "辰=辰",
+          "巳=戊",
+          "未=未己",
+          "戌=戌"
+        ]
+      }
+    },
+    {
+      "key": "庚子3",
+      "time": "戌",
+      "general": "申",
+      "sequence": "午辰寅",
+      "pages": [
+        [
+          110,
+          111
+        ],
+        [
+          106,
+          107
+        ]
+      ],
+      "reason": "上克下，计所克",
+      "printed_count": "午4戌2",
+      "recount": {
+        "午": 4,
+        "戌": 2
+      },
+      "path": {
+        "午": [
+          "申=申庚",
+          "酉=酉",
+          "戌=辛"
+        ],
+        "戌": [
+          "子=子",
+          "丑=癸"
+        ]
+      }
+    },
+    {
+      "key": "丙子6",
+      "time": "辰",
+      "general": "亥",
+      "sequence": "子未寅",
+      "pages": [
+        [
+          112,
+          113
+        ],
+        [
+          108,
+          109
+        ]
+      ],
+      "reason": "见机",
+      "printed_count": "子4寅4",
+      "recount": {
+        "子": 4,
+        "寅": 4
+      },
+      "path": {
+        "子": [
+          "巳=巳丙",
+          "午=午",
+          "未=丁"
+        ],
+        "寅": [
+          "未=未己",
+          "戌=戌",
+          "丑=丑"
+        ]
+      }
+    },
+    {
+      "key": "庚午9",
+      "time": "午",
+      "general": "戌",
+      "sequence": "辰申子",
+      "pages": [
+        [
+          113,
+          114
+        ],
+        [
+          109,
+          110
+        ]
+      ],
+      "reason": "察微",
+      "printed_count": "辰2寅2",
+      "recount": {
+        "辰": 2,
+        "寅": 2
+      },
+      "path": {
+        "辰": [
+          "子=子",
+          "丑=癸"
+        ],
+        "寅": [
+          "戌=戌",
+          "丑=丑"
+        ]
+      }
+    },
+    {
+      "key": "戊辰6",
+      "time": "亥",
+      "general": "午",
+      "sequence": "子未寅",
+      "pages": [
+        [
+          115,
+          116
+        ],
+        [
+          111,
+          112
+        ]
+      ],
+      "reason": "缀瑕",
+      "printed_count": "子4午4",
+      "recount": {
+        "子": 4,
+        "午": 4
+      },
+      "path": {
+        "子": [
+          "巳=戊",
+          "未=未己",
+          "戌=戌"
+        ],
+        "午": [
+          "亥=亥壬",
+          "子=子",
+          "丑=癸"
+        ]
+      }
+    },
+    {
+      "key": "己丑9",
+      "time": "亥",
+      "general": "卯",
+      "sequence": "酉丑巳",
+      "pages": [
+        [
+          145
+        ],
+        [
+          141
+        ]
+      ],
+      "reason": "取受克深者",
+      "printed_count": "未列逐项数",
+      "recount": {
+        "亥": 3,
+        "酉": 4
+      },
+      "path": {
+        "亥": [
+          "未=未己",
+          "戌=戌"
+        ],
+        "酉": [
+          "巳=巳丙",
+          "午=午",
+          "未=丁"
+        ]
+      }
+    },
+    {
+      "key": "丁亥5",
+      "time": "卯",
+      "general": "亥",
+      "sequence": "未卯亥",
+      "pages": [
+        [
+          146,
+          147
+        ],
+        [
+          142,
+          143
+        ]
+      ],
+      "reason": "见机",
+      "printed_count": "未4卯4",
+      "recount": {
+        "未": 4,
+        "卯": 4
+      },
+      "path": {
+        "未": [
+          "亥=亥壬",
+          "子=子",
+          "丑=癸"
+        ],
+        "卯": [
+          "未=未己",
+          "戌=戌",
+          "丑=丑"
+        ]
+      }
+    },
+    {
+      "key": "辛未8",
+      "time": "卯",
+      "general": "申",
+      "sequence": "巳戌卯",
+      "pages": [
+        [
+          147,
+          148
+        ],
+        [
+          143,
+          144
+        ]
+      ],
+      "reason": "察微",
+      "printed_count": "称相等，未列数",
+      "recount": {
+        "卯": 1,
+        "巳": 2
+      },
+      "path": {
+        "卯": [
+          "戌=辛"
+        ],
+        "巳": [
+          "子=子",
+          "丑=癸"
+        ]
+      }
+    },
+    {
+      "key": "戊辰6",
+      "time": "子",
+      "general": "未",
+      "sequence": "子未寅",
+      "pages": [
+        [
+          149,
+          150
+        ],
+        [
+          145,
+          146
+        ]
+      ],
+      "reason": "缀瑕",
+      "printed_count": "称相等，未列数",
+      "recount": {
+        "子": 4,
+        "午": 4
+      },
+      "path": {
+        "子": [
+          "巳=戊",
+          "未=未己",
+          "戌=戌"
+        ],
+        "午": [
+          "亥=亥壬",
+          "子=子",
+          "丑=癸"
+        ]
+      }
+    }
+  ],
+  "replay": {
+    "stages": {
+      "比定": 97,
+      "深": 67,
+      "仲": 3,
+      "日上": 3,
+      "孟": 9
+    },
+    "agreement": {
+      "M": {
+        "single": [
+          96,
+          1
+        ],
+        "both": [
+          44,
+          0
+        ],
+        "split": [
+          11,
+          12
+        ],
+        "tie": [
+          13,
+          2
+        ]
+      },
+      "NCL": {
+        "single": [
+          97,
+          0
+        ],
+        "both": [
+          44,
+          0
+        ],
+        "split": [
+          1,
+          22
+        ],
+        "tie": [
+          13,
+          2
+        ]
+      },
+      "E": {
+        "single": [
+          96,
+          1
+        ],
+        "both": [
+          43,
+          1
+        ],
+        "split": [
+          0,
+          23
+        ],
+        "tie": [
+          13,
+          2
+        ]
+      }
+    },
+    "discriminating": [
+      {
+        "key": "丁卯3",
+        "group": "split",
+        "prediction": "亥",
+        "by": "深",
+        "rank": "丑",
+        "depth": "亥",
+        "M": "亥",
+        "NCL": "丑",
+        "E": "丑"
+      },
+      {
+        "key": "丁卯9",
+        "group": "split",
+        "prediction": "亥",
+        "by": "深",
+        "rank": "未",
+        "depth": "亥",
+        "M": "未",
+        "NCL": "未",
+        "E": "未"
+      },
+      {
+        "key": "庚午3",
+        "group": "split",
+        "prediction": "寅",
+        "by": "深",
+        "rank": "午",
+        "depth": "寅",
+        "M": "午",
+        "NCL": "午",
+        "E": "午"
+      },
+      {
+        "key": "庚午5",
+        "group": "split",
+        "prediction": "子",
+        "by": "深",
+        "rank": "戌",
+        "depth": "子",
+        "M": "子",
+        "NCL": "戌",
+        "E": "戌"
+      },
+      {
+        "key": "癸酉6",
+        "group": "split",
+        "prediction": "亥",
+        "by": "深",
+        "rank": "卯",
+        "depth": "亥",
+        "M": "亥",
+        "NCL": "卯",
+        "E": "卯"
+      },
+      {
+        "key": "己卯3",
+        "group": "split",
+        "prediction": "亥",
+        "by": "深",
+        "rank": "丑",
+        "depth": "亥",
+        "M": "亥",
+        "NCL": "丑",
+        "E": "丑"
+      },
+      {
+        "key": "己卯9",
+        "group": "split",
+        "prediction": "亥",
+        "by": "深",
+        "rank": "未",
+        "depth": "亥",
+        "M": "未",
+        "NCL": "未",
+        "E": "未"
+      },
+      {
+        "key": "庚辰3",
+        "group": "split",
+        "prediction": "寅",
+        "by": "深",
+        "rank": "午",
+        "depth": "寅",
+        "M": "寅",
+        "NCL": "午",
+        "E": "午"
+      },
+      {
+        "key": "癸未5",
+        "group": "split",
+        "prediction": "卯",
+        "by": "深",
+        "rank": "巳",
+        "depth": "卯",
+        "M": "卯",
+        "NCL": "巳",
+        "E": "巳"
+      },
+      {
+        "key": "甲申5",
+        "group": "split",
+        "prediction": "子",
+        "by": "深",
+        "rank": "戌",
+        "depth": "子",
+        "M": "子",
+        "NCL": "戌",
+        "E": "戌"
+      },
+      {
+        "key": "己丑5",
+        "group": "split",
+        "prediction": "卯",
+        "by": "深",
+        "rank": "巳",
+        "depth": "卯",
+        "M": "巳",
+        "NCL": "巳",
+        "E": "巳"
+      },
+      {
+        "key": "庚寅5",
+        "group": "split",
+        "prediction": "子",
+        "by": "深",
+        "rank": "戌",
+        "depth": "子",
+        "M": "子",
+        "NCL": "戌",
+        "E": "戌"
+      },
+      {
+        "key": "辛卯3",
+        "group": "split",
+        "prediction": "亥",
+        "by": "深",
+        "rank": "丑",
+        "depth": "亥",
+        "M": "亥",
+        "NCL": "亥",
+        "E": "丑"
+      },
+      {
+        "key": "辛卯9",
+        "group": "split",
+        "prediction": "亥",
+        "by": "深",
+        "rank": "未",
+        "depth": "亥",
+        "M": "未",
+        "NCL": "未",
+        "E": "未"
+      },
+      {
+        "key": "甲午3",
+        "group": "split",
+        "prediction": "寅",
+        "by": "深",
+        "rank": "戌",
+        "depth": "寅",
+        "M": "戌",
+        "NCL": "戌",
+        "E": "戌"
+      },
+      {
+        "key": "己亥9",
+        "group": "split",
+        "prediction": "亥",
+        "by": "深",
+        "rank": "未",
+        "depth": "亥",
+        "M": "未",
+        "NCL": "未",
+        "E": "未"
+      },
+      {
+        "key": "癸卯3",
+        "group": "split",
+        "prediction": "亥",
+        "by": "深",
+        "rank": "丑",
+        "depth": "亥",
+        "M": "丑",
+        "NCL": "丑",
+        "E": "丑"
+      },
+      {
+        "key": "甲辰3",
+        "group": "split",
+        "prediction": "寅",
+        "by": "深",
+        "rank": "戌",
+        "depth": "寅",
+        "M": "戌",
+        "NCL": "戌",
+        "E": "戌"
+      },
+      {
+        "key": "甲辰5",
+        "group": "split",
+        "prediction": "子",
+        "by": "深",
+        "rank": "戌",
+        "depth": "子",
+        "M": "子",
+        "NCL": "戌",
+        "E": "戌"
+      },
+      {
+        "key": "甲辰8",
+        "group": "split",
+        "prediction": "子",
+        "by": "深",
+        "rank": "寅",
+        "depth": "子",
+        "M": "寅",
+        "NCL": "寅",
+        "E": "寅"
+      },
+      {
+        "key": "己酉5",
+        "group": "split",
+        "prediction": "卯",
+        "by": "深",
+        "rank": "巳",
+        "depth": "卯",
+        "M": "巳",
+        "NCL": "巳",
+        "E": "巳"
+      },
+      {
+        "key": "乙卯3",
+        "group": "split",
+        "prediction": "亥",
+        "by": "深",
+        "rank": "丑",
+        "depth": "亥",
+        "M": "亥",
+        "NCL": "丑",
+        "E": "丑"
+      },
+      {
+        "key": "乙卯9",
+        "group": "split",
+        "prediction": "亥",
+        "by": "深",
+        "rank": "未",
+        "depth": "亥",
+        "M": "未",
+        "NCL": "未",
+        "E": "未"
+      }
+    ],
+    "manual_exceptions": [
+      {
+        "key": "丁卯9",
+        "group": "split",
+        "prediction": "亥",
+        "by": "深",
+        "rank": "未",
+        "depth": "亥",
+        "M": "未",
+        "NCL": "未",
+        "E": "未"
+      },
+      {
+        "key": "戊辰7",
+        "group": "tie",
+        "prediction": "亥",
+        "by": "日上",
+        "rank": "亥巳",
+        "depth": "亥巳",
+        "M": "巳",
+        "NCL": "亥",
+        "E": "巳"
+      },
+      {
+        "key": "庚午3",
+        "group": "split",
+        "prediction": "寅",
+        "by": "深",
+        "rank": "午",
+        "depth": "寅",
+        "M": "午",
+        "NCL": "午",
+        "E": "午"
+      },
+      {
+        "key": "己卯9",
+        "group": "split",
+        "prediction": "亥",
+        "by": "深",
+        "rank": "未",
+        "depth": "亥",
+        "M": "未",
+        "NCL": "未",
+        "E": "未"
+      },
+      {
+        "key": "己丑5",
+        "group": "split",
+        "prediction": "卯",
+        "by": "深",
+        "rank": "巳",
+        "depth": "卯",
+        "M": "巳",
+        "NCL": "巳",
+        "E": "巳"
+      },
+      {
+        "key": "辛卯9",
+        "group": "split",
+        "prediction": "亥",
+        "by": "深",
+        "rank": "未",
+        "depth": "亥",
+        "M": "未",
+        "NCL": "未",
+        "E": "未"
+      },
+      {
+        "key": "甲午3",
+        "group": "split",
+        "prediction": "寅",
+        "by": "深",
+        "rank": "戌",
+        "depth": "寅",
+        "M": "戌",
+        "NCL": "戌",
+        "E": "戌"
+      },
+      {
+        "key": "丙申6",
+        "group": "single",
+        "prediction": "戌",
+        "by": "比定",
+        "rank": "戌",
+        "depth": "戌",
+        "M": "巳",
+        "NCL": "戌",
+        "E": "戌"
+      },
+      {
+        "key": "戊戌7",
+        "group": "tie",
+        "prediction": "亥",
+        "by": "日上",
+        "rank": "亥巳",
+        "depth": "亥巳",
+        "M": "巳",
+        "NCL": "巳",
+        "E": "巳"
+      },
+      {
+        "key": "己亥9",
+        "group": "split",
+        "prediction": "亥",
+        "by": "深",
+        "rank": "未",
+        "depth": "亥",
+        "M": "未",
+        "NCL": "未",
+        "E": "未"
+      },
+      {
+        "key": "癸卯3",
+        "group": "split",
+        "prediction": "亥",
+        "by": "深",
+        "rank": "丑",
+        "depth": "亥",
+        "M": "丑",
+        "NCL": "丑",
+        "E": "丑"
+      },
+      {
+        "key": "甲辰3",
+        "group": "split",
+        "prediction": "寅",
+        "by": "深",
+        "rank": "戌",
+        "depth": "寅",
+        "M": "戌",
+        "NCL": "戌",
+        "E": "戌"
+      },
+      {
+        "key": "甲辰8",
+        "group": "split",
+        "prediction": "子",
+        "by": "深",
+        "rank": "寅",
+        "depth": "子",
+        "M": "寅",
+        "NCL": "寅",
+        "E": "寅"
+      },
+      {
+        "key": "己酉5",
+        "group": "split",
+        "prediction": "卯",
+        "by": "深",
+        "rank": "巳",
+        "depth": "卯",
+        "M": "巳",
+        "NCL": "巳",
+        "E": "巳"
+      },
+      {
+        "key": "乙卯9",
+        "group": "split",
+        "prediction": "亥",
+        "by": "深",
+        "rank": "未",
+        "depth": "亥",
+        "M": "未",
+        "NCL": "未",
+        "E": "未"
+      }
+    ],
+    "signature_count": 41,
+    "split_groups": {
+      "M": [
+        [
+          "丁卯3",
+          "己卯3",
+          "辛卯3",
+          "癸卯3",
+          "乙卯3"
+        ],
+        [
+          "庚午3",
+          "庚辰3"
+        ],
+        [
+          "癸未5",
+          "己丑5",
+          "己酉5"
+        ]
+      ],
+      "NCL": [
+        [
+          "丁卯3",
+          "己卯3",
+          "辛卯3",
+          "癸卯3",
+          "乙卯3"
+        ],
+        [
+          "戊辰7",
+          "戊戌7"
+        ],
+        [
+          "乙亥5",
+          "己卯5",
+          "丁亥5",
+          "己亥5",
+          "辛亥5"
+        ]
+      ],
+      "E": []
+    },
+    "double_ties": [
+      {
+        "key": "戊辰6",
+        "group": "tie",
+        "prediction": "子",
+        "by": "日上",
+        "rank": "子午",
+        "depth": "子午",
+        "M": "子",
+        "NCL": "子",
+        "E": "子"
+      },
+      {
+        "key": "戊辰7",
+        "group": "tie",
+        "prediction": "亥",
+        "by": "日上",
+        "rank": "亥巳",
+        "depth": "亥巳",
+        "M": "巳",
+        "NCL": "亥",
+        "E": "巳"
+      },
+      {
+        "key": "戊戌7",
+        "group": "tie",
+        "prediction": "亥",
+        "by": "日上",
+        "rank": "亥巳",
+        "depth": "亥巳",
+        "M": "巳",
+        "NCL": "巳",
+        "E": "巳"
+      }
+    ]
+  },
+  "witness_ids": [
+    "DLR-WIT-6477",
+    "DLR-WIT-6478",
+    "DLR-WIT-6479",
+    "DLR-WIT-6480",
+    "DLR-WIT-6481",
+    "DLR-WIT-6482",
+    "DLR-WIT-6483",
+    "DLR-WIT-6484"
+  ]
+}
