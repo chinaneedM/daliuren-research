@@ -47,3 +47,10 @@ class GuideChoices(unittest.TestCase):
         self.assertEqual((r['direction'], r['positions'], r['eligible']), ('贼', '34', '丑亥'))
         self.assertEqual((r['rank'], r['depth'], r['triple']), ('丑', '亥', '丑亥酉'))
         self.assertEqual(P['first_only'](r['lessons']), '丑')
+
+    def test_index_checkout(self):
+        raw = (P['study'] / 'GUIDE-1925-VOL4-COMPLETE-CASE-INDEX-R1.json').read_bytes()
+        lf = raw.replace(b'\r\n', b'\n')
+        self.assertEqual(P['decode_index'](lf.replace(b'\n', b'\r\n')), P['decode_index'](lf))
+        with self.assertRaises(AssertionError):
+            P['decode_index'](lf + b' ')

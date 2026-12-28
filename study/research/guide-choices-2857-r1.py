@@ -10,10 +10,15 @@ P = runpy.run_path(str(study / 'research' / 'daquan-tongwentang-2855-r1.py'))
 G, Q, read = P['G'], P['Q'], P['read']
 
 
-def index():
-    raw = (study / 'GUIDE-1925-VOL4-COMPLETE-CASE-INDEX-R1.json').read_bytes()
+def decode_index(raw):
+    # Git may check out this LF blob with CRLF endings on Windows.
+    raw = raw.replace(b'\r\n', b'\n')
     assert sha1(b'blob '+str(len(raw)).encode()+b'\0'+raw).hexdigest() == '96bcc29bd6372b118c5a7c87410b44e4c06f64b6'
     return json.loads(raw)['case_rows']
+
+
+def index():
+    return decode_index((study / 'GUIDE-1925-VOL4-COMPLETE-CASE-INDEX-R1.json').read_bytes())
 
 
 def key(entry):
