@@ -1,0 +1,263 @@
+{
+  "session": 2837,
+  "date": "2026-12-28",
+  "files": {
+    "j": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/d/d1/ZJSLib-FLDB-2457-1_%E5%85%AD%E5%A3%AC%E7%B6%93%E7%B7%AF%E5%85%AD%E5%8D%B7_%E7%AC%AC%E4%B8%80%E5%86%8A.pdf",
+      "pages": 166,
+      "bytes": 81147207,
+      "sha256": "99f4362c0bee35adc3be6eb3a872aa24e418660ba9b7db57bcdca186463dab80"
+    },
+    "g": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/9/94/GGZBCK419_%E5%BE%A1%E5%AE%9A%E5%8D%9C%E7%AD%AE%E7%B2%BE%E8%98%8A_%E5%85%AD%E5%A3%AC%E7%B6%93%E7%B7%AF_%E5%85%AD%E5%A3%AC%E7%B2%B9%E8%A8%80_%E5%85%AD%E5%A3%AC%E9%A1%9E%E8%81%9A.pdf",
+      "pages": 378,
+      "bytes": 153379125,
+      "sha256": "5bc1538f57153f26f1498061820d26ca016b5075cdaeabaadfe0f0ef3b077378"
+    }
+  },
+  "basis": "沿用2812的179课和2836的扫描定位。G为419，417与其分列。主列、批改、解文、推算分层。",
+  "rows": [
+    {
+      "key": "乙酉6",
+      "locator": {
+        "j_title": 82,
+        "j": 82,
+        "g": 24,
+        "g_quarter": "上左",
+        "cell": "左下"
+      },
+      "main": {
+        "J": "午丑□",
+        "G": "午丑申",
+        "NCL": "亥午丑",
+        "UW": "亥午丑",
+        "417": "亥午丑"
+      },
+      "marks": "J上添亥，末格着圈。未见同格括号码。",
+      "secondary": "亥午丑",
+      "reading": "CONDITIONAL_READING",
+      "source_of_secondary": "J仅亥字外添。若上添并剔末格，则为这一序。",
+      "initial_candidates": "午亥",
+      "after_parity": "亥",
+      "ground": {
+        "午": "亥",
+        "亥": "辰"
+      },
+      "parity_then_rank": "亥",
+      "parity_then_depth": "亥",
+      "rank_then_parity": "午",
+      "positions_zhizhi": {
+        "417": [
+          193,
+          "下"
+        ],
+        "UW": 388,
+        "NCL": 329
+      }
+    },
+    {
+      "key": "乙卯6",
+      "locator": {
+        "j_title": 142,
+        "j": 142,
+        "g": 39,
+        "g_quarter": "上左",
+        "cell": "左下"
+      },
+      "main": {
+        "J": "戌巳子",
+        "G": "戌巳子",
+        "NCL": "午丑申",
+        "UW": "午丑申",
+        "417": "午丑申"
+      },
+      "marks": "J斜划、右列三字、格内右上（五甲）。",
+      "secondary": "午丑申",
+      "reading": "WRITTEN_SIDE_SEQUENCE",
+      "source_of_secondary": "J142右旁明列。",
+      "initial_candidates": "午戌",
+      "after_parity": "午戌",
+      "ground": {
+        "午": "亥",
+        "戌": "卯"
+      },
+      "parity_then_rank": "午",
+      "parity_then_depth": "午",
+      "rank_then_parity": "午",
+      "positions_zhizhi": {
+        "417": [
+          373,
+          "下"
+        ],
+        "UW": 751,
+        "NCL": 773
+      }
+    },
+    {
+      "key": "辛卯3",
+      "locator": {
+        "j_title": 94,
+        "j": 94,
+        "g": 27,
+        "g_quarter": "上左",
+        "cell": "右下"
+      },
+      "main": {
+        "J": "丑亥酉",
+        "G": "丑亥酉",
+        "NCL": "亥酉未",
+        "UW": "亥酉未",
+        "417": "亥酉未"
+      },
+      "marks": "NCL解文另列三传。",
+      "secondary": "丑亥酉",
+      "reading": "EXPLICIT_ALTERNATIVE_SEQUENCE",
+      "source_of_secondary": "NCL412左。UW457左、417第228上同句位置直入断曰。",
+      "initial_candidates": "丑亥",
+      "after_parity": "丑亥",
+      "ground": {
+        "丑": "卯",
+        "亥": "丑"
+      },
+      "parity_then_rank": "丑",
+      "parity_then_depth": "亥",
+      "rank_then_parity": "丑",
+      "positions_zhizhi": {
+        "417": [
+          228,
+          "上"
+        ],
+        "UW": 457,
+        "NCL": 412
+      }
+    },
+    {
+      "key": "丁亥5",
+      "locator": {
+        "j_title": 86,
+        "j": 86,
+        "g": 25,
+        "g_quarter": "上左",
+        "cell": "左中"
+      },
+      "main": {
+        "J": "未卯亥",
+        "G": "未卯亥",
+        "NCL": "卯亥未",
+        "UW": "卯亥未",
+        "417": "卯亥未"
+      },
+      "marks": "三件解文均另说取未。",
+      "secondary": "未",
+      "reading": "EXPLICIT_ALTERNATIVE_INITIAL",
+      "source_of_secondary": "NCL360右、UW412右、417第205上。六壬鑰卷三另有三字明图。",
+      "initial_candidates": "未卯",
+      "after_parity": "未卯",
+      "ground": {
+        "未": "亥",
+        "卯": "未"
+      },
+      "parity_then_rank": "未",
+      "parity_then_depth": "未卯",
+      "rank_then_parity": "未",
+      "positions_zhizhi": {
+        "417": [
+          205,
+          "上"
+        ],
+        "UW": 411,
+        "NCL": 359
+      }
+    },
+    {
+      "key": "戊辰7",
+      "locator": {
+        "j_title": 48,
+        "j": 49,
+        "g": 16,
+        "g_quarter": "上右",
+        "cell": "右上"
+      },
+      "main": {
+        "J": "巳亥巳",
+        "G": "巳亥巳",
+        "NCL": "亥巳亥",
+        "UW": "亥巳亥",
+        "417": "亥巳亥"
+      },
+      "marks": "本轮未在J49同格见明列的异传。",
+      "secondary": null,
+      "reading": "NO_RESOLUTION",
+      "source_of_secondary": "同临孟，同深，两处图均存原读。",
+      "initial_candidates": "亥巳",
+      "after_parity": "亥巳",
+      "ground": {
+        "亥": "巳",
+        "巳": "亥"
+      },
+      "parity_then_rank": "亥巳",
+      "parity_then_depth": "亥巳",
+      "rank_then_parity": "亥巳",
+      "positions_zhizhi": {
+        "417": [
+          92,
+          "上"
+        ],
+        "UW": 183,
+        "NCL": 77
+      }
+    }
+  ],
+  "annotation_controls": [
+    [
+      "甲子7",
+      41,
+      "五甲",
+      "寅申寅"
+    ],
+    [
+      "丁卯12",
+      47,
+      "五乙候读",
+      "辰巳午"
+    ],
+    [
+      "己卯9",
+      71,
+      "中格圈另添亥",
+      "未亥卯"
+    ]
+  ],
+  "alternative_proof": {
+    "丁亥5": {
+      "manual_pages": [
+        142,
+        143
+      ],
+      "manual_chart": "未卯亥",
+      "role": "另书明例"
+    },
+    "丙子12": {
+      "417": "寅辰卯",
+      "UW": "寅卯辰",
+      "NCL": "寅卯辰",
+      "uw_body": "順茹",
+      "uw_label": "退茹",
+      "earliest_form": null
+    }
+  },
+  "witness_ids": [
+    "DLR-WIT-6447",
+    "DLR-WIT-6448",
+    "DLR-WIT-6449",
+    "DLR-WIT-6450",
+    "DLR-WIT-6451",
+    "DLR-WIT-6452",
+    "DLR-WIT-6453",
+    "DLR-WIT-6454",
+    "DLR-WIT-6455",
+    "DLR-WIT-6456",
+    "DLR-WIT-6457",
+    "DLR-WIT-6458"
+  ]
+}
