@@ -1,0 +1,221 @@
+{
+  "session": 2843,
+  "date": "2026-12-28",
+  "schema": "D8-BIFA-QUOTES-R1",
+  "scans": {
+    "t10": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/c/c8/NLC892-GBZX0301010256-249529_%E5%A4%A7%E5%85%AD%E5%A3%AC%E5%A4%A7%E5%85%A8_%E5%8D%81%E4%B8%89%E5%8D%B7_%E7%AC%AC10%E5%86%8A.pdf",
+      "pages": 52,
+      "bytes": 21716995,
+      "sha256": "76c578ca91ecc96b2ade37ed2c85f20aaf131915aeafd51548e67d33bbb2bc5b"
+    },
+    "t11": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/b/b2/NLC892-GBZX0301010256-249530_%E5%A4%A7%E5%85%AD%E5%A3%AC%E5%A4%A7%E5%85%A8_%E5%8D%81%E4%B8%89%E5%8D%B7_%E7%AC%AC11%E5%86%8A.pdf",
+      "pages": 45,
+      "bytes": 18767625,
+      "sha256": "b2d4aa666b865ee2b778bd8e99d820ad399d79247dc51595817c90065a82ce20"
+    },
+    "ia74": {
+      "source": "https://archive.org/download/06054174.cn/06054174.cn.pdf",
+      "pages": 148,
+      "bytes": 4935577,
+      "sha256": "69ae75b378e3588a9ed4925407d1cb8ab06be51915dc247b637aff4c4f52e551"
+    },
+    "ia75": {
+      "source": "https://archive.org/download/06054175.cn/06054175.cn.pdf",
+      "pages": 152,
+      "bytes": 5325007,
+      "sha256": "bc0d55e5255552ddf8d56a3ea60702cc5788fddb13d1e46f38f6f4e3fa458915"
+    },
+    "ia76": {
+      "source": "https://archive.org/download/06054176.cn/06054176.cn.pdf",
+      "pages": 132,
+      "bytes": 4497262,
+      "sha256": "11c28de2c32368cde01271fc02635dd28925262747323486e43199b6bcc86016"
+    },
+    "c10": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/6/69/CNTS-00047981958_10_%E5%85%AD%E5%A3%AC%E5%A4%A7%E5%85%A8.pdf",
+      "pages": 111,
+      "bytes": 18697056,
+      "sha256": "82a42c1875ca0be15ce20c32e36eb924b81c7dc1a41eab5803aca158da5ea92b"
+    },
+    "yuan": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/7/73/NLC416-12jh005312-44906_%E5%A4%A7%E5%85%AD%E5%A3%AC%E6%8E%A2%E5%8E%9F.pdf",
+      "pages": 188,
+      "bytes": 5550653,
+      "sha256": "22c35211a3de8f772ae5af037f9e4f3e68fa2ff113d3a574d2b10dc48cb408f8"
+    }
+  },
+  "fields": {
+    "charts": "天津本眉图。横列逐行自右向左。上下神分列。sequence 校读见 note，consistent 只核盘差。",
+    "quotes": "克尅合写克。verse_pages 先四库题本卷九、后天津第10册。heading_pages 同序，末两位号或册号/幅。"
+  },
+  "old_use": {
+    "source": "析义丙子第六局解末",
+    "sequence": "寅酉辰",
+    "not_attested_as_explicit_sequence_in": "所核大全毕法第九十三法"
+  },
+  "quotes": [
+    {
+      "article": 32,
+      "xiyi": "三傳互克衆人欺",
+      "verse": "三傳互克衆人欺",
+      "heading": "三傳互克衆人欺",
+      "verse_pages": [
+        5,
+        2
+      ],
+      "heading_pages": [
+        "75/105–106",
+        "10/36"
+      ]
+    },
+    {
+      "article": 63,
+      "xiyi": "支干全傷防兩損",
+      "verse": "彼此全傷防兩損",
+      "heading": "彼此全傷防兩損",
+      "verse_pages": [
+        7,
+        3
+      ],
+      "heading_pages": [
+        "76/25–26",
+        "11/9"
+      ]
+    },
+    {
+      "article": 76,
+      "xiyi": "彼此猜忌害相隨",
+      "verse": "彼此猜忌害相隨",
+      "heading": "彼此猜忌禍相隨",
+      "verse_pages": [
+        8,
+        3
+      ],
+      "heading_pages": [
+        "76/65–66",
+        "11/22"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "scan": "t10",
+      "page": 15,
+      "position": "右半右起首个清楚的丙子框",
+      "article": 11,
+      "key": "丙子6",
+      "sequence": "子未寅",
+      "upper": "子未未寅",
+      "lower": "丙子子未",
+      "consistent": true,
+      "note": ""
+    },
+    {
+      "scan": "t10",
+      "page": 35,
+      "position": "右极",
+      "article": 30,
+      "key": "甲辰5",
+      "sequence": "戌午寅",
+      "upper": "戌午子申",
+      "lower": "甲戌辰子",
+      "consistent": true,
+      "note": ""
+    },
+    {
+      "scan": "t10",
+      "page": 36,
+      "position": "左极",
+      "article": 32,
+      "key": "丙子6",
+      "sequence": "子未寅",
+      "upper": "丑午未寅",
+      "lower": "丙丑子未",
+      "consistent": false,
+      "note": "原样保留。四位移8、5、7、7，不填为十一法之图。"
+    },
+    {
+      "scan": "t11",
+      "page": 31,
+      "position": "右半",
+      "article": 86,
+      "key": "己酉8",
+      "sequence": "未子巳",
+      "upper": "子巳寅未",
+      "lower": "己子酉寅",
+      "consistent": true,
+      "note": ""
+    },
+    {
+      "scan": "t11",
+      "page": 35,
+      "position": "左极",
+      "article": 91,
+      "key": "戊辰6",
+      "sequence": "子未寅",
+      "upper": "子未亥午",
+      "lower": "戊子辰亥",
+      "consistent": true,
+      "note": "中传形近示，据同框未子和末寅加未校读。"
+    },
+    {
+      "scan": "t11",
+      "page": 36,
+      "position": "左极",
+      "article": 93,
+      "key": "甲戌11",
+      "sequence": "辰午申",
+      "upper": "辰午子寅",
+      "lower": "甲辰戌子",
+      "consistent": true,
+      "note": "文中非辰加寅。"
+    },
+    {
+      "scan": "t11",
+      "page": 37,
+      "position": "右一",
+      "article": 93,
+      "key": "庚辰6",
+      "sequence": "午丑申",
+      "upper": "卯戌亥午",
+      "lower": "庚卯辰亥",
+      "consistent": true,
+      "note": ""
+    },
+    {
+      "scan": "t11",
+      "page": 37,
+      "position": "右二",
+      "article": 93,
+      "key": "庚子3",
+      "sequence": "午辰寅",
+      "upper": "午辰戌申",
+      "lower": "庚午子戌",
+      "consistent": true,
+      "note": ""
+    }
+  ],
+  "witness_ids": [
+    "DLR-WIT-6508",
+    "DLR-WIT-6509",
+    "DLR-WIT-6510",
+    "DLR-WIT-6511",
+    "DLR-WIT-6512",
+    "DLR-WIT-6513",
+    "DLR-WIT-6514",
+    "DLR-WIT-6515",
+    "DLR-WIT-6516",
+    "DLR-WIT-6517",
+    "DLR-WIT-6518",
+    "DLR-WIT-6519",
+    "DLR-WIT-6520",
+    "DLR-WIT-6521",
+    "DLR-WIT-6522",
+    "DLR-WIT-6523",
+    "DLR-WIT-6524",
+    "DLR-WIT-6525",
+    "DLR-WIT-6526"
+  ]
+}
