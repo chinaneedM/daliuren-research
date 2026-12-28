@@ -1,0 +1,239 @@
+{
+  "session": 2862,
+  "date": "2026-12-28",
+  "column_order": [
+    "hour",
+    "printed_roles",
+    "printed_generals",
+    "four_generals"
+  ],
+  "columns": {
+    "G1925-V4-OFF-07": [
+      "卯",
+      "比財印",
+      "貴勾常",
+      "貴勾青玄"
+    ],
+    "G1925-V4-OFF-17": [
+      "卯",
+      "鬼子父",
+      "蛇常六",
+      "蛇常陰青"
+    ],
+    "G1925-V4-D16-C08": [
+      "午",
+      "財官父",
+      "六貴玄",
+      "六貴朱后"
+    ],
+    "G1925-V4-D16-C13": [
+      "酉",
+      "兄子印",
+      "常后虎",
+      "后常虎勾"
+    ]
+  },
+  "results": {
+    "G1925-V4-OFF-07": {
+      "key": "辛巳5",
+      "general": "亥",
+      "noble": "午",
+      "seat": "戌",
+      "lessons": [
+        "午辛",
+        "寅午",
+        "丑巳",
+        "酉丑"
+      ],
+      "upper_generals": "貴勾青玄",
+      "from_print": {
+        "upper": "子寅戌",
+        "generals": "空勾常",
+        "role": "子財印",
+        "hidden": "丙戊甲"
+      },
+      "inferred": {
+        "upper": "午寅戌",
+        "generals": "貴勾常",
+        "role": "官財印",
+        "hidden": "壬戊甲"
+      },
+      "if_keep_branch": [
+        "亲1",
+        "将1"
+      ],
+      "if_replayed": [
+        "亲1",
+        "支1"
+      ]
+    },
+    "G1925-V4-OFF-17": {
+      "key": "丙寅6",
+      "general": "戌",
+      "noble": "亥",
+      "seat": "辰",
+      "lessons": [
+        "子丙",
+        "未子",
+        "酉寅",
+        "辰酉"
+      ],
+      "upper_generals": "蛇常陰青",
+      "from_print": {
+        "upper": "午未寅",
+        "generals": "虎常六",
+        "role": "兄子印",
+        "hidden": "庚辛丙"
+      },
+      "inferred": {
+        "upper": "子未寅",
+        "generals": "蛇常六",
+        "role": "官子印",
+        "hidden": "甲辛丙"
+      },
+      "if_keep_branch": [
+        "亲1",
+        "将1"
+      ],
+      "if_replayed": [
+        "支1"
+      ]
+    },
+    "G1925-V4-D16-C08": {
+      "key": "丙午10",
+      "general": "酉",
+      "noble": "亥",
+      "seat": "申",
+      "lessons": [
+        "申丙",
+        "亥申",
+        "酉午",
+        "子酉"
+      ],
+      "upper_generals": "六貴朱后",
+      "from_print": {
+        "upper": "亥申寅",
+        "generals": "貴六玄",
+        "role": "官財印",
+        "hidden": "辛戊□"
+      },
+      "inferred": {
+        "upper": "申亥寅",
+        "generals": "六貴玄",
+        "role": "財官印",
+        "hidden": "戊辛□"
+      },
+      "if_keep_branch": [
+        "亲1",
+        "亲2",
+        "将1",
+        "将2"
+      ],
+      "if_replayed": [
+        "支1",
+        "支2"
+      ]
+    },
+    "G1925-V4-D16-C13": {
+      "key": "丁亥10",
+      "general": "子",
+      "noble": "酉",
+      "seat": "午",
+      "lessons": [
+        "戌丁",
+        "丑戌",
+        "寅亥",
+        "巳寅"
+      ],
+      "upper_generals": "后常虎勾",
+      "from_print": {
+        "upper": "丑戌寅",
+        "generals": "常后虎",
+        "role": "子子印",
+        "hidden": "己丙庚"
+      },
+      "inferred": {
+        "upper": "午戌寅",
+        "generals": "六后虎",
+        "role": "兄子印",
+        "hidden": "□丙庚"
+      },
+      "if_keep_branch": [
+        "亲1"
+      ],
+      "if_replayed": [
+        "将1",
+        "支1"
+      ]
+    }
+  },
+  "parallel": {
+    "zn": [
+      151,
+      158,
+      203,
+      207
+    ],
+    "cui": [
+      [
+        247,
+        248
+      ],
+      null,
+      [
+        287,
+        288
+      ],
+      [
+        296,
+        297
+      ]
+    ],
+    "g": [
+      222,
+      null,
+      240,
+      244
+    ],
+    "ncl": [
+      266,
+      45,
+      648,
+      364
+    ],
+    "uw": [
+      338,
+      158,
+      646,
+      416
+    ],
+    "417": [
+      169,
+      79,
+      321,
+      207
+    ],
+    "j": [
+      74,
+      44,
+      125,
+      87
+    ]
+  },
+  "witness_ids": [
+    "DLR-WIT-6748",
+    "DLR-WIT-6749",
+    "DLR-WIT-6750",
+    "DLR-WIT-6751",
+    "DLR-WIT-6752",
+    "DLR-WIT-6753",
+    "DLR-WIT-6754",
+    "DLR-WIT-6755",
+    "DLR-WIT-6756",
+    "DLR-WIT-6757",
+    "DLR-WIT-6758",
+    "DLR-WIT-6759",
+    "DLR-WIT-6760",
+    "DLR-WIT-6761"
+  ]
+}
