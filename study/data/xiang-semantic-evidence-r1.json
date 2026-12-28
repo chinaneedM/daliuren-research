@@ -1,0 +1,491 @@
+{
+  "schema": "CROSS-SYSTEM-XIANG-SEMANTIC-EVIDENCE-R1",
+  "date": "2026-12-29",
+  "base_head": "e71783a073e565ebd8af368dde29259e7266d9e5",
+  "scope": "PURPOSIVE_TEXTUAL_SAMPLE_NOT_EXHAUSTIVE_CORPUS",
+  "sources": {
+    "lex": {
+      "title": "香港中文大学 汉语多功能字库·象",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E8%B1%A1",
+      "grade": "SCHOLARLY_LEXICON",
+      "limit": "字库释义；未独立核甲骨、金文拓片或合集10222。"
+    },
+    "like": {
+      "title": "香港中文大学 汉语多功能字库·像",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%83%8F",
+      "grade": "SCHOLARLY_LEXICON",
+      "limit": "字义、反切及用例；不以同音直接断同义。"
+    },
+    "han": {
+      "title": "韩非子·解老",
+      "url": "https://zh.wikisource.org/zh-hans/韓非子/解老",
+      "grade": "PUBLIC_TRANSCRIPTION",
+      "limit": "古人字义解释及道论，不是现代字源证明。"
+    },
+    "guan": {
+      "title": "管子·七法（四部丛刊本卷二电子录文）",
+      "url": "https://zh.wikisource.org/zh-hans/管子_(四部丛刊本)/卷第二",
+      "grade": "PUBLIC_TRANSCRIPTION",
+      "limit": "本书层累成书；不将该篇精确定为管仲时代或易学源头。"
+    },
+    "xu": {
+      "title": "易传·系辞上",
+      "url": "https://zh.wikisource.org/w/index.php?title=易傳/繫辭上&oldid=2611140",
+      "grade": "PUBLIC_TRANSCRIPTION",
+      "limit": "网页分章及字形；未核传世诸本、帛书及楚简对应。"
+    },
+    "xd": {
+      "title": "易传·系辞下",
+      "url": "https://zh.wikisource.org/wiki/周易/繫辭下",
+      "grade": "PUBLIC_TRANSCRIPTION",
+      "limit": "同上；不确定作者、具体成书年。"
+    },
+    "kong": {
+      "title": "周易正义·系辞下第二章",
+      "url": "https://zh.wikisource.org/wiki/周易正義/08.2",
+      "grade": "PUBLIC_TRANSCRIPTION",
+      "limit": "唐疏辨韩氏名义与爻画制器；不能反投原始八卦生成。"
+    },
+    "wang": {
+      "title": "周易略例·明象（四部丛刊录文）",
+      "url": "https://www.shidianguji.com/book/SBCK001/chapter/1j66mqi8b3mm4_17",
+      "grade": "PUBLIC_TRANSCRIPTION",
+      "limit": "王弼解释学，非占验统计；异本待校。"
+    },
+    "mo": {
+      "title": "墨子·小取",
+      "url": "https://zh.wikisource.org/w/index.php?title=墨子/小取&oldid=2637047",
+      "grade": "PUBLIC_TRANSCRIPTION",
+      "limit": "名辩与类推限制，不能据此断易学直接师承。"
+    },
+    "xun": {
+      "title": "荀子·正名",
+      "url": "https://zh.wikisource.org/zh-hans/荀子/正名篇",
+      "grade": "PUBLIC_TRANSCRIPTION",
+      "limit": "名实和命名约定；与易学符号的关系为比较研究。"
+    },
+    "mh": {
+      "title": "梅花易数·卷二",
+      "url": "https://zh.wikisource.org/zh-hans/梅花易數/卷二",
+      "grade": "PUBLIC_TRANSCRIPTION",
+      "limit": "作者、成书年代和原刻未在本轮裁定；引L185–211，非实占效验。"
+    },
+    "mh2": {
+      "title": "梅花易数·卷二体用生克篇之一（WUGUO）",
+      "url": "https://wuguo.org/read/751/33108",
+      "grade": "PUBLIC_TRANSCRIPTION",
+      "limit": "另一载体复见饮食、冬雷段；不计独立原刻。"
+    },
+    "dlr": {
+      "title": "六壬大全·卷二",
+      "url": "https://zh.wikisource.org/zh-hans/六壬大全/2",
+      "grade": "PUBLIC_TRANSCRIPTION",
+      "limit": "L292–309、332–341、358–375、401–404；不等于直接原刻。"
+    },
+    "dlr2": {
+      "title": "六壬大全卷二第25叶正面（ManticArts电子录文）",
+      "url": "https://www.manticarts.com/texts/KR3g0031/002?page=4",
+      "grade": "PUBLIC_TRANSCRIPTION",
+      "limit": "另一数字载体复见雷雨次序；本轮未目验其原叶。"
+    },
+    "sd": {
+      "title": "景祐六壬神定经及其他一种（丛书集成初编补印本）",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/NLC511-023031404036960-39139_%E6%99%AF%E7%A5%90%E5%85%AD%E7%8E%8B%E7%A5%9E%E5%AE%9A%E7%B6%93%E5%8F%8A%E5%85%B6%E4%BB%96%E4%B8%80%E7%A8%AE.pdf#page=46",
+      "grade": "DIRECT_FACSIMILE",
+      "limit": "实际截图零基45/PDF46，右侧丑条。现代排印补本，非宋原刻。"
+    },
+    "jk": {
+      "title": "大六壬金櫃經（识典电子录文）",
+      "url": "https://www.shidianguji.com/zh/book/NGJ892412000001553224873/chapter/1lqji6a92sxs6",
+      "grade": "SEARCH_EXCERPT",
+      "limit": "检索摘要，未重开全页或原叶，不定版本谱系。"
+    },
+    "met": {
+      "title": "美国国家气象局 Flagstaff Severe Weather",
+      "url": "https://www.weather.gov/fgz/SevereWeather",
+      "grade": "OFFICIAL_SCIENCE_WEBPAGE",
+      "limit": "网页关于冬季雷暴存在的说明；不证明任何卦象天气预测。"
+    },
+    "lin": {
+      "title": "林忠军《象思维:观象比类的符号思维——以〈易传〉为视角》",
+      "url": "https://xsyk.cbpt.cnki.net/portal/journal/portal/client/paper/7827de7d1282c3c07630fa09a299c549",
+      "grade": "ACADEMIC_ABSTRACT",
+      "limit": "《学术月刊》2026年第2期31–40页，DOI 10.19862/j.cnki.xsyk.001243；仅读元数据和摘要。"
+    },
+    "huang": {
+      "title": "黄玉顺、杨晓伟《拟象思维：《周易》“归纳—演绎”的类比特质》",
+      "url": "https://www.mzyjy.cn/index.php/cms/item-view-id-4299.shtml",
+      "grade": "ACADEMIC_WEB_TEXT",
+      "limit": "孟子研究院2025-12-15转载；本轮核有关取象、抽象、比类段，非占验研究。"
+    }
+  },
+  "rows": [
+    {
+      "id": "X01",
+      "source": "lex",
+      "locator": "字库形义通解",
+      "anchor": "大象",
+      "role": "实体/字源",
+      "analysis": "本义为动物，图形为侧面大象；不能由字形推出全部术数。"
+    },
+    {
+      "id": "X02",
+      "source": "like",
+      "locator": "字库形义通解",
+      "anchor": "像",
+      "role": "模拟/相似",
+      "analysis": "像与象的义项交叠，不能按现代正字分工倒推古语。"
+    },
+    {
+      "id": "X03",
+      "source": "han",
+      "locator": "解老",
+      "anchor": "象骨与意想",
+      "role": "重构/推知",
+      "analysis": "以部分可见材料想象对象；韩非的解释不是现代字源证明。"
+    },
+    {
+      "id": "X04",
+      "source": "guan",
+      "locator": "七法，卷2 L149附近",
+      "anchor": "义名时似类比状",
+      "role": "分类/比较",
+      "analysis": "在论材审用的语境中使用，不是七项预测算法。"
+    },
+    {
+      "id": "X05",
+      "source": "xu",
+      "locator": "第一章 L141",
+      "anchor": "在天成象",
+      "role": "显现/征候",
+      "analysis": "自然象与地之形相对；不等同卦画。"
+    },
+    {
+      "id": "X06",
+      "source": "xu",
+      "locator": "第二章 L147",
+      "anchor": "设卦观象",
+      "role": "符号/解读",
+      "analysis": "对象为已设卦；同一观字可观自然或观符号。"
+    },
+    {
+      "id": "X07",
+      "source": "xu",
+      "locator": "第二章 L147",
+      "anchor": "失得之象",
+      "role": "关系/表达",
+      "analysis": "吉凶、得失之关系是该文论述，不提供独立预测证据。"
+    },
+    {
+      "id": "X08",
+      "source": "xu",
+      "locator": "第八、十二章 L180/225",
+      "anchor": "象其物宜",
+      "role": "模拟/相似",
+      "analysis": "前面的象是动词，后一个象是名词；重复段只计一个主题用例。"
+    },
+    {
+      "id": "X09",
+      "source": "xu",
+      "locator": "第九章 L196",
+      "anchor": "揲四以象四时",
+      "role": "符号/约定",
+      "analysis": "数操作用于象征四时；不是四时与揲蓍之间存在物理因果的证据。"
+    },
+    {
+      "id": "X10",
+      "source": "xu",
+      "locator": "第十章 L203",
+      "anchor": "制器尚象",
+      "role": "应用/仿效",
+      "analysis": "制器与占在同一列举中分开，不把取象一词局限于预测。"
+    },
+    {
+      "id": "X11",
+      "source": "xu",
+      "locator": "第十章 L205",
+      "anchor": "极数定象",
+      "role": "数与符号",
+      "analysis": "原文主张数与象相关；两者的自然机制尚未验证。"
+    },
+    {
+      "id": "X12",
+      "source": "xu",
+      "locator": "第十一章 L216",
+      "anchor": "见乃谓象",
+      "role": "显现/征候",
+      "analysis": "见可读如现；何种显现及与器的关系需按上下文解释。"
+    },
+    {
+      "id": "X13",
+      "source": "xu",
+      "locator": "第十一章 L216",
+      "anchor": "天垂象、圣人象之",
+      "role": "显现与模拟",
+      "analysis": "同句前象为自然征象，后象为仿效动作。"
+    },
+    {
+      "id": "X14",
+      "source": "xu",
+      "locator": "第十二章 L223",
+      "anchor": "立象尽意",
+      "role": "符号/表达",
+      "analysis": "从意到表示，而不是由符号唯一反推出事实。"
+    },
+    {
+      "id": "X15",
+      "source": "xd",
+      "locator": "第一章 L136",
+      "anchor": "八卦成列",
+      "role": "符号/结构",
+      "analysis": "象是卦画组织产生的结构，不只是动物名。"
+    },
+    {
+      "id": "X16",
+      "source": "xd",
+      "locator": "第一章 L136",
+      "anchor": "象也者像此者也",
+      "role": "模拟/相似",
+      "analysis": "像/象义项互释；异文字形另校。"
+    },
+    {
+      "id": "X17",
+      "source": "xd",
+      "locator": "第二章 L141",
+      "anchor": "观象于天、近取远取",
+      "role": "观测/归类",
+      "analysis": "观测材料到八卦及比类的思想叙事，不是经考古证实的创造过程。"
+    },
+    {
+      "id": "X18",
+      "source": "xd",
+      "locator": "第五章 L184",
+      "anchor": "称名小、取类大",
+      "role": "分类/比较",
+      "analysis": "少数表达可指向多个类属，不意味着每次占断可无限扩展。"
+    },
+    {
+      "id": "X19",
+      "source": "kong",
+      "locator": "08.2 罔罟取诸离疏",
+      "anchor": "取象不取名",
+      "role": "解释竞争",
+      "analysis": "孔疏辨爻画形态与离丽名义两种解释；不能合成一个已证原法。"
+    },
+    {
+      "id": "X20",
+      "source": "wang",
+      "locator": "明象 L8",
+      "anchor": "象生于意、触类",
+      "role": "符号/表达",
+      "analysis": "释义时可以不同表征表达同一义；仍需检验适用条件。"
+    },
+    {
+      "id": "X21",
+      "source": "mo",
+      "locator": "小取 L119–138",
+      "anchor": "以类取；所以然不必同",
+      "role": "类推边界",
+      "analysis": "同类或同一结果不能保证同一原因；类比有适用限。"
+    },
+    {
+      "id": "X22",
+      "source": "xun",
+      "locator": "正名",
+      "anchor": "同异；名无固宜",
+      "role": "符号/约定",
+      "analysis": "名称与对象的对应可带约定性，不等于其性质天然唯一。"
+    },
+    {
+      "id": "X23",
+      "source": "mh",
+      "locator": "心易占卜玄机 L185",
+      "anchor": "假像显义",
+      "role": "符号/表达",
+      "analysis": "同卦不必重复同一叙事；作者及文本形成未裁定。"
+    },
+    {
+      "id": "X24",
+      "source": "mh",
+      "locator": "占卜论理诀 L202",
+      "anchor": "龙取鲤鱼、冬雷",
+      "role": "情境筛选",
+      "analysis": "历史取法规则；食物域只能排除部分候选，冬雷不应硬排除。"
+    },
+    {
+      "id": "X25",
+      "source": "mh",
+      "locator": "卦断遗论 L211",
+      "anchor": "体用例外",
+      "role": "规则冲突",
+      "analysis": "记录西林寺比和而不吉等作者解释；不视为独立命中或例外证明。"
+    },
+    {
+      "id": "X26",
+      "source": "dlr",
+      "locator": "天罡辰 L309",
+      "anchor": "春夏龙秋冬鱼；旦龙暮鱼",
+      "role": "情境筛选",
+      "analysis": "两个条件在2/4组合发生冲突；季节、旦暮优先级未知。"
+    },
+    {
+      "id": "X27",
+      "source": "dlr",
+      "locator": "太冲卯 L332",
+      "anchor": "水船土车",
+      "role": "情境筛选",
+      "analysis": "同一卯象随条件换候选；见水/见土参照位尚需校。"
+    },
+    {
+      "id": "X28",
+      "source": "dlr",
+      "locator": "大吉丑 L370",
+      "anchor": "丑卯与卯丑雨雷",
+      "role": "有序关系",
+      "analysis": "保留加临方向而不是无序集合；不能确立预测效验。"
+    },
+    {
+      "id": "X29",
+      "source": "sd",
+      "locator": "PDF46（零基45）右侧丑条",
+      "anchor": "卯加丑为先雨后雷",
+      "role": "版本冲突",
+      "analysis": "实际见排印页；与大全卯加丑雷后雨不一致。前句春夏雷雨旁有一云先雨后雷；原图定位保留。"
+    },
+    {
+      "id": "X30",
+      "source": "jk",
+      "locator": "检索段丑条",
+      "anchor": "卯加丑先雷后雨",
+      "role": "版本冲突",
+      "analysis": "检索摘要与大全方向相容；未核原刻，不能以多数票裁读。"
+    }
+  ],
+  "formal_checks": {
+    "season_period": [
+      {
+        "season": "春夏",
+        "period": "旦",
+        "season_rule": "龙",
+        "period_rule": "龙",
+        "intersection": [
+          "龙"
+        ],
+        "union": [
+          "龙"
+        ],
+        "status": "AGREE"
+      },
+      {
+        "season": "春夏",
+        "period": "暮",
+        "season_rule": "龙",
+        "period_rule": "鱼",
+        "intersection": [],
+        "union": [
+          "龙",
+          "鱼"
+        ],
+        "status": "CONFLICT_UNRESOLVED"
+      },
+      {
+        "season": "秋冬",
+        "period": "旦",
+        "season_rule": "鱼",
+        "period_rule": "龙",
+        "intersection": [],
+        "union": [
+          "鱼",
+          "龙"
+        ],
+        "status": "CONFLICT_UNRESOLVED"
+      },
+      {
+        "season": "秋冬",
+        "period": "暮",
+        "season_rule": "鱼",
+        "period_rule": "鱼",
+        "intersection": [
+          "鱼"
+        ],
+        "union": [
+          "鱼"
+        ],
+        "status": "AGREE"
+      }
+    ],
+    "food_filter": {
+      "scope": "ILLUSTRATIVE_ASSUMPTIONS_NOT_HISTORICAL_CASE",
+      "candidates": [
+        {
+          "name": "龙",
+          "in_defined_menu_domain": false
+        },
+        {
+          "name": "鲤鱼",
+          "in_defined_menu_domain": true
+        },
+        {
+          "name": "其他鱼类",
+          "in_defined_menu_domain": true
+        }
+      ],
+      "remaining": [
+        "鲤鱼",
+        "其他鱼类"
+      ],
+      "selection": "UNDERDETERMINED"
+    },
+    "ordered_variants": [
+      {
+        "source": "dlr",
+        "upper": "丑",
+        "lower": "卯",
+        "reported_order": "雨→雷",
+        "condition": "原段未明额外季节"
+      },
+      {
+        "source": "dlr",
+        "upper": "卯",
+        "lower": "丑",
+        "reported_order": "雷→雨",
+        "condition": "原段未明额外季节"
+      },
+      {
+        "source": "sd",
+        "upper": "丑",
+        "lower": "卯",
+        "reported_order": "雷雨（未定先后）",
+        "condition": "春夏；一云先雨后雷"
+      },
+      {
+        "source": "sd",
+        "upper": "卯",
+        "lower": "丑",
+        "reported_order": "雨→雷",
+        "condition": "原图此句未重复明列春夏"
+      },
+      {
+        "source": "jk",
+        "upper": "丑",
+        "lower": "卯",
+        "reported_order": "雨雷（未强释为先后）",
+        "condition": "春夏"
+      },
+      {
+        "source": "jk",
+        "upper": "卯",
+        "lower": "丑",
+        "reported_order": "雷→雨",
+        "condition": "检索摘要"
+      }
+    ],
+    "non_identifiability": "同一符号对应至少两候选且输入无新增区分信息时，不得宣称唯一解。"
+  },
+  "limits": [
+    "行号定位用于本次数字文本，不是古籍页码；原文短锚点部分用现代概括",
+    "30条为有意选取的主题用例，不是全书词频或30个独立文献/事件",
+    "唯一实际核图为神定经目标PDF46；其余源按各自等级",
+    "无预测效验，未修改生产代码或其他项目仓库"
+  ]
+}
