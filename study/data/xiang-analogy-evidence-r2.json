@@ -1,0 +1,501 @@
+{
+  "schema": "CROSS-SYSTEM-XIANG-ANALOGY-EVIDENCE-R2",
+  "date": "2026-12-29",
+  "base_head": "bd33d6131639b1a5751af7ef56f77c309652ea34",
+  "prior_blob": "1ffbf8ca1e9799a0acf69c2763d2e7dce8c39fb7",
+  "scope": "PURPOSIVE_PHILOLOGY_AND_SYNTHETIC_LOGIC_NOT_PREDICTION_VALIDATION",
+  "sources": {
+    "xiang": {
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E8%B1%A1",
+      "locator": "L163–182",
+      "grade": "LEXICOGRAPHIC_SECONDARY",
+      "limits": "仅字库解说，未目验甲骨合集10222及郭店老子丙4原简。"
+    },
+    "like": {
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%83%8F",
+      "locator": "L156–173",
+      "grade": "LEXICOGRAPHIC_SECONDARY",
+      "limits": "字库所引系辞像字仅一录文；不裁早期通假先后。"
+    },
+    "shape": {
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%BD%A2",
+      "locator": "L158–173",
+      "grade": "LEXICOGRAPHIC_SECONDARY",
+      "limits": "古文字形/刑对应为字库研究解释，不自行概括为所有刑皆形。"
+    },
+    "kind": {
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E9%A1%9E",
+      "locator": "廣韻及形義通解",
+      "grade": "LEXICOGRAPHIC_SECONDARY",
+      "limits": "类别、法式等义并存；未独立核早期原字形。"
+    },
+    "compare": {
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E6%AF%94",
+      "locator": "廣韻及形義通解",
+      "grade": "LEXICOGRAPHIC_SECONDARY",
+      "limits": "甲金文构形与辅助/通妣用例分开；未直接核拓片。"
+    },
+    "model": {
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E6%93%AC",
+      "locator": "L156–176",
+      "grade": "LEXICOGRAPHIC_SECONDARY",
+      "limits": "拟度、比拟、效法等不同义项。"
+    },
+    "meaning": {
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E7%BE%A9",
+      "locator": "L163–180",
+      "grade": "LEXICOGRAPHIC_SECONDARY",
+      "limits": "初义竞争解释，未独立核沇儿钟、训匜原铭。"
+    },
+    "guodian": {
+      "url": "https://zh.wikisource.org/zh-hant/郭店楚墓竹簡",
+      "locator": "五行 经1、经3",
+      "grade": "DIGITAL_TRANSCRIPTION",
+      "limits": "今字整理录文，不代表直接核原简字形；五行是德目语境，不与五材同一。"
+    },
+    "guan": {
+      "url": "https://ctext.org/wiki.pl?chapter=578085&if=gb",
+      "locator": "卷第二 七法第六 第2条",
+      "grade": "DIGITAL_TRANSCRIPTION",
+      "limits": "正文与夹注并列，层累成书；注解释不归原作者。"
+    },
+    "xun": {
+      "url": "https://zh.wikisource.org/zh-hans/荀子/正名篇",
+      "locator": "L116–128",
+      "grade": "DIGITAL_TRANSCRIPTION",
+      "limits": "命名、感官及认识论语境，不是术数预测规则。"
+    },
+    "mo": {
+      "url": "https://zh.wikisource.org/wiki/墨子/小取",
+      "locator": "L115–145",
+      "grade": "DIGITAL_TRANSCRIPTION",
+      "limits": "古代论辩用例含伦理争论，只取形式例，不能以现代逻辑取代全篇训诂。"
+    },
+    "mo_alt": {
+      "url": "https://zh.wikisource.org/wiki/墨子閒詁/卷十一",
+      "locator": "小取第四十五",
+      "grade": "DIGITAL_TRANSCRIPTION",
+      "limits": "另一校注系统录文；未校早期实物，异文不静默合并。"
+    },
+    "yi": {
+      "url": "https://zh.wikisource.org/zh-hans/周易正義/07.06",
+      "locator": "L113–125",
+      "grade": "DIGITAL_TRANSCRIPTION",
+      "limits": "经传与孔疏分层；物宜与名实约定不可直接等同。"
+    },
+    "shuo": {
+      "url": "https://zh.wikisource.org/zh-hans/周易註_(四庫全書本)/卷09",
+      "locator": "说卦广象，震、坎条",
+      "grade": "INDEX_TEXT",
+      "limits": "检索正文，非原刻。"
+    },
+    "kong_horse": {
+      "url": "https://ctext.org/wiki.pl?chapter=376814&if=gb&remap=gb",
+      "locator": "第24条说卦震象",
+      "grade": "SEARCH_SNIPPET",
+      "limits": "搜索结果有全文段，直接开页失败，另见中华文库录文，不提升为直接原叶。"
+    },
+    "yu": {
+      "url": "https://www.shidianguji.com/book/SK0063/chapter/1lxf5ubztih4i",
+      "locator": "L7–11",
+      "grade": "DIGITAL_TRANSCRIPTION",
+      "limits": "俞琰解释及转引《尔雅》；馆目年代为元，非先秦解释的直接证据。"
+    },
+    "cai": {
+      "url": "https://www.shidianguji.com/book/HY2241/chapter/1kpdavv2sq87g",
+      "locator": "L340–399",
+      "grade": "DIGITAL_TRANSCRIPTION",
+      "limits": "明蔡清及其转引诸家；馵数字字形作𮩴，原叶未核，保留录文。"
+    },
+    "kangxi": {
+      "url": "https://ctext.org/kangxi-zidian/187/3/zh",
+      "locator": "马部 馵",
+      "grade": "INDEX_TEXT",
+      "limits": "清字典汇集左后足白与悬足等，未重开《玉篇》《尔雅》各底本。"
+    },
+    "gui": {
+      "url": "https://ctext.org/wiki.pl?chapter=620432&if=en",
+      "locator": "《札朴·温经·馵》",
+      "grade": "SEARCH_SNIPPET",
+      "limits": "桂馥转述马融、虞翻不同解释，未核二者原始载体，不当作汉代原本目验。"
+    }
+  },
+  "rows": [
+    {
+      "id": "X2-01",
+      "source": "xiang",
+      "term": "象",
+      "role": "动物名/表征",
+      "anchor": "大象构形",
+      "limit": "同字历史义域不同，不由字形推出术数定律。"
+    },
+    {
+      "id": "X2-02",
+      "source": "like",
+      "term": "像",
+      "role": "仿效/相似",
+      "anchor": "系辞像此",
+      "limit": "象像在字库所录广韵同徐两切；不得用今字形机械分工。"
+    },
+    {
+      "id": "X2-03",
+      "source": "shape",
+      "term": "形",
+      "role": "形状/形成",
+      "anchor": "在地成形",
+      "limit": "字库提示早期形/刑书写关系；未逐简认字。"
+    },
+    {
+      "id": "X2-04",
+      "source": "guodian",
+      "term": "形",
+      "role": "形成",
+      "anchor": "仁形于内",
+      "limit": "今字整理文本表德性形成，反例于形仅指外观；非原简字形确认。"
+    },
+    {
+      "id": "X2-05",
+      "source": "kind",
+      "term": "类",
+      "role": "种类",
+      "anchor": "各从其类",
+      "limit": "共同属性分组须指定属性；非自然因果。"
+    },
+    {
+      "id": "X2-06",
+      "source": "kind",
+      "term": "类",
+      "role": "法式",
+      "anchor": "无类",
+      "limit": "字库引荀子与王念孙，义域并非仅类别。"
+    },
+    {
+      "id": "X2-07",
+      "source": "compare",
+      "term": "比",
+      "role": "并列/辅助",
+      "anchor": "二人并排",
+      "limit": "构形与句中比较动作不可混为一。"
+    },
+    {
+      "id": "X2-08",
+      "source": "model",
+      "term": "拟",
+      "role": "揣度",
+      "anchor": "拟之而后言",
+      "limit": "拟度与摹仿义分开。"
+    },
+    {
+      "id": "X2-09",
+      "source": "meaning",
+      "term": "义",
+      "role": "适宜/道义",
+      "anchor": "训匜义通宜",
+      "limit": "字库引铭文，未核原器；不据同音判全部义宜互换。"
+    },
+    {
+      "id": "X2-10",
+      "source": "guan",
+      "term": "象",
+      "role": "论材审用",
+      "anchor": "义名时似类比状",
+      "limit": "治理语境中的多维依据，并非易学运算顺序。"
+    },
+    {
+      "id": "X2-11",
+      "source": "xun",
+      "term": "比",
+      "role": "感官比较",
+      "anchor": "比方之疑似",
+      "limit": "眼耳等判断维度分开，非观察准确性的统计证据。"
+    },
+    {
+      "id": "X2-12",
+      "source": "xun",
+      "term": "类",
+      "role": "命名层级",
+      "anchor": "推而共之",
+      "limit": "共同名和别名可有层级，不是同物全属性等同。"
+    },
+    {
+      "id": "X2-13",
+      "source": "xun",
+      "term": "义/宜",
+      "role": "命名约定",
+      "anchor": "约定俗成",
+      "limit": "名的指称约定不等于名所指的现实条件都任意。"
+    },
+    {
+      "id": "X2-14",
+      "source": "xun",
+      "term": "形",
+      "role": "实体与状态",
+      "anchor": "同状异所",
+      "limit": "形状相同仍可为二实；同实体可随时间变状。"
+    },
+    {
+      "id": "X2-15",
+      "source": "mo",
+      "term": "类",
+      "role": "推理许可",
+      "anchor": "以类取",
+      "limit": "依同类引申必须明确关系和谓词。"
+    },
+    {
+      "id": "X2-16",
+      "source": "mo",
+      "term": "比",
+      "role": "谓词范围",
+      "anchor": "乘白马",
+      "limit": "白马是马的子类，指定谓词可以向上推广。"
+    },
+    {
+      "id": "X2-17",
+      "source": "mo_alt",
+      "term": "类",
+      "role": "构成关系反例",
+      "anchor": "乘车非乘木",
+      "limit": "材料不是类别包含；此处只分析古人所举语言反例。"
+    },
+    {
+      "id": "X2-18",
+      "source": "mo",
+      "term": "拟/类",
+      "role": "不可过推",
+      "anchor": "其所以然不必同",
+      "limit": "同一结果未必同一成因，类似不具有普遍传递性。"
+    },
+    {
+      "id": "X2-19",
+      "source": "yi",
+      "term": "拟/象",
+      "role": "拟度与表征",
+      "anchor": "拟诸其形容",
+      "limit": "孔疏以刚柔等性质比拟，不限轮廓。"
+    },
+    {
+      "id": "X2-20",
+      "source": "yi",
+      "term": "义/宜",
+      "role": "适宜关系",
+      "anchor": "象其物宜",
+      "limit": "文本是宜，不换成义；孔疏涉及所象之性质是否合宜。"
+    },
+    {
+      "id": "X2-21",
+      "source": "shuo",
+      "term": "形/象",
+      "role": "马象多属性",
+      "anchor": "馵足",
+      "limit": "马的部位/颜色/动作可独立建模。"
+    },
+    {
+      "id": "X2-22",
+      "source": "kong_horse",
+      "term": "比/形",
+      "role": "显露特征",
+      "anchor": "动而见",
+      "limit": "唐疏取后足白并解释为运动显见；直开失败，按检索录文。"
+    },
+    {
+      "id": "X2-23",
+      "source": "yu",
+      "term": "类/比",
+      "role": "方位与颜色",
+      "anchor": "震居左",
+      "limit": "俞琰取后左足白、左右位置及另说巽白；非唯一机制。"
+    },
+    {
+      "id": "X2-24",
+      "source": "cai",
+      "term": "拟/义",
+      "role": "运动状态",
+      "anchor": "马悬足",
+      "limit": "蔡清偏取悬足动作，明确质疑旧白色解释；录文字形待原叶。"
+    },
+    {
+      "id": "X2-25",
+      "source": "cai",
+      "term": "比/类",
+      "role": "相因关系",
+      "anchor": "巽绳直因工",
+      "limit": "云峰所引相因取象涉及工具-职业关系，不是共同形状；不无限扩展。"
+    },
+    {
+      "id": "X2-26",
+      "source": "kangxi",
+      "term": "形/义",
+      "role": "辞书多义",
+      "anchor": "馵",
+      "limit": "左后白足与悬足两义；仅清汇编记录，不裁早期先后。"
+    },
+    {
+      "id": "X2-27",
+      "source": "gui",
+      "term": "义",
+      "role": "后世辨析",
+      "anchor": "馵两说",
+      "limit": "桂馥转引马融悬足及虞翻左后白足之别；检索级，不当原汉注。"
+    }
+  ],
+  "phonology": [
+    {
+      "term": "象",
+      "guangyun": "徐两",
+      "source": "xiang",
+      "scope": "MEDIEVAL_RIME_BOOK_NOT_PREQIN_PRONUNCIATION"
+    },
+    {
+      "term": "像",
+      "guangyun": "徐两",
+      "source": "like",
+      "scope": "MEDIEVAL_RIME_BOOK_NOT_PREQIN_PRONUNCIATION"
+    },
+    {
+      "term": "形",
+      "guangyun": "户经",
+      "source": "shape",
+      "scope": "MEDIEVAL_RIME_BOOK_NOT_PREQIN_PRONUNCIATION"
+    },
+    {
+      "term": "類",
+      "guangyun": "力遂",
+      "source": "kind",
+      "scope": "MEDIEVAL_RIME_BOOK_NOT_PREQIN_PRONUNCIATION"
+    },
+    {
+      "term": "比",
+      "guangyun": "房脂/卑履/毗至/必至/毗必",
+      "source": "compare",
+      "scope": "MEDIEVAL_RIME_BOOK_NOT_PREQIN_PRONUNCIATION"
+    },
+    {
+      "term": "擬",
+      "guangyun": "鱼纪",
+      "source": "model",
+      "scope": "MEDIEVAL_RIME_BOOK_NOT_PREQIN_PRONUNCIATION"
+    },
+    {
+      "term": "義",
+      "guangyun": "宜寄",
+      "source": "meaning",
+      "scope": "MEDIEVAL_RIME_BOOK_NOT_PREQIN_PRONUNCIATION"
+    }
+  ],
+  "formal_checks": {
+    "horse_cells": [
+      {
+        "white_hind_left_foot": false,
+        "lifted_foot": false,
+        "white_reading": false,
+        "motion_reading": false,
+        "comparison": "AGREE"
+      },
+      {
+        "white_hind_left_foot": false,
+        "lifted_foot": true,
+        "white_reading": false,
+        "motion_reading": true,
+        "comparison": "DISTINGUISH"
+      },
+      {
+        "white_hind_left_foot": true,
+        "lifted_foot": false,
+        "white_reading": true,
+        "motion_reading": false,
+        "comparison": "DISTINGUISH"
+      },
+      {
+        "white_hind_left_foot": true,
+        "lifted_foot": true,
+        "white_reading": true,
+        "motion_reading": true,
+        "comparison": "AGREE"
+      }
+    ],
+    "feature_objects": {
+      "A": [
+        "白"
+      ],
+      "B": [
+        "白",
+        "声响"
+      ],
+      "C": [
+        "声响"
+      ]
+    },
+    "feature_chain": {
+      "ab": [
+        "白"
+      ],
+      "bc": [
+        "声响"
+      ],
+      "ac": []
+    },
+    "relation_tests": [
+      {
+        "id": "SUBCLASS",
+        "edge": [
+          "白马",
+          "IS_A",
+          "马"
+        ],
+        "predicate": "乘某类中至少一实例",
+        "premise": true,
+        "conclusion_entailed": true,
+        "limit": "抽象子类与存在量词示例，不作所有谓词替换的普遍结论。"
+      },
+      {
+        "id": "MATERIAL",
+        "edge": [
+          "木车",
+          "MADE_OF",
+          "木材"
+        ],
+        "predicate": "乘用该类交通工具",
+        "premise": true,
+        "conclusion_entailed": false,
+        "limit": "仅物质构成不足以推出类别包含；承小取车木例。"
+      },
+      {
+        "id": "SIMILARITY_CHAIN",
+        "edge": [
+          "A",
+          "SHARES_FEATURE",
+          "B"
+        ],
+        "predicate": "与C有共同特征",
+        "premise": true,
+        "conclusion_entailed": false,
+        "limit": "显式三对象反例；AB同白、BC同声、AC无共享属性。"
+      },
+      {
+        "id": "NAME_IDENTITY",
+        "edge": [
+          "物1",
+          "SAME_SHAPE",
+          "物2"
+        ],
+        "predicate": "同一实体",
+        "premise": true,
+        "conclusion_entailed": false,
+        "limit": "同形异所可为不同实体；采用荀子正名问题作为形式参照。"
+      }
+    ],
+    "prior_r1_replay": {
+      "rows": 30,
+      "sources": 19,
+      "agree": 2,
+      "conflict": 2,
+      "food_candidates": 2
+    }
+  },
+  "limits": [
+    "全部新见证为公开录文、检索摘要或现代字库，没有新原叶；馵及形/刑具体古字待核。",
+    "七组广韵反切是中古资料，不是上古拟音；未运行上古音模型。",
+    "四格及三对象、关系类型均为人工逻辑反例，不是实占。",
+    "正式来源manifest、各项目权威导航和冻结不变；尚未全库去重。"
+  ]
+}
