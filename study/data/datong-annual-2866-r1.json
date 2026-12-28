@@ -1,0 +1,1713 @@
+{
+  "session": 2866,
+  "date": "2026-12-29",
+  "base_head": "56a17d0029440e4c39afedfb657bf2198484cda8",
+  "scope": "CONDITIONAL_FULL_YEAR_DATONG_RECONSTRUCTION_NOT_PRODUCTION",
+  "prior_sha256": "b767298eed0ec1dcbcf3fc5375503428909d8b050eabff44a20b89b64e318bcd",
+  "calendar_cases_sha256": "13087dfa9f6c7517ec705623ddafdfd4cdff8e47d2cff9478e98c7429a5b13d9",
+  "mansion_widths": [
+    [
+      "箕",
+      "9.59"
+    ],
+    [
+      "斗",
+      "23.47"
+    ],
+    [
+      "牛",
+      "6.9"
+    ],
+    [
+      "女",
+      "11.12"
+    ],
+    [
+      "虚",
+      "9.0075"
+    ],
+    [
+      "危",
+      "15.95"
+    ],
+    [
+      "室",
+      "18.32"
+    ],
+    [
+      "壁",
+      "9.34"
+    ],
+    [
+      "奎",
+      "17.87"
+    ],
+    [
+      "娄",
+      "12.36"
+    ],
+    [
+      "胃",
+      "15.81"
+    ],
+    [
+      "昴",
+      "11.08"
+    ],
+    [
+      "毕",
+      "16.50"
+    ],
+    [
+      "觜",
+      ".05"
+    ],
+    [
+      "参",
+      "10.28"
+    ],
+    [
+      "井",
+      "31.03"
+    ],
+    [
+      "鬼",
+      "2.11"
+    ],
+    [
+      "柳",
+      "13"
+    ],
+    [
+      "星",
+      "6.31"
+    ],
+    [
+      "张",
+      "17.79"
+    ],
+    [
+      "翼",
+      "20.09"
+    ],
+    [
+      "轸",
+      "18.75"
+    ],
+    [
+      "角",
+      "12.87"
+    ],
+    [
+      "亢",
+      "9.56"
+    ],
+    [
+      "氐",
+      "16.4"
+    ],
+    [
+      "房",
+      "5.48"
+    ],
+    [
+      "心",
+      "6.27"
+    ],
+    [
+      "尾",
+      "17.95"
+    ]
+  ],
+  "mansion_bounds": [
+    [
+      "丑",
+      "斗",
+      "3.7685"
+    ],
+    [
+      "子",
+      "女",
+      "2.0638"
+    ],
+    [
+      "亥",
+      "危",
+      "12.6491"
+    ],
+    [
+      "戌",
+      "奎",
+      "1.7362"
+    ],
+    [
+      "酉",
+      "胃",
+      "3.7456"
+    ],
+    [
+      "申",
+      "毕",
+      "6.8805"
+    ],
+    [
+      "未",
+      "井",
+      "8.3494"
+    ],
+    [
+      "午",
+      "柳",
+      "3.8680"
+    ],
+    [
+      "巳",
+      "张",
+      "15.2606"
+    ],
+    [
+      "辰",
+      "轸",
+      "10.0797"
+    ],
+    [
+      "卯",
+      "氐",
+      "1.1452"
+    ],
+    [
+      "寅",
+      "尾",
+      "3.0115"
+    ]
+  ],
+  "cycle": "365.2575",
+  "quarters": [
+    "P forward",
+    "Q reverse",
+    "Q forward",
+    "P reverse"
+  ],
+  "coefficients": {
+    "P": [
+      5133200,
+      24600,
+      31
+    ],
+    "Q": [
+      4870600,
+      22100,
+      27
+    ],
+    "denominator": 100000000
+  },
+  "years": [
+    1524,
+    1594,
+    1599,
+    1600,
+    1641,
+    1644,
+    1645
+  ],
+  "quarter_day_counts": [
+    [
+      1524,
+      [
+        89,
+        94,
+        94,
+        89
+      ]
+    ],
+    [
+      1594,
+      [
+        89,
+        94,
+        94,
+        89
+      ]
+    ],
+    [
+      1599,
+      [
+        89,
+        93,
+        94,
+        89
+      ]
+    ],
+    [
+      1600,
+      [
+        89,
+        94,
+        93,
+        89
+      ]
+    ],
+    [
+      1641,
+      [
+        89,
+        93,
+        94,
+        89
+      ]
+    ],
+    [
+      1644,
+      [
+        88,
+        94,
+        94,
+        89
+      ]
+    ],
+    [
+      1645,
+      [
+        89,
+        93,
+        94,
+        89
+      ]
+    ]
+  ],
+  "controls": [
+    {
+      "year": 1594,
+      "general": "亥",
+      "day": "乙酉",
+      "ke": "未正初刻",
+      "stamp": "1594-02-25T14:09:52",
+      "without_reversal": {
+        "day": "乙酉",
+        "ke": "未正初刻",
+        "stamp": "1594-02-25T14:09:52"
+      }
+    },
+    {
+      "year": 1599,
+      "general": "亥",
+      "day": "辛亥",
+      "ke": "戌正三刻",
+      "stamp": "1599-02-25T20:56:00",
+      "without_reversal": {
+        "day": "辛亥",
+        "ke": "戌正三刻",
+        "stamp": "1599-02-25T20:56:00"
+      }
+    },
+    {
+      "year": 1600,
+      "general": "丑",
+      "day": "己未",
+      "ke": "未初二刻",
+      "stamp": "1599-12-30T13:42:33",
+      "without_reversal": {
+        "day": "己未",
+        "ke": "未初二刻",
+        "stamp": "1599-12-30T13:42:33"
+      }
+    },
+    {
+      "year": 1600,
+      "general": "子",
+      "day": "丁亥",
+      "ke": "寅初初刻",
+      "stamp": "1600-01-27T03:10:52",
+      "without_reversal": {
+        "day": "丁亥",
+        "ke": "寅初初刻",
+        "stamp": "1600-01-27T03:10:52"
+      }
+    },
+    {
+      "year": 1599,
+      "general": "戌",
+      "day": "甲申",
+      "ke": "巳正初刻",
+      "stamp": "1599-03-30T10:02:47",
+      "without_reversal": {
+        "day": "甲申",
+        "ke": "戌正一刻",
+        "stamp": "1599-03-30T20:16:02"
+      }
+    },
+    {
+      "year": 1599,
+      "general": "酉",
+      "day": "丁巳",
+      "ke": "寅初一刻",
+      "stamp": "1599-05-02T03:27:13",
+      "without_reversal": {
+        "day": "戊午",
+        "ke": "卯正三刻",
+        "stamp": "1599-05-03T06:49:37"
+      }
+    },
+    {
+      "year": 1599,
+      "general": "申",
+      "day": "戊子",
+      "ke": "寅初二刻",
+      "stamp": "1599-06-02T03:33:21",
+      "without_reversal": {
+        "day": "戊子",
+        "ke": "亥初三刻",
+        "stamp": "1599-06-02T21:47:31"
+      }
+    },
+    {
+      "year": 1599,
+      "general": "未",
+      "day": "丁巳",
+      "ke": "酉正二刻",
+      "stamp": "1599-07-01T18:36:16",
+      "without_reversal": {
+        "day": "丁巳",
+        "ke": "酉正二刻",
+        "stamp": "1599-07-01T18:36:16"
+      }
+    },
+    {
+      "year": 1599,
+      "general": "午",
+      "day": "丁亥",
+      "ke": "未初一刻",
+      "stamp": "1599-07-31T13:19:35",
+      "without_reversal": {
+        "day": "丁亥",
+        "ke": "未初一刻",
+        "stamp": "1599-07-31T13:19:35"
+      }
+    },
+    {
+      "year": 1599,
+      "general": "巳",
+      "day": "戊午",
+      "ke": "亥正三刻",
+      "stamp": "1599-08-31T22:52:58",
+      "without_reversal": {
+        "day": "戊午",
+        "ke": "亥正三刻",
+        "stamp": "1599-08-31T22:52:58"
+      }
+    },
+    {
+      "year": 1599,
+      "general": "辰",
+      "day": "辛卯",
+      "ke": "酉正三刻",
+      "stamp": "1599-10-03T18:51:37",
+      "without_reversal": {
+        "day": "辛卯",
+        "ke": "辰正二刻",
+        "stamp": "1599-10-03T08:38:34"
+      }
+    },
+    {
+      "year": 1599,
+      "general": "卯",
+      "day": "癸亥",
+      "ke": "午正一刻",
+      "stamp": "1599-11-04T12:28:33",
+      "without_reversal": {
+        "day": "壬戌",
+        "ke": "巳正初刻",
+        "stamp": "1599-11-03T10:03:40"
+      }
+    },
+    {
+      "year": 1599,
+      "general": "寅",
+      "day": "壬辰",
+      "ke": "未初一刻",
+      "stamp": "1599-12-03T13:18:46",
+      "without_reversal": {
+        "day": "辛卯",
+        "ke": "戌初二刻",
+        "stamp": "1599-12-02T19:34:33"
+      }
+    }
+  ],
+  "no_reverse_matches": 7,
+  "holdout_1524": {
+    "observed_lunar_month": 2,
+    "observed_equinox_day": 9,
+    "observed_equinox_ganzhi": "甲辰",
+    "observed_ingress_day": 15,
+    "observed_ingress_ganzhi": "庚戌",
+    "equinox": {
+      "stamp": "1524-03-23T07:09:18",
+      "day": "甲辰",
+      "ke": "辰初初刻"
+    },
+    "ingress": {
+      "year": 1524,
+      "general": "戌",
+      "quarter": 1,
+      "days_after": 9,
+      "stamp": "1524-03-29T04:30:33",
+      "day": "庚戌",
+      "ke": "寅正二刻",
+      "night": 105.24679979636818,
+      "daily_motion": 0.994743228537672,
+      "raw_rate": 0.9944266699999957,
+      "day_correction": 0.0003165585376749541
+    },
+    "source": "https://upload.wikimedia.org/wikipedia/commons/0/09/Imperial_Calendar_in_the_Third_Year_of_Emperor_Jia_Jing%E2%80%99s_Reign_in_the_Ming_Dynasty_WDL108.pdf",
+    "pages_one_based": [
+      5,
+      11
+    ],
+    "scope": "DATE_ONLY; historical ke not confirmed"
+  },
+  "rows": [
+    {
+      "year": 1524,
+      "general": "丑",
+      "quarter": 0,
+      "days_after": 8,
+      "stamp": "1523-12-30T03:17:14",
+      "day": "庚辰",
+      "ke": "寅初一刻",
+      "night": 13.215002112014828,
+      "daily_motion": 1.047652352191534,
+      "raw_rate": 1.0470827299999996,
+      "day_correction": 0.0005696221915343358
+    },
+    {
+      "year": 1524,
+      "general": "子",
+      "quarter": 0,
+      "days_after": 35,
+      "stamp": "1524-01-26T16:24:10",
+      "day": "丁未",
+      "ke": "申正一刻",
+      "night": 41.31760738118626,
+      "daily_motion": 1.0332635121915317,
+      "raw_rate": 1.0326938899999973,
+      "day_correction": 0.0005696221915343358
+    },
+    {
+      "year": 1524,
+      "general": "亥",
+      "quarter": 0,
+      "days_after": 65,
+      "stamp": "1524-02-25T15:52:25",
+      "day": "丁丑",
+      "ke": "申初三刻",
+      "night": 72.06481354693229,
+      "daily_motion": 1.0156856121915325,
+      "raw_rate": 1.0151159899999982,
+      "day_correction": 0.0005696221915343358
+    },
+    {
+      "year": 1524,
+      "general": "戌",
+      "quarter": 1,
+      "days_after": 9,
+      "stamp": "1524-03-29T04:30:33",
+      "day": "庚戌",
+      "ke": "寅正二刻",
+      "night": 105.24679979636818,
+      "daily_motion": 0.994743228537672,
+      "raw_rate": 0.9944266699999957,
+      "day_correction": 0.0003165585376749541
+    },
+    {
+      "year": 1524,
+      "general": "酉",
+      "quarter": 1,
+      "days_after": 41,
+      "stamp": "1524-04-30T21:26:57",
+      "day": "壬午",
+      "ke": "亥初一刻",
+      "night": 136.79989062957378,
+      "daily_motion": 0.9770481885376796,
+      "raw_rate": 0.9767316299999962,
+      "day_correction": 0.0003165585376749541
+    },
+    {
+      "year": 1524,
+      "general": "申",
+      "quarter": 1,
+      "days_after": 72,
+      "stamp": "1524-05-31T21:08:35",
+      "day": "癸丑",
+      "ke": "亥初初刻",
+      "night": 166.8509647742417,
+      "daily_motion": 0.9614880485376887,
+      "raw_rate": 0.9611714899999981,
+      "day_correction": 0.0003165585376749541
+    },
+    {
+      "year": 1524,
+      "general": "未",
+      "quarter": 2,
+      "days_after": 8,
+      "stamp": "1524-06-30T12:01:41",
+      "day": "癸未",
+      "ke": "午正初刻",
+      "night": 195.51837896271238,
+      "daily_motion": 0.9547981775802441,
+      "raw_rate": 0.9551095900000002,
+      "day_correction": -0.0003114124197716645
+    },
+    {
+      "year": 1524,
+      "general": "午",
+      "quarter": 2,
+      "days_after": 38,
+      "stamp": "1524-07-30T07:07:52",
+      "day": "癸丑",
+      "ke": "辰初初刻",
+      "night": 224.3675137901192,
+      "daily_motion": 0.9692002775802564,
+      "raw_rate": 0.9695116899999974,
+      "day_correction": -0.0003114124197716645
+    },
+    {
+      "year": 1524,
+      "general": "巳",
+      "quarter": 2,
+      "days_after": 69,
+      "stamp": "1524-08-30T17:07:22",
+      "day": "甲申",
+      "ke": "酉初初刻",
+      "night": 254.6549129951063,
+      "daily_motion": 0.985614157580244,
+      "raw_rate": 0.9859255700000062,
+      "day_correction": -0.0003114124197716645
+    },
+    {
+      "year": 1524,
+      "general": "辰",
+      "quarter": 3,
+      "days_after": 8,
+      "stamp": "1524-10-02T13:36:42",
+      "day": "丁巳",
+      "ke": "未初二刻",
+      "night": 287.4868815815825,
+      "daily_motion": 1.00557008087128,
+      "raw_rate": 1.0056992899999955,
+      "day_correction": -0.00012920912868995412
+    },
+    {
+      "year": 1524,
+      "general": "卯",
+      "quarter": 3,
+      "days_after": 40,
+      "stamp": "1524-11-03T07:42:05",
+      "day": "己丑",
+      "ke": "辰初二刻",
+      "night": 319.9737353694644,
+      "daily_motion": 1.0251531208712663,
+      "raw_rate": 1.025282329999996,
+      "day_correction": -0.00012920912868995412
+    },
+    {
+      "year": 1524,
+      "general": "寅",
+      "quarter": 3,
+      "days_after": 69,
+      "stamp": "1524-12-02T08:54:40",
+      "day": "戊午",
+      "ke": "辰正三刻",
+      "night": 349.9323791147324,
+      "daily_motion": 1.0412550808712808,
+      "raw_rate": 1.0413842899999963,
+      "day_correction": -0.00012920912868995412
+    },
+    {
+      "year": 1594,
+      "general": "丑",
+      "quarter": 0,
+      "days_after": 9,
+      "stamp": "1593-12-30T00:52:15",
+      "day": "戊子",
+      "ke": "子正三刻",
+      "night": 13.32049939709753,
+      "daily_motion": 1.047129283963267,
+      "raw_rate": 1.0465739900000006,
+      "day_correction": 0.0005552939632657603
+    },
+    {
+      "year": 1594,
+      "general": "子",
+      "quarter": 0,
+      "days_after": 36,
+      "stamp": "1594-01-26T14:18:13",
+      "day": "乙卯",
+      "ke": "未正一刻",
+      "night": 41.408328964105706,
+      "daily_motion": 1.0326902239632645,
+      "raw_rate": 1.032134929999998,
+      "day_correction": 0.0005552939632657603
+    },
+    {
+      "year": 1594,
+      "general": "亥",
+      "quarter": 0,
+      "days_after": 66,
+      "stamp": "1594-02-25T14:09:52",
+      "day": "乙酉",
+      "ke": "未正初刻",
+      "night": 72.13752738300369,
+      "daily_motion": 1.0150565239632527,
+      "raw_rate": 1.0145012299999934,
+      "day_correction": 0.0005552939632657603
+    },
+    {
+      "year": 1594,
+      "general": "戌",
+      "quarter": 1,
+      "days_after": 10,
+      "stamp": "1594-03-30T03:16:23",
+      "day": "戊午",
+      "ke": "寅初一刻",
+      "night": 105.29811295620406,
+      "daily_motion": 0.9941522742045237,
+      "raw_rate": 0.9938485899999989,
+      "day_correction": 0.000303684204527478
+    },
+    {
+      "year": 1594,
+      "general": "酉",
+      "quarter": 1,
+      "days_after": 42,
+      "stamp": "1594-05-01T20:38:42",
+      "day": "庚寅",
+      "ke": "戌正二刻",
+      "night": 136.83309677074894,
+      "daily_motion": 0.9765090742045572,
+      "raw_rate": 0.9762053900000041,
+      "day_correction": 0.000303684204527478
+    },
+    {
+      "year": 1594,
+      "general": "申",
+      "quarter": 1,
+      "days_after": 73,
+      "stamp": "1594-06-01T20:43:23",
+      "day": "辛酉",
+      "ke": "戌正三刻",
+      "night": 166.86821167108928,
+      "daily_motion": 0.9609991542045577,
+      "raw_rate": 0.9606954700000045,
+      "day_correction": 0.000303684204527478
+    },
+    {
+      "year": 1594,
+      "general": "未",
+      "quarter": 2,
+      "days_after": 9,
+      "stamp": "1594-07-01T11:45:39",
+      "day": "辛卯",
+      "ke": "午初三刻",
+      "night": 195.52878186286353,
+      "daily_motion": 0.9552676726087839,
+      "raw_rate": 0.9555661700000009,
+      "day_correction": -0.0002984973912077144
+    },
+    {
+      "year": 1594,
+      "general": "午",
+      "quarter": 2,
+      "days_after": 39,
+      "stamp": "1594-07-31T06:30:14",
+      "day": "辛酉",
+      "ke": "卯正二刻",
+      "night": 224.39270624112729,
+      "daily_motion": 0.9697183726087815,
+      "raw_rate": 0.970016870000002,
+      "day_correction": -0.0002984973912077144
+    },
+    {
+      "year": 1594,
+      "general": "巳",
+      "quarter": 2,
+      "days_after": 70,
+      "stamp": "1594-08-31T16:05:26",
+      "day": "壬辰",
+      "ke": "申正初刻",
+      "night": 254.69691969199982,
+      "daily_motion": 0.9861824726087889,
+      "raw_rate": 0.9864809699999881,
+      "day_correction": -0.0002984973912077144
+    },
+    {
+      "year": 1594,
+      "general": "辰",
+      "quarter": 3,
+      "days_after": 9,
+      "stamp": "1594-10-03T12:06:52",
+      "day": "乙丑",
+      "ke": "午正初刻",
+      "night": 287.5492835033421,
+      "daily_motion": 1.0062252520813217,
+      "raw_rate": 1.006340090000009,
+      "day_correction": -0.00011483791874635051
+    },
+    {
+      "year": 1594,
+      "general": "卯",
+      "quarter": 3,
+      "days_after": 41,
+      "stamp": "1594-11-04T05:46:04",
+      "day": "丁酉",
+      "ke": "卯初三刻",
+      "night": 320.0561802099423,
+      "daily_motion": 1.025748772081215,
+      "raw_rate": 1.0258636100000018,
+      "day_correction": -0.00011483791874635051
+    },
+    {
+      "year": 1594,
+      "general": "寅",
+      "quarter": 3,
+      "days_after": 70,
+      "stamp": "1594-12-03T06:37:36",
+      "day": "丙寅",
+      "ke": "卯正二刻",
+      "night": 350.0313426802986,
+      "daily_motion": 1.041796792081243,
+      "raw_rate": 1.0419116300000013,
+      "day_correction": -0.00011483791874635051
+    },
+    {
+      "year": 1599,
+      "general": "丑",
+      "quarter": 0,
+      "days_after": 8,
+      "stamp": "1598-12-30T07:34:41",
+      "day": "甲寅",
+      "ke": "辰初二刻",
+      "night": 13.02784613447022,
+      "daily_motion": 1.0471862888770342,
+      "raw_rate": 1.0470827299999996,
+      "day_correction": 0.00010355887703487466
+    },
+    {
+      "year": 1599,
+      "general": "子",
+      "quarter": 0,
+      "days_after": 35,
+      "stamp": "1599-01-26T21:03:06",
+      "day": "辛巳",
+      "ke": "亥初初刻",
+      "night": 41.11786769415017,
+      "daily_motion": 1.0327974488770266,
+      "raw_rate": 1.0326938899999973,
+      "day_correction": 0.00010355887703487466
+    },
+    {
+      "year": 1599,
+      "general": "亥",
+      "quarter": 0,
+      "days_after": 65,
+      "stamp": "1599-02-25T20:56:00",
+      "day": "辛亥",
+      "ke": "戌正三刻",
+      "night": 71.85109196046122,
+      "daily_motion": 1.0152195488770275,
+      "raw_rate": 1.0151159899999982,
+      "day_correction": 0.00010355887703487466
+    },
+    {
+      "year": 1599,
+      "general": "戌",
+      "quarter": 1,
+      "days_after": 9,
+      "stamp": "1599-03-30T10:02:47",
+      "day": "甲申",
+      "ke": "巳正初刻",
+      "night": 105.01749640871014,
+      "daily_motion": 0.9942628528000199,
+      "raw_rate": 0.9938485899999989,
+      "day_correction": 0.00041426280001060175
+    },
+    {
+      "year": 1599,
+      "general": "酉",
+      "quarter": 1,
+      "days_after": 42,
+      "stamp": "1599-05-02T03:27:13",
+      "day": "丁巳",
+      "ke": "寅初一刻",
+      "night": 137.5326383911105,
+      "daily_motion": 0.9760950328000035,
+      "raw_rate": 0.9756807699999968,
+      "day_correction": 0.00041426280001060175
+    },
+    {
+      "year": 1599,
+      "general": "申",
+      "quarter": 1,
+      "days_after": 73,
+      "stamp": "1599-06-02T03:33:21",
+      "day": "戊子",
+      "ke": "寅初二刻",
+      "night": 167.55567130791084,
+      "daily_motion": 0.9606353328000239,
+      "raw_rate": 0.9602210700000029,
+      "day_correction": 0.00041426280001060175
+    },
+    {
+      "year": 1599,
+      "general": "未",
+      "quarter": 2,
+      "days_after": 9,
+      "stamp": "1599-07-01T18:36:16",
+      "day": "丁巳",
+      "ke": "酉正二刻",
+      "night": 195.25646747430505,
+      "daily_motion": 0.955158067821543,
+      "raw_rate": 0.9555661700000009,
+      "day_correction": -0.0004081021784461645
+    },
+    {
+      "year": 1599,
+      "general": "午",
+      "quarter": 2,
+      "days_after": 39,
+      "stamp": "1599-07-31T13:19:35",
+      "day": "丁亥",
+      "ke": "未初一刻",
+      "night": 224.11710370895165,
+      "daily_motion": 0.9696087678215406,
+      "raw_rate": 0.970016870000002,
+      "day_correction": -0.0004081021784461645
+    },
+    {
+      "year": 1599,
+      "general": "巳",
+      "quarter": 2,
+      "days_after": 70,
+      "stamp": "1599-08-31T22:52:58",
+      "day": "戊午",
+      "ke": "亥正三刻",
+      "night": 254.4179194114198,
+      "daily_motion": 0.986072867821548,
+      "raw_rate": 0.9864809699999881,
+      "day_correction": -0.0004081021784461645
+    },
+    {
+      "year": 1599,
+      "general": "辰",
+      "quarter": 3,
+      "days_after": 9,
+      "stamp": "1599-10-03T18:51:37",
+      "day": "辛卯",
+      "ke": "酉正三刻",
+      "night": 287.2665549543571,
+      "daily_motion": 1.0061032794689027,
+      "raw_rate": 1.006340090000009,
+      "day_correction": -0.0002368105311105088
+    },
+    {
+      "year": 1599,
+      "general": "卯",
+      "quarter": 3,
+      "days_after": 41,
+      "stamp": "1599-11-04T12:28:33",
+      "day": "癸亥",
+      "ke": "午正一刻",
+      "night": 319.7695485373616,
+      "daily_motion": 1.0256267994689097,
+      "raw_rate": 1.0258636100000018,
+      "day_correction": -0.0002368105311105088
+    },
+    {
+      "year": 1599,
+      "general": "寅",
+      "quarter": 3,
+      "days_after": 70,
+      "stamp": "1599-12-03T13:18:46",
+      "day": "壬辰",
+      "ke": "未初一刻",
+      "night": 349.74117380195935,
+      "daily_motion": 1.0416748194688807,
+      "raw_rate": 1.0419116300000013,
+      "day_correction": -0.0002368105311105088
+    },
+    {
+      "year": 1600,
+      "general": "丑",
+      "quarter": 0,
+      "days_after": 8,
+      "stamp": "1599-12-30T13:42:33",
+      "day": "己未",
+      "ke": "未初二刻",
+      "night": 12.760243152563177,
+      "daily_motion": 1.0473252000868616,
+      "raw_rate": 1.0470827299999996,
+      "day_correction": 0.00024247008686241575
+    },
+    {
+      "year": 1600,
+      "general": "子",
+      "quarter": 0,
+      "days_after": 36,
+      "stamp": "1600-01-27T03:10:52",
+      "day": "丁亥",
+      "ke": "寅初初刻",
+      "night": 41.88695167499532,
+      "daily_motion": 1.0323774000868653,
+      "raw_rate": 1.032134929999998,
+      "day_correction": 0.00024247008686241575
+    },
+    {
+      "year": 1600,
+      "general": "亥",
+      "quarter": 0,
+      "days_after": 66,
+      "stamp": "1600-02-26T03:04:14",
+      "day": "丁巳",
+      "ke": "寅初初刻",
+      "night": 72.60676537760119,
+      "daily_motion": 1.0147437000868678,
+      "raw_rate": 1.0145012299999934,
+      "day_correction": 0.00024247008686241575
+    },
+    {
+      "year": 1600,
+      "general": "戌",
+      "quarter": 1,
+      "days_after": 9,
+      "stamp": "1600-03-29T16:11:20",
+      "day": "己丑",
+      "ke": "申正初刻",
+      "night": 104.76289571105681,
+      "daily_motion": 0.9944492501619635,
+      "raw_rate": 0.9944266699999957,
+      "day_correction": 0.000022580161975476943
+    },
+    {
+      "year": 1600,
+      "general": "酉",
+      "quarter": 1,
+      "days_after": 42,
+      "stamp": "1600-05-01T09:34:55",
+      "day": "壬戌",
+      "ke": "巳初二刻",
+      "night": 137.283333446402,
+      "daily_motion": 0.9762279701619718,
+      "raw_rate": 0.9762053900000041,
+      "day_correction": 0.000022580161975476943
+    },
+    {
+      "year": 1600,
+      "general": "申",
+      "quarter": 1,
+      "days_after": 73,
+      "stamp": "1600-06-01T09:41:57",
+      "day": "癸巳",
+      "ke": "巳初二刻",
+      "night": 167.30973412142322,
+      "daily_motion": 0.9607180501620007,
+      "raw_rate": 0.9606954700000045,
+      "day_correction": 0.000022580161975476943
+    },
+    {
+      "year": 1600,
+      "general": "未",
+      "quarter": 2,
+      "days_after": 9,
+      "stamp": "1600-07-01T00:45:12",
+      "day": "癸亥",
+      "ke": "子正三刻",
+      "night": 195.9669005708144,
+      "daily_motion": 0.9555453884432836,
+      "raw_rate": 0.9555661700000009,
+      "day_correction": -0.000020781556705448948
+    },
+    {
+      "year": 1600,
+      "general": "午",
+      "quarter": 2,
+      "days_after": 38,
+      "stamp": "1600-07-30T19:27:12",
+      "day": "壬辰",
+      "ke": "戌初一刻",
+      "night": 223.86966551566994,
+      "daily_motion": 0.9694909084432766,
+      "raw_rate": 0.9695116899999974,
+      "day_correction": -0.000020781556705448948
+    },
+    {
+      "year": 1600,
+      "general": "巳",
+      "quarter": 2,
+      "days_after": 70,
+      "stamp": "1600-08-31T05:00:53",
+      "day": "甲子",
+      "ke": "卯初初刻",
+      "night": 255.15197906585536,
+      "daily_motion": 0.9864601884432886,
+      "raw_rate": 0.9864809699999881,
+      "day_correction": -0.000020781556705448948
+    },
+    {
+      "year": 1600,
+      "general": "辰",
+      "quarter": 3,
+      "days_after": 10,
+      "stamp": "1600-10-03T01:00:27",
+      "day": "丁酉",
+      "ke": "丑初初刻",
+      "night": 288.0149401519873,
+      "daily_motion": 1.0066030271935915,
+      "raw_rate": 1.0069790299999966,
+      "day_correction": -0.0003760028063874763
+    },
+    {
+      "year": 1600,
+      "general": "卯",
+      "quarter": 3,
+      "days_after": 41,
+      "stamp": "1600-11-03T18:36:36",
+      "day": "戊辰",
+      "ke": "酉正二刻",
+      "night": 319.50751549498926,
+      "daily_motion": 1.025487607193611,
+      "raw_rate": 1.0258636100000018,
+      "day_correction": -0.0003760028063874763
+    },
+    {
+      "year": 1600,
+      "general": "寅",
+      "quarter": 3,
+      "days_after": 70,
+      "stamp": "1600-12-02T19:26:44",
+      "day": "丁酉",
+      "ke": "戌初一刻",
+      "night": 349.47510418360406,
+      "daily_motion": 1.0415356271935252,
+      "raw_rate": 1.0419116300000013,
+      "day_correction": -0.0003760028063874763
+    },
+    {
+      "year": 1641,
+      "general": "丑",
+      "quarter": 0,
+      "days_after": 9,
+      "stamp": "1640-12-30T01:19:18",
+      "day": "乙未",
+      "ke": "丑初一刻",
+      "night": 13.300844263985363,
+      "daily_motion": 1.0467843541577615,
+      "raw_rate": 1.0465739900000006,
+      "day_correction": 0.00021036415776061888
+    },
+    {
+      "year": 1641,
+      "general": "子",
+      "quarter": 0,
+      "days_after": 36,
+      "stamp": "1641-01-26T14:58:55",
+      "day": "壬戌",
+      "ke": "未正四刻",
+      "night": 41.379360726244904,
+      "daily_motion": 1.032345294157757,
+      "raw_rate": 1.032134929999998,
+      "day_correction": 0.00021036415776061888
+    },
+    {
+      "year": 1641,
+      "general": "亥",
+      "quarter": 0,
+      "days_after": 66,
+      "stamp": "1641-02-25T15:05:57",
+      "day": "壬辰",
+      "ke": "申初初刻",
+      "night": 72.09821125097771,
+      "daily_motion": 1.0147115941577596,
+      "raw_rate": 1.0145012299999934,
+      "day_correction": 0.00021036415776061888
+    },
+    {
+      "year": 1641,
+      "general": "戌",
+      "quarter": 1,
+      "days_after": 10,
+      "stamp": "1641-03-30T04:30:25",
+      "day": "乙丑",
+      "ke": "寅正二刻",
+      "night": 105.24707408320994,
+      "daily_motion": 0.9937822486603807,
+      "raw_rate": 0.9932721300000082,
+      "day_correction": 0.0005101186603730385
+    },
+    {
+      "year": 1641,
+      "general": "酉",
+      "quarter": 1,
+      "days_after": 42,
+      "stamp": "1641-05-01T22:10:40",
+      "day": "丁酉",
+      "ke": "亥正初刻",
+      "night": 136.7710206003419,
+      "daily_motion": 0.9761908886603692,
+      "raw_rate": 0.9756807699999968,
+      "day_correction": 0.0005101186603730385
+    },
+    {
+      "year": 1641,
+      "general": "申",
+      "quarter": 1,
+      "days_after": 73,
+      "stamp": "1641-06-01T22:30:26",
+      "day": "戊辰",
+      "ke": "亥正二刻",
+      "night": 166.79702504881345,
+      "daily_motion": 0.9607311886603895,
+      "raw_rate": 0.9602210700000029,
+      "day_correction": 0.0005101186603730385
+    },
+    {
+      "year": 1641,
+      "general": "未",
+      "quarter": 2,
+      "days_after": 10,
+      "stamp": "1641-07-01T13:38:15",
+      "day": "戊戌",
+      "ke": "未初二刻",
+      "night": 195.45394219385201,
+      "daily_motion": 0.9555208471831236,
+      "raw_rate": 0.9560243699999997,
+      "day_correction": -0.0005035228168895734
+    },
+    {
+      "year": 1641,
+      "general": "午",
+      "quarter": 2,
+      "days_after": 40,
+      "stamp": "1641-07-31T08:08:53",
+      "day": "戊辰",
+      "ke": "辰正初刻",
+      "night": 224.32616650934534,
+      "daily_motion": 0.9700201471831065,
+      "raw_rate": 0.9705236699999986,
+      "day_correction": -0.0005035228168895734
+    },
+    {
+      "year": 1641,
+      "general": "巳",
+      "quarter": 2,
+      "days_after": 71,
+      "stamp": "1641-08-31T17:27:27",
+      "day": "己亥",
+      "ke": "酉初一刻",
+      "night": 254.64048827202174,
+      "daily_motion": 0.9865344671831338,
+      "raw_rate": 0.9870379900000046,
+      "day_correction": -0.0005035228168895734
+    },
+    {
+      "year": 1641,
+      "general": "辰",
+      "quarter": 3,
+      "days_after": 10,
+      "stamp": "1641-10-03T13:08:38",
+      "day": "壬申",
+      "ke": "未初初刻",
+      "night": 287.50589767271043,
+      "daily_motion": 1.006636031547714,
+      "raw_rate": 1.0069790299999966,
+      "day_correction": -0.0003429984522859853
+    },
+    {
+      "year": 1641,
+      "general": "卯",
+      "quarter": 3,
+      "days_after": 42,
+      "stamp": "1641-11-04T06:29:41",
+      "day": "甲辰",
+      "ke": "卯正二刻",
+      "night": 320.02501676223727,
+      "daily_motion": 1.0261000315477418,
+      "raw_rate": 1.026443030000003,
+      "day_correction": -0.0003429984522859853
+    },
+    {
+      "year": 1641,
+      "general": "寅",
+      "quarter": 3,
+      "days_after": 71,
+      "stamp": "1641-12-03T07:07:31",
+      "day": "癸酉",
+      "ke": "辰初初刻",
+      "night": 350.00961059712097,
+      "daily_motion": 1.0420941115477262,
+      "raw_rate": 1.0424371099999945,
+      "day_correction": -0.0003429984522859853
+    },
+    {
+      "year": 1644,
+      "general": "丑",
+      "quarter": 0,
+      "days_after": 8,
+      "stamp": "1643-12-30T19:44:19",
+      "day": "庚戌",
+      "ke": "戌初三刻",
+      "night": 12.497285688843041,
+      "daily_motion": 1.0471421358831368,
+      "raw_rate": 1.0470827299999996,
+      "day_correction": 0.00005940588313761582
+    },
+    {
+      "year": 1644,
+      "general": "子",
+      "quarter": 0,
+      "days_after": 36,
+      "stamp": "1644-01-27T09:24:54",
+      "day": "戊寅",
+      "ke": "巳初一刻",
+      "night": 41.618868413570894,
+      "daily_motion": 1.0321943358831405,
+      "raw_rate": 1.032134929999998,
+      "day_correction": 0.00005940588313761582
+    },
+    {
+      "year": 1644,
+      "general": "亥",
+      "quarter": 0,
+      "days_after": 66,
+      "stamp": "1644-02-26T09:32:34",
+      "day": "戊申",
+      "ke": "巳初二刻",
+      "night": 72.33319019006501,
+      "daily_motion": 1.014560635883143,
+      "raw_rate": 1.0145012299999934,
+      "day_correction": 0.00005940588313761582
+    },
+    {
+      "year": 1644,
+      "general": "戌",
+      "quarter": 1,
+      "days_after": 10,
+      "stamp": "1644-03-29T22:57:46",
+      "day": "庚辰",
+      "ke": "亥正四刻",
+      "night": 104.48244973558342,
+      "daily_motion": 0.994216747608931,
+      "raw_rate": 0.9938485899999989,
+      "day_correction": 0.0003681576089377963
+    },
+    {
+      "year": 1644,
+      "general": "酉",
+      "quarter": 1,
+      "days_after": 43,
+      "stamp": "1644-05-01T16:38:50",
+      "day": "癸丑",
+      "ke": "申正二刻",
+      "night": 136.99607024667839,
+      "daily_motion": 0.9760489276089288,
+      "raw_rate": 0.9756807699999968,
+      "day_correction": 0.0003681576089377963
+    },
+    {
+      "year": 1644,
+      "general": "申",
+      "quarter": 1,
+      "days_after": 74,
+      "stamp": "1644-06-01T16:59:51",
+      "day": "甲申",
+      "ke": "申正四刻",
+      "night": 167.01767390255546,
+      "daily_motion": 0.9605892276089207,
+      "raw_rate": 0.9602210700000029,
+      "day_correction": 0.0003681576089377963
+    },
+    {
+      "year": 1644,
+      "general": "未",
+      "quarter": 2,
+      "days_after": 10,
+      "stamp": "1644-07-01T08:07:49",
+      "day": "甲寅",
+      "ke": "辰正初刻",
+      "night": 195.67315734677803,
+      "daily_motion": 0.9556613992043879,
+      "raw_rate": 0.9560243699999997,
+      "day_correction": -0.0003629707956180327
+    },
+    {
+      "year": 1644,
+      "general": "午",
+      "quarter": 2,
+      "days_after": 40,
+      "stamp": "1644-07-31T02:37:11",
+      "day": "甲申",
+      "ke": "丑正二刻",
+      "night": 224.54959822290948,
+      "daily_motion": 0.9701606992043708,
+      "raw_rate": 0.9705236699999986,
+      "day_correction": -0.0003629707956180327
+    },
+    {
+      "year": 1644,
+      "general": "巳",
+      "quarter": 2,
+      "days_after": 71,
+      "stamp": "1644-08-31T11:54:52",
+      "day": "乙卯",
+      "ke": "午初三刻",
+      "night": 254.8682770982453,
+      "daily_motion": 0.986675019204398,
+      "raw_rate": 0.9870379900000046,
+      "day_correction": -0.0003629707956180327
+    },
+    {
+      "year": 1644,
+      "general": "辰",
+      "quarter": 3,
+      "days_after": 10,
+      "stamp": "1644-10-03T07:35:51",
+      "day": "戊子",
+      "ke": "辰初二刻",
+      "night": 287.73848331480525,
+      "daily_motion": 1.0067924434858924,
+      "raw_rate": 1.0069790299999966,
+      "day_correction": -0.00018658651408854434
+    },
+    {
+      "year": 1644,
+      "general": "卯",
+      "quarter": 3,
+      "days_after": 42,
+      "stamp": "1644-11-04T00:56:15",
+      "day": "庚申",
+      "ke": "子正三刻",
+      "night": 320.2626075863544,
+      "daily_motion": 1.0262564434858632,
+      "raw_rate": 1.026443030000003,
+      "day_correction": -0.00018658651408854434
+    },
+    {
+      "year": 1644,
+      "general": "寅",
+      "quarter": 3,
+      "days_after": 71,
+      "stamp": "1644-12-03T01:32:55",
+      "day": "己丑",
+      "ke": "丑初二刻",
+      "night": 350.2517373674458,
+      "daily_motion": 1.0422505234859045,
+      "raw_rate": 1.0424371099999945,
+      "day_correction": -0.00018658651408854434
+    },
+    {
+      "year": 1645,
+      "general": "丑",
+      "quarter": 0,
+      "days_after": 9,
+      "stamp": "1644-12-30T01:52:13",
+      "day": "丙辰",
+      "ke": "丑初三刻",
+      "night": 13.2769162996346,
+      "daily_motion": 1.0467670343824835,
+      "raw_rate": 1.0465739900000006,
+      "day_correction": 0.00019304438248037497
+    },
+    {
+      "year": 1645,
+      "general": "子",
+      "quarter": 0,
+      "days_after": 36,
+      "stamp": "1645-01-26T15:32:57",
+      "day": "癸未",
+      "ke": "申初二刻",
+      "night": 41.35496512796157,
+      "daily_motion": 1.0323279743824827,
+      "raw_rate": 1.032134929999998,
+      "day_correction": 0.00019304438248037497
+    },
+    {
+      "year": 1645,
+      "general": "亥",
+      "quarter": 0,
+      "days_after": 66,
+      "stamp": "1645-02-25T15:41:19",
+      "day": "癸丑",
+      "ke": "申初二刻",
+      "night": 72.07329605943599,
+      "daily_motion": 1.014694274382478,
+      "raw_rate": 1.0145012299999934,
+      "day_correction": 0.00019304438248037497
+    },
+    {
+      "year": 1645,
+      "general": "戌",
+      "quarter": 1,
+      "days_after": 10,
+      "stamp": "1645-03-30T05:07:19",
+      "day": "丙戌",
+      "ke": "卯初初刻",
+      "night": 105.2216050949013,
+      "daily_motion": 0.9937667044668359,
+      "raw_rate": 0.9932721300000082,
+      "day_correction": 0.0004945744668258238
+    },
+    {
+      "year": 1645,
+      "general": "酉",
+      "quarter": 1,
+      "days_after": 42,
+      "stamp": "1645-05-01T22:49:00",
+      "day": "戊午",
+      "ke": "亥正三刻",
+      "night": 136.74505419783972,
+      "daily_motion": 0.9761753444668386,
+      "raw_rate": 0.9756807699999968,
+      "day_correction": 0.0004945744668258238
+    },
+    {
+      "year": 1645,
+      "general": "申",
+      "quarter": 1,
+      "days_after": 73,
+      "stamp": "1645-06-01T23:10:05",
+      "day": "己丑",
+      "ke": "夜子初初刻",
+      "night": 166.77057677631134,
+      "daily_motion": 0.9607156444668306,
+      "raw_rate": 0.9602210700000029,
+      "day_correction": 0.0004945744668258238
+    },
+    {
+      "year": 1645,
+      "general": "未",
+      "quarter": 2,
+      "days_after": 10,
+      "stamp": "1645-07-01T14:18:20",
+      "day": "己未",
+      "ke": "未正一刻",
+      "night": 195.42733777364916,
+      "daily_motion": 0.9555363208001495,
+      "raw_rate": 0.9560243699999997,
+      "day_correction": -0.00048804919986939984
+    },
+    {
+      "year": 1645,
+      "general": "午",
+      "quarter": 2,
+      "days_after": 40,
+      "stamp": "1645-07-31T08:47:41",
+      "day": "己丑",
+      "ke": "辰正三刻",
+      "night": 224.3000262976531,
+      "daily_motion": 0.9700356208001324,
+      "raw_rate": 0.9705236699999986,
+      "day_correction": -0.00048804919986939984
+    },
+    {
+      "year": 1645,
+      "general": "巳",
+      "quarter": 2,
+      "days_after": 71,
+      "stamp": "1645-08-31T18:04:54",
+      "day": "庚申",
+      "ke": "酉正初刻",
+      "night": 254.61482774245712,
+      "daily_motion": 0.9865499408001313,
+      "raw_rate": 0.9870379900000046,
+      "day_correction": -0.00048804919986939984
+    },
+    {
+      "year": 1645,
+      "general": "辰",
+      "quarter": 3,
+      "days_after": 10,
+      "stamp": "1645-10-03T13:44:34",
+      "day": "癸巳",
+      "ke": "未初三刻",
+      "night": 287.4807652329665,
+      "daily_motion": 1.0066532512105937,
+      "raw_rate": 1.0069790299999966,
+      "day_correction": -0.00032577878936487315
+    },
+    {
+      "year": 1645,
+      "general": "卯",
+      "quarter": 3,
+      "days_after": 42,
+      "stamp": "1645-11-04T07:04:10",
+      "day": "乙丑",
+      "ke": "辰初初刻",
+      "night": 320.0004353517068,
+      "daily_motion": 1.0261172512106214,
+      "raw_rate": 1.026443030000003,
+      "day_correction": -0.00032577878936487315
+    },
+    {
+      "year": 1645,
+      "general": "寅",
+      "quarter": 3,
+      "days_after": 71,
+      "stamp": "1645-12-03T07:40:47",
+      "day": "甲午",
+      "ke": "辰初二刻",
+      "night": 349.9855285568152,
+      "daily_motion": 1.0421113312106627,
+      "raw_rate": 1.0424371099999945,
+      "day_correction": -0.00032577878936487315
+    }
+  ],
+  "case_comparison": [
+    {
+      "name": "广陵前邻",
+      "civil": "1644-02-05",
+      "hour": "酉",
+      "expected": "子",
+      "modern": [
+        "子"
+      ],
+      "conditional_fixed": [
+        "子"
+      ]
+    },
+    {
+      "name": "广陵后邻",
+      "civil": "1644-04-05",
+      "hour": "酉",
+      "expected": "子",
+      "modern": [
+        "戌"
+      ],
+      "conditional_fixed": [
+        "戌"
+      ]
+    },
+    {
+      "name": "真定",
+      "civil": "1644-04-24",
+      "hour": "午",
+      "expected": "酉",
+      "modern": [
+        "酉"
+      ],
+      "conditional_fixed": [
+        "戌"
+      ]
+    },
+    {
+      "name": "孙公",
+      "civil": "1644-03-14",
+      "hour": "申",
+      "expected": "亥",
+      "modern": [
+        "亥"
+      ],
+      "conditional_fixed": [
+        "亥"
+      ]
+    },
+    {
+      "name": "季大生",
+      "civil": "1644-05-08",
+      "hour": "辰",
+      "expected": "酉",
+      "modern": [
+        "酉"
+      ],
+      "conditional_fixed": [
+        "酉"
+      ]
+    },
+    {
+      "name": "张四知",
+      "civil": "1644-06-12",
+      "hour": "未",
+      "expected": "申",
+      "modern": [
+        "申"
+      ],
+      "conditional_fixed": [
+        "申"
+      ]
+    },
+    {
+      "name": "日晕校读",
+      "civil": "1644-06-06",
+      "hour": "午",
+      "expected": "申",
+      "modern": [
+        "申"
+      ],
+      "conditional_fixed": [
+        "申"
+      ]
+    },
+    {
+      "name": "守岁",
+      "civil": "1645-01-27",
+      "hour": "酉",
+      "expected": "子",
+      "modern": [
+        "子"
+      ],
+      "conditional_fixed": [
+        "子"
+      ]
+    },
+    {
+      "name": "新安",
+      "civil": "1641-02-18",
+      "hour": "未",
+      "expected": "子",
+      "modern": [
+        "子",
+        "亥"
+      ],
+      "conditional_fixed": [
+        "子"
+      ]
+    }
+  ],
+  "case_counts": {
+    "fixed_match": 7,
+    "fixed_mismatch": 2,
+    "fixed_boundary": 0,
+    "valid_dates": 9
+  },
+  "textual_anomalies": [
+    {
+      "general": "戌",
+      "raw_mansion_degree": "奎1.21204",
+      "reconstructed_mansion_degree": 1.3199964087101392,
+      "scope": "do not silently repair"
+    },
+    {
+      "general": "申",
+      "raw_rate": "0.97022305",
+      "reconstructed_raw_rate": 0.9602210700000029
+    },
+    {
+      "general": "卯",
+      "raw_accumulated": "71.7807695",
+      "also_printed_for": "寅",
+      "raw_mansion_degree": "氐0.6186995",
+      "reconstructed_mansion_degree": 0.6120485373615452
+    },
+    {
+      "general": "寅",
+      "raw_accumulated": "71.7807695",
+      "reconstructed_relative_to_zhen": 71.76367380195933
+    }
+  ],
+  "registry_delta": "74ce0c7ecd53a198ff2dcaa34c05c32513cff4afa5cc8080c40e1dcc55ba570d",
+  "witness_ids": [
+    "DLR-WIT-6782",
+    "DLR-WIT-6783",
+    "DLR-WIT-6784",
+    "DLR-WIT-6785",
+    "DLR-WIT-6786",
+    "DLR-WIT-6787"
+  ]
+}
