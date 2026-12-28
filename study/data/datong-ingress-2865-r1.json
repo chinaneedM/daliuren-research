@@ -1,0 +1,592 @@
+{
+  "session": 2865,
+  "as_of": "2026-12-29",
+  "base_head": "9a764560aff339cf55440892313a649d9c86be5d",
+  "scope": "CONDITIONAL_FIXED_STATION_RECONSTRUCTION_WINTER_TO_SPRING_ONLY",
+  "prior_data_sha256": "cfa89581895a0671f1d5f979d757439ff62c7e2d529e67bbfab085a73b2b8f4b",
+  "registry_delta": "a11f25fc87fbfc62a04e4badd12399a09faf0ba79515d1fa5568a6b15b62014f",
+  "parameters": {
+    "calendar_epoch_day": "1280-12-21",
+    "calendar_epoch_fraction": "0.06",
+    "annual_days": "365.2425",
+    "historical_cycle_degrees": "365.2575",
+    "precession_ancient_degrees_per_year": "0.015",
+    "winter_spring_days": "88.909225",
+    "spring_summer_days": "93.712025",
+    "winter_day_motion": "1.051085",
+    "spring_day_motion_for_93_days": "0.999703",
+    "spring_day_motion_other": "1",
+    "coefficients": [
+      5133200,
+      24600,
+      31
+    ],
+    "coefficient_denominator": 100000000,
+    "rate_table": [
+      [
+        0,
+        "0",
+        "1.0865"
+      ],
+      [
+        1,
+        "1.0865",
+        "1.0863"
+      ],
+      [
+        2,
+        "2.1728",
+        "1.0860"
+      ],
+      [
+        3,
+        "3.2588",
+        "1.0857"
+      ],
+      [
+        4,
+        "4.3445",
+        "1.0849"
+      ],
+      [
+        5,
+        "5.4294",
+        "1.0843"
+      ],
+      [
+        6,
+        "6.5137",
+        "1.0833"
+      ],
+      [
+        7,
+        "7.5970",
+        "1.0822"
+      ]
+    ],
+    "rate_table_scope": "local rows only; use greatest accumulated red degree not exceeding r",
+    "boundary_from_ji_start": {
+      "丑": "13.3585",
+      "子": "42.0238",
+      "亥": "72.7366"
+    },
+    "base_ji_red_at_1281": "10",
+    "epochs": [
+      1281,
+      1384
+    ],
+    "notes": "Decimal ancient degrees and day fractions; use complete cycle endpoint closure for quadrant; polynomial approximates daily table without original per-row historical rounding. Naive 1384 resets the 1281 sky phase incorrectly, retained as a countermodel."
+  },
+  "controls": [
+    {
+      "year": 1594,
+      "general": "亥",
+      "record_day": "乙酉",
+      "record_ke": "未正初刻",
+      "reconstructed": "1594-02-25T14:09:52",
+      "reconstructed_day": "乙酉",
+      "reconstructed_ke": "未正初刻",
+      "naive_epoch_stamp": "1594-02-24T04:28:52",
+      "naive_epoch_day": "甲申",
+      "naive_epoch_ke": "寅正二刻",
+      "advance_hours": 33.68328411667608
+    },
+    {
+      "year": 1599,
+      "general": "亥",
+      "record_day": "辛亥",
+      "record_ke": "戌正三刻",
+      "reconstructed": "1599-02-25T20:56:00",
+      "reconstructed_day": "辛亥",
+      "reconstructed_ke": "戌正三刻",
+      "naive_epoch_stamp": "1599-02-24T11:15:14",
+      "naive_epoch_day": "庚戌",
+      "naive_epoch_ke": "午初一刻",
+      "advance_hours": 33.67958702542819
+    },
+    {
+      "year": 1600,
+      "general": "丑",
+      "record_day": "己未",
+      "record_ke": "未初二刻",
+      "reconstructed": "1599-12-30T13:42:33",
+      "reconstructed_day": "己未",
+      "reconstructed_ke": "未初二刻",
+      "naive_epoch_stamp": "1599-12-29T05:03:51",
+      "naive_epoch_day": "戊午",
+      "naive_epoch_ke": "卯初初刻",
+      "advance_hours": 32.64504451258108
+    },
+    {
+      "year": 1600,
+      "general": "子",
+      "record_day": "丁亥",
+      "record_ke": "寅初初刻",
+      "reconstructed": "1600-01-27T03:10:52",
+      "reconstructed_day": "丁亥",
+      "reconstructed_ke": "寅初初刻",
+      "naive_epoch_stamp": "1600-01-25T18:04:25",
+      "naive_epoch_day": "乙酉",
+      "naive_epoch_ke": "酉正初刻",
+      "advance_hours": 33.1075718246866
+    }
+  ],
+  "results": [
+    {
+      "year": 1594,
+      "general": "丑",
+      "epoch": 1281,
+      "stamp": "1593-12-30T00:52:15",
+      "day": "戊子",
+      "ke": "子正三刻",
+      "n": 9,
+      "night": 13.32049939709753,
+      "daily_motion": 1.047129283963267,
+      "day_fraction": 0.03629026853013784
+    },
+    {
+      "year": 1594,
+      "general": "子",
+      "epoch": 1281,
+      "stamp": "1594-01-26T14:18:13",
+      "day": "乙卯",
+      "ke": "未正一刻",
+      "n": 36,
+      "night": 41.408328964105706,
+      "daily_motion": 1.0326902239632645,
+      "day_fraction": 0.5959880529699149
+    },
+    {
+      "year": 1594,
+      "general": "亥",
+      "epoch": 1281,
+      "stamp": "1594-02-25T14:09:52",
+      "day": "乙酉",
+      "ke": "未正初刻",
+      "n": 66,
+      "night": 72.13752738300369,
+      "daily_motion": 1.0150565239632527,
+      "day_fraction": 0.5901864604093134
+    },
+    {
+      "year": 1594,
+      "general": "丑",
+      "epoch": 1384,
+      "stamp": "1593-12-28T16:13:37",
+      "day": "丙戌",
+      "ke": "申正初刻",
+      "n": 7,
+      "night": 12.649821334957013,
+      "daily_motion": 1.0481448466014633,
+      "day_fraction": 0.6761266511457507
+    },
+    {
+      "year": 1594,
+      "general": "子",
+      "epoch": 1384,
+      "stamp": "1594-01-25T05:11:38",
+      "day": "甲寅",
+      "ke": "卯初初刻",
+      "n": 35,
+      "night": 41.80018303979798,
+      "daily_motion": 1.0332491266014614,
+      "day_fraction": 0.2164211461204104
+    },
+    {
+      "year": 1594,
+      "general": "亥",
+      "epoch": 1384,
+      "stamp": "1594-02-24T04:28:52",
+      "day": "甲申",
+      "ke": "寅正二刻",
+      "n": 65,
+      "night": 72.54695763784187,
+      "daily_motion": 1.0156712266014551,
+      "day_fraction": 0.18671628888114356
+    },
+    {
+      "year": 1599,
+      "general": "丑",
+      "epoch": 1281,
+      "stamp": "1598-12-30T07:34:41",
+      "day": "甲寅",
+      "ke": "辰初二刻",
+      "n": 8,
+      "night": 13.02784613447022,
+      "daily_motion": 1.0471862888770342,
+      "day_fraction": 0.31575457876897417
+    },
+    {
+      "year": 1599,
+      "general": "子",
+      "epoch": 1281,
+      "stamp": "1599-01-26T21:03:06",
+      "day": "辛巳",
+      "ke": "亥初初刻",
+      "n": 35,
+      "night": 41.11786769415017,
+      "daily_motion": 1.0327974488770266,
+      "day_fraction": 0.8771635782322846
+    },
+    {
+      "year": 1599,
+      "general": "亥",
+      "epoch": 1281,
+      "stamp": "1599-02-25T20:56:00",
+      "day": "辛亥",
+      "ke": "戌正三刻",
+      "n": 65,
+      "night": 71.85109196046122,
+      "daily_motion": 1.0152195488770275,
+      "day_fraction": 0.8722330460586818
+    },
+    {
+      "year": 1599,
+      "general": "丑",
+      "epoch": 1384,
+      "stamp": "1598-12-28T22:55:54",
+      "day": "壬子",
+      "ke": "亥正三刻",
+      "n": 6,
+      "night": 12.356957595855159,
+      "daily_motion": 1.0481981315152318,
+      "day_fraction": 0.9554895911714993
+    },
+    {
+      "year": 1599,
+      "general": "子",
+      "epoch": 1384,
+      "stamp": "1599-01-25T11:56:40",
+      "day": "庚辰",
+      "ke": "午初三刻",
+      "n": 34,
+      "night": 41.509514358281656,
+      "daily_motion": 1.0333544915152402,
+      "day_fraction": 0.4976855918648653
+    },
+    {
+      "year": 1599,
+      "general": "亥",
+      "epoch": 1384,
+      "stamp": "1599-02-24T11:15:14",
+      "day": "庚戌",
+      "ke": "午初一刻",
+      "n": 64,
+      "night": 72.26025900373862,
+      "daily_motion": 1.0158323915152323,
+      "day_fraction": 0.46891691999917384
+    },
+    {
+      "year": 1600,
+      "general": "丑",
+      "epoch": 1281,
+      "stamp": "1599-12-30T13:42:33",
+      "day": "己未",
+      "ke": "未初二刻",
+      "n": 8,
+      "night": 12.760243152563177,
+      "daily_motion": 1.0473252000868616,
+      "day_fraction": 0.5712235773389693
+    },
+    {
+      "year": 1600,
+      "general": "子",
+      "epoch": 1281,
+      "stamp": "1600-01-27T03:10:52",
+      "day": "丁亥",
+      "ke": "寅初初刻",
+      "n": 36,
+      "night": 41.88695167499532,
+      "daily_motion": 1.0323774000868653,
+      "day_fraction": 0.13255649048369378
+    },
+    {
+      "year": 1600,
+      "general": "亥",
+      "epoch": 1281,
+      "stamp": "1600-02-26T03:04:14",
+      "day": "丁巳",
+      "ke": "寅初初刻",
+      "n": 66,
+      "night": 72.60676537760119,
+      "daily_motion": 1.0147437000868678,
+      "day_fraction": 0.12794819261762314
+    },
+    {
+      "year": 1600,
+      "general": "丑",
+      "epoch": 1384,
+      "stamp": "1599-12-29T05:03:51",
+      "day": "戊午",
+      "ke": "卯初初刻",
+      "n": 7,
+      "night": 13.137393413451758,
+      "daily_motion": 1.0478320227250606,
+      "day_fraction": 0.21101338931475766
+    },
+    {
+      "year": 1600,
+      "general": "子",
+      "epoch": 1384,
+      "stamp": "1600-01-25T18:04:25",
+      "day": "乙酉",
+      "ke": "酉正初刻",
+      "n": 34,
+      "night": 41.24550264702837,
+      "daily_motion": 1.033493402725064,
+      "day_fraction": 0.753074331121752
+    },
+    {
+      "year": 1600,
+      "general": "亥",
+      "epoch": 1384,
+      "stamp": "1600-02-24T17:23:26",
+      "day": "乙卯",
+      "ke": "酉初一刻",
+      "n": 64,
+      "night": 72.00041462878016,
+      "daily_motion": 1.0159713027250632,
+      "day_fraction": 0.724612367732334
+    },
+    {
+      "year": 1641,
+      "general": "丑",
+      "epoch": 1281,
+      "stamp": "1640-12-30T01:19:18",
+      "day": "乙未",
+      "ke": "丑初一刻",
+      "n": 9,
+      "night": 13.300844263985363,
+      "daily_motion": 1.0467843541577615,
+      "day_fraction": 0.05507890501758084
+    },
+    {
+      "year": 1641,
+      "general": "子",
+      "epoch": 1281,
+      "stamp": "1641-01-26T14:58:55",
+      "day": "壬戌",
+      "ke": "未正四刻",
+      "n": 36,
+      "night": 41.379360726244904,
+      "daily_motion": 1.032345294157757,
+      "day_fraction": 0.6242477952037007
+    },
+    {
+      "year": 1641,
+      "general": "亥",
+      "epoch": 1281,
+      "stamp": "1641-02-25T15:05:57",
+      "day": "壬辰",
+      "ke": "申初初刻",
+      "n": 66,
+      "night": 72.09821125097771,
+      "daily_motion": 1.0147115941577596,
+      "day_fraction": 0.6291331967513543
+    },
+    {
+      "year": 1641,
+      "general": "丑",
+      "epoch": 1384,
+      "stamp": "1640-12-28T16:40:53",
+      "day": "癸巳",
+      "ke": "申正二刻",
+      "n": 7,
+      "night": 12.630210423031569,
+      "daily_motion": 1.0477999526669244,
+      "day_fraction": 0.6950654799293261
+    },
+    {
+      "year": 1641,
+      "general": "子",
+      "epoch": 1384,
+      "stamp": "1641-01-25T05:52:33",
+      "day": "辛酉",
+      "ke": "卯初三刻",
+      "n": 35,
+      "night": 41.77091509770541,
+      "daily_motion": 1.0329042326669153,
+      "day_fraction": 0.244828992174007
+    },
+    {
+      "year": 1641,
+      "general": "亥",
+      "epoch": 1384,
+      "stamp": "1641-02-24T05:25:08",
+      "day": "辛卯",
+      "ke": "卯初一刻",
+      "n": 65,
+      "night": 72.5073428777131,
+      "daily_motion": 1.0153263326669162,
+      "day_fraction": 0.22579649015096948
+    },
+    {
+      "year": 1644,
+      "general": "丑",
+      "epoch": 1281,
+      "stamp": "1643-12-30T19:44:19",
+      "day": "庚戌",
+      "ke": "戌初三刻",
+      "n": 8,
+      "night": 12.497285688843041,
+      "daily_motion": 1.0471421358831368,
+      "day_fraction": 0.8224426098749973
+    },
+    {
+      "year": 1644,
+      "general": "子",
+      "epoch": 1281,
+      "stamp": "1644-01-27T09:24:54",
+      "day": "戊寅",
+      "ke": "巳初一刻",
+      "n": 36,
+      "night": 41.618868413570894,
+      "daily_motion": 1.0321943358831405,
+      "day_fraction": 0.39230169393704273
+    },
+    {
+      "year": 1644,
+      "general": "亥",
+      "epoch": 1281,
+      "stamp": "1644-02-26T09:32:34",
+      "day": "戊申",
+      "ke": "巳初二刻",
+      "n": 66,
+      "night": 72.33319019006501,
+      "daily_motion": 1.014560635883143,
+      "day_fraction": 0.3976202068733983
+    },
+    {
+      "year": 1644,
+      "general": "丑",
+      "epoch": 1384,
+      "stamp": "1643-12-29T11:05:50",
+      "day": "己酉",
+      "ke": "午初初刻",
+      "n": 7,
+      "night": 12.874072946397462,
+      "daily_motion": 1.047648994148087,
+      "day_fraction": 0.4623944243940059
+    },
+    {
+      "year": 1644,
+      "general": "子",
+      "epoch": 1384,
+      "stamp": "1644-01-26T00:18:28",
+      "day": "丁丑",
+      "ke": "子正一刻",
+      "n": 35,
+      "night": 42.010550782543866,
+      "daily_motion": 1.0327532741480852,
+      "day_fraction": 0.012829024897655472
+    },
+    {
+      "year": 1644,
+      "general": "亥",
+      "epoch": 1384,
+      "stamp": "1644-02-24T23:51:42",
+      "day": "丙午",
+      "ke": "夜子初三刻",
+      "n": 64,
+      "night": 71.72666153283835,
+      "daily_motion": 1.0157882741480933,
+      "day_fraction": 0.9942411158408504
+    }
+  ],
+  "case_comparison": [
+    {
+      "name": "新安",
+      "year": 1641,
+      "reference_interval": [
+        "1641-02-18T13:00:00",
+        "1641-02-18T15:00:00"
+      ],
+      "modern": [
+        "子",
+        "亥"
+      ],
+      "mean": [
+        "子"
+      ],
+      "conditional_ingress": [
+        {
+          "epoch": 1281,
+          "previous_boundary": "1641-01-26T14:58:55",
+          "next_boundary": "1641-02-25T15:05:57",
+          "generals": [
+            "子"
+          ]
+        },
+        {
+          "epoch": 1384,
+          "previous_boundary": "1641-01-25T05:52:33",
+          "next_boundary": "1641-02-24T05:25:08",
+          "generals": [
+            "子"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "广陵前邻",
+      "year": 1644,
+      "reference_interval": [
+        "1644-02-05T17:00:00",
+        "1644-02-05T19:00:00"
+      ],
+      "modern": [
+        "子"
+      ],
+      "mean": [
+        "子"
+      ],
+      "conditional_ingress": [
+        {
+          "epoch": 1281,
+          "previous_boundary": "1644-01-27T09:24:54",
+          "next_boundary": "1644-02-26T09:32:34",
+          "generals": [
+            "子"
+          ]
+        },
+        {
+          "epoch": 1384,
+          "previous_boundary": "1644-01-26T00:18:28",
+          "next_boundary": "1644-02-24T23:51:42",
+          "generals": [
+            "子"
+          ]
+        }
+      ]
+    }
+  ],
+  "internal_1599": {
+    "observed_winter_red": 5.23,
+    "observed_winter_yellow": 4.816204,
+    "observed_night0": 4.632265,
+    "observed_quadrant": 91.3109185,
+    "observed_day65_night": 71.851091,
+    "observed_day65_raw_rate": 1.015115,
+    "reconstructed_winter_yellow": 4.816204258457001,
+    "reconstructed_night0": 4.632264383453942,
+    "reconstructed_quadrant": 91.31091846022674,
+    "reconstructed_day65_night": 71.85109196046122,
+    "reconstructed_day65_adjusted_rate": 1.0152195488770275,
+    "raw_rate": 1.0151159899999982
+  },
+  "source_witness_ids": [
+    "DLR-WIT-6776",
+    "DLR-WIT-6777",
+    "DLR-WIT-6778",
+    "DLR-WIT-6779",
+    "DLR-WIT-6780",
+    "DLR-WIT-6781"
+  ],
+  "limitations": [
+    "1594 source electronic transcription; original target image unavailable.",
+    "1641 actual almanac leaf and 1644 actual issue not obtained; catalog only.",
+    "Do not extrapolate past spring quadrant; 1644 April neighbor and remaining seasons not tested.",
+    "Seconds are equal-day units, not historical local clock or physical UT.",
+    "Prior 2683 1524 spring/ingress after current quarter remains independent future holdout."
+  ]
+}
