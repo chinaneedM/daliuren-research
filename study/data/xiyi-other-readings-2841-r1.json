@@ -1,0 +1,1058 @@
+{
+  "session": 2841,
+  "date": "2026-12-28",
+  "schema": "D8-XIYI-OTHER-READINGS-R1",
+  "baseline": [
+    "shehai-three-scans-82-2838-r1.json",
+    "manual-shehai-2840-r1.json"
+  ],
+  "fields": {
+    "ncl_read": "起课幅左半、续幅右半，PDF从1计",
+    "anchor_side": "L起课左，R续幅右，LR两处",
+    "anchor": "短锚和内容摘要，非连续录文",
+    "other_initial": "明言发用，含引文、条件、旧用，不含本项目推算",
+    "other_sequence": "明列三字才记",
+    "parallel_diagram": "2838同课图位，不表示别本逐字同",
+    "numbers": "按该处文字录，没有重数则空",
+    "from_seat": "2838含起位",
+    "minus_one": "各减一次",
+    "omit_seat": "扣整处含寄干"
+  },
+  "rows": [
+    {
+      "key": "丁卯3",
+      "subset": "split",
+      "NCL": "丑亥酉",
+      "M": "亥酉未",
+      "ncl_read": [
+        61,
+        62
+      ],
+      "anchor_side": "R",
+      "anchor": "課經引文先论涉害、不取仲，亥加子与亥加丑并见",
+      "parallel_diagram": {
+        "417": [
+          84,
+          "上"
+        ],
+        "NCL": 61,
+        "UW": 167
+      },
+      "other_initial": "亥",
+      "other_sequence": "亥酉未",
+      "numbers": {
+        "丑": 1,
+        "亥": 5
+      },
+      "text_says_equal_without_number": false,
+      "from_seat": {
+        "丑": 2,
+        "亥": 6
+      },
+      "minus_one": {
+        "丑": 1,
+        "亥": 5
+      },
+      "omit_seat": {
+        "丑": 1,
+        "亥": 5
+      }
+    },
+    {
+      "key": "丁卯9",
+      "subset": "split",
+      "NCL": "未亥卯",
+      "M": "未亥卯",
+      "ncl_read": [
+        67,
+        68
+      ],
+      "anchor_side": "L",
+      "anchor": "解以回环格言重审非涉害",
+      "parallel_diagram": {
+        "417": [
+          87,
+          "上"
+        ],
+        "NCL": 67,
+        "UW": 173
+      },
+      "other_initial": null,
+      "other_sequence": null,
+      "numbers": null,
+      "text_says_equal_without_number": false
+    },
+    {
+      "key": "丁卯12",
+      "subset": "tie",
+      "NCL": "辰巳午",
+      "M": "辰巳午",
+      "ncl_read": [
+        70,
+        71
+      ],
+      "anchor_side": "L",
+      "anchor": "课体见机，辰临卯被克",
+      "parallel_diagram": {
+        "417": [
+          88,
+          "下"
+        ],
+        "NCL": 70,
+        "UW": 176
+      },
+      "other_initial": null,
+      "other_sequence": null,
+      "numbers": null,
+      "text_says_equal_without_number": false
+    },
+    {
+      "key": "戊辰6",
+      "subset": "tie",
+      "NCL": "子未寅",
+      "M": "子未寅",
+      "ncl_read": [
+        76,
+        77
+      ],
+      "anchor_side": "LR",
+      "anchor": "解同孟日上子，断另名复等",
+      "parallel_diagram": {
+        "417": [
+          91,
+          "下"
+        ],
+        "NCL": 76,
+        "UW": 182
+      },
+      "other_initial": null,
+      "other_sequence": null,
+      "numbers": {
+        "子": 4,
+        "午": 4
+      },
+      "text_says_equal_without_number": false,
+      "from_seat": {
+        "子": 4,
+        "午": 4
+      },
+      "minus_one": {
+        "子": 3,
+        "午": 3
+      },
+      "omit_seat": {
+        "子": 3,
+        "午": 2
+      }
+    },
+    {
+      "key": "戊辰7",
+      "subset": "tie",
+      "NCL": "亥巳亥",
+      "M": "巳亥巳",
+      "ncl_read": [
+        77,
+        78
+      ],
+      "anchor_side": "L",
+      "anchor": "课体含见机，解巳亥俱临绝地",
+      "parallel_diagram": {
+        "417": [
+          92,
+          "上"
+        ],
+        "NCL": 77,
+        "UW": 183
+      },
+      "other_initial": null,
+      "other_sequence": null,
+      "numbers": null,
+      "text_says_equal_without_number": false
+    },
+    {
+      "key": "庚午3",
+      "subset": "split",
+      "NCL": "午辰寅",
+      "M": "午辰寅",
+      "ncl_read": [
+        104,
+        105
+      ],
+      "anchor_side": "LR",
+      "anchor": "课体元首，续断见机，末寅生初午",
+      "parallel_diagram": {
+        "417": [
+          102,
+          "上"
+        ],
+        "NCL": 104,
+        "UW": 203
+      },
+      "other_initial": null,
+      "other_sequence": null,
+      "numbers": null,
+      "text_says_equal_without_number": false
+    },
+    {
+      "key": "庚午5",
+      "subset": "split",
+      "NCL": "戌午寅",
+      "M": "子申辰",
+      "ncl_read": [
+        106,
+        107
+      ],
+      "anchor_side": "R",
+      "anchor": "戌为孟上神，故不论涉害",
+      "parallel_diagram": {
+        "417": [
+          103,
+          "上"
+        ],
+        "NCL": 106,
+        "UW": 205
+      },
+      "other_initial": null,
+      "other_sequence": null,
+      "numbers": null,
+      "text_says_equal_without_number": false
+    },
+    {
+      "key": "庚午9",
+      "subset": "tie",
+      "NCL": "辰申子",
+      "M": "辰申子",
+      "ncl_read": [
+        110,
+        111
+      ],
+      "anchor_side": "L",
+      "anchor": "断称见机，发用干阴",
+      "parallel_diagram": {
+        "417": [
+          105,
+          "上"
+        ],
+        "NCL": 110,
+        "UW": 209
+      },
+      "other_initial": null,
+      "other_sequence": null,
+      "numbers": null,
+      "text_says_equal_without_number": false
+    },
+    {
+      "key": "癸酉6",
+      "subset": "split",
+      "NCL": "卯戌巳",
+      "M": "亥午丑",
+      "ncl_read": [
+        150,
+        151
+      ],
+      "anchor_side": "L",
+      "anchor": "宜用亥，国图末作见机之说，华大作见机非是",
+      "parallel_diagram": {
+        "417": [
+          121,
+          "下"
+        ],
+        "NCL": 150,
+        "UW": 242
+      },
+      "other_initial": "亥",
+      "other_sequence": null,
+      "numbers": {
+        "卯": 4,
+        "亥": 5
+      },
+      "text_says_equal_without_number": false,
+      "from_seat": {
+        "卯": 4,
+        "亥": 5
+      },
+      "minus_one": {
+        "卯": 3,
+        "亥": 4
+      },
+      "omit_seat": {
+        "卯": 2,
+        "亥": 4
+      }
+    },
+    {
+      "key": "乙亥5",
+      "subset": "tie",
+      "NCL": "未卯亥",
+      "M": "未卯亥",
+      "ncl_read": [
+        180,
+        181
+      ],
+      "anchor_side": "L",
+      "anchor": "初未末亥，断见机、曲直",
+      "parallel_diagram": {
+        "417": [
+          133,
+          "上"
+        ],
+        "NCL": 180,
+        "UW": 266
+      },
+      "other_initial": null,
+      "other_sequence": null,
+      "numbers": null,
+      "text_says_equal_without_number": false
+    },
+    {
+      "key": "丙子6",
+      "subset": "tie",
+      "NCL": "子未寅",
+      "M": "子未寅",
+      "ncl_read": [
+        193,
+        194
+      ],
+      "anchor_side": "L",
+      "anchor": "解末畢法下叙子克日不比、寅生日可比，三传旧用",
+      "parallel_diagram": {
+        "417": [
+          139,
+          "下"
+        ],
+        "NCL": 193,
+        "UW": 279
+      },
+      "other_initial": "寅",
+      "other_sequence": "寅酉辰",
+      "numbers": null,
+      "text_says_equal_without_number": true
+    },
+    {
+      "key": "己卯3",
+      "subset": "split",
+      "NCL": "丑亥酉",
+      "M": "亥酉未",
+      "ncl_read": [
+        240,
+        241
+      ],
+      "anchor_side": "L",
+      "anchor": "断丑加辰发用，辰可指日支",
+      "parallel_diagram": {
+        "417": [
+          156,
+          "上"
+        ],
+        "NCL": 240,
+        "UW": 312
+      },
+      "other_initial": null,
+      "other_sequence": null,
+      "numbers": null,
+      "text_says_equal_without_number": false
+    },
+    {
+      "key": "己卯5",
+      "subset": "tie",
+      "NCL": "未卯亥",
+      "M": "未卯亥",
+      "ncl_read": [
+        242,
+        243
+      ],
+      "anchor_side": "L",
+      "anchor": "断涉害、曲直",
+      "parallel_diagram": {
+        "417": [
+          157,
+          "上"
+        ],
+        "NCL": 242,
+        "UW": 314
+      },
+      "other_initial": null,
+      "other_sequence": null,
+      "numbers": null,
+      "text_says_equal_without_number": false
+    },
+    {
+      "key": "己卯9",
+      "subset": "split",
+      "NCL": "未亥卯",
+      "M": "未亥卯",
+      "ncl_read": [
+        246,
+        247
+      ],
+      "anchor_side": "L",
+      "anchor": "解举亥历戌土、未历卯乙，兼论仲季而取未",
+      "parallel_diagram": {
+        "417": [
+          159,
+          "上"
+        ],
+        "NCL": 246,
+        "UW": 318
+      },
+      "other_initial": null,
+      "other_sequence": null,
+      "numbers": {
+        "亥": 1,
+        "未": 2
+      },
+      "text_says_equal_without_number": false,
+      "from_seat": {
+        "亥": 3,
+        "未": 2
+      },
+      "minus_one": {
+        "亥": 2,
+        "未": 1
+      },
+      "omit_seat": {
+        "亥": 1,
+        "未": 1
+      }
+    },
+    {
+      "key": "庚辰3",
+      "subset": "split",
+      "NCL": "午辰寅",
+      "M": "寅子戌",
+      "ncl_read": [
+        252,
+        253
+      ],
+      "anchor_side": "L",
+      "anchor": "断见机，若取此财指寅财而非另取初传",
+      "parallel_diagram": {
+        "417": [
+          162,
+          "上"
+        ],
+        "NCL": 252,
+        "UW": 324
+      },
+      "other_initial": null,
+      "other_sequence": null,
+      "numbers": null,
+      "text_says_equal_without_number": false
+    },
+    {
+      "key": "癸未5",
+      "subset": "split",
+      "NCL": "巳丑酉",
+      "M": "卯亥未",
+      "ncl_read": [
+        297,
+        298
+      ],
+      "anchor_side": "LR",
+      "anchor": "中丑，续引指掌赋巳丑酉为反射",
+      "parallel_diagram": {
+        "417": [
+          181,
+          "上"
+        ],
+        "NCL": 297,
+        "UW": 362
+      },
+      "other_initial": null,
+      "other_sequence": null,
+      "numbers": null,
+      "text_says_equal_without_number": false
+    },
+    {
+      "key": "甲申5",
+      "subset": "split",
+      "NCL": "戌午寅",
+      "M": "子申辰",
+      "ncl_read": [
+        316,
+        317
+      ],
+      "anchor_side": "L",
+      "anchor": "戌加干发用，断涉害见机",
+      "parallel_diagram": {
+        "417": [
+          187,
+          "上"
+        ],
+        "NCL": 316,
+        "UW": 375
+      },
+      "other_initial": null,
+      "other_sequence": null,
+      "numbers": null,
+      "text_says_equal_without_number": false
+    },
+    {
+      "key": "丁亥5",
+      "subset": "tie",
+      "NCL": "卯亥未",
+      "M": "未卯亥",
+      "ncl_read": [
+        359,
+        360
+      ],
+      "anchor_side": "LR",
+      "anchor": "未又先见，解记另有人用未",
+      "parallel_diagram": {
+        "417": [
+          205,
+          "上"
+        ],
+        "NCL": 359,
+        "UW": 411
+      },
+      "other_initial": "未",
+      "other_sequence": null,
+      "numbers": {
+        "未": 4,
+        "卯": 4
+      },
+      "text_says_equal_without_number": false,
+      "from_seat": {
+        "未": 4,
+        "卯": 4
+      },
+      "minus_one": {
+        "未": 3,
+        "卯": 3
+      },
+      "omit_seat": {
+        "未": 2,
+        "卯": 2
+      }
+    },
+    {
+      "key": "己丑5",
+      "subset": "split",
+      "NCL": "巳丑酉",
+      "M": "巳丑酉",
+      "ncl_read": [
+        390,
+        391
+      ],
+      "anchor_side": "LR",
+      "anchor": "断涉害合从革，续引巳丑酉",
+      "parallel_diagram": {
+        "417": [
+          217,
+          "上"
+        ],
+        "NCL": 390,
+        "UW": 435
+      },
+      "other_initial": null,
+      "other_sequence": null,
+      "numbers": null,
+      "text_says_equal_without_number": false
+    },
+    {
+      "key": "庚寅5",
+      "subset": "split",
+      "NCL": "戌午寅",
+      "M": "子申辰",
+      "ncl_read": [
+        402,
+        403
+      ],
+      "anchor_side": "L",
+      "anchor": "子涉五土、戌涉四木，又有以子为用者",
+      "parallel_diagram": {
+        "417": [
+          223,
+          "上"
+        ],
+        "NCL": 402,
+        "UW": 447
+      },
+      "other_initial": "子",
+      "other_sequence": null,
+      "numbers": {
+        "子": 5,
+        "戌": 4
+      },
+      "text_says_equal_without_number": false,
+      "from_seat": {
+        "子": 5,
+        "戌": 4
+      },
+      "minus_one": {
+        "子": 4,
+        "戌": 3
+      },
+      "omit_seat": {
+        "子": 4,
+        "戌": 2
+      }
+    },
+    {
+      "key": "辛卯3",
+      "subset": "split",
+      "NCL": "亥酉未",
+      "M": "亥酉未",
+      "ncl_read": [
+        412,
+        413
+      ],
+      "anchor_side": "L",
+      "anchor": "解首亥乘遁丁，另记丑起全序",
+      "parallel_diagram": {
+        "417": [
+          228,
+          "上"
+        ],
+        "NCL": 412,
+        "UW": 457
+      },
+      "other_initial": "丑",
+      "other_sequence": "丑亥酉",
+      "numbers": null,
+      "text_says_equal_without_number": false
+    },
+    {
+      "key": "辛卯9",
+      "subset": "split",
+      "NCL": "未亥卯",
+      "M": "未亥卯",
+      "ncl_read": [
+        425,
+        426
+      ],
+      "anchor_side": "LR",
+      "anchor": "断见机又名龙战，未作旬空，取财不作另取",
+      "parallel_diagram": {
+        "417": [
+          231,
+          "上"
+        ],
+        "NCL": 425,
+        "UW": 463
+      },
+      "other_initial": null,
+      "other_sequence": null,
+      "numbers": null,
+      "text_says_equal_without_number": false
+    },
+    {
+      "key": "甲午3",
+      "subset": "split",
+      "NCL": "戌申午",
+      "M": "戌申午",
+      "ncl_read": [
+        462,
+        463
+      ],
+      "anchor_side": "L",
+      "anchor": "断初戌、中鬼、末脱",
+      "parallel_diagram": {
+        "417": [
+          246,
+          "上"
+        ],
+        "NCL": 462,
+        "UW": 494
+      },
+      "other_initial": null,
+      "other_sequence": null,
+      "numbers": null,
+      "text_says_equal_without_number": false
+    },
+    {
+      "key": "戊戌7",
+      "subset": "tie",
+      "NCL": "巳亥巳",
+      "M": "巳亥巳",
+      "ncl_read": [
+        521,
+        522
+      ],
+      "anchor_side": "L",
+      "anchor": "巳加亥，德禄生气与旬空",
+      "parallel_diagram": {
+        "417": [
+          272,
+          "上"
+        ],
+        "NCL": 521,
+        "UW": 546
+      },
+      "other_initial": null,
+      "other_sequence": null,
+      "numbers": null,
+      "text_says_equal_without_number": false
+    },
+    {
+      "key": "己亥5",
+      "subset": "tie",
+      "NCL": "未卯亥",
+      "M": "未卯亥",
+      "ncl_read": [
+        538,
+        539
+      ],
+      "anchor_side": "L",
+      "anchor": "弃卯就亥叙财，不作另起",
+      "parallel_diagram": {
+        "417": [
+          277,
+          "上"
+        ],
+        "NCL": 538,
+        "UW": 556
+      },
+      "other_initial": null,
+      "other_sequence": null,
+      "numbers": null,
+      "text_says_equal_without_number": false
+    },
+    {
+      "key": "己亥9",
+      "subset": "split",
+      "NCL": "未亥卯",
+      "M": "未亥卯",
+      "ncl_read": [
+        542,
+        543
+      ],
+      "anchor_side": "L",
+      "anchor": "断赘婿、四课不备，传回环",
+      "parallel_diagram": {
+        "417": [
+          279,
+          "上"
+        ],
+        "NCL": 542,
+        "UW": 560
+      },
+      "other_initial": null,
+      "other_sequence": null,
+      "numbers": null,
+      "text_says_equal_without_number": false
+    },
+    {
+      "key": "癸卯3",
+      "subset": "split",
+      "NCL": "丑亥酉",
+      "M": "丑亥酉",
+      "ncl_read": [
+        591,
+        592
+      ],
+      "anchor_side": "LR",
+      "anchor": "解丑鬼发用，续引亥四酉六论里数",
+      "parallel_diagram": {
+        "417": [
+          300,
+          "上"
+        ],
+        "NCL": 591,
+        "UW": 602
+      },
+      "other_initial": null,
+      "other_sequence": null,
+      "numbers": null,
+      "text_says_equal_without_number": false
+    },
+    {
+      "key": "甲辰3",
+      "subset": "split",
+      "NCL": "戌申午",
+      "M": "戌申午",
+      "ncl_read": [
+        610,
+        611
+      ],
+      "anchor_side": "L",
+      "anchor": "断涉害，若贪戌财",
+      "parallel_diagram": {
+        "417": [
+          306,
+          "上"
+        ],
+        "NCL": 610,
+        "UW": 615
+      },
+      "other_initial": null,
+      "other_sequence": null,
+      "numbers": null,
+      "text_says_equal_without_number": false
+    },
+    {
+      "key": "甲辰5",
+      "subset": "split",
+      "NCL": "戌午寅",
+      "M": "子申辰",
+      "ncl_read": [
+        612,
+        613
+      ],
+      "anchor_side": "L",
+      "anchor": "邵南取子水比日发用，言三传水局",
+      "parallel_diagram": {
+        "417": [
+          307,
+          "上"
+        ],
+        "NCL": 612,
+        "UW": 617
+      },
+      "other_initial": "子",
+      "other_sequence": null,
+      "numbers": null,
+      "text_says_equal_without_number": false
+    },
+    {
+      "key": "甲辰8",
+      "subset": "split",
+      "NCL": "寅未子",
+      "M": "寅未子",
+      "ncl_read": [
+        615,
+        616
+      ],
+      "anchor_side": "LR",
+      "anchor": "断三下贼上又名度厄，见机趋避指行止",
+      "parallel_diagram": {
+        "417": [
+          308,
+          "下"
+        ],
+        "NCL": 615,
+        "UW": 620
+      },
+      "other_initial": null,
+      "other_sequence": null,
+      "numbers": null,
+      "text_says_equal_without_number": false
+    },
+    {
+      "key": "己酉5",
+      "subset": "split",
+      "NCL": "巳丑酉",
+      "M": "巳丑酉",
+      "ncl_read": [
+        686,
+        687
+      ],
+      "anchor_side": "L",
+      "anchor": "断发用支上之巳遁乙",
+      "parallel_diagram": {
+        "417": [
+          337,
+          "上"
+        ],
+        "NCL": 686,
+        "UW": 677
+      },
+      "other_initial": null,
+      "other_sequence": null,
+      "numbers": null,
+      "text_says_equal_without_number": false
+    },
+    {
+      "key": "庚戌9",
+      "subset": "tie",
+      "NCL": "辰申子",
+      "M": "辰申子",
+      "ncl_read": [
+        702,
+        703
+      ],
+      "anchor_side": "R",
+      "anchor": "续引课经辰加子发用曰察微格",
+      "parallel_diagram": {
+        "417": [
+          345,
+          "上"
+        ],
+        "NCL": 702,
+        "UW": 693
+      },
+      "other_initial": null,
+      "other_sequence": null,
+      "numbers": null,
+      "text_says_equal_without_number": false
+    },
+    {
+      "key": "辛亥5",
+      "subset": "tie",
+      "NCL": "未卯亥",
+      "M": "未卯亥",
+      "ncl_read": [
+        710,
+        711
+      ],
+      "anchor_side": "L",
+      "anchor": "断涉害，三上克下",
+      "parallel_diagram": {
+        "417": [
+          349,
+          "上"
+        ],
+        "NCL": 710,
+        "UW": 701
+      },
+      "other_initial": null,
+      "other_sequence": null,
+      "numbers": null,
+      "text_says_equal_without_number": false
+    },
+    {
+      "key": "壬子5",
+      "subset": "tie",
+      "NCL": "未卯亥",
+      "M": "未卯亥",
+      "ncl_read": [
+        729,
+        730
+      ],
+      "anchor_side": "LR",
+      "anchor": "断见机，续引未卯亥为正阳",
+      "parallel_diagram": {
+        "417": [
+          355,
+          "上"
+        ],
+        "NCL": 729,
+        "UW": 713
+      },
+      "other_initial": null,
+      "other_sequence": null,
+      "numbers": null,
+      "text_says_equal_without_number": false
+    },
+    {
+      "key": "乙卯3",
+      "subset": "split",
+      "NCL": "丑亥酉",
+      "M": "亥酉未",
+      "ncl_read": [
+        770,
+        771
+      ],
+      "anchor_side": "LR",
+      "anchor": "断丑加卯，订讹丑临仲",
+      "parallel_diagram": {
+        "417": [
+          372,
+          "上"
+        ],
+        "NCL": 770,
+        "UW": 748
+      },
+      "other_initial": null,
+      "other_sequence": null,
+      "numbers": null,
+      "text_says_equal_without_number": false
+    },
+    {
+      "key": "乙卯9",
+      "subset": "split",
+      "NCL": "未亥卯",
+      "M": "未亥卯",
+      "ncl_read": [
+        776,
+        777
+      ],
+      "anchor_side": "LR",
+      "anchor": "涉害曲直，续引未亥卯为从吉",
+      "parallel_diagram": {
+        "417": [
+          375,
+          "上"
+        ],
+        "NCL": 776,
+        "UW": 754
+      },
+      "other_initial": null,
+      "other_sequence": null,
+      "numbers": null,
+      "text_says_equal_without_number": false
+    },
+    {
+      "key": "壬戌5",
+      "subset": "tie",
+      "NCL": "未卯亥",
+      "M": "未卯亥",
+      "ncl_read": [
+        878,
+        879
+      ],
+      "anchor_side": "LR",
+      "anchor": "断涉害，幸传会曲直，续未加亥",
+      "parallel_diagram": {
+        "417": [
+          415,
+          "上"
+        ],
+        "NCL": 878,
+        "UW": 834
+      },
+      "other_initial": null,
+      "other_sequence": null,
+      "numbers": null,
+      "text_says_equal_without_number": false
+    },
+    {
+      "key": "癸亥5",
+      "subset": "tie",
+      "NCL": "未卯亥",
+      "M": "未卯亥",
+      "ncl_read": [
+        890,
+        891
+      ],
+      "anchor_side": "LR",
+      "anchor": "三上克下，续引未加亥为用，三传木局",
+      "parallel_diagram": {
+        "417": [
+          421,
+          "上"
+        ],
+        "NCL": 890,
+        "UW": 846
+      },
+      "other_initial": null,
+      "other_sequence": null,
+      "numbers": null,
+      "text_says_equal_without_number": false
+    }
+  ],
+  "variants": {
+    "丁卯3": [
+      "亥加子",
+      "亥加丑"
+    ],
+    "癸酉6": {
+      "NCL": "見機之說",
+      "417": "見機之說",
+      "UW": "見機非是"
+    },
+    "丙子6": {
+      "attribution_on_page": "畢法",
+      "direct_source_verified": false
+    }
+  },
+  "limits": "本组含原书引文。支持某初传与是否主取、是否明确排出其余两传分列。",
+  "witness_ids": [
+    "DLR-WIT-6485",
+    "DLR-WIT-6486",
+    "DLR-WIT-6487",
+    "DLR-WIT-6488",
+    "DLR-WIT-6489",
+    "DLR-WIT-6490",
+    "DLR-WIT-6491",
+    "DLR-WIT-6492",
+    "DLR-WIT-6493",
+    "DLR-WIT-6494",
+    "DLR-WIT-6495",
+    "DLR-WIT-6496",
+    "DLR-WIT-6497",
+    "DLR-WIT-6498",
+    "DLR-WIT-6499"
+  ]
+}
