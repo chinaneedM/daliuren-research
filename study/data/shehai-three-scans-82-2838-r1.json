@@ -1,0 +1,5968 @@
+{
+  "session": 2838,
+  "date": "2026-12-28",
+  "schema": "D8-82-READINGS-R1",
+  "baseline": "zhizhi-eighty-two-2820-r1.json",
+  "file_reference": "zhizhi-facsimile-crosscheck-2836-r1.json",
+  "meaning": {
+    "J": "诸暨本原主列沿用2810",
+    "G": "故宫419经纬主列沿用2810",
+    "M": "两件民国附表各读一次，一致后计一列。明为本格有字，同为逐格向右回查。",
+    "417": "新核大字，□不据他本补",
+    "NCL": "06570左起课",
+    "UW": "华大左起课",
+    "eligible": "先下贼，去重后同日干阴阳；俱不比全留",
+    "parity_first": "比后按所临地盘孟仲季",
+    "depth_after_parity": "比后按地支及同宫寄干分别计深",
+    "rank_first": "先选地盘孟仲季，再在保留项中取比",
+    "scores": "unique为独中，tied为并列含所取，excluded为所取不在集合内。投影不代替书中课名。"
+  },
+  "rows": [
+    {
+      "key": "甲子7",
+      "delta": 6,
+      "lessons": [
+        "申甲",
+        "寅申",
+        "午子",
+        "子午"
+      ],
+      "layer": "贼",
+      "positions": "23",
+      "raw": "寅午",
+      "ground": {
+        "寅": "申",
+        "午": "子"
+      },
+      "eligible": "寅午",
+      "marks": {
+        "寅": [
+          "申=申庚",
+          "酉=酉",
+          "戌=辛"
+        ],
+        "午": [
+          "子=子",
+          "丑=癸"
+        ]
+      },
+      "depths": {
+        "寅": 4,
+        "午": 2
+      },
+      "parity_first": "寅",
+      "rank_first": "寅",
+      "depth_after_parity": "寅",
+      "J": "寅申寅",
+      "G": "寅申寅",
+      "jingwei_locator": {
+        "j_title": 40,
+        "j": 41,
+        "g": 14,
+        "g_quarter": "上右",
+        "cell": "右上"
+      },
+      "NCL": "寅申寅",
+      "UW": "寅申寅",
+      "M": "寅申寅",
+      "manual": {
+        "day_stem": "甲",
+        "line": "申",
+        "column": "子",
+        "mark": "明",
+        "pages": [
+          540,
+          534
+        ]
+      },
+      "417_before": "寅申寅",
+      "417": "寅申寅",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          68,
+          "上"
+        ],
+        "NCL": 22,
+        "UW": 135
+      },
+      "old_witness_417": 6298
+    },
+    {
+      "key": "丁卯3",
+      "delta": 10,
+      "lessons": [
+        "巳丁",
+        "卯巳",
+        "丑卯",
+        "亥丑"
+      ],
+      "layer": "贼",
+      "positions": "34",
+      "raw": "丑亥",
+      "ground": {
+        "丑": "卯",
+        "亥": "丑"
+      },
+      "eligible": "丑亥",
+      "marks": {
+        "丑": [
+          "卯=卯",
+          "辰=乙"
+        ],
+        "亥": [
+          "丑=丑",
+          "辰=辰",
+          "巳=戊",
+          "未=未己",
+          "戌=戌"
+        ]
+      },
+      "depths": {
+        "丑": 2,
+        "亥": 6
+      },
+      "parity_first": "丑",
+      "rank_first": "丑",
+      "depth_after_parity": "亥",
+      "J": "丑亥酉",
+      "G": "丑亥酉",
+      "jingwei_locator": {
+        "j_title": 46,
+        "j": 46,
+        "g": 15,
+        "g_quarter": "上左",
+        "cell": "右下"
+      },
+      "NCL": "丑亥酉",
+      "UW": "丑亥酉",
+      "M": "亥酉未",
+      "manual": {
+        "day_stem": "丁",
+        "line": "巳",
+        "column": "卯",
+        "mark": "同",
+        "pages": [
+          543,
+          537
+        ]
+      },
+      "417_before": "丑亥酉",
+      "417": "丑亥酉",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          84,
+          "上"
+        ],
+        "NCL": 61,
+        "UW": 167
+      },
+      "old_witness_417": 6299
+    },
+    {
+      "key": "丁卯9",
+      "delta": 4,
+      "lessons": [
+        "亥丁",
+        "卯亥",
+        "未卯",
+        "亥未"
+      ],
+      "layer": "贼",
+      "positions": "34",
+      "raw": "未亥",
+      "ground": {
+        "未": "卯",
+        "亥": "未"
+      },
+      "eligible": "未亥",
+      "marks": {
+        "未": [
+          "卯=卯",
+          "辰=乙"
+        ],
+        "亥": [
+          "未=未己",
+          "戌=戌"
+        ]
+      },
+      "depths": {
+        "未": 2,
+        "亥": 3
+      },
+      "parity_first": "未",
+      "rank_first": "未",
+      "depth_after_parity": "亥",
+      "J": "未亥卯",
+      "G": "未亥卯",
+      "jingwei_locator": {
+        "j_title": 46,
+        "j": 47,
+        "g": 15,
+        "g_quarter": "下右",
+        "cell": "右下"
+      },
+      "NCL": "未亥卯",
+      "UW": "未亥卯",
+      "M": "未亥卯",
+      "manual": {
+        "day_stem": "丁",
+        "line": "亥",
+        "column": "卯",
+        "mark": "明",
+        "pages": [
+          543,
+          537
+        ]
+      },
+      "417_before": "未亥卯",
+      "417": "未亥卯",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          87,
+          "上"
+        ],
+        "NCL": 67,
+        "UW": 173
+      },
+      "old_witness_417": 6300
+    },
+    {
+      "key": "丁卯12",
+      "delta": 1,
+      "lessons": [
+        "申丁",
+        "酉申",
+        "辰卯",
+        "巳辰"
+      ],
+      "layer": "贼",
+      "positions": "13",
+      "raw": "申辰",
+      "ground": {
+        "申": "未",
+        "辰": "卯"
+      },
+      "eligible": "申辰",
+      "marks": {
+        "申": [
+          "未=丁"
+        ],
+        "辰": [
+          "卯=卯"
+        ]
+      },
+      "depths": {
+        "申": 1,
+        "辰": 1
+      },
+      "parity_first": "辰",
+      "rank_first": "辰",
+      "depth_after_parity": "申辰",
+      "J": "辰巳午",
+      "G": "辰巳午",
+      "jingwei_locator": {
+        "j_title": 46,
+        "j": 47,
+        "g": 15,
+        "g_quarter": "下右",
+        "cell": "左下"
+      },
+      "NCL": "辰巳午",
+      "UW": "辰巳午",
+      "M": "辰巳午",
+      "manual": {
+        "day_stem": "丁",
+        "line": "申",
+        "column": "卯",
+        "mark": "明",
+        "pages": [
+          543,
+          537
+        ]
+      },
+      "417_before": "辰巳午",
+      "417": "辰巳午",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          88,
+          "下"
+        ],
+        "NCL": 70,
+        "UW": 176
+      },
+      "old_witness_417": 6301
+    },
+    {
+      "key": "戊辰6",
+      "delta": 7,
+      "lessons": [
+        "子戊",
+        "未子",
+        "亥辰",
+        "午亥"
+      ],
+      "layer": "贼",
+      "positions": "134",
+      "raw": "子亥午",
+      "ground": {
+        "子": "巳",
+        "亥": "辰",
+        "午": "亥"
+      },
+      "eligible": "子午",
+      "marks": {
+        "子": [
+          "巳=戊",
+          "未=未己",
+          "戌=戌"
+        ],
+        "午": [
+          "亥=亥壬",
+          "子=子",
+          "丑=癸"
+        ]
+      },
+      "depths": {
+        "子": 4,
+        "午": 4
+      },
+      "parity_first": "子午",
+      "rank_first": "子午",
+      "depth_after_parity": "子午",
+      "J": "子未寅",
+      "G": "子未寅",
+      "jingwei_locator": {
+        "j_title": 48,
+        "j": 48,
+        "g": 15,
+        "g_quarter": "下左",
+        "cell": "左下"
+      },
+      "NCL": "子未寅",
+      "UW": "子未寅",
+      "M": "子未寅",
+      "manual": {
+        "day_stem": "戊",
+        "line": "子",
+        "column": "辰",
+        "mark": "同",
+        "pages": [
+          544,
+          538
+        ]
+      },
+      "417_before": "子未寅",
+      "417": "子未寅",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          91,
+          "下"
+        ],
+        "NCL": 76,
+        "UW": 182
+      },
+      "old_witness_417": 6291
+    },
+    {
+      "key": "戊辰7",
+      "delta": 6,
+      "lessons": [
+        "亥戊",
+        "巳亥",
+        "戌辰",
+        "辰戌"
+      ],
+      "layer": "贼",
+      "positions": "12",
+      "raw": "亥巳",
+      "ground": {
+        "亥": "巳",
+        "巳": "亥"
+      },
+      "eligible": "亥巳",
+      "marks": {
+        "亥": [
+          "巳=戊",
+          "未=未己",
+          "戌=戌"
+        ],
+        "巳": [
+          "亥=亥壬",
+          "子=子",
+          "丑=癸"
+        ]
+      },
+      "depths": {
+        "亥": 4,
+        "巳": 4
+      },
+      "parity_first": "亥巳",
+      "rank_first": "亥巳",
+      "depth_after_parity": "亥巳",
+      "J": "巳亥巳",
+      "G": "巳亥巳",
+      "jingwei_locator": {
+        "j_title": 48,
+        "j": 49,
+        "g": 16,
+        "g_quarter": "上右",
+        "cell": "右上"
+      },
+      "NCL": "亥巳亥",
+      "UW": "亥巳亥",
+      "M": "巳亥巳",
+      "manual": {
+        "day_stem": "戊",
+        "line": "亥",
+        "column": "辰",
+        "mark": "明",
+        "pages": [
+          544,
+          538
+        ]
+      },
+      "417_before": "亥巳亥",
+      "417": "亥巳亥",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          92,
+          "上"
+        ],
+        "NCL": 77,
+        "UW": 183
+      },
+      "old_witness_417": 6292
+    },
+    {
+      "key": "己巳6",
+      "delta": 7,
+      "lessons": [
+        "寅己",
+        "酉寅",
+        "子巳",
+        "未子"
+      ],
+      "layer": "克",
+      "positions": "1234",
+      "raw": "寅酉子未",
+      "ground": {
+        "寅": "未",
+        "酉": "寅",
+        "子": "巳",
+        "未": "子"
+      },
+      "eligible": "酉未",
+      "marks": {
+        "酉": [
+          "寅=寅甲",
+          "卯=卯",
+          "辰=乙"
+        ],
+        "未": [
+          "子=子",
+          "丑=癸"
+        ]
+      },
+      "depths": {
+        "酉": 4,
+        "未": 2
+      },
+      "parity_first": "酉",
+      "rank_first": "酉",
+      "depth_after_parity": "酉",
+      "J": "酉辰亥",
+      "G": "酉辰亥",
+      "jingwei_locator": {
+        "j_title": 50,
+        "j": 50,
+        "g": 16,
+        "g_quarter": "上左",
+        "cell": "左下"
+      },
+      "NCL": "酉辰亥",
+      "UW": "酉辰亥",
+      "M": "酉辰亥",
+      "manual": {
+        "day_stem": "己",
+        "line": "寅",
+        "column": "巳",
+        "mark": "明",
+        "pages": [
+          545,
+          539
+        ]
+      },
+      "417_before": "酉辰亥",
+      "417": "酉辰亥",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          97,
+          "下"
+        ],
+        "NCL": 95,
+        "UW": 194
+      },
+      "old_witness_417": 6302
+    },
+    {
+      "key": "己巳9",
+      "delta": 4,
+      "lessons": [
+        "亥己",
+        "卯亥",
+        "酉巳",
+        "丑酉"
+      ],
+      "layer": "贼",
+      "positions": "13",
+      "raw": "亥酉",
+      "ground": {
+        "亥": "未",
+        "酉": "巳"
+      },
+      "eligible": "亥酉",
+      "marks": {
+        "亥": [
+          "未=未己",
+          "戌=戌"
+        ],
+        "酉": [
+          "巳=巳丙",
+          "午=午",
+          "未=丁"
+        ]
+      },
+      "depths": {
+        "亥": 3,
+        "酉": 4
+      },
+      "parity_first": "酉",
+      "rank_first": "酉",
+      "depth_after_parity": "酉",
+      "J": "酉丑巳",
+      "G": "酉丑巳",
+      "jingwei_locator": {
+        "j_title": 50,
+        "j": 51,
+        "g": 16,
+        "g_quarter": "下右",
+        "cell": "右下"
+      },
+      "NCL": "酉丑巳",
+      "UW": "酉丑巳",
+      "M": "酉丑巳",
+      "manual": {
+        "day_stem": "己",
+        "line": "亥",
+        "column": "巳",
+        "mark": "明",
+        "pages": [
+          545,
+          539
+        ]
+      },
+      "417_before": "酉丑巳",
+      "417": "酉丑巳",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          99,
+          "上"
+        ],
+        "NCL": 98,
+        "UW": 197
+      },
+      "old_witness_417": 6303
+    },
+    {
+      "key": "庚午3",
+      "delta": 10,
+      "lessons": [
+        "午庚",
+        "辰午",
+        "辰午",
+        "寅辰"
+      ],
+      "layer": "克",
+      "positions": "14",
+      "raw": "午寅",
+      "ground": {
+        "午": "申",
+        "寅": "辰"
+      },
+      "eligible": "午寅",
+      "marks": {
+        "午": [
+          "申=申庚",
+          "酉=酉",
+          "戌=辛"
+        ],
+        "寅": [
+          "辰=辰",
+          "巳=戊",
+          "未=未己",
+          "戌=戌",
+          "丑=丑"
+        ]
+      },
+      "depths": {
+        "午": 4,
+        "寅": 6
+      },
+      "parity_first": "午",
+      "rank_first": "午",
+      "depth_after_parity": "寅",
+      "J": "午辰寅",
+      "G": "午辰寅",
+      "jingwei_locator": {
+        "j_title": 52,
+        "j": 52,
+        "g": 16,
+        "g_quarter": "下左",
+        "cell": "右下"
+      },
+      "NCL": "午辰寅",
+      "UW": "午辰寅",
+      "M": "午辰寅",
+      "manual": {
+        "day_stem": "庚",
+        "line": "午",
+        "column": "午",
+        "mark": "明",
+        "pages": [
+          546,
+          540
+        ]
+      },
+      "417_before": "午辰寅",
+      "417": "午辰寅",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          102,
+          "上"
+        ],
+        "NCL": 104,
+        "UW": 203
+      },
+      "old_witness_417": 6304
+    },
+    {
+      "key": "庚午5",
+      "delta": 8,
+      "lessons": [
+        "辰庚",
+        "子辰",
+        "寅午",
+        "戌寅"
+      ],
+      "layer": "贼",
+      "positions": "24",
+      "raw": "子戌",
+      "ground": {
+        "子": "辰",
+        "戌": "寅"
+      },
+      "eligible": "子戌",
+      "marks": {
+        "子": [
+          "辰=辰",
+          "巳=戊",
+          "未=未己",
+          "戌=戌"
+        ],
+        "戌": [
+          "寅=寅甲",
+          "卯=卯",
+          "辰=乙"
+        ]
+      },
+      "depths": {
+        "子": 5,
+        "戌": 4
+      },
+      "parity_first": "戌",
+      "rank_first": "戌",
+      "depth_after_parity": "子",
+      "J": "戌午寅",
+      "G": "戌午寅",
+      "jingwei_locator": {
+        "j_title": 52,
+        "j": 52,
+        "g": 16,
+        "g_quarter": "下左",
+        "cell": "左中"
+      },
+      "NCL": "戌午寅",
+      "UW": "戌午寅",
+      "M": "子申辰",
+      "manual": {
+        "day_stem": "庚",
+        "line": "辰",
+        "column": "午",
+        "mark": "同",
+        "pages": [
+          546,
+          540
+        ]
+      },
+      "417_before": "戌午寅",
+      "417": "戌午寅",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          103,
+          "上"
+        ],
+        "NCL": 106,
+        "UW": 205
+      },
+      "old_witness_417": 6305
+    },
+    {
+      "key": "庚午7",
+      "delta": 6,
+      "lessons": [
+        "寅庚",
+        "申寅",
+        "子午",
+        "午子"
+      ],
+      "layer": "贼",
+      "positions": "14",
+      "raw": "寅午",
+      "ground": {
+        "寅": "申",
+        "午": "子"
+      },
+      "eligible": "寅午",
+      "marks": {
+        "寅": [
+          "申=申庚",
+          "酉=酉",
+          "戌=辛"
+        ],
+        "午": [
+          "子=子",
+          "丑=癸"
+        ]
+      },
+      "depths": {
+        "寅": 4,
+        "午": 2
+      },
+      "parity_first": "寅",
+      "rank_first": "寅",
+      "depth_after_parity": "寅",
+      "J": "寅申寅",
+      "G": "寅申寅",
+      "jingwei_locator": {
+        "j_title": 52,
+        "j": 53,
+        "g": 17,
+        "g_quarter": "上右",
+        "cell": "右上"
+      },
+      "NCL": "寅申寅",
+      "UW": "寅申寅",
+      "M": "寅申寅",
+      "manual": {
+        "day_stem": "庚",
+        "line": "寅",
+        "column": "午",
+        "mark": "同",
+        "pages": [
+          546,
+          540
+        ]
+      },
+      "417_before": "寅申寅",
+      "417": "寅申寅",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          104,
+          "上"
+        ],
+        "NCL": 108,
+        "UW": 207
+      },
+      "old_witness_417": 6306
+    },
+    {
+      "key": "庚午9",
+      "delta": 4,
+      "lessons": [
+        "子庚",
+        "辰子",
+        "戌午",
+        "寅戌"
+      ],
+      "layer": "克",
+      "positions": "24",
+      "raw": "辰寅",
+      "ground": {
+        "辰": "子",
+        "寅": "戌"
+      },
+      "eligible": "辰寅",
+      "marks": {
+        "辰": [
+          "子=子",
+          "丑=癸"
+        ],
+        "寅": [
+          "戌=戌",
+          "丑=丑"
+        ]
+      },
+      "depths": {
+        "辰": 2,
+        "寅": 2
+      },
+      "parity_first": "辰",
+      "rank_first": "辰",
+      "depth_after_parity": "辰寅",
+      "J": "辰申子",
+      "G": "辰申子",
+      "jingwei_locator": {
+        "j_title": 52,
+        "j": 53,
+        "g": 17,
+        "g_quarter": "上右",
+        "cell": "右下"
+      },
+      "NCL": "辰申子",
+      "UW": "辰申子",
+      "M": "辰申子",
+      "manual": {
+        "day_stem": "庚",
+        "line": "子",
+        "column": "午",
+        "mark": "同",
+        "pages": [
+          546,
+          540
+        ]
+      },
+      "417_before": "辰申子",
+      "417": "辰申子",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          105,
+          "上"
+        ],
+        "NCL": 110,
+        "UW": 209
+      },
+      "old_witness_417": 6307
+    },
+    {
+      "key": "庚午11",
+      "delta": 2,
+      "lessons": [
+        "戌庚",
+        "子戌",
+        "申午",
+        "戌申"
+      ],
+      "layer": "贼",
+      "positions": "23",
+      "raw": "子申",
+      "ground": {
+        "子": "戌",
+        "申": "午"
+      },
+      "eligible": "子申",
+      "marks": {
+        "子": [
+          "戌=戌"
+        ],
+        "申": [
+          "午=午",
+          "未=丁"
+        ]
+      },
+      "depths": {
+        "子": 1,
+        "申": 2
+      },
+      "parity_first": "申",
+      "rank_first": "申",
+      "depth_after_parity": "申",
+      "J": "申戌子",
+      "G": "申戌子",
+      "jingwei_locator": {
+        "j_title": 52,
+        "j": 53,
+        "g": 17,
+        "g_quarter": "上右",
+        "cell": "左中"
+      },
+      "NCL": "申戌子",
+      "UW": "申戌子",
+      "M": "申戌子",
+      "manual": {
+        "day_stem": "庚",
+        "line": "戌",
+        "column": "午",
+        "mark": "同",
+        "pages": [
+          546,
+          540
+        ]
+      },
+      "417_before": "申戌子",
+      "417": "申戌子",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          106,
+          "上"
+        ],
+        "NCL": 112,
+        "UW": 211
+      },
+      "old_witness_417": 6308
+    },
+    {
+      "key": "辛未6",
+      "delta": 7,
+      "lessons": [
+        "巳辛",
+        "子巳",
+        "寅未",
+        "酉寅"
+      ],
+      "layer": "克",
+      "positions": "1234",
+      "raw": "巳子寅酉",
+      "ground": {
+        "巳": "戌",
+        "子": "巳",
+        "寅": "未",
+        "酉": "寅"
+      },
+      "eligible": "巳酉",
+      "marks": {
+        "巳": [
+          "戌=辛"
+        ],
+        "酉": [
+          "寅=寅甲",
+          "卯=卯",
+          "辰=乙"
+        ]
+      },
+      "depths": {
+        "巳": 1,
+        "酉": 4
+      },
+      "parity_first": "酉",
+      "rank_first": "酉",
+      "depth_after_parity": "酉",
+      "J": "酉辰亥",
+      "G": "酉辰亥",
+      "jingwei_locator": {
+        "j_title": 54,
+        "j": 54,
+        "g": 17,
+        "g_quarter": "上左",
+        "cell": "左下"
+      },
+      "NCL": "酉辰亥",
+      "UW": "酉辰亥",
+      "M": "酉辰亥",
+      "manual": {
+        "day_stem": "辛",
+        "line": "巳",
+        "column": "未",
+        "mark": "明",
+        "pages": [
+          547,
+          541
+        ]
+      },
+      "417_before": "酉辰亥",
+      "417": "酉辰亥",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          109,
+          "下"
+        ],
+        "NCL": 119,
+        "UW": 218
+      },
+      "old_witness_417": 6309
+    },
+    {
+      "key": "辛未8",
+      "delta": 5,
+      "lessons": [
+        "卯辛",
+        "申卯",
+        "子未",
+        "巳子"
+      ],
+      "layer": "贼",
+      "positions": "134",
+      "raw": "卯子巳",
+      "ground": {
+        "卯": "戌",
+        "子": "未",
+        "巳": "子"
+      },
+      "eligible": "卯巳",
+      "marks": {
+        "卯": [
+          "戌=辛"
+        ],
+        "巳": [
+          "子=子",
+          "丑=癸"
+        ]
+      },
+      "depths": {
+        "卯": 1,
+        "巳": 2
+      },
+      "parity_first": "巳",
+      "rank_first": "巳",
+      "depth_after_parity": "巳",
+      "J": "巳戌卯",
+      "G": "巳戌卯",
+      "jingwei_locator": {
+        "j_title": 54,
+        "j": 55,
+        "g": 17,
+        "g_quarter": "下右",
+        "cell": "右中"
+      },
+      "NCL": "巳戌卯",
+      "UW": "巳戌卯",
+      "M": "巳戌卯",
+      "manual": {
+        "day_stem": "辛",
+        "line": "卯",
+        "column": "未",
+        "mark": "明",
+        "pages": [
+          547,
+          541
+        ]
+      },
+      "417_before": "巳戌卯",
+      "417": "巳戌卯",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          110,
+          "下"
+        ],
+        "NCL": 128,
+        "UW": 220
+      },
+      "old_witness_417": 6310
+    },
+    {
+      "key": "壬申6",
+      "delta": 7,
+      "lessons": [
+        "午壬",
+        "丑午",
+        "卯申",
+        "戌卯"
+      ],
+      "layer": "贼",
+      "positions": "134",
+      "raw": "午卯戌",
+      "ground": {
+        "午": "亥",
+        "卯": "申",
+        "戌": "卯"
+      },
+      "eligible": "午戌",
+      "marks": {
+        "午": [
+          "亥=亥壬",
+          "子=子",
+          "丑=癸"
+        ],
+        "戌": [
+          "卯=卯",
+          "辰=乙"
+        ]
+      },
+      "depths": {
+        "午": 4,
+        "戌": 2
+      },
+      "parity_first": "午",
+      "rank_first": "午",
+      "depth_after_parity": "午",
+      "J": "午丑申",
+      "G": "午丑申",
+      "jingwei_locator": {
+        "j_title": 56,
+        "j": 56,
+        "g": 17,
+        "g_quarter": "下左",
+        "cell": "左下"
+      },
+      "NCL": "午丑申",
+      "UW": "午丑申",
+      "M": "午丑申",
+      "manual": {
+        "day_stem": "壬",
+        "line": "午",
+        "column": "申",
+        "mark": "同",
+        "pages": [
+          548,
+          542
+        ]
+      },
+      "417_before": "午丑申",
+      "417": "午丑申",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          115,
+          "下"
+        ],
+        "NCL": 138,
+        "UW": 230
+      },
+      "old_witness_417": 6311
+    },
+    {
+      "key": "癸酉4",
+      "delta": 9,
+      "lessons": [
+        "戌癸",
+        "未戌",
+        "午酉",
+        "卯午"
+      ],
+      "layer": "克",
+      "positions": "13",
+      "raw": "戌午",
+      "ground": {
+        "戌": "丑",
+        "午": "酉"
+      },
+      "eligible": "戌午",
+      "marks": {
+        "戌": [
+          "丑=癸"
+        ],
+        "午": [
+          "酉=酉",
+          "戌=辛"
+        ]
+      },
+      "depths": {
+        "戌": 1,
+        "午": 2
+      },
+      "parity_first": "午",
+      "rank_first": "午",
+      "depth_after_parity": "午",
+      "J": "午卯子",
+      "G": "午卯子",
+      "jingwei_locator": {
+        "j_title": 58,
+        "j": 58,
+        "g": 18,
+        "g_quarter": "上左",
+        "cell": "左上"
+      },
+      "NCL": "午卯子",
+      "UW": "午卯子",
+      "M": "午卯子",
+      "manual": {
+        "day_stem": "癸",
+        "line": "戌",
+        "column": "酉",
+        "mark": "明",
+        "pages": [
+          549,
+          543
+        ]
+      },
+      "417_before": "午卯子",
+      "417": "午卯子",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          120,
+          "下"
+        ],
+        "NCL": 148,
+        "UW": 240
+      },
+      "old_witness_417": 6312
+    },
+    {
+      "key": "癸酉6",
+      "delta": 7,
+      "lessons": [
+        "申癸",
+        "卯申",
+        "辰酉",
+        "亥辰"
+      ],
+      "layer": "贼",
+      "positions": "24",
+      "raw": "卯亥",
+      "ground": {
+        "卯": "申",
+        "亥": "辰"
+      },
+      "eligible": "卯亥",
+      "marks": {
+        "卯": [
+          "申=申庚",
+          "酉=酉",
+          "戌=辛"
+        ],
+        "亥": [
+          "辰=辰",
+          "巳=戊",
+          "未=未己",
+          "戌=戌"
+        ]
+      },
+      "depths": {
+        "卯": 4,
+        "亥": 5
+      },
+      "parity_first": "卯",
+      "rank_first": "卯",
+      "depth_after_parity": "亥",
+      "J": "卯戌巳",
+      "G": "卯戌巳",
+      "jingwei_locator": {
+        "j_title": 58,
+        "j": 58,
+        "g": 18,
+        "g_quarter": "上左",
+        "cell": "左下"
+      },
+      "NCL": "卯戌巳",
+      "UW": "卯戌巳",
+      "M": "亥午丑",
+      "manual": {
+        "day_stem": "癸",
+        "line": "申",
+        "column": "酉",
+        "mark": "明",
+        "pages": [
+          549,
+          543
+        ]
+      },
+      "417_before": "卯戌巳",
+      "417": "卯戌巳",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          121,
+          "下"
+        ],
+        "NCL": 150,
+        "UW": 242
+      },
+      "old_witness_417": 6313
+    },
+    {
+      "key": "癸酉9",
+      "delta": 4,
+      "lessons": [
+        "巳癸",
+        "酉巳",
+        "丑酉",
+        "巳丑"
+      ],
+      "layer": "贼",
+      "positions": "12",
+      "raw": "巳酉",
+      "ground": {
+        "巳": "丑",
+        "酉": "巳"
+      },
+      "eligible": "巳酉",
+      "marks": {
+        "巳": [
+          "丑=癸"
+        ],
+        "酉": [
+          "巳=巳丙",
+          "午=午",
+          "未=丁"
+        ]
+      },
+      "depths": {
+        "巳": 1,
+        "酉": 4
+      },
+      "parity_first": "酉",
+      "rank_first": "酉",
+      "depth_after_parity": "酉",
+      "J": "酉丑巳",
+      "G": "酉丑巳",
+      "jingwei_locator": {
+        "j_title": 58,
+        "j": 59,
+        "g": 18,
+        "g_quarter": "下右",
+        "cell": "右下"
+      },
+      "NCL": "酉丑巳",
+      "UW": "酉丑巳",
+      "M": "酉丑巳",
+      "manual": {
+        "day_stem": "癸",
+        "line": "巳",
+        "column": "酉",
+        "mark": "同",
+        "pages": [
+          549,
+          543
+        ]
+      },
+      "417_before": "酉丑巳",
+      "417": "酉丑巳",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          123,
+          "上"
+        ],
+        "NCL": 153,
+        "UW": 245
+      },
+      "old_witness_417": 6314
+    },
+    {
+      "key": "甲戌3",
+      "delta": 10,
+      "lessons": [
+        "子甲",
+        "戌子",
+        "申戌",
+        "午申"
+      ],
+      "layer": "克",
+      "positions": "24",
+      "raw": "戌午",
+      "ground": {
+        "戌": "子",
+        "午": "申"
+      },
+      "eligible": "戌午",
+      "marks": {
+        "戌": [
+          "子=子",
+          "丑=癸"
+        ],
+        "午": [
+          "申=申庚",
+          "酉=酉",
+          "戌=辛"
+        ]
+      },
+      "depths": {
+        "戌": 2,
+        "午": 4
+      },
+      "parity_first": "午",
+      "rank_first": "午",
+      "depth_after_parity": "午",
+      "J": "午辰寅",
+      "G": "午辰寅",
+      "jingwei_locator": {
+        "j_title": 60,
+        "j": 60,
+        "g": 18,
+        "g_quarter": "下左",
+        "cell": "右下"
+      },
+      "NCL": "午辰寅",
+      "UW": "午辰寅",
+      "M": "午辰寅",
+      "manual": {
+        "day_stem": "甲",
+        "line": "子",
+        "column": "戌",
+        "mark": "同",
+        "pages": [
+          540,
+          534
+        ]
+      },
+      "417_before": "午辰寅",
+      "417": "午辰寅",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          126,
+          "上"
+        ],
+        "NCL": 166,
+        "UW": 252
+      },
+      "old_witness_417": 6315
+    },
+    {
+      "key": "甲戌11",
+      "delta": 2,
+      "lessons": [
+        "辰甲",
+        "午辰",
+        "子戌",
+        "寅子"
+      ],
+      "layer": "贼",
+      "positions": "13",
+      "raw": "辰子",
+      "ground": {
+        "辰": "寅",
+        "子": "戌"
+      },
+      "eligible": "辰子",
+      "marks": {
+        "辰": [
+          "寅=寅甲",
+          "卯=卯"
+        ],
+        "子": [
+          "戌=戌"
+        ]
+      },
+      "depths": {
+        "辰": 3,
+        "子": 1
+      },
+      "parity_first": "辰",
+      "rank_first": "辰",
+      "depth_after_parity": "辰",
+      "J": "辰午申",
+      "G": "辰午申",
+      "jingwei_locator": {
+        "j_title": 60,
+        "j": 61,
+        "g": 19,
+        "g_quarter": "上右",
+        "cell": "左中"
+      },
+      "NCL": "辰午申",
+      "UW": "辰午申",
+      "M": "辰午申",
+      "manual": {
+        "day_stem": "甲",
+        "line": "辰",
+        "column": "戌",
+        "mark": "同",
+        "pages": [
+          540,
+          534
+        ]
+      },
+      "417_before": "辰午申",
+      "417": "辰午申",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          130,
+          "上"
+        ],
+        "NCL": 174,
+        "UW": 260
+      },
+      "old_witness_417": 6316
+    },
+    {
+      "key": "乙亥5",
+      "delta": 8,
+      "lessons": [
+        "子乙",
+        "申子",
+        "未亥",
+        "卯未"
+      ],
+      "layer": "克",
+      "positions": "34",
+      "raw": "未卯",
+      "ground": {
+        "未": "亥",
+        "卯": "未"
+      },
+      "eligible": "未卯",
+      "marks": {
+        "未": [
+          "亥=亥壬",
+          "子=子",
+          "丑=癸"
+        ],
+        "卯": [
+          "未=未己",
+          "戌=戌",
+          "丑=丑"
+        ]
+      },
+      "depths": {
+        "未": 4,
+        "卯": 4
+      },
+      "parity_first": "未",
+      "rank_first": "未",
+      "depth_after_parity": "未卯",
+      "J": "未卯亥",
+      "G": "未卯亥",
+      "jingwei_locator": {
+        "j_title": 62,
+        "j": 62,
+        "g": 19,
+        "g_quarter": "上左",
+        "cell": "左中"
+      },
+      "NCL": "未卯亥",
+      "UW": "未卯亥",
+      "M": "未卯亥",
+      "manual": {
+        "day_stem": "乙",
+        "line": "子",
+        "column": "亥",
+        "mark": "明",
+        "pages": [
+          541,
+          535
+        ]
+      },
+      "417_before": "未卯亥",
+      "417": "未卯亥",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          133,
+          "上"
+        ],
+        "NCL": 180,
+        "UW": 266
+      },
+      "old_witness_417": 6317
+    },
+    {
+      "key": "丙子6",
+      "delta": 7,
+      "lessons": [
+        "子丙",
+        "未子",
+        "未子",
+        "寅未"
+      ],
+      "layer": "克",
+      "positions": "1234",
+      "raw": "子未未寅",
+      "ground": {
+        "子": "巳",
+        "未": "子",
+        "寅": "未"
+      },
+      "eligible": "子寅",
+      "marks": {
+        "子": [
+          "巳=巳丙",
+          "午=午",
+          "未=丁"
+        ],
+        "寅": [
+          "未=未己",
+          "戌=戌",
+          "丑=丑"
+        ]
+      },
+      "depths": {
+        "子": 4,
+        "寅": 4
+      },
+      "parity_first": "子",
+      "rank_first": "子",
+      "depth_after_parity": "子寅",
+      "J": "子未寅",
+      "G": "子未寅",
+      "jingwei_locator": {
+        "j_title": 64,
+        "j": 64,
+        "g": 19,
+        "g_quarter": "下左",
+        "cell": "左下"
+      },
+      "NCL": "子未寅",
+      "UW": "子未寅",
+      "M": "子未寅",
+      "manual": {
+        "day_stem": "丙",
+        "line": "子",
+        "column": "子",
+        "mark": "明",
+        "pages": [
+          542,
+          536
+        ]
+      },
+      "417_before": "子未寅",
+      "417": "子未寅",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          139,
+          "下"
+        ],
+        "NCL": 193,
+        "UW": 279
+      },
+      "old_witness_417": 6318
+    },
+    {
+      "key": "己卯3",
+      "delta": 10,
+      "lessons": [
+        "巳己",
+        "卯巳",
+        "丑卯",
+        "亥丑"
+      ],
+      "layer": "贼",
+      "positions": "34",
+      "raw": "丑亥",
+      "ground": {
+        "丑": "卯",
+        "亥": "丑"
+      },
+      "eligible": "丑亥",
+      "marks": {
+        "丑": [
+          "卯=卯",
+          "辰=乙"
+        ],
+        "亥": [
+          "丑=丑",
+          "辰=辰",
+          "巳=戊",
+          "未=未己",
+          "戌=戌"
+        ]
+      },
+      "depths": {
+        "丑": 2,
+        "亥": 6
+      },
+      "parity_first": "丑",
+      "rank_first": "丑",
+      "depth_after_parity": "亥",
+      "J": "丑亥酉",
+      "G": "丑亥酉",
+      "jingwei_locator": {
+        "j_title": 70,
+        "j": 70,
+        "g": 21,
+        "g_quarter": "上左",
+        "cell": "右下"
+      },
+      "NCL": "丑亥酉",
+      "UW": "丑亥酉",
+      "M": "亥酉未",
+      "manual": {
+        "day_stem": "己",
+        "line": "巳",
+        "column": "卯",
+        "mark": "同",
+        "pages": [
+          545,
+          539
+        ]
+      },
+      "417_before": "丑亥酉",
+      "417": "丑亥酉",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          156,
+          "上"
+        ],
+        "NCL": 240,
+        "UW": 312
+      },
+      "old_witness_417": 6319
+    },
+    {
+      "key": "己卯5",
+      "delta": 8,
+      "lessons": [
+        "卯己",
+        "亥卯",
+        "亥卯",
+        "未亥"
+      ],
+      "layer": "克",
+      "positions": "14",
+      "raw": "卯未",
+      "ground": {
+        "卯": "未",
+        "未": "亥"
+      },
+      "eligible": "卯未",
+      "marks": {
+        "卯": [
+          "未=未己",
+          "戌=戌",
+          "丑=丑"
+        ],
+        "未": [
+          "亥=亥壬",
+          "子=子",
+          "丑=癸"
+        ]
+      },
+      "depths": {
+        "卯": 4,
+        "未": 4
+      },
+      "parity_first": "未",
+      "rank_first": "未",
+      "depth_after_parity": "卯未",
+      "J": "未卯亥",
+      "G": "未卯亥",
+      "jingwei_locator": {
+        "j_title": 70,
+        "j": 70,
+        "g": 21,
+        "g_quarter": "上左",
+        "cell": "左中"
+      },
+      "NCL": "未卯亥",
+      "UW": "未卯亥",
+      "M": "未卯亥",
+      "manual": {
+        "day_stem": "己",
+        "line": "卯",
+        "column": "卯",
+        "mark": "明",
+        "pages": [
+          545,
+          539
+        ]
+      },
+      "417_before": "未卯亥",
+      "417": "未卯亥",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          157,
+          "上"
+        ],
+        "NCL": 242,
+        "UW": 314
+      },
+      "old_witness_417": 6320
+    },
+    {
+      "key": "己卯9",
+      "delta": 4,
+      "lessons": [
+        "亥己",
+        "卯亥",
+        "未卯",
+        "亥未"
+      ],
+      "layer": "贼",
+      "positions": "134",
+      "raw": "亥未亥",
+      "ground": {
+        "亥": "未",
+        "未": "卯"
+      },
+      "eligible": "亥未",
+      "marks": {
+        "亥": [
+          "未=未己",
+          "戌=戌"
+        ],
+        "未": [
+          "卯=卯",
+          "辰=乙"
+        ]
+      },
+      "depths": {
+        "亥": 3,
+        "未": 2
+      },
+      "parity_first": "未",
+      "rank_first": "未",
+      "depth_after_parity": "亥",
+      "J": "未亥卯",
+      "G": "未亥卯",
+      "jingwei_locator": {
+        "j_title": 70,
+        "j": 71,
+        "g": 21,
+        "g_quarter": "下右",
+        "cell": "右下"
+      },
+      "NCL": "未亥卯",
+      "UW": "未亥卯",
+      "M": "未亥卯",
+      "manual": {
+        "day_stem": "己",
+        "line": "亥",
+        "column": "卯",
+        "mark": "明",
+        "pages": [
+          545,
+          539
+        ]
+      },
+      "417_before": "未亥卯",
+      "417": "未亥卯",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          159,
+          "上"
+        ],
+        "NCL": 246,
+        "UW": 318
+      },
+      "old_witness_417": 6321
+    },
+    {
+      "key": "庚辰3",
+      "delta": 10,
+      "lessons": [
+        "午庚",
+        "辰午",
+        "寅辰",
+        "子寅"
+      ],
+      "layer": "克",
+      "positions": "13",
+      "raw": "午寅",
+      "ground": {
+        "午": "申",
+        "寅": "辰"
+      },
+      "eligible": "午寅",
+      "marks": {
+        "午": [
+          "申=申庚",
+          "酉=酉",
+          "戌=辛"
+        ],
+        "寅": [
+          "辰=辰",
+          "巳=戊",
+          "未=未己",
+          "戌=戌",
+          "丑=丑"
+        ]
+      },
+      "depths": {
+        "午": 4,
+        "寅": 6
+      },
+      "parity_first": "午",
+      "rank_first": "午",
+      "depth_after_parity": "寅",
+      "J": "午辰寅",
+      "G": "午辰寅",
+      "jingwei_locator": {
+        "j_title": 72,
+        "j": 72,
+        "g": 21,
+        "g_quarter": "下左",
+        "cell": "右下"
+      },
+      "NCL": "午辰寅",
+      "UW": "午辰寅",
+      "M": "寅子戌",
+      "manual": {
+        "day_stem": "庚",
+        "line": "午",
+        "column": "辰",
+        "mark": "明",
+        "pages": [
+          546,
+          540
+        ]
+      },
+      "417_before": "午辰寅",
+      "417": "午辰寅",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          162,
+          "上"
+        ],
+        "NCL": 252,
+        "UW": 324
+      },
+      "old_witness_417": 6322
+    },
+    {
+      "key": "庚辰6",
+      "delta": 7,
+      "lessons": [
+        "卯庚",
+        "戌卯",
+        "亥辰",
+        "午亥"
+      ],
+      "layer": "贼",
+      "positions": "1234",
+      "raw": "卯戌亥午",
+      "ground": {
+        "卯": "申",
+        "戌": "卯",
+        "亥": "辰",
+        "午": "亥"
+      },
+      "eligible": "戌午",
+      "marks": {
+        "戌": [
+          "卯=卯",
+          "辰=乙"
+        ],
+        "午": [
+          "亥=亥壬",
+          "子=子",
+          "丑=癸"
+        ]
+      },
+      "depths": {
+        "戌": 2,
+        "午": 4
+      },
+      "parity_first": "午",
+      "rank_first": "午",
+      "depth_after_parity": "午",
+      "J": "午丑申",
+      "G": "午丑申",
+      "jingwei_locator": {
+        "j_title": 72,
+        "j": 72,
+        "g": 21,
+        "g_quarter": "下左",
+        "cell": "左下"
+      },
+      "NCL": "午丑申",
+      "UW": "午丑申",
+      "M": "午丑申",
+      "manual": {
+        "day_stem": "庚",
+        "line": "卯",
+        "column": "辰",
+        "mark": "明",
+        "pages": [
+          546,
+          540
+        ]
+      },
+      "417_before": "午丑申",
+      "417": "午丑申",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          163,
+          "下"
+        ],
+        "NCL": 255,
+        "UW": 327
+      },
+      "old_witness_417": 6323
+    },
+    {
+      "key": "庚辰11",
+      "delta": 2,
+      "lessons": [
+        "戌庚",
+        "子戌",
+        "午辰",
+        "申午"
+      ],
+      "layer": "贼",
+      "positions": "24",
+      "raw": "子申",
+      "ground": {
+        "子": "戌",
+        "申": "午"
+      },
+      "eligible": "子申",
+      "marks": {
+        "子": [
+          "戌=戌"
+        ],
+        "申": [
+          "午=午",
+          "未=丁"
+        ]
+      },
+      "depths": {
+        "子": 1,
+        "申": 2
+      },
+      "parity_first": "申",
+      "rank_first": "申",
+      "depth_after_parity": "申",
+      "J": "申戌子",
+      "G": "申戌子",
+      "jingwei_locator": {
+        "j_title": 72,
+        "j": 73,
+        "g": 22,
+        "g_quarter": "上右",
+        "cell": "左中"
+      },
+      "NCL": "申戌子",
+      "UW": "申戌子",
+      "M": "申戌子",
+      "manual": {
+        "day_stem": "庚",
+        "line": "戌",
+        "column": "辰",
+        "mark": "明",
+        "pages": [
+          546,
+          540
+        ]
+      },
+      "417_before": "申戌子",
+      "417": "申戌子",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          166,
+          "上"
+        ],
+        "NCL": 260,
+        "UW": 332
+      },
+      "old_witness_417": 6324
+    },
+    {
+      "key": "辛巳6",
+      "delta": 7,
+      "lessons": [
+        "巳辛",
+        "子巳",
+        "子巳",
+        "未子"
+      ],
+      "layer": "克",
+      "positions": "1234",
+      "raw": "巳子子未",
+      "ground": {
+        "巳": "戌",
+        "子": "巳",
+        "未": "子"
+      },
+      "eligible": "巳未",
+      "marks": {
+        "巳": [
+          "戌=辛"
+        ],
+        "未": [
+          "子=子",
+          "丑=癸"
+        ]
+      },
+      "depths": {
+        "巳": 1,
+        "未": 2
+      },
+      "parity_first": "未",
+      "rank_first": "子",
+      "depth_after_parity": "未",
+      "J": "未寅酉",
+      "G": "未寅酉",
+      "jingwei_locator": {
+        "j_title": 74,
+        "j": 74,
+        "g": 22,
+        "g_quarter": "上左",
+        "cell": "左下"
+      },
+      "NCL": "未寅酉",
+      "UW": "未寅酉",
+      "M": "未寅酉",
+      "manual": {
+        "day_stem": "辛",
+        "line": "巳",
+        "column": "巳",
+        "mark": "明",
+        "pages": [
+          547,
+          541
+        ]
+      },
+      "417_before": "未寅酉",
+      "417": "未寅酉",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          169,
+          "下"
+        ],
+        "NCL": 267,
+        "UW": 339
+      },
+      "old_witness_417": 6325
+    },
+    {
+      "key": "癸未5",
+      "delta": 8,
+      "lessons": [
+        "酉癸",
+        "巳酉",
+        "卯未",
+        "亥卯"
+      ],
+      "layer": "克",
+      "positions": "23",
+      "raw": "巳卯",
+      "ground": {
+        "巳": "酉",
+        "卯": "未"
+      },
+      "eligible": "巳卯",
+      "marks": {
+        "巳": [
+          "酉=酉",
+          "戌=辛"
+        ],
+        "卯": [
+          "未=未己",
+          "戌=戌",
+          "丑=丑"
+        ]
+      },
+      "depths": {
+        "巳": 2,
+        "卯": 4
+      },
+      "parity_first": "巳",
+      "rank_first": "巳",
+      "depth_after_parity": "卯",
+      "J": "巳丑酉",
+      "G": "巳丑酉",
+      "jingwei_locator": {
+        "j_title": 78,
+        "j": 78,
+        "g": 23,
+        "g_quarter": "上左",
+        "cell": "左中"
+      },
+      "NCL": "巳丑酉",
+      "UW": "巳酉丑",
+      "M": "卯亥未",
+      "manual": {
+        "day_stem": "癸",
+        "line": "酉",
+        "column": "未",
+        "mark": "明",
+        "pages": [
+          549,
+          543
+        ]
+      },
+      "417_before": "巳丑酉",
+      "417": "巳丑酉",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          181,
+          "上"
+        ],
+        "NCL": 297,
+        "UW": 362
+      },
+      "old_witness_417": 6326
+    },
+    {
+      "key": "癸未9",
+      "delta": 4,
+      "lessons": [
+        "巳癸",
+        "酉巳",
+        "亥未",
+        "卯亥"
+      ],
+      "layer": "贼",
+      "positions": "123",
+      "raw": "巳酉亥",
+      "ground": {
+        "巳": "丑",
+        "酉": "巳",
+        "亥": "未"
+      },
+      "eligible": "巳酉亥",
+      "marks": {
+        "巳": [
+          "丑=癸"
+        ],
+        "酉": [
+          "巳=巳丙",
+          "午=午",
+          "未=丁"
+        ],
+        "亥": [
+          "未=未己",
+          "戌=戌"
+        ]
+      },
+      "depths": {
+        "巳": 1,
+        "酉": 4,
+        "亥": 3
+      },
+      "parity_first": "酉",
+      "rank_first": "酉",
+      "depth_after_parity": "酉",
+      "J": "酉丑巳",
+      "G": "酉丑巳",
+      "jingwei_locator": {
+        "j_title": 78,
+        "j": 79,
+        "g": 23,
+        "g_quarter": "下右",
+        "cell": "右下"
+      },
+      "NCL": "酉丑巳",
+      "UW": "酉丑巳",
+      "M": "酉丑巳",
+      "manual": {
+        "day_stem": "癸",
+        "line": "巳",
+        "column": "未",
+        "mark": "同",
+        "pages": [
+          549,
+          543
+        ]
+      },
+      "417_before": "酉丑巳",
+      "417": "酉丑巳",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          183,
+          "上"
+        ],
+        "NCL": 301,
+        "UW": 366
+      },
+      "old_witness_417": 6327
+    },
+    {
+      "key": "甲申3",
+      "delta": 10,
+      "lessons": [
+        "子甲",
+        "戌子",
+        "午申",
+        "辰午"
+      ],
+      "layer": "克",
+      "positions": "23",
+      "raw": "戌午",
+      "ground": {
+        "戌": "子",
+        "午": "申"
+      },
+      "eligible": "戌午",
+      "marks": {
+        "戌": [
+          "子=子",
+          "丑=癸"
+        ],
+        "午": [
+          "申=申庚",
+          "酉=酉",
+          "戌=辛"
+        ]
+      },
+      "depths": {
+        "戌": 2,
+        "午": 4
+      },
+      "parity_first": "午",
+      "rank_first": "午",
+      "depth_after_parity": "午",
+      "J": "午辰寅",
+      "G": "午辰寅",
+      "jingwei_locator": {
+        "j_title": 80,
+        "j": 80,
+        "g": 23,
+        "g_quarter": "下左",
+        "cell": "右下"
+      },
+      "NCL": "午辰寅",
+      "UW": "午辰寅",
+      "M": "午辰寅",
+      "manual": {
+        "day_stem": "甲",
+        "line": "子",
+        "column": "申",
+        "mark": "明",
+        "pages": [
+          540,
+          534
+        ]
+      },
+      "417_before": "午辰寅",
+      "417": "午辰寅",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          186,
+          "上"
+        ],
+        "NCL": 314,
+        "UW": 373
+      },
+      "old_witness_417": 6328
+    },
+    {
+      "key": "甲申5",
+      "delta": 8,
+      "lessons": [
+        "戌甲",
+        "午戌",
+        "辰申",
+        "子辰"
+      ],
+      "layer": "贼",
+      "positions": "14",
+      "raw": "戌子",
+      "ground": {
+        "戌": "寅",
+        "子": "辰"
+      },
+      "eligible": "戌子",
+      "marks": {
+        "戌": [
+          "寅=寅甲",
+          "卯=卯",
+          "辰=乙"
+        ],
+        "子": [
+          "辰=辰",
+          "巳=戊",
+          "未=未己",
+          "戌=戌"
+        ]
+      },
+      "depths": {
+        "戌": 4,
+        "子": 5
+      },
+      "parity_first": "戌",
+      "rank_first": "戌",
+      "depth_after_parity": "子",
+      "J": "戌午寅",
+      "G": "戌午寅",
+      "jingwei_locator": {
+        "j_title": 80,
+        "j": 80,
+        "g": 23,
+        "g_quarter": "下左",
+        "cell": "左中"
+      },
+      "NCL": "戌午寅",
+      "UW": "戌午寅",
+      "M": "子申辰",
+      "manual": {
+        "day_stem": "甲",
+        "line": "戌",
+        "column": "申",
+        "mark": "明",
+        "pages": [
+          540,
+          534
+        ]
+      },
+      "417_before": "戌午寅",
+      "417": "戌午寅",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          187,
+          "上"
+        ],
+        "NCL": 316,
+        "UW": 375
+      },
+      "old_witness_417": 6329
+    },
+    {
+      "key": "甲申11",
+      "delta": 2,
+      "lessons": [
+        "辰甲",
+        "午辰",
+        "戌申",
+        "子戌"
+      ],
+      "layer": "贼",
+      "positions": "14",
+      "raw": "辰子",
+      "ground": {
+        "辰": "寅",
+        "子": "戌"
+      },
+      "eligible": "辰子",
+      "marks": {
+        "辰": [
+          "寅=寅甲",
+          "卯=卯"
+        ],
+        "子": [
+          "戌=戌"
+        ]
+      },
+      "depths": {
+        "辰": 3,
+        "子": 1
+      },
+      "parity_first": "辰",
+      "rank_first": "辰",
+      "depth_after_parity": "辰",
+      "J": "辰午申",
+      "G": "辰午申",
+      "jingwei_locator": {
+        "j_title": 80,
+        "j": 81,
+        "g": 24,
+        "g_quarter": "上右",
+        "cell": "左中"
+      },
+      "NCL": "辰午申",
+      "UW": "辰午申",
+      "M": "辰午申",
+      "manual": {
+        "day_stem": "甲",
+        "line": "辰",
+        "column": "申",
+        "mark": "同",
+        "pages": [
+          540,
+          534
+        ]
+      },
+      "417_before": "辰午申",
+      "417": "辰午申",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          190,
+          "上"
+        ],
+        "NCL": 322,
+        "UW": 381
+      },
+      "old_witness_417": 6330
+    },
+    {
+      "key": "丁亥5",
+      "delta": 8,
+      "lessons": [
+        "卯丁",
+        "亥卯",
+        "未亥",
+        "卯未"
+      ],
+      "layer": "克",
+      "positions": "34",
+      "raw": "未卯",
+      "ground": {
+        "未": "亥",
+        "卯": "未"
+      },
+      "eligible": "未卯",
+      "marks": {
+        "未": [
+          "亥=亥壬",
+          "子=子",
+          "丑=癸"
+        ],
+        "卯": [
+          "未=未己",
+          "戌=戌",
+          "丑=丑"
+        ]
+      },
+      "depths": {
+        "未": 4,
+        "卯": 4
+      },
+      "parity_first": "未",
+      "rank_first": "未",
+      "depth_after_parity": "未卯",
+      "J": "未卯亥",
+      "G": "未卯亥",
+      "jingwei_locator": {
+        "j_title": 86,
+        "j": 86,
+        "g": 25,
+        "g_quarter": "上左",
+        "cell": "左中"
+      },
+      "NCL": "卯亥未",
+      "UW": "卯亥未",
+      "M": "未卯亥",
+      "manual": {
+        "day_stem": "丁",
+        "line": "卯",
+        "column": "亥",
+        "mark": "明",
+        "pages": [
+          543,
+          537
+        ]
+      },
+      "417_before": "卯亥未",
+      "417": "卯亥未",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          205,
+          "上"
+        ],
+        "NCL": 359,
+        "UW": 411
+      },
+      "old_witness_417": 6331
+    },
+    {
+      "key": "戊子4",
+      "delta": 9,
+      "lessons": [
+        "寅戊",
+        "亥寅",
+        "酉子",
+        "午酉"
+      ],
+      "layer": "克",
+      "positions": "14",
+      "raw": "寅午",
+      "ground": {
+        "寅": "巳",
+        "午": "酉"
+      },
+      "eligible": "寅午",
+      "marks": {
+        "寅": [
+          "巳=戊",
+          "未=未己",
+          "戌=戌",
+          "丑=丑"
+        ],
+        "午": [
+          "酉=酉",
+          "戌=辛"
+        ]
+      },
+      "depths": {
+        "寅": 5,
+        "午": 2
+      },
+      "parity_first": "寅",
+      "rank_first": "寅",
+      "depth_after_parity": "寅",
+      "J": "寅亥申",
+      "G": "寅亥申",
+      "jingwei_locator": {
+        "j_title": 88,
+        "j": 88,
+        "g": 25,
+        "g_quarter": "下左",
+        "cell": "左上"
+      },
+      "NCL": "寅亥申",
+      "UW": "寅亥申",
+      "M": "寅亥申",
+      "manual": {
+        "day_stem": "戊",
+        "line": "寅",
+        "column": "子",
+        "mark": "明",
+        "pages": [
+          544,
+          538
+        ]
+      },
+      "417_before": "寅亥申",
+      "417": "寅亥申",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          210,
+          "下"
+        ],
+        "NCL": 370,
+        "UW": 422
+      },
+      "old_witness_417": 6294
+    },
+    {
+      "key": "己丑5",
+      "delta": 8,
+      "lessons": [
+        "卯己",
+        "亥卯",
+        "酉丑",
+        "巳酉"
+      ],
+      "layer": "克",
+      "positions": "14",
+      "raw": "卯巳",
+      "ground": {
+        "卯": "未",
+        "巳": "酉"
+      },
+      "eligible": "卯巳",
+      "marks": {
+        "卯": [
+          "未=未己",
+          "戌=戌",
+          "丑=丑"
+        ],
+        "巳": [
+          "酉=酉",
+          "戌=辛"
+        ]
+      },
+      "depths": {
+        "卯": 4,
+        "巳": 2
+      },
+      "parity_first": "巳",
+      "rank_first": "巳",
+      "depth_after_parity": "卯",
+      "J": "巳丑酉",
+      "G": "巳丑酉",
+      "jingwei_locator": {
+        "j_title": 90,
+        "j": 90,
+        "g": 26,
+        "g_quarter": "上左",
+        "cell": "左中"
+      },
+      "NCL": "巳丑酉",
+      "UW": "巳丑酉",
+      "M": "巳丑酉",
+      "manual": {
+        "day_stem": "己",
+        "line": "卯",
+        "column": "丑",
+        "mark": "明",
+        "pages": [
+          545,
+          539
+        ]
+      },
+      "417_before": "巳丑酉",
+      "417": "巳丑酉",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          217,
+          "上"
+        ],
+        "NCL": 390,
+        "UW": 435
+      },
+      "old_witness_417": 6332
+    },
+    {
+      "key": "己丑9",
+      "delta": 4,
+      "lessons": [
+        "亥己",
+        "卯亥",
+        "巳丑",
+        "酉巳"
+      ],
+      "layer": "贼",
+      "positions": "14",
+      "raw": "亥酉",
+      "ground": {
+        "亥": "未",
+        "酉": "巳"
+      },
+      "eligible": "亥酉",
+      "marks": {
+        "亥": [
+          "未=未己",
+          "戌=戌"
+        ],
+        "酉": [
+          "巳=巳丙",
+          "午=午",
+          "未=丁"
+        ]
+      },
+      "depths": {
+        "亥": 3,
+        "酉": 4
+      },
+      "parity_first": "酉",
+      "rank_first": "酉",
+      "depth_after_parity": "酉",
+      "J": "酉丑巳",
+      "G": "酉丑巳",
+      "jingwei_locator": {
+        "j_title": 90,
+        "j": 91,
+        "g": 26,
+        "g_quarter": "下右",
+        "cell": "右下"
+      },
+      "NCL": "酉丑巳",
+      "UW": "酉丑巳",
+      "M": "酉丑巳",
+      "manual": {
+        "day_stem": "己",
+        "line": "亥",
+        "column": "丑",
+        "mark": "明",
+        "pages": [
+          545,
+          539
+        ]
+      },
+      "417_before": "酉丑巳",
+      "417": "酉丑巳",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          219,
+          "上"
+        ],
+        "NCL": 394,
+        "UW": 439
+      },
+      "old_witness_417": 6333
+    },
+    {
+      "key": "庚寅3",
+      "delta": 10,
+      "lessons": [
+        "午庚",
+        "辰午",
+        "子寅",
+        "戌子"
+      ],
+      "layer": "克",
+      "positions": "14",
+      "raw": "午戌",
+      "ground": {
+        "午": "申",
+        "戌": "子"
+      },
+      "eligible": "午戌",
+      "marks": {
+        "午": [
+          "申=申庚",
+          "酉=酉",
+          "戌=辛"
+        ],
+        "戌": [
+          "子=子",
+          "丑=癸"
+        ]
+      },
+      "depths": {
+        "午": 4,
+        "戌": 2
+      },
+      "parity_first": "午",
+      "rank_first": "午",
+      "depth_after_parity": "午",
+      "J": "午辰寅",
+      "G": "午辰寅",
+      "jingwei_locator": {
+        "j_title": 92,
+        "j": 92,
+        "g": 26,
+        "g_quarter": "下左",
+        "cell": "右下"
+      },
+      "NCL": "午辰寅",
+      "UW": "午辰寅",
+      "M": "午辰寅",
+      "manual": {
+        "day_stem": "庚",
+        "line": "午",
+        "column": "寅",
+        "mark": "同",
+        "pages": [
+          546,
+          540
+        ]
+      },
+      "417_before": "午辰寅",
+      "417": "午辰寅",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          222,
+          "上"
+        ],
+        "NCL": 400,
+        "UW": 445
+      },
+      "old_witness_417": 6334
+    },
+    {
+      "key": "庚寅5",
+      "delta": 8,
+      "lessons": [
+        "辰庚",
+        "子辰",
+        "戌寅",
+        "午戌"
+      ],
+      "layer": "贼",
+      "positions": "23",
+      "raw": "子戌",
+      "ground": {
+        "子": "辰",
+        "戌": "寅"
+      },
+      "eligible": "子戌",
+      "marks": {
+        "子": [
+          "辰=辰",
+          "巳=戊",
+          "未=未己",
+          "戌=戌"
+        ],
+        "戌": [
+          "寅=寅甲",
+          "卯=卯",
+          "辰=乙"
+        ]
+      },
+      "depths": {
+        "子": 5,
+        "戌": 4
+      },
+      "parity_first": "戌",
+      "rank_first": "戌",
+      "depth_after_parity": "子",
+      "J": "戌午寅",
+      "G": "戌午寅",
+      "jingwei_locator": {
+        "j_title": 92,
+        "j": 92,
+        "g": 26,
+        "g_quarter": "下左",
+        "cell": "左中"
+      },
+      "NCL": "戌午寅",
+      "UW": "戌午寅",
+      "M": "子申辰",
+      "manual": {
+        "day_stem": "庚",
+        "line": "辰",
+        "column": "寅",
+        "mark": "同",
+        "pages": [
+          546,
+          540
+        ]
+      },
+      "417_before": "戌午寅",
+      "417": "戌午寅",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          223,
+          "上"
+        ],
+        "NCL": 402,
+        "UW": 447
+      },
+      "old_witness_417": 6335
+    },
+    {
+      "key": "庚寅11",
+      "delta": 2,
+      "lessons": [
+        "戌庚",
+        "子戌",
+        "辰寅",
+        "午辰"
+      ],
+      "layer": "贼",
+      "positions": "23",
+      "raw": "子辰",
+      "ground": {
+        "子": "戌",
+        "辰": "寅"
+      },
+      "eligible": "子辰",
+      "marks": {
+        "子": [
+          "戌=戌"
+        ],
+        "辰": [
+          "寅=寅甲",
+          "卯=卯"
+        ]
+      },
+      "depths": {
+        "子": 1,
+        "辰": 3
+      },
+      "parity_first": "辰",
+      "rank_first": "辰",
+      "depth_after_parity": "辰",
+      "J": "辰午申",
+      "G": "辰午申",
+      "jingwei_locator": {
+        "j_title": 92,
+        "j": 93,
+        "g": 27,
+        "g_quarter": "上右",
+        "cell": "左中"
+      },
+      "NCL": "辰午申",
+      "UW": "辰午申",
+      "M": "辰午申",
+      "manual": {
+        "day_stem": "庚",
+        "line": "戌",
+        "column": "寅",
+        "mark": "同",
+        "pages": [
+          546,
+          540
+        ]
+      },
+      "417_before": "□□□",
+      "417": "辰午申",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          226,
+          "上"
+        ],
+        "NCL": 408,
+        "UW": 453
+      },
+      "old_witness_417": 6336
+    },
+    {
+      "key": "辛卯3",
+      "delta": 10,
+      "lessons": [
+        "申辛",
+        "午申",
+        "丑卯",
+        "亥丑"
+      ],
+      "layer": "贼",
+      "positions": "34",
+      "raw": "丑亥",
+      "ground": {
+        "丑": "卯",
+        "亥": "丑"
+      },
+      "eligible": "丑亥",
+      "marks": {
+        "丑": [
+          "卯=卯",
+          "辰=乙"
+        ],
+        "亥": [
+          "丑=丑",
+          "辰=辰",
+          "巳=戊",
+          "未=未己",
+          "戌=戌"
+        ]
+      },
+      "depths": {
+        "丑": 2,
+        "亥": 6
+      },
+      "parity_first": "丑",
+      "rank_first": "丑",
+      "depth_after_parity": "亥",
+      "J": "丑亥酉",
+      "G": "丑亥酉",
+      "jingwei_locator": {
+        "j_title": 94,
+        "j": 94,
+        "g": 27,
+        "g_quarter": "上左",
+        "cell": "右下"
+      },
+      "NCL": "亥酉未",
+      "UW": "亥酉未",
+      "M": "亥酉未",
+      "manual": {
+        "day_stem": "辛",
+        "line": "申",
+        "column": "卯",
+        "mark": "同",
+        "pages": [
+          547,
+          541
+        ]
+      },
+      "417_before": "亥酉未",
+      "417": "亥酉未",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          228,
+          "上"
+        ],
+        "NCL": 412,
+        "UW": 457
+      },
+      "old_witness_417": 6337
+    },
+    {
+      "key": "辛卯9",
+      "delta": 4,
+      "lessons": [
+        "寅辛",
+        "午寅",
+        "未卯",
+        "亥未"
+      ],
+      "layer": "贼",
+      "positions": "134",
+      "raw": "寅未亥",
+      "ground": {
+        "寅": "戌",
+        "未": "卯",
+        "亥": "未"
+      },
+      "eligible": "未亥",
+      "marks": {
+        "未": [
+          "卯=卯",
+          "辰=乙"
+        ],
+        "亥": [
+          "未=未己",
+          "戌=戌"
+        ]
+      },
+      "depths": {
+        "未": 2,
+        "亥": 3
+      },
+      "parity_first": "未",
+      "rank_first": "未",
+      "depth_after_parity": "亥",
+      "J": "□亥卯",
+      "G": "未亥卯",
+      "jingwei_locator": {
+        "j_title": 94,
+        "j": 95,
+        "g": 27,
+        "g_quarter": "下右",
+        "cell": "右下"
+      },
+      "NCL": "未亥卯",
+      "UW": "未亥卯",
+      "M": "未亥卯",
+      "manual": {
+        "day_stem": "辛",
+        "line": "寅",
+        "column": "卯",
+        "mark": "明",
+        "pages": [
+          547,
+          541
+        ]
+      },
+      "417_before": "未亥卯",
+      "417": "未亥卯",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          231,
+          "上"
+        ],
+        "NCL": 425,
+        "UW": 463
+      },
+      "old_witness_417": 6338
+    },
+    {
+      "key": "癸巳9",
+      "delta": 4,
+      "lessons": [
+        "巳癸",
+        "酉巳",
+        "酉巳",
+        "丑酉"
+      ],
+      "layer": "贼",
+      "positions": "123",
+      "raw": "巳酉酉",
+      "ground": {
+        "巳": "丑",
+        "酉": "巳"
+      },
+      "eligible": "巳酉",
+      "marks": {
+        "巳": [
+          "丑=癸"
+        ],
+        "酉": [
+          "巳=巳丙",
+          "午=午",
+          "未=丁"
+        ]
+      },
+      "depths": {
+        "巳": 1,
+        "酉": 4
+      },
+      "parity_first": "酉",
+      "rank_first": "酉",
+      "depth_after_parity": "酉",
+      "J": "酉丑巳",
+      "G": "酉丑巳",
+      "jingwei_locator": {
+        "j_title": 98,
+        "j": 99,
+        "g": 28,
+        "g_quarter": "下右",
+        "cell": "右下"
+      },
+      "NCL": "酉丑巳",
+      "UW": "酉丑巳",
+      "M": "酉丑巳",
+      "manual": {
+        "day_stem": "癸",
+        "line": "巳",
+        "column": "巳",
+        "mark": "同",
+        "pages": [
+          549,
+          543
+        ]
+      },
+      "417_before": "酉丑巳",
+      "417": "酉丑巳",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          243,
+          "上"
+        ],
+        "NCL": 449,
+        "UW": 487
+      },
+      "old_witness_417": 6339
+    },
+    {
+      "key": "甲午3",
+      "delta": 10,
+      "lessons": [
+        "子甲",
+        "戌子",
+        "辰午",
+        "寅辰"
+      ],
+      "layer": "克",
+      "positions": "24",
+      "raw": "戌寅",
+      "ground": {
+        "戌": "子",
+        "寅": "辰"
+      },
+      "eligible": "戌寅",
+      "marks": {
+        "戌": [
+          "子=子",
+          "丑=癸"
+        ],
+        "寅": [
+          "辰=辰",
+          "巳=戊",
+          "未=未己",
+          "戌=戌",
+          "丑=丑"
+        ]
+      },
+      "depths": {
+        "戌": 2,
+        "寅": 6
+      },
+      "parity_first": "戌",
+      "rank_first": "戌",
+      "depth_after_parity": "寅",
+      "J": "戌申午",
+      "G": "戌申午",
+      "jingwei_locator": {
+        "j_title": 100,
+        "j": 100,
+        "g": 28,
+        "g_quarter": "下左",
+        "cell": "右下"
+      },
+      "NCL": "戌申午",
+      "UW": "戌申午",
+      "M": "戌申午",
+      "manual": {
+        "day_stem": "甲",
+        "line": "子",
+        "column": "午",
+        "mark": "同",
+        "pages": [
+          540,
+          534
+        ]
+      },
+      "417_before": "戌申午",
+      "417": "戌申午",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          246,
+          "上"
+        ],
+        "NCL": 462,
+        "UW": 494
+      },
+      "old_witness_417": 6340
+    },
+    {
+      "key": "甲午7",
+      "delta": 6,
+      "lessons": [
+        "申甲",
+        "寅申",
+        "子午",
+        "午子"
+      ],
+      "layer": "贼",
+      "positions": "24",
+      "raw": "寅午",
+      "ground": {
+        "寅": "申",
+        "午": "子"
+      },
+      "eligible": "寅午",
+      "marks": {
+        "寅": [
+          "申=申庚",
+          "酉=酉",
+          "戌=辛"
+        ],
+        "午": [
+          "子=子",
+          "丑=癸"
+        ]
+      },
+      "depths": {
+        "寅": 4,
+        "午": 2
+      },
+      "parity_first": "寅",
+      "rank_first": "寅",
+      "depth_after_parity": "寅",
+      "J": "寅□寅",
+      "G": "寅申寅",
+      "jingwei_locator": {
+        "j_title": 100,
+        "j": 101,
+        "g": 29,
+        "g_quarter": "上右",
+        "cell": "右上"
+      },
+      "NCL": "寅申寅",
+      "UW": "寅申寅",
+      "M": "寅申寅",
+      "manual": {
+        "day_stem": "甲",
+        "line": "申",
+        "column": "午",
+        "mark": "同",
+        "pages": [
+          540,
+          534
+        ]
+      },
+      "417_before": "寅申寅",
+      "417": "寅申寅",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          248,
+          "上"
+        ],
+        "NCL": 466,
+        "UW": 498
+      },
+      "old_witness_417": 6341
+    },
+    {
+      "key": "甲午11",
+      "delta": 2,
+      "lessons": [
+        "辰甲",
+        "午辰",
+        "申午",
+        "戌申"
+      ],
+      "layer": "贼",
+      "positions": "13",
+      "raw": "辰申",
+      "ground": {
+        "辰": "寅",
+        "申": "午"
+      },
+      "eligible": "辰申",
+      "marks": {
+        "辰": [
+          "寅=寅甲",
+          "卯=卯"
+        ],
+        "申": [
+          "午=午",
+          "未=丁"
+        ]
+      },
+      "depths": {
+        "辰": 3,
+        "申": 2
+      },
+      "parity_first": "辰",
+      "rank_first": "辰",
+      "depth_after_parity": "辰",
+      "J": "辰午申",
+      "G": "辰午申",
+      "jingwei_locator": {
+        "j_title": 100,
+        "j": 101,
+        "g": 29,
+        "g_quarter": "上右",
+        "cell": "左中"
+      },
+      "NCL": "辰午申",
+      "UW": "辰午申",
+      "M": "辰午申",
+      "manual": {
+        "day_stem": "甲",
+        "line": "辰",
+        "column": "午",
+        "mark": "同",
+        "pages": [
+          540,
+          534
+        ]
+      },
+      "417_before": "辰午申",
+      "417": "辰午申",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          250,
+          "上"
+        ],
+        "NCL": 470,
+        "UW": 502
+      },
+      "old_witness_417": 6342
+    },
+    {
+      "key": "丁酉8",
+      "delta": 5,
+      "lessons": [
+        "子丁",
+        "巳子",
+        "寅酉",
+        "未寅"
+      ],
+      "layer": "贼",
+      "positions": "234",
+      "raw": "巳寅未",
+      "ground": {
+        "巳": "子",
+        "寅": "酉",
+        "未": "寅"
+      },
+      "eligible": "巳未",
+      "marks": {
+        "巳": [
+          "子=子",
+          "丑=癸"
+        ],
+        "未": [
+          "寅=寅甲",
+          "卯=卯",
+          "辰=乙"
+        ]
+      },
+      "depths": {
+        "巳": 2,
+        "未": 4
+      },
+      "parity_first": "未",
+      "rank_first": "未",
+      "depth_after_parity": "未",
+      "J": "未子巳",
+      "G": "未子巳",
+      "jingwei_locator": {
+        "j_title": 106,
+        "j": 107,
+        "g": 30,
+        "g_quarter": "下右",
+        "cell": "右中"
+      },
+      "NCL": "未子巳",
+      "UW": "未子巳",
+      "M": "未子巳",
+      "manual": {
+        "day_stem": "丁",
+        "line": "子",
+        "column": "酉",
+        "mark": "明",
+        "pages": [
+          543,
+          537
+        ]
+      },
+      "417_before": "未子巳",
+      "417": "未子巳",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          266,
+          "下"
+        ],
+        "NCL": 510,
+        "UW": 535
+      },
+      "old_witness_417": 6343
+    },
+    {
+      "key": "戊戌7",
+      "delta": 6,
+      "lessons": [
+        "亥戊",
+        "巳亥",
+        "辰戌",
+        "戌辰"
+      ],
+      "layer": "贼",
+      "positions": "12",
+      "raw": "亥巳",
+      "ground": {
+        "亥": "巳",
+        "巳": "亥"
+      },
+      "eligible": "亥巳",
+      "marks": {
+        "亥": [
+          "巳=戊",
+          "未=未己",
+          "戌=戌"
+        ],
+        "巳": [
+          "亥=亥壬",
+          "子=子",
+          "丑=癸"
+        ]
+      },
+      "depths": {
+        "亥": 4,
+        "巳": 4
+      },
+      "parity_first": "亥巳",
+      "rank_first": "亥巳",
+      "depth_after_parity": "亥巳",
+      "J": "巳亥巳",
+      "G": "巳亥巳",
+      "jingwei_locator": {
+        "j_title": 108,
+        "j": 109,
+        "g": 31,
+        "g_quarter": "上右",
+        "cell": "右上"
+      },
+      "NCL": "巳亥巳",
+      "UW": "巳亥巳",
+      "M": "巳亥巳",
+      "manual": {
+        "day_stem": "戊",
+        "line": "亥",
+        "column": "戌",
+        "mark": "明",
+        "pages": [
+          544,
+          538
+        ]
+      },
+      "417_before": "巳亥巳",
+      "417": "巳亥巳",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          272,
+          "上"
+        ],
+        "NCL": 521,
+        "UW": 546
+      },
+      "old_witness_417": 6296
+    },
+    {
+      "key": "己亥5",
+      "delta": 8,
+      "lessons": [
+        "卯己",
+        "亥卯",
+        "未亥",
+        "卯未"
+      ],
+      "layer": "克",
+      "positions": "134",
+      "raw": "卯未卯",
+      "ground": {
+        "卯": "未",
+        "未": "亥"
+      },
+      "eligible": "卯未",
+      "marks": {
+        "卯": [
+          "未=未己",
+          "戌=戌",
+          "丑=丑"
+        ],
+        "未": [
+          "亥=亥壬",
+          "子=子",
+          "丑=癸"
+        ]
+      },
+      "depths": {
+        "卯": 4,
+        "未": 4
+      },
+      "parity_first": "未",
+      "rank_first": "未",
+      "depth_after_parity": "卯未",
+      "J": "未卯亥",
+      "G": "未卯亥",
+      "jingwei_locator": {
+        "j_title": 110,
+        "j": 110,
+        "g": 31,
+        "g_quarter": "上左",
+        "cell": "左中"
+      },
+      "NCL": "未卯亥",
+      "UW": "未卯亥",
+      "M": "未卯亥",
+      "manual": {
+        "day_stem": "己",
+        "line": "卯",
+        "column": "亥",
+        "mark": "明",
+        "pages": [
+          545,
+          539
+        ]
+      },
+      "417_before": "未卯亥",
+      "417": "未卯亥",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          277,
+          "上"
+        ],
+        "NCL": 538,
+        "UW": 556
+      },
+      "old_witness_417": 6344
+    },
+    {
+      "key": "己亥9",
+      "delta": 4,
+      "lessons": [
+        "亥己",
+        "卯亥",
+        "卯亥",
+        "未卯"
+      ],
+      "layer": "贼",
+      "positions": "14",
+      "raw": "亥未",
+      "ground": {
+        "亥": "未",
+        "未": "卯"
+      },
+      "eligible": "亥未",
+      "marks": {
+        "亥": [
+          "未=未己",
+          "戌=戌"
+        ],
+        "未": [
+          "卯=卯",
+          "辰=乙"
+        ]
+      },
+      "depths": {
+        "亥": 3,
+        "未": 2
+      },
+      "parity_first": "未",
+      "rank_first": "未",
+      "depth_after_parity": "亥",
+      "J": "未亥卯",
+      "G": "未亥卯",
+      "jingwei_locator": {
+        "j_title": 110,
+        "j": 111,
+        "g": 31,
+        "g_quarter": "下右",
+        "cell": "右下"
+      },
+      "NCL": "未亥卯",
+      "UW": "未亥卯",
+      "M": "未亥卯",
+      "manual": {
+        "day_stem": "己",
+        "line": "亥",
+        "column": "亥",
+        "mark": "明",
+        "pages": [
+          545,
+          539
+        ]
+      },
+      "417_before": "未亥卯",
+      "417": "未亥卯",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          279,
+          "上"
+        ],
+        "NCL": 542,
+        "UW": 560
+      },
+      "old_witness_417": 6345
+    },
+    {
+      "key": "己亥11",
+      "delta": 2,
+      "lessons": [
+        "酉己",
+        "亥酉",
+        "丑亥",
+        "卯丑"
+      ],
+      "layer": "克",
+      "positions": "34",
+      "raw": "丑卯",
+      "ground": {
+        "丑": "亥",
+        "卯": "丑"
+      },
+      "eligible": "丑卯",
+      "marks": {
+        "丑": [
+          "亥=亥壬",
+          "子=子"
+        ],
+        "卯": [
+          "丑=丑"
+        ]
+      },
+      "depths": {
+        "丑": 3,
+        "卯": 1
+      },
+      "parity_first": "丑",
+      "rank_first": "丑",
+      "depth_after_parity": "丑",
+      "J": "丑卯巳",
+      "G": "丑卯巳",
+      "jingwei_locator": {
+        "j_title": 110,
+        "j": 111,
+        "g": 31,
+        "g_quarter": "下右",
+        "cell": "左中"
+      },
+      "NCL": "丑卯巳",
+      "UW": "丑卯巳",
+      "M": "丑卯巳",
+      "manual": {
+        "day_stem": "己",
+        "line": "酉",
+        "column": "亥",
+        "mark": "同",
+        "pages": [
+          545,
+          539
+        ]
+      },
+      "417_before": "丑卯巳",
+      "417": "丑卯巳",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          280,
+          "上"
+        ],
+        "NCL": 544,
+        "UW": 562
+      },
+      "old_witness_417": 6346
+    },
+    {
+      "key": "庚子3",
+      "delta": 10,
+      "lessons": [
+        "午庚",
+        "辰午",
+        "戌子",
+        "申戌"
+      ],
+      "layer": "克",
+      "positions": "13",
+      "raw": "午戌",
+      "ground": {
+        "午": "申",
+        "戌": "子"
+      },
+      "eligible": "午戌",
+      "marks": {
+        "午": [
+          "申=申庚",
+          "酉=酉",
+          "戌=辛"
+        ],
+        "戌": [
+          "子=子",
+          "丑=癸"
+        ]
+      },
+      "depths": {
+        "午": 4,
+        "戌": 2
+      },
+      "parity_first": "午",
+      "rank_first": "午",
+      "depth_after_parity": "午",
+      "J": "午辰寅",
+      "G": "午辰寅",
+      "jingwei_locator": {
+        "j_title": 112,
+        "j": 112,
+        "g": 31,
+        "g_quarter": "下左",
+        "cell": "右下"
+      },
+      "NCL": "午辰寅",
+      "UW": "午辰寅",
+      "M": "午辰寅",
+      "manual": {
+        "day_stem": "庚",
+        "line": "午",
+        "column": "子",
+        "mark": "明",
+        "pages": [
+          546,
+          540
+        ]
+      },
+      "417_before": "午辰寅",
+      "417": "午辰寅",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          282,
+          "上"
+        ],
+        "NCL": 548,
+        "UW": 566
+      },
+      "old_witness_417": 6347
+    },
+    {
+      "key": "庚子7",
+      "delta": 6,
+      "lessons": [
+        "寅庚",
+        "申寅",
+        "午子",
+        "子午"
+      ],
+      "layer": "贼",
+      "positions": "13",
+      "raw": "寅午",
+      "ground": {
+        "寅": "申",
+        "午": "子"
+      },
+      "eligible": "寅午",
+      "marks": {
+        "寅": [
+          "申=申庚",
+          "酉=酉",
+          "戌=辛"
+        ],
+        "午": [
+          "子=子",
+          "丑=癸"
+        ]
+      },
+      "depths": {
+        "寅": 4,
+        "午": 2
+      },
+      "parity_first": "寅",
+      "rank_first": "寅",
+      "depth_after_parity": "寅",
+      "J": "寅申寅",
+      "G": "寅申寅",
+      "jingwei_locator": {
+        "j_title": 112,
+        "j": 113,
+        "g": 32,
+        "g_quarter": "上右",
+        "cell": "右上"
+      },
+      "NCL": "寅申寅",
+      "UW": "寅申寅",
+      "M": "寅申寅",
+      "manual": {
+        "day_stem": "庚",
+        "line": "寅",
+        "column": "子",
+        "mark": "明",
+        "pages": [
+          546,
+          540
+        ]
+      },
+      "417_before": "寅申寅",
+      "417": "寅申寅",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          284,
+          "上"
+        ],
+        "NCL": 552,
+        "UW": 570
+      },
+      "old_witness_417": 6348
+    },
+    {
+      "key": "庚子11",
+      "delta": 2,
+      "lessons": [
+        "戌庚",
+        "子戌",
+        "寅子",
+        "辰寅"
+      ],
+      "layer": "贼",
+      "positions": "24",
+      "raw": "子辰",
+      "ground": {
+        "子": "戌",
+        "辰": "寅"
+      },
+      "eligible": "子辰",
+      "marks": {
+        "子": [
+          "戌=戌"
+        ],
+        "辰": [
+          "寅=寅甲",
+          "卯=卯"
+        ]
+      },
+      "depths": {
+        "子": 1,
+        "辰": 3
+      },
+      "parity_first": "辰",
+      "rank_first": "辰",
+      "depth_after_parity": "辰",
+      "J": "辰午申",
+      "G": "辰午申",
+      "jingwei_locator": {
+        "j_title": 112,
+        "j": 113,
+        "g": 32,
+        "g_quarter": "上右",
+        "cell": "左中"
+      },
+      "NCL": "辰午申",
+      "UW": "辰午申",
+      "M": "辰午申",
+      "manual": {
+        "day_stem": "庚",
+        "line": "戌",
+        "column": "子",
+        "mark": "明",
+        "pages": [
+          546,
+          540
+        ]
+      },
+      "417_before": "辰午申",
+      "417": "辰午申",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          286,
+          "上"
+        ],
+        "NCL": 556,
+        "UW": 574
+      },
+      "old_witness_417": 6349
+    },
+    {
+      "key": "癸卯3",
+      "delta": 10,
+      "lessons": [
+        "亥癸",
+        "酉亥",
+        "丑卯",
+        "亥丑"
+      ],
+      "layer": "贼",
+      "positions": "34",
+      "raw": "丑亥",
+      "ground": {
+        "丑": "卯",
+        "亥": "丑"
+      },
+      "eligible": "丑亥",
+      "marks": {
+        "丑": [
+          "卯=卯",
+          "辰=乙"
+        ],
+        "亥": [
+          "丑=丑",
+          "辰=辰",
+          "巳=戊",
+          "未=未己",
+          "戌=戌"
+        ]
+      },
+      "depths": {
+        "丑": 2,
+        "亥": 6
+      },
+      "parity_first": "丑",
+      "rank_first": "丑",
+      "depth_after_parity": "亥",
+      "J": "丑亥酉",
+      "G": "丑亥酉",
+      "jingwei_locator": {
+        "j_title": 118,
+        "j": 118,
+        "g": 33,
+        "g_quarter": "上左",
+        "cell": "右下"
+      },
+      "NCL": "丑亥酉",
+      "UW": "丑亥酉",
+      "M": "丑亥酉",
+      "manual": {
+        "day_stem": "癸",
+        "line": "亥",
+        "column": "卯",
+        "mark": "明",
+        "pages": [
+          549,
+          543
+        ]
+      },
+      "417_before": "丑□酉",
+      "417": "丑□酉",
+      "weak_reading": "丑亥酉",
+      "location": {
+        "417": [
+          300,
+          "上"
+        ],
+        "NCL": 591,
+        "UW": 602
+      },
+      "old_witness_417": 6350
+    },
+    {
+      "key": "癸卯5",
+      "delta": 8,
+      "lessons": [
+        "酉癸",
+        "巳酉",
+        "亥卯",
+        "未亥"
+      ],
+      "layer": "克",
+      "positions": "24",
+      "raw": "巳未",
+      "ground": {
+        "巳": "酉",
+        "未": "亥"
+      },
+      "eligible": "巳未",
+      "marks": {
+        "巳": [
+          "酉=酉",
+          "戌=辛"
+        ],
+        "未": [
+          "亥=亥壬",
+          "子=子",
+          "丑=癸"
+        ]
+      },
+      "depths": {
+        "巳": 2,
+        "未": 4
+      },
+      "parity_first": "未",
+      "rank_first": "未",
+      "depth_after_parity": "未",
+      "J": "未卯亥",
+      "G": "未卯亥",
+      "jingwei_locator": {
+        "j_title": 118,
+        "j": 118,
+        "g": 33,
+        "g_quarter": "上左",
+        "cell": "左中"
+      },
+      "NCL": "未卯亥",
+      "UW": "未卯亥",
+      "M": "未卯亥",
+      "manual": {
+        "day_stem": "癸",
+        "line": "酉",
+        "column": "卯",
+        "mark": "明",
+        "pages": [
+          549,
+          543
+        ]
+      },
+      "417_before": "未卯亥",
+      "417": "未卯亥",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          301,
+          "上"
+        ],
+        "NCL": 593,
+        "UW": 604
+      },
+      "old_witness_417": 6351
+    },
+    {
+      "key": "癸卯9",
+      "delta": 4,
+      "lessons": [
+        "巳癸",
+        "酉巳",
+        "未卯",
+        "亥未"
+      ],
+      "layer": "贼",
+      "positions": "1234",
+      "raw": "巳酉未亥",
+      "ground": {
+        "巳": "丑",
+        "酉": "巳",
+        "未": "卯",
+        "亥": "未"
+      },
+      "eligible": "巳酉未亥",
+      "marks": {
+        "巳": [
+          "丑=癸"
+        ],
+        "酉": [
+          "巳=巳丙",
+          "午=午",
+          "未=丁"
+        ],
+        "未": [
+          "卯=卯",
+          "辰=乙"
+        ],
+        "亥": [
+          "未=未己",
+          "戌=戌"
+        ]
+      },
+      "depths": {
+        "巳": 1,
+        "酉": 4,
+        "未": 2,
+        "亥": 3
+      },
+      "parity_first": "酉",
+      "rank_first": "酉",
+      "depth_after_parity": "酉",
+      "J": "酉丑巳",
+      "G": "酉丑巳",
+      "jingwei_locator": {
+        "j_title": 118,
+        "j": 119,
+        "g": 33,
+        "g_quarter": "下右",
+        "cell": "右下"
+      },
+      "NCL": "酉丑巳",
+      "UW": "酉丑巳",
+      "M": "酉丑巳",
+      "manual": {
+        "day_stem": "癸",
+        "line": "巳",
+        "column": "卯",
+        "mark": "同",
+        "pages": [
+          549,
+          543
+        ]
+      },
+      "417_before": "酉丑巳",
+      "417": "酉丑巳",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          303,
+          "上"
+        ],
+        "NCL": 597,
+        "UW": 608
+      },
+      "old_witness_417": 6352
+    },
+    {
+      "key": "甲辰3",
+      "delta": 10,
+      "lessons": [
+        "子甲",
+        "戌子",
+        "寅辰",
+        "子寅"
+      ],
+      "layer": "克",
+      "positions": "23",
+      "raw": "戌寅",
+      "ground": {
+        "戌": "子",
+        "寅": "辰"
+      },
+      "eligible": "戌寅",
+      "marks": {
+        "戌": [
+          "子=子",
+          "丑=癸"
+        ],
+        "寅": [
+          "辰=辰",
+          "巳=戊",
+          "未=未己",
+          "戌=戌",
+          "丑=丑"
+        ]
+      },
+      "depths": {
+        "戌": 2,
+        "寅": 6
+      },
+      "parity_first": "戌",
+      "rank_first": "戌",
+      "depth_after_parity": "寅",
+      "J": "戌申午",
+      "G": "戌申午",
+      "jingwei_locator": {
+        "j_title": 120,
+        "j": 120,
+        "g": 33,
+        "g_quarter": "下左",
+        "cell": "右下"
+      },
+      "NCL": "戌申午",
+      "UW": "戌申午",
+      "M": "戌申午",
+      "manual": {
+        "day_stem": "甲",
+        "line": "子",
+        "column": "辰",
+        "mark": "同",
+        "pages": [
+          540,
+          534
+        ]
+      },
+      "417_before": "□□□",
+      "417": "戌申午",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          306,
+          "上"
+        ],
+        "NCL": 610,
+        "UW": 615
+      },
+      "old_witness_417": 6353
+    },
+    {
+      "key": "甲辰5",
+      "delta": 8,
+      "lessons": [
+        "戌甲",
+        "午戌",
+        "子辰",
+        "申子"
+      ],
+      "layer": "贼",
+      "positions": "13",
+      "raw": "戌子",
+      "ground": {
+        "戌": "寅",
+        "子": "辰"
+      },
+      "eligible": "戌子",
+      "marks": {
+        "戌": [
+          "寅=寅甲",
+          "卯=卯",
+          "辰=乙"
+        ],
+        "子": [
+          "辰=辰",
+          "巳=戊",
+          "未=未己",
+          "戌=戌"
+        ]
+      },
+      "depths": {
+        "戌": 4,
+        "子": 5
+      },
+      "parity_first": "戌",
+      "rank_first": "戌",
+      "depth_after_parity": "子",
+      "J": "戌午寅",
+      "G": "戌午寅",
+      "jingwei_locator": {
+        "j_title": 120,
+        "j": 120,
+        "g": 33,
+        "g_quarter": "下左",
+        "cell": "左中"
+      },
+      "NCL": "戌午寅",
+      "UW": "戌午寅",
+      "M": "子申辰",
+      "manual": {
+        "day_stem": "甲",
+        "line": "戌",
+        "column": "辰",
+        "mark": "明",
+        "pages": [
+          540,
+          534
+        ]
+      },
+      "417_before": "戌午寅",
+      "417": "戌午寅",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          307,
+          "上"
+        ],
+        "NCL": 612,
+        "UW": 617
+      },
+      "old_witness_417": 6354
+    },
+    {
+      "key": "甲辰8",
+      "delta": 5,
+      "lessons": [
+        "未甲",
+        "子未",
+        "酉辰",
+        "寅酉"
+      ],
+      "layer": "贼",
+      "positions": "124",
+      "raw": "未子寅",
+      "ground": {
+        "未": "寅",
+        "子": "未",
+        "寅": "酉"
+      },
+      "eligible": "子寅",
+      "marks": {
+        "子": [
+          "未=未己",
+          "戌=戌"
+        ],
+        "寅": [
+          "酉=酉",
+          "戌=辛"
+        ]
+      },
+      "depths": {
+        "子": 3,
+        "寅": 2
+      },
+      "parity_first": "寅",
+      "rank_first": "未",
+      "depth_after_parity": "子",
+      "J": "寅未子",
+      "G": "寅未子",
+      "jingwei_locator": {
+        "j_title": 120,
+        "j": 121,
+        "g": 34,
+        "g_quarter": "上右",
+        "cell": "右中"
+      },
+      "NCL": "寅未子",
+      "UW": "寅未子",
+      "M": "寅未子",
+      "manual": {
+        "day_stem": "甲",
+        "line": "未",
+        "column": "辰",
+        "mark": "明",
+        "pages": [
+          540,
+          534
+        ]
+      },
+      "417_before": "寅未子",
+      "417": "寅未子",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          308,
+          "下"
+        ],
+        "NCL": 615,
+        "UW": 620
+      },
+      "old_witness_417": 6355
+    },
+    {
+      "key": "甲辰11",
+      "delta": 2,
+      "lessons": [
+        "辰甲",
+        "午辰",
+        "午辰",
+        "申午"
+      ],
+      "layer": "贼",
+      "positions": "14",
+      "raw": "辰申",
+      "ground": {
+        "辰": "寅",
+        "申": "午"
+      },
+      "eligible": "辰申",
+      "marks": {
+        "辰": [
+          "寅=寅甲",
+          "卯=卯"
+        ],
+        "申": [
+          "午=午",
+          "未=丁"
+        ]
+      },
+      "depths": {
+        "辰": 3,
+        "申": 2
+      },
+      "parity_first": "辰",
+      "rank_first": "辰",
+      "depth_after_parity": "辰",
+      "J": "辰午申",
+      "G": "辰午申",
+      "jingwei_locator": {
+        "j_title": 120,
+        "j": 121,
+        "g": 34,
+        "g_quarter": "上右",
+        "cell": "左中"
+      },
+      "NCL": "辰午申",
+      "UW": "辰午申",
+      "M": "辰午申",
+      "manual": {
+        "day_stem": "甲",
+        "line": "辰",
+        "column": "辰",
+        "mark": "同",
+        "pages": [
+          540,
+          534
+        ]
+      },
+      "417_before": "辰午申",
+      "417": "辰午申",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          310,
+          "上"
+        ],
+        "NCL": 618,
+        "UW": 623
+      },
+      "old_witness_417": 6356
+    },
+    {
+      "key": "戊申6",
+      "delta": 7,
+      "lessons": [
+        "子戊",
+        "未子",
+        "卯申",
+        "戌卯"
+      ],
+      "layer": "贼",
+      "positions": "134",
+      "raw": "子卯戌",
+      "ground": {
+        "子": "巳",
+        "卯": "申",
+        "戌": "卯"
+      },
+      "eligible": "子戌",
+      "marks": {
+        "子": [
+          "巳=戊",
+          "未=未己",
+          "戌=戌"
+        ],
+        "戌": [
+          "卯=卯",
+          "辰=乙"
+        ]
+      },
+      "depths": {
+        "子": 4,
+        "戌": 2
+      },
+      "parity_first": "子",
+      "rank_first": "子",
+      "depth_after_parity": "子",
+      "J": "子未寅",
+      "G": "子未寅",
+      "jingwei_locator": {
+        "j_title": 128,
+        "j": 128,
+        "g": 35,
+        "g_quarter": "下左",
+        "cell": "左下"
+      },
+      "NCL": "子未寅",
+      "UW": "子未寅",
+      "M": "子未寅",
+      "manual": {
+        "day_stem": "戊",
+        "line": "子",
+        "column": "申",
+        "mark": "同",
+        "pages": [
+          544,
+          538
+        ]
+      },
+      "417_before": "子未寅",
+      "417": "子未寅",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          331,
+          "下"
+        ],
+        "NCL": 668,
+        "UW": 666
+      },
+      "old_witness_417": 6357
+    },
+    {
+      "key": "己酉5",
+      "delta": 8,
+      "lessons": [
+        "卯己",
+        "亥卯",
+        "巳酉",
+        "丑巳"
+      ],
+      "layer": "克",
+      "positions": "13",
+      "raw": "卯巳",
+      "ground": {
+        "卯": "未",
+        "巳": "酉"
+      },
+      "eligible": "卯巳",
+      "marks": {
+        "卯": [
+          "未=未己",
+          "戌=戌",
+          "丑=丑"
+        ],
+        "巳": [
+          "酉=酉",
+          "戌=辛"
+        ]
+      },
+      "depths": {
+        "卯": 4,
+        "巳": 2
+      },
+      "parity_first": "巳",
+      "rank_first": "巳",
+      "depth_after_parity": "卯",
+      "J": "巳丑酉",
+      "G": "巳丑酉",
+      "jingwei_locator": {
+        "j_title": 130,
+        "j": 130,
+        "g": 36,
+        "g_quarter": "上左",
+        "cell": "左中"
+      },
+      "NCL": "巳丑酉",
+      "UW": "巳丑酉",
+      "M": "巳丑酉",
+      "manual": {
+        "day_stem": "己",
+        "line": "卯",
+        "column": "酉",
+        "mark": "明",
+        "pages": [
+          545,
+          539
+        ]
+      },
+      "417_before": "巳丑酉",
+      "417": "巳丑酉",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          337,
+          "上"
+        ],
+        "NCL": 686,
+        "UW": 677
+      },
+      "old_witness_417": 6358
+    },
+    {
+      "key": "己酉8",
+      "delta": 5,
+      "lessons": [
+        "子己",
+        "巳子",
+        "寅酉",
+        "未寅"
+      ],
+      "layer": "贼",
+      "positions": "1234",
+      "raw": "子巳寅未",
+      "ground": {
+        "子": "未",
+        "巳": "子",
+        "寅": "酉",
+        "未": "寅"
+      },
+      "eligible": "巳未",
+      "marks": {
+        "巳": [
+          "子=子",
+          "丑=癸"
+        ],
+        "未": [
+          "寅=寅甲",
+          "卯=卯",
+          "辰=乙"
+        ]
+      },
+      "depths": {
+        "巳": 2,
+        "未": 4
+      },
+      "parity_first": "未",
+      "rank_first": "未",
+      "depth_after_parity": "未",
+      "J": "未子巳",
+      "G": "未子巳",
+      "jingwei_locator": {
+        "j_title": 130,
+        "j": 131,
+        "g": 36,
+        "g_quarter": "下右",
+        "cell": "右中"
+      },
+      "NCL": "未子巳",
+      "UW": "未子巳",
+      "M": "未子巳",
+      "manual": {
+        "day_stem": "己",
+        "line": "子",
+        "column": "酉",
+        "mark": "明",
+        "pages": [
+          545,
+          539
+        ]
+      },
+      "417_before": "未子巳",
+      "417": "未子巳",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          338,
+          "下"
+        ],
+        "NCL": 689,
+        "UW": 680
+      },
+      "old_witness_417": 6359
+    },
+    {
+      "key": "庚戌9",
+      "delta": 4,
+      "lessons": [
+        "子庚",
+        "辰子",
+        "寅戌",
+        "午寅"
+      ],
+      "layer": "克",
+      "positions": "23",
+      "raw": "辰寅",
+      "ground": {
+        "辰": "子",
+        "寅": "戌"
+      },
+      "eligible": "辰寅",
+      "marks": {
+        "辰": [
+          "子=子",
+          "丑=癸"
+        ],
+        "寅": [
+          "戌=戌",
+          "丑=丑"
+        ]
+      },
+      "depths": {
+        "辰": 2,
+        "寅": 2
+      },
+      "parity_first": "辰",
+      "rank_first": "辰",
+      "depth_after_parity": "辰寅",
+      "J": "辰申子",
+      "G": "辰申子",
+      "jingwei_locator": {
+        "j_title": 132,
+        "j": 133,
+        "g": 37,
+        "g_quarter": "上右",
+        "cell": "右下"
+      },
+      "NCL": "辰申子",
+      "UW": "辰申子",
+      "M": "辰申子",
+      "manual": {
+        "day_stem": "庚",
+        "line": "子",
+        "column": "戌",
+        "mark": "同",
+        "pages": [
+          546,
+          540
+        ]
+      },
+      "417_before": "辰申子",
+      "417": "辰申子",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          345,
+          "上"
+        ],
+        "NCL": 702,
+        "UW": 693
+      },
+      "old_witness_417": 6360
+    },
+    {
+      "key": "辛亥5",
+      "delta": 8,
+      "lessons": [
+        "午辛",
+        "寅午",
+        "未亥",
+        "卯未"
+      ],
+      "layer": "克",
+      "positions": "134",
+      "raw": "午未卯",
+      "ground": {
+        "午": "戌",
+        "未": "亥",
+        "卯": "未"
+      },
+      "eligible": "未卯",
+      "marks": {
+        "未": [
+          "亥=亥壬",
+          "子=子",
+          "丑=癸"
+        ],
+        "卯": [
+          "未=未己",
+          "戌=戌",
+          "丑=丑"
+        ]
+      },
+      "depths": {
+        "未": 4,
+        "卯": 4
+      },
+      "parity_first": "未",
+      "rank_first": "未",
+      "depth_after_parity": "未卯",
+      "J": "未卯亥",
+      "G": "未卯亥",
+      "jingwei_locator": {
+        "j_title": 134,
+        "j": 134,
+        "g": 37,
+        "g_quarter": "上左",
+        "cell": "左中"
+      },
+      "NCL": "未卯亥",
+      "UW": "未卯亥",
+      "M": "未卯亥",
+      "manual": {
+        "day_stem": "辛",
+        "line": "午",
+        "column": "亥",
+        "mark": "明",
+        "pages": [
+          547,
+          541
+        ]
+      },
+      "417_before": "未卯亥",
+      "417": "未卯亥",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          349,
+          "上"
+        ],
+        "NCL": 710,
+        "UW": 701
+      },
+      "old_witness_417": 6361
+    },
+    {
+      "key": "辛亥11",
+      "delta": 2,
+      "lessons": [
+        "子辛",
+        "寅子",
+        "丑亥",
+        "卯丑"
+      ],
+      "layer": "克",
+      "positions": "34",
+      "raw": "丑卯",
+      "ground": {
+        "丑": "亥",
+        "卯": "丑"
+      },
+      "eligible": "丑卯",
+      "marks": {
+        "丑": [
+          "亥=亥壬",
+          "子=子"
+        ],
+        "卯": [
+          "丑=丑"
+        ]
+      },
+      "depths": {
+        "丑": 3,
+        "卯": 1
+      },
+      "parity_first": "丑",
+      "rank_first": "丑",
+      "depth_after_parity": "丑",
+      "J": "丑卯巳",
+      "G": "丑卯巳",
+      "jingwei_locator": {
+        "j_title": 134,
+        "j": 135,
+        "g": 37,
+        "g_quarter": "下右",
+        "cell": "左中"
+      },
+      "NCL": "丑卯巳",
+      "UW": "丑卯巳",
+      "M": "丑卯巳",
+      "manual": {
+        "day_stem": "辛",
+        "line": "子",
+        "column": "亥",
+        "mark": "同",
+        "pages": [
+          547,
+          541
+        ]
+      },
+      "417_before": "丑卯巳",
+      "417": "丑卯巳",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          352,
+          "上"
+        ],
+        "NCL": 723,
+        "UW": 707
+      },
+      "old_witness_417": 6362
+    },
+    {
+      "key": "壬子5",
+      "delta": 8,
+      "lessons": [
+        "未壬",
+        "卯未",
+        "申子",
+        "辰申"
+      ],
+      "layer": "克",
+      "positions": "12",
+      "raw": "未卯",
+      "ground": {
+        "未": "亥",
+        "卯": "未"
+      },
+      "eligible": "未卯",
+      "marks": {
+        "未": [
+          "亥=亥壬",
+          "子=子",
+          "丑=癸"
+        ],
+        "卯": [
+          "未=未己",
+          "戌=戌",
+          "丑=丑"
+        ]
+      },
+      "depths": {
+        "未": 4,
+        "卯": 4
+      },
+      "parity_first": "未",
+      "rank_first": "未",
+      "depth_after_parity": "未卯",
+      "J": "未卯亥",
+      "G": "未卯亥",
+      "jingwei_locator": {
+        "j_title": 136,
+        "j": 136,
+        "g": 37,
+        "g_quarter": "下左",
+        "cell": "左中"
+      },
+      "NCL": "未卯亥",
+      "UW": "未卯亥",
+      "M": "未卯亥",
+      "manual": {
+        "day_stem": "壬",
+        "line": "未",
+        "column": "子",
+        "mark": "明",
+        "pages": [
+          548,
+          542
+        ]
+      },
+      "417_before": "未卯亥",
+      "417": "未卯亥",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          355,
+          "上"
+        ],
+        "NCL": 729,
+        "UW": 713
+      },
+      "old_witness_417": 6363
+    },
+    {
+      "key": "癸丑9",
+      "delta": 4,
+      "lessons": [
+        "巳癸",
+        "酉巳",
+        "巳丑",
+        "酉巳"
+      ],
+      "layer": "贼",
+      "positions": "124",
+      "raw": "巳酉酉",
+      "ground": {
+        "巳": "丑",
+        "酉": "巳"
+      },
+      "eligible": "巳酉",
+      "marks": {
+        "巳": [
+          "丑=癸"
+        ],
+        "酉": [
+          "巳=巳丙",
+          "午=午",
+          "未=丁"
+        ]
+      },
+      "depths": {
+        "巳": 1,
+        "酉": 4
+      },
+      "parity_first": "酉",
+      "rank_first": "酉",
+      "depth_after_parity": "酉",
+      "J": "酉丑巳",
+      "G": "酉丑巳",
+      "jingwei_locator": {
+        "j_title": 138,
+        "j": 139,
+        "g": 38,
+        "g_quarter": "下右",
+        "cell": "右下"
+      },
+      "NCL": "酉丑巳",
+      "UW": "酉丑巳",
+      "M": "酉丑巳",
+      "manual": {
+        "day_stem": "癸",
+        "line": "巳",
+        "column": "丑",
+        "mark": "明",
+        "pages": [
+          549,
+          543
+        ]
+      },
+      "417_before": "酉丑巳",
+      "417": "酉丑巳",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          363,
+          "上"
+        ],
+        "NCL": 745,
+        "UW": 729
+      },
+      "old_witness_417": 6364
+    },
+    {
+      "key": "乙卯3",
+      "delta": 10,
+      "lessons": [
+        "寅乙",
+        "子寅",
+        "丑卯",
+        "亥丑"
+      ],
+      "layer": "贼",
+      "positions": "34",
+      "raw": "丑亥",
+      "ground": {
+        "丑": "卯",
+        "亥": "丑"
+      },
+      "eligible": "丑亥",
+      "marks": {
+        "丑": [
+          "卯=卯",
+          "辰=乙"
+        ],
+        "亥": [
+          "丑=丑",
+          "辰=辰",
+          "巳=戊",
+          "未=未己",
+          "戌=戌"
+        ]
+      },
+      "depths": {
+        "丑": 2,
+        "亥": 6
+      },
+      "parity_first": "丑",
+      "rank_first": "丑",
+      "depth_after_parity": "亥",
+      "J": "丑亥酉",
+      "G": "丑亥酉",
+      "jingwei_locator": {
+        "j_title": 142,
+        "j": 142,
+        "g": 39,
+        "g_quarter": "上左",
+        "cell": "右下"
+      },
+      "NCL": "丑亥酉",
+      "UW": "丑亥酉",
+      "M": "亥酉未",
+      "manual": {
+        "day_stem": "乙",
+        "line": "寅",
+        "column": "卯",
+        "mark": "同",
+        "pages": [
+          541,
+          535
+        ]
+      },
+      "417_before": "丑亥酉",
+      "417": "丑亥酉",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          372,
+          "上"
+        ],
+        "NCL": 770,
+        "UW": 748
+      },
+      "old_witness_417": 6365
+    },
+    {
+      "key": "乙卯6",
+      "delta": 7,
+      "lessons": [
+        "亥乙",
+        "午亥",
+        "戌卯",
+        "巳戌"
+      ],
+      "layer": "贼",
+      "positions": "23",
+      "raw": "午戌",
+      "ground": {
+        "午": "亥",
+        "戌": "卯"
+      },
+      "eligible": "午戌",
+      "marks": {
+        "午": [
+          "亥=亥壬",
+          "子=子",
+          "丑=癸"
+        ],
+        "戌": [
+          "卯=卯",
+          "辰=乙"
+        ]
+      },
+      "depths": {
+        "午": 4,
+        "戌": 2
+      },
+      "parity_first": "午",
+      "rank_first": "午",
+      "depth_after_parity": "午",
+      "J": "戌巳子",
+      "G": "戌巳子",
+      "jingwei_locator": {
+        "j_title": 142,
+        "j": 142,
+        "g": 39,
+        "g_quarter": "上左",
+        "cell": "左下"
+      },
+      "NCL": "午丑申",
+      "UW": "午丑申",
+      "M": "午丑申",
+      "manual": {
+        "day_stem": "乙",
+        "line": "亥",
+        "column": "卯",
+        "mark": "明",
+        "pages": [
+          541,
+          535
+        ]
+      },
+      "417_before": "午丑申",
+      "417": "午丑申",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          373,
+          "下"
+        ],
+        "NCL": 773,
+        "UW": 751
+      },
+      "old_witness_417": 6297
+    },
+    {
+      "key": "乙卯9",
+      "delta": 4,
+      "lessons": [
+        "申乙",
+        "子申",
+        "未卯",
+        "亥未"
+      ],
+      "layer": "贼",
+      "positions": "34",
+      "raw": "未亥",
+      "ground": {
+        "未": "卯",
+        "亥": "未"
+      },
+      "eligible": "未亥",
+      "marks": {
+        "未": [
+          "卯=卯",
+          "辰=乙"
+        ],
+        "亥": [
+          "未=未己",
+          "戌=戌"
+        ]
+      },
+      "depths": {
+        "未": 2,
+        "亥": 3
+      },
+      "parity_first": "未",
+      "rank_first": "未",
+      "depth_after_parity": "亥",
+      "J": "未亥卯",
+      "G": "未亥卯",
+      "jingwei_locator": {
+        "j_title": 142,
+        "j": 143,
+        "g": 39,
+        "g_quarter": "下右",
+        "cell": "右下"
+      },
+      "NCL": "未亥卯",
+      "UW": "未亥卯",
+      "M": "未亥卯",
+      "manual": {
+        "day_stem": "乙",
+        "line": "申",
+        "column": "卯",
+        "mark": "明",
+        "pages": [
+          541,
+          535
+        ]
+      },
+      "417_before": "未亥卯",
+      "417": "未亥卯",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          375,
+          "上"
+        ],
+        "NCL": 776,
+        "UW": 754
+      },
+      "old_witness_417": 6366
+    },
+    {
+      "key": "乙卯10",
+      "delta": 3,
+      "lessons": [
+        "未乙",
+        "戌未",
+        "午卯",
+        "酉午"
+      ],
+      "layer": "贼",
+      "positions": "14",
+      "raw": "未酉",
+      "ground": {
+        "未": "辰",
+        "酉": "午"
+      },
+      "eligible": "未酉",
+      "marks": {
+        "未": [
+          "辰=乙"
+        ],
+        "酉": [
+          "午=午",
+          "未=丁"
+        ]
+      },
+      "depths": {
+        "未": 1,
+        "酉": 2
+      },
+      "parity_first": "酉",
+      "rank_first": "酉",
+      "depth_after_parity": "酉",
+      "J": "酉子卯",
+      "G": "酉子卯",
+      "jingwei_locator": {
+        "j_title": 142,
+        "j": 143,
+        "g": 39,
+        "g_quarter": "下右",
+        "cell": "左上"
+      },
+      "NCL": "酉子卯",
+      "UW": "酉卯子",
+      "M": "酉子卯",
+      "manual": {
+        "day_stem": "乙",
+        "line": "未",
+        "column": "卯",
+        "mark": "明",
+        "pages": [
+          541,
+          535
+        ]
+      },
+      "417_before": "酉子卯",
+      "417": "酉子卯",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          375,
+          "下"
+        ],
+        "NCL": 777,
+        "UW": 755
+      },
+      "old_witness_417": 6366
+    },
+    {
+      "key": "丁巳6",
+      "delta": 7,
+      "lessons": [
+        "寅丁",
+        "酉寅",
+        "子巳",
+        "未子"
+      ],
+      "layer": "克",
+      "positions": "234",
+      "raw": "酉子未",
+      "ground": {
+        "酉": "寅",
+        "子": "巳",
+        "未": "子"
+      },
+      "eligible": "酉未",
+      "marks": {
+        "酉": [
+          "寅=寅甲",
+          "卯=卯",
+          "辰=乙"
+        ],
+        "未": [
+          "子=子",
+          "丑=癸"
+        ]
+      },
+      "depths": {
+        "酉": 4,
+        "未": 2
+      },
+      "parity_first": "酉",
+      "rank_first": "酉",
+      "depth_after_parity": "酉",
+      "J": "酉辰亥",
+      "G": "酉辰亥",
+      "jingwei_locator": {
+        "j_title": 146,
+        "j": 146,
+        "g": 40,
+        "g_quarter": "上左",
+        "cell": "左下"
+      },
+      "NCL": "酉辰亥",
+      "UW": "酉辰亥",
+      "M": "酉辰亥",
+      "manual": {
+        "day_stem": "丁",
+        "line": "寅",
+        "column": "巳",
+        "mark": "明",
+        "pages": [
+          543,
+          537
+        ]
+      },
+      "417_before": "酉辰亥",
+      "417": "酉辰亥",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          385,
+          "下"
+        ],
+        "NCL": 804,
+        "UW": 775
+      },
+      "old_witness_417": 6367
+    },
+    {
+      "key": "辛酉8",
+      "delta": 5,
+      "lessons": [
+        "卯辛",
+        "申卯",
+        "寅酉",
+        "未寅"
+      ],
+      "layer": "贼",
+      "positions": "134",
+      "raw": "卯寅未",
+      "ground": {
+        "卯": "戌",
+        "寅": "酉",
+        "未": "寅"
+      },
+      "eligible": "卯未",
+      "marks": {
+        "卯": [
+          "戌=辛"
+        ],
+        "未": [
+          "寅=寅甲",
+          "卯=卯",
+          "辰=乙"
+        ]
+      },
+      "depths": {
+        "卯": 1,
+        "未": 4
+      },
+      "parity_first": "未",
+      "rank_first": "未",
+      "depth_after_parity": "未",
+      "J": "未子巳",
+      "G": "未子巳",
+      "jingwei_locator": {
+        "j_title": 154,
+        "j": 155,
+        "g": 42,
+        "g_quarter": "下右",
+        "cell": "右中"
+      },
+      "NCL": "未子巳",
+      "UW": "未子巳",
+      "M": "未子巳",
+      "manual": {
+        "day_stem": "辛",
+        "line": "卯",
+        "column": "酉",
+        "mark": "明",
+        "pages": [
+          547,
+          541
+        ]
+      },
+      "417_before": "未子巳",
+      "417": "未子巳",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          410,
+          "下"
+        ],
+        "NCL": 869,
+        "UW": 825
+      },
+      "old_witness_417": 6368
+    },
+    {
+      "key": "壬戌5",
+      "delta": 8,
+      "lessons": [
+        "未壬",
+        "卯未",
+        "午戌",
+        "寅午"
+      ],
+      "layer": "克",
+      "positions": "12",
+      "raw": "未卯",
+      "ground": {
+        "未": "亥",
+        "卯": "未"
+      },
+      "eligible": "未卯",
+      "marks": {
+        "未": [
+          "亥=亥壬",
+          "子=子",
+          "丑=癸"
+        ],
+        "卯": [
+          "未=未己",
+          "戌=戌",
+          "丑=丑"
+        ]
+      },
+      "depths": {
+        "未": 4,
+        "卯": 4
+      },
+      "parity_first": "未",
+      "rank_first": "未",
+      "depth_after_parity": "未卯",
+      "J": "未卯亥",
+      "G": "未卯亥",
+      "jingwei_locator": {
+        "j_title": 156,
+        "j": 156,
+        "g": 42,
+        "g_quarter": "下左",
+        "cell": "左中"
+      },
+      "NCL": "未卯亥",
+      "UW": "未卯亥",
+      "M": "未卯亥",
+      "manual": {
+        "day_stem": "壬",
+        "line": "未",
+        "column": "戌",
+        "mark": "明",
+        "pages": [
+          548,
+          542
+        ]
+      },
+      "417_before": "未卯亥",
+      "417": "未卯亥",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          415,
+          "上"
+        ],
+        "NCL": 878,
+        "UW": 834
+      },
+      "old_witness_417": 6369
+    },
+    {
+      "key": "壬戌8",
+      "delta": 5,
+      "lessons": [
+        "辰壬",
+        "酉辰",
+        "卯戌",
+        "申卯"
+      ],
+      "layer": "克",
+      "positions": "134",
+      "raw": "辰卯申",
+      "ground": {
+        "辰": "亥",
+        "卯": "戌",
+        "申": "卯"
+      },
+      "eligible": "辰申",
+      "marks": {
+        "辰": [
+          "亥=亥壬",
+          "子=子",
+          "丑=癸"
+        ],
+        "申": [
+          "卯=卯",
+          "辰=乙"
+        ]
+      },
+      "depths": {
+        "辰": 4,
+        "申": 2
+      },
+      "parity_first": "辰",
+      "rank_first": "辰",
+      "depth_after_parity": "辰",
+      "J": "辰酉寅",
+      "G": "辰酉寅",
+      "jingwei_locator": {
+        "j_title": 156,
+        "j": 157,
+        "g": 43,
+        "g_quarter": "上右",
+        "cell": "右中"
+      },
+      "NCL": "辰酉寅",
+      "UW": "辰酉寅",
+      "M": "辰酉寅",
+      "manual": {
+        "day_stem": "壬",
+        "line": "辰",
+        "column": "戌",
+        "mark": "同",
+        "pages": [
+          548,
+          542
+        ]
+      },
+      "417_before": "辰酉寅",
+      "417": "辰酉寅",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          416,
+          "下"
+        ],
+        "NCL": 881,
+        "UW": 837
+      },
+      "old_witness_417": 6370
+    },
+    {
+      "key": "癸亥5",
+      "delta": 8,
+      "lessons": [
+        "酉癸",
+        "巳酉",
+        "未亥",
+        "卯未"
+      ],
+      "layer": "克",
+      "positions": "234",
+      "raw": "巳未卯",
+      "ground": {
+        "巳": "酉",
+        "未": "亥",
+        "卯": "未"
+      },
+      "eligible": "巳未卯",
+      "marks": {
+        "巳": [
+          "酉=酉",
+          "戌=辛"
+        ],
+        "未": [
+          "亥=亥壬",
+          "子=子",
+          "丑=癸"
+        ],
+        "卯": [
+          "未=未己",
+          "戌=戌",
+          "丑=丑"
+        ]
+      },
+      "depths": {
+        "巳": 2,
+        "未": 4,
+        "卯": 4
+      },
+      "parity_first": "未",
+      "rank_first": "未",
+      "depth_after_parity": "未卯",
+      "J": "未卯亥",
+      "G": "未卯亥",
+      "jingwei_locator": {
+        "j_title": 158,
+        "j": 158,
+        "g": 43,
+        "g_quarter": "上左",
+        "cell": "左中"
+      },
+      "NCL": "未卯亥",
+      "UW": "未卯亥",
+      "M": "未卯亥",
+      "manual": {
+        "day_stem": "癸",
+        "line": "酉",
+        "column": "亥",
+        "mark": "明",
+        "pages": [
+          549,
+          543
+        ]
+      },
+      "417_before": "未卯亥",
+      "417": "未卯亥",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          421,
+          "上"
+        ],
+        "NCL": 890,
+        "UW": 846
+      },
+      "old_witness_417": 6371
+    },
+    {
+      "key": "癸亥9",
+      "delta": 4,
+      "lessons": [
+        "巳癸",
+        "酉巳",
+        "卯亥",
+        "未卯"
+      ],
+      "layer": "贼",
+      "positions": "124",
+      "raw": "巳酉未",
+      "ground": {
+        "巳": "丑",
+        "酉": "巳",
+        "未": "卯"
+      },
+      "eligible": "巳酉未",
+      "marks": {
+        "巳": [
+          "丑=癸"
+        ],
+        "酉": [
+          "巳=巳丙",
+          "午=午",
+          "未=丁"
+        ],
+        "未": [
+          "卯=卯",
+          "辰=乙"
+        ]
+      },
+      "depths": {
+        "巳": 1,
+        "酉": 4,
+        "未": 2
+      },
+      "parity_first": "酉",
+      "rank_first": "酉",
+      "depth_after_parity": "酉",
+      "J": "酉丑巳",
+      "G": "酉丑巳",
+      "jingwei_locator": {
+        "j_title": 158,
+        "j": 159,
+        "g": 43,
+        "g_quarter": "下右",
+        "cell": "右下"
+      },
+      "NCL": "酉丑巳",
+      "UW": "酉丑巳",
+      "M": "酉丑巳",
+      "manual": {
+        "day_stem": "癸",
+        "line": "巳",
+        "column": "亥",
+        "mark": "同",
+        "pages": [
+          549,
+          543
+        ]
+      },
+      "417_before": "酉丑巳",
+      "417": "酉丑巳",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          423,
+          "上"
+        ],
+        "NCL": 894,
+        "UW": 850
+      },
+      "old_witness_417": 6372
+    },
+    {
+      "key": "癸亥11",
+      "delta": 2,
+      "lessons": [
+        "卯癸",
+        "巳卯",
+        "丑亥",
+        "卯丑"
+      ],
+      "layer": "克",
+      "positions": "34",
+      "raw": "丑卯",
+      "ground": {
+        "丑": "亥",
+        "卯": "丑"
+      },
+      "eligible": "丑卯",
+      "marks": {
+        "丑": [
+          "亥=亥壬",
+          "子=子"
+        ],
+        "卯": [
+          "丑=丑"
+        ]
+      },
+      "depths": {
+        "丑": 3,
+        "卯": 1
+      },
+      "parity_first": "丑",
+      "rank_first": "丑",
+      "depth_after_parity": "丑",
+      "J": "丑卯巳",
+      "G": "丑卯巳",
+      "jingwei_locator": {
+        "j_title": 158,
+        "j": 159,
+        "g": 43,
+        "g_quarter": "下右",
+        "cell": "左中"
+      },
+      "NCL": "丑卯巳",
+      "UW": "丑卯巳",
+      "M": "丑卯巳",
+      "manual": {
+        "day_stem": "癸",
+        "line": "卯",
+        "column": "亥",
+        "mark": "同",
+        "pages": [
+          549,
+          543
+        ]
+      },
+      "417_before": "丑卯巳",
+      "417": "丑卯巳",
+      "weak_reading": null,
+      "location": {
+        "417": [
+          424,
+          "上"
+        ],
+        "NCL": 896,
+        "UW": 852
+      },
+      "old_witness_417": 6373
+    }
+  ],
+  "scores": {
+    "NCL": {
+      "parity_first": {
+        "unique": 77,
+        "tied": 3,
+        "excluded": 2
+      },
+      "rank_first": {
+        "unique": 75,
+        "tied": 3,
+        "excluded": 4
+      },
+      "depth_after_parity": {
+        "unique": 45,
+        "tied": 15,
+        "excluded": 22
+      },
+      "class_projection": {
+        "见机": 53,
+        "察微": 24,
+        "复等": 3,
+        "季": 2
+      },
+      "rank_depth_membership": {
+        "both": 58,
+        "rank_only": 22,
+        "depth_only": 2
+      }
+    },
+    "G": {
+      "parity_first": {
+        "unique": 78,
+        "tied": 3,
+        "excluded": 1
+      },
+      "rank_first": {
+        "unique": 76,
+        "tied": 3,
+        "excluded": 3
+      },
+      "depth_after_parity": {
+        "unique": 43,
+        "tied": 15,
+        "excluded": 24
+      },
+      "class_projection": {
+        "见机": 53,
+        "察微": 26,
+        "复等": 3
+      },
+      "rank_depth_membership": {
+        "both": 58,
+        "rank_only": 23,
+        "neither": 1
+      }
+    },
+    "M": {
+      "parity_first": {
+        "unique": 68,
+        "tied": 3,
+        "excluded": 11
+      },
+      "rank_first": {
+        "unique": 66,
+        "tied": 3,
+        "excluded": 13
+      },
+      "depth_after_parity": {
+        "unique": 55,
+        "tied": 15,
+        "excluded": 12
+      },
+      "class_projection": {
+        "见机": 48,
+        "季": 11,
+        "察微": 20,
+        "复等": 3
+      },
+      "rank_depth_membership": {
+        "both": 59,
+        "depth_only": 11,
+        "rank_only": 12
+      }
+    }
+  },
+  "counts": {
+    "keys": 82,
+    "distinct_417_pages": 81,
+    "strict_417_full": 81,
+    "strict_417_initial": 82,
+    "all_first_same": 82,
+    "NCL_UW_same_triples": 80,
+    "three_strict_common": 79,
+    "three_strict_discord": 2,
+    "three_incomplete": 1,
+    "manual_agreement": 82,
+    "manual_explicit": 50,
+    "manual_repeat": 32
+  },
+  "unresolved": [
+    "417第300面上栏中传",
+    "中末异序源自何本何时",
+    "有无一套同时解释所有取法的规则"
+  ],
+  "neighbors": [
+    {
+      "key": "癸未4",
+      "417": [
+        180,
+        "下"
+      ],
+      "NCL": 296,
+      "UW": 361,
+      "sequence": "戌未辰"
+    },
+    {
+      "key": "癸未6",
+      "417": [
+        181,
+        "下"
+      ],
+      "NCL": 298,
+      "UW": 363,
+      "sequence": "卯戌巳"
+    },
+    {
+      "key": "乙卯9",
+      "417": [
+        375,
+        "上"
+      ],
+      "NCL": 776,
+      "UW": 754,
+      "sequence": "未亥卯"
+    },
+    {
+      "key": "乙卯11",
+      "417": [
+        376,
+        "上"
+      ],
+      "NCL": 778,
+      "UW": 756,
+      "sequence": "申戌子"
+    }
+  ],
+  "witness_ids": [
+    "DLR-WIT-6459",
+    "DLR-WIT-6460",
+    "DLR-WIT-6461",
+    "DLR-WIT-6462",
+    "DLR-WIT-6463",
+    "DLR-WIT-6464",
+    "DLR-WIT-6465",
+    "DLR-WIT-6466",
+    "DLR-WIT-6467",
+    "DLR-WIT-6468",
+    "DLR-WIT-6469"
+  ]
+}
