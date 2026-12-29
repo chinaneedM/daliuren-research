@@ -1,0 +1,65 @@
+{
+  "schema": "D8-JIANHE-GUI-ORDERED-CONTROL-R1",
+  "session": 2906,
+  "date": "2026-12-29",
+  "scope": "FORMAL_ORDERED_STEM_PAIR_COMPARISON_NOT_PREDICTIVE_RULE",
+  "sources": [
+    "DLR-WIT-7087",
+    "DLR-WIT-7088",
+    "DLR-WIT-7090"
+  ],
+  "expected": {
+    "none": 70,
+    "one": 20,
+    "both": 10,
+    "both_reversed_to_none": 10
+  },
+  "controls": [
+    {
+      "base": "庚乙",
+      "compare": "丙辛",
+      "expected": [
+        true,
+        true
+      ],
+      "role": "庚子初传对照"
+    },
+    {
+      "base": "庚乙",
+      "compare": "辛丙",
+      "expected": [
+        false,
+        false
+      ],
+      "role": "庚子中传方向对照"
+    },
+    {
+      "base": "癸戊",
+      "compare": "己甲",
+      "expected": [
+        true,
+        true
+      ],
+      "role": "戊戌明确两处配干"
+    },
+    {
+      "base": "癸戊",
+      "compare": "甲己",
+      "expected": [
+        false,
+        false
+      ],
+      "role": "戊戌反向控制"
+    },
+    {
+      "base": "甲己",
+      "compare": "己甲",
+      "expected": [
+        false,
+        true
+      ],
+      "role": "己未关系非双克；不据此推断吉凶"
+    }
+  ],
+  "field_order": "地干、天干"
+}
