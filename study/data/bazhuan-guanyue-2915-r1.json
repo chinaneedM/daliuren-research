@@ -1,0 +1,111 @@
+{
+  "schema": "D8-BAZHUAN-GUANYUE-CONTROLS-R1",
+  "date": "2026-12-29",
+  "scope": "TEXT_GEOMETRY_ONLY_NOT_DIVINATION_VALIDATION",
+  "links": {
+    "wubei": "https://www.shidianguji.com/zh/book/CADAL02092259/chapter/1lb3x0eptsysi",
+    "wubei2": "https://www.shidianguji.com/zh/book/CADAL02114443/chapter/1lnfzcrhwvo6m",
+    "jicheng": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第724卷",
+    "bingzhan": "https://www.shidianguji.com/book/CADAL02033440/chapter/1l6uqtt61uuqw",
+    "directory": "https://www.shidianguji.com/book/SDZJ0328/chapter/1k2kuufgcvz8y",
+    "cadal": "https://commons.wikimedia.org/wiki/File:CADAL02033457_講武全書兵占（十八）.djvu"
+  },
+  "witnesses": [
+    "DLR-WIT-7110",
+    "DLR-WIT-7111",
+    "DLR-WIT-7112",
+    "DLR-WIT-7113",
+    "DLR-WIT-7114"
+  ],
+  "source_lists": {
+    "bingzhan": [
+      "辛丑",
+      "甲寅",
+      "丁未",
+      "己未",
+      "庚申"
+    ],
+    "jicheng": [
+      "癸丑",
+      "甲寅",
+      "丁未",
+      "己未",
+      "庚申"
+    ]
+  },
+  "standard_seats": "寅辰巳未巳未申戌亥丑",
+  "cases": [
+    {
+      "id": "xin-chou-bieze",
+      "day": "辛丑",
+      "general": "亥",
+      "hour": "申",
+      "seat": "戌",
+      "uppers": "丑辰辰未",
+      "distinct_edges": 3,
+      "rule": "bieze_yin",
+      "triple": "巳丑丑"
+    },
+    {
+      "id": "xin-chou-counterfactual",
+      "day": "辛丑",
+      "general": "亥",
+      "hour": "申",
+      "seat": "丑",
+      "uppers": "辰未辰未",
+      "distinct_edges": 2,
+      "rule": "bazhuan_yin_conditional",
+      "triple": "巳辰辰"
+    },
+    {
+      "id": "geng-shen-control",
+      "day": "庚申",
+      "general": "亥",
+      "hour": "申",
+      "seat": "申",
+      "uppers": "亥寅亥寅",
+      "distinct_edges": 2,
+      "rule": "bazhuan_yang",
+      "triple": "丑亥亥"
+    },
+    {
+      "id": "ji-wei-jicheng-unreconciled",
+      "day": "己未",
+      "general": "酉",
+      "hour": "亥",
+      "seat": "未",
+      "uppers": "巳卯巳卯",
+      "distinct_edges": 2,
+      "rule": "bazhuan_yin_conditional",
+      "triple": "丑巳巳"
+    },
+    {
+      "id": "ji-wei-jicheng-control",
+      "day": "己未",
+      "general": "酉",
+      "hour": "未",
+      "seat": "未",
+      "uppers": "酉亥酉亥",
+      "distinct_edges": 2,
+      "rule": "bazhuan_yin",
+      "triple": "酉酉酉"
+    },
+    {
+      "id": "ji-wei-wubei-control",
+      "day": "己未",
+      "general": "亥",
+      "hour": "申",
+      "seat": "未",
+      "uppers": "戌丑戌丑",
+      "distinct_edges": 2,
+      "rule": "bazhuan_yin",
+      "triple": "亥戌戌"
+    }
+  ],
+  "jicheng_l812_written_hour": "亥",
+  "jicheng_l774_l795_hour": "未",
+  "matching_hour_for_recorded_edges": [
+    "未"
+  ],
+  "remaining": "SDZJ0328目录及CADAL02033457分册馆目已见；目标原叶未打开，第三实体见证未成立。"
+}
