@@ -1,0 +1,104 @@
+{
+  "schema": "D8-ZHU-TWO-EPOCHS-2932-R1",
+  "date": "2026-12-29",
+  "scope": "FORWARD_CALCULATION_CONDITIONAL_COMPARISON_NOT_SOURCE_RATE_RECONSTRUCTION",
+  "links": {
+    "lv": "https://zh.wikisource.org/zh-hant/律歷融通_(四庫全書本)/卷一",
+    "shou": "https://zh.wikisource.org/zh-hant/聖壽萬年歷_(四庫全書本)/卷一",
+    "page576": "https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0786冊.djvu/576",
+    "page577": "https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0786冊.djvu/577"
+  },
+  "witness": "DLR-WIT-7158",
+  "params": {
+    "new_epoch": 1581,
+    "offset": 300,
+    "year": "365.2425",
+    "correction": "0.000000875",
+    "day_origin": "55.06",
+    "red_origin": "78.8",
+    "modulus": "365.2575",
+    "precision": "retain fractional seconds in Lvli; Shoushou uses its explicitly stated half-up millionth-day rounding"
+  },
+  "rows": [
+    [
+      1281,
+      "78.800027",
+      "78.8",
+      "55.060027",
+      "55.06",
+      "-0.000027",
+      "365.242497",
+      "365.242499125"
+    ],
+    [
+      1554,
+      "74.6392",
+      "74.639787125",
+      "46.1967",
+      "46.197287125",
+      "0.000587125",
+      "365.242019",
+      "365.242021375"
+    ],
+    [
+      1581,
+      "74.220602",
+      "74.22125",
+      "7.730602",
+      "7.73125",
+      "0.000648",
+      "365.241972",
+      "365.241974125"
+    ],
+    [
+      1594,
+      "74.0186",
+      "74.019277125",
+      "15.8761",
+      "15.876777125",
+      "0.000677125",
+      "365.241949",
+      "365.241951375"
+    ],
+    [
+      1666,
+      "72.894464",
+      "72.895303125",
+      "33.291964",
+      "33.292803125",
+      "0.000839125",
+      "365.241823",
+      "365.241825375"
+    ],
+    [
+      1738,
+      "71.761256",
+      "71.762257125",
+      "50.698756",
+      "50.699757125",
+      "0.001001125",
+      "365.241697",
+      "365.241699375"
+    ]
+  ],
+  "expected": {
+    "window": [
+      1594,
+      1666
+    ],
+    "quarter_count": 292,
+    "day_diff": 0,
+    "ke_diff": 23,
+    "unrounded_constant": "-0.000027125",
+    "unrounded_slope": "0.00000225",
+    "example": [
+      1637,
+      2,
+      "丁卯",
+      89,
+      "丁卯",
+      90
+    ]
+  },
+  "limits": "Two recorded forward formulas, n≥0; no independent historical ephemeris, historical rate image or backwards conversion. Do not infer revised calendar was promulgated or which manuscript is earlier."
+}
