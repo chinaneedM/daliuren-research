@@ -1,0 +1,146 @@
+{
+  "schema": "D8-ZHONGHUANG-JIANHE-LAYER-INVARIANCE-R1",
+  "date": "2026-12-29",
+  "sessions": [
+    2904,
+    2905
+  ],
+  "links": {
+    "jiaoA": "https://www.shidianguji.com/zh/book/CADAL02091118/chapter/1lcq2mvzr5uei",
+    "jiaoB": "https://www.shidianguji.com/zh/book/NA05269/chapter/1m577j88bvw9m",
+    "jiaoCatalog": "https://commons.wikimedia.org/wiki/File:NLC892-1082-207943_國史經籍志_第3冊.pdf",
+    "jiao1602": "https://commons.wikimedia.org/wiki/File:NCL-04980_02_國史經籍志.pdf",
+    "jiaoCandidate": "https://upload.wikimedia.org/wikipedia/commons/d/d9/NCL-04980_07_%E5%9C%8B%E5%8F%B2%E7%B6%93%E7%B1%8D%E5%BF%97.pdf#page=37",
+    "sunA": "https://www.shidianguji.com/zh/book/CADAL01020800/chapter/1lb8ouim66bzn",
+    "sunB": "https://www.shidianguji.com/zh/book/NGJ892411999028963160409/chapter/1lqdoug9669l2",
+    "sunPdf": "https://upload.wikimedia.org/wikipedia/commons/6/66/SSID-12633914_%E5%B9%B3%E6%B4%A5%E9%A4%A8%E9%91%91%E8%97%8F%E6%9B%B8%E7%B1%8D%E8%A8%98.pdf#page=55",
+    "jicheng": "https://zh.wikisource.org/zh-hans/欽定古今圖書集成/博物彙編/藝術典/第716卷",
+    "explain": "https://www.shidianguji.com/zh/book/CADAL02055501/chapter/1lai9rinpzcpy",
+    "jing": "https://www.shidianguji.com/book/CADAL02055501/chapter/1lai7uxv01iix",
+    "miben": "https://www.shidianguji.com/book/SDZJ0628/chapter/1lctmlb6xmrz8"
+  },
+  "witness_ids": [
+    "DLR-WIT-7081",
+    "DLR-WIT-7082",
+    "DLR-WIT-7083",
+    "DLR-WIT-7084",
+    "DLR-WIT-7085",
+    "DLR-WIT-7086",
+    "DLR-WIT-7087",
+    "DLR-WIT-7088",
+    "DLR-WIT-7089"
+  ],
+  "scope": "FIXED_WUZI_DAY_AND_ACTUAL_HOUR_REBUILD_CANDIDATES; NO_PRODUCTION_RULE_OR_PREDICTIVE_EFFECT",
+  "case_source": "WIT7087; WIT7088 parallel with unresolved readings; four lesson uppers independently computed, not asserted as facsimile readouts",
+  "cases": [
+    {
+      "day": "庚子",
+      "general": "丑",
+      "hour": "申",
+      "origin_initial": "丙",
+      "hour_stem": "甲",
+      "origin_rebuild": "甲",
+      "offset": 5,
+      "upper": "丑午巳戌",
+      "edges": [
+        [
+          "initial",
+          "辰",
+          "酉",
+          "庚",
+          "乙"
+        ],
+        [
+          "initial",
+          "子",
+          "巳",
+          "丙",
+          "辛"
+        ],
+        [
+          "initial",
+          "巳",
+          "戌",
+          "辛",
+          "丙"
+        ]
+      ]
+    },
+    {
+      "day": "己未",
+      "general": "子",
+      "hour": "巳",
+      "origin_initial": "甲",
+      "hour_stem": "己",
+      "origin_rebuild": "甲",
+      "offset": 7,
+      "upper": "寅酉寅酉",
+      "edges": [
+        [
+          "initial",
+          "戌",
+          "巳",
+          "甲",
+          "己"
+        ],
+        [
+          "rebuild",
+          "巳",
+          "子",
+          "己",
+          "甲"
+        ]
+      ]
+    },
+    {
+      "day": "戊戌",
+      "general": "寅",
+      "hour": "未",
+      "origin_initial": "壬",
+      "hour_stem": "己",
+      "origin_rebuild": "甲",
+      "offset": 7,
+      "upper": "子未巳子",
+      "edges": [
+        [
+          "initial",
+          "亥",
+          "午",
+          "癸",
+          "戊"
+        ],
+        [
+          "rebuild",
+          "巳",
+          "子",
+          "己",
+          "甲"
+        ],
+        [
+          "initial",
+          "未",
+          "寅",
+          "己",
+          "甲"
+        ]
+      ]
+    }
+  ],
+  "expected": {
+    "total": 103680,
+    "both": 10080,
+    "neither": 93600,
+    "only_first": 0,
+    "only_rebuild": 0,
+    "both_same_pair": 2016,
+    "both_different_pair": 8064,
+    "mixed_first_sky_rebuild_earth": 10368,
+    "mixed_rebuild_sky_first_earth": 10368,
+    "same_branch_cross_layer_combinations": 0
+  },
+  "notes": [
+    "Edge order: layer, earth branch, heaven branch, earth stem, heaven stem.",
+    "Initial/rebuild matching does not establish human-dun identity, all kinds of 建合, or joint prediction validity.",
+    "Do not treat mixed-layer counts as an authorized rule."
+  ]
+}
