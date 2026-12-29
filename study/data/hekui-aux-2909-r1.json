@@ -1,0 +1,165 @@
+{
+  "schema": "D8-HEKUI-AUXILIARY-NOBLE-DIRECTION-R1",
+  "date": "2026-12-29",
+  "scope": "FORMAL_CANDIDATE_NOT_HISTORICAL_ADMISSION_OR_PREDICTIVE_VALIDATION",
+  "witnesses": [
+    "DLR-WIT-7096",
+    "DLR-WIT-7097",
+    "DLR-WIT-7098",
+    "DLR-WIT-7099",
+    "DLR-WIT-7100",
+    "DLR-WIT-7101",
+    "DLR-WIT-7102"
+  ],
+  "links": {
+    "p129": "https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_479_(1700-1725).djvu/129",
+    "p130": "https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_479_(1700-1725).djvu/130",
+    "p131": "https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_479_(1700-1725).djvu/131",
+    "jicheng": "https://zh.wikisource.org/zh-hans/欽定古今圖書集成/博物彙編/藝術典/第716卷",
+    "explain": "https://www.shidianguji.com/zh/book/CADAL02055501/chapter/1lai9rinpzcpy",
+    "golla": "https://www.golla.tw/sm/liuren/87525.html",
+    "guide": "https://zh.wikisource.org/zh-hant/六壬指南/1",
+    "xingli": "https://www.shidianguji.com/zh/book/SK1618/chapter/1jurstuq9gxs9"
+  },
+  "expected": {
+    "same": 864,
+    "flip": 864,
+    "bothForward": 432,
+    "bothReverse": 432,
+    "forwardToReverse": 432,
+    "reverseToForward": 432
+  },
+  "flip_by_general": [
+    48,
+    72,
+    96,
+    120,
+    144,
+    120,
+    96,
+    72,
+    48,
+    24,
+    0,
+    24
+  ],
+  "case_wuzi": {
+    "day": "戊子",
+    "general": "丑",
+    "hour": "午",
+    "base_offset": 7,
+    "aux_offset": 4,
+    "source_snake": "寅",
+    "conventional_nobles": "丑未",
+    "all_matching_nobles": "卯",
+    "case_status": "INCONSISTENT_WITH_TESTED_CONVENTIONAL_NOBLE_PAIR_NOT_EMENDED",
+    "rows": [
+      [
+        "丑",
+        "午",
+        -1,
+        "子",
+        "酉",
+        -1,
+        "子"
+      ],
+      [
+        "未",
+        "子",
+        1,
+        "申",
+        "卯",
+        1,
+        "申"
+      ],
+      [
+        "卯",
+        "申",
+        -1,
+        "寅",
+        "亥",
+        1,
+        "辰"
+      ]
+    ],
+    "order_gate": "UNKNOWN",
+    "time_refs": [
+      "午",
+      "丑",
+      "亥"
+    ]
+  },
+  "case_guihai": {
+    "day": "癸亥",
+    "general": "丑",
+    "hour": "寅",
+    "noble": "卯",
+    "earth": "辰",
+    "direction": 1,
+    "pairs": [
+      [
+        "戌",
+        "白虎"
+      ],
+      [
+        "酉",
+        "天空"
+      ],
+      [
+        "申",
+        "青龙"
+      ],
+      [
+        "午",
+        "六合"
+      ],
+      [
+        "巳",
+        "朱雀"
+      ]
+    ]
+  },
+  "day_roles": [
+    {
+      "day": "庚子",
+      "general": "丑",
+      "hour": "申",
+      "initial_origin": "丙",
+      "upper": "丑午巳戌",
+      "base": [
+        "辰",
+        "酉",
+        "庚",
+        "乙"
+      ],
+      "attack": [
+        "子",
+        "巳",
+        "丙",
+        "辛"
+      ],
+      "day_role": "earth"
+    },
+    {
+      "day": "乙酉",
+      "general": "丑",
+      "hour": "申",
+      "initial_origin": "丙",
+      "upper": "酉寅寅未",
+      "base": [
+        "辰",
+        "酉",
+        "庚",
+        "乙"
+      ],
+      "attack": [
+        "子",
+        "巳",
+        "丙",
+        "辛"
+      ],
+      "day_role": "heaven"
+    }
+  ],
+  "image_scope": "479/129–131 actually opened; low-resolution displayed images, page anchors and limited short readings; no full glyph collation."
+}
