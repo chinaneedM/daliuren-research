@@ -1,0 +1,140 @@
+{
+  "schema": "D8-ANCHOR-AND-REBUILD-CONTROLS-R1",
+  "sessions": [
+    2901,
+    2902
+  ],
+  "date": "2026-12-29",
+  "links": {
+    "miben": "https://www.shidianguji.com/book/SDZJ0628/chapter/1lctmlb6xmrz8",
+    "zhiming": "https://shuyuan.zhiming.life/read/%E5%A4%A7%E5%85%AD%E5%A3%AC%E7%A7%98%E6%9C%AC/21",
+    "zhonghuang": "https://www.shidianguji.com/zh/book/CADAL02055501/chapter/1lai9rinpzcpy",
+    "suoji": "https://www.qiwentop.com/yizang/shu-shu/ren-xue-suo-ji/",
+    "siku": "https://zh.wikisource.org/wiki/四庫全書總目提要/卷111",
+    "quan": "https://libokang.com/zh-hans/classics/liuren/the-five-essentials-weighed-from-the-great-liuren-compendium/",
+    "yinhe": "https://daizhige.org/%E6%98%93%E8%97%8F/%E6%9C%AF%E6%95%B0/%E5%85%AD%E5%A3%AC%E6%8B%83%E6%B2%B3%E6%A3%B9.html"
+  },
+  "witness_ids": [
+    "DLR-WIT-7068",
+    "DLR-WIT-7069",
+    "DLR-WIT-7070",
+    "DLR-WIT-7071",
+    "DLR-WIT-7072"
+  ],
+  "scope": "TRANSCRIPTION_AND_FORMAL_COMPARE_NOT_PRODUCTION",
+  "anchors": {
+    "n": 26,
+    "fixedRaw": 19,
+    "virtualRaw": 12,
+    "fixedSkip": 25,
+    "virtualSkip": 18,
+    "strictDefined": 21,
+    "strictSkip": 17,
+    "bothSkip": 17,
+    "neitherSkip": 0
+  },
+  "cases": [
+    {
+      "group": "MB1",
+      "day": "丁酉",
+      "hour": "酉",
+      "query": "酉",
+      "first": null,
+      "second": "癸",
+      "evidence": "秘本41–42/知命97"
+    },
+    {
+      "group": "MB2",
+      "day": "庚寅",
+      "hour": "申",
+      "query": "戌",
+      "first": "丙",
+      "second": "甲",
+      "evidence": "秘本44/知命98"
+    },
+    {
+      "group": "ZH1",
+      "day": "甲子",
+      "hour": "申",
+      "query": "未",
+      "first": "辛",
+      "second": "丁",
+      "evidence": "释义74–83"
+    },
+    {
+      "group": "ZH2",
+      "day": "丙子",
+      "hour": "午",
+      "query": "未",
+      "first": "乙",
+      "second": "辛",
+      "evidence": "释义85–95"
+    },
+    {
+      "group": "ZH3",
+      "day": "戊戌",
+      "hour": "未",
+      "query": "子",
+      "first": null,
+      "second": "甲",
+      "evidence": "释义360时建"
+    },
+    {
+      "group": "ZH3",
+      "day": "戊戌",
+      "hour": "未",
+      "query": "巳",
+      "first": null,
+      "second": "己",
+      "evidence": "释义360时建"
+    },
+    {
+      "group": "ZH4",
+      "day": "己巳",
+      "hour": "巳",
+      "query": "卯",
+      "first": "丁",
+      "second": "丁",
+      "evidence": "释义45–54二丁"
+    },
+    {
+      "group": "ZH4",
+      "day": "己巳",
+      "hour": "巳",
+      "query": "未",
+      "first": "辛",
+      "second": "辛",
+      "evidence": "释义45–54二辛"
+    },
+    {
+      "group": "ZH5",
+      "day": "辛卯",
+      "hour": "子",
+      "query": "巳",
+      "first": "癸",
+      "second": "丁",
+      "evidence": "释义24–33先建癸后建丁"
+    }
+  ],
+  "expected_rebuild": {
+    "fields": 9,
+    "distinct_contexts": 7,
+    "discriminating_fields": 6,
+    "discriminating_contexts": 5,
+    "first_known": 6,
+    "first_match": 6,
+    "H0_match": 3,
+    "H1_match": 9,
+    "non_discriminating_fields": 3
+  },
+  "variant": {
+    "miben": "丁酉",
+    "quan": "丁亥",
+    "same_day_stem_and_hour": true,
+    "upper_dingyou": "酉亥亥丑",
+    "upper_dinghai": "酉亥丑卯",
+    "same_reported_triple": "酉亥丑",
+    "decision": "UNRESOLVED"
+  },
+  "status": "ACTUAL_HOUR_REBUILD_SUPPORTED_IN_TWO_OTHER_WORKS_NOT_UNIVERSAL_HUMAN_DUN"
+}
