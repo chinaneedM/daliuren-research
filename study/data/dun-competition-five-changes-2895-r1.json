@@ -1,0 +1,92 @@
+{
+  "sessions": [
+    2895,
+    2896
+  ],
+  "links": {
+    "sy1": "https://sanqing.com.tw/en/%E5%A4%A7%E5%85%AD%E5%A3%AC%E8%AA%AA%E7%B4%84/",
+    "sy2": "https://wap.bjoshop.com/library/detail.asp?id=392118",
+    "libo": "https://libokang.com/zh-hant/classics/liuren/the-oar-across-the-river-in-liuren/",
+    "five": "https://wap.bjoshop.com/library/detail.asp?id=392042"
+  },
+  "witnesses": [
+    "DLR-WIT-7057",
+    "DLR-WIT-7058",
+    "DLR-WIT-7059",
+    "DLR-WIT-7060"
+  ],
+  "scope": "FORMAL_CONTRAST_NOT_PREDICTION_VALIDATION",
+  "counts": {
+    "H0": {
+      "total": 8640,
+      "stems_1": 576,
+      "relations_1": 576,
+      "has_same_or_generates_day": 6528,
+      "has_overcomes_day": 3960,
+      "xun_missing": 1440,
+      "stems_3": 3456,
+      "relations_3": 3456,
+      "xun_present_multiple_relations": 6912,
+      "both_support_and_control": 2568,
+      "stems_2": 4608,
+      "relations_2": 4608
+    },
+    "H1": {
+      "total": 8640,
+      "stems_1": 576,
+      "relations_1": 576,
+      "has_same_or_generates_day": 6568,
+      "has_overcomes_day": 4030,
+      "xun_missing": 1440,
+      "stems_2": 4608,
+      "relations_2": 4608,
+      "xun_present_multiple_relations": 6912,
+      "both_support_and_control": 2654,
+      "stems_3": 3456,
+      "relations_3": 3456
+    }
+  },
+  "iteration": {
+    "origins": "甲丙戊庚壬",
+    "hour_count": 12,
+    "seed_census": {
+      "fixed": 144,
+      "cycle4": 576
+    },
+    "void_census": {
+      "unique5": 20,
+      "one_empty_one_double": 40
+    },
+    "gui": {
+      "day": "癸丑",
+      "hour": "辰",
+      "month_general": "丑",
+      "source_branches": "丑巳卯酉未",
+      "source_under": "辰申午子戌",
+      "source_origins": "壬戊庚甲丙",
+      "source_fifth_hour_stem": "庚",
+      "iterated_origins": "壬戊庚甲壬",
+      "iterated_hour_stems": "丙壬甲戊丙",
+      "target_candidates": [
+        "丑亥",
+        "巳",
+        "卯",
+        "酉",
+        "丑亥"
+      ],
+      "actual_xun_head_guiyou": "甲子",
+      "source_xun_head_guiyou": "甲戌",
+      "actual_xun_chen": "戊",
+      "source_xun_chen": "庚",
+      "first_xun_void": "寅卯"
+    },
+    "jia": {
+      "day": "甲子",
+      "hour": "子",
+      "month_general": "子",
+      "source_branches": "子午申寅辰",
+      "iterated_origins": "甲甲甲甲甲",
+      "xun_void": "戌亥"
+    }
+  }
+}
