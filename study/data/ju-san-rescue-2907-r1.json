@@ -1,0 +1,264 @@
+{
+  "schema": "D8-JU-SAN-RESCUE-CONTROLS-R1",
+  "sessions": [
+    2907,
+    2908
+  ],
+  "date": "2026-12-29",
+  "scope": "FORMAL_COUNTING_ALTERNATIVES_AND_SOURCE_REFERENCES_NOT_HISTORICAL_WEIGHTS_OR_PREDICTIVE_VALIDATION",
+  "witness_ids": [
+    "DLR-WIT-7091",
+    "DLR-WIT-7092",
+    "DLR-WIT-7093",
+    "DLR-WIT-7094",
+    "DLR-WIT-7095"
+  ],
+  "element_order": "木火土金水",
+  "counts": {
+    "total": 8640,
+    "sameStems": 1728,
+    "differentStems": 6912,
+    "duplicateAndBranchSame": 396,
+    "duplicateAndBranchDifferent": 1332,
+    "distinctAndBranchMatches": 2664,
+    "distinctAndBranchNew": 4248,
+    "raw2Unique": 1728,
+    "raw2Tie": 6912,
+    "raw3Unique": 4392,
+    "raw3Tie": 4248,
+    "dedup3Unique": 3060,
+    "dedup3Tie": 5580,
+    "uniqueRaw3LostWhenDedup": 1332,
+    "branchResolvesStemTie": 2664
+  },
+  "cases": [
+    {
+      "day": "辛卯",
+      "hour": "子",
+      "query": "巳",
+      "initial": "癸",
+      "rebuild": "丁",
+      "branch": "火",
+      "raw2": [
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "raw3": [
+        0,
+        2,
+        0,
+        0,
+        1
+      ],
+      "dedup3": [
+        0,
+        2,
+        0,
+        0,
+        1
+      ],
+      "evidence": "7092/2903 original-image control"
+    },
+    {
+      "day": "辛卯",
+      "hour": "子",
+      "query": "辰",
+      "initial": "壬",
+      "rebuild": "丙",
+      "branch": "土",
+      "raw2": [
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "raw3": [
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      "dedup3": [
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      "evidence": "7092 rebuild explicitly named; initial derived"
+    },
+    {
+      "day": "己巳",
+      "hour": "巳",
+      "query": "卯",
+      "initial": "丁",
+      "rebuild": "丁",
+      "branch": "木",
+      "raw2": [
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      "raw3": [
+        1,
+        2,
+        0,
+        0,
+        0
+      ],
+      "dedup3": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "evidence": "7092/2903 two-Ding textual and facsimile control"
+    },
+    {
+      "day": "己巳",
+      "hour": "巳",
+      "query": "未",
+      "initial": "辛",
+      "rebuild": "辛",
+      "branch": "土",
+      "raw2": [
+        0,
+        0,
+        0,
+        2,
+        0
+      ],
+      "raw3": [
+        0,
+        0,
+        1,
+        2,
+        0
+      ],
+      "dedup3": [
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "evidence": "7092/2903 two-Xin textual and facsimile control"
+    },
+    {
+      "day": "庚寅",
+      "hour": "申",
+      "query": "戌",
+      "initial": "丙",
+      "rebuild": "甲",
+      "branch": "土",
+      "raw2": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "raw3": [
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "dedup3": [
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "evidence": "7091 explicit rebuild generates initial"
+    },
+    {
+      "day": "甲子",
+      "hour": "申",
+      "query": "未",
+      "initial": "辛",
+      "rebuild": "丁",
+      "branch": "土",
+      "raw2": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "raw3": [
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "dedup3": [
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "evidence": "2903 verified image"
+    }
+  ],
+  "two_side": {
+    "day": "辛卯",
+    "hour": "子",
+    "general": "亥",
+    "earth": "辰",
+    "heaven": "巳",
+    "raw_stems": [
+      0,
+      2,
+      0,
+      0,
+      2
+    ],
+    "plus_branches": [
+      0,
+      3,
+      1,
+      0,
+      2
+    ]
+  },
+  "support": {
+    "day": "庚寅",
+    "query": "戌",
+    "initial": "丙",
+    "rebuild": "甲",
+    "directed_generation": "甲→丙",
+    "initial_overcomes_day": true,
+    "reverse_generation": false
+  },
+  "rescue": {
+    "day": "戊子",
+    "general": "丑",
+    "hour": "午",
+    "offset": 7,
+    "upper": "子未未寅",
+    "triple": "子未寅",
+    "triple_scope": "independently derived on unique 贼 candidate",
+    "ghost_heaven": "寅",
+    "ghost_earth": "未",
+    "rescue_heaven": "申",
+    "rescue_earth": "丑",
+    "tomb_wood": "未",
+    "tomb_metal": "丑",
+    "season_assumption": "十一月=子月; seasonal rank is a comparison assumption only",
+    "order_evidence": "UNKNOWN",
+    "historical_text_says_both_sitting_tombs": "true"
+  }
+}
