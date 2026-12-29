@@ -1,0 +1,414 @@
+{
+  "schema": "D8-ZHU-EPOCH-APPENDICES-R1",
+  "date": "2026-12-29",
+  "scope": "HISTORICAL_FORMULA_AND_AUTHOR_TABLE_REPLAY_NOT_OBSERVATION_OR_PRODUCTION",
+  "links": {
+    "vol1": "https://zh.wikisource.org/zh-hant/聖壽萬年歷_(四庫全書本)/卷一",
+    "vol3": "https://zh.wikisource.org/zh-hans/聖壽萬年歷_(四庫全書本)/卷三",
+    "shili": "https://www.shidianguji.com/book/SK1519/chapter/1l9ls3b7497wf",
+    "appendix": "https://www.shidianguji.com/book/SK1519/chapter/1l9ls3b749kjj",
+    "detail": "https://www.shidianguji.com/mid-page/7430936910131904549",
+    "jc": "https://zh.wikisource.org/zh-hans/欽定古今圖書集成/曆象彙編/曆法典/第044卷",
+    "tiank": "https://www.shidianguji.com/book/SK1519/chapter/1l9ls4h5x2s6u",
+    "rate475": "https://commons.wikimedia.org/w/index.php?page=475&title=File:文淵閣四庫全書_0786冊.djvu",
+    "rate476": "https://commons.wikimedia.org/w/index.php?page=476&title=File:文淵閣四庫全書_0786冊.djvu"
+  },
+  "witnesses": [
+    "DLR-WIT-7147",
+    "DLR-WIT-7148",
+    "DLR-WIT-7149",
+    "DLR-WIT-7150",
+    "DLR-WIT-7151",
+    "DLR-WIT-7152",
+    "DLR-WIT-7153"
+  ],
+  "params": {
+    "epoch": 1554,
+    "cycle": 4560,
+    "base_year": "365.25",
+    "solar_year_correction_factor": "7/8",
+    "microday": 1000000,
+    "lv_ying": "55.6089",
+    "zhou_ying": "238.2239",
+    "red_precession": ".015",
+    "yellow_precession": ".0138",
+    "coordinate_cycle": "365.25",
+    "modulus": "365.2575",
+    "datong_mean": "365.2425",
+    "datong_winter_cyclic_origin": "55.06",
+    "datong_epoch": 1281
+  },
+  "winter_inputs": [
+    [
+      1554,
+      "18.1944",
+      "1665521.8056",
+      "365.242019",
+      "庚戌",
+      ".1967",
+      "74.6392",
+      "箕",
+      "5.8392"
+    ],
+    [
+      1594,
+      "18.515",
+      "1680131.485",
+      "365.241949",
+      "己卯",
+      ".8761",
+      "74.0186",
+      "箕",
+      "5.2186"
+    ],
+    [
+      1666,
+      "19.099136",
+      "1706428.900864",
+      "365.241823",
+      "丁酉",
+      ".291964",
+      "72.894464",
+      "箕",
+      "4.094464"
+    ],
+    [
+      1738,
+      "19.692344",
+      "1732726.307656",
+      "365.241697",
+      "甲寅",
+      ".698756",
+      "71.761256",
+      "箕",
+      "2.961256"
+    ]
+  ],
+  "appendix24": {
+    "冬至": [
+      [
+        "庚戌",
+        "戊申",
+        "己酉"
+      ],
+      [
+        "甲寅",
+        "己巳",
+        "庚午"
+      ],
+      [
+        "戊午",
+        "庚寅",
+        "辛卯"
+      ],
+      [
+        "癸未",
+        "辛丑",
+        "壬寅"
+      ],
+      [
+        "丁亥",
+        "壬戌",
+        "癸亥"
+      ],
+      [
+        "辛卯",
+        "癸未",
+        "甲申"
+      ]
+    ],
+    "春分": [
+      [
+        "丁酉",
+        "丙寅",
+        "丁卯"
+      ],
+      [
+        "戊午",
+        "丙辰",
+        "丁巳"
+      ],
+      [
+        "壬戌",
+        "丁丑",
+        "戊寅"
+      ],
+      [
+        "丙寅",
+        "戊戌",
+        "己亥"
+      ],
+      [
+        "庚午",
+        "己未",
+        "庚申"
+      ],
+      [
+        "辛卯",
+        "己酉",
+        "庚戌"
+      ]
+    ],
+    "夏至": [
+      [
+        "丙申",
+        "壬辰",
+        "癸巳"
+      ],
+      [
+        "庚子",
+        "癸丑",
+        "甲寅"
+      ],
+      [
+        "甲辰",
+        "甲戌",
+        "乙亥"
+      ],
+      [
+        "乙丑",
+        "甲子",
+        "乙丑"
+      ],
+      [
+        "己巳",
+        "乙酉",
+        "丙戌"
+      ],
+      [
+        "癸酉",
+        "丙午",
+        "丁未"
+      ]
+    ],
+    "秋分": [
+      [
+        "癸卯",
+        "庚子",
+        "辛丑"
+      ],
+      [
+        "丁未",
+        "辛酉",
+        "壬戌"
+      ],
+      [
+        "辛亥",
+        "壬午",
+        "癸未"
+      ],
+      [
+        "丙子",
+        "癸巳",
+        "甲午"
+      ],
+      [
+        "庚辰",
+        "甲寅",
+        "乙卯"
+      ],
+      [
+        "甲申",
+        "乙亥",
+        "丙子"
+      ]
+    ]
+  },
+  "appendix20": [
+    [
+      1596,
+      2,
+      "壬辰",
+      98,
+      "癸巳",
+      6
+    ],
+    [
+      1600,
+      2,
+      "癸丑",
+      94,
+      "甲寅",
+      3
+    ],
+    [
+      1604,
+      2,
+      "甲戌",
+      91,
+      "乙亥",
+      0
+    ],
+    [
+      1610,
+      0,
+      "戊申",
+      98,
+      "己酉",
+      8
+    ],
+    [
+      1614,
+      0,
+      "己巳",
+      95,
+      "庚午",
+      5
+    ],
+    [
+      1618,
+      0,
+      "庚寅",
+      92,
+      "辛卯",
+      2
+    ],
+    [
+      1625,
+      2,
+      "甲子",
+      99,
+      "乙丑",
+      10
+    ],
+    [
+      1629,
+      2,
+      "乙酉",
+      96,
+      "丙戌",
+      7
+    ],
+    [
+      1633,
+      2,
+      "丙午",
+      93,
+      "丁未",
+      4
+    ],
+    [
+      1637,
+      2,
+      "丁卯",
+      89,
+      "戊辰",
+      1
+    ],
+    [
+      1643,
+      0,
+      "辛丑",
+      97,
+      "壬寅",
+      8
+    ],
+    [
+      1647,
+      0,
+      "壬戌",
+      93,
+      "癸亥",
+      5
+    ],
+    [
+      1651,
+      0,
+      "癸未",
+      90,
+      "甲申",
+      2
+    ],
+    [
+      1658,
+      2,
+      "丁巳",
+      97,
+      "戊午",
+      10
+    ],
+    [
+      1662,
+      2,
+      "戊寅",
+      94,
+      "己卯",
+      7
+    ],
+    [
+      1666,
+      2,
+      "己亥",
+      91,
+      "庚子",
+      4
+    ],
+    [
+      1670,
+      2,
+      "庚申",
+      88,
+      "辛酉",
+      1
+    ],
+    [
+      1672,
+      0,
+      "癸酉",
+      98,
+      "甲戌",
+      12
+    ],
+    [
+      2572,
+      0,
+      "庚戌",
+      90,
+      "壬子",
+      37
+    ],
+    [
+      11572,
+      0,
+      "壬寅",
+      16,
+      "甲戌",
+      87
+    ]
+  ],
+  "expected": {
+    "window": [
+      1594,
+      1653
+    ],
+    "mean_discrepancy_counts": [
+      6,
+      6,
+      7,
+      6
+    ],
+    "missing_in_summary": [
+      [
+        1637,
+        "夏至",
+        "丁丑"
+      ]
+    ],
+    "summary_match": 24,
+    "detail_match": 20,
+    "detail_long_extrapolations": 2,
+    "season_countermodel_counts": [
+      6,
+      6,
+      7,
+      5
+    ],
+    "season_countermodel_shared_summary": 12
+  },
+  "limits": [
+    "All winter years use the preceding civil year's winter solstice. The civil-year winter test uses y+1; other three quarters y.",
+    "Appendix20 third column Shoushi is not reconstructed in this work package. 百/千/万年 interpreted inclusively from Wanli year 1 (1573). Values are cyclic labels, not absolute date proof.",
+    "Four seasonal corrected countermodel uses the recorded Zhu Q interpolation and old 2866 Datong ±2.4014-day equinox correction only as a negative control, not a complete alternative ephemeris.",
+    "Rate table 475/476 missing, no new original manuscript images."
+  ]
+}
