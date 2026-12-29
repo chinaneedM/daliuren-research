@@ -1,0 +1,99 @@
+{
+  "schema": "D8-RATE-TABLE-CLOSURE-2935-R1",
+  "date": "2026-12-30",
+  "scope": "FORWARD_RESEARCH_CORRECTION_BRANCH_NOT_CHANGE_TO_PRIOR_DATA_OR_PRODUCTION",
+  "links": {
+    "shou": "https://commons.wikimedia.org/wiki/File:CADAL06054858_聖壽萬年厯·卷首~卷一.djvu",
+    "lv": "https://commons.wikimedia.org/wiki/File:CADAL06054861_律厯融通·卷一~卷二.djvu",
+    "ctext": "https://ctext.org/wiki.pl?chapter=340664&if=en&remap=gb",
+    "yuan": "https://zh.wikisource.org/zh-hans/元史/卷054",
+    "siku": "https://zh.wikisource.org/zh/元史_(四庫全書本)/卷054",
+    "princeton": "https://dpul.princeton.edu/global-book-forms/catalog/dcbc386x637",
+    "harvard": "https://commons.wikimedia.org/wiki/File:Harvard_drs_15498530_樂律全書_v.15.pdf"
+  },
+  "witnesses": [
+    "DLR-WIT-7161",
+    "DLR-WIT-7162",
+    "DLR-WIT-7163",
+    "DLR-WIT-7164",
+    "DLR-WIT-7165"
+  ],
+  "legacy_input": "study/data/equatorial-station-2923-r1.json",
+  "observed_current_point": {
+    "i": 84,
+    "R": "84.5753",
+    "next": "85.4981",
+    "r": "0.9228"
+  },
+  "legacy84": "0.9233",
+  "selected_siku_text_readings": [
+    {
+      "i": 7,
+      "point": "1.0823",
+      "siku": "1.0822"
+    },
+    {
+      "i": 11,
+      "point": "1.0772",
+      "siku": "1.0773"
+    },
+    {
+      "i": 25,
+      "point": "1.0482",
+      "siku": "1.0402"
+    },
+    {
+      "i": 84,
+      "point": "0.9228",
+      "siku": "0.9228"
+    }
+  ],
+  "closure": {
+    "old_nonclosing": [
+      [
+        84,
+        "-1/2000"
+      ]
+    ],
+    "new_nonclosing": [],
+    "old_odd_left_excess": "1/2000",
+    "old_even_jump": "5/9233",
+    "literal_cycle": "365.25",
+    "old_cycle": "365.2575",
+    "final_R": "91.0248",
+    "final_rate": "0.92064",
+    "literal_odd_gap": "0",
+    "literal_even_excess": "0",
+    "old_odd_gap": "93/625000",
+    "old_even_excess": "31/191800"
+  },
+  "scan": {
+    "years": [
+      1594,
+      1738
+    ],
+    "year_count": 145,
+    "affected": 0,
+    "best": [
+      1666
+    ],
+    "max_total": 39
+  },
+  "older": {
+    "w": [
+      "10",
+      "9.95",
+      "9.79",
+      "9.74",
+      "9.789804",
+      "9.739804"
+    ],
+    "affected": 0
+  },
+  "limits": [
+    "No new Zhu rate-table images beyond 2933; no claim that current Yuan transcription is Yuan original or Zhu missing page.",
+    "Correction branch only substitutes r84, without mutating old research data, source registry prior records or production.",
+    "Scan proves equality for 145 literal-proxy annual sets, each 28 mansion widths and 12 local station bounds. Older 6 w sets are replayed under the 2923 coordinate function. No blanket claim about all historic calculations.",
+    "End point jumps for old C are a distinct issue from index 84. They describe mathematical interpolation limits, not observed celestial jumps."
+  ]
+}

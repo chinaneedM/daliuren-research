@@ -1,0 +1,73 @@
+{
+  "previous_chain": "b9d4507d1a44085233f0edab212ad9771040d6f7cafdaee4a277c5ae43fc0dbc",
+  "updated_on": "2026-12-30",
+  "entries": [],
+  "external_witnesses": [
+    {
+      "id": "DLR-WIT-7161",
+      "related_source": "DLR-SRC-0761",
+      "url": "https://commons.wikimedia.org/wiki/File:CADAL06054858_聖壽萬年厯·卷首~卷一.djvu",
+      "provider": "Commons浙江大学CADAL06054858馆目",
+      "evidence_grade": "CATALOG_METADATA",
+      "accessed_date": "2026-12-30",
+      "facts_checked": [
+        "圣寿万年厯卷首至卷一，134幅，957×1359，4.92 MB，CADAL号明确。"
+      ],
+      "limits": "整本DjVu链接实际失败，容器DNS失败，第60幅页面失败；未定位目标表页，不确定与0786册是否同印影或独立古本。",
+      "rights": "仅登记定位、必要数字与独立复算，不转载整页或全文。"
+    },
+    {
+      "id": "DLR-WIT-7162",
+      "related_source": "DLR-SRC-0761",
+      "url": "https://commons.wikimedia.org/wiki/File:CADAL06054861_律厯融通·卷一~卷二.djvu",
+      "provider": "Commons浙江大学CADAL06054861馆目",
+      "evidence_grade": "CATALOG_METADATA",
+      "accessed_date": "2026-12-30",
+      "facts_checked": [
+        "律厯融通卷一至卷二，175幅，957×1359，6.47 MB，CADAL号明确。"
+      ],
+      "limits": "整本及第60幅页面实际访问失败，目标表未见。仅提供另一数字载体入口。",
+      "rights": "仅登记定位、必要数字与独立复算，不转载整页或全文。"
+    },
+    {
+      "id": "DLR-WIT-7163",
+      "related_source": "DLR-SRC-0761",
+      "url": "https://ctext.org/wiki.pl?chapter=340664&if=en&remap=gb",
+      "provider": "中国哲学书电子化计划圣寿万年厯卷首至卷一搜索文字",
+      "evidence_grade": "SEARCH_RESULT_LOCATOR_ONLY",
+      "accessed_date": "2026-12-30",
+      "facts_checked": [
+        "索引可定位黄赤道率及相邻求四正赤道宿积度、求冬至加时黄道日度术；率表机器识字严重混乱。"
+      ],
+      "limits": "检索文本不等于实际原页；本轮正文入口未打开，不把该层当数值证据或据旧率补齐。",
+      "rights": "仅登记定位、必要数字与独立复算，不转载整页或全文。"
+    },
+    {
+      "id": "DLR-WIT-7164",
+      "related_source": "DLR-SRC-0130",
+      "url": "https://zh.wikisource.org/zh-hans/元史/卷054",
+      "provider": "维基文库元史卷54点校录文黄赤道率",
+      "evidence_grade": "ONLINE_TRANSCRIPTION_TARGETED_READ",
+      "accessed_date": "2026-12-30",
+      "facts_checked": [
+        "L477–491第7率1.0823、第11率1.0772；L541–548第25率1.0482；L777–787第83率0.9238、第84赤积84.5753、率0.9228、第85积85.4981；L809–815末段黄积增.3125、赤积增.2877、末值91.3125。"
+      ],
+      "limits": "本轮实际核读当前电子录文，非原刻；旧2196/2923记录第84率0.9233为不同记录，不能由当前网页推定历史原字或具体何时产生差异。末段.92064是计算比率而非四位原率。",
+      "rights": "仅登记定位、必要数字与独立复算，不转载整页或全文。"
+    },
+    {
+      "id": "DLR-WIT-7165",
+      "related_source": "DLR-SRC-0130",
+      "url": "https://zh.wikisource.org/zh/元史_(四庫全書本)/卷054",
+      "provider": "维基文库元史四库卷54黄赤道率录文",
+      "evidence_grade": "ONLINE_TRANSCRIPTION_TARGETED_READ",
+      "accessed_date": "2026-12-30",
+      "facts_checked": [
+        "L295–299第7率1.0822、第11率1.0773；L313第25率1.0402；L371–380连排字段暂拆第84赤积84.5753、率0.9228，第85积85.4981；末值91.3125。"
+      ],
+      "limits": "四库电子层错列/连排明显，未见原叶，保留7/11/25不同读数；不以闭合直接校原字，84亦非朱氏后段原表实读。",
+      "rights": "仅登记定位、必要数字与独立复算，不转载整页或全文。"
+    }
+  ],
+  "corrections": []
+}
