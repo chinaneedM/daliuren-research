@@ -1,0 +1,209 @@
+{
+  "schema": "D8-ZHU-ANNUAL-INGRESS-PROXY-2930-R1",
+  "date": "2026-12-29",
+  "scope": "CONDITIONAL_REPLAY_WITH_INHERITED_RATE_PROXY_NOT_HISTORICAL_EPHEMERIS_OR_PRODUCTION",
+  "links": {
+    "vol1": "https://zh.wikisource.org/zh-hant/聖壽萬年歷_(四庫全書本)/卷一",
+    "lv": "https://zh.wikisource.org/zh-hant/律歷融通_(四庫全書本)/卷一",
+    "jc": "https://zh.wikisource.org/wiki/欽定古今圖書集成/曆象彙編/曆法典/第046卷",
+    "bounds": "https://www.shidianguji.com/book/SK1519/chapter/1l9ls3xkb5k4p"
+  },
+  "witnesses": [
+    "DLR-WIT-7155",
+    "DLR-WIT-7156",
+    "DLR-WIT-7157"
+  ],
+  "order": "丑子亥戌酉申未午巳辰卯寅",
+  "inputs": "2925 red table,2927 own year formula,2929 literal proxy; no fitting",
+  "years": [
+    {
+      "year": 1594,
+      "season_elapsed": [
+        0,
+        88.911346,
+        182.620974,
+        276.330603,
+        365.241949
+      ],
+      "night_counts": [
+        89,
+        94,
+        94,
+        89
+      ],
+      "daily_correction": [
+        0.000461964,
+        0.000260645,
+        -0.000250751,
+        -0.000110133
+      ],
+      "anchor_after": [
+        8.148697,
+        35.953113,
+        66.300927,
+        99.004422,
+        131.431093,
+        162.088855,
+        191.598888,
+        221.643608,
+        253.404363,
+        286.364268,
+        317.782676,
+        346.493678
+      ],
+      "direct_after": [
+        8.149319,
+        35.953592,
+        66.299829,
+        99.000663,
+        131.42682,
+        162.0849,
+        191.595086,
+        221.6395,
+        253.40075,
+        286.361398,
+        317.778692,
+        346.488523
+      ],
+      "anchor_labels": [
+        "戊子:2",
+        "乙卯:82",
+        "丙戌:17",
+        "戊午:88",
+        "辛卯:30",
+        "辛酉:96",
+        "辛卯:47",
+        "辛酉:51",
+        "癸巳:28",
+        "丙寅:24",
+        "丁酉:65",
+        "丙寅:36"
+      ],
+      "direct_labels": [
+        "戊子:2",
+        "乙卯:82",
+        "丙戌:17",
+        "戊午:87",
+        "辛卯:30",
+        "辛酉:96",
+        "辛卯:47",
+        "辛酉:51",
+        "癸巳:27",
+        "丙寅:23",
+        "丁酉:65",
+        "丙寅:36"
+      ],
+      "max_midnight_difference": 0.0062481664,
+      "lag_controls": {
+        "floor": [
+          3,
+          5
+        ],
+        "phase_max": [
+          10,
+          10,
+          8
+        ],
+        "leiji_max_difference": 0.8606016667
+      }
+    },
+    {
+      "year": 1666,
+      "season_elapsed": [
+        0,
+        88.911315,
+        182.620912,
+        276.330508,
+        365.241823
+      ],
+      "night_counts": [
+        89,
+        93,
+        94,
+        89
+      ],
+      "daily_correction": [
+        0.000126071,
+        0.000477596,
+        -0.000467456,
+        -0.000346402
+      ],
+      "anchor_after": [
+        9.143043,
+        37.026043,
+        67.476682,
+        100.226341,
+        132.596385,
+        163.190377,
+        192.688231,
+        222.784833,
+        254.612272,
+        287.56918,
+        318.88938,
+        347.508131
+      ],
+      "direct_after": [
+        9.143002,
+        37.02519,
+        67.474438,
+        100.222094,
+        132.591291,
+        163.185946,
+        192.683862,
+        222.779719,
+        254.607875,
+        287.566371,
+        318.885946,
+        347.503319
+      ],
+      "anchor_labels": [
+        "丙午:43",
+        "甲戌:31",
+        "甲辰:76",
+        "丁丑:51",
+        "己酉:88",
+        "庚辰:48",
+        "己酉:98",
+        "庚辰:7",
+        "辛亥:90",
+        "甲申:86",
+        "丙辰:18",
+        "甲申:80"
+      ],
+      "direct_labels": [
+        "丙午:43",
+        "甲戌:31",
+        "甲辰:76",
+        "丁丑:51",
+        "己酉:88",
+        "庚辰:47",
+        "己酉:97",
+        "庚辰:7",
+        "辛亥:89",
+        "甲申:85",
+        "丙辰:17",
+        "甲申:79"
+      ],
+      "max_midnight_difference": 0.0062172136,
+      "lag_controls": {
+        "floor": [
+          0,
+          0
+        ],
+        "phase_max": [
+          10,
+          10,
+          8
+        ],
+        "leiji_max_difference": 2.0825516667
+      }
+    }
+  ],
+  "limits": [
+    "Two explicit implementation candidates, not a unique reconstruction; the original Zhu rate table remains missing.",
+    "First path uses old Datong-style integer quarter-day indexing and reverses the second and fourth quarters, with start-of-quarter discrete raw rates for midnight anchors; final anchor uses next winter P(1).",
+    "Second path uses elapsed day plus/minus the two polynomials, the source 88.91/93.71 day switching thresholds and linear interpolation, same-year periodic extension just outside winter start, sampled at midnights then linear crossing; no annual correction or observational calibration.",
+    "Relative times use an equal day; labels are cyclical days and 0-based integer hundred-ke indices, not official civil calendar dates or physical UTC.",
+    "All interval maxima compare fixed candidate outputs; no adjustment of historical input tables."
+  ]
+}
