@@ -1,0 +1,303 @@
+{
+  "schema": "D8-SOLAR-STATION-EARLY-LATE-SHIFT-R1",
+  "date": "2026-12-29",
+  "scope": "FORMAL_TABLE_COMPARISON_WITH_PRIOR_TRANSCRIPTIONS_NOT_AN_EPOCH_ESTIMATE",
+  "order": "亥戌酉申未午巳辰卯寅丑子",
+  "old_source": "study/SESSION-2462-D8-MONTH-GENERAL-HISTORICAL-HYPOTHESES-AND-QINGLI-CALENDAR-CONTROLS-R1.md",
+  "new_source": "study/data/cross-art-solar-stations-2916-r1.json",
+  "older": {
+    "A": [
+      1,
+      3,
+      5,
+      5,
+      6,
+      3,
+      4,
+      8,
+      10,
+      8,
+      4,
+      1
+    ],
+    "B": [
+      2,
+      3,
+      5,
+      5,
+      6,
+      3,
+      7,
+      8,
+      10,
+      8,
+      4,
+      1
+    ],
+    "G": [
+      -1,
+      2,
+      4,
+      5,
+      4,
+      2,
+      3,
+      7,
+      9,
+      7,
+      4,
+      -1
+    ]
+  },
+  "older_labels": {
+    "A": "四库武经六壬月将表",
+    "B": "四库武经四杀没择时表",
+    "G": "吴羽整理地理新书二手表"
+  },
+  "newer_labels": {
+    "W": "五要奇书元经",
+    "M": "三命通会论时刻",
+    "C": "三命通会陈抟署引段"
+  },
+  "comparisons": {
+    "W-A": {
+      "diff": [
+        3,
+        3,
+        3,
+        4,
+        2,
+        4,
+        4,
+        3,
+        2,
+        3,
+        3,
+        3
+      ],
+      "range": [
+        2,
+        4
+      ],
+      "common_floor_shift_open_interval": [
+        3,
+        3
+      ],
+      "best_integer": 7,
+      "best_free_phase": 10
+    },
+    "M-A": {
+      "diff": [
+        3,
+        3,
+        3,
+        4,
+        2,
+        4,
+        5,
+        3,
+        2,
+        3,
+        4,
+        3
+      ],
+      "range": [
+        2,
+        5
+      ],
+      "common_floor_shift_open_interval": [
+        4,
+        3
+      ],
+      "best_integer": 6,
+      "best_free_phase": 9
+    },
+    "C-A": {
+      "diff": [
+        1,
+        -1,
+        0,
+        1,
+        -1,
+        1,
+        1,
+        0,
+        -1,
+        -1,
+        0,
+        5
+      ],
+      "range": [
+        -1,
+        5
+      ],
+      "common_floor_shift_open_interval": [
+        4,
+        0
+      ],
+      "best_integer": 4,
+      "best_free_phase": 7
+    },
+    "W-B": {
+      "diff": [
+        2,
+        3,
+        3,
+        4,
+        2,
+        4,
+        1,
+        3,
+        2,
+        3,
+        3,
+        3
+      ],
+      "range": [
+        1,
+        4
+      ],
+      "common_floor_shift_open_interval": [
+        3,
+        2
+      ],
+      "best_integer": 6,
+      "best_free_phase": 9
+    },
+    "M-B": {
+      "diff": [
+        2,
+        3,
+        3,
+        4,
+        2,
+        4,
+        2,
+        3,
+        2,
+        3,
+        4,
+        3
+      ],
+      "range": [
+        2,
+        4
+      ],
+      "common_floor_shift_open_interval": [
+        3,
+        3
+      ],
+      "best_integer": 5,
+      "best_free_phase": 9
+    },
+    "C-B": {
+      "diff": [
+        0,
+        -1,
+        0,
+        1,
+        -1,
+        1,
+        -2,
+        0,
+        -1,
+        -1,
+        0,
+        5
+      ],
+      "range": [
+        -2,
+        5
+      ],
+      "common_floor_shift_open_interval": [
+        4,
+        -1
+      ],
+      "best_integer": 4,
+      "best_free_phase": 8
+    },
+    "W-G": {
+      "diff": [
+        5,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        4,
+        3,
+        4,
+        3,
+        5
+      ],
+      "range": [
+        3,
+        5
+      ],
+      "common_floor_shift_open_interval": [
+        4,
+        4
+      ],
+      "best_integer": 6,
+      "best_free_phase": 10
+    },
+    "M-G": {
+      "diff": [
+        5,
+        4,
+        4,
+        4,
+        4,
+        5,
+        6,
+        4,
+        3,
+        4,
+        4,
+        5
+      ],
+      "range": [
+        3,
+        6
+      ],
+      "common_floor_shift_open_interval": [
+        5,
+        4
+      ],
+      "best_integer": 7,
+      "best_free_phase": 10
+    },
+    "C-G": {
+      "diff": [
+        3,
+        0,
+        1,
+        1,
+        1,
+        2,
+        2,
+        1,
+        0,
+        0,
+        0,
+        7
+      ],
+      "range": [
+        0,
+        7
+      ],
+      "common_floor_shift_open_interval": [
+        6,
+        1
+      ],
+      "best_integer": 4,
+      "best_free_phase": 8
+    }
+  },
+  "notes": [
+    "A/B from the same Wujing transmission; G secondary reconstructed data, not a directly collated Song original.",
+    "All six later-vs-earlier W/M vectors are strictly positive. This is table structure, not evidence for specific precession or historical epoch.",
+    "No common constant shift for all twelve rows under two independent floor phases and exact continuous shift. Open endpoints matter."
+  ]
+}
