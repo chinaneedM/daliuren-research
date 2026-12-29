@@ -1,0 +1,137 @@
+{
+  "schema": "D8-ZHU-YELLOW-PROXY-2929-R1",
+  "date": "2026-12-29",
+  "scope": "CONDITIONAL_PROXY_REPLAY_NOT_ZHU_ORIGINAL_RATE_TABLE_OR_EPHEMERIS",
+  "source": "https://www.shidianguji.com/book/GJTS03/chapter/1lp611fc0l8ui",
+  "witness": "DLR-WIT-7154",
+  "future_width_hundredths": [
+    958,
+    2368,
+    699,
+    1128,
+    912,
+    1617,
+    1847,
+    933,
+    1770,
+    1220,
+    1558,
+    1092,
+    1632,
+    5,
+    1023,
+    3128,
+    214,
+    1319,
+    640,
+    1804,
+    2025,
+    1865,
+    1271,
+    942,
+    1617,
+    541,
+    619,
+    1778
+  ],
+  "future_quarter_sums": [
+    7726,
+    9504,
+    8300,
+    10995
+  ],
+  "second_bound_hundredths": [
+    209,
+    1284,
+    173,
+    369,
+    680,
+    837,
+    393,
+    1548,
+    1006,
+    113,
+    297,
+    378
+  ],
+  "current_year": 1594,
+  "future_candidate": 1666,
+  "expected": {
+    "literal": {
+      "now_width": 26,
+      "now_bad": "星心",
+      "now_round": 6,
+      "now_trunc": 11,
+      "now_max_bound_lt": ".000116",
+      "future_width": 27,
+      "future_bad": "虚",
+      "future_bound": 12,
+      "sign_matches": 25
+    },
+    "scaled": {
+      "now_width": 26,
+      "now_bad": "星心",
+      "now_round": 6,
+      "now_trunc": 9,
+      "now_max_bound_lt": ".000128",
+      "future_width": 27,
+      "future_bad": "虚",
+      "future_bound": 12,
+      "sign_matches": 25
+    },
+    "trig": {
+      "now_width": 2,
+      "future_width": 1,
+      "now_max_bound_gt": ".09",
+      "sign_matches": 25
+    }
+  },
+  "year_scan": {
+    "range": [
+      1594,
+      1738
+    ],
+    "max_total": 39,
+    "best": [
+      1666
+    ],
+    "full_bound_matches": [
+      1666,
+      1667,
+      1668
+    ],
+    "neighbors": [
+      [
+        1664,
+        26,
+        11
+      ],
+      [
+        1665,
+        27,
+        11
+      ],
+      [
+        1666,
+        27,
+        12
+      ],
+      [
+        1667,
+        26,
+        12
+      ],
+      [
+        1668,
+        25,
+        12
+      ]
+    ]
+  },
+  "limits": [
+    "Uses old R/r from SESSION-2196 retained in 2923, and winter inputs from 2927. Zhu's original rate table remains absent.",
+    "The literal proxy uses Zhu C=365.25 with unscaled old table, whose terminal row closes at 91.3125. Scaled proxy uses old C=365.2575 and maps units proportionally; neither is asserted as Zhu's actual table.",
+    "The second rounded boundary table has no separate year title in this electronic reading; year scan is a diagnostic fit not independent proof of 1666. Width and boundary data share a model, not forty independent observations.",
+    "Spherical trig comparison assumes Zhu's 24 ancient degrees and ideal spherical coordinates, not a historical computation or modern true precession/obliquity ephemeris."
+  ]
+}
