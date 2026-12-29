@@ -1,0 +1,65 @@
+{
+  "session": "2893–2894",
+  "date": "2026-12-29",
+  "links": {
+    "libo": "https://libokang.com/zh-hant/classics/liuren/the-oar-across-the-river-in-liuren/",
+    "hy": "https://www.shidianguji.com/book/HY5849/chapter/1l1bunjz2fn04",
+    "p6": "https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_480_(1700-1725).djvu/6",
+    "p7": "https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_480_(1700-1725).djvu/7",
+    "vol": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第717卷"
+  },
+  "witness_ids": [
+    "DLR-WIT-7053",
+    "DLR-WIT-7054",
+    "DLR-WIT-7055",
+    "DLR-WIT-7056"
+  ],
+  "earth_example": {
+    "day": "庚午",
+    "head": "甲子",
+    "xun": "甲乙丙丁戊己庚辛壬癸——",
+    "extended": "甲乙丙丁戊己庚辛壬癸甲乙",
+    "counts": {
+      "same": 600,
+      "extension": 120,
+      "different": 0
+    }
+  },
+  "leiji": {
+    "xun": "甲申",
+    "read_hour": "寅",
+    "read_result": "丁亥",
+    "computed_yin": "庚寅",
+    "computed_hai": "丁亥",
+    "status": "READING_AND_ARITHMETIC_CONFLICT_NOT_EMENDED"
+  },
+  "human_example": {
+    "day": "丙子",
+    "general": "亥",
+    "hour": "子",
+    "noble_heaven": "酉",
+    "noble_earth": "戌",
+    "orientation": -1,
+    "first_zi": "戊",
+    "second_zi": "壬",
+    "noble_stem": "辛",
+    "heaven_zi_general": "玄武",
+    "earth_zi_general": "太阴",
+    "heaven_zi_earth": "丑",
+    "earth_zi_heaven": "亥"
+  },
+  "human_competing": {
+    "zero_hour_anchor": "H0",
+    "actual_hour_stem_anchor": "H1",
+    "day_hour_counts": {
+      "equal": 180,
+      "different": 540
+    },
+    "query_counts": {
+      "equal": 2160,
+      "different": 6480
+    },
+    "equal_hours": "子巳戌",
+    "status": "EXAMPLE_AT_ZI_CANNOT_DISTINGUISH_OTHER_HOURS"
+  }
+}
