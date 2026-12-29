@@ -1,0 +1,233 @@
+{
+  "schema": "D8-ZHU-1594-STATION-COORDINATES-2925-R1",
+  "date": "2026-12-29",
+  "scope": "INTERNAL_HISTORICAL_TABLE_COHERENCE_NOT_FULL_EPHEMERIS_OR_PRODUCTION_RULE",
+  "links": {
+    "zhu": "https://www.shidianguji.com/book/SK1519/chapter/1l9ls3xkb5k4p",
+    "hy": "https://www.shidianguji.com/book/HY5708/chapter/1lmj5ens2q5ft",
+    "jc5": "https://www.shidianguji.com/book/GJTS03/chapter/1lp611qydc6ca",
+    "jc1": "https://www.shidianguji.com/book/GJTS03/chapter/1lp611fc0l8ui",
+    "origin": "https://www.shidianguji.com/book/SK1519/chapter/1l9ls4h5x3hh2",
+    "widths": "https://www.shidianguji.com/zh/book/SK1519/chapter/1l9ls301r7k10",
+    "convert": "https://www.shidianguji.com/book/SK1519/chapter/1l9ls3xkb5wrt"
+  },
+  "witnesses": [
+    "DLR-WIT-7140",
+    "DLR-WIT-7141",
+    "DLR-WIT-7142",
+    "DLR-WIT-7143",
+    "DLR-WIT-7144",
+    "DLR-WIT-7145",
+    "DLR-WIT-7146"
+  ],
+  "order": "子亥戌酉申未午巳辰卯寅丑",
+  "cycle": "365.25",
+  "center": "6",
+  "mansion_order": "箕斗牛女虚危室壁奎娄胃昴毕觜参井鬼柳星张翼轸角亢氐房心尾",
+  "red_width_hundredths": [
+    1040,
+    2520,
+    720,
+    1135,
+    895,
+    1540,
+    1710,
+    860,
+    1660,
+    1180,
+    1560,
+    1130,
+    1740,
+    5,
+    1110,
+    3330,
+    220,
+    1330,
+    630,
+    1725,
+    1875,
+    1730,
+    1210,
+    920,
+    1630,
+    560,
+    650,
+    1910
+  ],
+  "yellow_width_hundredths": [
+    958,
+    2363,
+    698,
+    1125,
+    910,
+    1613,
+    1844,
+    933,
+    1774,
+    1223,
+    1563,
+    1095,
+    1635,
+    5,
+    1024,
+    3123,
+    213,
+    1315,
+    638,
+    1800,
+    2022,
+    1868,
+    1274,
+    945,
+    1621,
+    542,
+    620,
+    1781
+  ],
+  "bounds": [
+    [
+      "子",
+      "女",
+      "2.13125",
+      "2.0884"
+    ],
+    [
+      "亥",
+      "危",
+      "12.26875",
+      "12.8031"
+    ],
+    [
+      "戌",
+      "奎",
+      "1.60625",
+      "1.7367"
+    ],
+    [
+      "酉",
+      "胃",
+      "3.64375",
+      "3.7045"
+    ],
+    [
+      "申",
+      "毕",
+      "7.18125",
+      "6.8133"
+    ],
+    [
+      "未",
+      "井",
+      "9.06875",
+      "8.3611"
+    ],
+    [
+      "午",
+      "柳",
+      "4.00625",
+      "3.9167"
+    ],
+    [
+      "巳",
+      "张",
+      "14.84375",
+      "15.4423"
+    ],
+    [
+      "辰",
+      "轸",
+      "9.28125",
+      "10.0642"
+    ],
+    [
+      "卯",
+      "氐",
+      "1.11875",
+      "1.1339"
+    ],
+    [
+      "寅",
+      "尾",
+      "3.15625",
+      "2.9818"
+    ],
+    [
+      "丑",
+      "斗",
+      "4.09375",
+      "3.7796"
+    ]
+  ],
+  "red_quarters": [
+    9380,
+    8385,
+    10840,
+    7920
+  ],
+  "yellow_quarters": [
+    9486,
+    8319,
+    10979,
+    7741
+  ],
+  "expected_yellow_widths": [
+    "31.0647",
+    "32.8336",
+    "31.9378",
+    "29.6888",
+    "28.1878",
+    "28.9156",
+    "31.0556",
+    "32.8419",
+    "31.9397",
+    "29.6779",
+    "28.1878",
+    "28.9188"
+  ],
+  "opposite_residuals": {
+    "correct": [
+      ".0033",
+      "-.0058",
+      ".0025",
+      ".0044",
+      "-.0065",
+      "-.0065"
+    ],
+    "old_width_new_bounds": [
+      ".02705",
+      ".02045",
+      "-.02125",
+      ".03065",
+      ".02975",
+      "-.01025"
+    ],
+    "new_width_old_bounds": [
+      "-.0208",
+      "-.0335",
+      ".0185",
+      "-.0254",
+      "-.044",
+      "-.0059"
+    ]
+  },
+  "pdf_extraction_alternatives": {
+    "毕": "16.8133",
+    "尾": "1.9818",
+    "胃": "3.7845"
+  },
+  "jc_current_rounded": [
+    "2.09",
+    "12.80",
+    "1.74",
+    "3.70",
+    "6.81",
+    "8.36",
+    "3.92",
+    "15.44",
+    "10.06",
+    "1.13",
+    "2.98",
+    "3.78"
+  ],
+  "limits": "The Zhu red and yellow widths are transcribed from Jicheng numerical clauses; boundaries from SK1519. Same authorship claim across electronic carriers is not physical-edition identity. Use only 1594 今见用 values. No full independent Zhu rate-table replay."
+}
