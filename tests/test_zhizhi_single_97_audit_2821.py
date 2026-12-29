@@ -40,10 +40,16 @@ class ZhizhiSingle97AuditTest(unittest.TestCase):
         self.assertEqual(hashlib.sha256(previous_raw).hexdigest(), previous_ref['sha256'])
         last, previous = json.loads(last_raw.decode('utf-8')), json.loads(previous_raw.decode('utf-8'))
         for delta in (previous, last):
-            witness_ids = [w['id'] for w in delta['external_witnesses']]
-            self.assertTrue(witness_ids)
-            self.assertEqual(len(witness_ids), len(set(witness_ids)))
-            self.assertIsInstance(delta['corrections'], list)
+            # Registry v2 permits an append, a correction, or both.
+            # A correction-only delta need not introduce a new witness.
+            for field in ('entries', 'external_witnesses', 'corrections'):
+                self.assertIsInstance(delta[field], list)
+            self.assertTrue(any(delta[field] for field in ('entries', 'external_witnesses', 'corrections')))
+            for field in ('entries', 'external_witnesses'):
+                ids = [row['id'] for row in delta[field]]
+                self.assertEqual(len(ids), len(set(ids)))
+            # Full before/after and source integrity checks remain in
+            # registry_compat / registry_transition and the pinned replay.
         previous_tip = chain(previous['previous_chain'], previous_ref['sha256'])
         self.assertEqual(last['previous_chain'], previous_tip)
         self.assertEqual(manifest['chain_tip'], chain(last['previous_chain'], last_ref['sha256']))

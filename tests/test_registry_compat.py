@@ -45,6 +45,34 @@ class CompatTests(unittest.TestCase):
         ref = self.put(raw(d)); m['deltas'].append(ref); m['chain_tip'] = digest(f"DLR-REGISTRY-R2\n{m['chain_tip']}\n{ref['sha256']}\n".encode()); self.write(REGISTRY,raw(m))
         got = load_workspace(self.root); self.assertEqual(got['entries'],[after]); self.assertEqual(len(got['external_witnesses']),2)
 
+    def test_correction_only_delta_preserves_counts(self):
+        m = self.manifest()
+        before = self.reg['external_witnesses'][0]
+        after = dict(before, facts_checked=['勘误'])
+        d = dict(previous_chain=m['chain_tip'], updated_on='2026-12-29',
+                 entries=[], external_witnesses=[], corrections=[
+                     dict(table='external_witnesses', id=before['id'],
+                          before=before, after=after, reason='test', evidence='fixture')])
+        ref = self.put(raw(d))
+        m['deltas'].append(ref)
+        m['chain_tip'] = digest(f"DLR-REGISTRY-R2\n{d['previous_chain']}\n{ref['sha256']}\n".encode())
+        self.write(REGISTRY, raw(m))
+        got = load_workspace(self.root)
+        self.assertEqual(got['entries'], self.reg['entries'])
+        self.assertEqual(got['external_witnesses'], [after])
+        self.assertEqual(got['updated_on'], '2026-12-29')
+
+    def test_empty_delta_rejected(self):
+        m = self.manifest()
+        d = dict(previous_chain=m['chain_tip'], updated_on='2026-12-29',
+                 entries=[], external_witnesses=[], corrections=[])
+        ref = self.put(raw(d))
+        m['deltas'].append(ref)
+        m['chain_tip'] = digest(f"DLR-REGISTRY-R2\n{d['previous_chain']}\n{ref['sha256']}\n".encode())
+        self.write(REGISTRY, raw(m))
+        with self.assertRaisesRegex(ValueError, 'invalid delta'):
+            load_workspace(self.root)
+
     def test_legacy_analysis_note_does_not_mutate_rows(self):
         m = self.manifest()
         note = dict(id='DLR-COR-0001', date='2026-12-27',
