@@ -22,3 +22,11 @@ class JuSanRescue2907(unittest.TestCase):
         a=json.loads(M["DATA"].read_text(encoding="utf-8"))
         self.assertEqual(M["rescue_geometry"](a["rescue"]),"子未寅")
         self.assertEqual(a["rescue"]["order_evidence"],"UNKNOWN")
+
+    def test_xin_mao_eleventh_month_general_geometry(self):
+        import json
+        v=json.loads(M["DATA"].read_text(encoding="utf-8"))["two_side"]
+        B=M["B"]
+        self.assertEqual((v["general"],v["hour"]),("丑","子"))
+        self.assertEqual(B[(B.index(v["earth"])+B.index(v["general"])-B.index(v["hour"]))%12],"巳")
+        self.assertEqual(B[(B.index(v["earth"])+B.index("亥")-B.index(v["hour"]))%12],"卯")
