@@ -1,0 +1,684 @@
+{
+  "date": "2026-12-29",
+  "base": "a026a7ab67874e424865865fc43580774bd925a0",
+  "scope": "定向取样。锚点保留原字，字段为今译或解释。非出土原文统计。",
+  "sources": {
+    "上": {
+      "title": "周易註疏卷七",
+      "url": "https://zh.wikisource.org/zh/周易註疏_(阮元校刻本)/卷七",
+      "locator": "系辞上二、八、十一、十二章，传、注、疏分层",
+      "grade": "录文",
+      "registry_witness": "DLR-WIT-6804"
+    },
+    "下": {
+      "title": "周易註疏卷八",
+      "url": "https://zh.wikisource.org/zh-hant/周易註疏_(阮元校刻本)/卷八",
+      "locator": "系辞下二、三章",
+      "grade": "录文",
+      "registry_witness": "DLR-WIT-6805"
+    },
+    "说": {
+      "title": "周易註疏卷九",
+      "url": "https://zh.wikisource.org/zh-hant/周易註疏_(阮元校刻本)/卷九",
+      "locator": "说卦首段、离、八兽",
+      "grade": "录文",
+      "registry_witness": "DLR-WIT-6806"
+    },
+    "注": {
+      "title": "周易註卷九",
+      "url": "https://zh.wikisource.org/zh-hant/周易註_(四庫全書本)/卷09",
+      "locator": "观变、离为目、巽为绳直",
+      "grade": "录文",
+      "registry_witness": "DLR-WIT-6807"
+    },
+    "程": {
+      "title": "董楷 周易传义附录",
+      "url": "https://www.shidianguji.com/zh/book/SK0060/chapter/1lxfbt50t7axy",
+      "locator": "7–13 程氏与本义",
+      "grade": "录文",
+      "registry_witness": "DLR-WIT-6808"
+    },
+    "集": {
+      "title": "周易集解卷十五",
+      "url": "https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0007冊.djvu/846",
+      "locator": "7-841 上栏荀陆、下栏虞",
+      "grade": "影印页",
+      "registry_witness": "DLR-WIT-6809"
+    },
+    "集文": {
+      "title": "周易集解卷十五",
+      "url": "https://zh.wikisource.org/zh-hant/周易集解_(四庫全書本)/卷15",
+      "locator": "192–225、310–321",
+      "grade": "录文",
+      "registry_witness": "DLR-WIT-6810"
+    },
+    "集异": {
+      "title": "周易集解卷十五",
+      "url": "https://zh.wikisource.org/wiki/周易集解_(李鼎祚)/卷十五",
+      "locator": "213–252、307–310",
+      "grade": "录文",
+      "registry_witness": "DLR-WIT-6811"
+    },
+    "商": {
+      "title": "丛书集成初编 周易集解（四）",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/NLC511-023031404017445-24494_周易集解（四）.pdf",
+      "locator": "PDF 3、10、31、33，1936年12月初版，印341、362、364",
+      "grade": "排印图",
+      "registry_witness": "DLR-WIT-6812"
+    },
+    "丁": {
+      "title": "丁易东 易象义卷十五",
+      "url": "https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0021冊.djvu/750",
+      "locator": "21-745上栏",
+      "grade": "影印页",
+      "registry_witness": "DLR-WIT-6813"
+    },
+    "来": {
+      "title": "来知德 周易集注卷十四",
+      "url": "https://zh.wikisource.org/zh/周易集註_(四庫全書本)/卷14",
+      "locator": "225–230",
+      "grade": "录文",
+      "registry_witness": "DLR-WIT-6814"
+    },
+    "大全": {
+      "title": "周易传义大全卷二十三",
+      "url": "https://zh.wikisource.org/wiki/周易傳義大全_(四庫全書本)/卷二十三",
+      "locator": "243–251",
+      "grade": "录文",
+      "registry_witness": "DLR-WIT-6815"
+    },
+    "诸": {
+      "title": "何永清〈《论语》‘诸’字用法探讨〉",
+      "url": "https://literacy.utaipei.edu.tw/var/file/65/1065/img/1007/145062846.pdf#page=22",
+      "locator": "代词兼介词小节，明举身物",
+      "grade": "现代论文",
+      "registry_witness": "DLR-WIT-6816"
+    },
+    "音": {
+      "title": "Baxter–Sagart v1.1 GSR",
+      "url": "https://sites.lsa.umich.edu/ocbaxtersagart/wp-content/uploads/sites/1415/2025/03/BaxterSagartOCbyGSR2014-09-20.pdf",
+      "locator": "PDF页按词条另注",
+      "grade": "重建表",
+      "registry_witness": "DLR-WIT-6817"
+    },
+    "钞": {
+      "title": "国图 A01458 合抄前篇，斫轮、乘轩",
+      "url": "https://commons.wikimedia.org/w/index.php?page=35&title=File:NLC892-412000001553-224873_大六壬金櫃經.pdf",
+      "locator": "图35左末三行、36右首及左半",
+      "grade": "抄本影像",
+      "registry_witness": "DLR-WIT-6818"
+    },
+    "苗": {
+      "title": "同抄本苗公鬼撮脚",
+      "url": "https://commons.wikimedia.org/w/index.php?page=50&title=File:NLC892-412000001553-224873_大六壬金櫃經.pdf",
+      "locator": "图49篇界、50左六、51左一与二",
+      "grade": "抄本影像",
+      "registry_witness": "DLR-WIT-6819"
+    },
+    "钞伤": {
+      "title": "A01458 斫轮伤斧",
+      "url": "https://commons.wikimedia.org/w/index.php?page=43&title=File:NLC892-412000001553-224873_大六壬金櫃經.pdf",
+      "locator": "图43左五至卷面末接44右首",
+      "grade": "抄本影像",
+      "registry_witness": "DLR-WIT-6820"
+    },
+    "八": {
+      "title": "六壬大全卷八",
+      "url": "https://zh.wikisource.org/zh-hans/六壬大全/8",
+      "locator": "斫轮课及诸说360–420",
+      "grade": "录文",
+      "registry_witness": "DLR-WIT-6821"
+    },
+    "时": {
+      "title": "三命通会 四库本卷二",
+      "url": "https://zh.wikisource.org/zh-hans/三命通會_(四庫全書本)/卷02",
+      "locator": "遁时歌 223",
+      "grade": "录文",
+      "registry_witness": "DLR-WIT-6822"
+    }
+  },
+  "predicates": [
+    {
+      "id": "P1",
+      "source": "上",
+      "layer": "传",
+      "anchor": "聖人設卦觀象",
+      "subject": "圣人",
+      "verb": "設",
+      "object": "卦",
+      "context": null,
+      "reading": "与观同句，先后待释"
+    },
+    {
+      "id": "P2",
+      "source": "上",
+      "layer": "传",
+      "anchor": "聖人設卦觀象",
+      "subject": "圣人",
+      "verb": "觀",
+      "object": "象",
+      "context": null,
+      "reading": "对象有异解"
+    },
+    {
+      "id": "P3",
+      "source": "上",
+      "layer": "孔疏",
+      "anchor": "瞻觀物象",
+      "subject": "圣人",
+      "verb": "觀",
+      "object": "物象",
+      "context": null,
+      "reading": "法物后设卦"
+    },
+    {
+      "id": "P4",
+      "source": "程",
+      "layer": "所引程氏",
+      "anchor": "既設卦",
+      "subject": "圣人",
+      "verb": "觀",
+      "object": "卦之象",
+      "context": null,
+      "reading": "既设卦而系辞"
+    },
+    {
+      "id": "P5",
+      "source": "上",
+      "layer": "传",
+      "anchor": "繫辭焉而明吉凶",
+      "subject": "圣人",
+      "verb": "繫",
+      "object": "辞",
+      "context": "焉",
+      "reading": "明吉凶"
+    },
+    {
+      "id": "P6",
+      "source": "上",
+      "layer": "传",
+      "anchor": "居則觀其象",
+      "subject": "君子",
+      "verb": "觀",
+      "object": "其象",
+      "context": "居",
+      "reading": "与玩辞相配"
+    },
+    {
+      "id": "P7",
+      "source": "上",
+      "layer": "传",
+      "anchor": "動則觀其變",
+      "subject": "君子",
+      "verb": "觀",
+      "object": "其变",
+      "context": "动",
+      "reading": "与玩占相配"
+    },
+    {
+      "id": "P8",
+      "source": "上",
+      "layer": "传",
+      "anchor": "觀其會通",
+      "subject": "圣人",
+      "verb": "觀",
+      "object": "其会通",
+      "context": null,
+      "reading": "行典礼"
+    },
+    {
+      "id": "P9",
+      "source": "上",
+      "layer": "传",
+      "anchor": "繫辭焉以斷其吉凶",
+      "subject": "圣人",
+      "verb": "繫",
+      "object": "辞",
+      "context": "焉",
+      "reading": "断吉凶"
+    },
+    {
+      "id": "P10",
+      "source": "上",
+      "layer": "传",
+      "anchor": "聖人效之",
+      "subject": "圣人",
+      "verb": "效",
+      "object": "之",
+      "context": "天地变化",
+      "reading": "仿效"
+    },
+    {
+      "id": "P11",
+      "source": "上",
+      "layer": "传",
+      "anchor": "聖人象之",
+      "subject": "圣人",
+      "verb": "象",
+      "object": "之",
+      "context": "天垂象",
+      "reading": "此象为动词"
+    },
+    {
+      "id": "P12",
+      "source": "上",
+      "layer": "传",
+      "anchor": "繫辭焉，所以告也",
+      "subject": "未明说",
+      "verb": "繫",
+      "object": "辞",
+      "context": "焉",
+      "reading": "告"
+    },
+    {
+      "id": "P13",
+      "source": "上",
+      "layer": "传",
+      "anchor": "立象以盡意",
+      "subject": "圣人",
+      "verb": "立",
+      "object": "象",
+      "context": null,
+      "reading": "尽意"
+    },
+    {
+      "id": "P14",
+      "source": "上",
+      "layer": "传",
+      "anchor": "設卦以盡情偽",
+      "subject": "圣人",
+      "verb": "設",
+      "object": "卦",
+      "context": null,
+      "reading": "尽情伪"
+    },
+    {
+      "id": "P15",
+      "source": "上",
+      "layer": "传",
+      "anchor": "繫辭焉以盡其言",
+      "subject": "圣人",
+      "verb": "繫",
+      "object": "辞",
+      "context": "焉",
+      "reading": "尽其言"
+    },
+    {
+      "id": "P16",
+      "source": "下",
+      "layer": "传",
+      "anchor": "仰則觀象於天",
+      "subject": "包牺",
+      "verb": "觀",
+      "object": "象",
+      "context": "于天",
+      "reading": "仰"
+    },
+    {
+      "id": "P17",
+      "source": "下",
+      "layer": "传",
+      "anchor": "俯則觀法於地",
+      "subject": "包牺",
+      "verb": "觀",
+      "object": "法",
+      "context": "于地",
+      "reading": "俯"
+    },
+    {
+      "id": "P18",
+      "source": "下",
+      "layer": "传",
+      "anchor": "觀鳥獸之文",
+      "subject": "包牺",
+      "verb": "觀",
+      "object": "鸟兽之文",
+      "context": null,
+      "reading": "荀陆异解"
+    },
+    {
+      "id": "P19",
+      "source": "下",
+      "layer": "传",
+      "anchor": "近取諸身",
+      "subject": "包牺",
+      "verb": "取",
+      "object": "之（所取省略）",
+      "context": "身",
+      "reading": "近"
+    },
+    {
+      "id": "P20",
+      "source": "下",
+      "layer": "传",
+      "anchor": "遠取諸物",
+      "subject": "包牺",
+      "verb": "取",
+      "object": "之（所取省略）",
+      "context": "物",
+      "reading": "远"
+    },
+    {
+      "id": "P21",
+      "source": "下",
+      "layer": "传",
+      "anchor": "蓋取諸離",
+      "subject": "承包牺段",
+      "verb": "取",
+      "object": "之（所取省略）",
+      "context": "离",
+      "reading": "网罟作器，盖字保留"
+    },
+    {
+      "id": "P22",
+      "source": "下",
+      "layer": "传",
+      "anchor": "效天下之動",
+      "subject": "爻",
+      "verb": "效",
+      "object": "天下之动",
+      "context": null,
+      "reading": "爻作主语"
+    },
+    {
+      "id": "P23",
+      "source": "注",
+      "layer": "传",
+      "anchor": "觀變於隂陽",
+      "subject": "圣人",
+      "verb": "觀",
+      "object": "变",
+      "context": "于阴阳",
+      "reading": "而立卦"
+    },
+    {
+      "id": "P24",
+      "source": "注",
+      "layer": "传",
+      "anchor": "而立卦",
+      "subject": "圣人",
+      "verb": "立",
+      "object": "卦",
+      "context": null,
+      "reading": "与观变相接"
+    },
+    {
+      "id": "P25",
+      "source": "说",
+      "layer": "传",
+      "anchor": "蓋取諸此也",
+      "subject": "圣人",
+      "verb": "取",
+      "object": "之（所取省略）",
+      "context": "此",
+      "reading": "上承离明与南方，南面听治"
+    }
+  ],
+  "sounds": [
+    [
+      "觀",
+      "0158i",
+      30,
+      "*C.qʷˤar",
+      "看"
+    ],
+    [
+      "取",
+      "0131a",
+      24,
+      "*tsʰoʔ",
+      "取 qǔ"
+    ],
+    [
+      "立",
+      "0694a",
+      94,
+      "*k.rəp",
+      "站立，非句法论证"
+    ],
+    [
+      "設",
+      "0290a",
+      44,
+      "*ŋ̊et",
+      "设置"
+    ],
+    [
+      "繫",
+      "0854d",
+      117,
+      "*m-kˤek-s",
+      "附悬 xì"
+    ],
+    [
+      "效",
+      "1166r",
+      153,
+      "*m-[k]ˤraw-s",
+      "仿效"
+    ]
+  ],
+  "bird_beast": [
+    [
+      "集",
+      "荀爽",
+      "八兽对应",
+      "乾马、震龙"
+    ],
+    [
+      "集",
+      "陆绩",
+      "天区",
+      "四方二十八宿"
+    ],
+    [
+      "丁",
+      "丁易东",
+      "四方象",
+      "震苍龙等"
+    ],
+    [
+      "丁",
+      "丁易东",
+      "远取诸物",
+      "乾马"
+    ]
+  ],
+  "net": [
+    [
+      "下",
+      "韩注",
+      "依附",
+      "鱼与水、兽与山"
+    ],
+    [
+      "下",
+      "孔疏",
+      "评韩",
+      "以名与爻象分别，批评而依其说"
+    ],
+    [
+      "集",
+      "引虞翻",
+      "目与绳",
+      "重目成罟"
+    ],
+    [
+      "丁",
+      "丁易东",
+      "两目相承",
+      "结构重复"
+    ],
+    [
+      "丁",
+      "丁易东",
+      "边实中虚",
+      "结绳成目"
+    ],
+    [
+      "丁",
+      "丁易东",
+      "中虚",
+      "物所丽"
+    ],
+    [
+      "来",
+      "来知德",
+      "中爻巽",
+      "绳"
+    ],
+    [
+      "来",
+      "来知德",
+      "物丽于中",
+      "网罟内"
+    ],
+    [
+      "大全",
+      "引胡氏",
+      "盖",
+      "疑辞"
+    ]
+  ],
+  "shape": {
+    "orientation": "初至上，阳1阴0",
+    "codes": {
+      "旅": "001101",
+      "離": "101101",
+      "履": "110111",
+      "夬": "111110"
+    },
+    "source_prefix": "https://zh.wikisource.org/zh-hant/周易/",
+    "method": "读六爻九六作现代枚举。上卦4至6，下卦1至3，中两组三爻2至4、3至5。",
+    "upper_li": 8,
+    "upper_li_and_inner_xun": [
+      "001101",
+      "101101"
+    ],
+    "doubled_li": [
+      "101101"
+    ]
+  },
+  "cart": {
+    "source": "钞",
+    "direction": "天盘卯加地盘申",
+    "offset": 7,
+    "initial": "卯",
+    "chain": "卯戌巳",
+    "calendar_conditions": "六十日与相对位移的合成盘位，未绑定历时",
+    "direct_days": [
+      "丁丑",
+      "癸未",
+      "己丑",
+      "癸巳",
+      "辛丑",
+      "癸丑"
+    ],
+    "plate_days": [
+      "乙丑",
+      "癸酉",
+      "丁丑",
+      "癸未",
+      "己丑",
+      "癸巳",
+      "辛丑",
+      "癸卯",
+      "癸丑",
+      "癸亥"
+    ],
+    "control": "卯酉卯",
+    "exception": {
+      "乙巳7": [
+        "卯酉卯",
+        "巳亥巳",
+        "□□□",
+        "巳亥巳"
+      ]
+    },
+    "unreadable": {
+      "6": [
+        0,
+        5,
+        0,
+        0
+      ],
+      "7": [
+        0,
+        0,
+        2,
+        0
+      ]
+    },
+    "plate_order": [
+      "K",
+      "T",
+      "D",
+      "F"
+    ],
+    "lists": {
+      "source": "八",
+      "six": [
+        "乙丑",
+        "癸酉",
+        "丁丑",
+        "癸未",
+        "己丑",
+        "癸巳",
+        "辛巳",
+        "癸丑",
+        "癸亥"
+      ],
+      "example": "辛丑",
+      "seven": [
+        "丁卯",
+        "己卯",
+        "乙酉",
+        "辛卯",
+        "丁酉",
+        "癸卯",
+        "乙卯",
+        "己酉",
+        "辛酉"
+      ],
+      "special": "卯酉子",
+      "exception": "尉山人取法，末传取破",
+      "raw_label": "第三课",
+      "interpretation": "不据第三课给日局编号，6据卯加申位移排定"
+    },
+    "hours": {
+      "source": "钞伤",
+      "reading": "庚辛日、秋占、辛酉时",
+      "conditional_yous": {
+        "庚": "乙酉",
+        "辛": "丁酉"
+      },
+      "literal_xinyou_days": [
+        "戊",
+        "癸"
+      ],
+      "status": "干支直读不相容，保留原字"
+    }
+  },
+  "boat": {
+    "source": "苗",
+    "alternatives": [
+      [
+        "遁",
+        "壬癸"
+      ],
+      [
+        "加",
+        "亥子"
+      ]
+    ],
+    "join": "或",
+    "result": "舡",
+    "water_cart": [
+      "乘",
+      "天后",
+      "加",
+      "子"
+    ],
+    "limits": "不推为大全见字定训。遁法、用式及参照尚待考。"
+  }
+}
