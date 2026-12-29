@@ -1,0 +1,244 @@
+{
+  "schema": "D8-SHUNZHI-ECLIPSE-LOCAL-TIME-2940-R1",
+  "date": "2026-12-30",
+  "scope": "DOCUMENTARY_TIME_COORDINATE_CONTROL_NOT_PREDICTION_ACCURACY_OR_PRODUCTION",
+  "links": {
+    "memorial1": "https://www.shidianguji.com/book/NGJ89241199901111520922/chapter/1loic62g87i96",
+    "memorial2": "https://www.shidianguji.com/book/NGJ89241199901111520922/chapter/1loic66uizl7u",
+    "qing6": "https://zh.wikisource.org/wiki/大清世祖章皇帝實錄/卷006",
+    "qing11": "https://zh.wikisource.org/zh-hans/大清世祖章皇帝實錄/卷011",
+    "qing13": "https://zh.wikisource.org/zh-hant/清實錄/世祖章皇帝實錄/卷十三",
+    "ming": "https://www.shidianguji.com/book/LS0024/chapter/LS0024_113",
+    "mingji": "https://zh.wikisource.org/zh-hans/明史紀事本末/卷73",
+    "jc": "https://zh.wikisource.org/zh-hans/欽定古今圖書集成/曆象彙編/曆法典/第050卷",
+    "qingtong": "https://ctext.org/wiki.pl?chapter=531430&if=gb&remap=gb",
+    "nasa": "https://eclipse.gsfc.nasa.gov/LEcat5/LE1601-1700.html",
+    "wang": "https://zgks.cbpt.cnki.net/portal/journal/portal/client/paper/0476707718d253e50eaa339cee6c7ad6",
+    "siku": "https://ctext.org/wiki.pl?chapter=730018&if=gb&remap=gb"
+  },
+  "witness_ids": [
+    "DLR-WIT-7178",
+    "DLR-WIT-7179",
+    "DLR-WIT-7180",
+    "DLR-WIT-7181",
+    "DLR-WIT-7182",
+    "DLR-WIT-7183",
+    "DLR-WIT-7184",
+    "DLR-WIT-7185",
+    "DLR-WIT-7186"
+  ],
+  "official_calendar_products": {
+    "memorial": [
+      "民历",
+      "七政经纬躔度",
+      "中历",
+      "凌犯",
+      "上吉",
+      "壬遁"
+    ],
+    "annals": [
+      "民历",
+      "七政经纬躔度",
+      "中历",
+      "相距历",
+      "上吉",
+      "壬遁"
+    ],
+    "unresolved_term_pair": [
+      "凌犯",
+      "相距历"
+    ],
+    "ming_counts": {
+      "mingji": 67,
+      "mingshi": 72
+    },
+    "form": "1644年七月新法天文量与按日干支依旧本填神煞用事分账；非所有壬遁规则同一。"
+  },
+  "clock": {
+    "ke_per_day": 96,
+    "fen_per_ke": 15,
+    "initial_zi": "23:00",
+    "central_zi": "00:00",
+    "scope": "Equal-day coordinate model only; no inferred modern zones or exact physical apparent/mean solar time."
+  },
+  "records": [
+    {
+      "place": "京师顺天府",
+      "raw": "丑正三刻一分",
+      "branch": "丑",
+      "half": "正",
+      "ke": 3,
+      "fen": 1,
+      "status": "READABLE",
+      "minute": 166,
+      "offset_from_beijing": 0
+    },
+    {
+      "place": "盛京",
+      "raw": "寅初初刻十分",
+      "branch": "寅",
+      "half": "初",
+      "ke": 0,
+      "fen": 10,
+      "status": "READABLE",
+      "minute": 190,
+      "offset_from_beijing": 24
+    },
+    {
+      "place": "高丽",
+      "raw": "寅初一刻十一分",
+      "branch": "寅",
+      "half": "初",
+      "ke": 1,
+      "fen": 11,
+      "status": "READABLE",
+      "minute": 206,
+      "offset_from_beijing": 40
+    },
+    {
+      "place": "南京",
+      "raw": "丑正三刻五分",
+      "branch": "丑",
+      "half": "正",
+      "ke": 3,
+      "fen": 5,
+      "status": "READABLE",
+      "minute": 170,
+      "offset_from_beijing": 4
+    },
+    {
+      "place": "山东",
+      "raw": "丑正二刻十一分",
+      "branch": "丑",
+      "half": "正",
+      "ke": 2,
+      "fen": 11,
+      "status": "READABLE",
+      "minute": 161,
+      "offset_from_beijing": -5
+    },
+    {
+      "place": "河南、湖广",
+      "raw": "丑正二刻一分",
+      "branch": "丑",
+      "half": "正",
+      "ke": 2,
+      "fen": 1,
+      "status": "READABLE",
+      "minute": 151,
+      "offset_from_beijing": -15
+    },
+    {
+      "place": "山西、广东",
+      "raw": "丑正一刻十一分",
+      "branch": "丑",
+      "half": "正",
+      "ke": 1,
+      "fen": 11,
+      "status": "READABLE",
+      "minute": 146,
+      "offset_from_beijing": -20
+    },
+    {
+      "place": "陜西、广西",
+      "raw": "丑正初刻十二分",
+      "branch": "丑",
+      "half": "正",
+      "ke": 0,
+      "fen": 12,
+      "status": "READABLE",
+      "minute": 132,
+      "offset_from_beijing": -34
+    },
+    {
+      "place": "浙江、福建",
+      "raw": "丑正二刻十三分",
+      "branch": "丑",
+      "half": "正",
+      "ke": 2,
+      "fen": 13,
+      "status": "READABLE",
+      "minute": 163,
+      "offset_from_beijing": -3
+    },
+    {
+      "place": "江西",
+      "raw": "丑正三刘十一分",
+      "branch": "丑",
+      "half": "正",
+      "ke": 3,
+      "fen": 11,
+      "status": "PROVISIONAL_KE_GLYPH",
+      "minute": 176,
+      "offset_from_beijing": 10
+    },
+    {
+      "place": "贵州",
+      "raw": "丑正初刻八分",
+      "branch": "丑",
+      "half": "正",
+      "ke": 0,
+      "fen": 8,
+      "status": "READABLE",
+      "minute": 128,
+      "offset_from_beijing": -38
+    },
+    {
+      "place": "门川",
+      "raw": "丑初三刻九分",
+      "branch": "丑",
+      "half": "初",
+      "ke": 3,
+      "fen": 9,
+      "status": "PROVISIONAL_PLACE_GLYPH",
+      "minute": 114,
+      "offset_from_beijing": -52
+    },
+    {
+      "place": "云南",
+      "raw": "丑初二刻八分",
+      "branch": "丑",
+      "half": "初",
+      "ke": 2,
+      "fen": 8,
+      "status": "READABLE",
+      "minute": 98,
+      "offset_from_beijing": -68
+    }
+  ],
+  "expected": {
+    "groups": 13,
+    "strict_readable_groups": 11,
+    "span_minutes": 108,
+    "strict_span_minutes": 108,
+    "beijing_minute": 166,
+    "changed_branch_groups": [
+      "盛京",
+      "高丽"
+    ],
+    "different_from_beijing_min": 12,
+    "all_rows_span_not_dependent_on_uncertain_readings": true
+  },
+  "date_control": {
+    "new_year": "1645-01-28",
+    "new_year_ganzhi": "乙酉",
+    "reported_lunar_day": 14,
+    "reported_night_day": "1645-02-10",
+    "reported_ganzhi": "戊戌",
+    "next_civil_day": "1645-02-11",
+    "next_ganzhi": "己亥",
+    "catalog_id": "08776",
+    "catalog_date": "1645-02-10",
+    "greatest_TD": "19:13:47",
+    "delta_t_s": 56,
+    "computed_UT": "1645-02-10T19:12:51",
+    "hypothetical_offset_minutes": 480,
+    "hypothetical_local": "1645-02-11T03:12:51"
+  },
+  "limits": [
+    "No new original pages of the Shandong almanacs, Tianjin chart, Zheng p278 or memorial target paragraphs. The CNKI article remains abstract only.",
+    "13 groups, not 13 independent observations; predicted maxima in the same memorial. The OCR glyph alternatives remain in the recorded data.",
+    "Only if the reported 96-ke clock labels are decoded as equal-day clock coordinates; 15 fen per ke under this unit convention. Do not infer exact longitude, true solar time, civil day boundary policy or lunar eclipse timing accuracy from differences alone.",
+    "The annals call it 戊戌夜; modern date plus eight hours is a counterfactual label demonstration, not Qing Beijing historical time. No use of modern reference to silently relabel traditional nighttime event."
+  ]
+}
