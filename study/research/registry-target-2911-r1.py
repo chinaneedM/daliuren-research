@@ -23,4 +23,4 @@ def inspect(root=ROOT):
         {"id":i,"title":sources[i]["work_title"],"url":sources[i]["online_location"]}
         for i in dict.fromkeys((w["related_source"],"DLR-SRC-0019","DLR-SRC-0750"))]}
 if __name__=="__main__":
-    print(json.dumps(inspect(),ensure_ascii=False,separators=(",",":")))
+    print(json.dumps(inspect(),ensure_ascii=True,separators=(",",":")))
