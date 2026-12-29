@@ -47,3 +47,7 @@
 新读取契约：同一固定HEAD的 docs/SOURCE-REGISTRY-R1.json 是唯一权威manifest；由 scripts.registry_compat.load_pinned 或 load_workspace 解析，后者仅限工作树。工具侧按对象摘要及长度重建，严禁整份回显、直接将manifest当 entries/external_witnesses、重写原快照或回退旧格式。新增真实记录或有证勘误先去重、核来源关联和旧值，构建不超过131072字节的delta（previous_chain、updated_on、entries、external_witnesses、corrections），SHA256命名对象；manifest仅尾加引用，chain_tip=SHA256(ASCII `DLR-REGISTRY-R2\n前链\n增量SHA256\n`)。精确HEAD、非强制更新、读回、双运行时CI及端点历史校验。避免逐轮重复读取27个对象：同一已验收HEAD复用只读索引；新HEAD只定向复核变化对象，需全量重建时在工具内处理并投影。历史旧格式路径仅供固定旧提交考证，不可作为现行第二权威。R2完整回执上限仍12000字符，随增量增长需巡检，暂未实现聚合绑定或自动重封存。
 
 本次恢复SESSION-2524的独立目录支线，新登记DLR-WIT-5596（广岛大学 BC05283454）及5597（东京大学长春堂后印本 BC10864988），两条均为直接打开网页核实的CATALOG_METADATA；不冒充叶图观察。早前对话提出的BB03107158和BB2008295X经实际打开分别是清人藏书目录合刊，并非《登坛必究》记录，撤回相关判断；旧权威台账无该两条链接，未发生误入库。首个delta=274efe4fea098dbd0e942fe75fcd43ee60151d6b82c90fea49789e2d4cba3f8e，1640字节，新增0来源/2见证/0勘误，预期逻辑662/5597。仅保存部分研究证据及治理验收，不完成SESSION-2524，不移动状态NEXT、问题台账、第三书、案例预注册或软件门禁。待本提交真实双运行时增量CI、APPEND端点回执验收，不提前宣称平台触限改善。
+
+## 2026-12-29 定向旧见证审计消费者复审（2911）
+
+固定提交 e038606af12e4b245a3e78b06c31f0369154b1a6、tree f6b02d433896fcea2219ab027e2ae894bb71eed2，run52486958982 的 foundation-records 在静态消费者审计命中新增 study/research/registry-target-2911-r1.py（13个直接消费者，未知1、缺失0），故未运行后续回放测试。复核新增脚本只读，不写入/删除台账，不绕过摘要及语义校验；改用现有 load_pinned 固定HEAD入口，将实际head/tree/链头与绑定数量、唯一WIT2838及最多三个相关来源的精简元数据作为回执。没有新增整表输出或第二权威。已按准入契约仅登记该精确路径及用途，扫描范围、关键词、未知/缺失阻断条件全部保持。保留失败提交及日志，待新提交CI验证。未改变台账、旧值、历史NEXT或软件冻结。
