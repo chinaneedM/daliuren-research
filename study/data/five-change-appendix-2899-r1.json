@@ -1,0 +1,147 @@
+{
+  "schema": "D8-FIVE-CHANGE-APPENDIX-CONTROLS-R1",
+  "sessions": [
+    2899,
+    2900
+  ],
+  "date": "2026-12-29",
+  "links": {
+    "libo": "https://libokang.com/zh-hant/classics/liuren/the-oar-across-the-river-in-liuren/",
+    "daizhi": "https://daizhige.org/%E6%98%93%E8%97%8F/%E6%9C%AF%E6%95%B0/%E5%85%AD%E5%A3%AC%E6%8B%83%E6%B2%B3%E6%A3%B9.html",
+    "qiwentop": "https://www.qiwentop.com/yizang/shu-shu/liu-ren-zha-he-zhao/",
+    "bjoshop": "https://wap.bjoshop.com/library/detail.asp?id=392043"
+  },
+  "witness_ids": [
+    "DLR-WIT-7064",
+    "DLR-WIT-7065",
+    "DLR-WIT-7066",
+    "DLR-WIT-7067"
+  ],
+  "rows": [
+    {
+      "hour": "子",
+      "appendix_heaven": "子午申寅辰",
+      "origin_inferred": "甲戊丙壬庚",
+      "anchors": [
+        null,
+        "丙",
+        "庚",
+        null,
+        "壬"
+      ],
+      "raw_flags": [
+        "第四时干未写；第五先庚后壬"
+      ]
+    },
+    {
+      "hour": "丑",
+      "appendix_heaven": "子申辰午寅",
+      "origin_inferred": "甲丙庚戊壬",
+      "anchors": [
+        null,
+        "乙",
+        "丁",
+        "辛",
+        "癸"
+      ],
+      "raw_flags": [
+        "第五题作第一；另附逆转甲辰疑说，与第三重"
+      ]
+    },
+    {
+      "hour": "寅",
+      "appendix_heaven": "子午申寅戌",
+      "origin_inferred": "甲戊丙壬甲",
+      "anchors": [
+        null,
+        "丙",
+        "庚",
+        "戊",
+        null
+      ],
+      "raw_flags": [
+        "第五原文出旬甲戌，保留重复起干、空支"
+      ]
+    },
+    {
+      "hour": "卯",
+      "appendix_heaven": "子辰寅申午",
+      "origin_inferred": "甲庚壬丙戊",
+      "anchors": [
+        null,
+        "丁",
+        "癸",
+        "乙",
+        "辛"
+      ],
+      "raw_flags": [
+        "第二所得干原写庚辰，不改甲；支比较独立"
+      ]
+    },
+    {
+      "hour": "辰",
+      "appendix_heaven": "子寅午辰申",
+      "origin_inferred": "甲壬戊庚丙",
+      "anchors": [
+        null,
+        "戊",
+        "丙",
+        "壬",
+        "庚"
+      ],
+      "raw_flags": [
+        "第五避甲用庚"
+      ]
+    },
+    {
+      "hour": "巳",
+      "appendix_heaven": "子午寅辰申",
+      "origin_inferred": "甲戊壬庚丙",
+      "anchors": [
+        null,
+        "辛",
+        "癸",
+        "丁",
+        "乙"
+      ],
+      "raw_flags": [
+        "称与甲子时同而第三至五次序不同"
+      ]
+    },
+    {
+      "hour": "午",
+      "appendix_heaven": "子申辰午寅",
+      "origin_inferred": "甲丙庚戊壬",
+      "anchors": [
+        null,
+        "庚",
+        "壬",
+        "丙",
+        "戊"
+      ],
+      "raw_flags": [
+        "同乙丑，先略已用甲丙"
+      ]
+    }
+  ],
+  "origin_field_scope": "原文歌诀与目标支推得；子四/寅五无明写时干，不补为原文。卯二庚辰原读不等于甲辰。",
+  "expected": {
+    "appendix_prose_rows": 6,
+    "appendix_figure_rows": 5,
+    "appendix_prose_positions": 31,
+    "appendix_figure_positions": 32,
+    "skip_origin_rows": 5,
+    "skip_origin_positions": 31,
+    "full_seed_count": 720,
+    "valid_initial_day_in_first_fixed_table": 12
+  },
+  "gui": {
+    "day": "癸丑",
+    "hour": "辰",
+    "source_targets": "丑巳卯酉未",
+    "origins": "壬戊庚甲丙",
+    "skip_anchors": "丙壬甲庚",
+    "final_skipped": "戊"
+  },
+  "status": "SOURCE_COORDINATE_EXPLICIT; SKIP_MODEL_CANDIDATE_WITH_COUNTEREXAMPLES"
+}
