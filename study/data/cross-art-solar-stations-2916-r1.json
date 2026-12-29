@@ -1,0 +1,330 @@
+{
+  "schema": "D8-CROSS-ART-SOLAR-STATIONS-R1",
+  "date": "2026-12-29",
+  "sessions": [
+    2916,
+    2917,
+    2918
+  ],
+  "scope": "HISTORICAL_TABLE_COMPARISON_AND_FORMAL_PROXIES_NOT_A_MODERN_EPHEMERIS_OR_PRODUCTION_RULE",
+  "links": {
+    "wy": "https://www.shidianguji.com/zh/book/SDZJ0483/chapter/1k2kutg8rigpm",
+    "wyhy": "https://www.shidianguji.com/zh/book/HY0461/chapter/1lpaho2rj6i3f",
+    "wypref": "https://www.shidianguji.com/book/HY0461/chapter/1lvfyzohfxyiy",
+    "harvard": "https://commons.wikimedia.org/wiki/File:Harvard_drs_53260064_五要奇書_v.1.pdf",
+    "harvard3": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Harvard_drs_53260064_%E4%BA%94%E8%A6%81%E5%A5%87%E6%9B%B8_v.3.pdf#page=4",
+    "sm": "https://www.shidianguji.com/book/SK1610/chapter/1kf5v6o9bz7lf",
+    "smngj": "https://www.shidianguji.com/zh/book/NGJ89241199902970167139/chapter/1lvoreq7zrx9y",
+    "smj": "https://zh.wikisource.org/zh-hans/欽定古今圖書集成/博物彙編/藝術典/第597卷",
+    "leiji": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第717卷",
+    "smcat3": "https://commons.wikimedia.org/wiki/File:NLC892-411999029701-67186_三命通會_第3冊.pdf",
+    "smcat4": "https://commons.wikimedia.org/wiki/File:NLC892-411999029701-67187_三命通會_第4冊.pdf"
+  },
+  "witnesses": [
+    "DLR-WIT-7115",
+    "DLR-WIT-7116",
+    "DLR-WIT-7117",
+    "DLR-WIT-7118",
+    "DLR-WIT-7119",
+    "DLR-WIT-7120",
+    "DLR-WIT-7121",
+    "DLR-WIT-7122",
+    "DLR-WIT-7123",
+    "DLR-WIT-7124",
+    "DLR-WIT-7125",
+    "DLR-WIT-7126"
+  ],
+  "order": "亥戌酉申未午巳辰卯寅丑子",
+  "wy_days": [
+    4,
+    6,
+    8,
+    9,
+    8,
+    7,
+    8,
+    11,
+    12,
+    11,
+    7,
+    4
+  ],
+  "sanming_time_days": [
+    4,
+    6,
+    8,
+    9,
+    8,
+    7,
+    9,
+    11,
+    12,
+    11,
+    8,
+    4
+  ],
+  "sanming_chen_days": [
+    2,
+    2,
+    5,
+    6,
+    5,
+    4,
+    5,
+    8,
+    9,
+    7,
+    4,
+    6
+  ],
+  "sanming_sk_entry": [
+    [
+      "危",
+      13
+    ],
+    [
+      "奎",
+      3
+    ],
+    [
+      "胃",
+      4
+    ],
+    [
+      "毕",
+      7
+    ],
+    [
+      "井",
+      9
+    ],
+    [
+      "柳",
+      4
+    ],
+    [
+      "张",
+      16
+    ],
+    [
+      "轸",
+      12
+    ],
+    [
+      "氐",
+      3
+    ],
+    [
+      "尾",
+      4
+    ],
+    null,
+    [
+      "女",
+      2
+    ]
+  ],
+  "sanming_ngj_entry": [
+    [
+      "危",
+      13
+    ],
+    [
+      "奎",
+      2
+    ],
+    [
+      "胃",
+      4
+    ],
+    [
+      "毕",
+      7
+    ],
+    [
+      "井",
+      9
+    ],
+    [
+      "柳",
+      4
+    ],
+    [
+      "张",
+      16
+    ],
+    [
+      "轸",
+      12
+    ],
+    [
+      "氐",
+      3
+    ],
+    [
+      "尾",
+      4
+    ],
+    null,
+    [
+      "女",
+      2
+    ]
+  ],
+  "leiji_middle_qi_position": [
+    [
+      "危",
+      8
+    ],
+    [
+      "壁",
+      4
+    ],
+    [
+      "娄",
+      8
+    ],
+    [
+      "昴",
+      9
+    ],
+    [
+      "井",
+      0
+    ],
+    [
+      "井",
+      30
+    ],
+    [
+      "张",
+      6
+    ],
+    [
+      "翼",
+      18
+    ],
+    [
+      "角",
+      11
+    ],
+    [
+      "房",
+      3
+    ],
+    [
+      "箕",
+      5
+    ],
+    [
+      "牛",
+      4
+    ]
+  ],
+  "expected": {
+    "wy_sm_day_equal": 10,
+    "wy_sm_day_diff": "巳丑",
+    "floor_wy_equal": 7,
+    "floor_sm_equal": 9,
+    "sm_chen_equal": 0,
+    "sk_entry_match": [
+      6,
+      11
+    ],
+    "ngj_entry_match": [
+      7,
+      11
+    ],
+    "elapsed_shichen": [
+      56,
+      82,
+      109,
+      116,
+      106,
+      98,
+      110,
+      139,
+      155,
+      137,
+      96,
+      61
+    ],
+    "phase": {
+      "wy": {
+        "intersection": [
+          -5,
+          -2
+        ],
+        "max_overlap": 12
+      },
+      "sm": {
+        "intersection": [
+          0,
+          -2
+        ],
+        "max_overlap": 10
+      },
+      "chen": {
+        "intersection": [
+          11,
+          -46
+        ],
+        "max_overlap": 9
+      }
+    },
+    "distance_N": [
+      5,
+      7,
+      7,
+      8,
+      9,
+      6,
+      9,
+      11,
+      null,
+      11,
+      8,
+      4
+    ],
+    "distance_N_plus_1": [
+      5,
+      8,
+      8,
+      9,
+      9,
+      8,
+      9,
+      12,
+      null,
+      13,
+      9,
+      5
+    ],
+    "within_one_degree": {
+      "N": 7,
+      "N_plus_1": 8
+    },
+    "exact_one_degree_per_day": {
+      "N": 1,
+      "N_plus_1": 0
+    },
+    "constant_rate": {
+      "N": {
+        "lower": "48/53",
+        "upper": "6/7",
+        "max_overlap": 9
+      },
+      "N_plus_1": {
+        "lower": "144/137",
+        "upper": "108/109",
+        "max_overlap": 9
+      }
+    }
+  },
+  "notes": [
+    "The 2874 source row 氐20 remains invalid in the 2870 numbered-degree proxy; do not fill from other books.",
+    "Sanming 论时刻 winter solstice entry day eight has no explicit entering mansion degree; null, never imputed.",
+    "NGJ and Jicheng597 support 奎2; SK reads 奎3; no physical edition collation.",
+    "All day values are normalized integers from source clauses; no claim that time offsets are civil-date corrections or physical longitude offsets."
+  ]
+}
