@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-29",
+  "scope": "以天津图版实列天将为准，不由现代昼夜参数重排。不把入传等同于命中事件。",
+  "locators": {
+    "T1": "https://commons.wikimedia.org/w/index.php?page=12&title=File:NLC892-GBZX0301010256-249407_大六壬大全_十三卷_第1冊.pdf",
+    "T6": "https://commons.wikimedia.org/w/index.php?page=29&title=File:NLC892-GBZX0301010256-249471_大六壬大全_十三卷_第6冊.pdf",
+    "K1": "https://commons.wikimedia.org/w/index.php?page=17&title=File:CNTS-00047981958_1_六壬大全.pdf",
+    "K6": "https://commons.wikimedia.org/w/index.php?page=61&title=File:CNTS-00047981958_6_六壬大全.pdf",
+    "H6": "https://commons.wikimedia.org/w/index.php?page=58&title=File:CNTS-00047977966_6_秘藏大六壬大全善本.pdf",
+    "S1": "https://zh.wikisource.org/zh-hant/六壬大全_(四庫全書本)/卷01",
+    "S5": "https://zh.wikisource.org/zh-hant/六壬大全_(四庫全書本)/卷05"
+  },
+  "thin": {
+    "T": [
+      29,
+      30
+    ],
+    "K": [
+      61,
+      62
+    ],
+    "H": [
+      58,
+      59
+    ],
+    "S": [
+      114,
+      115
+    ]
+  },
+  "main": [
+    "天后",
+    "六合",
+    "玄武"
+  ],
+  "late": [
+    "天后",
+    "六合",
+    "玄武",
+    "太阴"
+  ],
+  "columns": [
+    "天津六册图",
+    "日",
+    "将",
+    "时",
+    "三传",
+    "图上三将简称",
+    "篇中例名归类"
+  ],
+  "examples": [
+    [
+      28,
+      "甲寅",
+      "丑",
+      "辰",
+      "丑亥亥",
+      "贵阴阴",
+      "八专"
+    ],
+    [
+      29,
+      "丁未",
+      "辰",
+      "丑",
+      "亥戌戌",
+      "阴后后",
+      "帷薄不修"
+    ],
+    [
+      29,
+      "己未",
+      "酉",
+      "未",
+      "酉酉酉",
+      "六六六",
+      "独足"
+    ]
+  ],
+  "narrow": [
+    [
+      "甲寅",
+      0,
+      "亥",
+      "丑亥亥"
+    ],
+    [
+      "丁未",
+      3,
+      "卯",
+      "丑巳巳"
+    ]
+  ],
+  "narrow_scope": "小注后简例。上神索引0为干阳、3为支阴。还原位移，不能无依据借主篇天将。",
+  "terminology": "薄／簿、修／脩、玄／元等分别依证据层。数据库字段作检索归并，不据此校改。"
+}
