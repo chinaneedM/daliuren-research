@@ -1,0 +1,91 @@
+{
+  "schema": "DLR-SEVEN-BODY-COORDINATE-AUDIT-R1",
+  "session": 2897,
+  "day": "甲子",
+  "month_general": "子",
+  "source_scope": "WIT7059–7060 reused; two possibly related web transcriptions; diagram labels only, not image readings",
+  "sources": [
+    {
+      "url": "https://libokang.com/zh-hant/classics/liuren/the-oar-across-the-river-in-liuren/",
+      "lines": "1153–1197"
+    },
+    {
+      "url": "https://wap.bjoshop.com/library/detail.asp?id=392042",
+      "lines": "49–142"
+    }
+  ],
+  "rows": [
+    {
+      "hour": "子",
+      "prose": "子午申寅辰",
+      "diagram": "子午申寅辰"
+    },
+    {
+      "hour": "丑",
+      "prose": "丑申辰午寅",
+      "diagram": "丑申辰未卯"
+    },
+    {
+      "hour": "寅",
+      "prose": "寅申戌辰子",
+      "diagram": "寅申戌辰戌"
+    },
+    {
+      "hour": "卯",
+      "prose": "卯未巳亥酉",
+      "diagram": "卯未巳亥酉"
+    },
+    {
+      "hour": "辰",
+      "prose": "辰午戌申子",
+      "diagram": "辰午戌申子"
+    },
+    {
+      "hour": "巳",
+      "prose": "巳亥未酉丑",
+      "diagram": "巳亥未酉丑"
+    },
+    {
+      "hour": "午",
+      "prose": "午寅戌子申",
+      "diagram": "午寅戌子申"
+    }
+  ],
+  "extra_prose": {
+    "丑": "五甲入寅而復入子，祿旺；第六位置候選子另存，不擅併入前五。"
+  },
+  "candidate_heaven_set": "子寅辰午申",
+  "expected": {
+    "prose": {
+      "direct": 1,
+      "earth": 5,
+      "reverse": 2,
+      "any_shift": 6
+    },
+    "diagram": {
+      "direct": 1,
+      "earth": 5,
+      "reverse": 2,
+      "any_shift": 5
+    }
+  },
+  "exceptions": {
+    "丑": {
+      "expected_earth": "丑卯巳未酉",
+      "prose_min_replacements": 4,
+      "diagram_min_replacements": 2,
+      "prose_shifts": [],
+      "diagram_shifts": []
+    },
+    "寅": {
+      "expected_earth": "寅辰午申戌",
+      "prose_min_replacements": 1,
+      "diagram_min_replacements": 1,
+      "prose_shifts": [
+        4
+      ],
+      "diagram_shifts": []
+    }
+  },
+  "status": "CANDIDATE_PARTIAL_SUPPORT_NOT_ORIGINAL_ALGORITHM"
+}
