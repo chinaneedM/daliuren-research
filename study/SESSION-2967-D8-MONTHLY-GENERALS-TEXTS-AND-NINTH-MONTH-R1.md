@@ -1,0 +1,29 @@
+# SESSION-2967　从何日起数，何时起将
+
+2026-12-30 · D8　承[2963 末节](SESSION-2963-D8-RONGSHI-WUBEIZHI-CHANGEOVER-READINGS-R1.md)。本次补足起算条件，并更正一处数字文本造成的假异文。下列图号从一计。仅指所读见证。
+
+**两个动作要分开读。** 先在交节后找与目标月将同支的日子，再以该日为第一日，顺数到指定日，等到书列的时支起将。这里的顺数限《眎斯》这一组。所谓“超六日”，正月从亥日数亥、子、丑、寅、卯、辰，经过五个日界。以立春作第一日、在立春直接加六天、在亥日外加六天，三者都不能同时还原三个算例。十二月数一，用本日子时，可反验起数是否含本日。
+
+## 四组书与原图
+
+|见证|位置|可核内容|
+|---|---|---|
+|《六壬眎斯》|故宫421 [8下](https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/GGZBCK421_訂正選擇神煞起例二例_六壬眎斯_鼎鍥卜筮鬼谷源流斷易天機大全_火珠林_奇門卜筮_四季開門.pdf/page8-960px-GGZBCK421_訂正選擇神煞起例二例_六壬眎斯_鼎鍥卜筮鬼谷源流斷易天機大全_火珠林_奇門卜筮_四季開門.pdf.jpg)、[9上下](https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/GGZBCK421_訂正選擇神煞起例二例_六壬眎斯_鼎鍥卜筮鬼谷源流斷易天機大全_火珠林_奇門卜筮_四季開門.pdf/page9-960px-GGZBCK421_訂正選擇神煞起例二例_六壬眎斯_鼎鍥卜筮鬼谷源流斷易天機大全_火珠林_奇門卜筮_四季開門.pdf.jpg)。国图45285 [18](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/NLC416-12jh005342-45285_六壬眎斯.pdf/page18-500px-NLC416-12jh005342-45285_六壬眎斯.pdf.jpg)、[19](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/NLC416-12jh005342-45285_六壬眎斯.pdf/page19-500px-NLC416-12jh005342-45285_六壬眎斯.pdf.jpg)、[20](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/NLC416-12jh005342-45285_六壬眎斯.pdf/page20-500px-NLC416-12jh005342-45285_六壬眎斯.pdf.jpg)，印六至八。[英藏写本题录](https://commons.wikimedia.org/wiki/File:CNTS-00109637808_六壬眎斯.pdf) [13](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/CNTS-00109637808_六壬眎斯.pdf/page13-500px-CNTS-00109637808_六壬眎斯.pdf.jpg)、[14](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/CNTS-00109637808_六壬眎斯.pdf/page14-500px-CNTS-00109637808_六壬眎斯.pdf.jpg)、[15](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/CNTS-00109637808_六壬眎斯.pdf/page15-500px-CNTS-00109637808_六壬眎斯.pdf.jpg)|初五癸丑立春，十五癸亥，二十戊辰亥时。国图明写“順數至第六日”。三件不增为三例。英藏本由韩国国图数字著录，年标问题见WIT2831。|
+|《大六壬尋原》|台湾藏文明本[题录](https://commons.wikimedia.org/wiki/File:NTL-9900014269_六壬尋原_v.3.pdf)，图[40](https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/NTL-9900014269_六壬尋原_v.3.pdf/page40-330px-NTL-9900014269_六壬尋原_v.3.pdf.jpg)、[41](https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/NTL-9900014269_六壬尋原_v.3.pdf/page41-500px-NTL-9900014269_六壬尋原_v.3.pdf.jpg)、[42](https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/NTL-9900014269_六壬尋原_v.3.pdf/page42-500px-NTL-9900014269_六壬尋原_v.3.pdf.jpg)，卷二印二六至二八。国图45346[图37](https://upload.wikimedia.org/wikipedia/commons/3/32/NLC416-12jh005347-45346_六壬尋原.pdf#page=37)，印二七|“超神法”在出现之支旁注所指为日支。嘉庆庚午正月初一丙辰立春，初八癸亥，十三戊辰癸亥时。九月另见下。|
+|李沺《遊藝錄》第三卷《六壬摘要》|[CADAL01032231](https://commons.wikimedia.org/wiki/File:CADAL01032231_遊藝錄.djvu) 图[26](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/CADAL01032231_遊藝錄.djvu/page26-500px-CADAL01032231_遊藝錄.djvu.jpg)、[27](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/CADAL01032231_遊藝錄.djvu/page27-500px-CADAL01032231_遊藝錄.djvu.jpg)、[28](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/CADAL01032231_遊藝錄.djvu/page28-500px-CADAL01032231_遊藝錄.djvu.jpg)、[29](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/CADAL01032231_遊藝錄.djvu/page29-500px-CADAL01032231_遊藝錄.djvu.jpg)、[30](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/CADAL01032231_遊藝錄.djvu/page30-500px-CADAL01032231_遊藝錄.djvu.jpg)、[31](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/CADAL01032231_遊藝錄.djvu/page31-500px-CADAL01032231_遊藝錄.djvu.jpg)。[另一号转录](https://www.shidianguji.com/zh/book/CADAL01032228/chapter/1lmmz0i7mgxlm) L392–439|目录作李佃，图26实署三蓝李沺伯陶纂。光绪己丑正月初四庚戌立春，初五辛亥，初十丙辰己亥时。区别俞樾同名书SRC0374。|
+|《六壬鑰》相关两件|44703 图[59](https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/NLC416-12jh005431-44703_六壬鑰,一名,六壬教科書,又名,六壬學講義.pdf/page59-500px-NLC416-12jh005431-44703_六壬鑰,一名,六壬教科書,又名,六壬學講義.pdf.jpg)、[60](https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/NLC416-12jh005431-44703_六壬鑰,一名,六壬教科書,又名,六壬學講義.pdf/page60-500px-NLC416-12jh005431-44703_六壬鑰,一名,六壬教科書,又名,六壬學講義.pdf.jpg)、[61](https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/NLC416-12jh005431-44703_六壬鑰,一名,六壬教科書,又名,六壬學講義.pdf/page61-500px-NLC416-12jh005431-44703_六壬鑰,一名,六壬教科書,又名,六壬學講義.pdf.jpg)、[62](https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/NLC416-12jh005431-44703_六壬鑰,一名,六壬教科書,又名,六壬學講義.pdf/page62-500px-NLC416-12jh005431-44703_六壬鑰,一名,六壬教科書,又名,六壬學講義.pdf.jpg)、[63](https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/NLC416-12jh005431-44703_六壬鑰,一名,六壬教科書,又名,六壬學講義.pdf/page63-500px-NLC416-12jh005431-44703_六壬鑰,一名,六壬教科書,又名,六壬學講義.pdf.jpg)，33188 图[55](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/NLC416-12jh000126-33188_六壬論，一名，六壬教科書，又名，六壬學講義.pdf/page55-500px-NLC416-12jh000126-33188_六壬論，一名，六壬教科書，又名，六壬學講義.pdf.jpg)、[56](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/NLC416-12jh000126-33188_六壬論，一名，六壬教科書，又名，六壬學講義.pdf/page56-960px-NLC416-12jh000126-33188_六壬論，一名，六壬教科書，又名，六壬學講義.pdf.jpg)、[57](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/NLC416-12jh000126-33188_六壬論，一名，六壬教科書，又名，六壬學講義.pdf/page57-500px-NLC416-12jh000126-33188_六壬論，一名，六壬教科書，又名，六壬學講義.pdf.jpg)、[58](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/NLC416-12jh000126-33188_六壬論，一名，六壬教科書，又名，六壬學講義.pdf/page58-960px-NLC416-12jh000126-33188_六壬論，一名，六壬教科書，又名，六壬學講義.pdf.jpg)、[59](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/NLC416-12jh000126-33188_六壬論，一名，六壬教科書，又名，六壬學講義.pdf/page59-960px-NLC416-12jh000126-33188_六壬論，一名，六壬教科書，又名，六壬學講義.pdf.jpg)，均卷一印十六至二十|十五节先列雨水起亥，续叙明姚广孝异说，列十二将，按语批评仍须候支、再超日，主张若据月建合神就应依节令换。分录主说、异说、按语。|
+
+两件《鑰》连续印页的栏目与行款相应，数一组。以实体图号限定证据，书名与刊记见SRC0682、0683。十七页小注“三丰全书”所指范围待追。姚氏之名见于相关段，只记当页归属，尚不能把此法定为明初所创。
+
+## 九月，两个字分别查
+
+|图|起将日|起将时|将|
+|---|---|---|---|
+|45285 图20、01032231 图29末至30首、44703 图62、33188 图58|戌|卯|卯|
+|45346 图37、NTL-9900014269 图41|戌|戌|卯|
+
+**撤回用台湾本提取层支持“《尋原》另有卯时本”的推断。** 图41自左第二行依次为戌日、戌时、起卯将。三字可在同一行内交校。WIT2840如实记载当时只能读到的提取文字，不改写历史记录。本轮影像取代其作为版面读数的用途。两件《尋原》同见戌时，留存其余十一行时支与将支一致的现象，不能据十一行径校第十二行。这也未证明戌时出自作者有意改法。
+
+## 复查与续接
+
+[2968](SESSION-2968-D8-TAIBAI-YIN-REVERSE-AND-ENDPOINTS-R1.md)并列不同数向。[2969](SESSION-2969-D8-YIWEI-FIRST-HAI-AND-RAIN-WATER-R1.md)对读三年历表，并给出早于中气的限制究竟能否落在起将时的反例。三例的交节日均非亥，不能裁交节当天遇亥如何选。
