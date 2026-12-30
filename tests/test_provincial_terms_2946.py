@@ -20,11 +20,11 @@ class ProvincialTerms(unittest.TestCase):
                 clock(row)
 
     def test_kangxi(self):
-        expected = {'顺天府':0,'盛京':15,'浙江福建':12,'江南':8,'山东':5}
+        expected = {'顺天府':0,'盛京':30,'浙江福建':12,'江南':8,'山东':5}
         for term in ('冬至','大寒'):
             self.assertEqual(delta('kangxi',term,'顺天府'),expected)
-        self.assertEqual(list(A['minutes']('kangxi','冬至').values()), [291,306,303,299,296])
-        self.assertEqual(list(A['minutes']('kangxi','大寒').values()), [836,851,848,844,841])
+        self.assertEqual(list(A['minutes']('kangxi','冬至').values()), [291,321,303,299,296])
+        self.assertEqual(list(A['minutes']('kangxi','大寒').values()), [836,866,848,844,841])
         self.assertEqual(''.join(r[0] for r in D['kangxi']['冬至']),'寅卯卯寅寅')
 
     def test_qianlong_blank_and_province_split(self):

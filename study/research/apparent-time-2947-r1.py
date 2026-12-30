@@ -25,5 +25,5 @@ if __name__=='__main__':
     for angle in (45,135,225,315):
         s=ascension_seconds(angle)
         print(angle,round(s,6),'sec', round(s/4),'arcmin',4*round(s/4),'sec after rounding')
-    for offset in (0,15,12,8,5):
+    for offset in (0,30,12,8,5):
         print(offset, branch(291+offset), same_frame(295,291,offset),295-(291+offset))

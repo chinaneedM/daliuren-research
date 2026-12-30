@@ -32,8 +32,8 @@ class HistoricalClock(unittest.TestCase):
         for city,t in a.items():
             for q in (b-1,b,b+1,b+4):
                 self.assertEqual(S['same_frame'](q,b,t-b),q-b)
-        self.assertEqual(295-a['盛京'],-11)
+        self.assertEqual(295-a['盛京'],-26)
         self.assertEqual(S['same_frame'](295,b,a['盛京']-b),4)
         self.assertEqual([S['branch'](a[k]) for k in a],list('寅卯卯寅寅'))
         self.assertEqual(S['branch'](295),'寅')
-        self.assertEqual(S['branch'](310),'卯')
+        self.assertEqual(S['branch'](325),'卯')
