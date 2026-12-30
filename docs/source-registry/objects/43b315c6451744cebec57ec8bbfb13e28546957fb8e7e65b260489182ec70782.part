@@ -1,0 +1,95 @@
+{
+  "previous_chain": "12e52e8e7b1cbc39e221baff32152e434ab5f08c3b115ad902c4775ffbb894ef",
+  "updated_on": "2026-12-30",
+  "entries": [
+    {
+      "id": "DLR-SRC-0923",
+      "work_title": "西洋新法曆書·學曆小辯（崇禎三年十一月咨文及四川参验文）",
+      "author_attribution": "徐光启等",
+      "user_holds_physical": false,
+      "user_edition": "NOT_REPORTED",
+      "source_class": "HISTORICAL_PRIMARY_TEXT",
+      "online_location": "https://www.shidianguji.com/zh/book/NGJ89241199901111520922/chapter/1loicakdaj5ex",
+      "digital_status": "ONLINE_TEXT_TARGETED_READ",
+      "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
+      "full_text_stored": false,
+      "notes": "SESSION-3017：专篇两份同代历议，旧历冬至值作为2964既有模型事后校验；不是辛未年历面。录文有OCR疑字，未见本篇影页。"
+    }
+  ],
+  "external_witnesses": [
+    {
+      "id": "DLR-WIT-8118",
+      "related_source": "DLR-SRC-0923",
+      "url": "https://www.shidianguji.com/zh/book/NGJ89241199901111520922/chapter/1loicakdaj5ex",
+      "provider": "识典古籍录文",
+      "evidence_grade": "ONLINE_TEXT_TARGETED_READ",
+      "accessed_date": "2026-12-30",
+      "facts_checked": [
+        "L825–858岁前冬至旧历十八亥正一、新法十九丑初一五分四十一秒；四月十五戊午夜望月食两法分刻预测。",
+        "L954–985四川报告十五交十六夜观、对初虧更点可靠性有保留。"
+      ],
+      "limits": "预测与实候分开；未取得影页，不将OCR作定本。",
+      "rights": "仅存定位、必要短字例及独立研究摘要，不转载原图、整篇录文或现代整理本。"
+    },
+    {
+      "id": "DLR-WIT-8119",
+      "related_source": "DLR-SRC-0923",
+      "url": "https://www.shidianguji.com/zh/book/GJTS03/chapter/1lp611zgepn9m",
+      "provider": "识典古籍·古今图书集成录文",
+      "evidence_grade": "ONLINE_TEXT_TARGETED_READ",
+      "accessed_date": "2026-12-30",
+      "facts_checked": [
+        "L14–16转引同一咨文并有明纪事本末四月戊午夜望；可核原录疑字及日期。"
+      ],
+      "limits": "转引不是独立的实际观测或第三份历面。",
+      "rights": "仅存定位、必要短字例及独立研究摘要，不转载原图、整篇录文或现代整理本。"
+    },
+    {
+      "id": "DLR-WIT-8120",
+      "related_source": "DLR-SRC-0923",
+      "url": "https://ctext.org/date.pl?entityid=964437&if=en&remap=gb&year=g7",
+      "provider": "中国哲学书电子化计划历日对照表",
+      "evidence_grade": "ONLINE_TEXT_TARGETED_READ",
+      "accessed_date": "2026-12-30",
+      "facts_checked": [
+        "庚午十一月朔丙子、十八癸巳、十九甲午，与公历12月4、21、22日逐日推值相符。"
+      ],
+      "limits": "现代转换对照仅限日期标签，非原颁历影像。",
+      "rights": "仅存定位、必要短字例及独立研究摘要，不转载原图、整篇录文或现代整理本。"
+    }
+  ],
+  "corrections": [
+    {
+      "table": "external_witnesses",
+      "id": "DLR-WIT-8115",
+      "before": {
+        "id": "DLR-WIT-8115",
+        "related_source": "DLR-SRC-0915",
+        "url": "https://simplelits.com/books/classical/classical-10317-崇祯长编/46",
+        "provider": "SimpleLits录文",
+        "evidence_grade": "ONLINE_TEXT_TARGETED_READ",
+        "accessed_date": "2026-12-30",
+        "facts_checked": [
+          "卷46 L123–136己未五臣免死边卫充军、庚申钱象坤上疏、辛酉续议、壬戌热审请旨分日。"
+        ],
+        "limits": "不把五加二直接视为壬戌同一赦令；不证占时和实际获释。",
+        "rights": "仅存定位、必要短字例及独立研究摘要，不转载原图、整篇录文或现代整理本。"
+      },
+      "after": {
+        "id": "DLR-WIT-8115",
+        "related_source": "DLR-SRC-0915",
+        "url": "https://simplelits.com/books/classical/classical-10317-崇祯长编/46",
+        "provider": "SimpleLits录文",
+        "evidence_grade": "ONLINE_TEXT_TARGETED_READ",
+        "accessed_date": "2026-12-30",
+        "facts_checked": [
+          "卷45（平台第46章） L123–136己未五臣免死边卫充军、庚申钱象坤上疏、辛酉续议、壬戌热审请旨分日。"
+        ],
+        "limits": "不把五加二直接视为壬戌同一赦令；不证占时和实际获释。",
+        "rights": "仅存定位、必要短字例及独立研究摘要，不转载原图、整篇录文或现代整理本。"
+      },
+      "reason": "卷号误取平台章节号，正文事实不变。",
+      "evidence": "https://simplelits.com/books/classical/classical-10317-崇祯长编/46 书题卷之四十五，L7–16；参SESSION-3012。"
+    }
+  ]
+}
