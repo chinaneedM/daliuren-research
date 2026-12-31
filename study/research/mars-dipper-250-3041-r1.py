@@ -38,7 +38,7 @@ def star(n,t,pm=True):
     return a,d
 
 def angle(a,b):
-    r,d=map(radians,a[:2]); R,D=map(radians,b[:2])
+    r,d=map(radians,a[:2]); R,D=map(radians,b[:2]);
     return degrees(acos(max(-1,min(1,sin(d)*sin(D)+cos(d)*cos(D)*cos(r-R)))))
 
 def pos(t,pm=True):
