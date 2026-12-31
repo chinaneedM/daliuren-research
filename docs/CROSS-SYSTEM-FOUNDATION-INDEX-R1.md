@@ -23,6 +23,7 @@
 | 710五星会聚、可见窗口与积尸气 | [3043](../study/SESSION-3043-D8-FIVE-PLANETS-710-TWILIGHT-AND-JISHIQI-CONTROLS-R1.md) | 黄经与球面近距分离、暮光限制、星团观测义与占义分层；史志未记不证删史或效验 |
 | 历史天象、实际可见性与文学分野 | [3044](../study/SESSION-3044-D8-CHIBI-MOON-1082-AND-XULIANG-NUMBERING-CONTROLS-R1.md) | 儒略/格里历、站心/地心、宿带/星官及三条星序反例；不以文学赋义替代天文位置 |
 | 195王立星占：银河、天津与北河的对象和阈值 | [3045](../study/SESSION-3045-D8-WANGLI-195-TIANJIN-BEIHE-SCOPE-CONTROLS-R1.md) | 194–195年星历复算，牛宿边界、星官/银河、守星时长及事应史料分层；不证现实预测 |
+| 196金火交会、天关与分野 | [3046](../study/SESSION-3046-D8-VENUS-MARS-196-TIANGUAN-FENYE-CONTROLS-R1.md) | 两年近距、守星阈值、星官与分野异说；天象不等于政治预测证据 |
 
 ## 准入规则
 
