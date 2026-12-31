@@ -35,6 +35,7 @@
 | 甲骨原物照片、四方风及OBIMD字位输入 | [3055](../study/SESSION-3055-D8-ORACLE-PHOTOGRAPH-AND-OBIMD-PROVENANCE-PILOT-R1.md) | 实见合37986公开照片、14294/14295图像；固定任务标注及方位字语境候选，未做骨架评分 |
 | 方位与干支主字映射、上下文候选控制 | [3056](../study/SESSION-3056-D8-OBIMD-CHARACTER-MAPPING-AND-CONTEXT-CONTROLS-R1.md) | 26个主字及巳另类的作者映射文字层核验，固定任务导出计数及相邻干支合法性控制；未取得原图骨架或确认性评分 |
 | 辛未新旧历、地方时与换将边界 | [3057](../study/SESSION-3057-D8-XINWEI-NEW-LAW-AND-LOCAL-TIME-CONTROLS-R1.md) | 同年日躔算例、借表节气、月食地方时及单界反例；非原颁历或取将裁定 |
+| 明末新法日躔均数与年根递推 | [3058](../study/SESSION-3058-D8-XINFA-SOLAR-CENTER-AND-ANNUAL-ROOT-CONTROLS-R1.md) | 卷25/26三角公式、数字异读、根数及辛未节气候选；不以模型替代原颁历 |
 
 ## 准入规则
 
