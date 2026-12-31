@@ -28,6 +28,7 @@
 | 古代观象的历史尺度与视觉语义 | [3048](../study/SESSION-3048-D8-HISTORICAL-OBSERVATION-SEMANTIC-SCALE-CORRECTION-R1.md) | 区分现代计算精度、古代观测精度、历时动态、形象语词及原典条件；回溯校正既有天象解释，保留原计算 |
 | 历史观象尺度与217年相追动态 | [3049](../study/SESSION-3049-D8-HISTORICAL-FOLLOWING-SCALE-AND-DYNAMIC-CONTROLS-R1.md) | 15°/30°学者异说、同舍与度量分别定义；217三颗行星70个日间比较同趋木星，观测窗口独立；不以现代尺度否定古义 |
 | 东南西北字形来源与史前星象方向检验 | [3050](../study/SESSION-3050-D8-DIRECTION-GLYPH-COMPETING-HYPOTHESES-AND-SOUTH-SKY-PILOT-R1.md) | 方位认知/字义/字形分离；参宿七星长期岁差试验，前5000年冬至南方相容但非独有；未做盲配 |
+| 方位构形候选的全天恒星背景与四方同刻 | [3051](../study/SESSION-3051-D8-PINNED-STAR-CATALOG-AND-FOUR-DIRECTION-BACKGROUND-CONTROLS-R1.md) | 固定9096/5044条目录及星名，17历元全天背景与四组同刻方向测试；几何相容非造字年代或形似证据 |
 
 ## 准入规则
 
