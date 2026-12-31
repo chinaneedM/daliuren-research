@@ -25,6 +25,7 @@
 | 195王立星占：银河、天津与北河的对象和阈值 | [3045](../study/SESSION-3045-D8-WANGLI-195-TIANJIN-BEIHE-SCOPE-CONTROLS-R1.md) | 194–195年星历复算，牛宿边界、星官/银河、守星时长及事应史料分层；不证现实预测 |
 | 196金火交会、天关与分野 | [3046](../study/SESSION-3046-D8-VENUS-MARS-196-TIANGUAN-FENYE-CONTROLS-R1.md) | 两年近距、守星阈值、星官与分野异说；天象不等于政治预测证据 |
 | 217年四星相追与221年火木近距 | [3047](../study/SESSION-3047-D8-SHU-217-FOUR-PLANETS-AND-COMPETING-READINGS-R1.md) | 历史文本分句、四星/五星跨度、可见性和宿区条件；八组历史天象第一遍复算索引与未决证据 |
+| 古代观象的历史尺度与视觉语义 | [3048](../study/SESSION-3048-D8-HISTORICAL-OBSERVATION-SEMANTIC-SCALE-CORRECTION-R1.md) | 区分现代计算精度、古代观测精度、历时动态、形象语词及原典条件；回溯校正既有天象解释，保留原计算 |
 
 ## 准入规则
 
