@@ -1,0 +1,22 @@
+# 术数共同基础研究索引 R1
+
+2026-12-31。用于跨术数的共同证据、底层假说及独立反证，物理存档位于大六壬仓库不意味着六壬拥有其他术数的权威结论。全部外部术数研究线索（视频、图式、文章、思考）默认跨项目共同研究，不要求按项目重复提交。各项目保留独立原典、版本、时空锚点、历史证据、软件及预注册边界。石器时代不纳入；风水未立项不虚构仓库。
+
+## 当前入口（每次新增线索先按主题检索、复用固定提交、按证据身份去重）
+
+| 主题 | 共同记录 | 当前性质 |
+|---|---|---|
+| 取象、古汉语与符号边界 | [象义基础](../study/CROSS-SYSTEM-XIANG-SEMANTIC-FOUNDATION-R1.md)、[命名与条件](../study/CROSS-SYSTEM-XIANG-CONDITIONS-AND-NAMES-R6.md)、[龙象](../study/CROSS-SYSTEM-DRAGON-IMAGE-SEMANTIC-LAYERS-20261229-R1.md) | 语义证据和竞争解释，不将相似意象当历史同源 |
+| 8个历史天象、3个方位/干支造字视频 | [3019线索清单](../study/SESSION-3019-D8-ASTRO-IMAGE-AND-GRAPH-RESEARCH-INTAKE-R1.md) | 部分天象已独立复算，史前造字待验证，盲配不看作者答案 |
+| 地支关系及时间坐标 | [3020](../study/SESSION-3020-D8-BRANCH-RELATIONS-AND-MONTH-PHASE-R1.md)、[3023](../study/SESSION-3023-D8-SANHE-SEASONAL-XING-GENERATOR-R1.md) | 形式生成与古文解释，非同一术法或预测证据 |
+| 洛书、奇数阶幻方与环面 | [3034](../study/SESSION-3034-D8-ODD-MAGIC-SQUARE-TORUS-AND-LIUREN-CONTROL-R1.md) | 164格及25个奇数阶复现；现代拓扑表示，不证明古代环面或物理全息 |
+| 十二位循环、安命、梅花及宫名反例 | [3035](../study/SESSION-3035-D8-CROSS-SYSTEM-CYCLIC-ENCODING-AND-COUNTEREXAMPLES-R1.md) | 跨四仓固定证据及有限域计算；最初共同结构对照 |
+| 八阶幻圆、64卦 | [梅花B1039](https://github.com/chinaneedM/meihua-yishu-research/blob/240aca7176795b65730dea9bcbae31adbe4a3e6e/docs/batches/B1039-EIGHTH-ORDER-MAGIC-CIRCLE-AND-NINE-PALACE-AUDIT.md) | 16条路径和252、爻位置换反例，独立图式 |
+| 历史命身宫及古今算法 | [天问15AU](https://github.com/chinaneedM/ziwei-bazi-model/blob/41d1f1e3a59af11d70262716b0231635564cbacf/docs/research/TIANWEN-15AU-YUANHAI1600-XUDAOZANG1607-CROSS-SYSTEM-ANMING-MECHANICAL-BRIDGE-R1.md) | 有限子函数、身宫及文献家族分离 |
+| 面相区域、命宫、十二宫 | [札记048](https://github.com/chinaneedM/mianxiang-research/blob/c3d6f46c906c0239698b600e7948457ff679cf58/research/RESEARCH-NOTE-048-1587-CHARTS-AGE-AND-PALACES.md)、[札记092](https://github.com/chinaneedM/mianxiang-research/blob/c3d6f46c906c0239698b600e7948457ff679cf58/research/RESEARCH-NOTE-092-GONGDU-24-27-12-REGION-SCHEME-CROSSWALK.md) | 历史篇序/部位/年龄索引与异文独立；无现代个人推断 |
+
+## 准入规则
+
+每项研究先写可证伪的共同问题，分别标注四层：形式结构、历史传承证据、可测自然机制、实际预测效验。共享数学或词义不等于共享预测、科学理论或祖法；用不同术数的独立原典寻找共同不变量和最小反例，注明可能同源的文本，避免重复计证。每项保留适用域、坐标/历元/标签、竞争解释、失败条件、可复算脚本、数据及停止标准。与主线无回流则封存。史前星象造字不看作者连线答案，先固定约束与对照；不要求提供截图作为独立研究的前置条件。没有历史证据不升级传承主张，不以个例吻合改原文或软件。
+
+各项目在相应证据与回流任务实际核验后才更新本仓研究状态；本索引不取代各仓启动入口、生产规则、证据/权限门禁、研究NEXT、P0或冻结。引用其他仓固定提交及路径，不重复上传用户材料、私人稿件、未授权图像或全文。不得以共享入口存在推定所有仓库已同步或验证；以远端提交、读回及CI状态分别记账。
