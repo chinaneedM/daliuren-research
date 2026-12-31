@@ -32,6 +32,7 @@
 | 史前北天极、造父天津与银河四立假说 | [3052](../study/SESSION-3052-D8-PREHISTORIC-POLE-STARS-GALACTIC-SEASONAL-GEOMETRY-R1.md) | 21000/18000年前星群近极相容；全银河平面/局部形态分层、纬度及季节几何反例；与文字考古年代独立 |
 | 十二支黄道分区、午夜对日点与年代辨识 | [3053](../study/SESSION-3053-D8-TWELVE-SECTORS-AND-PREHISTORIC-AGE-CONTROLS-R1.md) | 八历元、十二星区、亮星身份重叠、月建/月将异参照；银河局部切线反例。未开展字形评分或证实造字 |
 | 商代干支表字形取样与黄道星区相位反控制 | [3054](../study/SESSION-3054-D8-ORACLE-TABLE-PROVENANCE-AND-SECTOR-PHASE-CONTROLS-R1.md) | 合37986释文60位、子巳标注差异、原拓/摹本/缀合去重；8历元24相位控制，非构形匹配或史前定年 |
+| 甲骨原物照片、四方风及OBIMD字位输入 | [3055](../study/SESSION-3055-D8-ORACLE-PHOTOGRAPH-AND-OBIMD-PROVENANCE-PILOT-R1.md) | 实见合37986公开照片、14294/14295图像；固定任务标注及方位字语境候选，未做骨架评分 |
 
 ## 准入规则
 

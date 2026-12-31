@@ -1,0 +1,1382 @@
+{
+  "source": {
+    "artifact": "H14294",
+    "notes": "Context-aligned candidate labels from three right-to-left inscription groups; not final modern-character mapping or independent object count. Fourth group null must not be filled."
+  },
+  "total": {
+    "images": 10075,
+    "uniqueNames": 10075,
+    "groups": 21937,
+    "positions": 115295,
+    "labeled": 91438,
+    "unlabeled": 23857,
+    "shapeMismatch": 0
+  },
+  "anchor": {
+    "name": "h14294.jpg",
+    "dimensions": [
+      1886,
+      3272
+    ],
+    "groups": [
+      {
+        "direction": "東",
+        "label": "0kg5dhdk4s",
+        "firstBox": "1183,734,110,233",
+        "groupSize": 7,
+        "classification": "PROVISIONAL_CONTEXT_ALIGNMENT"
+      },
+      {
+        "direction": "南",
+        "label": "qmsdu51da8",
+        "firstBox": "1009,720,145,200",
+        "groupSize": 7,
+        "classification": "PROVISIONAL_CONTEXT_ALIGNMENT"
+      },
+      {
+        "direction": "西",
+        "label": "9ypw4dceci",
+        "firstBox": "820,700,139,198",
+        "groupSize": 7,
+        "classification": "PROVISIONAL_CONTEXT_ALIGNMENT"
+      },
+      {
+        "direction": "北",
+        "label": null,
+        "firstBox": "565,910,147,281",
+        "groupSize": 5,
+        "classification": "MISSING_OR_UNLABELED_DO_NOT_IMPUTE"
+      }
+    ]
+  },
+  "candidateCounts": [
+    {
+      "direction": "東",
+      "label": "0kg5dhdk4s",
+      "firstBox": "1183,734,110,233",
+      "groupSize": 7,
+      "classification": "PROVISIONAL_CONTEXT_ALIGNMENT",
+      "instances": 51,
+      "imageNames": 50,
+      "otherNames": 49,
+      "examples": [
+        {
+          "name": "h00801.jpg",
+          "group": 3,
+          "position": 5,
+          "box": "299,1116,63,164"
+        },
+        {
+          "name": "h04213.jpg",
+          "group": 1,
+          "position": 7,
+          "box": "382,228,66,108"
+        },
+        {
+          "name": "h04214.jpg",
+          "group": 2,
+          "position": 3,
+          "box": "200,294,57,149"
+        },
+        {
+          "name": "h04277.jpg",
+          "group": 1,
+          "position": 8,
+          "box": "157,677,84,139"
+        },
+        {
+          "name": "h05662.jpg",
+          "group": 1,
+          "position": 2,
+          "box": "166,126,40,91"
+        }
+      ]
+    },
+    {
+      "direction": "南",
+      "label": "qmsdu51da8",
+      "firstBox": "1009,720,145,200",
+      "groupSize": 7,
+      "classification": "PROVISIONAL_CONTEXT_ALIGNMENT",
+      "instances": 101,
+      "imageNames": 91,
+      "otherNames": 90,
+      "examples": [
+        {
+          "name": "h00435.jpg",
+          "group": 2,
+          "position": 5,
+          "box": "187,184,42,93"
+        },
+        {
+          "name": "h00668.jpg",
+          "group": 1,
+          "position": 6,
+          "box": "177,153,51,77"
+        },
+        {
+          "name": "h00806.jpg",
+          "group": 1,
+          "position": 6,
+          "box": "182,240,58,134"
+        },
+        {
+          "name": "h01474.jpg",
+          "group": 1,
+          "position": 15,
+          "box": "23,394,114,244"
+        },
+        {
+          "name": "h01481.jpg",
+          "group": 1,
+          "position": 2,
+          "box": "262,919,77,85"
+        }
+      ]
+    },
+    {
+      "direction": "西",
+      "label": "9ypw4dceci",
+      "firstBox": "820,700,139,198",
+      "groupSize": 7,
+      "classification": "PROVISIONAL_CONTEXT_ALIGNMENT",
+      "instances": 62,
+      "imageNames": 58,
+      "otherNames": 57,
+      "examples": [
+        {
+          "name": "h01434.jpg",
+          "group": 1,
+          "position": 9,
+          "box": "269,421,72,97"
+        },
+        {
+          "name": "h01672.jpg",
+          "group": 1,
+          "position": 8,
+          "box": "209,203,55,83"
+        },
+        {
+          "name": "h04092.jpg",
+          "group": 1,
+          "position": 6,
+          "box": "126,238,49,83"
+        },
+        {
+          "name": "h05114.jpg",
+          "group": 1,
+          "position": 6,
+          "box": "65,187,66,73"
+        },
+        {
+          "name": "h05343.jpg",
+          "group": 1,
+          "position": 6,
+          "box": "242,408,65,124"
+        }
+      ]
+    }
+  ],
+  "slots37986": [
+    {
+      "id": "H37986-C1-R1",
+      "cycle": 1,
+      "columnFromRight": 1,
+      "positionFromTop": 1,
+      "role": "stem",
+      "expected": "甲",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C1-R2",
+      "cycle": 1,
+      "columnFromRight": 1,
+      "positionFromTop": 2,
+      "role": "branch",
+      "expected": "子",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C1-R3",
+      "cycle": 2,
+      "columnFromRight": 1,
+      "positionFromTop": 3,
+      "role": "stem",
+      "expected": "乙",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C1-R4",
+      "cycle": 2,
+      "columnFromRight": 1,
+      "positionFromTop": 4,
+      "role": "branch",
+      "expected": "丑",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C1-R5",
+      "cycle": 3,
+      "columnFromRight": 1,
+      "positionFromTop": 5,
+      "role": "stem",
+      "expected": "丙",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C1-R6",
+      "cycle": 3,
+      "columnFromRight": 1,
+      "positionFromTop": 6,
+      "role": "branch",
+      "expected": "寅",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C1-R7",
+      "cycle": 4,
+      "columnFromRight": 1,
+      "positionFromTop": 7,
+      "role": "stem",
+      "expected": "丁",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C1-R8",
+      "cycle": 4,
+      "columnFromRight": 1,
+      "positionFromTop": 8,
+      "role": "branch",
+      "expected": "卯",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C1-R9",
+      "cycle": 5,
+      "columnFromRight": 1,
+      "positionFromTop": 9,
+      "role": "stem",
+      "expected": "戊",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C1-R10",
+      "cycle": 5,
+      "columnFromRight": 1,
+      "positionFromTop": 10,
+      "role": "branch",
+      "expected": "辰",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C1-R11",
+      "cycle": 6,
+      "columnFromRight": 1,
+      "positionFromTop": 11,
+      "role": "stem",
+      "expected": "己",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C1-R12",
+      "cycle": 6,
+      "columnFromRight": 1,
+      "positionFromTop": 12,
+      "role": "branch",
+      "expected": "巳",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C1-R13",
+      "cycle": 7,
+      "columnFromRight": 1,
+      "positionFromTop": 13,
+      "role": "stem",
+      "expected": "庚",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C1-R14",
+      "cycle": 7,
+      "columnFromRight": 1,
+      "positionFromTop": 14,
+      "role": "branch",
+      "expected": "午",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C1-R15",
+      "cycle": 8,
+      "columnFromRight": 1,
+      "positionFromTop": 15,
+      "role": "stem",
+      "expected": "辛",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C1-R16",
+      "cycle": 8,
+      "columnFromRight": 1,
+      "positionFromTop": 16,
+      "role": "branch",
+      "expected": "未",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C1-R17",
+      "cycle": 9,
+      "columnFromRight": 1,
+      "positionFromTop": 17,
+      "role": "stem",
+      "expected": "壬",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C1-R18",
+      "cycle": 9,
+      "columnFromRight": 1,
+      "positionFromTop": 18,
+      "role": "branch",
+      "expected": "申",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C1-R19",
+      "cycle": 10,
+      "columnFromRight": 1,
+      "positionFromTop": 19,
+      "role": "stem",
+      "expected": "癸",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C1-R20",
+      "cycle": 10,
+      "columnFromRight": 1,
+      "positionFromTop": 20,
+      "role": "branch",
+      "expected": "酉",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C2-R1",
+      "cycle": 11,
+      "columnFromRight": 2,
+      "positionFromTop": 1,
+      "role": "stem",
+      "expected": "甲",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C2-R2",
+      "cycle": 11,
+      "columnFromRight": 2,
+      "positionFromTop": 2,
+      "role": "branch",
+      "expected": "戌",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C2-R3",
+      "cycle": 12,
+      "columnFromRight": 2,
+      "positionFromTop": 3,
+      "role": "stem",
+      "expected": "乙",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C2-R4",
+      "cycle": 12,
+      "columnFromRight": 2,
+      "positionFromTop": 4,
+      "role": "branch",
+      "expected": "亥",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C2-R5",
+      "cycle": 13,
+      "columnFromRight": 2,
+      "positionFromTop": 5,
+      "role": "stem",
+      "expected": "丙",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C2-R6",
+      "cycle": 13,
+      "columnFromRight": 2,
+      "positionFromTop": 6,
+      "role": "branch",
+      "expected": "子",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C2-R7",
+      "cycle": 14,
+      "columnFromRight": 2,
+      "positionFromTop": 7,
+      "role": "stem",
+      "expected": "丁",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C2-R8",
+      "cycle": 14,
+      "columnFromRight": 2,
+      "positionFromTop": 8,
+      "role": "branch",
+      "expected": "丑",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C2-R9",
+      "cycle": 15,
+      "columnFromRight": 2,
+      "positionFromTop": 9,
+      "role": "stem",
+      "expected": "戊",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C2-R10",
+      "cycle": 15,
+      "columnFromRight": 2,
+      "positionFromTop": 10,
+      "role": "branch",
+      "expected": "寅",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C2-R11",
+      "cycle": 16,
+      "columnFromRight": 2,
+      "positionFromTop": 11,
+      "role": "stem",
+      "expected": "己",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C2-R12",
+      "cycle": 16,
+      "columnFromRight": 2,
+      "positionFromTop": 12,
+      "role": "branch",
+      "expected": "卯",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C2-R13",
+      "cycle": 17,
+      "columnFromRight": 2,
+      "positionFromTop": 13,
+      "role": "stem",
+      "expected": "庚",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C2-R14",
+      "cycle": 17,
+      "columnFromRight": 2,
+      "positionFromTop": 14,
+      "role": "branch",
+      "expected": "辰",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C2-R15",
+      "cycle": 18,
+      "columnFromRight": 2,
+      "positionFromTop": 15,
+      "role": "stem",
+      "expected": "辛",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C2-R16",
+      "cycle": 18,
+      "columnFromRight": 2,
+      "positionFromTop": 16,
+      "role": "branch",
+      "expected": "巳",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C2-R17",
+      "cycle": 19,
+      "columnFromRight": 2,
+      "positionFromTop": 17,
+      "role": "stem",
+      "expected": "壬",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C2-R18",
+      "cycle": 19,
+      "columnFromRight": 2,
+      "positionFromTop": 18,
+      "role": "branch",
+      "expected": "午",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C2-R19",
+      "cycle": 20,
+      "columnFromRight": 2,
+      "positionFromTop": 19,
+      "role": "stem",
+      "expected": "癸",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C2-R20",
+      "cycle": 20,
+      "columnFromRight": 2,
+      "positionFromTop": 20,
+      "role": "branch",
+      "expected": "未",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C3-R1",
+      "cycle": 21,
+      "columnFromRight": 3,
+      "positionFromTop": 1,
+      "role": "stem",
+      "expected": "甲",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C3-R2",
+      "cycle": 21,
+      "columnFromRight": 3,
+      "positionFromTop": 2,
+      "role": "branch",
+      "expected": "申",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C3-R3",
+      "cycle": 22,
+      "columnFromRight": 3,
+      "positionFromTop": 3,
+      "role": "stem",
+      "expected": "乙",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C3-R4",
+      "cycle": 22,
+      "columnFromRight": 3,
+      "positionFromTop": 4,
+      "role": "branch",
+      "expected": "酉",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C3-R5",
+      "cycle": 23,
+      "columnFromRight": 3,
+      "positionFromTop": 5,
+      "role": "stem",
+      "expected": "丙",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C3-R6",
+      "cycle": 23,
+      "columnFromRight": 3,
+      "positionFromTop": 6,
+      "role": "branch",
+      "expected": "戌",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C3-R7",
+      "cycle": 24,
+      "columnFromRight": 3,
+      "positionFromTop": 7,
+      "role": "stem",
+      "expected": "丁",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C3-R8",
+      "cycle": 24,
+      "columnFromRight": 3,
+      "positionFromTop": 8,
+      "role": "branch",
+      "expected": "亥",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C3-R9",
+      "cycle": 25,
+      "columnFromRight": 3,
+      "positionFromTop": 9,
+      "role": "stem",
+      "expected": "戊",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C3-R10",
+      "cycle": 25,
+      "columnFromRight": 3,
+      "positionFromTop": 10,
+      "role": "branch",
+      "expected": "子",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C3-R11",
+      "cycle": 26,
+      "columnFromRight": 3,
+      "positionFromTop": 11,
+      "role": "stem",
+      "expected": "己",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C3-R12",
+      "cycle": 26,
+      "columnFromRight": 3,
+      "positionFromTop": 12,
+      "role": "branch",
+      "expected": "丑",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C3-R13",
+      "cycle": 27,
+      "columnFromRight": 3,
+      "positionFromTop": 13,
+      "role": "stem",
+      "expected": "庚",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C3-R14",
+      "cycle": 27,
+      "columnFromRight": 3,
+      "positionFromTop": 14,
+      "role": "branch",
+      "expected": "寅",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C3-R15",
+      "cycle": 28,
+      "columnFromRight": 3,
+      "positionFromTop": 15,
+      "role": "stem",
+      "expected": "辛",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C3-R16",
+      "cycle": 28,
+      "columnFromRight": 3,
+      "positionFromTop": 16,
+      "role": "branch",
+      "expected": "卯",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C3-R17",
+      "cycle": 29,
+      "columnFromRight": 3,
+      "positionFromTop": 17,
+      "role": "stem",
+      "expected": "壬",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C3-R18",
+      "cycle": 29,
+      "columnFromRight": 3,
+      "positionFromTop": 18,
+      "role": "branch",
+      "expected": "辰",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C3-R19",
+      "cycle": 30,
+      "columnFromRight": 3,
+      "positionFromTop": 19,
+      "role": "stem",
+      "expected": "癸",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C3-R20",
+      "cycle": 30,
+      "columnFromRight": 3,
+      "positionFromTop": 20,
+      "role": "branch",
+      "expected": "巳",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C4-R1",
+      "cycle": 31,
+      "columnFromRight": 4,
+      "positionFromTop": 1,
+      "role": "stem",
+      "expected": "甲",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C4-R2",
+      "cycle": 31,
+      "columnFromRight": 4,
+      "positionFromTop": 2,
+      "role": "branch",
+      "expected": "午",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C4-R3",
+      "cycle": 32,
+      "columnFromRight": 4,
+      "positionFromTop": 3,
+      "role": "stem",
+      "expected": "乙",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C4-R4",
+      "cycle": 32,
+      "columnFromRight": 4,
+      "positionFromTop": 4,
+      "role": "branch",
+      "expected": "未",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C4-R5",
+      "cycle": 33,
+      "columnFromRight": 4,
+      "positionFromTop": 5,
+      "role": "stem",
+      "expected": "丙",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C4-R6",
+      "cycle": 33,
+      "columnFromRight": 4,
+      "positionFromTop": 6,
+      "role": "branch",
+      "expected": "申",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C4-R7",
+      "cycle": 34,
+      "columnFromRight": 4,
+      "positionFromTop": 7,
+      "role": "stem",
+      "expected": "丁",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C4-R8",
+      "cycle": 34,
+      "columnFromRight": 4,
+      "positionFromTop": 8,
+      "role": "branch",
+      "expected": "酉",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C4-R9",
+      "cycle": 35,
+      "columnFromRight": 4,
+      "positionFromTop": 9,
+      "role": "stem",
+      "expected": "戊",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C4-R10",
+      "cycle": 35,
+      "columnFromRight": 4,
+      "positionFromTop": 10,
+      "role": "branch",
+      "expected": "戌",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C4-R11",
+      "cycle": 36,
+      "columnFromRight": 4,
+      "positionFromTop": 11,
+      "role": "stem",
+      "expected": "己",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C4-R12",
+      "cycle": 36,
+      "columnFromRight": 4,
+      "positionFromTop": 12,
+      "role": "branch",
+      "expected": "亥",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C4-R13",
+      "cycle": 37,
+      "columnFromRight": 4,
+      "positionFromTop": 13,
+      "role": "stem",
+      "expected": "庚",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C4-R14",
+      "cycle": 37,
+      "columnFromRight": 4,
+      "positionFromTop": 14,
+      "role": "branch",
+      "expected": "子",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C4-R15",
+      "cycle": 38,
+      "columnFromRight": 4,
+      "positionFromTop": 15,
+      "role": "stem",
+      "expected": "辛",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C4-R16",
+      "cycle": 38,
+      "columnFromRight": 4,
+      "positionFromTop": 16,
+      "role": "branch",
+      "expected": "丑",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C4-R17",
+      "cycle": 39,
+      "columnFromRight": 4,
+      "positionFromTop": 17,
+      "role": "stem",
+      "expected": "壬",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C4-R18",
+      "cycle": 39,
+      "columnFromRight": 4,
+      "positionFromTop": 18,
+      "role": "branch",
+      "expected": "寅",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C4-R19",
+      "cycle": 40,
+      "columnFromRight": 4,
+      "positionFromTop": 19,
+      "role": "stem",
+      "expected": "癸",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C4-R20",
+      "cycle": 40,
+      "columnFromRight": 4,
+      "positionFromTop": 20,
+      "role": "branch",
+      "expected": "卯",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C5-R1",
+      "cycle": 41,
+      "columnFromRight": 5,
+      "positionFromTop": 1,
+      "role": "stem",
+      "expected": "甲",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C5-R2",
+      "cycle": 41,
+      "columnFromRight": 5,
+      "positionFromTop": 2,
+      "role": "branch",
+      "expected": "辰",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C5-R3",
+      "cycle": 42,
+      "columnFromRight": 5,
+      "positionFromTop": 3,
+      "role": "stem",
+      "expected": "乙",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C5-R4",
+      "cycle": 42,
+      "columnFromRight": 5,
+      "positionFromTop": 4,
+      "role": "branch",
+      "expected": "巳",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C5-R5",
+      "cycle": 43,
+      "columnFromRight": 5,
+      "positionFromTop": 5,
+      "role": "stem",
+      "expected": "丙",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C5-R6",
+      "cycle": 43,
+      "columnFromRight": 5,
+      "positionFromTop": 6,
+      "role": "branch",
+      "expected": "午",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C5-R7",
+      "cycle": 44,
+      "columnFromRight": 5,
+      "positionFromTop": 7,
+      "role": "stem",
+      "expected": "丁",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C5-R8",
+      "cycle": 44,
+      "columnFromRight": 5,
+      "positionFromTop": 8,
+      "role": "branch",
+      "expected": "未",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C5-R9",
+      "cycle": 45,
+      "columnFromRight": 5,
+      "positionFromTop": 9,
+      "role": "stem",
+      "expected": "戊",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C5-R10",
+      "cycle": 45,
+      "columnFromRight": 5,
+      "positionFromTop": 10,
+      "role": "branch",
+      "expected": "申",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C5-R11",
+      "cycle": 46,
+      "columnFromRight": 5,
+      "positionFromTop": 11,
+      "role": "stem",
+      "expected": "己",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C5-R12",
+      "cycle": 46,
+      "columnFromRight": 5,
+      "positionFromTop": 12,
+      "role": "branch",
+      "expected": "酉",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C5-R13",
+      "cycle": 47,
+      "columnFromRight": 5,
+      "positionFromTop": 13,
+      "role": "stem",
+      "expected": "庚",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C5-R14",
+      "cycle": 47,
+      "columnFromRight": 5,
+      "positionFromTop": 14,
+      "role": "branch",
+      "expected": "戌",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C5-R15",
+      "cycle": 48,
+      "columnFromRight": 5,
+      "positionFromTop": 15,
+      "role": "stem",
+      "expected": "辛",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C5-R16",
+      "cycle": 48,
+      "columnFromRight": 5,
+      "positionFromTop": 16,
+      "role": "branch",
+      "expected": "亥",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C5-R17",
+      "cycle": 49,
+      "columnFromRight": 5,
+      "positionFromTop": 17,
+      "role": "stem",
+      "expected": "壬",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C5-R18",
+      "cycle": 49,
+      "columnFromRight": 5,
+      "positionFromTop": 18,
+      "role": "branch",
+      "expected": "子",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C5-R19",
+      "cycle": 50,
+      "columnFromRight": 5,
+      "positionFromTop": 19,
+      "role": "stem",
+      "expected": "癸",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C5-R20",
+      "cycle": 50,
+      "columnFromRight": 5,
+      "positionFromTop": 20,
+      "role": "branch",
+      "expected": "丑",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C6-R1",
+      "cycle": 51,
+      "columnFromRight": 6,
+      "positionFromTop": 1,
+      "role": "stem",
+      "expected": "甲",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C6-R2",
+      "cycle": 51,
+      "columnFromRight": 6,
+      "positionFromTop": 2,
+      "role": "branch",
+      "expected": "寅",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C6-R3",
+      "cycle": 52,
+      "columnFromRight": 6,
+      "positionFromTop": 3,
+      "role": "stem",
+      "expected": "乙",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C6-R4",
+      "cycle": 52,
+      "columnFromRight": 6,
+      "positionFromTop": 4,
+      "role": "branch",
+      "expected": "卯",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C6-R5",
+      "cycle": 53,
+      "columnFromRight": 6,
+      "positionFromTop": 5,
+      "role": "stem",
+      "expected": "丙",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C6-R6",
+      "cycle": 53,
+      "columnFromRight": 6,
+      "positionFromTop": 6,
+      "role": "branch",
+      "expected": "辰",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C6-R7",
+      "cycle": 54,
+      "columnFromRight": 6,
+      "positionFromTop": 7,
+      "role": "stem",
+      "expected": "丁",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C6-R8",
+      "cycle": 54,
+      "columnFromRight": 6,
+      "positionFromTop": 8,
+      "role": "branch",
+      "expected": "巳",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C6-R9",
+      "cycle": 55,
+      "columnFromRight": 6,
+      "positionFromTop": 9,
+      "role": "stem",
+      "expected": "戊",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C6-R10",
+      "cycle": 55,
+      "columnFromRight": 6,
+      "positionFromTop": 10,
+      "role": "branch",
+      "expected": "午",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C6-R11",
+      "cycle": 56,
+      "columnFromRight": 6,
+      "positionFromTop": 11,
+      "role": "stem",
+      "expected": "己",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C6-R12",
+      "cycle": 56,
+      "columnFromRight": 6,
+      "positionFromTop": 12,
+      "role": "branch",
+      "expected": "未",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C6-R13",
+      "cycle": 57,
+      "columnFromRight": 6,
+      "positionFromTop": 13,
+      "role": "stem",
+      "expected": "庚",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C6-R14",
+      "cycle": 57,
+      "columnFromRight": 6,
+      "positionFromTop": 14,
+      "role": "branch",
+      "expected": "申",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C6-R15",
+      "cycle": 58,
+      "columnFromRight": 6,
+      "positionFromTop": 15,
+      "role": "stem",
+      "expected": "辛",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C6-R16",
+      "cycle": 58,
+      "columnFromRight": 6,
+      "positionFromTop": 16,
+      "role": "branch",
+      "expected": "酉",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C6-R17",
+      "cycle": 59,
+      "columnFromRight": 6,
+      "positionFromTop": 17,
+      "role": "stem",
+      "expected": "壬",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C6-R18",
+      "cycle": 59,
+      "columnFromRight": 6,
+      "positionFromTop": 18,
+      "role": "branch",
+      "expected": "戌",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C6-R19",
+      "cycle": 60,
+      "columnFromRight": 6,
+      "positionFromTop": 19,
+      "role": "stem",
+      "expected": "癸",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    },
+    {
+      "id": "H37986-C6-R20",
+      "cycle": 60,
+      "columnFromRight": 6,
+      "positionFromTop": 20,
+      "role": "branch",
+      "expected": "亥",
+      "shapeStatus": "UNANNOTATED",
+      "imageBBox": null
+    }
+  ]
+}
