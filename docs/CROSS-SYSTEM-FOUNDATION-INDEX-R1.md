@@ -36,6 +36,7 @@
 | 方位与干支主字映射、上下文候选控制 | [3056](../study/SESSION-3056-D8-OBIMD-CHARACTER-MAPPING-AND-CONTEXT-CONTROLS-R1.md) | 26个主字及巳另类的作者映射文字层核验，固定任务导出计数及相邻干支合法性控制；未取得原图骨架或确认性评分 |
 | 辛未新旧历、地方时与换将边界 | [3057](../study/SESSION-3057-D8-XINWEI-NEW-LAW-AND-LOCAL-TIME-CONTROLS-R1.md) | 同年日躔算例、借表节气、月食地方时及单界反例；非原颁历或取将裁定 |
 | 明末新法日躔均数与年根递推 | [3058](../study/SESSION-3058-D8-XINFA-SOLAR-CENTER-AND-ANNUAL-ROOT-CONTROLS-R1.md) | 卷25/26三角公式、数字异读、根数及辛未节气候选；不以模型替代原颁历 |
+| 朔望弦、太阴与太阳入宫的四率插值 | [3059](../study/SESSION-3059-D8-GENGYIN-LUNAR-PHASE-INGRESS-INTERPOLATION-CONTROLS-R1.md) | 七政历法录文、1650年月朔对照、线性插值及角分精度反例；非古历精度实测或月将裁定 |
 
 ## 准入规则
 
