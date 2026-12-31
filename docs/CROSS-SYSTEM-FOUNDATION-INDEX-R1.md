@@ -18,6 +18,7 @@
 | 阴阳五行、干合、配日、化气与日德 | [3037](../study/SESSION-3037-D8-FIVE-PHASE-TYPED-MAPS-AND-LIFT-CONTROLS-R1.md) | 120配对唯一解、32种阴阳提升、配日/化气差异、辰位条件、两步路径信息损失；非自然机制或效验 |
 | 五运六气、纳音、五音十二律及计时相位 | [3038](../study/SESSION-3038-D8-YUNQI-NAYIN-PITCH-PERIOD-CONTROLS-R1.md) | 30态双编码、24年同化原文对照、四年计时恢复60态、岁会反例、律序与音高分层；非医理/气候/预测验证 |
 | 气字原义、候气史与自然季节相位 | [3039](../study/SESSION-3039-D8-QI-PHILOLOGY-OBSERVATION-AND-SEASONAL-PHASE-R1.md) | 气/氣字用与卜辞竞争释读，候气正反史料，24节气的13个赤纬值与变化方向反例；非现代物理气论 |
+| 气、场、弦与经络：竞争机制与可辨识性 | [3040](../study/SESSION-3040-D8-QI-FIELD-AND-LATENT-MECHANISM-CONTROLS-R1.md) | 现代证据分层、共同隐藏态与直接网络同分布反例、四变量协方差乘积约束；未证新场或统一术数机制 |
 
 ## 准入规则
 
