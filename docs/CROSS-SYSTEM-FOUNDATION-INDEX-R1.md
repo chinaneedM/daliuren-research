@@ -30,6 +30,7 @@
 | 东南西北字形来源与史前星象方向检验 | [3050](../study/SESSION-3050-D8-DIRECTION-GLYPH-COMPETING-HYPOTHESES-AND-SOUTH-SKY-PILOT-R1.md) | 方位认知/字义/字形分离；参宿七星长期岁差试验，前5000年冬至南方相容但非独有；未做盲配 |
 | 方位构形候选的全天恒星背景与四方同刻 | [3051](../study/SESSION-3051-D8-PINNED-STAR-CATALOG-AND-FOUR-DIRECTION-BACKGROUND-CONTROLS-R1.md) | 固定9096/5044条目录及星名，17历元全天背景与四组同刻方向测试；几何相容非造字年代或形似证据 |
 | 史前北天极、造父天津与银河四立假说 | [3052](../study/SESSION-3052-D8-PREHISTORIC-POLE-STARS-GALACTIC-SEASONAL-GEOMETRY-R1.md) | 21000/18000年前星群近极相容；全银河平面/局部形态分层、纬度及季节几何反例；与文字考古年代独立 |
+| 十二支黄道分区、午夜对日点与年代辨识 | [3053](../study/SESSION-3053-D8-TWELVE-SECTORS-AND-PREHISTORIC-AGE-CONTROLS-R1.md) | 八历元、十二星区、亮星身份重叠、月建/月将异参照；银河局部切线反例。未开展字形评分或证实造字 |
 
 ## 准入规则
 
