@@ -14,6 +14,7 @@
 | 八阶幻圆、64卦 | [梅花B1039](https://github.com/chinaneedM/meihua-yishu-research/blob/240aca7176795b65730dea9bcbae31adbe4a3e6e/docs/batches/B1039-EIGHTH-ORDER-MAGIC-CIRCLE-AND-NINE-PALACE-AUDIT.md) | 16条路径和252、爻位置换反例，独立图式 |
 | 历史命身宫及古今算法 | [天问15AU](https://github.com/chinaneedM/ziwei-bazi-model/blob/41d1f1e3a59af11d70262716b0231635564cbacf/docs/research/TIANWEN-15AU-YUANHAI1600-XUDAOZANG1607-CROSS-SYSTEM-ANMING-MECHANICAL-BRIDGE-R1.md) | 有限子函数、身宫及文献家族分离 |
 | 面相区域、命宫、十二宫 | [札记048](https://github.com/chinaneedM/mianxiang-research/blob/c3d6f46c906c0239698b600e7948457ff679cf58/research/RESEARCH-NOTE-048-1587-CHARTS-AGE-AND-PALACES.md)、[札记092](https://github.com/chinaneedM/mianxiang-research/blob/c3d6f46c906c0239698b600e7948457ff679cf58/research/RESEARCH-NOTE-092-GONGDU-24-27-12-REGION-SCHEME-CROSSWALK.md) | 历史篇序/部位/年龄索引与异文独立；无现代个人推断 |
+| 五虎遁、五鼠遁、五子元遁与旬遁 | [3036](../study/SESSION-3036-D8-NESTED-SEXAGENARY-COUNTERS-AND-DUNGAN-CONTROLS-R1.md) | 嵌套计数、逆解条件、旬遁差异与60/24联合编码反例；不裁日界或效验 |
 
 ## 准入规则
 
