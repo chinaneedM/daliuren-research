@@ -26,6 +26,7 @@
 | 196金火交会、天关与分野 | [3046](../study/SESSION-3046-D8-VENUS-MARS-196-TIANGUAN-FENYE-CONTROLS-R1.md) | 两年近距、守星阈值、星官与分野异说；天象不等于政治预测证据 |
 | 217年四星相追与221年火木近距 | [3047](../study/SESSION-3047-D8-SHU-217-FOUR-PLANETS-AND-COMPETING-READINGS-R1.md) | 历史文本分句、四星/五星跨度、可见性和宿区条件；八组历史天象第一遍复算索引与未决证据 |
 | 古代观象的历史尺度与视觉语义 | [3048](../study/SESSION-3048-D8-HISTORICAL-OBSERVATION-SEMANTIC-SCALE-CORRECTION-R1.md) | 区分现代计算精度、古代观测精度、历时动态、形象语词及原典条件；回溯校正既有天象解释，保留原计算 |
+| 历史观象尺度与217年相追动态 | [3049](../study/SESSION-3049-D8-HISTORICAL-FOLLOWING-SCALE-AND-DYNAMIC-CONTROLS-R1.md) | 15°/30°学者异说、同舍与度量分别定义；217三颗行星70个日间比较同趋木星，观测窗口独立；不以现代尺度否定古义 |
 
 ## 准入规则
 
