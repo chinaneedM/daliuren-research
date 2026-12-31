@@ -24,6 +24,7 @@
 | 历史天象、实际可见性与文学分野 | [3044](../study/SESSION-3044-D8-CHIBI-MOON-1082-AND-XULIANG-NUMBERING-CONTROLS-R1.md) | 儒略/格里历、站心/地心、宿带/星官及三条星序反例；不以文学赋义替代天文位置 |
 | 195王立星占：银河、天津与北河的对象和阈值 | [3045](../study/SESSION-3045-D8-WANGLI-195-TIANJIN-BEIHE-SCOPE-CONTROLS-R1.md) | 194–195年星历复算，牛宿边界、星官/银河、守星时长及事应史料分层；不证现实预测 |
 | 196金火交会、天关与分野 | [3046](../study/SESSION-3046-D8-VENUS-MARS-196-TIANGUAN-FENYE-CONTROLS-R1.md) | 两年近距、守星阈值、星官与分野异说；天象不等于政治预测证据 |
+| 217年四星相追与221年火木近距 | [3047](../study/SESSION-3047-D8-SHU-217-FOUR-PLANETS-AND-COMPETING-READINGS-R1.md) | 历史文本分句、四星/五星跨度、可见性和宿区条件；八组历史天象第一遍复算索引与未决证据 |
 
 ## 准入规则
 
