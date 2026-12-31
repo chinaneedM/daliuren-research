@@ -16,6 +16,7 @@
 | 面相区域、命宫、十二宫 | [札记048](https://github.com/chinaneedM/mianxiang-research/blob/c3d6f46c906c0239698b600e7948457ff679cf58/research/RESEARCH-NOTE-048-1587-CHARTS-AGE-AND-PALACES.md)、[札记092](https://github.com/chinaneedM/mianxiang-research/blob/c3d6f46c906c0239698b600e7948457ff679cf58/research/RESEARCH-NOTE-092-GONGDU-24-27-12-REGION-SCHEME-CROSSWALK.md) | 历史篇序/部位/年龄索引与异文独立；无现代个人推断 |
 | 五虎遁、五鼠遁、五子元遁与旬遁 | [3036](../study/SESSION-3036-D8-NESTED-SEXAGENARY-COUNTERS-AND-DUNGAN-CONTROLS-R1.md) | 嵌套计数、逆解条件、旬遁差异与60/24联合编码反例；不裁日界或效验 |
 | 阴阳五行、干合、配日、化气与日德 | [3037](../study/SESSION-3037-D8-FIVE-PHASE-TYPED-MAPS-AND-LIFT-CONTROLS-R1.md) | 120配对唯一解、32种阴阳提升、配日/化气差异、辰位条件、两步路径信息损失；非自然机制或效验 |
+| 五运六气、纳音、五音十二律及计时相位 | [3038](../study/SESSION-3038-D8-YUNQI-NAYIN-PITCH-PERIOD-CONTROLS-R1.md) | 30态双编码、24年同化原文对照、四年计时恢复60态、岁会反例、律序与音高分层；非医理/气候/预测验证 |
 
 ## 准入规则
 
