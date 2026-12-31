@@ -31,6 +31,7 @@
 | 方位构形候选的全天恒星背景与四方同刻 | [3051](../study/SESSION-3051-D8-PINNED-STAR-CATALOG-AND-FOUR-DIRECTION-BACKGROUND-CONTROLS-R1.md) | 固定9096/5044条目录及星名，17历元全天背景与四组同刻方向测试；几何相容非造字年代或形似证据 |
 | 史前北天极、造父天津与银河四立假说 | [3052](../study/SESSION-3052-D8-PREHISTORIC-POLE-STARS-GALACTIC-SEASONAL-GEOMETRY-R1.md) | 21000/18000年前星群近极相容；全银河平面/局部形态分层、纬度及季节几何反例；与文字考古年代独立 |
 | 十二支黄道分区、午夜对日点与年代辨识 | [3053](../study/SESSION-3053-D8-TWELVE-SECTORS-AND-PREHISTORIC-AGE-CONTROLS-R1.md) | 八历元、十二星区、亮星身份重叠、月建/月将异参照；银河局部切线反例。未开展字形评分或证实造字 |
+| 商代干支表字形取样与黄道星区相位反控制 | [3054](../study/SESSION-3054-D8-ORACLE-TABLE-PROVENANCE-AND-SECTOR-PHASE-CONTROLS-R1.md) | 合37986释文60位、子巳标注差异、原拓/摹本/缀合去重；8历元24相位控制，非构形匹配或史前定年 |
 
 ## 准入规则
 
