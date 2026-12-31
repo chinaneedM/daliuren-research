@@ -21,6 +21,7 @@
 | 气、场、弦与经络：竞争机制与可辨识性 | [3040](../study/SESSION-3040-D8-QI-FIELD-AND-LATENT-MECHANISM-CONTROLS-R1.md) | 现代证据分层、共同隐藏态与直接网络同分布反例、四变量协方差乘积约束；未证新场或统一术数机制 |
 | 南斗观测反例、四课信息恢复与语义边界 | [3041](../study/SESSION-3041-D8-MARS-SOUTHERN-DIPPER-250-CHRONOLOGY-CONTROLS-R1.md)、[3042](../study/SESSION-3042-D8-FOUR-LESSON-OBSERVATION-RECOVERY-LIMITS-R1.md) | A07实算、魁星序/吴历差、四课上神碰撞及独立标签的逆解条件；非事应效验 |
 | 710五星会聚、可见窗口与积尸气 | [3043](../study/SESSION-3043-D8-FIVE-PLANETS-710-TWILIGHT-AND-JISHIQI-CONTROLS-R1.md) | 黄经与球面近距分离、暮光限制、星团观测义与占义分层；史志未记不证删史或效验 |
+| 历史天象、实际可见性与文学分野 | [3044](../study/SESSION-3044-D8-CHIBI-MOON-1082-AND-XULIANG-NUMBERING-CONTROLS-R1.md) | 儒略/格里历、站心/地心、宿带/星官及三条星序反例；不以文学赋义替代天文位置 |
 
 ## 准入规则
 
