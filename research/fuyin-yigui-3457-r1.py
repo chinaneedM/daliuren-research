@@ -35,6 +35,10 @@ def sexagenary_cycle():
 
 
 def yi_sequence(day):
+    # Six-Yi overcoming Fuyin path cross-checked against
+    # Daqianjuan 7: initial stem-home 辰; middle is day branch;
+    # if that branch self-punishes, terminate by its clash, otherwise
+    # terminate by its directed punishment target.
     first = HOMES[day[0]]  # 乙寄辰；乙木克辰土
     middle = day[1]
     last = OPPOSITE[middle] if middle in SELF_PUNISH else PUNISH[middle]
