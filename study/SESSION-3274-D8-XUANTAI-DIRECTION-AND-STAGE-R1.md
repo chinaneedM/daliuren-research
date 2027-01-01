@@ -34,3 +34,5 @@
 甲寅日寅时巳将，第二、四课申受巳克。正月丙申日申时，按亥将顺三，第一课申受丙克。后一例观月经诗句的寅亥次序，依小注明说初申、中亥、末寅。六表两键均申亥寅，地座巳申亥。甲寅四上巳申巳申，按 A 夜将阴蛇阴蛇，通行图右起相合。丙申四上申亥亥寅。
 
 [《直指》两日第十局 L11049–11053、7402–7406](https://libokang.com/zh-hans/classics/liuren/the-imperially-authorised-direct-pointers-to-liuren/)。甲寅末寅为禄，丙申末寅生干，虽同一串金生水、水生木，最后对日干关系不同。丙申初申又坐空巳，甲寅三处全实。不要把同传同座进一步当成同课。
+
+本篇与[3192](SESSION-3192-D8-BIFA-19-TAI-AND-SEAT-STAGES-R1.md)的共用结果及新增检验，见[3277 复核](SESSION-3277-D8-MENG-RECONCILIATION-R1.md)。

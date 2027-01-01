@@ -27,3 +27,5 @@ S 表顺串 35，有 27 键坐长生，另外六甲伏吟取寅巳申、壬寅�
 | 乙未三 | 丑辰未 | 衰 |
 
 [《直指》甲寅七 L11005–11007](https://libokang.com/zh-hans/classics/liuren/the-imperially-authorised-direct-pointers-to-liuren/)并列反吟、元胎。六表寅申寅，虽仅两种支，三处均为孟。若一开始就要求各异，会漏去这一明证。另一方面《粹言》限定孟神相加，不能用宽式名称反过来取消限定。
+
+本篇与[3192](SESSION-3192-D8-BIFA-19-TAI-AND-SEAT-STAGES-R1.md)的共用结果及新增检验，见[3277 复核](SESSION-3277-D8-MENG-RECONCILIATION-R1.md)。
