@@ -1,0 +1,648 @@
+{
+  "base": "寅子",
+  "up": "午戌辰申",
+  "tables": {
+    "K": "辰申子",
+    "T": "辰申子",
+    "D": "辰申子",
+    "F": "辰申子",
+    "S": "辰申子",
+    "Y": "辰申子"
+  },
+  "readings": {
+    "子寅": {
+      "above": "辰午",
+      "lowerHits": true,
+      "upperHits": false,
+      "lowVsCourse": false,
+      "fromAbove": false
+    },
+    "辰午": {
+      "above": "申戌",
+      "lowerHits": false,
+      "upperHits": false,
+      "lowVsCourse": false,
+      "fromAbove": false
+    },
+    "午辰": {
+      "above": "戌申",
+      "lowerHits": false,
+      "upperHits": false,
+      "lowVsCourse": false,
+      "fromAbove": false
+    },
+    "寅子": {
+      "above": "午辰",
+      "lowerHits": true,
+      "upperHits": false,
+      "lowVsCourse": true,
+      "fromAbove": false
+    }
+  },
+  "ages": {
+    "fixed": {
+      "0": {
+        "born": "庚寅甲午",
+        "matches": true,
+        "asLives": false
+      },
+      "1": {
+        "born": "辛卯乙未",
+        "matches": true,
+        "asLives": false
+      },
+      "2": {
+        "born": "壬辰丙申",
+        "matches": true,
+        "asLives": false
+      },
+      "3": {
+        "born": "癸巳丁酉",
+        "matches": true,
+        "asLives": false
+      },
+      "4": {
+        "born": "甲午戊戌",
+        "matches": true,
+        "asLives": false
+      },
+      "5": {
+        "born": "乙未己亥",
+        "matches": true,
+        "asLives": false
+      },
+      "6": {
+        "born": "丙申庚子",
+        "matches": true,
+        "asLives": false
+      },
+      "7": {
+        "born": "丁酉辛丑",
+        "matches": true,
+        "asLives": false
+      },
+      "8": {
+        "born": "戊戌壬寅",
+        "matches": true,
+        "asLives": false
+      },
+      "9": {
+        "born": "己亥癸卯",
+        "matches": true,
+        "asLives": false
+      },
+      "10": {
+        "born": "庚子甲辰",
+        "matches": true,
+        "asLives": false
+      },
+      "11": {
+        "born": "辛丑乙巳",
+        "matches": true,
+        "asLives": false
+      },
+      "12": {
+        "born": "壬寅丙午",
+        "matches": true,
+        "asLives": false
+      },
+      "13": {
+        "born": "癸卯丁未",
+        "matches": true,
+        "asLives": false
+      },
+      "14": {
+        "born": "甲辰戊申",
+        "matches": true,
+        "asLives": false
+      },
+      "15": {
+        "born": "乙巳己酉",
+        "matches": true,
+        "asLives": false
+      },
+      "16": {
+        "born": "丙午庚戌",
+        "matches": true,
+        "asLives": false
+      },
+      "17": {
+        "born": "丁未辛亥",
+        "matches": true,
+        "asLives": false
+      },
+      "18": {
+        "born": "戊申壬子",
+        "matches": true,
+        "asLives": false
+      },
+      "19": {
+        "born": "己酉癸丑",
+        "matches": true,
+        "asLives": false
+      },
+      "20": {
+        "born": "庚戌甲寅",
+        "matches": true,
+        "asLives": false
+      },
+      "21": {
+        "born": "辛亥乙卯",
+        "matches": true,
+        "asLives": false
+      },
+      "22": {
+        "born": "壬子丙辰",
+        "matches": true,
+        "asLives": false
+      },
+      "23": {
+        "born": "癸丑丁巳",
+        "matches": true,
+        "asLives": false
+      },
+      "24": {
+        "born": "甲寅戊午",
+        "matches": true,
+        "asLives": false
+      },
+      "25": {
+        "born": "乙卯己未",
+        "matches": true,
+        "asLives": false
+      },
+      "26": {
+        "born": "丙辰庚申",
+        "matches": true,
+        "asLives": false
+      },
+      "27": {
+        "born": "丁巳辛酉",
+        "matches": true,
+        "asLives": false
+      },
+      "28": {
+        "born": "戊午壬戌",
+        "matches": true,
+        "asLives": false
+      },
+      "29": {
+        "born": "己未癸亥",
+        "matches": true,
+        "asLives": false
+      },
+      "30": {
+        "born": "庚申甲子",
+        "matches": true,
+        "asLives": false
+      },
+      "31": {
+        "born": "辛酉乙丑",
+        "matches": true,
+        "asLives": false
+      },
+      "32": {
+        "born": "壬戌丙寅",
+        "matches": true,
+        "asLives": false
+      },
+      "33": {
+        "born": "癸亥丁卯",
+        "matches": true,
+        "asLives": false
+      },
+      "34": {
+        "born": "甲子戊辰",
+        "matches": true,
+        "asLives": false
+      },
+      "35": {
+        "born": "乙丑己巳",
+        "matches": true,
+        "asLives": false
+      },
+      "36": {
+        "born": "丙寅庚午",
+        "matches": true,
+        "asLives": false
+      },
+      "37": {
+        "born": "丁卯辛未",
+        "matches": true,
+        "asLives": false
+      },
+      "38": {
+        "born": "戊辰壬申",
+        "matches": true,
+        "asLives": false
+      },
+      "39": {
+        "born": "己巳癸酉",
+        "matches": true,
+        "asLives": false
+      },
+      "40": {
+        "born": "庚午甲戌",
+        "matches": true,
+        "asLives": false
+      },
+      "41": {
+        "born": "辛未乙亥",
+        "matches": true,
+        "asLives": false
+      },
+      "42": {
+        "born": "壬申丙子",
+        "matches": true,
+        "asLives": false
+      },
+      "43": {
+        "born": "癸酉丁丑",
+        "matches": true,
+        "asLives": false
+      },
+      "44": {
+        "born": "甲戌戊寅",
+        "matches": true,
+        "asLives": false
+      },
+      "45": {
+        "born": "乙亥己卯",
+        "matches": true,
+        "asLives": false
+      },
+      "46": {
+        "born": "丙子庚辰",
+        "matches": true,
+        "asLives": false
+      },
+      "47": {
+        "born": "丁丑辛巳",
+        "matches": true,
+        "asLives": false
+      },
+      "48": {
+        "born": "戊寅壬午",
+        "matches": true,
+        "asLives": false
+      },
+      "49": {
+        "born": "己卯癸未",
+        "matches": true,
+        "asLives": false
+      },
+      "50": {
+        "born": "庚辰甲申",
+        "matches": true,
+        "asLives": false
+      },
+      "51": {
+        "born": "辛巳乙酉",
+        "matches": true,
+        "asLives": false
+      },
+      "52": {
+        "born": "壬午丙戌",
+        "matches": true,
+        "asLives": false
+      },
+      "53": {
+        "born": "癸未丁亥",
+        "matches": true,
+        "asLives": false
+      },
+      "54": {
+        "born": "甲申戊子",
+        "matches": true,
+        "asLives": false
+      },
+      "55": {
+        "born": "乙酉己丑",
+        "matches": true,
+        "asLives": false
+      },
+      "56": {
+        "born": "丙戌庚寅",
+        "matches": true,
+        "asLives": false
+      },
+      "57": {
+        "born": "丁亥辛卯",
+        "matches": true,
+        "asLives": false
+      },
+      "58": {
+        "born": "戊子壬辰",
+        "matches": true,
+        "asLives": false
+      },
+      "59": {
+        "born": "己丑癸巳",
+        "matches": true,
+        "asLives": false
+      }
+    },
+    "xun": {
+      "0": {
+        "born": "庚寅甲午",
+        "matches": false,
+        "asLives": false
+      },
+      "1": {
+        "born": "辛卯乙未",
+        "matches": false,
+        "asLives": false
+      },
+      "2": {
+        "born": "壬辰丙申",
+        "matches": false,
+        "asLives": false
+      },
+      "3": {
+        "born": "癸巳丁酉",
+        "matches": false,
+        "asLives": false
+      },
+      "4": {
+        "born": "甲午戊戌",
+        "matches": false,
+        "asLives": false
+      },
+      "5": {
+        "born": "乙未己亥",
+        "matches": false,
+        "asLives": false
+      },
+      "6": {
+        "born": "丙申庚子",
+        "matches": false,
+        "asLives": false
+      },
+      "7": {
+        "born": "丁酉辛丑",
+        "matches": false,
+        "asLives": false
+      },
+      "8": {
+        "born": "戊戌壬寅",
+        "matches": false,
+        "asLives": false
+      },
+      "9": {
+        "born": "己亥癸卯",
+        "matches": false,
+        "asLives": false
+      },
+      "10": {
+        "born": "庚子甲辰",
+        "matches": false,
+        "asLives": false
+      },
+      "11": {
+        "born": "辛丑乙巳",
+        "matches": false,
+        "asLives": false
+      },
+      "12": {
+        "born": "壬寅丙午",
+        "matches": false,
+        "asLives": false
+      },
+      "13": {
+        "born": "癸卯丁未",
+        "matches": false,
+        "asLives": false
+      },
+      "14": {
+        "born": "甲辰戊申",
+        "matches": false,
+        "asLives": false
+      },
+      "15": {
+        "born": "乙巳己酉",
+        "matches": false,
+        "asLives": false
+      },
+      "16": {
+        "born": "丙午庚戌",
+        "matches": false,
+        "asLives": false
+      },
+      "17": {
+        "born": "丁未辛亥",
+        "matches": false,
+        "asLives": false
+      },
+      "18": {
+        "born": "戊申壬子",
+        "matches": false,
+        "asLives": false
+      },
+      "19": {
+        "born": "己酉癸丑",
+        "matches": false,
+        "asLives": false
+      },
+      "20": {
+        "born": "庚戌甲寅",
+        "matches": false,
+        "asLives": false
+      },
+      "21": {
+        "born": "辛亥乙卯",
+        "matches": false,
+        "asLives": false
+      },
+      "22": {
+        "born": "壬子丙辰",
+        "matches": false,
+        "asLives": false
+      },
+      "23": {
+        "born": "癸丑丁巳",
+        "matches": false,
+        "asLives": false
+      },
+      "24": {
+        "born": "甲寅戊午",
+        "matches": false,
+        "asLives": false
+      },
+      "25": {
+        "born": "乙卯己未",
+        "matches": false,
+        "asLives": false
+      },
+      "26": {
+        "born": "丙辰庚申",
+        "matches": false,
+        "asLives": false
+      },
+      "27": {
+        "born": "丁巳辛酉",
+        "matches": false,
+        "asLives": false
+      },
+      "28": {
+        "born": "戊午壬戌",
+        "matches": false,
+        "asLives": false
+      },
+      "29": {
+        "born": "己未癸亥",
+        "matches": false,
+        "asLives": false
+      },
+      "30": {
+        "born": "庚申甲子",
+        "matches": false,
+        "asLives": false
+      },
+      "31": {
+        "born": "辛酉乙丑",
+        "matches": false,
+        "asLives": false
+      },
+      "32": {
+        "born": "壬戌丙寅",
+        "matches": false,
+        "asLives": false
+      },
+      "33": {
+        "born": "癸亥丁卯",
+        "matches": false,
+        "asLives": false
+      },
+      "34": {
+        "born": "甲子戊辰",
+        "matches": true,
+        "asLives": false
+      },
+      "35": {
+        "born": "乙丑己巳",
+        "matches": true,
+        "asLives": false
+      },
+      "36": {
+        "born": "丙寅庚午",
+        "matches": true,
+        "asLives": false
+      },
+      "37": {
+        "born": "丁卯辛未",
+        "matches": true,
+        "asLives": false
+      },
+      "38": {
+        "born": "戊辰壬申",
+        "matches": true,
+        "asLives": false
+      },
+      "39": {
+        "born": "己巳癸酉",
+        "matches": true,
+        "asLives": false
+      },
+      "40": {
+        "born": "庚午甲戌",
+        "matches": false,
+        "asLives": false
+      },
+      "41": {
+        "born": "辛未乙亥",
+        "matches": false,
+        "asLives": false
+      },
+      "42": {
+        "born": "壬申丙子",
+        "matches": false,
+        "asLives": false
+      },
+      "43": {
+        "born": "癸酉丁丑",
+        "matches": false,
+        "asLives": false
+      },
+      "44": {
+        "born": "甲戌戊寅",
+        "matches": false,
+        "asLives": false
+      },
+      "45": {
+        "born": "乙亥己卯",
+        "matches": false,
+        "asLives": false
+      },
+      "46": {
+        "born": "丙子庚辰",
+        "matches": false,
+        "asLives": false
+      },
+      "47": {
+        "born": "丁丑辛巳",
+        "matches": false,
+        "asLives": false
+      },
+      "48": {
+        "born": "戊寅壬午",
+        "matches": false,
+        "asLives": false
+      },
+      "49": {
+        "born": "己卯癸未",
+        "matches": false,
+        "asLives": false
+      },
+      "50": {
+        "born": "庚辰甲申",
+        "matches": false,
+        "asLives": false
+      },
+      "51": {
+        "born": "辛巳乙酉",
+        "matches": false,
+        "asLives": false
+      },
+      "52": {
+        "born": "壬午丙戌",
+        "matches": false,
+        "asLives": false
+      },
+      "53": {
+        "born": "癸未丁亥",
+        "matches": false,
+        "asLives": false
+      },
+      "54": {
+        "born": "甲申戊子",
+        "matches": false,
+        "asLives": false
+      },
+      "55": {
+        "born": "乙酉己丑",
+        "matches": false,
+        "asLives": false
+      },
+      "56": {
+        "born": "丙戌庚寅",
+        "matches": false,
+        "asLives": false
+      },
+      "57": {
+        "born": "丁亥辛卯",
+        "matches": false,
+        "asLives": false
+      },
+      "58": {
+        "born": "戊子壬辰",
+        "matches": false,
+        "asLives": false
+      },
+      "59": {
+        "born": "己丑癸巳",
+        "matches": false,
+        "asLives": false
+      }
+    }
+  }
+}
