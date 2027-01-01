@@ -1,0 +1,78 @@
+{
+  "cases": {
+    "甲己": {
+      "upper": "甲",
+      "lower": "己",
+      "home": "戊",
+      "dominance": "克",
+      "returning": "六月",
+      "example": "果青",
+      "partner": "木",
+      "own": "土",
+      "transformation": "土",
+      "equals": false
+    },
+    "乙庚": {
+      "upper": "庚",
+      "lower": "乙",
+      "home": "甲",
+      "dominance": "克",
+      "returning": "春",
+      "example": "花白",
+      "partner": "金",
+      "own": "木",
+      "transformation": "金",
+      "equals": true
+    },
+    "丙辛": {
+      "upper": "丙",
+      "lower": "辛",
+      "home": "庚",
+      "dominance": "克",
+      "returning": "秋",
+      "example": "枣叶赤",
+      "partner": "火",
+      "own": "金",
+      "transformation": "水",
+      "equals": false
+    },
+    "丁壬": {
+      "upper": "壬",
+      "lower": "丁",
+      "home": "丙",
+      "dominance": "克",
+      "returning": "夏",
+      "example": "桑紫",
+      "partner": "水",
+      "own": "火",
+      "transformation": "木",
+      "equals": false
+    },
+    "戊癸": {
+      "upper": "戊",
+      "lower": "癸",
+      "home": "壬",
+      "dominance": "克",
+      "returning": "立冬",
+      "example": "草黄",
+      "partner": "土",
+      "own": "水",
+      "transformation": "火",
+      "equals": false
+    }
+  },
+  "by_hits": {
+    "0": 44,
+    "1": 45,
+    "2": 20,
+    "3": 10,
+    "5": 1
+  },
+  "every_target": [
+    "庚壬甲丙戊"
+  ],
+  "either_way": [
+    "戊庚壬甲丙",
+    "庚壬甲丙戊"
+  ]
+}
