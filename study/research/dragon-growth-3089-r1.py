@@ -27,5 +27,10 @@ def audit():
     return out
 
 
+def branch_feeding():
+    return {k+h:xy[1] for k,xy,_ in S['plates']() for i,h in enumerate('昼夜')
+            if T['mount'](k,i,'A','青')[0]==xy[1] and S['feeds'](xy[1],k[1])}
+
+
 if __name__=='__main__':
     print(json.dumps(audit(),ensure_ascii=False,indent=2))

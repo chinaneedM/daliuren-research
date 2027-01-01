@@ -44,11 +44,22 @@ class TigerDragon(unittest.TestCase):
             self.assertEqual(len(marked),10 if n in 'KSY' else 11)
             self.assertEqual(set(H['EX'])-marked,{'甲寅11'} if n=='K' else set())
 
+    def test_profile_order(self):
+        self.assertEqual(T['L']['PROFILES']['C'],'未丑 申子 酉亥 亥酉 丑未 子申 丑未 寅午 卯巳 巳卯')
+        support=D['branch_feeding']()
+        self.assertEqual(len(support),23)
+        self.assertEqual({k for k,v in support.items() if k[1]=='辰' and v=='午'},
+                         {g+'辰11昼' for g in '甲丙戊庚'})
+        self.assertEqual({k for k,v in self.d['A'].items() if v['relation']=='生' and v['z']=='午'},
+                         {'戊'+b+'12昼' for b in '子寅辰午申戌'})
+
     def test_dragon(self):
         for p,t in self.d.items():
             self.assertEqual(len(t),132)
-            self.assertEqual(sum(v['match'] for v in t.values()),12 if p=='B' else 24)
-            if p=='B':
+            self.assertEqual(sum(v['match'] for v in t.values()),dict(A=24,B=12,C=18)[p])
+            if p=='C':
+                self.assertEqual({k[0] for k,v in t.items() if v['match']},set('丁戊己'))
+            if p!='A':
                 continue
             self.assertEqual({k for k,v in t.items() if v['match'] and v['empty']},
                              {'戊寅10昼','己亥3昼','丙午4夜','丁未6夜'})
