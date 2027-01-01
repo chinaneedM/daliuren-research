@@ -1,0 +1,772 @@
+{
+  "cross": {
+    "戊辰12": "午巳",
+    "庚午6": "卯丑",
+    "癸酉1": "丑酉",
+    "丙子10": "申卯",
+    "庚辰4": "巳丑",
+    "辛巳8": "卯戌",
+    "壬午10": "寅酉",
+    "乙酉10": "未子",
+    "辛卯12": "亥辰",
+    "丁酉7": "丑卯",
+    "庚子12": "酉丑",
+    "丙午4": "寅卯",
+    "己酉4": "辰午",
+    "庚戌4": "巳未",
+    "辛亥2": "酉戌",
+    "壬子4": "申酉",
+    "甲寅3": "子子",
+    "甲寅4": "亥亥",
+    "乙卯5": "子亥",
+    "己未2": "午午",
+    "己未3": "巳巳",
+    "庚申2": "未未",
+    "庚申5": "辰辰",
+    "庚申8": "丑丑",
+    "庚申11": "戌戌"
+  },
+  "own": {
+    "甲子4": "亥酉",
+    "丙寅3": "卯子",
+    "丙寅4": "寅亥",
+    "丁卯5": "卯亥",
+    "戊辰12": "午巳",
+    "己巳3": "巳卯",
+    "庚午5": "辰寅",
+    "癸酉6": "申辰",
+    "丙子4": "寅酉",
+    "庚辰11": "戌午",
+    "辛巳4": "未寅",
+    "壬午4": "申卯",
+    "乙酉6": "亥辰",
+    "辛卯4": "未子",
+    "甲午4": "亥卯",
+    "丁酉6": "寅辰",
+    "己亥3": "巳酉",
+    "庚子5": "辰申",
+    "壬寅3": "酉子",
+    "壬寅4": "申亥",
+    "癸卯5": "酉亥",
+    "丙午4": "寅卯",
+    "己酉3": "巳未",
+    "庚戌5": "辰午",
+    "辛亥4": "未申",
+    "壬子4": "申酉",
+    "甲寅3": "子子",
+    "甲寅4": "亥亥",
+    "乙卯5": "子亥",
+    "己未2": "午午",
+    "己未3": "巳巳",
+    "庚申2": "未未",
+    "庚申5": "辰辰",
+    "庚申8": "丑丑",
+    "庚申11": "戌戌"
+  },
+  "both": [
+    "丙午4",
+    "乙卯5",
+    "壬子4",
+    "己未2",
+    "己未3",
+    "庚申11",
+    "庚申2",
+    "庚申5",
+    "庚申8",
+    "戊辰12",
+    "甲寅3",
+    "甲寅4"
+  ],
+  "free": {
+    "甲子3": "子戌",
+    "丙寅4": "寅亥",
+    "丁卯5": "卯亥",
+    "己巳3": "巳卯",
+    "辛未4": "未辰",
+    "壬申4": "申巳",
+    "癸酉5": "酉巳",
+    "乙亥6": "亥午",
+    "庚辰5": "辰子",
+    "辛丑10": "丑辰",
+    "庚戌11": "戌子",
+    "戊午12": "午未"
+  },
+  "extra_free": [
+    "辛丑10",
+    "庚戌11"
+  ],
+  "details": {
+    "丙寅卯子": {
+      "key": "丙寅3",
+      "tops": "卯子",
+      "void": "戌亥",
+      "kind": "own",
+      "cells": {
+        "X干": {
+          "relation": "生",
+          "stage": "败",
+          "fire_earth": "败",
+          "empty": false
+        },
+        "X支": {
+          "relation": "同",
+          "stage": "旺",
+          "fire_earth": "旺",
+          "empty": false
+        },
+        "Y干": {
+          "relation": "克",
+          "stage": "胎",
+          "fire_earth": "胎",
+          "empty": false
+        },
+        "Y支": {
+          "relation": "生",
+          "stage": "败",
+          "fire_earth": "败",
+          "empty": false
+        }
+      }
+    },
+    "丙寅寅": {
+      "key": "丙寅4",
+      "tops": "寅亥",
+      "void": "戌亥",
+      "kind": "own",
+      "cells": {
+        "X干": {
+          "relation": "生",
+          "stage": "生",
+          "fire_earth": "生",
+          "empty": false
+        },
+        "X支": {
+          "relation": "同",
+          "stage": "官",
+          "fire_earth": "官",
+          "empty": false
+        },
+        "Y干": {
+          "relation": "克",
+          "stage": "绝",
+          "fire_earth": "绝",
+          "empty": true
+        },
+        "Y支": {
+          "relation": "生",
+          "stage": "生",
+          "fire_earth": "生",
+          "empty": true
+        }
+      }
+    },
+    "丁卯卯亥": {
+      "key": "丁卯5",
+      "tops": "卯亥",
+      "void": "戌亥",
+      "kind": "own",
+      "cells": {
+        "X干": {
+          "relation": "生",
+          "stage": "败",
+          "fire_earth": "败",
+          "empty": false
+        },
+        "X支": {
+          "relation": "同",
+          "stage": "旺",
+          "fire_earth": "旺",
+          "empty": false
+        },
+        "Y干": {
+          "relation": "克",
+          "stage": "绝",
+          "fire_earth": "绝",
+          "empty": true
+        },
+        "Y支": {
+          "relation": "生",
+          "stage": "生",
+          "fire_earth": "生",
+          "empty": true
+        }
+      }
+    },
+    "己巳巳卯": {
+      "key": "己巳3",
+      "tops": "巳卯",
+      "void": "戌亥",
+      "kind": "own",
+      "cells": {
+        "X干": {
+          "relation": "生",
+          "stage": "绝",
+          "fire_earth": "官",
+          "empty": false
+        },
+        "X支": {
+          "relation": "同",
+          "stage": "官",
+          "fire_earth": "官",
+          "empty": false
+        },
+        "Y干": {
+          "relation": "克",
+          "stage": "死",
+          "fire_earth": "败",
+          "empty": false
+        },
+        "Y支": {
+          "relation": "生",
+          "stage": "败",
+          "fire_earth": "败",
+          "empty": false
+        }
+      }
+    },
+    "庚午辰": {
+      "key": "庚午5",
+      "tops": "辰寅",
+      "void": "戌亥",
+      "kind": "own",
+      "cells": {
+        "X干": {
+          "relation": "生",
+          "stage": "养",
+          "fire_earth": "养",
+          "empty": false
+        },
+        "X支": {
+          "relation": "受生",
+          "stage": "带",
+          "fire_earth": "带",
+          "empty": false
+        },
+        "Y干": {
+          "relation": "受克",
+          "stage": "绝",
+          "fire_earth": "绝",
+          "empty": false
+        },
+        "Y支": {
+          "relation": "生",
+          "stage": "生",
+          "fire_earth": "生",
+          "empty": false
+        }
+      }
+    },
+    "庚午卯丑": {
+      "key": "庚午6",
+      "tops": "卯丑",
+      "void": "戌亥",
+      "kind": "cross",
+      "cells": {
+        "X干": {
+          "relation": "受克",
+          "stage": "胎",
+          "fire_earth": "胎",
+          "empty": false
+        },
+        "X支": {
+          "relation": "生",
+          "stage": "败",
+          "fire_earth": "败",
+          "empty": false
+        },
+        "Y干": {
+          "relation": "生",
+          "stage": "墓",
+          "fire_earth": "墓",
+          "empty": false
+        },
+        "Y支": {
+          "relation": "受生",
+          "stage": "养",
+          "fire_earth": "养",
+          "empty": false
+        }
+      }
+    },
+    "丙子寅酉": {
+      "key": "丙子4",
+      "tops": "寅酉",
+      "void": "申酉",
+      "kind": "own",
+      "cells": {
+        "X干": {
+          "relation": "生",
+          "stage": "生",
+          "fire_earth": "生",
+          "empty": false
+        },
+        "X支": {
+          "relation": "受生",
+          "stage": "病",
+          "fire_earth": "病",
+          "empty": false
+        },
+        "Y干": {
+          "relation": "受克",
+          "stage": "死",
+          "fire_earth": "死",
+          "empty": true
+        },
+        "Y支": {
+          "relation": "生",
+          "stage": "败",
+          "fire_earth": "败",
+          "empty": true
+        }
+      }
+    },
+    "辛巳卯戌": {
+      "key": "辛巳8",
+      "tops": "卯戌",
+      "void": "申酉",
+      "kind": "cross",
+      "cells": {
+        "X干": {
+          "relation": "受克",
+          "stage": "胎",
+          "fire_earth": "胎",
+          "empty": false
+        },
+        "X支": {
+          "relation": "生",
+          "stage": "败",
+          "fire_earth": "败",
+          "empty": false
+        },
+        "Y干": {
+          "relation": "生",
+          "stage": "衰",
+          "fire_earth": "衰",
+          "empty": false
+        },
+        "Y支": {
+          "relation": "受生",
+          "stage": "墓",
+          "fire_earth": "墓",
+          "empty": false
+        }
+      }
+    },
+    "壬午寅酉": {
+      "key": "壬午10",
+      "tops": "寅酉",
+      "void": "申酉",
+      "kind": "cross",
+      "cells": {
+        "X干": {
+          "relation": "受生",
+          "stage": "病",
+          "fire_earth": "病",
+          "empty": false
+        },
+        "X支": {
+          "relation": "生",
+          "stage": "生",
+          "fire_earth": "生",
+          "empty": false
+        },
+        "Y干": {
+          "relation": "生",
+          "stage": "败",
+          "fire_earth": "败",
+          "empty": true
+        },
+        "Y支": {
+          "relation": "受克",
+          "stage": "死",
+          "fire_earth": "死",
+          "empty": true
+        }
+      }
+    },
+    "辛卯亥辰": {
+      "key": "辛卯12",
+      "tops": "亥辰",
+      "void": "午未",
+      "kind": "cross",
+      "cells": {
+        "X干": {
+          "relation": "受生",
+          "stage": "病",
+          "fire_earth": "病",
+          "empty": false
+        },
+        "X支": {
+          "relation": "生",
+          "stage": "生",
+          "fire_earth": "生",
+          "empty": false
+        },
+        "Y干": {
+          "relation": "生",
+          "stage": "养",
+          "fire_earth": "养",
+          "empty": false
+        },
+        "Y支": {
+          "relation": "受克",
+          "stage": "衰",
+          "fire_earth": "衰",
+          "empty": false
+        }
+      }
+    },
+    "丁酉寅": {
+      "key": "丁酉6",
+      "tops": "寅辰",
+      "void": "辰巳",
+      "kind": "own",
+      "cells": {
+        "X干": {
+          "relation": "生",
+          "stage": "生",
+          "fire_earth": "生",
+          "empty": false
+        },
+        "X支": {
+          "relation": "受克",
+          "stage": "绝",
+          "fire_earth": "绝",
+          "empty": false
+        },
+        "Y干": {
+          "relation": "受生",
+          "stage": "带",
+          "fire_earth": "带",
+          "empty": true
+        },
+        "Y支": {
+          "relation": "生",
+          "stage": "养",
+          "fire_earth": "养",
+          "empty": true
+        }
+      }
+    },
+    "丁酉丑卯": {
+      "key": "丁酉7",
+      "tops": "丑卯",
+      "void": "辰巳",
+      "kind": "cross",
+      "cells": {
+        "X干": {
+          "relation": "受生",
+          "stage": "养",
+          "fire_earth": "养",
+          "empty": false
+        },
+        "X支": {
+          "relation": "生",
+          "stage": "墓",
+          "fire_earth": "墓",
+          "empty": false
+        },
+        "Y干": {
+          "relation": "生",
+          "stage": "败",
+          "fire_earth": "败",
+          "empty": false
+        },
+        "Y支": {
+          "relation": "受克",
+          "stage": "胎",
+          "fire_earth": "胎",
+          "empty": false
+        }
+      }
+    },
+    "庚子辰": {
+      "key": "庚子5",
+      "tops": "辰申",
+      "void": "辰巳",
+      "kind": "own",
+      "cells": {
+        "X干": {
+          "relation": "生",
+          "stage": "养",
+          "fire_earth": "养",
+          "empty": true
+        },
+        "X支": {
+          "relation": "克",
+          "stage": "墓",
+          "fire_earth": "墓",
+          "empty": true
+        },
+        "Y干": {
+          "relation": "同",
+          "stage": "官",
+          "fire_earth": "官",
+          "empty": false
+        },
+        "Y支": {
+          "relation": "生",
+          "stage": "生",
+          "fire_earth": "生",
+          "empty": false
+        }
+      }
+    },
+    "庚子酉丑": {
+      "key": "庚子12",
+      "tops": "酉丑",
+      "void": "辰巳",
+      "kind": "cross",
+      "cells": {
+        "X干": {
+          "relation": "同",
+          "stage": "旺",
+          "fire_earth": "旺",
+          "empty": false
+        },
+        "X支": {
+          "relation": "生",
+          "stage": "败",
+          "fire_earth": "败",
+          "empty": false
+        },
+        "Y干": {
+          "relation": "生",
+          "stage": "墓",
+          "fire_earth": "墓",
+          "empty": false
+        },
+        "Y支": {
+          "relation": "克",
+          "stage": "衰",
+          "fire_earth": "衰",
+          "empty": false
+        }
+      }
+    },
+    "丙午寅卯": {
+      "key": "丙午4",
+      "tops": "寅卯",
+      "void": "寅卯",
+      "kind": "own",
+      "cells": {
+        "X干": {
+          "relation": "生",
+          "stage": "生",
+          "fire_earth": "生",
+          "empty": true
+        },
+        "X支": {
+          "relation": "生",
+          "stage": "生",
+          "fire_earth": "生",
+          "empty": true
+        },
+        "Y干": {
+          "relation": "生",
+          "stage": "败",
+          "fire_earth": "败",
+          "empty": true
+        },
+        "Y支": {
+          "relation": "生",
+          "stage": "败",
+          "fire_earth": "败",
+          "empty": true
+        }
+      }
+    },
+    "己酉辰午": {
+      "key": "己酉4",
+      "tops": "辰午",
+      "void": "寅卯",
+      "kind": "cross",
+      "cells": {
+        "X干": {
+          "relation": "同",
+          "stage": "墓",
+          "fire_earth": "带",
+          "empty": false
+        },
+        "X支": {
+          "relation": "生",
+          "stage": "养",
+          "fire_earth": "养",
+          "empty": false
+        },
+        "Y干": {
+          "relation": "生",
+          "stage": "胎",
+          "fire_earth": "旺",
+          "empty": false
+        },
+        "Y支": {
+          "relation": "克",
+          "stage": "败",
+          "fire_earth": "败",
+          "empty": false
+        }
+      }
+    },
+    "庚戌巳未": {
+      "key": "庚戌4",
+      "tops": "巳未",
+      "void": "寅卯",
+      "kind": "cross",
+      "cells": {
+        "X干": {
+          "relation": "克",
+          "stage": "生",
+          "fire_earth": "生",
+          "empty": false
+        },
+        "X支": {
+          "relation": "生",
+          "stage": "绝",
+          "fire_earth": "官",
+          "empty": false
+        },
+        "Y干": {
+          "relation": "生",
+          "stage": "带",
+          "fire_earth": "带",
+          "empty": false
+        },
+        "Y支": {
+          "relation": "同",
+          "stage": "养",
+          "fire_earth": "衰",
+          "empty": false
+        }
+      }
+    },
+    "庚戌辰": {
+      "key": "庚戌5",
+      "tops": "辰午",
+      "void": "寅卯",
+      "kind": "own",
+      "cells": {
+        "X干": {
+          "relation": "生",
+          "stage": "养",
+          "fire_earth": "养",
+          "empty": false
+        },
+        "X支": {
+          "relation": "同",
+          "stage": "墓",
+          "fire_earth": "带",
+          "empty": false
+        },
+        "Y干": {
+          "relation": "克",
+          "stage": "败",
+          "fire_earth": "败",
+          "empty": false
+        },
+        "Y支": {
+          "relation": "生",
+          "stage": "胎",
+          "fire_earth": "旺",
+          "empty": false
+        }
+      }
+    },
+    "辛亥酉戌": {
+      "key": "辛亥2",
+      "tops": "酉戌",
+      "void": "寅卯",
+      "kind": "cross",
+      "cells": {
+        "X干": {
+          "relation": "同",
+          "stage": "旺",
+          "fire_earth": "旺",
+          "empty": false
+        },
+        "X支": {
+          "relation": "生",
+          "stage": "败",
+          "fire_earth": "败",
+          "empty": false
+        },
+        "Y干": {
+          "relation": "生",
+          "stage": "衰",
+          "fire_earth": "衰",
+          "empty": false
+        },
+        "Y支": {
+          "relation": "克",
+          "stage": "带",
+          "fire_earth": "带",
+          "empty": false
+        }
+      }
+    },
+    "乙卯子亥": {
+      "key": "乙卯5",
+      "tops": "子亥",
+      "void": "子丑",
+      "kind": "own",
+      "cells": {
+        "X干": {
+          "relation": "生",
+          "stage": "败",
+          "fire_earth": "败",
+          "empty": true
+        },
+        "X支": {
+          "relation": "生",
+          "stage": "败",
+          "fire_earth": "败",
+          "empty": true
+        },
+        "Y干": {
+          "relation": "生",
+          "stage": "生",
+          "fire_earth": "生",
+          "empty": false
+        },
+        "Y支": {
+          "relation": "生",
+          "stage": "生",
+          "fire_earth": "生",
+          "empty": false
+        }
+      }
+    },
+    "庚申辰": {
+      "key": "庚申5",
+      "tops": "辰辰",
+      "void": "子丑",
+      "kind": "own",
+      "cells": {
+        "X干": {
+          "relation": "生",
+          "stage": "养",
+          "fire_earth": "养",
+          "empty": false
+        },
+        "X支": {
+          "relation": "生",
+          "stage": "养",
+          "fire_earth": "养",
+          "empty": false
+        },
+        "Y干": {
+          "relation": "生",
+          "stage": "养",
+          "fire_earth": "养",
+          "empty": false
+        },
+        "Y支": {
+          "relation": "生",
+          "stage": "养",
+          "fire_earth": "养",
+          "empty": false
+        }
+      }
+    }
+  }
+}
