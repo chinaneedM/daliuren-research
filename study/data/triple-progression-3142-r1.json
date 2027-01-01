@@ -1,0 +1,752 @@
+{
+  "possible": {
+    "旬": {
+      "丑寅卯": {
+        "move": 1,
+        "stems": "乙丙丁"
+      },
+      "卯寅丑": {
+        "move": 11,
+        "stems": "丁丙乙"
+      }
+    },
+    "甲": {
+      "丑寅卯": {
+        "move": 1,
+        "stems": "乙丙丁"
+      },
+      "卯寅丑": {
+        "move": 11,
+        "stems": "丁丙乙"
+      }
+    },
+    "乙": {
+      "酉戌亥": {
+        "move": 1,
+        "stems": "乙丙丁"
+      },
+      "亥戌酉": {
+        "move": 11,
+        "stems": "丁丙乙"
+      }
+    },
+    "丙": {
+      "寅午戌": {
+        "move": 4,
+        "stems": "庚甲戊"
+      },
+      "寅戌午": {
+        "move": 8,
+        "stems": "庚戊甲"
+      },
+      "午戌寅": {
+        "move": 4,
+        "stems": "甲戊庚"
+      },
+      "午寅戌": {
+        "move": 8,
+        "stems": "甲庚戊"
+      },
+      "未申酉": {
+        "move": 1,
+        "stems": "乙丙丁"
+      },
+      "酉申未": {
+        "move": 11,
+        "stems": "丁丙乙"
+      },
+      "戌寅午": {
+        "move": 4,
+        "stems": "戊庚甲"
+      },
+      "戌午寅": {
+        "move": 8,
+        "stems": "戊甲庚"
+      }
+    },
+    "丁": {
+      "子辰申": {
+        "move": 4,
+        "stems": "庚甲戊"
+      },
+      "子申辰": {
+        "move": 8,
+        "stems": "庚戊甲"
+      },
+      "辰申子": {
+        "move": 4,
+        "stems": "甲戊庚"
+      },
+      "辰子申": {
+        "move": 8,
+        "stems": "甲庚戊"
+      },
+      "巳午未": {
+        "move": 1,
+        "stems": "乙丙丁"
+      },
+      "未午巳": {
+        "move": 11,
+        "stems": "丁丙乙"
+      },
+      "申子辰": {
+        "move": 4,
+        "stems": "戊庚甲"
+      },
+      "申辰子": {
+        "move": 8,
+        "stems": "戊甲庚"
+      }
+    },
+    "戊": {
+      "卯辰巳": {
+        "move": 1,
+        "stems": "乙丙丁"
+      },
+      "巳辰卯": {
+        "move": 11,
+        "stems": "丁丙乙"
+      }
+    },
+    "己": {
+      "丑寅卯": {
+        "move": 1,
+        "stems": "乙丙丁"
+      },
+      "卯寅丑": {
+        "move": 11,
+        "stems": "丁丙乙"
+      }
+    },
+    "庚": {
+      "酉戌亥": {
+        "move": 1,
+        "stems": "乙丙丁"
+      },
+      "亥戌酉": {
+        "move": 11,
+        "stems": "丁丙乙"
+      }
+    },
+    "辛": {
+      "寅午戌": {
+        "move": 4,
+        "stems": "庚甲戊"
+      },
+      "寅戌午": {
+        "move": 8,
+        "stems": "庚戊甲"
+      },
+      "午戌寅": {
+        "move": 4,
+        "stems": "甲戊庚"
+      },
+      "午寅戌": {
+        "move": 8,
+        "stems": "甲庚戊"
+      },
+      "未申酉": {
+        "move": 1,
+        "stems": "乙丙丁"
+      },
+      "酉申未": {
+        "move": 11,
+        "stems": "丁丙乙"
+      },
+      "戌寅午": {
+        "move": 4,
+        "stems": "戊庚甲"
+      },
+      "戌午寅": {
+        "move": 8,
+        "stems": "戊甲庚"
+      }
+    },
+    "壬": {
+      "子辰申": {
+        "move": 4,
+        "stems": "庚甲戊"
+      },
+      "子申辰": {
+        "move": 8,
+        "stems": "庚戊甲"
+      },
+      "辰申子": {
+        "move": 4,
+        "stems": "甲戊庚"
+      },
+      "辰子申": {
+        "move": 8,
+        "stems": "甲庚戊"
+      },
+      "巳午未": {
+        "move": 1,
+        "stems": "乙丙丁"
+      },
+      "未午巳": {
+        "move": 11,
+        "stems": "丁丙乙"
+      },
+      "申子辰": {
+        "move": 4,
+        "stems": "戊庚甲"
+      },
+      "申辰子": {
+        "move": 8,
+        "stems": "戊甲庚"
+      }
+    },
+    "癸": {
+      "卯辰巳": {
+        "move": 1,
+        "stems": "乙丙丁"
+      },
+      "巳辰卯": {
+        "move": 11,
+        "stems": "丁丙乙"
+      }
+    }
+  },
+  "actual": {
+    "K": {
+      "甲子11": {
+        "word": "辰午戌",
+        "decan": "戊庚-",
+        "wu": "戊庚甲",
+        "uniform": false
+      },
+      "甲寅11": {
+        "word": "辰午戌",
+        "decan": "丙戊壬",
+        "wu": "戊庚甲",
+        "uniform": false
+      },
+      "甲辰11": {
+        "word": "辰午戌",
+        "decan": "甲丙庚",
+        "wu": "戊庚甲",
+        "uniform": false
+      },
+      "甲午11": {
+        "word": "辰午戌",
+        "decan": "-甲戊",
+        "wu": "戊庚甲",
+        "uniform": false
+      },
+      "甲申11": {
+        "word": "辰午戌",
+        "decan": "壬-丙",
+        "wu": "戊庚甲",
+        "uniform": false
+      },
+      "甲戌11": {
+        "word": "辰午戌",
+        "decan": "庚壬甲",
+        "wu": "戊庚甲",
+        "uniform": false
+      },
+      "乙未12": {
+        "word": "酉戌亥",
+        "decan": "丁戊己",
+        "wu": "乙丙丁",
+        "uniform": true
+      },
+      "丙寅5": {
+        "word": "戌午寅",
+        "decan": "-庚丙",
+        "wu": "戊甲庚",
+        "uniform": true
+      },
+      "丙午5": {
+        "word": "戌午寅",
+        "decan": "庚丙-",
+        "wu": "戊甲庚",
+        "uniform": true
+      },
+      "戊辰2": {
+        "word": "卯丑寅",
+        "decan": "丁乙丙",
+        "wu": "乙癸甲",
+        "uniform": false
+      },
+      "己卯2": {
+        "word": "丑子亥",
+        "decan": "丁丙乙",
+        "wu": "乙甲乙",
+        "uniform": true
+      },
+      "己巳2": {
+        "word": "卯寅丑",
+        "decan": "丁丙乙",
+        "wu": "丁丙乙",
+        "uniform": true
+      },
+      "己亥12": {
+        "word": "丑寅卯",
+        "decan": "辛壬癸",
+        "wu": "乙丙丁",
+        "uniform": true
+      },
+      "己丑10": {
+        "word": "午戌辰",
+        "decan": "-丙壬",
+        "wu": "庚甲戊",
+        "uniform": false
+      },
+      "辛巳5": {
+        "word": "午寅戌",
+        "decan": "壬戊甲",
+        "wu": "甲庚戊",
+        "uniform": true
+      },
+      "辛酉9": {
+        "word": "寅午戌",
+        "decan": "甲戊壬",
+        "wu": "庚甲戊",
+        "uniform": true
+      },
+      "壬辰5": {
+        "word": "子申辰",
+        "decan": "戊甲壬",
+        "wu": "庚戊甲",
+        "uniform": true
+      },
+      "壬申5": {
+        "word": "子申辰",
+        "decan": "甲壬戊",
+        "wu": "庚戊甲",
+        "uniform": true
+      },
+      "壬申12": {
+        "word": "丑寅卯",
+        "decan": "乙丙丁",
+        "wu": "辛壬癸",
+        "uniform": true
+      },
+      "癸未2": {
+        "word": "巳辰卯",
+        "decan": "辛庚己",
+        "wu": "丁丙乙",
+        "uniform": true
+      }
+    },
+    "T": {
+      "乙未12": {
+        "word": "酉戌亥",
+        "decan": "丁戊己",
+        "wu": "乙丙丁",
+        "uniform": true
+      },
+      "丙寅5": {
+        "word": "戌午寅",
+        "decan": "-庚丙",
+        "wu": "戊甲庚",
+        "uniform": true
+      },
+      "丙午5": {
+        "word": "戌午寅",
+        "decan": "庚丙-",
+        "wu": "戊甲庚",
+        "uniform": true
+      },
+      "己亥12": {
+        "word": "丑寅卯",
+        "decan": "辛壬癸",
+        "wu": "乙丙丁",
+        "uniform": true
+      },
+      "己卯2": {
+        "word": "丑子亥",
+        "decan": "丁丙乙",
+        "wu": "乙甲乙",
+        "uniform": true
+      },
+      "己巳2": {
+        "word": "卯寅丑",
+        "decan": "丁丙乙",
+        "wu": "丁丙乙",
+        "uniform": true
+      },
+      "己丑10": {
+        "word": "午戌辰",
+        "decan": "-丙壬",
+        "wu": "庚甲戊",
+        "uniform": false
+      },
+      "辛巳5": {
+        "word": "午寅戌",
+        "decan": "壬戊甲",
+        "wu": "甲庚戊",
+        "uniform": true
+      },
+      "辛酉9": {
+        "word": "寅午戌",
+        "decan": "甲戊壬",
+        "wu": "庚甲戊",
+        "uniform": true
+      },
+      "壬辰5": {
+        "word": "子申辰",
+        "decan": "戊甲壬",
+        "wu": "庚戊甲",
+        "uniform": true
+      },
+      "壬申5": {
+        "word": "子申辰",
+        "decan": "甲壬戊",
+        "wu": "庚戊甲",
+        "uniform": true
+      },
+      "癸未2": {
+        "word": "巳辰卯",
+        "decan": "辛庚己",
+        "wu": "丁丙乙",
+        "uniform": true
+      }
+    },
+    "D": {
+      "乙未12": {
+        "word": "酉戌亥",
+        "decan": "丁戊己",
+        "wu": "乙丙丁",
+        "uniform": true
+      },
+      "丙寅5": {
+        "word": "戌午寅",
+        "decan": "-庚丙",
+        "wu": "戊甲庚",
+        "uniform": true
+      },
+      "丙午5": {
+        "word": "戌午寅",
+        "decan": "庚丙-",
+        "wu": "戊甲庚",
+        "uniform": true
+      },
+      "戊辰2": {
+        "word": "卯寅丑",
+        "decan": "丁丙乙",
+        "wu": "乙甲癸",
+        "uniform": true
+      },
+      "己卯2": {
+        "word": "丑子亥",
+        "decan": "丁丙乙",
+        "wu": "乙甲乙",
+        "uniform": true
+      },
+      "己巳2": {
+        "word": "卯寅丑",
+        "decan": "丁丙乙",
+        "wu": "丁丙乙",
+        "uniform": true
+      },
+      "己亥12": {
+        "word": "丑寅卯",
+        "decan": "辛壬癸",
+        "wu": "乙丙丁",
+        "uniform": true
+      },
+      "己丑10": {
+        "word": "午戌辰",
+        "decan": "-丙壬",
+        "wu": "庚甲戊",
+        "uniform": false
+      },
+      "辛巳5": {
+        "word": "午寅戌",
+        "decan": "壬戊甲",
+        "wu": "甲庚戊",
+        "uniform": true
+      },
+      "辛酉9": {
+        "word": "寅午戌",
+        "decan": "甲戊壬",
+        "wu": "庚甲戊",
+        "uniform": true
+      },
+      "壬辰5": {
+        "word": "子申辰",
+        "decan": "戊甲壬",
+        "wu": "庚戊甲",
+        "uniform": true
+      },
+      "壬申5": {
+        "word": "子申辰",
+        "decan": "甲壬戊",
+        "wu": "庚戊甲",
+        "uniform": true
+      },
+      "壬申12": {
+        "word": "丑寅卯",
+        "decan": "乙丙丁",
+        "wu": "辛壬癸",
+        "uniform": true
+      },
+      "癸未2": {
+        "word": "巳辰卯",
+        "decan": "辛庚己",
+        "wu": "丁丙乙",
+        "uniform": true
+      }
+    },
+    "F": {
+      "丙寅5": {
+        "word": "戌午寅",
+        "decan": "-庚丙",
+        "wu": "戊甲庚",
+        "uniform": true
+      },
+      "戊辰2": {
+        "word": "卯寅丑",
+        "decan": "丁丙乙",
+        "wu": "乙甲癸",
+        "uniform": true
+      },
+      "己巳2": {
+        "word": "卯寅丑",
+        "decan": "丁丙乙",
+        "wu": "丁丙乙",
+        "uniform": true
+      },
+      "壬申5": {
+        "word": "子申辰",
+        "decan": "甲壬戊",
+        "wu": "庚戊甲",
+        "uniform": true
+      },
+      "壬申12": {
+        "word": "丑寅卯",
+        "decan": "乙丙丁",
+        "wu": "辛壬癸",
+        "uniform": true
+      },
+      "己卯2": {
+        "word": "丑子亥",
+        "decan": "丁丙乙",
+        "wu": "乙甲乙",
+        "uniform": true
+      },
+      "辛巳5": {
+        "word": "午寅戌",
+        "decan": "壬戊甲",
+        "wu": "甲庚戊",
+        "uniform": true
+      },
+      "癸未2": {
+        "word": "巳辰卯",
+        "decan": "辛庚己",
+        "wu": "丁丙乙",
+        "uniform": true
+      },
+      "己丑10": {
+        "word": "午戌辰",
+        "decan": "-丙壬",
+        "wu": "庚甲戊",
+        "uniform": false
+      },
+      "壬辰5": {
+        "word": "子申辰",
+        "decan": "戊甲壬",
+        "wu": "庚戊甲",
+        "uniform": true
+      },
+      "乙未12": {
+        "word": "酉戌亥",
+        "decan": "丁戊己",
+        "wu": "乙丙丁",
+        "uniform": true
+      },
+      "己亥12": {
+        "word": "丑寅卯",
+        "decan": "辛壬癸",
+        "wu": "乙丙丁",
+        "uniform": true
+      },
+      "丙午5": {
+        "word": "戌午寅",
+        "decan": "庚丙-",
+        "wu": "戊甲庚",
+        "uniform": true
+      },
+      "辛酉9": {
+        "word": "寅午戌",
+        "decan": "甲戊壬",
+        "wu": "庚甲戊",
+        "uniform": true
+      }
+    },
+    "S": {
+      "丙寅5": {
+        "word": "戌午寅",
+        "decan": "-庚丙",
+        "wu": "戊甲庚",
+        "uniform": true
+      },
+      "戊辰2": {
+        "word": "卯寅丑",
+        "decan": "丁丙乙",
+        "wu": "乙甲癸",
+        "uniform": true
+      },
+      "己巳2": {
+        "word": "卯寅丑",
+        "decan": "丁丙乙",
+        "wu": "丁丙乙",
+        "uniform": true
+      },
+      "壬申5": {
+        "word": "子申辰",
+        "decan": "甲壬戊",
+        "wu": "庚戊甲",
+        "uniform": true
+      },
+      "壬申12": {
+        "word": "丑寅卯",
+        "decan": "乙丙丁",
+        "wu": "辛壬癸",
+        "uniform": true
+      },
+      "己卯2": {
+        "word": "丑子亥",
+        "decan": "丁丙乙",
+        "wu": "乙甲乙",
+        "uniform": true
+      },
+      "辛巳5": {
+        "word": "午寅戌",
+        "decan": "壬戊甲",
+        "wu": "甲庚戊",
+        "uniform": true
+      },
+      "癸未2": {
+        "word": "巳辰卯",
+        "decan": "辛庚己",
+        "wu": "丁丙乙",
+        "uniform": true
+      },
+      "己丑10": {
+        "word": "午戌辰",
+        "decan": "-丙壬",
+        "wu": "庚甲戊",
+        "uniform": false
+      },
+      "壬辰5": {
+        "word": "子申辰",
+        "decan": "戊甲壬",
+        "wu": "庚戊甲",
+        "uniform": true
+      },
+      "乙未12": {
+        "word": "酉戌亥",
+        "decan": "丁戊己",
+        "wu": "乙丙丁",
+        "uniform": true
+      },
+      "己亥12": {
+        "word": "丑寅卯",
+        "decan": "辛壬癸",
+        "wu": "乙丙丁",
+        "uniform": true
+      },
+      "丙午5": {
+        "word": "戌午寅",
+        "decan": "庚丙-",
+        "wu": "戊甲庚",
+        "uniform": true
+      },
+      "辛酉9": {
+        "word": "寅午戌",
+        "decan": "甲戊壬",
+        "wu": "庚甲戊",
+        "uniform": true
+      }
+    },
+    "Y": {
+      "丙寅5": {
+        "word": "戌午寅",
+        "decan": "-庚丙",
+        "wu": "戊甲庚",
+        "uniform": true
+      },
+      "戊辰2": {
+        "word": "卯寅丑",
+        "decan": "丁丙乙",
+        "wu": "乙甲癸",
+        "uniform": true
+      },
+      "己巳2": {
+        "word": "卯寅丑",
+        "decan": "丁丙乙",
+        "wu": "丁丙乙",
+        "uniform": true
+      },
+      "壬申5": {
+        "word": "子申辰",
+        "decan": "甲壬戊",
+        "wu": "庚戊甲",
+        "uniform": true
+      },
+      "壬申12": {
+        "word": "丑寅卯",
+        "decan": "乙丙丁",
+        "wu": "辛壬癸",
+        "uniform": true
+      },
+      "己卯2": {
+        "word": "丑子亥",
+        "decan": "丁丙乙",
+        "wu": "乙甲乙",
+        "uniform": true
+      },
+      "辛巳5": {
+        "word": "午寅戌",
+        "decan": "壬戊甲",
+        "wu": "甲庚戊",
+        "uniform": true
+      },
+      "癸未2": {
+        "word": "巳辰卯",
+        "decan": "辛庚己",
+        "wu": "丁丙乙",
+        "uniform": true
+      },
+      "己丑10": {
+        "word": "午戌辰",
+        "decan": "-丙壬",
+        "wu": "庚甲戊",
+        "uniform": false
+      },
+      "壬辰5": {
+        "word": "子申辰",
+        "decan": "戊甲壬",
+        "wu": "庚戊甲",
+        "uniform": true
+      },
+      "乙未12": {
+        "word": "酉戌亥",
+        "decan": "丁戊己",
+        "wu": "乙丙丁",
+        "uniform": true
+      },
+      "己亥12": {
+        "word": "丑寅卯",
+        "decan": "辛壬癸",
+        "wu": "乙丙丁",
+        "uniform": true
+      },
+      "丙午5": {
+        "word": "戌午寅",
+        "decan": "庚丙-",
+        "wu": "戊甲庚",
+        "uniform": true
+      },
+      "辛酉9": {
+        "word": "寅午戌",
+        "decan": "甲戊壬",
+        "wu": "庚甲戊",
+        "uniform": true
+      }
+    }
+  }
+}
