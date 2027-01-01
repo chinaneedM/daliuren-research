@@ -1,6 +1,6 @@
 # SESSION-3457｜有克伏吟的乙癸特例：《神定经》与《大全》规则差异
 
-2027-01-01 · D8 · 承 [3456 刑序与伏吟停止规则](SESSION-3456-D8-FUYIN-TRINE-DIRECTION-AND-STOP-RULES-R1.md)。主要证据：[《景祐六壬神定经》卷三 PDF 影印页](https://upload.wikimedia.org/wikipedia/commons/3/39/NLC511-023031404036960-39139_%E6%99%AF%E7%A5%90%E5%85%AD%E7%8E%8B%E7%A5%9E%E5%AE%9A%E7%B6%93%E5%8F%8A%E5%85%B6%E4%BB%96%E4%B8%80%E7%A8%AE.pdf#page=38)；[同段识典录文](https://www.shidianguji.com/zh/mid-page/7505526270379622427)；[《神定经》下卷录文](https://taijige.com/classics/liuren-shendingjing-2)；[《六壬大全》卷七](https://zh.wikisource.org/zh-hans/六壬大全/7) L948–1069；[《六壬粹言》伏吟有克例](https://hefung.github.io/xuanxue/%E5%8D%9C/%E5%85%AD%E5%A3%AC%E7%B2%B9%E8%A8%80)。
+2027-01-01 · D8 · 承 [3456 刑序与伏吟停止规则](SESSION-3456-D8-FUYIN-TRINE-DIRECTION-AND-STOP-RULES-R1.md)。[独立有限域脚本](../research/fuyin-yigui-3457-r1.py)。主要证据：[《景祐六壬神定经》卷三 PDF 影印页](https://upload.wikimedia.org/wikipedia/commons/3/39/NLC511-023031404036960-39139_%E6%99%AF%E7%A5%90%E5%85%AD%E7%8E%8B%E7%A5%9E%E5%AE%9A%E7%B6%93%E5%8F%8A%E5%85%B6%E4%BB%96%E4%B8%80%E7%A8%AE.pdf#page=38)；[同段识典录文](https://www.shidianguji.com/zh/mid-page/7505526270379622427)；[《神定经》下卷录文](https://taijige.com/classics/liuren-shendingjing-2)；[《六壬大全》卷七](https://zh.wikisource.org/zh-hans/六壬大全/7) L948–1069；[《六壬粹言》伏吟有克例](https://hefung.github.io/xuanxue/%E5%8D%9C/%E5%85%AD%E5%A3%AC%E7%B2%B9%E8%A8%80)。
 
 ## 一、关键发现
 
@@ -89,6 +89,10 @@
 3. 六乙日“次传其辰冲，冲所刑为中末传”的句读仍需回看清晰原页及不同版本，当前不写成生产算法。
 4. 不可将六乙、六癸特例外推到其他阴干，更不可迁移八字刑法。
 
-## 六、下一步验证
+## 六、独立复算与下一步验证
+
+已新增独立有限域脚本 `research/fuyin-yigui-3457-r1.py`：枚举六十甲子，逐一核十干与寄宫的五行关系，确认只有乙、癸两组出现克；并核六乙日六组三传、六癸日丑戌未三传及十二支有向刑映射。脚本已在独立 Python 环境执行，全部断言通过。该脚本只验证本篇有限域规则，不替代完整九宗门排课或古籍句读校勘。
+
+### 后续验证
 
 先固定六乙、六癸的六十甲子日表与伏吟四课结构；分别列出上下克、克处、是否自刑、初中末候选，按《神定经》与《大全》两套读法并行复算。对六乙日重点核“冲/刑”句读，对六癸日重点核克处选择与三刑链。随后才做六十日穷举和反例测试。生产算法仍冻结。
