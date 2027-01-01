@@ -1,0 +1,655 @@
+{
+  "counts": {
+    "": {
+      "n": 720,
+      "selfFront": 60,
+      "cross": 5,
+      "attack": 195,
+      "stemFront": 38,
+      "stemOpposite": 65,
+      "branchFront": 40,
+      "fixed": 104,
+      "ownTomb": 60
+    },
+    "罗网": {
+      "n": 8,
+      "selfFront": 3,
+      "cross": 4,
+      "attack": 3,
+      "stemFront": 0,
+      "stemOpposite": 1,
+      "branchFront": 2,
+      "fixed": 3,
+      "ownTomb": 0
+    },
+    "天网": {
+      "n": 8,
+      "selfFront": 1,
+      "cross": 0,
+      "attack": 8,
+      "stemFront": 0,
+      "stemOpposite": 3,
+      "branchFront": 0,
+      "fixed": 1,
+      "ownTomb": 0
+    },
+    "地网": {
+      "n": 2,
+      "selfFront": 0,
+      "cross": 0,
+      "attack": 0,
+      "stemFront": 0,
+      "stemOpposite": 0,
+      "branchFront": 0,
+      "fixed": 1,
+      "ownTomb": 0
+    },
+    "天罗": {
+      "n": 4,
+      "selfFront": 2,
+      "cross": 0,
+      "attack": 1,
+      "stemFront": 1,
+      "stemOpposite": 0,
+      "branchFront": 2,
+      "fixed": 0,
+      "ownTomb": 0
+    }
+  },
+  "rows": {
+    "乙丑12": {
+      "label": "罗网",
+      "base": "辰丑",
+      "up": "巳午寅卯",
+      "triple": "寅卯辰",
+      "front": "巳寅",
+      "opposite": "亥",
+      "tests": {
+        "selfFront": true,
+        "cross": false,
+        "attack": false,
+        "stemFront": false,
+        "stemOpposite": false,
+        "branchFront": true,
+        "fixed": false,
+        "ownTomb": false
+      },
+      "firstAttack": {
+        "K": false,
+        "T": false,
+        "D": false,
+        "F": false,
+        "S": false,
+        "Y": false
+      },
+      "hours": ""
+    },
+    "丙寅2": {
+      "label": "天网",
+      "base": "巳寅",
+      "up": "辰卯丑子",
+      "triple": "子亥戌",
+      "front": "午卯",
+      "opposite": "子",
+      "tests": {
+        "selfFront": false,
+        "cross": false,
+        "attack": true,
+        "stemFront": false,
+        "stemOpposite": true,
+        "branchFront": false,
+        "fixed": false,
+        "ownTomb": false
+      },
+      "firstAttack": {
+        "K": true,
+        "T": true,
+        "D": true,
+        "F": true,
+        "S": true,
+        "Y": true
+      },
+      "hours": "子亥"
+    },
+    "丙寅9": {
+      "label": "地网",
+      "base": "巳寅",
+      "up": "酉丑午戌",
+      "triple": "酉丑巳",
+      "front": "午卯",
+      "opposite": "子",
+      "tests": {
+        "selfFront": false,
+        "cross": false,
+        "attack": false,
+        "stemFront": false,
+        "stemOpposite": false,
+        "branchFront": false,
+        "fixed": false,
+        "ownTomb": false
+      },
+      "firstAttack": {
+        "K": false,
+        "T": false,
+        "D": false,
+        "F": false,
+        "S": false,
+        "Y": false
+      },
+      "hours": ""
+    },
+    "丁卯4": {
+      "label": "天网",
+      "base": "未卯",
+      "up": "辰丑子酉",
+      "triple": "子酉午",
+      "front": "申辰",
+      "opposite": "寅",
+      "tests": {
+        "selfFront": false,
+        "cross": false,
+        "attack": true,
+        "stemFront": false,
+        "stemOpposite": false,
+        "branchFront": false,
+        "fixed": false,
+        "ownTomb": false
+      },
+      "firstAttack": {
+        "K": true,
+        "T": true,
+        "D": true,
+        "F": true,
+        "S": true,
+        "Y": true
+      },
+      "hours": "子亥"
+    },
+    "丁卯6": {
+      "label": "地网",
+      "base": "未卯",
+      "up": "寅酉戌巳",
+      "triple": "戌巳子",
+      "front": "申辰",
+      "opposite": "寅",
+      "tests": {
+        "selfFront": false,
+        "cross": false,
+        "attack": false,
+        "stemFront": false,
+        "stemOpposite": false,
+        "branchFront": false,
+        "fixed": true,
+        "ownTomb": false
+      },
+      "firstAttack": {
+        "K": false,
+        "T": false,
+        "D": false,
+        "F": false,
+        "S": false,
+        "Y": false
+      },
+      "hours": ""
+    },
+    "戊辰1": {
+      "label": "天罗",
+      "base": "巳辰",
+      "up": "巳巳辰辰",
+      "triple": "巳申寅",
+      "front": "午巳",
+      "opposite": "子",
+      "tests": {
+        "selfFront": false,
+        "cross": false,
+        "attack": false,
+        "stemFront": false,
+        "stemOpposite": false,
+        "branchFront": true,
+        "fixed": false,
+        "ownTomb": false
+      },
+      "firstAttack": {
+        "K": false,
+        "T": false,
+        "D": false,
+        "F": false,
+        "S": false,
+        "Y": false
+      },
+      "hours": ""
+    },
+    "戊辰8": {
+      "label": "天罗",
+      "base": "巳辰",
+      "up": "戌卯酉寅",
+      "triple": "寅未子",
+      "front": "午巳",
+      "opposite": "子",
+      "tests": {
+        "selfFront": false,
+        "cross": false,
+        "attack": true,
+        "stemFront": false,
+        "stemOpposite": false,
+        "branchFront": false,
+        "fixed": false,
+        "ownTomb": false
+      },
+      "firstAttack": {
+        "K": true,
+        "T": true,
+        "D": true,
+        "F": true,
+        "S": true,
+        "Y": true
+      },
+      "hours": "寅卯"
+    },
+    "己巳5": {
+      "label": "天网",
+      "base": "未巳",
+      "up": "卯亥丑酉",
+      "triple": "卯亥未",
+      "front": "申午",
+      "opposite": "寅",
+      "tests": {
+        "selfFront": false,
+        "cross": false,
+        "attack": true,
+        "stemFront": false,
+        "stemOpposite": false,
+        "branchFront": false,
+        "fixed": false,
+        "ownTomb": false
+      },
+      "firstAttack": {
+        "K": true,
+        "T": true,
+        "D": true,
+        "F": true,
+        "S": true,
+        "Y": true
+      },
+      "hours": "寅卯"
+    },
+    "己巳12": {
+      "label": "天罗",
+      "base": "未巳",
+      "up": "申酉午未",
+      "triple": "申申午",
+      "front": "申午",
+      "opposite": "寅",
+      "tests": {
+        "selfFront": true,
+        "cross": false,
+        "attack": false,
+        "stemFront": true,
+        "stemOpposite": false,
+        "branchFront": false,
+        "fixed": false,
+        "ownTomb": false
+      },
+      "firstAttack": {
+        "K": false,
+        "T": false,
+        "D": false,
+        "F": false,
+        "S": false,
+        "Y": false
+      },
+      "hours": ""
+    },
+    "辛未7": {
+      "label": "天网",
+      "base": "戌未",
+      "up": "辰戌丑未",
+      "triple": "巳丑辰",
+      "front": "亥申",
+      "opposite": "巳",
+      "tests": {
+        "selfFront": false,
+        "cross": false,
+        "attack": true,
+        "stemFront": false,
+        "stemOpposite": true,
+        "branchFront": false,
+        "fixed": false,
+        "ownTomb": false
+      },
+      "firstAttack": {
+        "K": true,
+        "T": true,
+        "D": true,
+        "F": true,
+        "S": true,
+        "Y": true
+      },
+      "hours": "巳午"
+    },
+    "辛未12": {
+      "label": "天罗",
+      "base": "戌未",
+      "up": "亥子申酉",
+      "triple": "申亥申",
+      "front": "亥申",
+      "opposite": "巳",
+      "tests": {
+        "selfFront": true,
+        "cross": false,
+        "attack": false,
+        "stemFront": false,
+        "stemOpposite": false,
+        "branchFront": true,
+        "fixed": false,
+        "ownTomb": false
+      },
+      "firstAttack": {
+        "K": false,
+        "T": false,
+        "D": false,
+        "F": false,
+        "S": false,
+        "Y": false
+      },
+      "hours": ""
+    },
+    "壬申12": {
+      "label": "天网",
+      "base": "亥申",
+      "up": "子丑酉戌",
+      "triple": "丑寅卯",
+      "front": "子酉",
+      "opposite": "午",
+      "tests": {
+        "selfFront": true,
+        "cross": false,
+        "attack": true,
+        "stemFront": false,
+        "stemOpposite": false,
+        "branchFront": false,
+        "fixed": false,
+        "ownTomb": false
+      },
+      "firstAttack": {
+        "K": true,
+        "T": null,
+        "D": true,
+        "F": true,
+        "S": true,
+        "Y": true
+      },
+      "hours": "丑辰未戌"
+    },
+    "癸未6": {
+      "label": "罗网",
+      "base": "丑未",
+      "up": "申卯寅酉",
+      "triple": "卯戌巳",
+      "front": "寅申",
+      "opposite": "申",
+      "tests": {
+        "selfFront": false,
+        "cross": true,
+        "attack": false,
+        "stemFront": false,
+        "stemOpposite": false,
+        "branchFront": false,
+        "fixed": false,
+        "ownTomb": false
+      },
+      "firstAttack": {
+        "K": false,
+        "T": false,
+        "D": false,
+        "F": false,
+        "S": false,
+        "Y": false
+      },
+      "hours": ""
+    },
+    "甲申6": {
+      "label": "罗网",
+      "base": "寅申",
+      "up": "酉辰卯戌",
+      "triple": "戌巳子",
+      "front": "卯酉",
+      "opposite": "酉",
+      "tests": {
+        "selfFront": false,
+        "cross": true,
+        "attack": false,
+        "stemFront": false,
+        "stemOpposite": false,
+        "branchFront": false,
+        "fixed": true,
+        "ownTomb": false
+      },
+      "firstAttack": {
+        "K": false,
+        "T": false,
+        "D": false,
+        "F": false,
+        "S": false,
+        "Y": false
+      },
+      "hours": ""
+    },
+    "甲申12": {
+      "label": "罗网",
+      "base": "寅申",
+      "up": "卯辰酉戌",
+      "triple": "辰巳午",
+      "front": "卯酉",
+      "opposite": "酉",
+      "tests": {
+        "selfFront": true,
+        "cross": false,
+        "attack": false,
+        "stemFront": false,
+        "stemOpposite": false,
+        "branchFront": false,
+        "fixed": true,
+        "ownTomb": false
+      },
+      "firstAttack": {
+        "K": false,
+        "T": false,
+        "D": false,
+        "F": false,
+        "S": false,
+        "Y": false
+      },
+      "hours": ""
+    },
+    "乙酉9": {
+      "label": "罗网",
+      "base": "辰酉",
+      "up": "申子丑巳",
+      "triple": "申子辰",
+      "front": "巳戌",
+      "opposite": "亥",
+      "tests": {
+        "selfFront": false,
+        "cross": false,
+        "attack": true,
+        "stemFront": false,
+        "stemOpposite": false,
+        "branchFront": false,
+        "fixed": false,
+        "ownTomb": false
+      },
+      "firstAttack": {
+        "K": true,
+        "T": true,
+        "D": true,
+        "F": true,
+        "S": true,
+        "Y": true
+      },
+      "hours": "申酉"
+    },
+    "己丑6": {
+      "label": "罗网",
+      "base": "未丑",
+      "up": "寅酉申卯",
+      "triple": "卯戌巳",
+      "front": "申寅",
+      "opposite": "寅",
+      "tests": {
+        "selfFront": false,
+        "cross": true,
+        "attack": true,
+        "stemFront": false,
+        "stemOpposite": false,
+        "branchFront": false,
+        "fixed": false,
+        "ownTomb": false
+      },
+      "firstAttack": {
+        "K": true,
+        "T": true,
+        "D": true,
+        "F": true,
+        "S": true,
+        "Y": true
+      },
+      "hours": "寅卯"
+    },
+    "己丑12": {
+      "label": "罗网",
+      "base": "未丑",
+      "up": "申酉寅卯",
+      "triple": "寅卯辰",
+      "front": "申寅",
+      "opposite": "寅",
+      "tests": {
+        "selfFront": true,
+        "cross": false,
+        "attack": true,
+        "stemFront": false,
+        "stemOpposite": true,
+        "branchFront": true,
+        "fixed": false,
+        "ownTomb": false
+      },
+      "firstAttack": {
+        "K": true,
+        "T": true,
+        "D": true,
+        "F": true,
+        "S": true,
+        "Y": true
+      },
+      "hours": "寅卯"
+    },
+    "庚寅6": {
+      "label": "罗网",
+      "base": "申寅",
+      "up": "卯戌酉辰",
+      "triple": "戌巳子",
+      "front": "酉卯",
+      "opposite": "卯",
+      "tests": {
+        "selfFront": false,
+        "cross": true,
+        "attack": false,
+        "stemFront": false,
+        "stemOpposite": false,
+        "branchFront": false,
+        "fixed": true,
+        "ownTomb": false
+      },
+      "firstAttack": {
+        "K": false,
+        "T": null,
+        "D": false,
+        "F": false,
+        "S": false,
+        "Y": false
+      },
+      "hours": ""
+    },
+    "庚子3": {
+      "label": "天网",
+      "base": "申子",
+      "up": "午辰戌申",
+      "triple": "午辰寅",
+      "front": "酉丑",
+      "opposite": "卯",
+      "tests": {
+        "selfFront": false,
+        "cross": false,
+        "attack": true,
+        "stemFront": false,
+        "stemOpposite": false,
+        "branchFront": false,
+        "fixed": false,
+        "ownTomb": false
+      },
+      "firstAttack": {
+        "K": true,
+        "T": true,
+        "D": true,
+        "F": true,
+        "S": true,
+        "Y": true
+      },
+      "hours": "巳午"
+    },
+    "辛丑5": {
+      "label": "天网",
+      "base": "戌丑",
+      "up": "午寅酉巳",
+      "triple": "巳丑酉",
+      "front": "亥寅",
+      "opposite": "巳",
+      "tests": {
+        "selfFront": false,
+        "cross": false,
+        "attack": true,
+        "stemFront": false,
+        "stemOpposite": true,
+        "branchFront": false,
+        "fixed": false,
+        "ownTomb": false
+      },
+      "firstAttack": {
+        "K": true,
+        "T": true,
+        "D": true,
+        "F": true,
+        "S": true,
+        "Y": true
+      },
+      "hours": "巳午"
+    },
+    "壬寅11": {
+      "label": "天网",
+      "base": "亥寅",
+      "up": "丑卯辰午",
+      "triple": "辰午申",
+      "front": "子卯",
+      "opposite": "午",
+      "tests": {
+        "selfFront": false,
+        "cross": false,
+        "attack": true,
+        "stemFront": false,
+        "stemOpposite": false,
+        "branchFront": false,
+        "fixed": true,
+        "ownTomb": false
+      },
+      "firstAttack": {
+        "K": true,
+        "T": true,
+        "D": true,
+        "F": true,
+        "S": true,
+        "Y": true
+      },
+      "hours": "丑辰未戌"
+    }
+  }
+}
