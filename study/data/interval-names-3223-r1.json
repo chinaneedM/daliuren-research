@@ -1,0 +1,5802 @@
+{
+  "names": {
+    "子寅辰": "向阳",
+    "丑卯巳": "出户",
+    "寅辰午": "出阳",
+    "卯巳未": "盈阳",
+    "辰午申": "登三天",
+    "巳未酉": "变盈",
+    "午申戌": "出三天",
+    "未酉亥": "入冥",
+    "申戌子": "涉三渊",
+    "酉亥丑": "凝阴",
+    "戌子寅": "入三渊",
+    "亥丑卯": "溟濛",
+    "子戌申": "偃蹇",
+    "丑亥酉": "极阴",
+    "寅子戌": "冥阴",
+    "卯丑亥": "断涧",
+    "辰寅子": "涉疑",
+    "巳卯丑": "转悖",
+    "午辰寅": "顾祖",
+    "未巳卯": "回明",
+    "申午辰": "凝阳",
+    "酉未巳": "励明",
+    "戌申午": "悖戾",
+    "亥酉未": "时遁"
+  },
+  "books": {
+    "K": {
+      "甲子3": {
+        "w": "戌申午",
+        "name": "悖戾",
+        "up": "子戌戌申",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "甲寅3": {
+        "w": "戌申午",
+        "name": "悖戾",
+        "up": "子戌子戌",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "甲辰3": {
+        "w": "戌申午",
+        "name": "悖戾",
+        "up": "子戌寅子",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "甲午3": {
+        "w": "戌申午",
+        "name": "悖戾",
+        "up": "子戌辰寅",
+        "kind": "三支",
+        "full": true,
+        "fits": true
+      },
+      "甲申3": {
+        "w": "午寅辰",
+        "name": null,
+        "up": "子戌午辰",
+        "kind": "三支",
+        "full": false,
+        "fits": false
+      },
+      "甲戌3": {
+        "w": "午寅辰",
+        "name": null,
+        "up": "子戌申午",
+        "kind": "三支",
+        "full": true,
+        "fits": false
+      },
+      "甲子11": {
+        "w": "辰午戌",
+        "name": null,
+        "up": "辰午寅辰",
+        "kind": "三支",
+        "full": false,
+        "fits": false
+      },
+      "甲寅11": {
+        "w": "辰午戌",
+        "name": null,
+        "up": "辰午辰午",
+        "kind": "三支",
+        "full": false,
+        "fits": false
+      },
+      "甲辰11": {
+        "w": "辰午戌",
+        "name": null,
+        "up": "辰午午申",
+        "kind": "三支",
+        "full": false,
+        "fits": false
+      },
+      "甲午11": {
+        "w": "辰午戌",
+        "name": null,
+        "up": "辰午申戌",
+        "kind": "三支",
+        "full": false,
+        "fits": false
+      },
+      "甲申11": {
+        "w": "辰午戌",
+        "name": null,
+        "up": "辰午戌子",
+        "kind": "三支",
+        "full": false,
+        "fits": false
+      },
+      "甲戌11": {
+        "w": "辰午戌",
+        "name": null,
+        "up": "辰午子寅",
+        "kind": "三支",
+        "full": false,
+        "fits": false
+      },
+      "乙丑11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "午申卯巳",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "乙卯11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "午申巳未",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "乙巳11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "午申未酉",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "乙未11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "午申酉亥",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "乙酉11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "午申亥丑",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "乙亥11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "午申丑卯",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "乙丑3": {
+        "w": "亥酉未",
+        "name": "时遁",
+        "up": "寅子亥酉",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "乙卯3": {
+        "w": "亥酉未",
+        "name": "时遁",
+        "up": "寅子丑亥",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "乙巳3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "寅子卯丑",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "乙未3": {
+        "w": "亥酉巳",
+        "name": null,
+        "up": "寅子巳卯",
+        "kind": "三支",
+        "full": false,
+        "fits": false
+      },
+      "乙酉3": {
+        "w": "未巳卯",
+        "name": "回明",
+        "up": "寅子未巳",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "乙亥3": {
+        "w": "酉未巳",
+        "name": "励明",
+        "up": "寅子酉未",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丙子11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "未酉寅辰",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丙寅11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "未酉辰午",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丙辰11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "未酉午申",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丙午11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "未酉申戌",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丙申11": {
+        "w": "子寅辰",
+        "name": "向阳",
+        "up": "未酉戌子",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丙戌11": {
+        "w": "子寅辰",
+        "name": "向阳",
+        "up": "未酉子寅",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丙子3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "卯丑戌申",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丙寅3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "卯丑子戌",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丙辰3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "卯丑寅子",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丙午3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "卯丑辰寅",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丙申3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "卯丑午辰",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丙戌3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "卯丑申午",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丁丑3": {
+        "w": "亥酉未",
+        "name": "时遁",
+        "up": "巳卯亥酉",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丁卯3": {
+        "w": "亥酉未",
+        "name": "时遁",
+        "up": "巳卯丑亥",
+        "kind": "三支",
+        "full": true,
+        "fits": true
+      },
+      "丁巳3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "巳卯卯丑",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丁未3": {
+        "w": "丑巳巳",
+        "name": null,
+        "up": "巳卯巳卯",
+        "kind": "三支",
+        "full": false,
+        "fits": false
+      },
+      "丁酉3": {
+        "w": "丑巳巳",
+        "name": null,
+        "up": "巳卯未巳",
+        "kind": "三支",
+        "full": false,
+        "fits": false
+      },
+      "丁亥3": {
+        "w": "酉未巳",
+        "name": "励明",
+        "up": "巳卯酉未",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丁丑11": {
+        "w": "酉亥丑",
+        "name": "凝阴",
+        "up": "酉亥卯巳",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丁卯11": {
+        "w": "酉亥丑",
+        "name": "凝阴",
+        "up": "酉亥巳未",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丁巳11": {
+        "w": "酉亥丑",
+        "name": "凝阴",
+        "up": "酉亥未酉",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丁未11": {
+        "w": "酉亥丑",
+        "name": "凝阴",
+        "up": "酉亥酉亥",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丁酉11": {
+        "w": "酉亥丑",
+        "name": "凝阴",
+        "up": "酉亥亥丑",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丁亥11": {
+        "w": "酉亥丑",
+        "name": "凝阴",
+        "up": "酉亥丑卯",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "戊子11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "未酉寅辰",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "戊寅11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "未酉辰午",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "戊辰11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "未酉午申",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "戊午11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "未酉申戌",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "戊申11": {
+        "w": "子寅辰",
+        "name": "向阳",
+        "up": "未酉戌子",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "戊戌11": {
+        "w": "子寅辰",
+        "name": "向阳",
+        "up": "未酉子寅",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "戊子3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "卯丑戌申",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "戊寅3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "卯丑子戌",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "戊辰3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "卯丑寅子",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "戊午3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "卯丑辰寅",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "戊申3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "卯丑午辰",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "戊戌3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "卯丑申午",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "己丑3": {
+        "w": "亥酉未",
+        "name": "时遁",
+        "up": "巳卯亥酉",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "己卯3": {
+        "w": "亥酉未",
+        "name": "时遁",
+        "up": "巳卯丑亥",
+        "kind": "三支",
+        "full": true,
+        "fits": true
+      },
+      "己巳3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "巳卯卯丑",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "己未3": {
+        "w": "丑巳巳",
+        "name": null,
+        "up": "巳卯巳卯",
+        "kind": "三支",
+        "full": false,
+        "fits": false
+      },
+      "己酉3": {
+        "w": "卯丑亥",
+        "name": "断涧",
+        "up": "巳卯未巳",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "己亥3": {
+        "w": "卯丑亥",
+        "name": "断涧",
+        "up": "巳卯酉未",
+        "kind": "三支",
+        "full": true,
+        "fits": true
+      },
+      "己丑11": {
+        "w": "卯巳未",
+        "name": "盈阳",
+        "up": "酉亥卯巳",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "己卯11": {
+        "w": "亥丑卯",
+        "name": "溟濛",
+        "up": "酉亥巳未",
+        "kind": "三支",
+        "full": true,
+        "fits": true
+      },
+      "己巳11": {
+        "w": "亥丑卯",
+        "name": "溟濛",
+        "up": "酉亥未酉",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "己未11": {
+        "w": "酉酉酉",
+        "name": null,
+        "up": "酉亥酉亥",
+        "kind": "三支",
+        "full": false,
+        "fits": false
+      },
+      "己酉11": {
+        "w": "丑卯巳",
+        "name": "出户",
+        "up": "酉亥亥丑",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "己亥11": {
+        "w": "丑卯巳",
+        "name": "出户",
+        "up": "酉亥丑卯",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "庚子3": {
+        "w": "午辰寅",
+        "name": "顾祖",
+        "up": "午辰戌申",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "庚寅3": {
+        "w": "午辰寅",
+        "name": "顾祖",
+        "up": "午辰子戌",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "庚辰3": {
+        "w": "午辰寅",
+        "name": "顾祖",
+        "up": "午辰寅子",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "庚午3": {
+        "w": "午辰寅",
+        "name": "顾祖",
+        "up": "午辰辰寅",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "庚申3": {
+        "w": "午辰寅",
+        "name": "顾祖",
+        "up": "午辰午辰",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "庚戌3": {
+        "w": "午辰寅",
+        "name": "顾祖",
+        "up": "午辰申午",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "庚子11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "戌子寅辰",
+        "kind": "三支",
+        "full": true,
+        "fits": true
+      },
+      "庚寅11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "戌子辰午",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "庚辰11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "戌子午申",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "庚午11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "戌子申戌",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "庚申11": {
+        "w": "子寅辰",
+        "name": "向阳",
+        "up": "戌子戌子",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "庚戌11": {
+        "w": "子寅辰",
+        "name": "向阳",
+        "up": "戌子子寅",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "辛丑3": {
+        "w": "亥酉未",
+        "name": "时遁",
+        "up": "申午亥酉",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "辛卯3": {
+        "w": "亥酉未",
+        "name": "时遁",
+        "up": "申午丑亥",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "辛巳3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "申午卯丑",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "辛未3": {
+        "w": "午辰寅",
+        "name": "顾祖",
+        "up": "申午巳卯",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "辛酉3": {
+        "w": "午辰寅",
+        "name": "顾祖",
+        "up": "申午未巳",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "辛亥3": {
+        "w": "午辰寅",
+        "name": "顾祖",
+        "up": "申午酉未",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "辛丑11": {
+        "w": "卯巳未",
+        "name": "盈阳",
+        "up": "子寅卯巳",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "辛卯11": {
+        "w": "巳未酉",
+        "name": "变盈",
+        "up": "子寅巳未",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "辛巳11": {
+        "w": "寅辰午",
+        "name": "出阳",
+        "up": "子寅未酉",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "辛未11": {
+        "w": "寅辰午",
+        "name": "出阳",
+        "up": "子寅酉亥",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "辛酉11": {
+        "w": "丑卯巳",
+        "name": "出户",
+        "up": "子寅亥丑",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "辛亥11": {
+        "w": "丑卯巳",
+        "name": "出户",
+        "up": "子寅丑卯",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "壬子3": {
+        "w": "戌申午",
+        "name": "悖戾",
+        "up": "酉未戌申",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "壬寅3": {
+        "w": "戌申午",
+        "name": "悖戾",
+        "up": "酉未子戌",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "壬辰3": {
+        "w": "寅子戌",
+        "name": "冥阴",
+        "up": "酉未寅子",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "壬午3": {
+        "w": "寅子戌",
+        "name": "冥阴",
+        "up": "酉未辰寅",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "壬申3": {
+        "w": "午辰寅",
+        "name": "顾祖",
+        "up": "酉未午辰",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "壬戌3": {
+        "w": "午辰寅",
+        "name": "顾祖",
+        "up": "酉未申午",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "壬子11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "丑卯寅辰",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "壬寅11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "丑卯辰午",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "壬辰11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "丑卯午申",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "壬午11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "丑卯申戌",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "壬申11": {
+        "w": "子寅辰",
+        "name": "向阳",
+        "up": "丑卯戌子",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "壬戌11": {
+        "w": "子寅辰",
+        "name": "向阳",
+        "up": "丑卯子寅",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "癸丑3": {
+        "w": "亥酉未",
+        "name": "时遁",
+        "up": "亥酉亥酉",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "癸卯3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "亥酉丑亥",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "癸巳3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "亥酉卯丑",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "癸未3": {
+        "w": "巳卯丑",
+        "name": "转悖",
+        "up": "亥酉巳卯",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "癸酉3": {
+        "w": "未巳卯",
+        "name": "回明",
+        "up": "亥酉未巳",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "癸亥3": {
+        "w": "未巳卯",
+        "name": "回明",
+        "up": "亥酉酉未",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "癸丑11": {
+        "w": "卯巳未",
+        "name": "盈阳",
+        "up": "卯巳卯巳",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "癸卯11": {
+        "w": "未酉亥",
+        "name": "入冥",
+        "up": "卯巳巳未",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "癸巳11": {
+        "w": "未酉亥",
+        "name": "入冥",
+        "up": "卯巳未酉",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "癸未11": {
+        "w": "巳未酉",
+        "name": "变盈",
+        "up": "卯巳酉亥",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "癸酉11": {
+        "w": "丑卯巳",
+        "name": "出户",
+        "up": "卯巳亥丑",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "癸亥11": {
+        "w": "丑卯巳",
+        "name": "出户",
+        "up": "卯巳丑卯",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      }
+    },
+    "T": {
+      "甲子11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "辰午寅辰",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "甲寅11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "辰午辰午",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "甲辰11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "辰午午申",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "甲午11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "辰午申戌",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "甲申11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "辰午戌子",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "甲戌11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "辰午子寅",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "甲子3": {
+        "w": "戌申午",
+        "name": "悖戾",
+        "up": "子戌戌申",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "甲寅3": {
+        "w": "戌申午",
+        "name": "悖戾",
+        "up": "子戌子戌",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "甲辰3": {
+        "w": "戌申午",
+        "name": "悖戾",
+        "up": "子戌寅子",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "甲午3": {
+        "w": "戌申午",
+        "name": "悖戾",
+        "up": "子戌辰寅",
+        "kind": "三支",
+        "full": true,
+        "fits": true
+      },
+      "甲申3": {
+        "w": "午寅辰",
+        "name": null,
+        "up": "子戌午辰",
+        "kind": "三支",
+        "full": false,
+        "fits": false
+      },
+      "甲戌3": {
+        "w": "午寅辰",
+        "name": null,
+        "up": "子戌申午",
+        "kind": "三支",
+        "full": true,
+        "fits": false
+      },
+      "乙丑11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "午申卯巳",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "乙卯11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "午申巳未",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "乙巳11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "午申未酉",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "乙未11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "午申酉亥",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "乙酉11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "午申亥丑",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "乙亥11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "午申丑卯",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "乙丑3": {
+        "w": "亥酉未",
+        "name": "时遁",
+        "up": "寅子亥酉",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "乙卯3": {
+        "w": "亥酉未",
+        "name": "时遁",
+        "up": "寅子丑亥",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "乙巳3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "寅子卯丑",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "乙未3": {
+        "w": "亥寅巳",
+        "name": null,
+        "up": "寅子巳卯",
+        "kind": "三支",
+        "full": false,
+        "fits": false
+      },
+      "乙酉3": {
+        "w": "未巳卯",
+        "name": "回明",
+        "up": "寅子未巳",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "乙亥3": {
+        "w": "酉未巳",
+        "name": "励明",
+        "up": "寅子酉未",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丙子11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "未酉寅辰",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丙寅11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "未酉辰午",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丙辰11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "未酉午申",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丙午11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "未酉申戌",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丙申11": {
+        "w": "子寅辰",
+        "name": "向阳",
+        "up": "未酉戌子",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丙戌11": {
+        "w": "子寅辰",
+        "name": "向阳",
+        "up": "未酉子寅",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丙子3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "卯丑戌申",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丙寅3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "卯丑子戌",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丙辰3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "卯丑寅子",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丙午3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "卯丑辰寅",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丙申3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "卯丑午辰",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丙戌3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "卯丑申午",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丁丑3": {
+        "w": "亥酉未",
+        "name": "时遁",
+        "up": "巳卯亥酉",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丁卯3": {
+        "w": "亥酉未",
+        "name": "时遁",
+        "up": "巳卯丑亥",
+        "kind": "三支",
+        "full": true,
+        "fits": true
+      },
+      "丁巳3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "巳卯卯丑",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丁未3": {
+        "w": "丑巳巳",
+        "name": null,
+        "up": "巳卯巳卯",
+        "kind": "三支",
+        "full": false,
+        "fits": false
+      },
+      "丁酉3": {
+        "w": "丑巳巳",
+        "name": null,
+        "up": "巳卯未巳",
+        "kind": "三支",
+        "full": false,
+        "fits": false
+      },
+      "丁亥3": {
+        "w": "酉未巳",
+        "name": "励明",
+        "up": "巳卯酉未",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丁丑11": {
+        "w": "酉亥丑",
+        "name": "凝阴",
+        "up": "酉亥卯巳",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丁卯11": {
+        "w": "酉亥丑",
+        "name": "凝阴",
+        "up": "酉亥巳未",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丁巳11": {
+        "w": "酉亥丑",
+        "name": "凝阴",
+        "up": "酉亥未酉",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丁未11": {
+        "w": "酉亥丑",
+        "name": "凝阴",
+        "up": "酉亥酉亥",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丁酉11": {
+        "w": "酉亥丑",
+        "name": "凝阴",
+        "up": "酉亥亥丑",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丁亥11": {
+        "w": "酉亥丑",
+        "name": "凝阴",
+        "up": "酉亥丑卯",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "戊子11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "未酉寅辰",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "戊寅11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "未酉辰午",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "戊辰11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "未酉午申",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "戊午11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "未酉申戌",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "戊申11": {
+        "w": "子寅辰",
+        "name": "向阳",
+        "up": "未酉戌子",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "戊戌11": {
+        "w": "子寅辰",
+        "name": "向阳",
+        "up": "未酉子寅",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "戊子3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "卯丑戌申",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "戊寅3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "卯丑子戌",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "戊辰3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "卯丑寅子",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "戊午3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "卯丑辰寅",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "戊申3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "卯丑午辰",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "戊戌3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "卯丑申午",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "己丑3": {
+        "w": "亥酉未",
+        "name": "时遁",
+        "up": "巳卯亥酉",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "己卯3": {
+        "w": "亥酉未",
+        "name": "时遁",
+        "up": "巳卯丑亥",
+        "kind": "三支",
+        "full": true,
+        "fits": true
+      },
+      "己巳3": {
+        "w": "□□□",
+        "name": null,
+        "up": "巳卯卯丑",
+        "kind": "缺",
+        "full": null,
+        "fits": false
+      },
+      "己未3": {
+        "w": "丑巳巳",
+        "name": null,
+        "up": "巳卯巳卯",
+        "kind": "三支",
+        "full": false,
+        "fits": false
+      },
+      "己酉3": {
+        "w": "卯丑亥",
+        "name": "断涧",
+        "up": "巳卯未巳",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "己亥3": {
+        "w": "卯丑亥",
+        "name": "断涧",
+        "up": "巳卯酉未",
+        "kind": "三支",
+        "full": true,
+        "fits": true
+      },
+      "己丑11": {
+        "w": "卯巳未",
+        "name": "盈阳",
+        "up": "酉亥卯巳",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "己卯11": {
+        "w": "亥丑卯",
+        "name": "溟濛",
+        "up": "酉亥巳未",
+        "kind": "三支",
+        "full": true,
+        "fits": true
+      },
+      "己巳11": {
+        "w": "亥丑卯",
+        "name": "溟濛",
+        "up": "酉亥未酉",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "己未11": {
+        "w": "酉酉酉",
+        "name": null,
+        "up": "酉亥酉亥",
+        "kind": "三支",
+        "full": false,
+        "fits": false
+      },
+      "己酉11": {
+        "w": "丑卯巳",
+        "name": "出户",
+        "up": "酉亥亥丑",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "己亥11": {
+        "w": "丑卯巳",
+        "name": "出户",
+        "up": "酉亥丑卯",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "庚子3": {
+        "w": "午辰寅",
+        "name": "顾祖",
+        "up": "午辰戌申",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "庚寅3": {
+        "w": "午辰寅",
+        "name": "顾祖",
+        "up": "午辰子戌",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "庚辰3": {
+        "w": "午辰寅",
+        "name": "顾祖",
+        "up": "午辰寅子",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "庚午3": {
+        "w": "午辰寅",
+        "name": "顾祖",
+        "up": "午辰辰寅",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "庚申3": {
+        "w": "午辰寅",
+        "name": "顾祖",
+        "up": "午辰午辰",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "庚戌3": {
+        "w": "午辰寅",
+        "name": "顾祖",
+        "up": "午辰申午",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "庚子11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "戌子寅辰",
+        "kind": "三支",
+        "full": true,
+        "fits": true
+      },
+      "庚寅11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "戌子辰午",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "庚辰11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "戌子午申",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "庚午11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "戌子申戌",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "庚申11": {
+        "w": "子寅辰",
+        "name": "向阳",
+        "up": "戌子戌子",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "庚戌11": {
+        "w": "子寅辰",
+        "name": "向阳",
+        "up": "戌子子寅",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "辛丑3": {
+        "w": "亥酉未",
+        "name": "时遁",
+        "up": "申午亥酉",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "辛卯3": {
+        "w": "亥酉未",
+        "name": "时遁",
+        "up": "申午丑亥",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "辛巳3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "申午卯丑",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "辛未3": {
+        "w": "午辰寅",
+        "name": "顾祖",
+        "up": "申午巳卯",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "辛酉3": {
+        "w": "午辰寅",
+        "name": "顾祖",
+        "up": "申午未巳",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "辛亥3": {
+        "w": "午辰寅",
+        "name": "顾祖",
+        "up": "申午酉未",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "辛丑11": {
+        "w": "卯巳未",
+        "name": "盈阳",
+        "up": "子寅卯巳",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "辛卯11": {
+        "w": "□□□",
+        "name": null,
+        "up": "子寅巳未",
+        "kind": "缺",
+        "full": null,
+        "fits": false
+      },
+      "辛巳11": {
+        "w": "□□□",
+        "name": null,
+        "up": "子寅未酉",
+        "kind": "缺",
+        "full": null,
+        "fits": false
+      },
+      "辛未11": {
+        "w": "寅辰午",
+        "name": "出阳",
+        "up": "子寅酉亥",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "辛酉11": {
+        "w": "丑卯巳",
+        "name": "出户",
+        "up": "子寅亥丑",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "辛亥11": {
+        "w": "丑卯巳",
+        "name": "出户",
+        "up": "子寅丑卯",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "壬子11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "丑卯寅辰",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "壬寅11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "丑卯辰午",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "壬辰11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "丑卯午申",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "壬午11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "丑卯申戌",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "壬申11": {
+        "w": "子寅辰",
+        "name": "向阳",
+        "up": "丑卯戌子",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "壬戌11": {
+        "w": "子寅辰",
+        "name": "向阳",
+        "up": "丑卯子寅",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "壬子3": {
+        "w": "戌申午",
+        "name": "悖戾",
+        "up": "酉未戌申",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "壬寅3": {
+        "w": "戌申午",
+        "name": "悖戾",
+        "up": "酉未子戌",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "壬辰3": {
+        "w": "寅子戌",
+        "name": "冥阴",
+        "up": "酉未寅子",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "壬午3": {
+        "w": "寅子戌",
+        "name": "冥阴",
+        "up": "酉未辰寅",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "壬申3": {
+        "w": "午辰寅",
+        "name": "顾祖",
+        "up": "酉未午辰",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "壬戌3": {
+        "w": "午辰寅",
+        "name": "顾祖",
+        "up": "酉未申午",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "癸丑11": {
+        "w": "卯巳未",
+        "name": "盈阳",
+        "up": "卯巳卯巳",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "癸卯11": {
+        "w": "未酉亥",
+        "name": "入冥",
+        "up": "卯巳巳未",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "癸巳11": {
+        "w": "未酉亥",
+        "name": "入冥",
+        "up": "卯巳未酉",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "癸未11": {
+        "w": "巳未酉",
+        "name": "变盈",
+        "up": "卯巳酉亥",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "癸酉11": {
+        "w": "丑卯巳",
+        "name": "出户",
+        "up": "卯巳亥丑",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "癸亥11": {
+        "w": "丑卯巳",
+        "name": "出户",
+        "up": "卯巳丑卯",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "癸丑3": {
+        "w": "亥酉未",
+        "name": "时遁",
+        "up": "亥酉亥酉",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "癸卯3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "亥酉丑亥",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "癸巳3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "亥酉卯丑",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "癸未3": {
+        "w": "巳卯丑",
+        "name": "转悖",
+        "up": "亥酉巳卯",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "癸酉3": {
+        "w": "未巳卯",
+        "name": "回明",
+        "up": "亥酉未巳",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "癸亥3": {
+        "w": "未巳卯",
+        "name": "回明",
+        "up": "亥酉酉未",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      }
+    },
+    "D": {
+      "甲子11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "辰午寅辰",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "甲寅11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "辰午辰午",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "甲辰11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "辰午午申",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "甲午11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "辰午申戌",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "甲申11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "辰午戌子",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "甲戌11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "辰午子寅",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "甲子3": {
+        "w": "戌申午",
+        "name": "悖戾",
+        "up": "子戌戌申",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "甲寅3": {
+        "w": "戌申午",
+        "name": "悖戾",
+        "up": "子戌子戌",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "甲辰3": {
+        "w": "戌申午",
+        "name": "悖戾",
+        "up": "子戌寅子",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "甲午3": {
+        "w": "戌申午",
+        "name": "悖戾",
+        "up": "子戌辰寅",
+        "kind": "三支",
+        "full": true,
+        "fits": true
+      },
+      "甲申3": {
+        "w": "午辰寅",
+        "name": "顾祖",
+        "up": "子戌午辰",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "甲戌3": {
+        "w": "午辰寅",
+        "name": "顾祖",
+        "up": "子戌申午",
+        "kind": "三支",
+        "full": true,
+        "fits": true
+      },
+      "乙丑11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "午申卯巳",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "乙卯11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "午申巳未",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "乙巳11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "午申未酉",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "乙未11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "午申酉亥",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "乙酉11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "午申亥丑",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "乙亥11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "午申丑卯",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "乙丑3": {
+        "w": "亥酉未",
+        "name": "时遁",
+        "up": "寅子亥酉",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "乙卯3": {
+        "w": "亥酉未",
+        "name": "时遁",
+        "up": "寅子丑亥",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "乙巳3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "寅子卯丑",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "乙未3": {
+        "w": "亥寅巳",
+        "name": null,
+        "up": "寅子巳卯",
+        "kind": "三支",
+        "full": false,
+        "fits": false
+      },
+      "乙酉3": {
+        "w": "未巳卯",
+        "name": "回明",
+        "up": "寅子未巳",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "乙亥3": {
+        "w": "酉未巳",
+        "name": "励明",
+        "up": "寅子酉未",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丙子11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "未酉寅辰",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丙寅11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "未酉辰午",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丙辰11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "未酉午申",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丙午11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "未酉申戌",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丙申11": {
+        "w": "子寅辰",
+        "name": "向阳",
+        "up": "未酉戌子",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丙戌11": {
+        "w": "子寅辰",
+        "name": "向阳",
+        "up": "未酉子寅",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丙子3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "卯丑戌申",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丙寅3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "卯丑子戌",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丙辰3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "卯丑寅子",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丙午3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "卯丑辰寅",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丙申3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "卯丑午辰",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丙戌3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "卯丑申午",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丁丑3": {
+        "w": "亥酉未",
+        "name": "时遁",
+        "up": "巳卯亥酉",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丁卯3": {
+        "w": "亥酉未",
+        "name": "时遁",
+        "up": "巳卯丑亥",
+        "kind": "三支",
+        "full": true,
+        "fits": true
+      },
+      "丁巳3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "巳卯卯丑",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丁未3": {
+        "w": "丑巳巳",
+        "name": null,
+        "up": "巳卯巳卯",
+        "kind": "三支",
+        "full": false,
+        "fits": false
+      },
+      "丁酉3": {
+        "w": "丑巳巳",
+        "name": null,
+        "up": "巳卯未巳",
+        "kind": "三支",
+        "full": false,
+        "fits": false
+      },
+      "丁亥3": {
+        "w": "酉未巳",
+        "name": "励明",
+        "up": "巳卯酉未",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丁丑11": {
+        "w": "酉亥丑",
+        "name": "凝阴",
+        "up": "酉亥卯巳",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丁卯11": {
+        "w": "酉亥丑",
+        "name": "凝阴",
+        "up": "酉亥巳未",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丁巳11": {
+        "w": "酉亥丑",
+        "name": "凝阴",
+        "up": "酉亥未酉",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丁未11": {
+        "w": "酉亥丑",
+        "name": "凝阴",
+        "up": "酉亥酉亥",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丁酉11": {
+        "w": "酉亥丑",
+        "name": "凝阴",
+        "up": "酉亥亥丑",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丁亥11": {
+        "w": "酉亥丑",
+        "name": "凝阴",
+        "up": "酉亥丑卯",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "戊子11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "未酉寅辰",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "戊寅11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "未酉辰午",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "戊辰11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "未酉午申",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "戊午11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "未酉申戌",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "戊申11": {
+        "w": "子寅辰",
+        "name": "向阳",
+        "up": "未酉戌子",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "戊戌11": {
+        "w": "子寅辰",
+        "name": "向阳",
+        "up": "未酉子寅",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "戊子3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "卯丑戌申",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "戊寅3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "卯丑子戌",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "戊辰3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "卯丑寅子",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "戊午3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "卯丑辰寅",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "戊申3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "卯丑午辰",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "戊戌3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "卯丑申午",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "己丑3": {
+        "w": "亥酉未",
+        "name": "时遁",
+        "up": "巳卯亥酉",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "己卯3": {
+        "w": "亥酉未",
+        "name": "时遁",
+        "up": "巳卯丑亥",
+        "kind": "三支",
+        "full": true,
+        "fits": true
+      },
+      "己巳3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "巳卯卯丑",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "己未3": {
+        "w": "丑巳巳",
+        "name": null,
+        "up": "巳卯巳卯",
+        "kind": "三支",
+        "full": false,
+        "fits": false
+      },
+      "己酉3": {
+        "w": "卯丑亥",
+        "name": "断涧",
+        "up": "巳卯未巳",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "己亥3": {
+        "w": "卯丑亥",
+        "name": "断涧",
+        "up": "巳卯酉未",
+        "kind": "三支",
+        "full": true,
+        "fits": true
+      },
+      "己丑11": {
+        "w": "卯巳未",
+        "name": "盈阳",
+        "up": "酉亥卯巳",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "己卯11": {
+        "w": "亥丑卯",
+        "name": "溟濛",
+        "up": "酉亥巳未",
+        "kind": "三支",
+        "full": true,
+        "fits": true
+      },
+      "己巳11": {
+        "w": "亥丑卯",
+        "name": "溟濛",
+        "up": "酉亥未酉",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "己未11": {
+        "w": "酉酉酉",
+        "name": null,
+        "up": "酉亥酉亥",
+        "kind": "三支",
+        "full": false,
+        "fits": false
+      },
+      "己酉11": {
+        "w": "丑卯巳",
+        "name": "出户",
+        "up": "酉亥亥丑",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "己亥11": {
+        "w": "丑卯巳",
+        "name": "出户",
+        "up": "酉亥丑卯",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "庚子3": {
+        "w": "午辰寅",
+        "name": "顾祖",
+        "up": "午辰戌申",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "庚寅3": {
+        "w": "午辰寅",
+        "name": "顾祖",
+        "up": "午辰子戌",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "庚辰3": {
+        "w": "午辰寅",
+        "name": "顾祖",
+        "up": "午辰寅子",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "庚午3": {
+        "w": "午辰寅",
+        "name": "顾祖",
+        "up": "午辰辰寅",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "庚申3": {
+        "w": "午辰寅",
+        "name": "顾祖",
+        "up": "午辰午辰",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "庚戌3": {
+        "w": "午辰寅",
+        "name": "顾祖",
+        "up": "午辰申午",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "庚子11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "戌子寅辰",
+        "kind": "三支",
+        "full": true,
+        "fits": true
+      },
+      "庚寅11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "戌子辰午",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "庚辰11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "戌子午申",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "庚午11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "戌子申戌",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "庚申11": {
+        "w": "子寅辰",
+        "name": "向阳",
+        "up": "戌子戌子",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "庚戌11": {
+        "w": "子寅辰",
+        "name": "向阳",
+        "up": "戌子子寅",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "辛丑3": {
+        "w": "亥酉未",
+        "name": "时遁",
+        "up": "申午亥酉",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "辛卯3": {
+        "w": "亥酉未",
+        "name": "时遁",
+        "up": "申午丑亥",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "辛巳3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "申午卯丑",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "辛未3": {
+        "w": "午辰寅",
+        "name": "顾祖",
+        "up": "申午巳卯",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "辛酉3": {
+        "w": "午辰寅",
+        "name": "顾祖",
+        "up": "申午未巳",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "辛亥3": {
+        "w": "午辰寅",
+        "name": "顾祖",
+        "up": "申午酉未",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "辛丑11": {
+        "w": "卯巳未",
+        "name": "盈阳",
+        "up": "子寅卯巳",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "辛卯11": {
+        "w": "巳未酉",
+        "name": "变盈",
+        "up": "子寅巳未",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "辛巳11": {
+        "w": "寅辰午",
+        "name": "出阳",
+        "up": "子寅未酉",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "辛未11": {
+        "w": "寅辰午",
+        "name": "出阳",
+        "up": "子寅酉亥",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "辛酉11": {
+        "w": "丑卯巳",
+        "name": "出户",
+        "up": "子寅亥丑",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "辛亥11": {
+        "w": "丑卯巳",
+        "name": "出户",
+        "up": "子寅丑卯",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "壬子3": {
+        "w": "戌申午",
+        "name": "悖戾",
+        "up": "酉未戌申",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "壬寅3": {
+        "w": "戌申午",
+        "name": "悖戾",
+        "up": "酉未子戌",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "壬辰3": {
+        "w": "寅子戌",
+        "name": "冥阴",
+        "up": "酉未寅子",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "壬午3": {
+        "w": "寅子戌",
+        "name": "冥阴",
+        "up": "酉未辰寅",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "壬申3": {
+        "w": "午辰寅",
+        "name": "顾祖",
+        "up": "酉未午辰",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "壬戌3": {
+        "w": "午辰寅",
+        "name": "顾祖",
+        "up": "酉未申午",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "壬子11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "丑卯寅辰",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "壬寅11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "丑卯辰午",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "壬辰11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "丑卯午申",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "壬午11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "丑卯申戌",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "壬申11": {
+        "w": "子寅辰",
+        "name": "向阳",
+        "up": "丑卯戌子",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "壬戌11": {
+        "w": "子寅辰",
+        "name": "向阳",
+        "up": "丑卯子寅",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "癸丑11": {
+        "w": "卯巳未",
+        "name": "盈阳",
+        "up": "卯巳卯巳",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "癸卯11": {
+        "w": "未酉亥",
+        "name": "入冥",
+        "up": "卯巳巳未",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "癸巳11": {
+        "w": "未酉亥",
+        "name": "入冥",
+        "up": "卯巳未酉",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "癸未11": {
+        "w": "巳未酉",
+        "name": "变盈",
+        "up": "卯巳酉亥",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "癸酉11": {
+        "w": "丑卯巳",
+        "name": "出户",
+        "up": "卯巳亥丑",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "癸亥11": {
+        "w": "丑卯巳",
+        "name": "出户",
+        "up": "卯巳丑卯",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "癸丑3": {
+        "w": "亥酉未",
+        "name": "时遁",
+        "up": "亥酉亥酉",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "癸卯3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "亥酉丑亥",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "癸巳3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "亥酉卯丑",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "癸未3": {
+        "w": "巳卯丑",
+        "name": "转悖",
+        "up": "亥酉巳卯",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "癸酉3": {
+        "w": "未巳卯",
+        "name": "回明",
+        "up": "亥酉未巳",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "癸亥3": {
+        "w": "未巳卯",
+        "name": "回明",
+        "up": "亥酉酉未",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      }
+    },
+    "F": {
+      "丁卯3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "巳卯丑亥",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "庚午3": {
+        "w": "午辰寅",
+        "name": "顾祖",
+        "up": "午辰辰寅",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "庚午11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "戌子申戌",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "甲戌3": {
+        "w": "午辰寅",
+        "name": "顾祖",
+        "up": "子戌申午",
+        "kind": "三支",
+        "full": true,
+        "fits": true
+      },
+      "甲戌11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "辰午子寅",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "己卯3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "巳卯丑亥",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "庚辰3": {
+        "w": "午辰寅",
+        "name": "顾祖",
+        "up": "午辰寅子",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "庚辰11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "戌子午申",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "甲申3": {
+        "w": "午辰寅",
+        "name": "顾祖",
+        "up": "子戌午辰",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "甲申11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "辰午戌子",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "庚寅3": {
+        "w": "午辰寅",
+        "name": "顾祖",
+        "up": "午辰子戌",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "庚寅11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "戌子辰午",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "辛卯3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "申午丑亥",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "甲午3": {
+        "w": "戌申午",
+        "name": "悖戾",
+        "up": "子戌辰寅",
+        "kind": "三支",
+        "full": true,
+        "fits": true
+      },
+      "甲午11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "辰午申戌",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "己亥11": {
+        "w": "丑卯巳",
+        "name": "出户",
+        "up": "酉亥丑卯",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "庚子3": {
+        "w": "午辰寅",
+        "name": "顾祖",
+        "up": "午辰戌申",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "庚子11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "戌子寅辰",
+        "kind": "三支",
+        "full": true,
+        "fits": true
+      },
+      "癸卯3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "亥酉丑亥",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "甲辰3": {
+        "w": "戌申午",
+        "name": "悖戾",
+        "up": "子戌寅子",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "甲辰11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "辰午午申",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "辛亥11": {
+        "w": "丑卯巳",
+        "name": "出户",
+        "up": "子寅丑卯",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "乙卯3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "寅子丑亥",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "癸亥11": {
+        "w": "丑卯巳",
+        "name": "出户",
+        "up": "卯巳丑卯",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "甲子3": {
+        "w": "戌申午",
+        "name": "悖戾",
+        "up": "子戌戌申",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "甲子11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "辰午寅辰",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "乙丑3": {
+        "w": "亥酉未",
+        "name": "时遁",
+        "up": "寅子亥酉",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "乙丑11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "午申卯巳",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丙寅3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "卯丑子戌",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丙寅11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "未酉辰午",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丁卯11": {
+        "w": "酉亥丑",
+        "name": "凝阴",
+        "up": "酉亥巳未",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "戊辰3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "卯丑寅子",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "戊辰11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "未酉午申",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "己巳3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "巳卯卯丑",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "己巳11": {
+        "w": "亥丑卯",
+        "name": "溟濛",
+        "up": "酉亥未酉",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "辛未3": {
+        "w": "午辰寅",
+        "name": "顾祖",
+        "up": "申午巳卯",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "辛未11": {
+        "w": "寅辰午",
+        "name": "出阳",
+        "up": "子寅酉亥",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "壬申3": {
+        "w": "午辰寅",
+        "name": "顾祖",
+        "up": "酉未午辰",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "壬申11": {
+        "w": "子寅辰",
+        "name": "向阳",
+        "up": "丑卯戌子",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "癸酉3": {
+        "w": "未巳卯",
+        "name": "回明",
+        "up": "亥酉未巳",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "癸酉11": {
+        "w": "丑卯巳",
+        "name": "出户",
+        "up": "卯巳亥丑",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "乙亥3": {
+        "w": "酉未巳",
+        "name": "励明",
+        "up": "寅子酉未",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "乙亥11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "午申丑卯",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丙子3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "卯丑戌申",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丙子11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "未酉寅辰",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丁丑3": {
+        "w": "亥酉未",
+        "name": "时遁",
+        "up": "巳卯亥酉",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丁丑11": {
+        "w": "酉亥丑",
+        "name": "凝阴",
+        "up": "酉亥卯巳",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "戊寅3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "卯丑子戌",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "戊寅11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "未酉辰午",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "己卯11": {
+        "w": "亥丑卯",
+        "name": "溟濛",
+        "up": "酉亥巳未",
+        "kind": "三支",
+        "full": true,
+        "fits": true
+      },
+      "辛巳3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "申午卯丑",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "辛巳11": {
+        "w": "巳未酉",
+        "name": "变盈",
+        "up": "子寅未酉",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "壬午3": {
+        "w": "寅子戌",
+        "name": "冥阴",
+        "up": "酉未辰寅",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "壬午11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "丑卯申戌",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "癸未3": {
+        "w": "巳卯丑",
+        "name": "转悖",
+        "up": "亥酉巳卯",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "癸未11": {
+        "w": "巳未酉",
+        "name": "变盈",
+        "up": "卯巳酉亥",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "乙酉3": {
+        "w": "未巳卯",
+        "name": "回明",
+        "up": "寅子未巳",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "乙酉11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "午申亥丑",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丙戌3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "卯丑申午",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丙戌11": {
+        "w": "子寅辰",
+        "name": "向阳",
+        "up": "未酉子寅",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丁亥3": {
+        "w": "酉未巳",
+        "name": "励明",
+        "up": "巳卯酉未",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丁亥11": {
+        "w": "酉亥丑",
+        "name": "凝阴",
+        "up": "酉亥丑卯",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "戊子3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "卯丑戌申",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "戊子11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "未酉寅辰",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "己丑3": {
+        "w": "亥酉未",
+        "name": "时遁",
+        "up": "巳卯亥酉",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "己丑11": {
+        "w": "卯巳未",
+        "name": "盈阳",
+        "up": "酉亥卯巳",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "辛卯11": {
+        "w": "卯巳未",
+        "name": "盈阳",
+        "up": "子寅巳未",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "壬辰3": {
+        "w": "寅子戌",
+        "name": "冥阴",
+        "up": "酉未寅子",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "壬辰11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "丑卯午申",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "癸巳3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "亥酉卯丑",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "癸巳11": {
+        "w": "未酉亥",
+        "name": "入冥",
+        "up": "卯巳未酉",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "乙未3": {
+        "w": "亥寅巳",
+        "name": null,
+        "up": "寅子巳卯",
+        "kind": "三支",
+        "full": false,
+        "fits": false
+      },
+      "乙未11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "午申酉亥",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丙申3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "卯丑午辰",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丙申11": {
+        "w": "子寅辰",
+        "name": "向阳",
+        "up": "未酉戌子",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丁酉3": {
+        "w": "丑巳巳",
+        "name": null,
+        "up": "巳卯未巳",
+        "kind": "三支",
+        "full": false,
+        "fits": false
+      },
+      "丁酉11": {
+        "w": "酉亥丑",
+        "name": "凝阴",
+        "up": "酉亥亥丑",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "戊戌3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "卯丑申午",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "戊戌11": {
+        "w": "子寅辰",
+        "name": "向阳",
+        "up": "未酉子寅",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "己亥3": {
+        "w": "卯丑亥",
+        "name": "断涧",
+        "up": "巳卯酉未",
+        "kind": "三支",
+        "full": true,
+        "fits": true
+      },
+      "辛丑3": {
+        "w": "亥酉未",
+        "name": "时遁",
+        "up": "申午亥酉",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "辛丑11": {
+        "w": "□□□",
+        "name": null,
+        "up": "子寅卯巳",
+        "kind": "缺",
+        "full": null,
+        "fits": false
+      },
+      "壬寅3": {
+        "w": "戌申午",
+        "name": "悖戾",
+        "up": "酉未子戌",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "壬寅11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "丑卯辰午",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "癸卯11": {
+        "w": "未酉亥",
+        "name": "入冥",
+        "up": "卯巳巳未",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "乙巳3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "寅子卯丑",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "乙巳11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "午申未酉",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丙午3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "卯丑辰寅",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丙午11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "未酉申戌",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丁未3": {
+        "w": "丑巳巳",
+        "name": null,
+        "up": "巳卯巳卯",
+        "kind": "三支",
+        "full": false,
+        "fits": false
+      },
+      "丁未11": {
+        "w": "酉亥丑",
+        "name": "凝阴",
+        "up": "酉亥酉亥",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "戊申3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "卯丑午辰",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "戊申11": {
+        "w": "子寅辰",
+        "name": "向阳",
+        "up": "未酉戌子",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "己酉3": {
+        "w": "卯丑亥",
+        "name": "断涧",
+        "up": "巳卯未巳",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "己酉11": {
+        "w": "丑卯巳",
+        "name": "出户",
+        "up": "酉亥亥丑",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "庚戌3": {
+        "w": "午辰寅",
+        "name": "顾祖",
+        "up": "午辰申午",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "庚戌11": {
+        "w": "子寅辰",
+        "name": "向阳",
+        "up": "戌子子寅",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "辛亥3": {
+        "w": "午辰寅",
+        "name": "顾祖",
+        "up": "申午酉未",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "壬子3": {
+        "w": "戌申午",
+        "name": "悖戾",
+        "up": "酉未戌申",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "壬子11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "丑卯寅辰",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "癸丑3": {
+        "w": "亥酉未",
+        "name": "时遁",
+        "up": "亥酉亥酉",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "癸丑11": {
+        "w": "卯巳未",
+        "name": "盈阳",
+        "up": "卯巳卯巳",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "甲寅3": {
+        "w": "戌申午",
+        "name": "悖戾",
+        "up": "子戌子戌",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "甲寅11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "辰午辰午",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "乙卯11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "午申巳未",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丙辰3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "卯丑寅子",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丙辰11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "未酉午申",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丁巳3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "巳卯卯丑",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丁巳11": {
+        "w": "酉亥丑",
+        "name": "凝阴",
+        "up": "酉亥未酉",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "戊午3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "卯丑辰寅",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "戊午11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "未酉申戌",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "己未3": {
+        "w": "丑巳巳",
+        "name": null,
+        "up": "巳卯巳卯",
+        "kind": "三支",
+        "full": false,
+        "fits": false
+      },
+      "己未11": {
+        "w": "酉酉酉",
+        "name": null,
+        "up": "酉亥酉亥",
+        "kind": "三支",
+        "full": false,
+        "fits": false
+      },
+      "庚申3": {
+        "w": "午辰寅",
+        "name": "顾祖",
+        "up": "午辰午辰",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "庚申11": {
+        "w": "子寅辰",
+        "name": "向阳",
+        "up": "戌子戌子",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "辛酉3": {
+        "w": "午辰寅",
+        "name": "顾祖",
+        "up": "申午未巳",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "辛酉11": {
+        "w": "丑卯巳",
+        "name": "出户",
+        "up": "子寅亥丑",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "壬戌3": {
+        "w": "午辰寅",
+        "name": "顾祖",
+        "up": "酉未申午",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "壬戌11": {
+        "w": "子寅辰",
+        "name": "向阳",
+        "up": "丑卯子寅",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "癸亥3": {
+        "w": "未巳卯",
+        "name": "回明",
+        "up": "亥酉酉未",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      }
+    },
+    "S": {
+      "丁卯3": {
+        "w": "亥酉未",
+        "name": "时遁",
+        "up": "巳卯丑亥",
+        "kind": "三支",
+        "full": true,
+        "fits": true
+      },
+      "庚午3": {
+        "w": "寅子戌",
+        "name": "冥阴",
+        "up": "午辰辰寅",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "庚午11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "戌子申戌",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "甲戌3": {
+        "w": "午辰寅",
+        "name": "顾祖",
+        "up": "子戌申午",
+        "kind": "三支",
+        "full": true,
+        "fits": true
+      },
+      "甲戌11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "辰午子寅",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "己卯3": {
+        "w": "亥酉未",
+        "name": "时遁",
+        "up": "巳卯丑亥",
+        "kind": "三支",
+        "full": true,
+        "fits": true
+      },
+      "庚辰3": {
+        "w": "寅子戌",
+        "name": "冥阴",
+        "up": "午辰寅子",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "庚辰11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "戌子午申",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "甲申3": {
+        "w": "午辰寅",
+        "name": "顾祖",
+        "up": "子戌午辰",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "甲申11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "辰午戌子",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "庚寅3": {
+        "w": "午辰寅",
+        "name": "顾祖",
+        "up": "午辰子戌",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "庚寅11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "戌子辰午",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "辛卯3": {
+        "w": "亥酉未",
+        "name": "时遁",
+        "up": "申午丑亥",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "甲午3": {
+        "w": "寅子戌",
+        "name": "冥阴",
+        "up": "子戌辰寅",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "甲午11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "辰午申戌",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "己亥11": {
+        "w": "丑卯巳",
+        "name": "出户",
+        "up": "酉亥丑卯",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "庚子3": {
+        "w": "午辰寅",
+        "name": "顾祖",
+        "up": "午辰戌申",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "庚子11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "戌子寅辰",
+        "kind": "三支",
+        "full": true,
+        "fits": true
+      },
+      "癸卯3": {
+        "w": "亥酉未",
+        "name": "时遁",
+        "up": "亥酉丑亥",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "甲辰3": {
+        "w": "寅子戌",
+        "name": "冥阴",
+        "up": "子戌寅子",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "甲辰11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "辰午午申",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "辛亥11": {
+        "w": "丑卯巳",
+        "name": "出户",
+        "up": "子寅丑卯",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "乙卯3": {
+        "w": "亥酉未",
+        "name": "时遁",
+        "up": "寅子丑亥",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "癸亥11": {
+        "w": "丑卯巳",
+        "name": "出户",
+        "up": "卯巳丑卯",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "甲子3": {
+        "w": "戌申午",
+        "name": "悖戾",
+        "up": "子戌戌申",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "甲子11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "辰午寅辰",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "乙丑3": {
+        "w": "亥酉未",
+        "name": "时遁",
+        "up": "寅子亥酉",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "乙丑11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "午申卯巳",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丙寅3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "卯丑子戌",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丙寅11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "未酉辰午",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丁卯11": {
+        "w": "酉亥丑",
+        "name": "凝阴",
+        "up": "酉亥巳未",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "戊辰3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "卯丑寅子",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "戊辰11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "未酉午申",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "己巳3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "巳卯卯丑",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "己巳11": {
+        "w": "亥丑卯",
+        "name": "溟濛",
+        "up": "酉亥未酉",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "辛未3": {
+        "w": "午辰寅",
+        "name": "顾祖",
+        "up": "申午巳卯",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "辛未11": {
+        "w": "寅辰午",
+        "name": "出阳",
+        "up": "子寅酉亥",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "壬申3": {
+        "w": "午辰寅",
+        "name": "顾祖",
+        "up": "酉未午辰",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "壬申11": {
+        "w": "子寅辰",
+        "name": "向阳",
+        "up": "丑卯戌子",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "癸酉3": {
+        "w": "未巳卯",
+        "name": "回明",
+        "up": "亥酉未巳",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "癸酉11": {
+        "w": "丑卯巳",
+        "name": "出户",
+        "up": "卯巳亥丑",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "乙亥3": {
+        "w": "酉未巳",
+        "name": "励明",
+        "up": "寅子酉未",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "乙亥11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "午申丑卯",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丙子3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "卯丑戌申",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丙子11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "未酉寅辰",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丁丑3": {
+        "w": "亥酉未",
+        "name": "时遁",
+        "up": "巳卯亥酉",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丁丑11": {
+        "w": "酉亥丑",
+        "name": "凝阴",
+        "up": "酉亥卯巳",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "戊寅3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "卯丑子戌",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "戊寅11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "未酉辰午",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "己卯11": {
+        "w": "亥丑卯",
+        "name": "溟濛",
+        "up": "酉亥巳未",
+        "kind": "三支",
+        "full": true,
+        "fits": true
+      },
+      "辛巳3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "申午卯丑",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "辛巳11": {
+        "w": "寅辰午",
+        "name": "出阳",
+        "up": "子寅未酉",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "壬午3": {
+        "w": "寅子戌",
+        "name": "冥阴",
+        "up": "酉未辰寅",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "壬午11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "丑卯申戌",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "癸未3": {
+        "w": "巳卯丑",
+        "name": "转悖",
+        "up": "亥酉巳卯",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "癸未11": {
+        "w": "巳未酉",
+        "name": "变盈",
+        "up": "卯巳酉亥",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "乙酉3": {
+        "w": "未巳卯",
+        "name": "回明",
+        "up": "寅子未巳",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "乙酉11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "午申亥丑",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丙戌3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "卯丑申午",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丙戌11": {
+        "w": "子寅辰",
+        "name": "向阳",
+        "up": "未酉子寅",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丁亥3": {
+        "w": "酉未巳",
+        "name": "励明",
+        "up": "巳卯酉未",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丁亥11": {
+        "w": "酉亥丑",
+        "name": "凝阴",
+        "up": "酉亥丑卯",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "戊子3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "卯丑戌申",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "戊子11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "未酉寅辰",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "己丑3": {
+        "w": "亥酉未",
+        "name": "时遁",
+        "up": "巳卯亥酉",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "己丑11": {
+        "w": "卯巳未",
+        "name": "盈阳",
+        "up": "酉亥卯巳",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "辛卯11": {
+        "w": "巳未酉",
+        "name": "变盈",
+        "up": "子寅巳未",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "壬辰3": {
+        "w": "寅子戌",
+        "name": "冥阴",
+        "up": "酉未寅子",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "壬辰11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "丑卯午申",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "癸巳3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "亥酉卯丑",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "癸巳11": {
+        "w": "未酉亥",
+        "name": "入冥",
+        "up": "卯巳未酉",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "乙未3": {
+        "w": "亥寅巳",
+        "name": null,
+        "up": "寅子巳卯",
+        "kind": "三支",
+        "full": false,
+        "fits": false
+      },
+      "乙未11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "午申酉亥",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丙申3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "卯丑午辰",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丙申11": {
+        "w": "子寅辰",
+        "name": "向阳",
+        "up": "未酉戌子",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丁酉3": {
+        "w": "丑巳巳",
+        "name": null,
+        "up": "巳卯未巳",
+        "kind": "三支",
+        "full": false,
+        "fits": false
+      },
+      "丁酉11": {
+        "w": "酉亥丑",
+        "name": "凝阴",
+        "up": "酉亥亥丑",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "戊戌3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "卯丑申午",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "戊戌11": {
+        "w": "子寅辰",
+        "name": "向阳",
+        "up": "未酉子寅",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "己亥3": {
+        "w": "卯丑亥",
+        "name": "断涧",
+        "up": "巳卯酉未",
+        "kind": "三支",
+        "full": true,
+        "fits": true
+      },
+      "辛丑3": {
+        "w": "亥酉未",
+        "name": "时遁",
+        "up": "申午亥酉",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "辛丑11": {
+        "w": "卯巳未",
+        "name": "盈阳",
+        "up": "子寅卯巳",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "壬寅3": {
+        "w": "戌申午",
+        "name": "悖戾",
+        "up": "酉未子戌",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "壬寅11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "丑卯辰午",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "癸卯11": {
+        "w": "未酉亥",
+        "name": "入冥",
+        "up": "卯巳巳未",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "乙巳3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "寅子卯丑",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "乙巳11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "午申未酉",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丙午3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "卯丑辰寅",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丙午11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "未酉申戌",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丁未3": {
+        "w": "丑巳巳",
+        "name": null,
+        "up": "巳卯巳卯",
+        "kind": "三支",
+        "full": false,
+        "fits": false
+      },
+      "丁未11": {
+        "w": "酉亥丑",
+        "name": "凝阴",
+        "up": "酉亥酉亥",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "戊申3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "卯丑午辰",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "戊申11": {
+        "w": "子寅辰",
+        "name": "向阳",
+        "up": "未酉戌子",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "己酉3": {
+        "w": "卯丑亥",
+        "name": "断涧",
+        "up": "巳卯未巳",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "己酉11": {
+        "w": "丑卯巳",
+        "name": "出户",
+        "up": "酉亥亥丑",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "庚戌3": {
+        "w": "午辰寅",
+        "name": "顾祖",
+        "up": "午辰申午",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "庚戌11": {
+        "w": "子寅辰",
+        "name": "向阳",
+        "up": "戌子子寅",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "辛亥3": {
+        "w": "午辰寅",
+        "name": "顾祖",
+        "up": "申午酉未",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "壬子3": {
+        "w": "戌申午",
+        "name": "悖戾",
+        "up": "酉未戌申",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "壬子11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "丑卯寅辰",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "癸丑3": {
+        "w": "亥酉未",
+        "name": "时遁",
+        "up": "亥酉亥酉",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "癸丑11": {
+        "w": "卯巳未",
+        "name": "盈阳",
+        "up": "卯巳卯巳",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "甲寅3": {
+        "w": "戌申午",
+        "name": "悖戾",
+        "up": "子戌子戌",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "甲寅11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "辰午辰午",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "乙卯11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "午申巳未",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丙辰3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "卯丑寅子",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丙辰11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "未酉午申",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丁巳3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "巳卯卯丑",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丁巳11": {
+        "w": "酉亥丑",
+        "name": "凝阴",
+        "up": "酉亥未酉",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "戊午3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "卯丑辰寅",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "戊午11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "未酉申戌",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "己未3": {
+        "w": "丑巳巳",
+        "name": null,
+        "up": "巳卯巳卯",
+        "kind": "三支",
+        "full": false,
+        "fits": false
+      },
+      "己未11": {
+        "w": "酉酉酉",
+        "name": null,
+        "up": "酉亥酉亥",
+        "kind": "三支",
+        "full": false,
+        "fits": false
+      },
+      "庚申3": {
+        "w": "午辰寅",
+        "name": "顾祖",
+        "up": "午辰午辰",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "庚申11": {
+        "w": "子寅辰",
+        "name": "向阳",
+        "up": "戌子戌子",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "辛酉3": {
+        "w": "午辰寅",
+        "name": "顾祖",
+        "up": "申午未巳",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "辛酉11": {
+        "w": "丑卯巳",
+        "name": "出户",
+        "up": "子寅亥丑",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "壬戌3": {
+        "w": "午辰寅",
+        "name": "顾祖",
+        "up": "酉未申午",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "壬戌11": {
+        "w": "子寅辰",
+        "name": "向阳",
+        "up": "丑卯子寅",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "癸亥3": {
+        "w": "未巳卯",
+        "name": "回明",
+        "up": "亥酉酉未",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      }
+    },
+    "Y": {
+      "丁卯3": {
+        "w": "亥酉未",
+        "name": "时遁",
+        "up": "巳卯丑亥",
+        "kind": "三支",
+        "full": true,
+        "fits": true
+      },
+      "庚午3": {
+        "w": "寅子戌",
+        "name": "冥阴",
+        "up": "午辰辰寅",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "庚午11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "戌子申戌",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "甲戌3": {
+        "w": "午辰寅",
+        "name": "顾祖",
+        "up": "子戌申午",
+        "kind": "三支",
+        "full": true,
+        "fits": true
+      },
+      "甲戌11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "辰午子寅",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "己卯3": {
+        "w": "亥酉未",
+        "name": "时遁",
+        "up": "巳卯丑亥",
+        "kind": "三支",
+        "full": true,
+        "fits": true
+      },
+      "庚辰3": {
+        "w": "寅子戌",
+        "name": "冥阴",
+        "up": "午辰寅子",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "庚辰11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "戌子午申",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "甲申3": {
+        "w": "午辰寅",
+        "name": "顾祖",
+        "up": "子戌午辰",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "甲申11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "辰午戌子",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "庚寅3": {
+        "w": "午辰寅",
+        "name": "顾祖",
+        "up": "午辰子戌",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "庚寅11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "戌子辰午",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "辛卯3": {
+        "w": "亥酉未",
+        "name": "时遁",
+        "up": "申午丑亥",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "甲午3": {
+        "w": "寅子戌",
+        "name": "冥阴",
+        "up": "子戌辰寅",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "甲午11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "辰午申戌",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "己亥11": {
+        "w": "丑卯巳",
+        "name": "出户",
+        "up": "酉亥丑卯",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "庚子3": {
+        "w": "午辰寅",
+        "name": "顾祖",
+        "up": "午辰戌申",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "庚子11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "戌子寅辰",
+        "kind": "三支",
+        "full": true,
+        "fits": true
+      },
+      "癸卯3": {
+        "w": "亥酉未",
+        "name": "时遁",
+        "up": "亥酉丑亥",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "甲辰3": {
+        "w": "寅子戌",
+        "name": "冥阴",
+        "up": "子戌寅子",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "甲辰11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "辰午午申",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "辛亥11": {
+        "w": "丑卯巳",
+        "name": "出户",
+        "up": "子寅丑卯",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "乙卯3": {
+        "w": "亥酉未",
+        "name": "时遁",
+        "up": "寅子丑亥",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "癸亥11": {
+        "w": "丑卯巳",
+        "name": "出户",
+        "up": "卯巳丑卯",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "甲子3": {
+        "w": "戌申午",
+        "name": "悖戾",
+        "up": "子戌戌申",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "甲子11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "辰午寅辰",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "乙丑3": {
+        "w": "亥酉未",
+        "name": "时遁",
+        "up": "寅子亥酉",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "乙丑11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "午申卯巳",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丙寅3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "卯丑子戌",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丙寅11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "未酉辰午",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丁卯11": {
+        "w": "酉亥丑",
+        "name": "凝阴",
+        "up": "酉亥巳未",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "戊辰3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "卯丑寅子",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "戊辰11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "未酉午申",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "己巳3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "巳卯卯丑",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "己巳11": {
+        "w": "亥丑卯",
+        "name": "溟濛",
+        "up": "酉亥未酉",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "辛未3": {
+        "w": "午辰寅",
+        "name": "顾祖",
+        "up": "申午巳卯",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "辛未11": {
+        "w": "寅辰午",
+        "name": "出阳",
+        "up": "子寅酉亥",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "壬申3": {
+        "w": "午辰寅",
+        "name": "顾祖",
+        "up": "酉未午辰",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "壬申11": {
+        "w": "子寅辰",
+        "name": "向阳",
+        "up": "丑卯戌子",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "癸酉3": {
+        "w": "未巳卯",
+        "name": "回明",
+        "up": "亥酉未巳",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "癸酉11": {
+        "w": "丑卯巳",
+        "name": "出户",
+        "up": "卯巳亥丑",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "乙亥3": {
+        "w": "酉未巳",
+        "name": "励明",
+        "up": "寅子酉未",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "乙亥11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "午申丑卯",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丙子3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "卯丑戌申",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丙子11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "未酉寅辰",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丁丑3": {
+        "w": "亥酉未",
+        "name": "时遁",
+        "up": "巳卯亥酉",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丁丑11": {
+        "w": "酉亥丑",
+        "name": "凝阴",
+        "up": "酉亥卯巳",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "戊寅3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "卯丑子戌",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "戊寅11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "未酉辰午",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "己卯11": {
+        "w": "亥丑卯",
+        "name": "溟濛",
+        "up": "酉亥巳未",
+        "kind": "三支",
+        "full": true,
+        "fits": true
+      },
+      "辛巳3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "申午卯丑",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "辛巳11": {
+        "w": "寅辰午",
+        "name": "出阳",
+        "up": "子寅未酉",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "壬午3": {
+        "w": "寅子戌",
+        "name": "冥阴",
+        "up": "酉未辰寅",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "壬午11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "丑卯申戌",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "癸未3": {
+        "w": "巳卯丑",
+        "name": "转悖",
+        "up": "亥酉巳卯",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "癸未11": {
+        "w": "巳未酉",
+        "name": "变盈",
+        "up": "卯巳酉亥",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "乙酉3": {
+        "w": "未巳卯",
+        "name": "回明",
+        "up": "寅子未巳",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "乙酉11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "午申亥丑",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丙戌3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "卯丑申午",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丙戌11": {
+        "w": "子寅辰",
+        "name": "向阳",
+        "up": "未酉子寅",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丁亥3": {
+        "w": "酉未巳",
+        "name": "励明",
+        "up": "巳卯酉未",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丁亥11": {
+        "w": "酉亥丑",
+        "name": "凝阴",
+        "up": "酉亥丑卯",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "戊子3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "卯丑戌申",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "戊子11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "未酉寅辰",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "己丑3": {
+        "w": "亥酉未",
+        "name": "时遁",
+        "up": "巳卯亥酉",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "己丑11": {
+        "w": "卯巳未",
+        "name": "盈阳",
+        "up": "酉亥卯巳",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "辛卯11": {
+        "w": "巳未酉",
+        "name": "变盈",
+        "up": "子寅巳未",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "壬辰3": {
+        "w": "寅子戌",
+        "name": "冥阴",
+        "up": "酉未寅子",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "壬辰11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "丑卯午申",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "癸巳3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "亥酉卯丑",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "癸巳11": {
+        "w": "未酉亥",
+        "name": "入冥",
+        "up": "卯巳未酉",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "乙未3": {
+        "w": "亥寅巳",
+        "name": null,
+        "up": "寅子巳卯",
+        "kind": "三支",
+        "full": false,
+        "fits": false
+      },
+      "乙未11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "午申酉亥",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丙申3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "卯丑午辰",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丙申11": {
+        "w": "子寅辰",
+        "name": "向阳",
+        "up": "未酉戌子",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丁酉3": {
+        "w": "丑巳巳",
+        "name": null,
+        "up": "巳卯未巳",
+        "kind": "三支",
+        "full": false,
+        "fits": false
+      },
+      "丁酉11": {
+        "w": "酉亥丑",
+        "name": "凝阴",
+        "up": "酉亥亥丑",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "戊戌3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "卯丑申午",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "戊戌11": {
+        "w": "子寅辰",
+        "name": "向阳",
+        "up": "未酉子寅",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "己亥3": {
+        "w": "卯丑亥",
+        "name": "断涧",
+        "up": "巳卯酉未",
+        "kind": "三支",
+        "full": true,
+        "fits": true
+      },
+      "辛丑3": {
+        "w": "亥酉未",
+        "name": "时遁",
+        "up": "申午亥酉",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "辛丑11": {
+        "w": "卯巳未",
+        "name": "盈阳",
+        "up": "子寅卯巳",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "壬寅3": {
+        "w": "戌申午",
+        "name": "悖戾",
+        "up": "酉未子戌",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "壬寅11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "丑卯辰午",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "癸卯11": {
+        "w": "未酉亥",
+        "name": "入冥",
+        "up": "卯巳巳未",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "乙巳3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "寅子卯丑",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "乙巳11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "午申未酉",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丙午3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "卯丑辰寅",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丙午11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "未酉申戌",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丁未3": {
+        "w": "丑巳巳",
+        "name": null,
+        "up": "巳卯巳卯",
+        "kind": "三支",
+        "full": false,
+        "fits": false
+      },
+      "丁未11": {
+        "w": "酉亥丑",
+        "name": "凝阴",
+        "up": "酉亥酉亥",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "戊申3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "卯丑午辰",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "戊申11": {
+        "w": "子寅辰",
+        "name": "向阳",
+        "up": "未酉戌子",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "己酉3": {
+        "w": "卯丑亥",
+        "name": "断涧",
+        "up": "巳卯未巳",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "己酉11": {
+        "w": "丑卯巳",
+        "name": "出户",
+        "up": "酉亥亥丑",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "庚戌3": {
+        "w": "午辰寅",
+        "name": "顾祖",
+        "up": "午辰申午",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "庚戌11": {
+        "w": "子寅辰",
+        "name": "向阳",
+        "up": "戌子子寅",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "辛亥3": {
+        "w": "午辰寅",
+        "name": "顾祖",
+        "up": "申午酉未",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "壬子3": {
+        "w": "戌申午",
+        "name": "悖戾",
+        "up": "酉未戌申",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "壬子11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "丑卯寅辰",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "癸丑3": {
+        "w": "亥酉未",
+        "name": "时遁",
+        "up": "亥酉亥酉",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "癸丑11": {
+        "w": "卯巳未",
+        "name": "盈阳",
+        "up": "卯巳卯巳",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "甲寅3": {
+        "w": "戌申午",
+        "name": "悖戾",
+        "up": "子戌子戌",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "甲寅11": {
+        "w": "辰午申",
+        "name": "登三天",
+        "up": "辰午辰午",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "乙卯11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "午申巳未",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丙辰3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "卯丑寅子",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丙辰11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "未酉午申",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丁巳3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "巳卯卯丑",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "丁巳11": {
+        "w": "酉亥丑",
+        "name": "凝阴",
+        "up": "酉亥未酉",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "戊午3": {
+        "w": "丑亥酉",
+        "name": "极阴",
+        "up": "卯丑辰寅",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "戊午11": {
+        "w": "申戌子",
+        "name": "涉三渊",
+        "up": "未酉申戌",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "己未3": {
+        "w": "丑巳巳",
+        "name": null,
+        "up": "巳卯巳卯",
+        "kind": "三支",
+        "full": false,
+        "fits": false
+      },
+      "己未11": {
+        "w": "酉酉酉",
+        "name": null,
+        "up": "酉亥酉亥",
+        "kind": "三支",
+        "full": false,
+        "fits": false
+      },
+      "庚申3": {
+        "w": "午辰寅",
+        "name": "顾祖",
+        "up": "午辰午辰",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "庚申11": {
+        "w": "子寅辰",
+        "name": "向阳",
+        "up": "戌子戌子",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "辛酉3": {
+        "w": "午辰寅",
+        "name": "顾祖",
+        "up": "申午未巳",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "辛酉11": {
+        "w": "丑卯巳",
+        "name": "出户",
+        "up": "子寅亥丑",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "壬戌3": {
+        "w": "午辰寅",
+        "name": "顾祖",
+        "up": "酉未申午",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "壬戌11": {
+        "w": "子寅辰",
+        "name": "向阳",
+        "up": "丑卯子寅",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      },
+      "癸亥3": {
+        "w": "未巳卯",
+        "name": "回明",
+        "up": "亥酉酉未",
+        "kind": "三支",
+        "full": false,
+        "fits": true
+      }
+    }
+  }
+}

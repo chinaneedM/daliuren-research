@@ -1,0 +1,448 @@
+{
+  "甲子11": {
+    "q": {
+      "key": "甲子11",
+      "delta": 2,
+      "lessons": [
+        "辰甲",
+        "午辰",
+        "寅子",
+        "辰寅"
+      ],
+      "layer": "贼",
+      "positions": "14",
+      "raw": "辰辰",
+      "ground": {
+        "辰": "寅"
+      },
+      "eligible": "辰",
+      "marks": {
+        "辰": [
+          "寅=寅甲",
+          "卯=卯"
+        ]
+      },
+      "depths": {
+        "辰": 3
+      },
+      "parity_first": "辰",
+      "rank_first": "辰",
+      "depth_after_parity": "辰"
+    },
+    "words": {
+      "K": "辰午戌",
+      "T": "辰午申",
+      "D": "辰午申",
+      "F": "辰午申",
+      "S": "辰午申",
+      "Y": "辰午申"
+    },
+    "trials": {
+      "辰午戌": {
+        "mask": "001",
+        "seats": "寅辰申",
+        "gods": [
+          "六青玄",
+          "六蛇玄"
+        ],
+        "ghost": false,
+        "horse": false,
+        "back": false,
+        "distinct": "寅辰午戌",
+        "follows": false
+      },
+      "辰午申": {
+        "mask": "000",
+        "seats": "寅辰午",
+        "gods": [
+          "六青白",
+          "六蛇后"
+        ],
+        "ghost": true,
+        "horse": false,
+        "back": false,
+        "distinct": "寅辰午申",
+        "follows": true
+      }
+    },
+    "omitSeat": {
+      "辰": 1
+    }
+  },
+  "甲戌11": {
+    "q": {
+      "key": "甲戌11",
+      "delta": 2,
+      "lessons": [
+        "辰甲",
+        "午辰",
+        "子戌",
+        "寅子"
+      ],
+      "layer": "贼",
+      "positions": "13",
+      "raw": "辰子",
+      "ground": {
+        "辰": "寅",
+        "子": "戌"
+      },
+      "eligible": "辰子",
+      "marks": {
+        "辰": [
+          "寅=寅甲",
+          "卯=卯"
+        ],
+        "子": [
+          "戌=戌"
+        ]
+      },
+      "depths": {
+        "辰": 3,
+        "子": 1
+      },
+      "parity_first": "辰",
+      "rank_first": "辰",
+      "depth_after_parity": "辰"
+    },
+    "words": {
+      "K": "辰午戌",
+      "T": "辰午申",
+      "D": "辰午申",
+      "F": "辰午申",
+      "S": "辰午申",
+      "Y": "辰午申"
+    },
+    "trials": {
+      "辰午戌": {
+        "mask": "002",
+        "seats": "寅辰申",
+        "gods": [
+          "六青玄",
+          "六蛇玄"
+        ],
+        "ghost": false,
+        "horse": false,
+        "back": false,
+        "distinct": "子寅辰午戌",
+        "follows": false
+      },
+      "辰午申": {
+        "mask": "001",
+        "seats": "寅辰午",
+        "gods": [
+          "六青白",
+          "六蛇后"
+        ],
+        "ghost": true,
+        "horse": true,
+        "back": false,
+        "distinct": "子寅辰午申",
+        "follows": true
+      }
+    },
+    "omitSeat": {
+      "辰": 1,
+      "子": 0
+    }
+  },
+  "甲申11": {
+    "q": {
+      "key": "甲申11",
+      "delta": 2,
+      "lessons": [
+        "辰甲",
+        "午辰",
+        "戌申",
+        "子戌"
+      ],
+      "layer": "贼",
+      "positions": "14",
+      "raw": "辰子",
+      "ground": {
+        "辰": "寅",
+        "子": "戌"
+      },
+      "eligible": "辰子",
+      "marks": {
+        "辰": [
+          "寅=寅甲",
+          "卯=卯"
+        ],
+        "子": [
+          "戌=戌"
+        ]
+      },
+      "depths": {
+        "辰": 3,
+        "子": 1
+      },
+      "parity_first": "辰",
+      "rank_first": "辰",
+      "depth_after_parity": "辰"
+    },
+    "words": {
+      "K": "辰午戌",
+      "T": "辰午申",
+      "D": "辰午申",
+      "F": "辰午申",
+      "S": "辰午申",
+      "Y": "辰午申"
+    },
+    "trials": {
+      "辰午戌": {
+        "mask": "010",
+        "seats": "寅辰申",
+        "gods": [
+          "六青玄",
+          "六蛇玄"
+        ],
+        "ghost": false,
+        "horse": false,
+        "back": true,
+        "distinct": "子辰午戌",
+        "follows": false
+      },
+      "辰午申": {
+        "mask": "012",
+        "seats": "寅辰午",
+        "gods": [
+          "六青白",
+          "六蛇后"
+        ],
+        "ghost": true,
+        "horse": false,
+        "back": false,
+        "distinct": "子辰午申戌",
+        "follows": true
+      }
+    },
+    "omitSeat": {
+      "辰": 1,
+      "子": 0
+    }
+  },
+  "甲午11": {
+    "q": {
+      "key": "甲午11",
+      "delta": 2,
+      "lessons": [
+        "辰甲",
+        "午辰",
+        "申午",
+        "戌申"
+      ],
+      "layer": "贼",
+      "positions": "13",
+      "raw": "辰申",
+      "ground": {
+        "辰": "寅",
+        "申": "午"
+      },
+      "eligible": "辰申",
+      "marks": {
+        "辰": [
+          "寅=寅甲",
+          "卯=卯"
+        ],
+        "申": [
+          "午=午",
+          "未=丁"
+        ]
+      },
+      "depths": {
+        "辰": 3,
+        "申": 2
+      },
+      "parity_first": "辰",
+      "rank_first": "辰",
+      "depth_after_parity": "辰"
+    },
+    "words": {
+      "K": "辰午戌",
+      "T": "辰午申",
+      "D": "辰午申",
+      "F": "辰午申",
+      "S": "辰午申",
+      "Y": "辰午申"
+    },
+    "trials": {
+      "辰午戌": {
+        "mask": "120",
+        "seats": "寅辰申",
+        "gods": [
+          "六青玄",
+          "六蛇玄"
+        ],
+        "ghost": false,
+        "horse": false,
+        "back": true,
+        "distinct": "辰午申戌",
+        "follows": false
+      },
+      "辰午申": {
+        "mask": "120",
+        "seats": "寅辰午",
+        "gods": [
+          "六青白",
+          "六蛇后"
+        ],
+        "ghost": true,
+        "horse": true,
+        "back": true,
+        "distinct": "辰午申戌",
+        "follows": true
+      }
+    },
+    "omitSeat": {
+      "辰": 1,
+      "申": 1
+    }
+  },
+  "甲辰11": {
+    "q": {
+      "key": "甲辰11",
+      "delta": 2,
+      "lessons": [
+        "辰甲",
+        "午辰",
+        "午辰",
+        "申午"
+      ],
+      "layer": "贼",
+      "positions": "14",
+      "raw": "辰申",
+      "ground": {
+        "辰": "寅",
+        "申": "午"
+      },
+      "eligible": "辰申",
+      "marks": {
+        "辰": [
+          "寅=寅甲",
+          "卯=卯"
+        ],
+        "申": [
+          "午=午",
+          "未=丁"
+        ]
+      },
+      "depths": {
+        "辰": 3,
+        "申": 2
+      },
+      "parity_first": "辰",
+      "rank_first": "辰",
+      "depth_after_parity": "辰"
+    },
+    "words": {
+      "K": "辰午戌",
+      "T": "辰午申",
+      "D": "辰午申",
+      "F": "辰午申",
+      "S": "辰午申",
+      "Y": "辰午申"
+    },
+    "trials": {
+      "辰午戌": {
+        "mask": "200",
+        "seats": "寅辰申",
+        "gods": [
+          "六青玄",
+          "六蛇玄"
+        ],
+        "ghost": false,
+        "horse": false,
+        "back": false,
+        "distinct": "辰午申戌",
+        "follows": false
+      },
+      "辰午申": {
+        "mask": "200",
+        "seats": "寅辰午",
+        "gods": [
+          "六青白",
+          "六蛇后"
+        ],
+        "ghost": true,
+        "horse": false,
+        "back": true,
+        "distinct": "辰午申",
+        "follows": true
+      }
+    },
+    "omitSeat": {
+      "辰": 1,
+      "申": 1
+    }
+  },
+  "甲寅11": {
+    "q": {
+      "key": "甲寅11",
+      "delta": 2,
+      "lessons": [
+        "辰甲",
+        "午辰",
+        "辰寅",
+        "午辰"
+      ],
+      "layer": "贼",
+      "positions": "13",
+      "raw": "辰辰",
+      "ground": {
+        "辰": "寅"
+      },
+      "eligible": "辰",
+      "marks": {
+        "辰": [
+          "寅=寅甲",
+          "卯=卯"
+        ]
+      },
+      "depths": {
+        "辰": 3
+      },
+      "parity_first": "辰",
+      "rank_first": "辰",
+      "depth_after_parity": "辰"
+    },
+    "words": {
+      "K": "辰午戌",
+      "T": "辰午申",
+      "D": "辰午申",
+      "F": "辰午申",
+      "S": "辰午申",
+      "Y": "辰午申"
+    },
+    "trials": {
+      "辰午戌": {
+        "mask": "000",
+        "seats": "寅辰申",
+        "gods": [
+          "六青玄",
+          "六蛇玄"
+        ],
+        "ghost": false,
+        "horse": false,
+        "back": false,
+        "distinct": "辰午戌",
+        "follows": false
+      },
+      "辰午申": {
+        "mask": "000",
+        "seats": "寅辰午",
+        "gods": [
+          "六青白",
+          "六蛇后"
+        ],
+        "ghost": true,
+        "horse": true,
+        "back": false,
+        "distinct": "辰午申",
+        "follows": true
+      }
+    },
+    "omitSeat": {
+      "辰": 1
+    }
+  }
+}
