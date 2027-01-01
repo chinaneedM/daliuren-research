@@ -1,0 +1,232 @@
+{
+  "months": [
+    [
+      "巳午",
+      193,
+      194
+    ],
+    [
+      "午未",
+      208,
+      209
+    ],
+    [
+      "未申",
+      223,
+      224
+    ],
+    [
+      "申酉",
+      237,
+      238
+    ],
+    [
+      "酉戌",
+      252,
+      253
+    ],
+    [
+      "戌亥",
+      266,
+      268
+    ],
+    [
+      "亥子",
+      281,
+      269
+    ],
+    [
+      "子丑",
+      282,
+      283
+    ],
+    [
+      "丑寅",
+      297,
+      298
+    ],
+    [
+      "寅卯",
+      311,
+      313
+    ],
+    [
+      "卯辰",
+      326,
+      327
+    ],
+    [
+      "辰巳",
+      341,
+      342
+    ]
+  ],
+  "rows": {
+    "甲戌5": {
+      "month": 2,
+      "hour": "寅",
+      "base": "寅戌",
+      "tables": {
+        "K": "□□□",
+        "T": "□□□",
+        "D": "□□□",
+        "F": "戌午寅",
+        "S": "戌午寅",
+        "Y": "戌午寅"
+      },
+      "lessons": [
+        "甲戌",
+        "戌午",
+        "戌午",
+        "午寅"
+      ],
+      "up": "戌午午寅",
+      "upper": "午",
+      "lower": "戌",
+      "branchPlaces": [
+        2,
+        3
+      ],
+      "triplePlaces": [
+        2
+      ],
+      "upperDeath": true,
+      "lowerDeath": false,
+      "upperQi": false,
+      "lowerQi": false,
+      "overStem": false,
+      "overBranch": true,
+      "first": false,
+      "relation": "生",
+      "literal": "生",
+      "death": "午",
+      "qi": "未",
+      "tomb": "未",
+      "net": "卯",
+      "generals": {
+        "A": [
+          "六白后",
+          "六后白"
+        ],
+        "B": [
+          "六白后",
+          "六后白"
+        ],
+        "C": [
+          "六后白",
+          "六白后"
+        ]
+      }
+    },
+    "癸巳4": {
+      "month": 1,
+      "hour": "寅",
+      "base": "丑巳",
+      "tables": {
+        "K": "戌未辰",
+        "T": "戌未辰",
+        "D": "戌未辰",
+        "F": "戌未辰",
+        "S": "戌未辰",
+        "Y": "戌未辰"
+      },
+      "lessons": [
+        "癸戌",
+        "戌未",
+        "巳寅",
+        "寅亥"
+      ],
+      "up": "戌未寅亥",
+      "upper": "戌",
+      "lower": "丑",
+      "branchPlaces": [
+        1
+      ],
+      "triplePlaces": [
+        1
+      ],
+      "upperDeath": false,
+      "lowerDeath": false,
+      "upperQi": false,
+      "lowerQi": false,
+      "overStem": true,
+      "overBranch": false,
+      "first": true,
+      "relation": "同",
+      "literal": "克",
+      "death": "巳",
+      "qi": "午",
+      "tomb": "辰",
+      "net": "寅",
+      "generals": {
+        "A": [
+          "白阴蛇",
+          "青常后"
+        ],
+        "B": [
+          "青常后",
+          "白阴蛇"
+        ],
+        "C": [
+          "白阴蛇",
+          "青常后"
+        ]
+      }
+    },
+    "壬戌2": {
+      "month": 6,
+      "hour": "未",
+      "base": "亥戌",
+      "tables": {
+        "K": "戌酉申",
+        "T": "□□□",
+        "D": "戌酉申",
+        "F": "戌酉申",
+        "S": "戌酉申",
+        "Y": "戌酉申"
+      },
+      "lessons": [
+        "壬戌",
+        "戌酉",
+        "戌酉",
+        "酉申"
+      ],
+      "up": "戌酉酉申",
+      "upper": "戌",
+      "lower": "亥",
+      "branchPlaces": [
+        1
+      ],
+      "triplePlaces": [
+        1
+      ],
+      "upperDeath": true,
+      "lowerDeath": false,
+      "upperQi": false,
+      "lowerQi": true,
+      "overStem": true,
+      "overBranch": false,
+      "first": true,
+      "relation": "克",
+      "literal": "克",
+      "death": "戌",
+      "qi": "亥",
+      "tomb": "辰",
+      "net": "子",
+      "generals": {
+        "A": [
+          "白常玄",
+          "白空青"
+        ],
+        "B": [
+          "白常玄",
+          "白空青"
+        ],
+        "C": [
+          "白空青",
+          "白常玄"
+        ]
+      }
+    }
+  }
+}

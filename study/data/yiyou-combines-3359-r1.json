@@ -1,0 +1,533 @@
+{
+  "rows": {
+    "乙丑5": {
+      "left": "辰子申",
+      "right": "丑酉巳",
+      "exact": false,
+      "word": "巳丑酉",
+      "net": false,
+      "attack": false,
+      "support": false,
+      "final": false,
+      "branchAttack": true,
+      "ox": false,
+      "matches": [
+        "子丑",
+        "申巳",
+        "辰酉"
+      ]
+    },
+    "乙丑9": {
+      "left": "辰申子",
+      "right": "丑巳酉",
+      "exact": false,
+      "word": "酉丑巳",
+      "net": false,
+      "attack": true,
+      "support": false,
+      "final": false,
+      "branchAttack": false,
+      "ox": false,
+      "matches": [
+        "子丑",
+        "申巳",
+        "辰酉"
+      ]
+    },
+    "戊辰5": {
+      "left": "巳丑酉",
+      "right": "辰子申",
+      "exact": false,
+      "word": "子申辰",
+      "net": false,
+      "attack": false,
+      "support": false,
+      "final": false,
+      "branchAttack": false,
+      "ox": false,
+      "matches": [
+        "丑子",
+        "巳申",
+        "酉辰"
+      ]
+    },
+    "戊辰9": {
+      "left": "巳酉丑",
+      "right": "辰申子",
+      "exact": false,
+      "word": "子辰申",
+      "net": false,
+      "attack": false,
+      "support": true,
+      "final": true,
+      "branchAttack": false,
+      "ox": false,
+      "matches": [
+        "丑子",
+        "巳申",
+        "酉辰"
+      ]
+    },
+    "辛未5": {
+      "left": "戌午寅",
+      "right": "未卯亥",
+      "exact": false,
+      "word": "卯亥未",
+      "net": false,
+      "attack": false,
+      "support": false,
+      "final": false,
+      "branchAttack": false,
+      "ox": false,
+      "matches": [
+        "午未",
+        "寅亥",
+        "戌卯"
+      ]
+    },
+    "辛未9": {
+      "left": "戌寅午",
+      "right": "未亥卯",
+      "exact": false,
+      "word": "亥卯未",
+      "net": false,
+      "attack": false,
+      "support": false,
+      "final": false,
+      "branchAttack": false,
+      "ox": false,
+      "matches": [
+        "午未",
+        "寅亥",
+        "戌卯"
+      ]
+    },
+    "丙子5": {
+      "left": "巳丑酉",
+      "right": "子申辰",
+      "exact": false,
+      "word": "申辰子",
+      "net": false,
+      "attack": false,
+      "support": false,
+      "final": false,
+      "branchAttack": false,
+      "ox": false,
+      "matches": [
+        "丑子",
+        "巳申",
+        "酉辰"
+      ]
+    },
+    "丙子9": {
+      "left": "巳酉丑",
+      "right": "子辰申",
+      "exact": false,
+      "word": "酉丑巳",
+      "net": false,
+      "attack": false,
+      "support": true,
+      "final": false,
+      "branchAttack": false,
+      "ox": false,
+      "matches": [
+        "丑子",
+        "巳申",
+        "酉辰"
+      ]
+    },
+    "壬午5": {
+      "left": "亥未卯",
+      "right": "午寅戌",
+      "exact": false,
+      "word": "戌午寅",
+      "net": false,
+      "attack": true,
+      "support": false,
+      "final": false,
+      "branchAttack": false,
+      "ox": false,
+      "matches": [
+        "亥寅",
+        "卯戌",
+        "未午"
+      ]
+    },
+    "壬午9": {
+      "left": "亥卯未",
+      "right": "午戌寅",
+      "exact": false,
+      "word": "未亥卯",
+      "net": false,
+      "attack": true,
+      "support": false,
+      "final": false,
+      "branchAttack": true,
+      "ox": false,
+      "matches": [
+        "亥寅",
+        "卯戌",
+        "未午"
+      ]
+    },
+    "乙酉5": {
+      "left": "辰子申",
+      "right": "酉巳丑",
+      "exact": true,
+      "word": "巳丑酉",
+      "net": false,
+      "attack": false,
+      "support": false,
+      "final": false,
+      "branchAttack": false,
+      "ox": false,
+      "matches": [
+        "子丑",
+        "申巳",
+        "辰酉"
+      ]
+    },
+    "乙酉9": {
+      "left": "辰申子",
+      "right": "酉丑巳",
+      "exact": true,
+      "word": "申子辰",
+      "net": true,
+      "attack": true,
+      "support": true,
+      "final": true,
+      "branchAttack": false,
+      "ox": true,
+      "matches": [
+        "子丑",
+        "申巳",
+        "辰酉"
+      ]
+    },
+    "戊子5": {
+      "left": "巳丑酉",
+      "right": "子申辰",
+      "exact": false,
+      "word": "巳申丑",
+      "net": false,
+      "attack": false,
+      "support": false,
+      "final": false,
+      "branchAttack": false,
+      "ox": false,
+      "matches": [
+        "丑子",
+        "巳申",
+        "酉辰"
+      ]
+    },
+    "戊子9": {
+      "left": "巳酉丑",
+      "right": "子辰申",
+      "exact": false,
+      "word": "辰申子",
+      "net": false,
+      "attack": false,
+      "support": false,
+      "final": false,
+      "branchAttack": false,
+      "ox": false,
+      "matches": [
+        "丑子",
+        "巳申",
+        "酉辰"
+      ]
+    },
+    "辛卯5": {
+      "left": "戌午寅",
+      "right": "卯亥未",
+      "exact": true,
+      "word": "未卯亥",
+      "net": false,
+      "attack": false,
+      "support": false,
+      "final": false,
+      "branchAttack": false,
+      "ox": false,
+      "matches": [
+        "午未",
+        "寅亥",
+        "戌卯"
+      ]
+    },
+    "辛卯9": {
+      "left": "戌寅午",
+      "right": "卯未亥",
+      "exact": true,
+      "word": "亥卯未",
+      "net": false,
+      "attack": false,
+      "support": false,
+      "final": false,
+      "branchAttack": false,
+      "ox": false,
+      "matches": [
+        "午未",
+        "寅亥",
+        "戌卯"
+      ]
+    },
+    "丙申5": {
+      "left": "巳丑酉",
+      "right": "申辰子",
+      "exact": true,
+      "word": "子申辰",
+      "net": false,
+      "attack": true,
+      "support": false,
+      "final": false,
+      "branchAttack": false,
+      "ox": false,
+      "matches": [
+        "丑子",
+        "巳申",
+        "酉辰"
+      ]
+    },
+    "丙申9": {
+      "left": "巳酉丑",
+      "right": "申子辰",
+      "exact": true,
+      "word": "酉丑巳",
+      "net": false,
+      "attack": false,
+      "support": false,
+      "final": false,
+      "branchAttack": true,
+      "ox": false,
+      "matches": [
+        "丑子",
+        "巳申",
+        "酉辰"
+      ]
+    },
+    "壬寅5": {
+      "left": "亥未卯",
+      "right": "寅戌午",
+      "exact": true,
+      "word": "戌午寅",
+      "net": false,
+      "attack": true,
+      "support": false,
+      "final": false,
+      "branchAttack": true,
+      "ox": false,
+      "matches": [
+        "亥寅",
+        "卯戌",
+        "未午"
+      ]
+    },
+    "壬寅9": {
+      "left": "亥卯未",
+      "right": "寅午戌",
+      "exact": true,
+      "word": "未亥卯",
+      "net": false,
+      "attack": true,
+      "support": true,
+      "final": false,
+      "branchAttack": false,
+      "ox": false,
+      "matches": [
+        "亥寅",
+        "卯戌",
+        "未午"
+      ]
+    },
+    "乙巳5": {
+      "left": "辰子申",
+      "right": "巳丑酉",
+      "exact": false,
+      "word": "酉巳丑",
+      "net": false,
+      "attack": true,
+      "support": true,
+      "final": true,
+      "branchAttack": false,
+      "ox": true,
+      "matches": [
+        "子丑",
+        "申巳",
+        "辰酉"
+      ]
+    },
+    "乙巳9": {
+      "left": "辰申子",
+      "right": "巳酉丑",
+      "exact": false,
+      "word": "酉丑巳",
+      "net": false,
+      "attack": true,
+      "support": false,
+      "final": false,
+      "branchAttack": true,
+      "ox": false,
+      "matches": [
+        "子丑",
+        "申巳",
+        "辰酉"
+      ]
+    },
+    "戊申5": {
+      "left": "巳丑酉",
+      "right": "申辰子",
+      "exact": true,
+      "word": "子申辰",
+      "net": false,
+      "attack": false,
+      "support": false,
+      "final": false,
+      "branchAttack": false,
+      "ox": false,
+      "matches": [
+        "丑子",
+        "巳申",
+        "酉辰"
+      ]
+    },
+    "戊申9": {
+      "left": "巳酉丑",
+      "right": "申子辰",
+      "exact": true,
+      "word": "辰申子",
+      "net": false,
+      "attack": false,
+      "support": false,
+      "final": false,
+      "branchAttack": false,
+      "ox": false,
+      "matches": [
+        "丑子",
+        "巳申",
+        "酉辰"
+      ]
+    },
+    "辛亥5": {
+      "left": "戌午寅",
+      "right": "亥未卯",
+      "exact": false,
+      "word": "未卯亥",
+      "net": false,
+      "attack": false,
+      "support": false,
+      "final": false,
+      "branchAttack": false,
+      "ox": false,
+      "matches": [
+        "午未",
+        "寅亥",
+        "戌卯"
+      ]
+    },
+    "辛亥9": {
+      "left": "戌寅午",
+      "right": "亥卯未",
+      "exact": false,
+      "word": "未亥卯",
+      "net": false,
+      "attack": false,
+      "support": false,
+      "final": false,
+      "branchAttack": false,
+      "ox": false,
+      "matches": [
+        "午未",
+        "寅亥",
+        "戌卯"
+      ]
+    },
+    "丙辰5": {
+      "left": "巳丑酉",
+      "right": "辰子申",
+      "exact": false,
+      "word": "子申辰",
+      "net": false,
+      "attack": true,
+      "support": false,
+      "final": false,
+      "branchAttack": true,
+      "ox": false,
+      "matches": [
+        "丑子",
+        "巳申",
+        "酉辰"
+      ]
+    },
+    "丙辰9": {
+      "left": "巳酉丑",
+      "right": "辰申子",
+      "exact": false,
+      "word": "酉丑巳",
+      "net": false,
+      "attack": false,
+      "support": false,
+      "final": false,
+      "branchAttack": false,
+      "ox": false,
+      "matches": [
+        "丑子",
+        "巳申",
+        "酉辰"
+      ]
+    },
+    "壬戌5": {
+      "left": "亥未卯",
+      "right": "戌午寅",
+      "exact": false,
+      "word": "未卯亥",
+      "net": false,
+      "attack": true,
+      "support": true,
+      "final": false,
+      "branchAttack": false,
+      "ox": false,
+      "matches": [
+        "亥寅",
+        "卯戌",
+        "未午"
+      ]
+    },
+    "壬戌9": {
+      "left": "亥卯未",
+      "right": "戌寅午",
+      "exact": false,
+      "word": "未亥卯",
+      "net": false,
+      "attack": true,
+      "support": false,
+      "final": false,
+      "branchAttack": false,
+      "ox": false,
+      "matches": [
+        "亥寅",
+        "卯戌",
+        "未午"
+      ]
+    }
+  },
+  "exact": [
+    "乙酉5",
+    "乙酉9",
+    "辛卯5",
+    "辛卯9",
+    "丙申5",
+    "丙申9",
+    "壬寅5",
+    "壬寅9",
+    "戊申5",
+    "戊申9"
+  ],
+  "joint": [
+    "乙酉9",
+    "乙巳5"
+  ],
+  "nets": [
+    "乙酉9"
+  ]
+}

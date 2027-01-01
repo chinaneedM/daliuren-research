@@ -1,0 +1,1338 @@
+{
+  "rows": {
+    "庚午11": {
+      "head": [
+        1684,
+        "魄化飞魄"
+      ],
+      "base": "申午",
+      "up": "戌子申戌",
+      "tables": {
+        "K": "申戌子",
+        "T": "申戌子",
+        "D": "申戌子",
+        "F": "申戌子",
+        "S": "申戌子",
+        "Y": "申戌子"
+      },
+      "models": {
+        "A0": {
+          "noble": "丑",
+          "white": "申",
+          "seat": "午",
+          "first": true,
+          "place": true,
+          "cases": [
+            {
+              "m": 2,
+              "h": "申",
+              "j": "戌",
+              "upper": false,
+              "lower": true,
+              "both": false,
+              "death": "午未",
+              "generals": "白玄后"
+            },
+            {
+              "m": 3,
+              "h": "未",
+              "j": "酉",
+              "upper": true,
+              "lower": false,
+              "both": true,
+              "death": "未申",
+              "generals": "白玄后"
+            },
+            {
+              "m": 4,
+              "h": "午",
+              "j": "申",
+              "upper": true,
+              "lower": false,
+              "both": true,
+              "death": "申酉",
+              "generals": "白玄后"
+            },
+            {
+              "m": 5,
+              "h": "巳",
+              "j": "未",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "酉戌",
+              "generals": "白玄后"
+            },
+            {
+              "m": 6,
+              "h": "辰",
+              "j": "午",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "戌亥",
+              "generals": "白玄后"
+            },
+            {
+              "m": 7,
+              "h": "卯",
+              "j": "巳",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "亥子",
+              "generals": "白玄后"
+            }
+          ]
+        },
+        "A1": {
+          "noble": "未",
+          "white": "子",
+          "seat": "戌",
+          "first": false,
+          "place": false,
+          "cases": [
+            {
+              "m": 1,
+              "h": "酉",
+              "j": "亥",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "巳午",
+              "generals": "后玄白"
+            },
+            {
+              "m": 8,
+              "h": "寅",
+              "j": "辰",
+              "upper": true,
+              "lower": false,
+              "both": false,
+              "death": "子丑",
+              "generals": "后玄白"
+            },
+            {
+              "m": 9,
+              "h": "丑",
+              "j": "卯",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "丑寅",
+              "generals": "后玄白"
+            },
+            {
+              "m": 10,
+              "h": "子",
+              "j": "寅",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "寅卯",
+              "generals": "后玄白"
+            },
+            {
+              "m": 11,
+              "h": "亥",
+              "j": "丑",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "卯辰",
+              "generals": "后玄白"
+            },
+            {
+              "m": 12,
+              "h": "戌",
+              "j": "子",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "辰巳",
+              "generals": "后玄白"
+            }
+          ]
+        },
+        "B0": {
+          "noble": "未",
+          "white": "子",
+          "seat": "戌",
+          "first": false,
+          "place": false,
+          "cases": [
+            {
+              "m": 2,
+              "h": "申",
+              "j": "戌",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "午未",
+              "generals": "后玄白"
+            },
+            {
+              "m": 3,
+              "h": "未",
+              "j": "酉",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "未申",
+              "generals": "后玄白"
+            },
+            {
+              "m": 4,
+              "h": "午",
+              "j": "申",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "申酉",
+              "generals": "后玄白"
+            },
+            {
+              "m": 5,
+              "h": "巳",
+              "j": "未",
+              "upper": false,
+              "lower": true,
+              "both": false,
+              "death": "酉戌",
+              "generals": "后玄白"
+            },
+            {
+              "m": 6,
+              "h": "辰",
+              "j": "午",
+              "upper": false,
+              "lower": true,
+              "both": false,
+              "death": "戌亥",
+              "generals": "后玄白"
+            },
+            {
+              "m": 7,
+              "h": "卯",
+              "j": "巳",
+              "upper": true,
+              "lower": false,
+              "both": false,
+              "death": "亥子",
+              "generals": "后玄白"
+            }
+          ]
+        },
+        "B1": {
+          "noble": "丑",
+          "white": "申",
+          "seat": "午",
+          "first": true,
+          "place": true,
+          "cases": [
+            {
+              "m": 1,
+              "h": "酉",
+              "j": "亥",
+              "upper": false,
+              "lower": true,
+              "both": false,
+              "death": "巳午",
+              "generals": "白玄后"
+            },
+            {
+              "m": 8,
+              "h": "寅",
+              "j": "辰",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "子丑",
+              "generals": "白玄后"
+            },
+            {
+              "m": 9,
+              "h": "丑",
+              "j": "卯",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "丑寅",
+              "generals": "白玄后"
+            },
+            {
+              "m": 10,
+              "h": "子",
+              "j": "寅",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "寅卯",
+              "generals": "白玄后"
+            },
+            {
+              "m": 11,
+              "h": "亥",
+              "j": "丑",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "卯辰",
+              "generals": "白玄后"
+            },
+            {
+              "m": 12,
+              "h": "戌",
+              "j": "子",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "辰巳",
+              "generals": "白玄后"
+            }
+          ]
+        },
+        "C0": {
+          "noble": "丑",
+          "white": "申",
+          "seat": "午",
+          "first": true,
+          "place": true,
+          "cases": [
+            {
+              "m": 2,
+              "h": "申",
+              "j": "戌",
+              "upper": false,
+              "lower": true,
+              "both": false,
+              "death": "午未",
+              "generals": "白玄后"
+            },
+            {
+              "m": 3,
+              "h": "未",
+              "j": "酉",
+              "upper": true,
+              "lower": false,
+              "both": true,
+              "death": "未申",
+              "generals": "白玄后"
+            },
+            {
+              "m": 4,
+              "h": "午",
+              "j": "申",
+              "upper": true,
+              "lower": false,
+              "both": true,
+              "death": "申酉",
+              "generals": "白玄后"
+            },
+            {
+              "m": 5,
+              "h": "巳",
+              "j": "未",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "酉戌",
+              "generals": "白玄后"
+            },
+            {
+              "m": 6,
+              "h": "辰",
+              "j": "午",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "戌亥",
+              "generals": "白玄后"
+            },
+            {
+              "m": 7,
+              "h": "卯",
+              "j": "巳",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "亥子",
+              "generals": "白玄后"
+            }
+          ]
+        },
+        "C1": {
+          "noble": "未",
+          "white": "子",
+          "seat": "戌",
+          "first": false,
+          "place": false,
+          "cases": [
+            {
+              "m": 1,
+              "h": "酉",
+              "j": "亥",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "巳午",
+              "generals": "后玄白"
+            },
+            {
+              "m": 8,
+              "h": "寅",
+              "j": "辰",
+              "upper": true,
+              "lower": false,
+              "both": false,
+              "death": "子丑",
+              "generals": "后玄白"
+            },
+            {
+              "m": 9,
+              "h": "丑",
+              "j": "卯",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "丑寅",
+              "generals": "后玄白"
+            },
+            {
+              "m": 10,
+              "h": "子",
+              "j": "寅",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "寅卯",
+              "generals": "后玄白"
+            },
+            {
+              "m": 11,
+              "h": "亥",
+              "j": "丑",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "卯辰",
+              "generals": "后玄白"
+            },
+            {
+              "m": 12,
+              "h": "戌",
+              "j": "子",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "辰巳",
+              "generals": "后玄白"
+            }
+          ]
+        }
+      }
+    },
+    "己卯5": {
+      "head": [
+        3510,
+        "魄化飞魂"
+      ],
+      "base": "未卯",
+      "up": "卯亥亥未",
+      "tables": {
+        "K": "未卯亥",
+        "T": "未卯亥",
+        "D": "未卯亥",
+        "F": "未卯亥",
+        "S": "未卯亥",
+        "Y": "未卯亥"
+      },
+      "models": {
+        "A0": {
+          "noble": "子",
+          "white": "未",
+          "seat": "亥",
+          "first": true,
+          "place": false,
+          "cases": [
+            {
+              "m": 1,
+              "h": "卯",
+              "j": "亥",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "巳午",
+              "generals": "白六后"
+            },
+            {
+              "m": 8,
+              "h": "申",
+              "j": "辰",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "子丑",
+              "generals": "白六后"
+            },
+            {
+              "m": 9,
+              "h": "未",
+              "j": "卯",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "丑寅",
+              "generals": "白六后"
+            },
+            {
+              "m": 10,
+              "h": "午",
+              "j": "寅",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "寅卯",
+              "generals": "白六后"
+            },
+            {
+              "m": 11,
+              "h": "巳",
+              "j": "丑",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "卯辰",
+              "generals": "白六后"
+            },
+            {
+              "m": 12,
+              "h": "辰",
+              "j": "子",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "辰巳",
+              "generals": "白六后"
+            }
+          ]
+        },
+        "A1": {
+          "noble": "申",
+          "white": "卯",
+          "seat": "未",
+          "first": false,
+          "place": true,
+          "cases": [
+            {
+              "m": 2,
+              "h": "寅",
+              "j": "戌",
+              "upper": false,
+              "lower": true,
+              "both": false,
+              "death": "午未",
+              "generals": "后白六"
+            },
+            {
+              "m": 3,
+              "h": "丑",
+              "j": "酉",
+              "upper": false,
+              "lower": true,
+              "both": false,
+              "death": "未申",
+              "generals": "后白六"
+            },
+            {
+              "m": 4,
+              "h": "子",
+              "j": "申",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "申酉",
+              "generals": "后白六"
+            },
+            {
+              "m": 5,
+              "h": "亥",
+              "j": "未",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "酉戌",
+              "generals": "后白六"
+            },
+            {
+              "m": 6,
+              "h": "戌",
+              "j": "午",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "戌亥",
+              "generals": "后白六"
+            },
+            {
+              "m": 7,
+              "h": "酉",
+              "j": "巳",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "亥子",
+              "generals": "后白六"
+            }
+          ]
+        },
+        "B0": {
+          "noble": "申",
+          "white": "卯",
+          "seat": "未",
+          "first": false,
+          "place": true,
+          "cases": [
+            {
+              "m": 1,
+              "h": "卯",
+              "j": "亥",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "巳午",
+              "generals": "后白六"
+            },
+            {
+              "m": 8,
+              "h": "申",
+              "j": "辰",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "子丑",
+              "generals": "后白六"
+            },
+            {
+              "m": 9,
+              "h": "未",
+              "j": "卯",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "丑寅",
+              "generals": "后白六"
+            },
+            {
+              "m": 10,
+              "h": "午",
+              "j": "寅",
+              "upper": true,
+              "lower": false,
+              "both": false,
+              "death": "寅卯",
+              "generals": "后白六"
+            },
+            {
+              "m": 11,
+              "h": "巳",
+              "j": "丑",
+              "upper": true,
+              "lower": false,
+              "both": false,
+              "death": "卯辰",
+              "generals": "后白六"
+            },
+            {
+              "m": 12,
+              "h": "辰",
+              "j": "子",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "辰巳",
+              "generals": "后白六"
+            }
+          ]
+        },
+        "B1": {
+          "noble": "子",
+          "white": "未",
+          "seat": "亥",
+          "first": true,
+          "place": false,
+          "cases": [
+            {
+              "m": 2,
+              "h": "寅",
+              "j": "戌",
+              "upper": true,
+              "lower": false,
+              "both": false,
+              "death": "午未",
+              "generals": "白六后"
+            },
+            {
+              "m": 3,
+              "h": "丑",
+              "j": "酉",
+              "upper": true,
+              "lower": false,
+              "both": false,
+              "death": "未申",
+              "generals": "白六后"
+            },
+            {
+              "m": 4,
+              "h": "子",
+              "j": "申",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "申酉",
+              "generals": "白六后"
+            },
+            {
+              "m": 5,
+              "h": "亥",
+              "j": "未",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "酉戌",
+              "generals": "白六后"
+            },
+            {
+              "m": 6,
+              "h": "戌",
+              "j": "午",
+              "upper": false,
+              "lower": true,
+              "both": false,
+              "death": "戌亥",
+              "generals": "白六后"
+            },
+            {
+              "m": 7,
+              "h": "酉",
+              "j": "巳",
+              "upper": false,
+              "lower": true,
+              "both": false,
+              "death": "亥子",
+              "generals": "白六后"
+            }
+          ]
+        },
+        "C0": {
+          "noble": "子",
+          "white": "未",
+          "seat": "亥",
+          "first": true,
+          "place": false,
+          "cases": [
+            {
+              "m": 1,
+              "h": "卯",
+              "j": "亥",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "巳午",
+              "generals": "白六后"
+            },
+            {
+              "m": 8,
+              "h": "申",
+              "j": "辰",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "子丑",
+              "generals": "白六后"
+            },
+            {
+              "m": 9,
+              "h": "未",
+              "j": "卯",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "丑寅",
+              "generals": "白六后"
+            },
+            {
+              "m": 10,
+              "h": "午",
+              "j": "寅",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "寅卯",
+              "generals": "白六后"
+            },
+            {
+              "m": 11,
+              "h": "巳",
+              "j": "丑",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "卯辰",
+              "generals": "白六后"
+            },
+            {
+              "m": 12,
+              "h": "辰",
+              "j": "子",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "辰巳",
+              "generals": "白六后"
+            }
+          ]
+        },
+        "C1": {
+          "noble": "申",
+          "white": "卯",
+          "seat": "未",
+          "first": false,
+          "place": true,
+          "cases": [
+            {
+              "m": 2,
+              "h": "寅",
+              "j": "戌",
+              "upper": false,
+              "lower": true,
+              "both": false,
+              "death": "午未",
+              "generals": "后白六"
+            },
+            {
+              "m": 3,
+              "h": "丑",
+              "j": "酉",
+              "upper": false,
+              "lower": true,
+              "both": false,
+              "death": "未申",
+              "generals": "后白六"
+            },
+            {
+              "m": 4,
+              "h": "子",
+              "j": "申",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "申酉",
+              "generals": "后白六"
+            },
+            {
+              "m": 5,
+              "h": "亥",
+              "j": "未",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "酉戌",
+              "generals": "后白六"
+            },
+            {
+              "m": 6,
+              "h": "戌",
+              "j": "午",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "戌亥",
+              "generals": "后白六"
+            },
+            {
+              "m": 7,
+              "h": "酉",
+              "j": "巳",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "亥子",
+              "generals": "后白六"
+            }
+          ]
+        }
+      }
+    },
+    "壬辰2": {
+      "head": [
+        6371,
+        "魄化"
+      ],
+      "base": "亥辰",
+      "up": "戌酉卯寅",
+      "tables": {
+        "K": "戌酉申",
+        "T": "□□□",
+        "D": "戌酉申",
+        "F": "戌酉申",
+        "S": "戌酉申",
+        "Y": "戌酉申"
+      },
+      "models": {
+        "A0": {
+          "noble": "巳",
+          "white": "戌",
+          "seat": "亥",
+          "first": true,
+          "place": true,
+          "cases": [
+            {
+              "m": 5,
+              "h": "申",
+              "j": "未",
+              "upper": true,
+              "lower": false,
+              "both": true,
+              "death": "酉戌",
+              "generals": "白常玄"
+            },
+            {
+              "m": 6,
+              "h": "未",
+              "j": "午",
+              "upper": true,
+              "lower": true,
+              "both": true,
+              "death": "戌亥",
+              "generals": "白常玄"
+            },
+            {
+              "m": 7,
+              "h": "午",
+              "j": "巳",
+              "upper": false,
+              "lower": true,
+              "both": false,
+              "death": "亥子",
+              "generals": "白常玄"
+            },
+            {
+              "m": 8,
+              "h": "巳",
+              "j": "辰",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "子丑",
+              "generals": "白常玄"
+            },
+            {
+              "m": 9,
+              "h": "辰",
+              "j": "卯",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "丑寅",
+              "generals": "白常玄"
+            },
+            {
+              "m": 10,
+              "h": "卯",
+              "j": "寅",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "寅卯",
+              "generals": "白常玄"
+            }
+          ]
+        },
+        "A1": {
+          "noble": "卯",
+          "white": "戌",
+          "seat": "亥",
+          "first": true,
+          "place": true,
+          "cases": [
+            {
+              "m": 1,
+              "h": "子",
+              "j": "亥",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "巳午",
+              "generals": "白空青"
+            },
+            {
+              "m": 2,
+              "h": "亥",
+              "j": "戌",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "午未",
+              "generals": "白空青"
+            },
+            {
+              "m": 3,
+              "h": "戌",
+              "j": "酉",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "未申",
+              "generals": "白空青"
+            },
+            {
+              "m": 4,
+              "h": "酉",
+              "j": "申",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "申酉",
+              "generals": "白空青"
+            },
+            {
+              "m": 11,
+              "h": "寅",
+              "j": "丑",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "卯辰",
+              "generals": "白空青"
+            },
+            {
+              "m": 12,
+              "h": "丑",
+              "j": "子",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "辰巳",
+              "generals": "白空青"
+            }
+          ]
+        },
+        "B0": {
+          "noble": "巳",
+          "white": "戌",
+          "seat": "亥",
+          "first": true,
+          "place": true,
+          "cases": [
+            {
+              "m": 5,
+              "h": "申",
+              "j": "未",
+              "upper": true,
+              "lower": false,
+              "both": true,
+              "death": "酉戌",
+              "generals": "白常玄"
+            },
+            {
+              "m": 6,
+              "h": "未",
+              "j": "午",
+              "upper": true,
+              "lower": true,
+              "both": true,
+              "death": "戌亥",
+              "generals": "白常玄"
+            },
+            {
+              "m": 7,
+              "h": "午",
+              "j": "巳",
+              "upper": false,
+              "lower": true,
+              "both": false,
+              "death": "亥子",
+              "generals": "白常玄"
+            },
+            {
+              "m": 8,
+              "h": "巳",
+              "j": "辰",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "子丑",
+              "generals": "白常玄"
+            },
+            {
+              "m": 9,
+              "h": "辰",
+              "j": "卯",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "丑寅",
+              "generals": "白常玄"
+            },
+            {
+              "m": 10,
+              "h": "卯",
+              "j": "寅",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "寅卯",
+              "generals": "白常玄"
+            }
+          ]
+        },
+        "B1": {
+          "noble": "卯",
+          "white": "戌",
+          "seat": "亥",
+          "first": true,
+          "place": true,
+          "cases": [
+            {
+              "m": 1,
+              "h": "子",
+              "j": "亥",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "巳午",
+              "generals": "白空青"
+            },
+            {
+              "m": 2,
+              "h": "亥",
+              "j": "戌",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "午未",
+              "generals": "白空青"
+            },
+            {
+              "m": 3,
+              "h": "戌",
+              "j": "酉",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "未申",
+              "generals": "白空青"
+            },
+            {
+              "m": 4,
+              "h": "酉",
+              "j": "申",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "申酉",
+              "generals": "白空青"
+            },
+            {
+              "m": 11,
+              "h": "寅",
+              "j": "丑",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "卯辰",
+              "generals": "白空青"
+            },
+            {
+              "m": 12,
+              "h": "丑",
+              "j": "子",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "辰巳",
+              "generals": "白空青"
+            }
+          ]
+        },
+        "C0": {
+          "noble": "卯",
+          "white": "戌",
+          "seat": "亥",
+          "first": true,
+          "place": true,
+          "cases": [
+            {
+              "m": 5,
+              "h": "申",
+              "j": "未",
+              "upper": true,
+              "lower": false,
+              "both": true,
+              "death": "酉戌",
+              "generals": "白空青"
+            },
+            {
+              "m": 6,
+              "h": "未",
+              "j": "午",
+              "upper": true,
+              "lower": true,
+              "both": true,
+              "death": "戌亥",
+              "generals": "白空青"
+            },
+            {
+              "m": 7,
+              "h": "午",
+              "j": "巳",
+              "upper": false,
+              "lower": true,
+              "both": false,
+              "death": "亥子",
+              "generals": "白空青"
+            },
+            {
+              "m": 8,
+              "h": "巳",
+              "j": "辰",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "子丑",
+              "generals": "白空青"
+            },
+            {
+              "m": 9,
+              "h": "辰",
+              "j": "卯",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "丑寅",
+              "generals": "白空青"
+            },
+            {
+              "m": 10,
+              "h": "卯",
+              "j": "寅",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "寅卯",
+              "generals": "白空青"
+            }
+          ]
+        },
+        "C1": {
+          "noble": "巳",
+          "white": "戌",
+          "seat": "亥",
+          "first": true,
+          "place": true,
+          "cases": [
+            {
+              "m": 1,
+              "h": "子",
+              "j": "亥",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "巳午",
+              "generals": "白常玄"
+            },
+            {
+              "m": 2,
+              "h": "亥",
+              "j": "戌",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "午未",
+              "generals": "白常玄"
+            },
+            {
+              "m": 3,
+              "h": "戌",
+              "j": "酉",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "未申",
+              "generals": "白常玄"
+            },
+            {
+              "m": 4,
+              "h": "酉",
+              "j": "申",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "申酉",
+              "generals": "白常玄"
+            },
+            {
+              "m": 11,
+              "h": "寅",
+              "j": "丑",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "卯辰",
+              "generals": "白常玄"
+            },
+            {
+              "m": 12,
+              "h": "丑",
+              "j": "子",
+              "upper": false,
+              "lower": false,
+              "both": false,
+              "death": "辰巳",
+              "generals": "白常玄"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "dayTotals": {
+    "Cplace": [
+      109,
+      2
+    ],
+    "Cfirst": [
+      71,
+      3
+    ],
+    "Aplace": [
+      109,
+      2
+    ],
+    "Bplace": [
+      109,
+      2
+    ],
+    "Afirst": [
+      70,
+      3
+    ],
+    "Aboth": [
+      36,
+      2
+    ],
+    "Bfirst": [
+      67,
+      1
+    ],
+    "Bboth": [
+      33,
+      1
+    ],
+    "Cboth": [
+      31,
+      2
+    ]
+  }
+}
