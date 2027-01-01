@@ -1,0 +1,873 @@
+{
+  "expected": {
+    "子": "癸",
+    "丑": "己癸辛",
+    "寅": "甲丙",
+    "卯": "乙",
+    "辰": "戊乙癸",
+    "巳": "丙庚",
+    "午": "丁",
+    "未": "己丁乙",
+    "申": "庚壬",
+    "酉": "辛",
+    "戌": "戊辛丁",
+    "亥": "壬甲"
+  },
+  "discrepancies": {
+    "甲乙": {},
+    "丙丁": {
+      "巳": {
+        "missing": "庚",
+        "extra": ""
+      }
+    },
+    "戊己": {},
+    "庚辛": {},
+    "壬癸": {}
+  },
+  "cells": {
+    "甲乙": [
+      {
+        "cell": "子癸",
+        "role": "母",
+        "expected": "水",
+        "stem": true,
+        "branch": true
+      },
+      {
+        "cell": "丑辛",
+        "role": "祖姑",
+        "expected": "金",
+        "stem": true,
+        "branch": false
+      },
+      {
+        "cell": "丑癸",
+        "role": "叔",
+        "expected": "水",
+        "stem": true,
+        "branch": false
+      },
+      {
+        "cell": "丑己",
+        "role": "妾",
+        "expected": "土",
+        "stem": true,
+        "branch": true
+      },
+      {
+        "cell": "寅甲",
+        "role": "兄姐",
+        "expected": "木",
+        "stem": true,
+        "branch": true
+      },
+      {
+        "cell": "寅丙",
+        "role": "兄之男女",
+        "expected": "火",
+        "stem": true,
+        "branch": false
+      },
+      {
+        "cell": "卯乙",
+        "role": "弟",
+        "expected": "木",
+        "stem": true,
+        "branch": true
+      },
+      {
+        "cell": "辰癸",
+        "role": "小姑",
+        "expected": "水",
+        "stem": true,
+        "branch": false
+      },
+      {
+        "cell": "辰乙",
+        "role": "妹",
+        "expected": "木",
+        "stem": true,
+        "branch": false
+      },
+      {
+        "cell": "辰戊",
+        "role": "继妻",
+        "expected": "土",
+        "stem": true,
+        "branch": true
+      },
+      {
+        "cell": "巳庚",
+        "role": "伯祖",
+        "expected": "金",
+        "stem": true,
+        "branch": false
+      },
+      {
+        "cell": "巳丙",
+        "role": "女",
+        "expected": "火",
+        "stem": true,
+        "branch": true
+      },
+      {
+        "cell": "午丁",
+        "role": "男",
+        "expected": "火",
+        "stem": true,
+        "branch": true
+      },
+      {
+        "cell": "未乙",
+        "role": "叔之兄弟",
+        "expected": "木",
+        "stem": true,
+        "branch": false
+      },
+      {
+        "cell": "未丁",
+        "role": "弟之男女",
+        "expected": "火",
+        "stem": true,
+        "branch": false
+      },
+      {
+        "cell": "未己",
+        "role": "妻",
+        "expected": "土",
+        "stem": true,
+        "branch": true
+      },
+      {
+        "cell": "申庚",
+        "role": "祖",
+        "expected": "金",
+        "stem": true,
+        "branch": true
+      },
+      {
+        "cell": "申壬",
+        "role": "伯",
+        "expected": "水",
+        "stem": true,
+        "branch": false
+      },
+      {
+        "cell": "酉辛",
+        "role": "祖母",
+        "expected": "金",
+        "stem": true,
+        "branch": true
+      },
+      {
+        "cell": "戌辛",
+        "role": "叔祖",
+        "expected": "金",
+        "stem": true,
+        "branch": false
+      },
+      {
+        "cell": "戌丁",
+        "role": "姐妹之男女",
+        "expected": "火",
+        "stem": true,
+        "branch": false
+      },
+      {
+        "cell": "戌戊",
+        "role": "婢妾",
+        "expected": "土",
+        "stem": true,
+        "branch": true
+      },
+      {
+        "cell": "亥壬",
+        "role": "父",
+        "expected": "水",
+        "stem": true,
+        "branch": true
+      },
+      {
+        "cell": "亥甲",
+        "role": "伯之兄弟",
+        "expected": "木",
+        "stem": true,
+        "branch": false
+      }
+    ],
+    "丙丁": [
+      {
+        "cell": "子癸",
+        "role": "祖母",
+        "expected": "水",
+        "stem": true,
+        "branch": true
+      },
+      {
+        "cell": "丑癸",
+        "role": "祖姑",
+        "expected": "水",
+        "stem": true,
+        "branch": false
+      },
+      {
+        "cell": "丑己",
+        "role": "弟之男女",
+        "expected": "土",
+        "stem": true,
+        "branch": true
+      },
+      {
+        "cell": "丑辛",
+        "role": "婢妾",
+        "expected": "金",
+        "stem": true,
+        "branch": false
+      },
+      {
+        "cell": "寅甲",
+        "role": "父",
+        "expected": "木",
+        "stem": true,
+        "branch": true
+      },
+      {
+        "cell": "寅丙",
+        "role": "伯之兄弟",
+        "expected": "火",
+        "stem": true,
+        "branch": false
+      },
+      {
+        "cell": "卯乙",
+        "role": "母",
+        "expected": "木",
+        "stem": true,
+        "branch": true
+      },
+      {
+        "cell": "辰癸",
+        "role": "叔祖",
+        "expected": "水",
+        "stem": true,
+        "branch": false
+      },
+      {
+        "cell": "辰乙",
+        "role": "叔",
+        "expected": "木",
+        "stem": true,
+        "branch": false
+      },
+      {
+        "cell": "辰戊",
+        "role": "男",
+        "expected": "土",
+        "stem": true,
+        "branch": true
+      },
+      {
+        "cell": "巳丙",
+        "role": "兄姐",
+        "expected": "火",
+        "stem": true,
+        "branch": true
+      },
+      {
+        "cell": "午丁",
+        "role": "弟",
+        "expected": "火",
+        "stem": true,
+        "branch": true
+      },
+      {
+        "cell": "未乙",
+        "role": "小姑",
+        "expected": "木",
+        "stem": true,
+        "branch": false
+      },
+      {
+        "cell": "未丁",
+        "role": "妹",
+        "expected": "火",
+        "stem": true,
+        "branch": false
+      },
+      {
+        "cell": "未己",
+        "role": "女",
+        "expected": "土",
+        "stem": true,
+        "branch": true
+      },
+      {
+        "cell": "申壬",
+        "role": "伯祖",
+        "expected": "水",
+        "stem": true,
+        "branch": false
+      },
+      {
+        "cell": "申庚",
+        "role": "继妻",
+        "expected": "金",
+        "stem": true,
+        "branch": true
+      },
+      {
+        "cell": "酉辛",
+        "role": "妻",
+        "expected": "金",
+        "stem": true,
+        "branch": true
+      },
+      {
+        "cell": "戌丁",
+        "role": "叔之兄弟",
+        "expected": "火",
+        "stem": true,
+        "branch": false
+      },
+      {
+        "cell": "戌戊",
+        "role": "兄之男女",
+        "expected": "土",
+        "stem": true,
+        "branch": true
+      },
+      {
+        "cell": "戌辛",
+        "role": "妾",
+        "expected": "金",
+        "stem": true,
+        "branch": false
+      },
+      {
+        "cell": "亥壬",
+        "role": "祖",
+        "expected": "水",
+        "stem": true,
+        "branch": true
+      },
+      {
+        "cell": "亥甲",
+        "role": "伯",
+        "expected": "木",
+        "stem": true,
+        "branch": false
+      }
+    ],
+    "戊己": [
+      {
+        "cell": "子癸",
+        "role": "妻",
+        "expected": "水",
+        "stem": true,
+        "branch": true
+      },
+      {
+        "cell": "丑己",
+        "role": "叔之兄弟",
+        "expected": "土",
+        "stem": true,
+        "branch": true
+      },
+      {
+        "cell": "丑辛",
+        "role": "姐妹之男女",
+        "expected": "金",
+        "stem": true,
+        "branch": false
+      },
+      {
+        "cell": "丑癸",
+        "role": "婢妾",
+        "expected": "水",
+        "stem": true,
+        "branch": false
+      },
+      {
+        "cell": "寅甲",
+        "role": "祖",
+        "expected": "木",
+        "stem": true,
+        "branch": true
+      },
+      {
+        "cell": "寅丙",
+        "role": "伯",
+        "expected": "火",
+        "stem": true,
+        "branch": false
+      },
+      {
+        "cell": "卯乙",
+        "role": "祖母",
+        "expected": "木",
+        "stem": true,
+        "branch": true
+      },
+      {
+        "cell": "辰乙",
+        "role": "叔祖",
+        "expected": "木",
+        "stem": true,
+        "branch": false
+      },
+      {
+        "cell": "辰戊",
+        "role": "伯之兄弟",
+        "expected": "土",
+        "stem": true,
+        "branch": true
+      },
+      {
+        "cell": "辰癸",
+        "role": "婢妾",
+        "expected": "水",
+        "stem": true,
+        "branch": false
+      },
+      {
+        "cell": "巳丙",
+        "role": "父",
+        "expected": "火",
+        "stem": true,
+        "branch": true
+      },
+      {
+        "cell": "巳庚",
+        "role": "兄之男女",
+        "expected": "金",
+        "stem": true,
+        "branch": false
+      },
+      {
+        "cell": "午丁",
+        "role": "母",
+        "expected": "火",
+        "stem": true,
+        "branch": true
+      },
+      {
+        "cell": "未乙",
+        "role": "祖姑",
+        "expected": "木",
+        "stem": true,
+        "branch": false
+      },
+      {
+        "cell": "未丁",
+        "role": "叔",
+        "expected": "火",
+        "stem": true,
+        "branch": false
+      },
+      {
+        "cell": "未己",
+        "role": "弟",
+        "expected": "土",
+        "stem": true,
+        "branch": true
+      },
+      {
+        "cell": "申庚",
+        "role": "子",
+        "expected": "金",
+        "stem": true,
+        "branch": true
+      },
+      {
+        "cell": "申壬",
+        "role": "妾",
+        "expected": "水",
+        "stem": true,
+        "branch": false
+      },
+      {
+        "cell": "酉辛",
+        "role": "女",
+        "expected": "金",
+        "stem": true,
+        "branch": true
+      },
+      {
+        "cell": "戌丁",
+        "role": "姑",
+        "expected": "火",
+        "stem": true,
+        "branch": false
+      },
+      {
+        "cell": "戌戊",
+        "role": "兄",
+        "expected": "土",
+        "stem": true,
+        "branch": true
+      },
+      {
+        "cell": "戌辛",
+        "role": "弟之男女",
+        "expected": "金",
+        "stem": true,
+        "branch": false
+      },
+      {
+        "cell": "亥甲",
+        "role": "伯祖",
+        "expected": "木",
+        "stem": true,
+        "branch": false
+      },
+      {
+        "cell": "亥壬",
+        "role": "继妻",
+        "expected": "水",
+        "stem": true,
+        "branch": true
+      }
+    ],
+    "庚辛": [
+      {
+        "cell": "子癸",
+        "role": "女",
+        "expected": "水",
+        "stem": true,
+        "branch": true
+      },
+      {
+        "cell": "丑己",
+        "role": "叔",
+        "expected": "土",
+        "stem": true,
+        "branch": true
+      },
+      {
+        "cell": "丑辛",
+        "role": "妹",
+        "expected": "金",
+        "stem": true,
+        "branch": false
+      },
+      {
+        "cell": "丑癸",
+        "role": "姐妹之男女",
+        "expected": "水",
+        "stem": true,
+        "branch": false
+      },
+      {
+        "cell": "寅丙",
+        "role": "伯祖",
+        "expected": "火",
+        "stem": true,
+        "branch": false
+      },
+      {
+        "cell": "寅甲",
+        "role": "继妻",
+        "expected": "木",
+        "stem": true,
+        "branch": true
+      },
+      {
+        "cell": "卯乙",
+        "role": "妻",
+        "expected": "木",
+        "stem": true,
+        "branch": true
+      },
+      {
+        "cell": "辰戊",
+        "role": "父",
+        "expected": "土",
+        "stem": true,
+        "branch": true
+      },
+      {
+        "cell": "辰癸",
+        "role": "弟之男女",
+        "expected": "水",
+        "stem": true,
+        "branch": false
+      },
+      {
+        "cell": "辰乙",
+        "role": "婢妾",
+        "expected": "木",
+        "stem": true,
+        "branch": false
+      },
+      {
+        "cell": "巳丙",
+        "role": "祖",
+        "expected": "火",
+        "stem": true,
+        "branch": true
+      },
+      {
+        "cell": "巳庚",
+        "role": "伯之兄弟",
+        "expected": "金",
+        "stem": true,
+        "branch": false
+      },
+      {
+        "cell": "午丁",
+        "role": "祖母",
+        "expected": "火",
+        "stem": true,
+        "branch": true
+      },
+      {
+        "cell": "未丁",
+        "role": "祖姑",
+        "expected": "火",
+        "stem": true,
+        "branch": false
+      },
+      {
+        "cell": "未己",
+        "role": "母",
+        "expected": "土",
+        "stem": true,
+        "branch": true
+      },
+      {
+        "cell": "未乙",
+        "role": "婢妾",
+        "expected": "木",
+        "stem": true,
+        "branch": false
+      },
+      {
+        "cell": "申庚",
+        "role": "兄姐",
+        "expected": "金",
+        "stem": true,
+        "branch": true
+      },
+      {
+        "cell": "申壬",
+        "role": "兄之男女",
+        "expected": "水",
+        "stem": true,
+        "branch": false
+      },
+      {
+        "cell": "酉辛",
+        "role": "弟",
+        "expected": "金",
+        "stem": true,
+        "branch": true
+      },
+      {
+        "cell": "戌丁",
+        "role": "叔祖",
+        "expected": "火",
+        "stem": true,
+        "branch": false
+      },
+      {
+        "cell": "戌戊",
+        "role": "伯",
+        "expected": "土",
+        "stem": true,
+        "branch": true
+      },
+      {
+        "cell": "戌辛",
+        "role": "叔之兄弟",
+        "expected": "金",
+        "stem": true,
+        "branch": false
+      },
+      {
+        "cell": "亥壬",
+        "role": "男",
+        "expected": "水",
+        "stem": true,
+        "branch": true
+      },
+      {
+        "cell": "亥甲",
+        "role": "妾",
+        "expected": "木",
+        "stem": true,
+        "branch": false
+      }
+    ],
+    "壬癸": [
+      {
+        "cell": "子癸",
+        "role": "弟",
+        "expected": "水",
+        "stem": true,
+        "branch": true
+      },
+      {
+        "cell": "丑己",
+        "role": "叔祖",
+        "expected": "土",
+        "stem": true,
+        "branch": true
+      },
+      {
+        "cell": "丑辛",
+        "role": "姑",
+        "expected": "金",
+        "stem": true,
+        "branch": false
+      },
+      {
+        "cell": "丑癸",
+        "role": "妹",
+        "expected": "水",
+        "stem": true,
+        "branch": false
+      },
+      {
+        "cell": "寅甲",
+        "role": "子",
+        "expected": "木",
+        "stem": true,
+        "branch": true
+      },
+      {
+        "cell": "寅丙",
+        "role": "妾",
+        "expected": "火",
+        "stem": true,
+        "branch": false
+      },
+      {
+        "cell": "卯乙",
+        "role": "女",
+        "expected": "木",
+        "stem": true,
+        "branch": true
+      },
+      {
+        "cell": "辰戊",
+        "role": "伯祖",
+        "expected": "土",
+        "stem": true,
+        "branch": true
+      },
+      {
+        "cell": "辰癸",
+        "role": "叔之兄弟",
+        "expected": "水",
+        "stem": true,
+        "branch": false
+      },
+      {
+        "cell": "辰乙",
+        "role": "弟之男女",
+        "expected": "木",
+        "stem": true,
+        "branch": false
+      },
+      {
+        "cell": "巳庚",
+        "role": "伯",
+        "expected": "金",
+        "stem": true,
+        "branch": false
+      },
+      {
+        "cell": "巳丙",
+        "role": "继妻",
+        "expected": "火",
+        "stem": true,
+        "branch": true
+      },
+      {
+        "cell": "午丁",
+        "role": "妻",
+        "expected": "火",
+        "stem": true,
+        "branch": true
+      },
+      {
+        "cell": "未己",
+        "role": "祖母",
+        "expected": "土",
+        "stem": true,
+        "branch": true
+      },
+      {
+        "cell": "未乙",
+        "role": "姐妹之男女",
+        "expected": "木",
+        "stem": true,
+        "branch": false
+      },
+      {
+        "cell": "未丁",
+        "role": "婢妾",
+        "expected": "火",
+        "stem": true,
+        "branch": false
+      },
+      {
+        "cell": "申庚",
+        "role": "父",
+        "expected": "金",
+        "stem": true,
+        "branch": true
+      },
+      {
+        "cell": "申壬",
+        "role": "伯之兄弟",
+        "expected": "水",
+        "stem": true,
+        "branch": false
+      },
+      {
+        "cell": "酉辛",
+        "role": "母",
+        "expected": "金",
+        "stem": true,
+        "branch": true
+      },
+      {
+        "cell": "戌戊",
+        "role": "祖",
+        "expected": "土",
+        "stem": true,
+        "branch": true
+      },
+      {
+        "cell": "戌辛",
+        "role": "叔",
+        "expected": "金",
+        "stem": true,
+        "branch": false
+      },
+      {
+        "cell": "戌丁",
+        "role": "婢妾",
+        "expected": "火",
+        "stem": true,
+        "branch": false
+      },
+      {
+        "cell": "亥壬",
+        "role": "兄姐",
+        "expected": "水",
+        "stem": true,
+        "branch": true
+      },
+      {
+        "cell": "亥甲",
+        "role": "兄之男女",
+        "expected": "木",
+        "stem": true,
+        "branch": false
+      }
+    ]
+  }
+}

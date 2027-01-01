@@ -1,0 +1,611 @@
+{
+  "甲乙": {
+    "子": {
+      "kr": 996,
+      "wiki": 905,
+      "original": "子癸",
+      "roles": {
+        "癸": "母"
+      },
+      "normalized": false
+    },
+    "丑": {
+      "kr": 997,
+      "wiki": 907,
+      "original": "丑辛癸已",
+      "roles": {
+        "辛": "祖姑",
+        "癸": "叔",
+        "己": "妾"
+      },
+      "normalized": true
+    },
+    "寅": {
+      "kr": 998,
+      "wiki": 909,
+      "original": "寅甲丙",
+      "roles": {
+        "甲": "兄姐",
+        "丙": "兄之男女"
+      },
+      "normalized": false
+    },
+    "卯": {
+      "kr": 999,
+      "wiki": 911,
+      "original": "邜乙",
+      "roles": {
+        "乙": "弟"
+      },
+      "normalized": true
+    },
+    "辰": {
+      "kr": 1000,
+      "wiki": 913,
+      "original": "辰癸乙戊",
+      "roles": {
+        "癸": "小姑",
+        "乙": "妹",
+        "戊": "继妻"
+      },
+      "normalized": false
+    },
+    "巳": {
+      "kr": 1001,
+      "wiki": 915,
+      "original": "己庚丙",
+      "roles": {
+        "庚": "伯祖",
+        "丙": "女"
+      },
+      "normalized": true
+    },
+    "午": {
+      "kr": 1002,
+      "wiki": 917,
+      "original": "午丁",
+      "roles": {
+        "丁": "男"
+      },
+      "normalized": false
+    },
+    "未": {
+      "kr": 1003,
+      "wiki": 919,
+      "original": "未乙丁已",
+      "roles": {
+        "乙": "叔之兄弟",
+        "丁": "弟之男女",
+        "己": "妻"
+      },
+      "normalized": true
+    },
+    "申": {
+      "kr": 1005,
+      "wiki": 921,
+      "original": "由庚壬",
+      "roles": {
+        "庚": "祖",
+        "壬": "伯"
+      },
+      "normalized": true
+    },
+    "酉": {
+      "kr": 1006,
+      "wiki": 923,
+      "original": "酉辛",
+      "roles": {
+        "辛": "祖母"
+      },
+      "normalized": false
+    },
+    "戌": {
+      "kr": 1007,
+      "wiki": 925,
+      "original": "戌辛丁戊",
+      "roles": {
+        "辛": "叔祖",
+        "丁": "姐妹之男女",
+        "戊": "婢妾"
+      },
+      "normalized": false
+    },
+    "亥": {
+      "kr": 1008,
+      "wiki": 927,
+      "original": "亥壬甲",
+      "roles": {
+        "壬": "父",
+        "甲": "伯之兄弟"
+      },
+      "normalized": false
+    }
+  },
+  "丙丁": {
+    "子": {
+      "kr": 1009,
+      "wiki": 931,
+      "original": "子癸",
+      "roles": {
+        "癸": "祖母"
+      },
+      "normalized": false
+    },
+    "丑": {
+      "kr": 1010,
+      "wiki": 933,
+      "original": "丑癸已辛",
+      "roles": {
+        "癸": "祖姑",
+        "己": "弟之男女",
+        "辛": "婢妾"
+      },
+      "normalized": true
+    },
+    "寅": {
+      "kr": 1011,
+      "wiki": 935,
+      "original": "寅甲丙",
+      "roles": {
+        "甲": "父",
+        "丙": "伯之兄弟"
+      },
+      "normalized": false
+    },
+    "卯": {
+      "kr": 1012,
+      "wiki": 937,
+      "original": "夘乙",
+      "roles": {
+        "乙": "母"
+      },
+      "normalized": true
+    },
+    "辰": {
+      "kr": 1014,
+      "wiki": 939,
+      "original": "辰癸乙戊",
+      "roles": {
+        "癸": "叔祖",
+        "乙": "叔",
+        "戊": "男"
+      },
+      "normalized": false
+    },
+    "巳": {
+      "kr": 1015,
+      "wiki": 941,
+      "original": "已丙",
+      "roles": {
+        "丙": "兄姐"
+      },
+      "normalized": true
+    },
+    "午": {
+      "kr": 1016,
+      "wiki": 943,
+      "original": "午丁",
+      "roles": {
+        "丁": "弟"
+      },
+      "normalized": false
+    },
+    "未": {
+      "kr": 1017,
+      "wiki": 945,
+      "original": "未乙丁已",
+      "roles": {
+        "乙": "小姑",
+        "丁": "妹",
+        "己": "女"
+      },
+      "normalized": true
+    },
+    "申": {
+      "kr": 1018,
+      "wiki": 946,
+      "original": "申壬庚",
+      "roles": {
+        "壬": "伯祖",
+        "庚": "继妻"
+      },
+      "normalized": false
+    },
+    "酉": {
+      "kr": 1019,
+      "wiki": 948,
+      "original": "酉辛",
+      "roles": {
+        "辛": "妻"
+      },
+      "normalized": false
+    },
+    "戌": {
+      "kr": 1020,
+      "wiki": 950,
+      "original": "戌丁戊辛",
+      "roles": {
+        "丁": "叔之兄弟",
+        "戊": "兄之男女",
+        "辛": "妾"
+      },
+      "normalized": false
+    },
+    "亥": {
+      "kr": 1021,
+      "wiki": 952,
+      "original": "亥壬甲",
+      "roles": {
+        "壬": "祖",
+        "甲": "伯"
+      },
+      "normalized": false
+    }
+  },
+  "戊己": {
+    "子": {
+      "kr": 1023,
+      "wiki": 956,
+      "original": "子癸",
+      "roles": {
+        "癸": "妻"
+      },
+      "normalized": false
+    },
+    "丑": {
+      "kr": 1024,
+      "wiki": 958,
+      "original": "丑己辛癸",
+      "roles": {
+        "己": "叔之兄弟",
+        "辛": "姐妹之男女",
+        "癸": "婢妾"
+      },
+      "normalized": false
+    },
+    "寅": {
+      "kr": 1025,
+      "wiki": 960,
+      "original": "寅甲丙",
+      "roles": {
+        "甲": "祖",
+        "丙": "伯"
+      },
+      "normalized": false
+    },
+    "卯": {
+      "kr": 1026,
+      "wiki": 962,
+      "original": "夘乙",
+      "roles": {
+        "乙": "祖母"
+      },
+      "normalized": true
+    },
+    "辰": {
+      "kr": 1027,
+      "wiki": 964,
+      "original": "辰乙戊癸",
+      "roles": {
+        "乙": "叔祖",
+        "戊": "伯之兄弟",
+        "癸": "婢妾"
+      },
+      "normalized": false
+    },
+    "巳": {
+      "kr": 1028,
+      "wiki": 966,
+      "original": "己丙庚",
+      "roles": {
+        "丙": "父",
+        "庚": "兄之男女"
+      },
+      "normalized": true
+    },
+    "午": {
+      "kr": 1029,
+      "wiki": 968,
+      "original": "午丁",
+      "roles": {
+        "丁": "母"
+      },
+      "normalized": false
+    },
+    "未": {
+      "kr": 1030,
+      "wiki": 970,
+      "original": "未乙丁已",
+      "roles": {
+        "乙": "祖姑",
+        "丁": "叔",
+        "己": "弟"
+      },
+      "normalized": true
+    },
+    "申": {
+      "kr": 1032,
+      "wiki": 972,
+      "original": "申庚壬",
+      "roles": {
+        "庚": "子",
+        "壬": "妾"
+      },
+      "normalized": false
+    },
+    "酉": {
+      "kr": 1033,
+      "wiki": 974,
+      "original": "酉辛",
+      "roles": {
+        "辛": "女"
+      },
+      "normalized": false
+    },
+    "戌": {
+      "kr": 1034,
+      "wiki": 976,
+      "original": "戌丁戊辛",
+      "roles": {
+        "丁": "姑",
+        "戊": "兄",
+        "辛": "弟之男女"
+      },
+      "normalized": false
+    },
+    "亥": {
+      "kr": 1035,
+      "wiki": 978,
+      "original": "亥甲壬",
+      "roles": {
+        "甲": "伯祖",
+        "壬": "继妻"
+      },
+      "normalized": false
+    }
+  },
+  "庚辛": {
+    "子": {
+      "kr": 1036,
+      "wiki": 982,
+      "original": "子癸",
+      "roles": {
+        "癸": "女"
+      },
+      "normalized": false
+    },
+    "丑": {
+      "kr": 1037,
+      "wiki": 984,
+      "original": "丑巳辛癸",
+      "roles": {
+        "己": "叔",
+        "辛": "妹",
+        "癸": "姐妹之男女"
+      },
+      "normalized": true
+    },
+    "寅": {
+      "kr": 1038,
+      "wiki": 986,
+      "original": "寅丙甲",
+      "roles": {
+        "丙": "伯祖",
+        "甲": "继妻"
+      },
+      "normalized": false
+    },
+    "卯": {
+      "kr": 1039,
+      "wiki": 988,
+      "original": "夘乙",
+      "roles": {
+        "乙": "妻"
+      },
+      "normalized": true
+    },
+    "辰": {
+      "kr": 1041,
+      "wiki": 990,
+      "original": "辰戊癸乙",
+      "roles": {
+        "戊": "父",
+        "癸": "弟之男女",
+        "乙": "婢妾"
+      },
+      "normalized": false
+    },
+    "巳": {
+      "kr": 1042,
+      "wiki": 992,
+      "original": "己丙庚",
+      "roles": {
+        "丙": "祖",
+        "庚": "伯之兄弟"
+      },
+      "normalized": true
+    },
+    "午": {
+      "kr": 1043,
+      "wiki": 994,
+      "original": "午丁",
+      "roles": {
+        "丁": "祖母"
+      },
+      "normalized": false
+    },
+    "未": {
+      "kr": 1044,
+      "wiki": 996,
+      "original": "未丁已乙",
+      "roles": {
+        "丁": "祖姑",
+        "己": "母",
+        "乙": "婢妾"
+      },
+      "normalized": true
+    },
+    "申": {
+      "kr": 1045,
+      "wiki": 998,
+      "original": "申庚壬",
+      "roles": {
+        "庚": "兄姐",
+        "壬": "兄之男女"
+      },
+      "normalized": false
+    },
+    "酉": {
+      "kr": 1046,
+      "wiki": 1000,
+      "original": "酉辛",
+      "roles": {
+        "辛": "弟"
+      },
+      "normalized": false
+    },
+    "戌": {
+      "kr": 1047,
+      "wiki": 1002,
+      "original": "戌丁戊辛",
+      "roles": {
+        "丁": "叔祖",
+        "戊": "伯",
+        "辛": "叔之兄弟"
+      },
+      "normalized": false
+    },
+    "亥": {
+      "kr": 1048,
+      "wiki": 1004,
+      "original": "亥壬甲",
+      "roles": {
+        "壬": "男",
+        "甲": "妾"
+      },
+      "normalized": false
+    }
+  },
+  "壬癸": {
+    "子": {
+      "kr": 1050,
+      "wiki": 1008,
+      "original": "子癸",
+      "roles": {
+        "癸": "弟"
+      },
+      "normalized": false
+    },
+    "丑": {
+      "kr": 1051,
+      "wiki": 1010,
+      "original": "丑巳辛癸",
+      "roles": {
+        "己": "叔祖",
+        "辛": "姑",
+        "癸": "妹"
+      },
+      "normalized": true
+    },
+    "寅": {
+      "kr": 1052,
+      "wiki": 1012,
+      "original": "寅甲丙",
+      "roles": {
+        "甲": "子",
+        "丙": "妾"
+      },
+      "normalized": false
+    },
+    "卯": {
+      "kr": 1053,
+      "wiki": 1014,
+      "original": "夘乙",
+      "roles": {
+        "乙": "女"
+      },
+      "normalized": true
+    },
+    "辰": {
+      "kr": 1054,
+      "wiki": 1016,
+      "original": "辰戊癸乙",
+      "roles": {
+        "戊": "伯祖",
+        "癸": "叔之兄弟",
+        "乙": "弟之男女"
+      },
+      "normalized": false
+    },
+    "巳": {
+      "kr": 1055,
+      "wiki": 1017,
+      "original": "己庚丙",
+      "roles": {
+        "庚": "伯",
+        "丙": "继妻"
+      },
+      "normalized": true
+    },
+    "午": {
+      "kr": 1056,
+      "wiki": 1019,
+      "original": "午丁",
+      "roles": {
+        "丁": "妻"
+      },
+      "normalized": false
+    },
+    "未": {
+      "kr": 1057,
+      "wiki": 1021,
+      "original": "未巳乙丁",
+      "roles": {
+        "己": "祖母",
+        "乙": "姐妹之男女",
+        "丁": "婢妾"
+      },
+      "normalized": true
+    },
+    "申": {
+      "kr": 1059,
+      "wiki": 1023,
+      "original": "申庚壬",
+      "roles": {
+        "庚": "父",
+        "壬": "伯之兄弟"
+      },
+      "normalized": false
+    },
+    "酉": {
+      "kr": 1060,
+      "wiki": 1025,
+      "original": "酉辛",
+      "roles": {
+        "辛": "母"
+      },
+      "normalized": false
+    },
+    "戌": {
+      "kr": 1061,
+      "wiki": 1027,
+      "original": "戌戊辛丁",
+      "roles": {
+        "戊": "祖",
+        "辛": "叔",
+        "丁": "婢妾"
+      },
+      "normalized": false
+    },
+    "亥": {
+      "kr": 1062,
+      "wiki": 1029,
+      "original": "亥壬甲",
+      "roles": {
+        "壬": "兄姐",
+        "甲": "兄之男女"
+      },
+      "normalized": false
+    }
+  }
+}
