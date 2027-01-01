@@ -1,0 +1,1372 @@
+{
+  "pools": {
+    "甲": [
+      "巳酉丑",
+      "丑"
+    ],
+    "乙": [
+      "巳酉丑",
+      "丑"
+    ],
+    "丙": [
+      "申子辰",
+      "申"
+    ],
+    "丁": [
+      "申子辰",
+      "申"
+    ],
+    "戊": [
+      "亥卯未",
+      "亥"
+    ],
+    "己": [
+      "亥卯未",
+      "亥"
+    ],
+    "庚": [
+      "寅午戌",
+      "寅"
+    ],
+    "辛": [
+      "寅午戌",
+      "寅"
+    ],
+    "壬": [],
+    "癸": []
+  },
+  "books": {
+    "K": {
+      "乙丑5": {
+        "w": "巳酉丑",
+        "xy": "子酉",
+        "wealth": "丑",
+        "mask": "000",
+        "real": "巳酉丑",
+        "strict": false,
+        "middle": false,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "乙丑9": {
+        "w": "酉丑巳",
+        "xy": "申巳",
+        "wealth": "丑",
+        "mask": "000",
+        "real": "酉丑巳",
+        "strict": false,
+        "middle": true,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "己巳5": {
+        "w": "卯亥未",
+        "xy": "卯丑",
+        "wealth": "亥",
+        "mask": "012",
+        "real": "卯",
+        "strict": false,
+        "middle": true,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "庚午5": {
+        "w": "戌午寅",
+        "xy": "辰寅",
+        "wealth": "寅",
+        "mask": "120",
+        "real": "寅",
+        "strict": true,
+        "middle": false,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "丙子5": {
+        "w": "申辰子",
+        "xy": "丑申",
+        "wealth": "申",
+        "mask": "120",
+        "real": "子",
+        "strict": false,
+        "middle": false,
+        "controls": true,
+        "xyMask": "01"
+      },
+      "己卯5": {
+        "w": "未卯亥",
+        "xy": "卯亥",
+        "wealth": "亥",
+        "mask": "000",
+        "real": "未卯亥",
+        "strict": false,
+        "middle": false,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "己卯9": {
+        "w": "未亥卯",
+        "xy": "亥未",
+        "wealth": "亥",
+        "mask": "000",
+        "real": "未亥卯",
+        "strict": false,
+        "middle": true,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "辛巳5": {
+        "w": "午寅戌",
+        "xy": "午丑",
+        "wealth": "寅",
+        "mask": "000",
+        "real": "午寅戌",
+        "strict": false,
+        "middle": true,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "乙酉5": {
+        "w": "巳酉丑",
+        "xy": "子巳",
+        "wealth": "丑",
+        "mask": "000",
+        "real": "巳酉丑",
+        "strict": false,
+        "middle": false,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "庚寅5": {
+        "w": "戌午寅",
+        "xy": "辰戌",
+        "wealth": "寅",
+        "mask": "012",
+        "real": "戌",
+        "strict": false,
+        "middle": false,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "丙申5": {
+        "w": "子申辰",
+        "xy": "丑辰",
+        "wealth": "申",
+        "mask": "201",
+        "real": "申",
+        "strict": true,
+        "middle": true,
+        "controls": true,
+        "xyMask": "21"
+      },
+      "己亥5": {
+        "w": "未卯亥",
+        "xy": "卯未",
+        "wealth": "亥",
+        "mask": "000",
+        "real": "未卯亥",
+        "strict": false,
+        "middle": false,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "己亥9": {
+        "w": "未亥卯",
+        "xy": "亥卯",
+        "wealth": "亥",
+        "mask": "000",
+        "real": "未亥卯",
+        "strict": false,
+        "middle": true,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "乙巳5": {
+        "w": "酉巳丑",
+        "xy": "子丑",
+        "wealth": "丑",
+        "mask": "000",
+        "real": "酉巳丑",
+        "strict": false,
+        "middle": false,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "乙巳9": {
+        "w": "酉丑巳",
+        "xy": "申酉",
+        "wealth": "丑",
+        "mask": "000",
+        "real": "酉丑巳",
+        "strict": false,
+        "middle": true,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "己酉9": {
+        "w": "亥卯未",
+        "xy": "亥丑",
+        "wealth": "亥",
+        "mask": "012",
+        "real": "亥",
+        "strict": true,
+        "middle": false,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "丙辰5": {
+        "w": "子申辰",
+        "xy": "丑子",
+        "wealth": "申",
+        "mask": "120",
+        "real": "辰",
+        "strict": false,
+        "middle": true,
+        "controls": true,
+        "xyMask": "11"
+      },
+      "己未5": {
+        "w": "卯亥未",
+        "xy": "卯卯",
+        "wealth": "亥",
+        "mask": "000",
+        "real": "卯亥未",
+        "strict": false,
+        "middle": true,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "己未9": {
+        "w": "亥卯未",
+        "xy": "亥亥",
+        "wealth": "亥",
+        "mask": "000",
+        "real": "亥卯未",
+        "strict": false,
+        "middle": false,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "辛酉9": {
+        "w": "寅午戌",
+        "xy": "寅丑",
+        "wealth": "寅",
+        "mask": "000",
+        "real": "寅午戌",
+        "strict": false,
+        "middle": false,
+        "controls": false,
+        "xyMask": "01"
+      }
+    },
+    "T": {
+      "乙丑5": {
+        "w": "巳酉丑",
+        "xy": "子酉",
+        "wealth": "丑",
+        "mask": "000",
+        "real": "巳酉丑",
+        "strict": false,
+        "middle": false,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "乙丑9": {
+        "w": "酉丑巳",
+        "xy": "申巳",
+        "wealth": "丑",
+        "mask": "000",
+        "real": "酉丑巳",
+        "strict": false,
+        "middle": true,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "己巳5": {
+        "w": "卯亥未",
+        "xy": "卯丑",
+        "wealth": "亥",
+        "mask": "012",
+        "real": "卯",
+        "strict": false,
+        "middle": true,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "庚午5": {
+        "w": "戌午寅",
+        "xy": "辰寅",
+        "wealth": "寅",
+        "mask": "120",
+        "real": "寅",
+        "strict": true,
+        "middle": false,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "丙子5": {
+        "w": "申辰子",
+        "xy": "丑申",
+        "wealth": "申",
+        "mask": "120",
+        "real": "子",
+        "strict": false,
+        "middle": false,
+        "controls": true,
+        "xyMask": "01"
+      },
+      "己卯5": {
+        "w": "未卯亥",
+        "xy": "卯亥",
+        "wealth": "亥",
+        "mask": "000",
+        "real": "未卯亥",
+        "strict": false,
+        "middle": false,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "己卯9": {
+        "w": "未亥卯",
+        "xy": "亥未",
+        "wealth": "亥",
+        "mask": "000",
+        "real": "未亥卯",
+        "strict": false,
+        "middle": true,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "辛巳5": {
+        "w": "午寅戌",
+        "xy": "午丑",
+        "wealth": "寅",
+        "mask": "000",
+        "real": "午寅戌",
+        "strict": false,
+        "middle": true,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "乙酉5": {
+        "w": "巳酉丑",
+        "xy": "子巳",
+        "wealth": "丑",
+        "mask": "000",
+        "real": "巳酉丑",
+        "strict": false,
+        "middle": false,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "庚寅5": {
+        "w": "戌午寅",
+        "xy": "辰戌",
+        "wealth": "寅",
+        "mask": "012",
+        "real": "戌",
+        "strict": false,
+        "middle": false,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "丙申5": {
+        "w": "子申辰",
+        "xy": "丑辰",
+        "wealth": "申",
+        "mask": "201",
+        "real": "申",
+        "strict": true,
+        "middle": true,
+        "controls": true,
+        "xyMask": "21"
+      },
+      "己亥5": {
+        "w": "未卯亥",
+        "xy": "卯未",
+        "wealth": "亥",
+        "mask": "000",
+        "real": "未卯亥",
+        "strict": false,
+        "middle": false,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "己亥9": {
+        "w": "未亥卯",
+        "xy": "亥卯",
+        "wealth": "亥",
+        "mask": "000",
+        "real": "未亥卯",
+        "strict": false,
+        "middle": true,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "乙巳5": {
+        "w": "酉巳丑",
+        "xy": "子丑",
+        "wealth": "丑",
+        "mask": "000",
+        "real": "酉巳丑",
+        "strict": false,
+        "middle": false,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "乙巳9": {
+        "w": "酉丑巳",
+        "xy": "申酉",
+        "wealth": "丑",
+        "mask": "000",
+        "real": "酉丑巳",
+        "strict": false,
+        "middle": true,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "己酉9": {
+        "w": "亥卯未",
+        "xy": "亥丑",
+        "wealth": "亥",
+        "mask": "012",
+        "real": "亥",
+        "strict": true,
+        "middle": false,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "丙辰5": {
+        "w": "子申辰",
+        "xy": "丑子",
+        "wealth": "申",
+        "mask": "120",
+        "real": "辰",
+        "strict": false,
+        "middle": true,
+        "controls": true,
+        "xyMask": "11"
+      },
+      "己未5": {
+        "w": "卯亥未",
+        "xy": "卯卯",
+        "wealth": "亥",
+        "mask": "000",
+        "real": "卯亥未",
+        "strict": false,
+        "middle": true,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "己未9": {
+        "w": "亥卯未",
+        "xy": "亥亥",
+        "wealth": "亥",
+        "mask": "000",
+        "real": "亥卯未",
+        "strict": false,
+        "middle": false,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "辛酉9": {
+        "w": "寅午戌",
+        "xy": "寅丑",
+        "wealth": "寅",
+        "mask": "000",
+        "real": "寅午戌",
+        "strict": false,
+        "middle": false,
+        "controls": false,
+        "xyMask": "01"
+      }
+    },
+    "D": {
+      "乙丑5": {
+        "w": "巳丑酉",
+        "xy": "子酉",
+        "wealth": "丑",
+        "mask": "000",
+        "real": "巳丑酉",
+        "strict": false,
+        "middle": true,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "乙丑9": {
+        "w": "酉丑巳",
+        "xy": "申巳",
+        "wealth": "丑",
+        "mask": "000",
+        "real": "酉丑巳",
+        "strict": false,
+        "middle": true,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "己巳5": {
+        "w": "卯亥未",
+        "xy": "卯丑",
+        "wealth": "亥",
+        "mask": "012",
+        "real": "卯",
+        "strict": false,
+        "middle": true,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "庚午5": {
+        "w": "戌午寅",
+        "xy": "辰寅",
+        "wealth": "寅",
+        "mask": "120",
+        "real": "寅",
+        "strict": true,
+        "middle": false,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "丙子5": {
+        "w": "申辰子",
+        "xy": "丑申",
+        "wealth": "申",
+        "mask": "120",
+        "real": "子",
+        "strict": false,
+        "middle": false,
+        "controls": true,
+        "xyMask": "01"
+      },
+      "己卯5": {
+        "w": "未卯亥",
+        "xy": "卯亥",
+        "wealth": "亥",
+        "mask": "000",
+        "real": "未卯亥",
+        "strict": false,
+        "middle": false,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "己卯9": {
+        "w": "未亥卯",
+        "xy": "亥未",
+        "wealth": "亥",
+        "mask": "000",
+        "real": "未亥卯",
+        "strict": false,
+        "middle": true,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "辛巳5": {
+        "w": "午寅戌",
+        "xy": "午丑",
+        "wealth": "寅",
+        "mask": "000",
+        "real": "午寅戌",
+        "strict": false,
+        "middle": true,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "乙酉5": {
+        "w": "巳丑酉",
+        "xy": "子巳",
+        "wealth": "丑",
+        "mask": "000",
+        "real": "巳丑酉",
+        "strict": false,
+        "middle": true,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "庚寅5": {
+        "w": "戌午寅",
+        "xy": "辰戌",
+        "wealth": "寅",
+        "mask": "012",
+        "real": "戌",
+        "strict": false,
+        "middle": false,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "丙申5": {
+        "w": "子申辰",
+        "xy": "丑辰",
+        "wealth": "申",
+        "mask": "201",
+        "real": "申",
+        "strict": true,
+        "middle": true,
+        "controls": true,
+        "xyMask": "21"
+      },
+      "己亥5": {
+        "w": "未卯亥",
+        "xy": "卯未",
+        "wealth": "亥",
+        "mask": "000",
+        "real": "未卯亥",
+        "strict": false,
+        "middle": false,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "己亥9": {
+        "w": "未亥卯",
+        "xy": "亥卯",
+        "wealth": "亥",
+        "mask": "000",
+        "real": "未亥卯",
+        "strict": false,
+        "middle": true,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "乙巳5": {
+        "w": "酉巳丑",
+        "xy": "子丑",
+        "wealth": "丑",
+        "mask": "000",
+        "real": "酉巳丑",
+        "strict": false,
+        "middle": false,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "乙巳9": {
+        "w": "酉丑巳",
+        "xy": "申酉",
+        "wealth": "丑",
+        "mask": "000",
+        "real": "酉丑巳",
+        "strict": false,
+        "middle": true,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "己酉9": {
+        "w": "亥卯未",
+        "xy": "亥丑",
+        "wealth": "亥",
+        "mask": "012",
+        "real": "亥",
+        "strict": true,
+        "middle": false,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "丙辰5": {
+        "w": "子申辰",
+        "xy": "丑子",
+        "wealth": "申",
+        "mask": "120",
+        "real": "辰",
+        "strict": false,
+        "middle": true,
+        "controls": true,
+        "xyMask": "11"
+      },
+      "己未5": {
+        "w": "卯亥未",
+        "xy": "卯卯",
+        "wealth": "亥",
+        "mask": "000",
+        "real": "卯亥未",
+        "strict": false,
+        "middle": true,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "己未9": {
+        "w": "亥卯未",
+        "xy": "亥亥",
+        "wealth": "亥",
+        "mask": "000",
+        "real": "亥卯未",
+        "strict": false,
+        "middle": false,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "辛酉9": {
+        "w": "寅午戌",
+        "xy": "寅丑",
+        "wealth": "寅",
+        "mask": "000",
+        "real": "寅午戌",
+        "strict": false,
+        "middle": false,
+        "controls": false,
+        "xyMask": "01"
+      }
+    },
+    "F": {
+      "乙丑5": {
+        "w": "巳丑酉",
+        "xy": "子酉",
+        "wealth": "丑",
+        "mask": "000",
+        "real": "巳丑酉",
+        "strict": false,
+        "middle": true,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "乙丑9": {
+        "w": "酉丑巳",
+        "xy": "申巳",
+        "wealth": "丑",
+        "mask": "000",
+        "real": "酉丑巳",
+        "strict": false,
+        "middle": true,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "己巳5": {
+        "w": "卯亥未",
+        "xy": "卯丑",
+        "wealth": "亥",
+        "mask": "012",
+        "real": "卯",
+        "strict": false,
+        "middle": true,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "庚午5": {
+        "w": "戌午寅",
+        "xy": "辰寅",
+        "wealth": "寅",
+        "mask": "120",
+        "real": "寅",
+        "strict": true,
+        "middle": false,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "丙子5": {
+        "w": "申辰子",
+        "xy": "丑申",
+        "wealth": "申",
+        "mask": "120",
+        "real": "子",
+        "strict": false,
+        "middle": false,
+        "controls": true,
+        "xyMask": "01"
+      },
+      "己卯5": {
+        "w": "未卯亥",
+        "xy": "卯亥",
+        "wealth": "亥",
+        "mask": "000",
+        "real": "未卯亥",
+        "strict": false,
+        "middle": false,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "己卯9": {
+        "w": "未亥卯",
+        "xy": "亥未",
+        "wealth": "亥",
+        "mask": "000",
+        "real": "未亥卯",
+        "strict": false,
+        "middle": true,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "辛巳5": {
+        "w": "午寅戌",
+        "xy": "午丑",
+        "wealth": "寅",
+        "mask": "000",
+        "real": "午寅戌",
+        "strict": false,
+        "middle": true,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "乙酉5": {
+        "w": "巳丑酉",
+        "xy": "子巳",
+        "wealth": "丑",
+        "mask": "000",
+        "real": "巳丑酉",
+        "strict": false,
+        "middle": true,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "庚寅5": {
+        "w": "戌午寅",
+        "xy": "辰戌",
+        "wealth": "寅",
+        "mask": "012",
+        "real": "戌",
+        "strict": false,
+        "middle": false,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "丙申5": {
+        "w": "子申辰",
+        "xy": "丑辰",
+        "wealth": "申",
+        "mask": "201",
+        "real": "申",
+        "strict": true,
+        "middle": true,
+        "controls": true,
+        "xyMask": "21"
+      },
+      "己亥5": {
+        "w": "未卯亥",
+        "xy": "卯未",
+        "wealth": "亥",
+        "mask": "000",
+        "real": "未卯亥",
+        "strict": false,
+        "middle": false,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "己亥9": {
+        "w": "未亥卯",
+        "xy": "亥卯",
+        "wealth": "亥",
+        "mask": "000",
+        "real": "未亥卯",
+        "strict": false,
+        "middle": true,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "乙巳5": {
+        "w": "酉巳丑",
+        "xy": "子丑",
+        "wealth": "丑",
+        "mask": "000",
+        "real": "酉巳丑",
+        "strict": false,
+        "middle": false,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "乙巳9": {
+        "w": "酉丑巳",
+        "xy": "申酉",
+        "wealth": "丑",
+        "mask": "000",
+        "real": "酉丑巳",
+        "strict": false,
+        "middle": true,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "己酉9": {
+        "w": "亥卯未",
+        "xy": "亥丑",
+        "wealth": "亥",
+        "mask": "012",
+        "real": "亥",
+        "strict": true,
+        "middle": false,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "丙辰5": {
+        "w": "子申辰",
+        "xy": "丑子",
+        "wealth": "申",
+        "mask": "120",
+        "real": "辰",
+        "strict": false,
+        "middle": true,
+        "controls": true,
+        "xyMask": "11"
+      },
+      "己未5": {
+        "w": "卯亥未",
+        "xy": "卯卯",
+        "wealth": "亥",
+        "mask": "000",
+        "real": "卯亥未",
+        "strict": false,
+        "middle": true,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "己未9": {
+        "w": "未亥卯",
+        "xy": "亥亥",
+        "wealth": "亥",
+        "mask": "000",
+        "real": "未亥卯",
+        "strict": false,
+        "middle": true,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "辛酉9": {
+        "w": "寅午戌",
+        "xy": "寅丑",
+        "wealth": "寅",
+        "mask": "000",
+        "real": "寅午戌",
+        "strict": false,
+        "middle": false,
+        "controls": false,
+        "xyMask": "01"
+      }
+    },
+    "S": {
+      "乙丑5": {
+        "w": "巳丑酉",
+        "xy": "子酉",
+        "wealth": "丑",
+        "mask": "000",
+        "real": "巳丑酉",
+        "strict": false,
+        "middle": true,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "乙丑9": {
+        "w": "酉丑巳",
+        "xy": "申巳",
+        "wealth": "丑",
+        "mask": "000",
+        "real": "酉丑巳",
+        "strict": false,
+        "middle": true,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "己巳5": {
+        "w": "卯亥未",
+        "xy": "卯丑",
+        "wealth": "亥",
+        "mask": "012",
+        "real": "卯",
+        "strict": false,
+        "middle": true,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "丙子5": {
+        "w": "申辰子",
+        "xy": "丑申",
+        "wealth": "申",
+        "mask": "120",
+        "real": "子",
+        "strict": false,
+        "middle": false,
+        "controls": true,
+        "xyMask": "01"
+      },
+      "己卯5": {
+        "w": "未卯亥",
+        "xy": "卯亥",
+        "wealth": "亥",
+        "mask": "000",
+        "real": "未卯亥",
+        "strict": false,
+        "middle": false,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "己卯9": {
+        "w": "亥卯未",
+        "xy": "亥未",
+        "wealth": "亥",
+        "mask": "000",
+        "real": "亥卯未",
+        "strict": false,
+        "middle": false,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "辛巳5": {
+        "w": "午寅戌",
+        "xy": "午丑",
+        "wealth": "寅",
+        "mask": "000",
+        "real": "午寅戌",
+        "strict": false,
+        "middle": true,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "乙酉5": {
+        "w": "巳丑酉",
+        "xy": "子巳",
+        "wealth": "丑",
+        "mask": "000",
+        "real": "巳丑酉",
+        "strict": false,
+        "middle": true,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "己丑5": {
+        "w": "卯亥未",
+        "xy": "卯酉",
+        "wealth": "亥",
+        "mask": "201",
+        "real": "亥",
+        "strict": true,
+        "middle": true,
+        "controls": false,
+        "xyMask": "20"
+      },
+      "丙申5": {
+        "w": "子申辰",
+        "xy": "丑辰",
+        "wealth": "申",
+        "mask": "201",
+        "real": "申",
+        "strict": true,
+        "middle": true,
+        "controls": true,
+        "xyMask": "21"
+      },
+      "己亥5": {
+        "w": "未卯亥",
+        "xy": "卯未",
+        "wealth": "亥",
+        "mask": "000",
+        "real": "未卯亥",
+        "strict": false,
+        "middle": false,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "己亥9": {
+        "w": "亥卯未",
+        "xy": "亥卯",
+        "wealth": "亥",
+        "mask": "000",
+        "real": "亥卯未",
+        "strict": false,
+        "middle": false,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "乙巳5": {
+        "w": "酉巳丑",
+        "xy": "子丑",
+        "wealth": "丑",
+        "mask": "000",
+        "real": "酉巳丑",
+        "strict": false,
+        "middle": false,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "乙巳9": {
+        "w": "酉丑巳",
+        "xy": "申酉",
+        "wealth": "丑",
+        "mask": "000",
+        "real": "酉丑巳",
+        "strict": false,
+        "middle": true,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "己酉5": {
+        "w": "卯亥未",
+        "xy": "卯巳",
+        "wealth": "亥",
+        "mask": "120",
+        "real": "未",
+        "strict": false,
+        "middle": true,
+        "controls": false,
+        "xyMask": "10"
+      },
+      "己酉9": {
+        "w": "亥卯未",
+        "xy": "亥丑",
+        "wealth": "亥",
+        "mask": "012",
+        "real": "亥",
+        "strict": true,
+        "middle": false,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "丙辰5": {
+        "w": "子申辰",
+        "xy": "丑子",
+        "wealth": "申",
+        "mask": "120",
+        "real": "辰",
+        "strict": false,
+        "middle": true,
+        "controls": true,
+        "xyMask": "11"
+      },
+      "己未5": {
+        "w": "卯亥未",
+        "xy": "卯卯",
+        "wealth": "亥",
+        "mask": "000",
+        "real": "卯亥未",
+        "strict": false,
+        "middle": true,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "己未9": {
+        "w": "亥卯未",
+        "xy": "亥亥",
+        "wealth": "亥",
+        "mask": "000",
+        "real": "亥卯未",
+        "strict": false,
+        "middle": false,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "辛酉9": {
+        "w": "寅午戌",
+        "xy": "寅丑",
+        "wealth": "寅",
+        "mask": "000",
+        "real": "寅午戌",
+        "strict": false,
+        "middle": false,
+        "controls": false,
+        "xyMask": "01"
+      }
+    },
+    "Y": {
+      "乙丑5": {
+        "w": "巳丑酉",
+        "xy": "子酉",
+        "wealth": "丑",
+        "mask": "000",
+        "real": "巳丑酉",
+        "strict": false,
+        "middle": true,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "乙丑9": {
+        "w": "酉丑巳",
+        "xy": "申巳",
+        "wealth": "丑",
+        "mask": "000",
+        "real": "酉丑巳",
+        "strict": false,
+        "middle": true,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "己巳5": {
+        "w": "卯亥未",
+        "xy": "卯丑",
+        "wealth": "亥",
+        "mask": "012",
+        "real": "卯",
+        "strict": false,
+        "middle": true,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "丙子5": {
+        "w": "申辰子",
+        "xy": "丑申",
+        "wealth": "申",
+        "mask": "120",
+        "real": "子",
+        "strict": false,
+        "middle": false,
+        "controls": true,
+        "xyMask": "01"
+      },
+      "己卯5": {
+        "w": "未卯亥",
+        "xy": "卯亥",
+        "wealth": "亥",
+        "mask": "000",
+        "real": "未卯亥",
+        "strict": false,
+        "middle": false,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "己卯9": {
+        "w": "亥卯未",
+        "xy": "亥未",
+        "wealth": "亥",
+        "mask": "000",
+        "real": "亥卯未",
+        "strict": false,
+        "middle": false,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "辛巳5": {
+        "w": "午寅戌",
+        "xy": "午丑",
+        "wealth": "寅",
+        "mask": "000",
+        "real": "午寅戌",
+        "strict": false,
+        "middle": true,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "乙酉5": {
+        "w": "巳丑酉",
+        "xy": "子巳",
+        "wealth": "丑",
+        "mask": "000",
+        "real": "巳丑酉",
+        "strict": false,
+        "middle": true,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "己丑5": {
+        "w": "卯亥未",
+        "xy": "卯酉",
+        "wealth": "亥",
+        "mask": "201",
+        "real": "亥",
+        "strict": true,
+        "middle": true,
+        "controls": false,
+        "xyMask": "20"
+      },
+      "丙申5": {
+        "w": "子申辰",
+        "xy": "丑辰",
+        "wealth": "申",
+        "mask": "201",
+        "real": "申",
+        "strict": true,
+        "middle": true,
+        "controls": true,
+        "xyMask": "21"
+      },
+      "己亥5": {
+        "w": "未卯亥",
+        "xy": "卯未",
+        "wealth": "亥",
+        "mask": "000",
+        "real": "未卯亥",
+        "strict": false,
+        "middle": false,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "己亥9": {
+        "w": "亥卯未",
+        "xy": "亥卯",
+        "wealth": "亥",
+        "mask": "000",
+        "real": "亥卯未",
+        "strict": false,
+        "middle": false,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "乙巳5": {
+        "w": "酉巳丑",
+        "xy": "子丑",
+        "wealth": "丑",
+        "mask": "000",
+        "real": "酉巳丑",
+        "strict": false,
+        "middle": false,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "乙巳9": {
+        "w": "酉丑巳",
+        "xy": "申酉",
+        "wealth": "丑",
+        "mask": "000",
+        "real": "酉丑巳",
+        "strict": false,
+        "middle": true,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "己酉5": {
+        "w": "卯亥未",
+        "xy": "卯巳",
+        "wealth": "亥",
+        "mask": "120",
+        "real": "未",
+        "strict": false,
+        "middle": true,
+        "controls": false,
+        "xyMask": "10"
+      },
+      "己酉9": {
+        "w": "亥卯未",
+        "xy": "亥丑",
+        "wealth": "亥",
+        "mask": "012",
+        "real": "亥",
+        "strict": true,
+        "middle": false,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "丙辰5": {
+        "w": "子申辰",
+        "xy": "丑子",
+        "wealth": "申",
+        "mask": "120",
+        "real": "辰",
+        "strict": false,
+        "middle": true,
+        "controls": true,
+        "xyMask": "11"
+      },
+      "己未5": {
+        "w": "卯亥未",
+        "xy": "卯卯",
+        "wealth": "亥",
+        "mask": "000",
+        "real": "卯亥未",
+        "strict": false,
+        "middle": true,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "己未9": {
+        "w": "亥卯未",
+        "xy": "亥亥",
+        "wealth": "亥",
+        "mask": "000",
+        "real": "亥卯未",
+        "strict": false,
+        "middle": false,
+        "controls": false,
+        "xyMask": "00"
+      },
+      "辛酉9": {
+        "w": "寅午戌",
+        "xy": "寅丑",
+        "wealth": "寅",
+        "mask": "000",
+        "real": "寅午戌",
+        "strict": false,
+        "middle": false,
+        "controls": false,
+        "xyMask": "01"
+      }
+    }
+  }
+}
