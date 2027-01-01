@@ -70,3 +70,18 @@ SESSION-3486：
 6. 在获得2025整理本校勘记前，所有“一本”异文均不分配给台图或北大本。
 
 六壬类具体卷数、书名目录仍OPEN；生产排盘算法冻结。
+
+
+## 六、同一扫描对象的Internet Archive馆藏入口及OCR限制
+
+已由Source Library卷十五页面追到Internet Archive原始项目：
+- [Internet Archive：06071007.cn《职官分纪·卷十五》](https://archive.org/details/06071007.cn)
+- 标题：職官分紀·卷十五；作者：（宋）孙逢吉。
+- Contributor：浙江大学图书馆。
+- Identifier：06071007.cn；ARK：ark:/13960/t4jm2sw00。
+- 202页；扫描中心浙江大学；页面元数据标示PPI 600；项目大小39.4 MB。
+- 提供PDF、DjVu/原始文件、FULL TEXT、HOCR、OCR SEARCH TEXT、OCR PAGE INDEX、PAGE NUMBERS JSON等下载选项。
+
+已打开FULL TEXT OCR页面。其自动识别文本存在严重噪声，且对“龙图阁”“五千三百四十一”等目标词未能检出；这说明不能用该OCR作为目标条校勘证据。其价值在于提供同一扫描对象的另一访问入口、页码索引与原始文件下载选项。尚未成功下载整本PDF/DjVu，也未完成龙图阁目标叶定位。
+
+下一步应利用Internet Archive页码JSON/OCR索引先定位可能页码，再通过单页影像逐页核对；若页码映射失败，按202页扫描图像顺序检索，不把OCR无命中误判为原文不存在。
