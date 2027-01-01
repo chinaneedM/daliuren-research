@@ -1,0 +1,122 @@
+{
+  "rows": {
+    "戌": {
+      "harm": "酉",
+      "opposite": "辰",
+      "partner": "卯",
+      "phases": "土金",
+      "relation": "生"
+    },
+    "酉": {
+      "harm": "戌",
+      "opposite": "卯",
+      "partner": "辰",
+      "phases": "金土",
+      "relation": "受生"
+    },
+    "亥": {
+      "harm": "申",
+      "opposite": "巳",
+      "partner": "寅",
+      "phases": "水金",
+      "relation": "受生"
+    },
+    "申": {
+      "harm": "亥",
+      "opposite": "寅",
+      "partner": "巳",
+      "phases": "金水",
+      "relation": "生"
+    },
+    "子": {
+      "harm": "未",
+      "opposite": "午",
+      "partner": "丑",
+      "phases": "水土",
+      "relation": "受克"
+    },
+    "未": {
+      "harm": "子",
+      "opposite": "丑",
+      "partner": "午",
+      "phases": "土水",
+      "relation": "克"
+    },
+    "丑": {
+      "harm": "午",
+      "opposite": "未",
+      "partner": "子",
+      "phases": "土火",
+      "relation": "受生"
+    },
+    "午": {
+      "harm": "丑",
+      "opposite": "子",
+      "partner": "未",
+      "phases": "火土",
+      "relation": "生"
+    },
+    "寅": {
+      "harm": "巳",
+      "opposite": "申",
+      "partner": "亥",
+      "phases": "木火",
+      "relation": "生"
+    },
+    "巳": {
+      "harm": "寅",
+      "opposite": "亥",
+      "partner": "申",
+      "phases": "火木",
+      "relation": "受生"
+    },
+    "卯": {
+      "harm": "辰",
+      "opposite": "酉",
+      "partner": "戌",
+      "phases": "木土",
+      "relation": "克"
+    },
+    "辰": {
+      "harm": "卯",
+      "opposite": "戌",
+      "partner": "酉",
+      "phases": "土木",
+      "relation": "受克"
+    }
+  },
+  "distribution": {
+    "生": 4,
+    "受生": 4,
+    "受克": 2,
+    "克": 2
+  },
+  "control": [
+    "子巳",
+    "子午",
+    "丑子",
+    "丑亥",
+    "寅丑",
+    "寅辰",
+    "寅未",
+    "寅戌",
+    "卯丑",
+    "卯未",
+    "卯戌",
+    "辰子",
+    "辰亥",
+    "巳申",
+    "巳酉",
+    "午申",
+    "午酉",
+    "未亥",
+    "申寅",
+    "申卯",
+    "酉寅",
+    "酉卯",
+    "戌子",
+    "戌亥",
+    "亥巳",
+    "亥午"
+  ]
+}
