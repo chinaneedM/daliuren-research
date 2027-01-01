@@ -2,6 +2,8 @@
 
 2027-01-01 · D8 · [前篇](SESSION-3101-D8-BIFA-44-ALL-NOBLES-INTERPRETATIONS-R1.md) · [复算](research/double-nobles-3102-r1.py) · [120 个有向盘位及各表检验](data/double-nobles-3102-r1.json) · [测试](../tests/test_all_nobles_3101.py)
 
+> [3112](SESSION-3112-D8-CUIYAN-DOUBLE-AND-COVERED-NOBLES-R1.md)补《粹言》六乙“入课／入传”异文和八专同宫口径。下文十局专指两贵支各占一处。
+
 **不计甲戊庚返吟的总括句，原列三十个日局时段，二十六个见于三传，另四个可由四课补足。但若凭四课三传任一位置收录，又会多出二十个同在第二课的例子。** 只看所用贵人的七个位置，无论怎样组合条件都不能完全还原这份名单。
 
 ## 先核丁卯
