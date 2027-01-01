@@ -1,0 +1,2089 @@
+{
+  "totals": {
+    "K": {
+      "000": 422,
+      "001": 82,
+      "missing": 20,
+      "010": 77,
+      "111": 16,
+      "literal": 14,
+      "onDay": 41,
+      "inAndOn": 36,
+      "anyYear": 726,
+      "100": 55,
+      "101": 33,
+      "110": 14,
+      "011": 1
+    },
+    "T": {
+      "000": 381,
+      "001": 74,
+      "missing": 88,
+      "010": 68,
+      "111": 16,
+      "literal": 13,
+      "onDay": 41,
+      "inAndOn": 36,
+      "anyYear": 708,
+      "100": 49,
+      "101": 33,
+      "110": 11
+    },
+    "D": {
+      "000": 426,
+      "001": 84,
+      "missing": 10,
+      "010": 81,
+      "111": 16,
+      "literal": 15,
+      "onDay": 42,
+      "inAndOn": 37,
+      "anyYear": 738,
+      "100": 54,
+      "101": 34,
+      "110": 15
+    },
+    "F": {
+      "000": 434,
+      "001": 85,
+      "010": 76,
+      "111": 16,
+      "literal": 15,
+      "onDay": 44,
+      "inAndOn": 39,
+      "anyYear": 752,
+      "100": 49,
+      "101": 36,
+      "missing": 9,
+      "110": 15
+    },
+    "S": {
+      "000": 438,
+      "001": 80,
+      "010": 82,
+      "111": 16,
+      "literal": 15,
+      "onDay": 36,
+      "inAndOn": 31,
+      "anyYear": 680,
+      "100": 61,
+      "101": 28,
+      "110": 15
+    },
+    "Y": {
+      "000": 438,
+      "001": 80,
+      "010": 82,
+      "111": 16,
+      "literal": 15,
+      "onDay": 36,
+      "inAndOn": 31,
+      "anyYear": 680,
+      "100": 61,
+      "101": 28,
+      "110": 15
+    }
+  },
+  "selected": {
+    "甲子4": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "午卯子",
+      "seat": "酉",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "甲子12": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "辰巳午",
+      "seat": "卯",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "乙丑5": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "巳丑酉",
+      "seat": "酉",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "乙丑8": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "寅未子",
+      "seat": "酉",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "丙寅3": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "丑亥酉",
+      "seat": "卯",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "丙寅12": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "辰巳午",
+      "seat": "卯",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "丁卯1": {
+      "day": true,
+      "first": true,
+      "below": true,
+      "word": "卯子午",
+      "seat": "卯",
+      "anyDoor": true,
+      "sameFirst": true,
+      "sameBelow": true
+    },
+    "丁卯2": {
+      "day": true,
+      "first": false,
+      "below": false,
+      "word": "丑子亥",
+      "seat": "寅",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "丁卯3": {
+      "day": true,
+      "first": false,
+      "below": false,
+      "word": "亥酉未",
+      "seat": "丑",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "丁卯4": {
+      "day": true,
+      "first": false,
+      "below": true,
+      "word": "子酉午",
+      "seat": "卯",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": true
+    },
+    "丁卯5": {
+      "day": true,
+      "first": false,
+      "below": false,
+      "word": "未卯亥",
+      "seat": "亥",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "丁卯6": {
+      "day": true,
+      "first": false,
+      "below": true,
+      "word": "戌巳子",
+      "seat": "卯",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": true
+    },
+    "丁卯7": {
+      "day": true,
+      "first": true,
+      "below": true,
+      "word": "卯酉卯",
+      "seat": "酉",
+      "anyDoor": true,
+      "sameFirst": true,
+      "sameBelow": false
+    },
+    "丁卯8": {
+      "day": true,
+      "first": false,
+      "below": false,
+      "word": "巳戌卯",
+      "seat": "子",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "丁卯9": {
+      "day": true,
+      "first": false,
+      "below": false,
+      "word": "亥卯未",
+      "seat": "未",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "丁卯10": {
+      "day": true,
+      "first": true,
+      "below": false,
+      "word": "酉子卯",
+      "seat": "午",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "丁卯11": {
+      "day": true,
+      "first": true,
+      "below": false,
+      "word": "酉亥丑",
+      "seat": "未",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "丁卯12": {
+      "day": true,
+      "first": false,
+      "below": true,
+      "word": "辰巳午",
+      "seat": "卯",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": true
+    },
+    "戊辰3": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "丑亥酉",
+      "seat": "卯",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "戊辰8": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "寅未子",
+      "seat": "酉",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "己巳3": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "丑亥酉",
+      "seat": "卯",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "己巳11": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "亥丑卯",
+      "seat": "酉",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "庚午6": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "戌巳子",
+      "seat": "卯",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "庚午12": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "戌未酉",
+      "seat": "酉",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "壬申9": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "未亥卯",
+      "seat": "卯",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "癸酉1": {
+      "day": true,
+      "first": false,
+      "below": false,
+      "word": "丑戌未",
+      "seat": "丑",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "癸酉2": {
+      "day": true,
+      "first": false,
+      "below": false,
+      "word": "未午巳",
+      "seat": "申",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "癸酉3": {
+      "day": true,
+      "first": false,
+      "below": true,
+      "word": "未巳卯",
+      "seat": "酉",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": true
+    },
+    "癸酉4": {
+      "day": true,
+      "first": false,
+      "below": true,
+      "word": "午卯子",
+      "seat": "酉",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": true
+    },
+    "癸酉5": {
+      "day": true,
+      "first": false,
+      "below": true,
+      "word": "巳丑酉",
+      "seat": "酉",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": true
+    },
+    "癸酉6": {
+      "day": true,
+      "first": false,
+      "below": false,
+      "word": "亥午丑",
+      "seat": "辰",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "癸酉7": {
+      "day": true,
+      "first": true,
+      "below": true,
+      "word": "卯酉卯",
+      "seat": "酉",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": true
+    },
+    "癸酉8": {
+      "day": true,
+      "first": false,
+      "below": false,
+      "word": "未子巳",
+      "seat": "寅",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "癸酉9": {
+      "day": true,
+      "first": true,
+      "below": false,
+      "word": "酉丑巳",
+      "seat": "巳",
+      "anyDoor": true,
+      "sameFirst": true,
+      "sameBelow": false
+    },
+    "癸酉10": {
+      "day": true,
+      "first": false,
+      "below": false,
+      "word": "辰未戌",
+      "seat": "丑",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "癸酉11": {
+      "day": true,
+      "first": false,
+      "below": false,
+      "word": "丑卯巳",
+      "seat": "亥",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "癸酉12": {
+      "day": true,
+      "first": false,
+      "below": false,
+      "word": "亥子丑",
+      "seat": "戌",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "甲戌12": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "辰巳午",
+      "seat": "卯",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "乙亥8": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "寅未子",
+      "seat": "酉",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "乙亥9": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "未亥卯",
+      "seat": "卯",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "丙子3": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "丑亥酉",
+      "seat": "卯",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "丙子4": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "午卯子",
+      "seat": "酉",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "丁丑4": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "子辰戌",
+      "seat": "卯",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "丁丑5": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "巳丑酉",
+      "seat": "酉",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "丁丑10": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "午戌辰",
+      "seat": "卯",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "戊寅3": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "丑亥酉",
+      "seat": "卯",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "戊寅9": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "丑午酉",
+      "seat": "酉",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "戊寅12": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "辰巳午",
+      "seat": "卯",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "己卯1": {
+      "day": true,
+      "first": true,
+      "below": true,
+      "word": "卯子午",
+      "seat": "卯",
+      "anyDoor": true,
+      "sameFirst": true,
+      "sameBelow": true
+    },
+    "己卯2": {
+      "day": true,
+      "first": false,
+      "below": false,
+      "word": "丑子亥",
+      "seat": "寅",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "己卯3": {
+      "day": true,
+      "first": false,
+      "below": false,
+      "word": "亥酉未",
+      "seat": "丑",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "己卯4": {
+      "day": true,
+      "first": false,
+      "below": true,
+      "word": "子酉午",
+      "seat": "卯",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": true
+    },
+    "己卯5": {
+      "day": true,
+      "first": false,
+      "below": false,
+      "word": "未卯亥",
+      "seat": "亥",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "己卯6": {
+      "day": true,
+      "first": false,
+      "below": true,
+      "word": "戌巳子",
+      "seat": "卯",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": true
+    },
+    "己卯7": {
+      "day": true,
+      "first": true,
+      "below": true,
+      "word": "卯酉卯",
+      "seat": "酉",
+      "anyDoor": true,
+      "sameFirst": true,
+      "sameBelow": false
+    },
+    "己卯8": {
+      "day": true,
+      "first": false,
+      "below": false,
+      "word": "巳戌卯",
+      "seat": "子",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "己卯9": {
+      "day": true,
+      "first": false,
+      "below": false,
+      "word": "亥卯未",
+      "seat": "未",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "己卯10": {
+      "day": true,
+      "first": true,
+      "below": false,
+      "word": "酉子卯",
+      "seat": "午",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "己卯11": {
+      "day": true,
+      "first": false,
+      "below": true,
+      "word": "亥丑卯",
+      "seat": "酉",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "己卯12": {
+      "day": true,
+      "first": false,
+      "below": true,
+      "word": "辰巳午",
+      "seat": "卯",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": true
+    },
+    "庚辰8": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "寅未子",
+      "seat": "酉",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "辛巳3": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "丑亥酉",
+      "seat": "卯",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "壬午9": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "未亥卯",
+      "seat": "卯",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "癸未11": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "巳未酉",
+      "seat": "卯",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "甲申6": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "戌巳子",
+      "seat": "卯",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "甲申12": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "辰巳午",
+      "seat": "卯",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "乙酉1": {
+      "day": true,
+      "first": false,
+      "below": false,
+      "word": "辰酉卯",
+      "seat": "辰",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "乙酉2": {
+      "day": true,
+      "first": false,
+      "below": true,
+      "word": "申未午",
+      "seat": "酉",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": true
+    },
+    "乙酉3": {
+      "day": true,
+      "first": false,
+      "below": true,
+      "word": "未巳卯",
+      "seat": "酉",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": true
+    },
+    "乙酉4": {
+      "day": true,
+      "first": false,
+      "below": false,
+      "word": "丑戌未",
+      "seat": "辰",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "乙酉5": {
+      "day": true,
+      "first": false,
+      "below": true,
+      "word": "巳丑酉",
+      "seat": "酉",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": true
+    },
+    "乙酉6": {
+      "day": true,
+      "first": false,
+      "below": false,
+      "word": "亥午丑",
+      "seat": "辰",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "乙酉7": {
+      "day": true,
+      "first": true,
+      "below": true,
+      "word": "卯酉卯",
+      "seat": "酉",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": true
+    },
+    "乙酉8": {
+      "day": true,
+      "first": false,
+      "below": false,
+      "word": "未子巳",
+      "seat": "寅",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "乙酉9": {
+      "day": true,
+      "first": false,
+      "below": false,
+      "word": "申子辰",
+      "seat": "辰",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "乙酉10": {
+      "day": true,
+      "first": false,
+      "below": false,
+      "word": "未戌丑",
+      "seat": "辰",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "乙酉11": {
+      "day": true,
+      "first": false,
+      "below": false,
+      "word": "申戌子",
+      "seat": "午",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "乙酉12": {
+      "day": true,
+      "first": false,
+      "below": false,
+      "word": "亥子丑",
+      "seat": "戌",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "丙戌3": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "丑亥酉",
+      "seat": "卯",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "丙戌8": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "申丑午",
+      "seat": "卯",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "丁亥9": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "未亥卯",
+      "seat": "卯",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "丁亥10": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "午戌寅",
+      "seat": "卯",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "戊子3": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "丑亥酉",
+      "seat": "卯",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "戊子5": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "巳申丑",
+      "seat": "酉",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "己丑4": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "子辰戌",
+      "seat": "卯",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "己丑10": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "午戌辰",
+      "seat": "卯",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "庚寅6": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "戌巳子",
+      "seat": "卯",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "庚寅12": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "辰巳午",
+      "seat": "卯",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "辛卯1": {
+      "day": true,
+      "first": true,
+      "below": true,
+      "word": "卯子午",
+      "seat": "卯",
+      "anyDoor": true,
+      "sameFirst": true,
+      "sameBelow": true
+    },
+    "辛卯2": {
+      "day": true,
+      "first": false,
+      "below": false,
+      "word": "丑子亥",
+      "seat": "寅",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "辛卯3": {
+      "day": true,
+      "first": false,
+      "below": false,
+      "word": "亥酉未",
+      "seat": "丑",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "辛卯4": {
+      "day": true,
+      "first": false,
+      "below": true,
+      "word": "子未子",
+      "seat": "卯",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": true
+    },
+    "辛卯5": {
+      "day": true,
+      "first": false,
+      "below": false,
+      "word": "未卯亥",
+      "seat": "亥",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "辛卯6": {
+      "day": true,
+      "first": false,
+      "below": true,
+      "word": "戌巳子",
+      "seat": "卯",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": true
+    },
+    "辛卯7": {
+      "day": true,
+      "first": true,
+      "below": true,
+      "word": "卯酉卯",
+      "seat": "酉",
+      "anyDoor": true,
+      "sameFirst": true,
+      "sameBelow": false
+    },
+    "辛卯8": {
+      "day": true,
+      "first": true,
+      "below": false,
+      "word": "卯申丑",
+      "seat": "戌",
+      "anyDoor": true,
+      "sameFirst": true,
+      "sameBelow": false
+    },
+    "辛卯9": {
+      "day": true,
+      "first": false,
+      "below": false,
+      "word": "亥卯未",
+      "seat": "未",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "辛卯10": {
+      "day": true,
+      "first": true,
+      "below": false,
+      "word": "酉子卯",
+      "seat": "午",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "辛卯11": {
+      "day": true,
+      "first": false,
+      "below": true,
+      "word": "巳未酉",
+      "seat": "卯",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": true
+    },
+    "辛卯12": {
+      "day": true,
+      "first": false,
+      "below": true,
+      "word": "辰巳午",
+      "seat": "卯",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": true
+    },
+    "壬辰8": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "寅未子",
+      "seat": "酉",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "壬辰9": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "未亥卯",
+      "seat": "卯",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "癸巳3": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "丑亥酉",
+      "seat": "卯",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "癸巳5": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "巳丑酉",
+      "seat": "酉",
+      "anyDoor": true,
+      "sameFirst": true,
+      "sameBelow": false
+    },
+    "甲午12": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "辰巳午",
+      "seat": "卯",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "丙申3": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "丑亥酉",
+      "seat": "卯",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "丙申6": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "戌巳子",
+      "seat": "卯",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "丁酉1": {
+      "day": true,
+      "first": true,
+      "below": true,
+      "word": "酉未丑",
+      "seat": "酉",
+      "anyDoor": true,
+      "sameFirst": true,
+      "sameBelow": true
+    },
+    "丁酉2": {
+      "day": true,
+      "first": false,
+      "below": true,
+      "word": "申未午",
+      "seat": "酉",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": true
+    },
+    "丁酉3": {
+      "day": true,
+      "first": false,
+      "below": true,
+      "word": "丑巳巳",
+      "seat": "卯",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "丁酉4": {
+      "day": true,
+      "first": false,
+      "below": true,
+      "word": "午卯子",
+      "seat": "酉",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": true
+    },
+    "丁酉5": {
+      "day": true,
+      "first": false,
+      "below": true,
+      "word": "巳丑酉",
+      "seat": "酉",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": true
+    },
+    "丁酉6": {
+      "day": true,
+      "first": false,
+      "below": false,
+      "word": "亥午丑",
+      "seat": "辰",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "丁酉7": {
+      "day": true,
+      "first": true,
+      "below": true,
+      "word": "卯酉卯",
+      "seat": "酉",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": true
+    },
+    "丁酉8": {
+      "day": true,
+      "first": false,
+      "below": false,
+      "word": "未子巳",
+      "seat": "寅",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "丁酉9": {
+      "day": true,
+      "first": false,
+      "below": false,
+      "word": "亥卯未",
+      "seat": "未",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "丁酉10": {
+      "day": true,
+      "first": false,
+      "below": true,
+      "word": "子卯午",
+      "seat": "酉",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": true
+    },
+    "丁酉11": {
+      "day": true,
+      "first": true,
+      "below": false,
+      "word": "酉亥丑",
+      "seat": "未",
+      "anyDoor": true,
+      "sameFirst": true,
+      "sameBelow": false
+    },
+    "丁酉12": {
+      "day": true,
+      "first": false,
+      "below": false,
+      "word": "亥子丑",
+      "seat": "戌",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "戊戌3": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "丑亥酉",
+      "seat": "卯",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "戊戌8": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "申丑午",
+      "seat": "卯",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "庚子4": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "午卯子",
+      "seat": "酉",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "庚子6": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "戌巳子",
+      "seat": "卯",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "庚子10": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "午酉子",
+      "seat": "卯",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "辛丑5": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "巳丑酉",
+      "seat": "酉",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "壬寅9": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "未亥卯",
+      "seat": "卯",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "壬寅12": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "辰巳午",
+      "seat": "卯",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "癸卯1": {
+      "day": true,
+      "first": false,
+      "below": false,
+      "word": "丑戌未",
+      "seat": "丑",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "癸卯2": {
+      "day": true,
+      "first": false,
+      "below": false,
+      "word": "丑子亥",
+      "seat": "寅",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "癸卯3": {
+      "day": true,
+      "first": false,
+      "below": false,
+      "word": "亥酉未",
+      "seat": "丑",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "癸卯4": {
+      "day": true,
+      "first": false,
+      "below": false,
+      "word": "戌未辰",
+      "seat": "丑",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "癸卯5": {
+      "day": true,
+      "first": false,
+      "below": false,
+      "word": "未卯亥",
+      "seat": "亥",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "癸卯6": {
+      "day": true,
+      "first": true,
+      "below": false,
+      "word": "卯戌巳",
+      "seat": "申",
+      "anyDoor": true,
+      "sameFirst": true,
+      "sameBelow": false
+    },
+    "癸卯7": {
+      "day": true,
+      "first": true,
+      "below": true,
+      "word": "卯酉卯",
+      "seat": "酉",
+      "anyDoor": true,
+      "sameFirst": true,
+      "sameBelow": false
+    },
+    "癸卯8": {
+      "day": true,
+      "first": false,
+      "below": false,
+      "word": "午亥辰",
+      "seat": "丑",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "癸卯9": {
+      "day": true,
+      "first": true,
+      "below": false,
+      "word": "酉丑巳",
+      "seat": "巳",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "癸卯10": {
+      "day": true,
+      "first": true,
+      "below": false,
+      "word": "酉子卯",
+      "seat": "午",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "癸卯11": {
+      "day": true,
+      "first": false,
+      "below": false,
+      "word": "未酉亥",
+      "seat": "巳",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "癸卯12": {
+      "day": true,
+      "first": false,
+      "below": true,
+      "word": "辰巳午",
+      "seat": "卯",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": true
+    },
+    "甲辰12": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "辰巳午",
+      "seat": "卯",
+      "anyDoor": false,
+      "sameFirst": true,
+      "sameBelow": false
+    },
+    "乙巳3": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "丑亥酉",
+      "seat": "卯",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "乙巳8": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "寅未子",
+      "seat": "酉",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "丙午3": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "丑亥酉",
+      "seat": "卯",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "丙午4": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "子酉午",
+      "seat": "卯",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "丁未3": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "丑巳巳",
+      "seat": "卯",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "戊申3": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "丑亥酉",
+      "seat": "卯",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "戊申12": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "戌酉午",
+      "seat": "酉",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "己酉1": {
+      "day": true,
+      "first": true,
+      "below": true,
+      "word": "酉未丑",
+      "seat": "酉",
+      "anyDoor": true,
+      "sameFirst": true,
+      "sameBelow": true
+    },
+    "己酉2": {
+      "day": true,
+      "first": false,
+      "below": false,
+      "word": "戌午申",
+      "seat": "亥",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "己酉3": {
+      "day": true,
+      "first": true,
+      "below": false,
+      "word": "卯丑亥",
+      "seat": "巳",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "己酉4": {
+      "day": true,
+      "first": false,
+      "below": true,
+      "word": "午卯子",
+      "seat": "酉",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": true
+    },
+    "己酉5": {
+      "day": true,
+      "first": true,
+      "below": false,
+      "word": "卯亥未",
+      "seat": "未",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "己酉6": {
+      "day": true,
+      "first": false,
+      "below": false,
+      "word": "亥午丑",
+      "seat": "辰",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "己酉7": {
+      "day": true,
+      "first": true,
+      "below": true,
+      "word": "卯酉卯",
+      "seat": "酉",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": true
+    },
+    "己酉8": {
+      "day": true,
+      "first": false,
+      "below": false,
+      "word": "未子巳",
+      "seat": "寅",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "己酉9": {
+      "day": true,
+      "first": false,
+      "below": false,
+      "word": "亥卯未",
+      "seat": "未",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "己酉10": {
+      "day": true,
+      "first": true,
+      "below": false,
+      "word": "卯午酉",
+      "seat": "子",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "己酉11": {
+      "day": true,
+      "first": false,
+      "below": false,
+      "word": "丑卯巳",
+      "seat": "亥",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "己酉12": {
+      "day": true,
+      "first": false,
+      "below": false,
+      "word": "亥子丑",
+      "seat": "戌",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "庚戌6": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "戌巳子",
+      "seat": "卯",
+      "anyDoor": false,
+      "sameFirst": true,
+      "sameBelow": false
+    },
+    "庚戌8": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "申丑午",
+      "seat": "卯",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "辛亥9": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "未亥卯",
+      "seat": "卯",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "壬子4": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "午卯子",
+      "seat": "酉",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "壬子9": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "未亥卯",
+      "seat": "卯",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "壬子10": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "午酉子",
+      "seat": "卯",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "癸丑5": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "巳丑酉",
+      "seat": "酉",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "甲寅12": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "辰巳午",
+      "seat": "卯",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "乙卯1": {
+      "day": true,
+      "first": false,
+      "below": false,
+      "word": "辰卯子",
+      "seat": "辰",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "乙卯2": {
+      "day": true,
+      "first": false,
+      "below": false,
+      "word": "丑子亥",
+      "seat": "寅",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "乙卯3": {
+      "day": true,
+      "first": false,
+      "below": false,
+      "word": "亥酉未",
+      "seat": "丑",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "乙卯4": {
+      "day": true,
+      "first": false,
+      "below": false,
+      "word": "丑戌未",
+      "seat": "辰",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "乙卯5": {
+      "day": true,
+      "first": false,
+      "below": false,
+      "word": "未卯亥",
+      "seat": "亥",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "乙卯6": {
+      "day": true,
+      "first": false,
+      "below": false,
+      "word": "午丑申",
+      "seat": "亥",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "乙卯7": {
+      "day": true,
+      "first": true,
+      "below": true,
+      "word": "卯酉卯",
+      "seat": "酉",
+      "anyDoor": true,
+      "sameFirst": true,
+      "sameBelow": false
+    },
+    "乙卯8": {
+      "day": true,
+      "first": false,
+      "below": true,
+      "word": "寅未子",
+      "seat": "酉",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "乙卯9": {
+      "day": true,
+      "first": false,
+      "below": false,
+      "word": "亥卯未",
+      "seat": "未",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "乙卯10": {
+      "day": true,
+      "first": true,
+      "below": false,
+      "word": "酉子卯",
+      "seat": "午",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "乙卯11": {
+      "day": true,
+      "first": false,
+      "below": false,
+      "word": "申戌子",
+      "seat": "午",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "乙卯12": {
+      "day": true,
+      "first": false,
+      "below": true,
+      "word": "辰巳午",
+      "seat": "卯",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": true
+    },
+    "丙辰3": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "丑亥酉",
+      "seat": "卯",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "丙辰8": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "寅未子",
+      "seat": "酉",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "丁巳3": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "丑亥酉",
+      "seat": "卯",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "丁巳5": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "亥未卯",
+      "seat": "卯",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "戊午3": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "丑亥酉",
+      "seat": "卯",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "己未3": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "丑巳巳",
+      "seat": "卯",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "庚申6": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "戌巳子",
+      "seat": "卯",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "辛酉1": {
+      "day": true,
+      "first": true,
+      "below": true,
+      "word": "酉戌未",
+      "seat": "酉",
+      "anyDoor": true,
+      "sameFirst": true,
+      "sameBelow": true
+    },
+    "辛酉2": {
+      "day": true,
+      "first": false,
+      "below": false,
+      "word": "丑酉酉",
+      "seat": "寅",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "辛酉3": {
+      "day": true,
+      "first": false,
+      "below": false,
+      "word": "午辰寅",
+      "seat": "申",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "辛酉4": {
+      "day": true,
+      "first": false,
+      "below": true,
+      "word": "午卯子",
+      "seat": "酉",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": true
+    },
+    "辛酉5": {
+      "day": true,
+      "first": false,
+      "below": true,
+      "word": "巳丑酉",
+      "seat": "酉",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": true
+    },
+    "辛酉6": {
+      "day": true,
+      "first": false,
+      "below": false,
+      "word": "亥午丑",
+      "seat": "辰",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "辛酉7": {
+      "day": true,
+      "first": true,
+      "below": true,
+      "word": "卯酉卯",
+      "seat": "酉",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": true
+    },
+    "辛酉8": {
+      "day": true,
+      "first": false,
+      "below": false,
+      "word": "未子巳",
+      "seat": "寅",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "辛酉9": {
+      "day": true,
+      "first": false,
+      "below": false,
+      "word": "寅午戌",
+      "seat": "戌",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "辛酉10": {
+      "day": true,
+      "first": true,
+      "below": false,
+      "word": "卯午酉",
+      "seat": "子",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "辛酉11": {
+      "day": true,
+      "first": false,
+      "below": false,
+      "word": "丑卯巳",
+      "seat": "亥",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "辛酉12": {
+      "day": true,
+      "first": false,
+      "below": false,
+      "word": "亥子丑",
+      "seat": "戌",
+      "anyDoor": false,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "壬戌9": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "未亥卯",
+      "seat": "卯",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    },
+    "癸亥3": {
+      "day": false,
+      "first": false,
+      "below": true,
+      "word": "未巳卯",
+      "seat": "酉",
+      "anyDoor": true,
+      "sameFirst": false,
+      "sameBelow": false
+    }
+  }
+}
