@@ -1,0 +1,3354 @@
+{
+  "counts": {
+    "stem": 60,
+    "branch": 60,
+    "reverseStem": 60,
+    "reverseBranch": 60,
+    "both": 24,
+    "reverseBoth": 24,
+    "paired": 48,
+    "either": 192,
+    "anyStem": 120,
+    "anyBranch": 120,
+    "mixed": 0
+  },
+  "patterns": {
+    "甲": {
+      "old": "癸",
+      "homes": "寅丑",
+      "step": 1,
+      "q": 12,
+      "reverse": 2
+    },
+    "乙": {
+      "old": "甲",
+      "homes": "辰寅",
+      "step": 2,
+      "q": 11,
+      "reverse": 3
+    },
+    "丙": {
+      "old": "乙",
+      "homes": "巳辰",
+      "step": 1,
+      "q": 12,
+      "reverse": 2
+    },
+    "丁": {
+      "old": "丙",
+      "homes": "未巳",
+      "step": 2,
+      "q": 11,
+      "reverse": 3
+    },
+    "戊": {
+      "old": "丁",
+      "homes": "巳未",
+      "step": -2,
+      "q": 3,
+      "reverse": 11
+    },
+    "己": {
+      "old": "戊",
+      "homes": "未巳",
+      "step": 2,
+      "q": 11,
+      "reverse": 3
+    },
+    "庚": {
+      "old": "己",
+      "homes": "申未",
+      "step": 1,
+      "q": 12,
+      "reverse": 2
+    },
+    "辛": {
+      "old": "庚",
+      "homes": "戌申",
+      "step": 2,
+      "q": 11,
+      "reverse": 3
+    },
+    "壬": {
+      "old": "辛",
+      "homes": "亥戌",
+      "step": 1,
+      "q": 12,
+      "reverse": 2
+    },
+    "癸": {
+      "old": "壬",
+      "homes": "丑亥",
+      "step": 2,
+      "q": 11,
+      "reverse": 3
+    }
+  },
+  "positive": {
+    "甲子2": {
+      "yesterday": "癸亥",
+      "homes": "寅丑",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": true,
+        "reverseBranch": true,
+        "both": false,
+        "reverseBoth": true,
+        "paired": true,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "甲子12": {
+      "yesterday": "癸亥",
+      "homes": "寅丑",
+      "flags": {
+        "stem": true,
+        "branch": true,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": true,
+        "reverseBoth": false,
+        "paired": true,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "乙丑2": {
+      "yesterday": "甲子",
+      "homes": "辰寅",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": false,
+        "reverseBranch": true,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": false,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "乙丑3": {
+      "yesterday": "甲子",
+      "homes": "辰寅",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": true,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": false,
+        "mixed": false
+      }
+    },
+    "乙丑11": {
+      "yesterday": "甲子",
+      "homes": "辰寅",
+      "flags": {
+        "stem": true,
+        "branch": false,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": false,
+        "mixed": false
+      }
+    },
+    "乙丑12": {
+      "yesterday": "甲子",
+      "homes": "辰寅",
+      "flags": {
+        "stem": false,
+        "branch": true,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": false,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "丙寅2": {
+      "yesterday": "乙丑",
+      "homes": "巳辰",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": true,
+        "reverseBranch": true,
+        "both": false,
+        "reverseBoth": true,
+        "paired": true,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "丙寅12": {
+      "yesterday": "乙丑",
+      "homes": "巳辰",
+      "flags": {
+        "stem": true,
+        "branch": true,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": true,
+        "reverseBoth": false,
+        "paired": true,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "丁卯2": {
+      "yesterday": "丙寅",
+      "homes": "未巳",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": false,
+        "reverseBranch": true,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": false,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "丁卯3": {
+      "yesterday": "丙寅",
+      "homes": "未巳",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": true,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": false,
+        "mixed": false
+      }
+    },
+    "丁卯11": {
+      "yesterday": "丙寅",
+      "homes": "未巳",
+      "flags": {
+        "stem": true,
+        "branch": false,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": false,
+        "mixed": false
+      }
+    },
+    "丁卯12": {
+      "yesterday": "丙寅",
+      "homes": "未巳",
+      "flags": {
+        "stem": false,
+        "branch": true,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": false,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "戊辰2": {
+      "yesterday": "丁卯",
+      "homes": "巳未",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": false,
+        "reverseBranch": true,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": false,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "戊辰3": {
+      "yesterday": "丁卯",
+      "homes": "巳未",
+      "flags": {
+        "stem": true,
+        "branch": false,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": false,
+        "mixed": false
+      }
+    },
+    "戊辰11": {
+      "yesterday": "丁卯",
+      "homes": "巳未",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": true,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": false,
+        "mixed": false
+      }
+    },
+    "戊辰12": {
+      "yesterday": "丁卯",
+      "homes": "巳未",
+      "flags": {
+        "stem": false,
+        "branch": true,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": false,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "己巳2": {
+      "yesterday": "戊辰",
+      "homes": "未巳",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": false,
+        "reverseBranch": true,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": false,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "己巳3": {
+      "yesterday": "戊辰",
+      "homes": "未巳",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": true,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": false,
+        "mixed": false
+      }
+    },
+    "己巳11": {
+      "yesterday": "戊辰",
+      "homes": "未巳",
+      "flags": {
+        "stem": true,
+        "branch": false,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": false,
+        "mixed": false
+      }
+    },
+    "己巳12": {
+      "yesterday": "戊辰",
+      "homes": "未巳",
+      "flags": {
+        "stem": false,
+        "branch": true,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": false,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "庚午2": {
+      "yesterday": "己巳",
+      "homes": "申未",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": true,
+        "reverseBranch": true,
+        "both": false,
+        "reverseBoth": true,
+        "paired": true,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "庚午12": {
+      "yesterday": "己巳",
+      "homes": "申未",
+      "flags": {
+        "stem": true,
+        "branch": true,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": true,
+        "reverseBoth": false,
+        "paired": true,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "辛未2": {
+      "yesterday": "庚午",
+      "homes": "戌申",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": false,
+        "reverseBranch": true,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": false,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "辛未3": {
+      "yesterday": "庚午",
+      "homes": "戌申",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": true,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": false,
+        "mixed": false
+      }
+    },
+    "辛未11": {
+      "yesterday": "庚午",
+      "homes": "戌申",
+      "flags": {
+        "stem": true,
+        "branch": false,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": false,
+        "mixed": false
+      }
+    },
+    "辛未12": {
+      "yesterday": "庚午",
+      "homes": "戌申",
+      "flags": {
+        "stem": false,
+        "branch": true,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": false,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "壬申2": {
+      "yesterday": "辛未",
+      "homes": "亥戌",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": true,
+        "reverseBranch": true,
+        "both": false,
+        "reverseBoth": true,
+        "paired": true,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "壬申12": {
+      "yesterday": "辛未",
+      "homes": "亥戌",
+      "flags": {
+        "stem": true,
+        "branch": true,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": true,
+        "reverseBoth": false,
+        "paired": true,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "癸酉2": {
+      "yesterday": "壬申",
+      "homes": "丑亥",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": false,
+        "reverseBranch": true,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": false,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "癸酉3": {
+      "yesterday": "壬申",
+      "homes": "丑亥",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": true,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": false,
+        "mixed": false
+      }
+    },
+    "癸酉11": {
+      "yesterday": "壬申",
+      "homes": "丑亥",
+      "flags": {
+        "stem": true,
+        "branch": false,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": false,
+        "mixed": false
+      }
+    },
+    "癸酉12": {
+      "yesterday": "壬申",
+      "homes": "丑亥",
+      "flags": {
+        "stem": false,
+        "branch": true,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": false,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "甲戌2": {
+      "yesterday": "癸酉",
+      "homes": "寅丑",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": true,
+        "reverseBranch": true,
+        "both": false,
+        "reverseBoth": true,
+        "paired": true,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "甲戌12": {
+      "yesterday": "癸酉",
+      "homes": "寅丑",
+      "flags": {
+        "stem": true,
+        "branch": true,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": true,
+        "reverseBoth": false,
+        "paired": true,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "乙亥2": {
+      "yesterday": "甲戌",
+      "homes": "辰寅",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": false,
+        "reverseBranch": true,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": false,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "乙亥3": {
+      "yesterday": "甲戌",
+      "homes": "辰寅",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": true,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": false,
+        "mixed": false
+      }
+    },
+    "乙亥11": {
+      "yesterday": "甲戌",
+      "homes": "辰寅",
+      "flags": {
+        "stem": true,
+        "branch": false,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": false,
+        "mixed": false
+      }
+    },
+    "乙亥12": {
+      "yesterday": "甲戌",
+      "homes": "辰寅",
+      "flags": {
+        "stem": false,
+        "branch": true,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": false,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "丙子2": {
+      "yesterday": "乙亥",
+      "homes": "巳辰",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": true,
+        "reverseBranch": true,
+        "both": false,
+        "reverseBoth": true,
+        "paired": true,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "丙子12": {
+      "yesterday": "乙亥",
+      "homes": "巳辰",
+      "flags": {
+        "stem": true,
+        "branch": true,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": true,
+        "reverseBoth": false,
+        "paired": true,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "丁丑2": {
+      "yesterday": "丙子",
+      "homes": "未巳",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": false,
+        "reverseBranch": true,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": false,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "丁丑3": {
+      "yesterday": "丙子",
+      "homes": "未巳",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": true,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": false,
+        "mixed": false
+      }
+    },
+    "丁丑11": {
+      "yesterday": "丙子",
+      "homes": "未巳",
+      "flags": {
+        "stem": true,
+        "branch": false,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": false,
+        "mixed": false
+      }
+    },
+    "丁丑12": {
+      "yesterday": "丙子",
+      "homes": "未巳",
+      "flags": {
+        "stem": false,
+        "branch": true,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": false,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "戊寅2": {
+      "yesterday": "丁丑",
+      "homes": "巳未",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": false,
+        "reverseBranch": true,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": false,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "戊寅3": {
+      "yesterday": "丁丑",
+      "homes": "巳未",
+      "flags": {
+        "stem": true,
+        "branch": false,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": false,
+        "mixed": false
+      }
+    },
+    "戊寅11": {
+      "yesterday": "丁丑",
+      "homes": "巳未",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": true,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": false,
+        "mixed": false
+      }
+    },
+    "戊寅12": {
+      "yesterday": "丁丑",
+      "homes": "巳未",
+      "flags": {
+        "stem": false,
+        "branch": true,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": false,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "己卯2": {
+      "yesterday": "戊寅",
+      "homes": "未巳",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": false,
+        "reverseBranch": true,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": false,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "己卯3": {
+      "yesterday": "戊寅",
+      "homes": "未巳",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": true,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": false,
+        "mixed": false
+      }
+    },
+    "己卯11": {
+      "yesterday": "戊寅",
+      "homes": "未巳",
+      "flags": {
+        "stem": true,
+        "branch": false,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": false,
+        "mixed": false
+      }
+    },
+    "己卯12": {
+      "yesterday": "戊寅",
+      "homes": "未巳",
+      "flags": {
+        "stem": false,
+        "branch": true,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": false,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "庚辰2": {
+      "yesterday": "己卯",
+      "homes": "申未",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": true,
+        "reverseBranch": true,
+        "both": false,
+        "reverseBoth": true,
+        "paired": true,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "庚辰12": {
+      "yesterday": "己卯",
+      "homes": "申未",
+      "flags": {
+        "stem": true,
+        "branch": true,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": true,
+        "reverseBoth": false,
+        "paired": true,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "辛巳2": {
+      "yesterday": "庚辰",
+      "homes": "戌申",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": false,
+        "reverseBranch": true,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": false,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "辛巳3": {
+      "yesterday": "庚辰",
+      "homes": "戌申",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": true,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": false,
+        "mixed": false
+      }
+    },
+    "辛巳11": {
+      "yesterday": "庚辰",
+      "homes": "戌申",
+      "flags": {
+        "stem": true,
+        "branch": false,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": false,
+        "mixed": false
+      }
+    },
+    "辛巳12": {
+      "yesterday": "庚辰",
+      "homes": "戌申",
+      "flags": {
+        "stem": false,
+        "branch": true,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": false,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "壬午2": {
+      "yesterday": "辛巳",
+      "homes": "亥戌",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": true,
+        "reverseBranch": true,
+        "both": false,
+        "reverseBoth": true,
+        "paired": true,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "壬午12": {
+      "yesterday": "辛巳",
+      "homes": "亥戌",
+      "flags": {
+        "stem": true,
+        "branch": true,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": true,
+        "reverseBoth": false,
+        "paired": true,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "癸未2": {
+      "yesterday": "壬午",
+      "homes": "丑亥",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": false,
+        "reverseBranch": true,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": false,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "癸未3": {
+      "yesterday": "壬午",
+      "homes": "丑亥",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": true,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": false,
+        "mixed": false
+      }
+    },
+    "癸未11": {
+      "yesterday": "壬午",
+      "homes": "丑亥",
+      "flags": {
+        "stem": true,
+        "branch": false,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": false,
+        "mixed": false
+      }
+    },
+    "癸未12": {
+      "yesterday": "壬午",
+      "homes": "丑亥",
+      "flags": {
+        "stem": false,
+        "branch": true,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": false,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "甲申2": {
+      "yesterday": "癸未",
+      "homes": "寅丑",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": true,
+        "reverseBranch": true,
+        "both": false,
+        "reverseBoth": true,
+        "paired": true,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "甲申12": {
+      "yesterday": "癸未",
+      "homes": "寅丑",
+      "flags": {
+        "stem": true,
+        "branch": true,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": true,
+        "reverseBoth": false,
+        "paired": true,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "乙酉2": {
+      "yesterday": "甲申",
+      "homes": "辰寅",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": false,
+        "reverseBranch": true,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": false,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "乙酉3": {
+      "yesterday": "甲申",
+      "homes": "辰寅",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": true,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": false,
+        "mixed": false
+      }
+    },
+    "乙酉11": {
+      "yesterday": "甲申",
+      "homes": "辰寅",
+      "flags": {
+        "stem": true,
+        "branch": false,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": false,
+        "mixed": false
+      }
+    },
+    "乙酉12": {
+      "yesterday": "甲申",
+      "homes": "辰寅",
+      "flags": {
+        "stem": false,
+        "branch": true,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": false,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "丙戌2": {
+      "yesterday": "乙酉",
+      "homes": "巳辰",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": true,
+        "reverseBranch": true,
+        "both": false,
+        "reverseBoth": true,
+        "paired": true,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "丙戌12": {
+      "yesterday": "乙酉",
+      "homes": "巳辰",
+      "flags": {
+        "stem": true,
+        "branch": true,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": true,
+        "reverseBoth": false,
+        "paired": true,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "丁亥2": {
+      "yesterday": "丙戌",
+      "homes": "未巳",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": false,
+        "reverseBranch": true,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": false,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "丁亥3": {
+      "yesterday": "丙戌",
+      "homes": "未巳",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": true,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": false,
+        "mixed": false
+      }
+    },
+    "丁亥11": {
+      "yesterday": "丙戌",
+      "homes": "未巳",
+      "flags": {
+        "stem": true,
+        "branch": false,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": false,
+        "mixed": false
+      }
+    },
+    "丁亥12": {
+      "yesterday": "丙戌",
+      "homes": "未巳",
+      "flags": {
+        "stem": false,
+        "branch": true,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": false,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "戊子2": {
+      "yesterday": "丁亥",
+      "homes": "巳未",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": false,
+        "reverseBranch": true,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": false,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "戊子3": {
+      "yesterday": "丁亥",
+      "homes": "巳未",
+      "flags": {
+        "stem": true,
+        "branch": false,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": false,
+        "mixed": false
+      }
+    },
+    "戊子11": {
+      "yesterday": "丁亥",
+      "homes": "巳未",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": true,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": false,
+        "mixed": false
+      }
+    },
+    "戊子12": {
+      "yesterday": "丁亥",
+      "homes": "巳未",
+      "flags": {
+        "stem": false,
+        "branch": true,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": false,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "己丑2": {
+      "yesterday": "戊子",
+      "homes": "未巳",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": false,
+        "reverseBranch": true,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": false,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "己丑3": {
+      "yesterday": "戊子",
+      "homes": "未巳",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": true,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": false,
+        "mixed": false
+      }
+    },
+    "己丑11": {
+      "yesterday": "戊子",
+      "homes": "未巳",
+      "flags": {
+        "stem": true,
+        "branch": false,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": false,
+        "mixed": false
+      }
+    },
+    "己丑12": {
+      "yesterday": "戊子",
+      "homes": "未巳",
+      "flags": {
+        "stem": false,
+        "branch": true,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": false,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "庚寅2": {
+      "yesterday": "己丑",
+      "homes": "申未",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": true,
+        "reverseBranch": true,
+        "both": false,
+        "reverseBoth": true,
+        "paired": true,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "庚寅12": {
+      "yesterday": "己丑",
+      "homes": "申未",
+      "flags": {
+        "stem": true,
+        "branch": true,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": true,
+        "reverseBoth": false,
+        "paired": true,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "辛卯2": {
+      "yesterday": "庚寅",
+      "homes": "戌申",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": false,
+        "reverseBranch": true,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": false,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "辛卯3": {
+      "yesterday": "庚寅",
+      "homes": "戌申",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": true,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": false,
+        "mixed": false
+      }
+    },
+    "辛卯11": {
+      "yesterday": "庚寅",
+      "homes": "戌申",
+      "flags": {
+        "stem": true,
+        "branch": false,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": false,
+        "mixed": false
+      }
+    },
+    "辛卯12": {
+      "yesterday": "庚寅",
+      "homes": "戌申",
+      "flags": {
+        "stem": false,
+        "branch": true,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": false,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "壬辰2": {
+      "yesterday": "辛卯",
+      "homes": "亥戌",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": true,
+        "reverseBranch": true,
+        "both": false,
+        "reverseBoth": true,
+        "paired": true,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "壬辰12": {
+      "yesterday": "辛卯",
+      "homes": "亥戌",
+      "flags": {
+        "stem": true,
+        "branch": true,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": true,
+        "reverseBoth": false,
+        "paired": true,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "癸巳2": {
+      "yesterday": "壬辰",
+      "homes": "丑亥",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": false,
+        "reverseBranch": true,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": false,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "癸巳3": {
+      "yesterday": "壬辰",
+      "homes": "丑亥",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": true,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": false,
+        "mixed": false
+      }
+    },
+    "癸巳11": {
+      "yesterday": "壬辰",
+      "homes": "丑亥",
+      "flags": {
+        "stem": true,
+        "branch": false,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": false,
+        "mixed": false
+      }
+    },
+    "癸巳12": {
+      "yesterday": "壬辰",
+      "homes": "丑亥",
+      "flags": {
+        "stem": false,
+        "branch": true,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": false,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "甲午2": {
+      "yesterday": "癸巳",
+      "homes": "寅丑",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": true,
+        "reverseBranch": true,
+        "both": false,
+        "reverseBoth": true,
+        "paired": true,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "甲午12": {
+      "yesterday": "癸巳",
+      "homes": "寅丑",
+      "flags": {
+        "stem": true,
+        "branch": true,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": true,
+        "reverseBoth": false,
+        "paired": true,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "乙未2": {
+      "yesterday": "甲午",
+      "homes": "辰寅",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": false,
+        "reverseBranch": true,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": false,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "乙未3": {
+      "yesterday": "甲午",
+      "homes": "辰寅",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": true,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": false,
+        "mixed": false
+      }
+    },
+    "乙未11": {
+      "yesterday": "甲午",
+      "homes": "辰寅",
+      "flags": {
+        "stem": true,
+        "branch": false,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": false,
+        "mixed": false
+      }
+    },
+    "乙未12": {
+      "yesterday": "甲午",
+      "homes": "辰寅",
+      "flags": {
+        "stem": false,
+        "branch": true,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": false,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "丙申2": {
+      "yesterday": "乙未",
+      "homes": "巳辰",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": true,
+        "reverseBranch": true,
+        "both": false,
+        "reverseBoth": true,
+        "paired": true,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "丙申12": {
+      "yesterday": "乙未",
+      "homes": "巳辰",
+      "flags": {
+        "stem": true,
+        "branch": true,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": true,
+        "reverseBoth": false,
+        "paired": true,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "丁酉2": {
+      "yesterday": "丙申",
+      "homes": "未巳",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": false,
+        "reverseBranch": true,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": false,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "丁酉3": {
+      "yesterday": "丙申",
+      "homes": "未巳",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": true,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": false,
+        "mixed": false
+      }
+    },
+    "丁酉11": {
+      "yesterday": "丙申",
+      "homes": "未巳",
+      "flags": {
+        "stem": true,
+        "branch": false,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": false,
+        "mixed": false
+      }
+    },
+    "丁酉12": {
+      "yesterday": "丙申",
+      "homes": "未巳",
+      "flags": {
+        "stem": false,
+        "branch": true,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": false,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "戊戌2": {
+      "yesterday": "丁酉",
+      "homes": "巳未",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": false,
+        "reverseBranch": true,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": false,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "戊戌3": {
+      "yesterday": "丁酉",
+      "homes": "巳未",
+      "flags": {
+        "stem": true,
+        "branch": false,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": false,
+        "mixed": false
+      }
+    },
+    "戊戌11": {
+      "yesterday": "丁酉",
+      "homes": "巳未",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": true,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": false,
+        "mixed": false
+      }
+    },
+    "戊戌12": {
+      "yesterday": "丁酉",
+      "homes": "巳未",
+      "flags": {
+        "stem": false,
+        "branch": true,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": false,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "己亥2": {
+      "yesterday": "戊戌",
+      "homes": "未巳",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": false,
+        "reverseBranch": true,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": false,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "己亥3": {
+      "yesterday": "戊戌",
+      "homes": "未巳",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": true,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": false,
+        "mixed": false
+      }
+    },
+    "己亥11": {
+      "yesterday": "戊戌",
+      "homes": "未巳",
+      "flags": {
+        "stem": true,
+        "branch": false,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": false,
+        "mixed": false
+      }
+    },
+    "己亥12": {
+      "yesterday": "戊戌",
+      "homes": "未巳",
+      "flags": {
+        "stem": false,
+        "branch": true,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": false,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "庚子2": {
+      "yesterday": "己亥",
+      "homes": "申未",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": true,
+        "reverseBranch": true,
+        "both": false,
+        "reverseBoth": true,
+        "paired": true,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "庚子12": {
+      "yesterday": "己亥",
+      "homes": "申未",
+      "flags": {
+        "stem": true,
+        "branch": true,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": true,
+        "reverseBoth": false,
+        "paired": true,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "辛丑2": {
+      "yesterday": "庚子",
+      "homes": "戌申",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": false,
+        "reverseBranch": true,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": false,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "辛丑3": {
+      "yesterday": "庚子",
+      "homes": "戌申",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": true,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": false,
+        "mixed": false
+      }
+    },
+    "辛丑11": {
+      "yesterday": "庚子",
+      "homes": "戌申",
+      "flags": {
+        "stem": true,
+        "branch": false,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": false,
+        "mixed": false
+      }
+    },
+    "辛丑12": {
+      "yesterday": "庚子",
+      "homes": "戌申",
+      "flags": {
+        "stem": false,
+        "branch": true,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": false,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "壬寅2": {
+      "yesterday": "辛丑",
+      "homes": "亥戌",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": true,
+        "reverseBranch": true,
+        "both": false,
+        "reverseBoth": true,
+        "paired": true,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "壬寅12": {
+      "yesterday": "辛丑",
+      "homes": "亥戌",
+      "flags": {
+        "stem": true,
+        "branch": true,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": true,
+        "reverseBoth": false,
+        "paired": true,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "癸卯2": {
+      "yesterday": "壬寅",
+      "homes": "丑亥",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": false,
+        "reverseBranch": true,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": false,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "癸卯3": {
+      "yesterday": "壬寅",
+      "homes": "丑亥",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": true,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": false,
+        "mixed": false
+      }
+    },
+    "癸卯11": {
+      "yesterday": "壬寅",
+      "homes": "丑亥",
+      "flags": {
+        "stem": true,
+        "branch": false,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": false,
+        "mixed": false
+      }
+    },
+    "癸卯12": {
+      "yesterday": "壬寅",
+      "homes": "丑亥",
+      "flags": {
+        "stem": false,
+        "branch": true,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": false,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "甲辰2": {
+      "yesterday": "癸卯",
+      "homes": "寅丑",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": true,
+        "reverseBranch": true,
+        "both": false,
+        "reverseBoth": true,
+        "paired": true,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "甲辰12": {
+      "yesterday": "癸卯",
+      "homes": "寅丑",
+      "flags": {
+        "stem": true,
+        "branch": true,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": true,
+        "reverseBoth": false,
+        "paired": true,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "乙巳2": {
+      "yesterday": "甲辰",
+      "homes": "辰寅",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": false,
+        "reverseBranch": true,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": false,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "乙巳3": {
+      "yesterday": "甲辰",
+      "homes": "辰寅",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": true,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": false,
+        "mixed": false
+      }
+    },
+    "乙巳11": {
+      "yesterday": "甲辰",
+      "homes": "辰寅",
+      "flags": {
+        "stem": true,
+        "branch": false,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": false,
+        "mixed": false
+      }
+    },
+    "乙巳12": {
+      "yesterday": "甲辰",
+      "homes": "辰寅",
+      "flags": {
+        "stem": false,
+        "branch": true,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": false,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "丙午2": {
+      "yesterday": "乙巳",
+      "homes": "巳辰",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": true,
+        "reverseBranch": true,
+        "both": false,
+        "reverseBoth": true,
+        "paired": true,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "丙午12": {
+      "yesterday": "乙巳",
+      "homes": "巳辰",
+      "flags": {
+        "stem": true,
+        "branch": true,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": true,
+        "reverseBoth": false,
+        "paired": true,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "丁未2": {
+      "yesterday": "丙午",
+      "homes": "未巳",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": false,
+        "reverseBranch": true,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": false,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "丁未3": {
+      "yesterday": "丙午",
+      "homes": "未巳",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": true,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": false,
+        "mixed": false
+      }
+    },
+    "丁未11": {
+      "yesterday": "丙午",
+      "homes": "未巳",
+      "flags": {
+        "stem": true,
+        "branch": false,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": false,
+        "mixed": false
+      }
+    },
+    "丁未12": {
+      "yesterday": "丙午",
+      "homes": "未巳",
+      "flags": {
+        "stem": false,
+        "branch": true,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": false,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "戊申2": {
+      "yesterday": "丁未",
+      "homes": "巳未",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": false,
+        "reverseBranch": true,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": false,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "戊申3": {
+      "yesterday": "丁未",
+      "homes": "巳未",
+      "flags": {
+        "stem": true,
+        "branch": false,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": false,
+        "mixed": false
+      }
+    },
+    "戊申11": {
+      "yesterday": "丁未",
+      "homes": "巳未",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": true,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": false,
+        "mixed": false
+      }
+    },
+    "戊申12": {
+      "yesterday": "丁未",
+      "homes": "巳未",
+      "flags": {
+        "stem": false,
+        "branch": true,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": false,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "己酉2": {
+      "yesterday": "戊申",
+      "homes": "未巳",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": false,
+        "reverseBranch": true,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": false,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "己酉3": {
+      "yesterday": "戊申",
+      "homes": "未巳",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": true,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": false,
+        "mixed": false
+      }
+    },
+    "己酉11": {
+      "yesterday": "戊申",
+      "homes": "未巳",
+      "flags": {
+        "stem": true,
+        "branch": false,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": false,
+        "mixed": false
+      }
+    },
+    "己酉12": {
+      "yesterday": "戊申",
+      "homes": "未巳",
+      "flags": {
+        "stem": false,
+        "branch": true,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": false,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "庚戌2": {
+      "yesterday": "己酉",
+      "homes": "申未",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": true,
+        "reverseBranch": true,
+        "both": false,
+        "reverseBoth": true,
+        "paired": true,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "庚戌12": {
+      "yesterday": "己酉",
+      "homes": "申未",
+      "flags": {
+        "stem": true,
+        "branch": true,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": true,
+        "reverseBoth": false,
+        "paired": true,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "辛亥2": {
+      "yesterday": "庚戌",
+      "homes": "戌申",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": false,
+        "reverseBranch": true,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": false,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "辛亥3": {
+      "yesterday": "庚戌",
+      "homes": "戌申",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": true,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": false,
+        "mixed": false
+      }
+    },
+    "辛亥11": {
+      "yesterday": "庚戌",
+      "homes": "戌申",
+      "flags": {
+        "stem": true,
+        "branch": false,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": false,
+        "mixed": false
+      }
+    },
+    "辛亥12": {
+      "yesterday": "庚戌",
+      "homes": "戌申",
+      "flags": {
+        "stem": false,
+        "branch": true,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": false,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "壬子2": {
+      "yesterday": "辛亥",
+      "homes": "亥戌",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": true,
+        "reverseBranch": true,
+        "both": false,
+        "reverseBoth": true,
+        "paired": true,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "壬子12": {
+      "yesterday": "辛亥",
+      "homes": "亥戌",
+      "flags": {
+        "stem": true,
+        "branch": true,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": true,
+        "reverseBoth": false,
+        "paired": true,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "癸丑2": {
+      "yesterday": "壬子",
+      "homes": "丑亥",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": false,
+        "reverseBranch": true,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": false,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "癸丑3": {
+      "yesterday": "壬子",
+      "homes": "丑亥",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": true,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": false,
+        "mixed": false
+      }
+    },
+    "癸丑11": {
+      "yesterday": "壬子",
+      "homes": "丑亥",
+      "flags": {
+        "stem": true,
+        "branch": false,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": false,
+        "mixed": false
+      }
+    },
+    "癸丑12": {
+      "yesterday": "壬子",
+      "homes": "丑亥",
+      "flags": {
+        "stem": false,
+        "branch": true,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": false,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "甲寅2": {
+      "yesterday": "癸丑",
+      "homes": "寅丑",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": true,
+        "reverseBranch": true,
+        "both": false,
+        "reverseBoth": true,
+        "paired": true,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "甲寅12": {
+      "yesterday": "癸丑",
+      "homes": "寅丑",
+      "flags": {
+        "stem": true,
+        "branch": true,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": true,
+        "reverseBoth": false,
+        "paired": true,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "乙卯2": {
+      "yesterday": "甲寅",
+      "homes": "辰寅",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": false,
+        "reverseBranch": true,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": false,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "乙卯3": {
+      "yesterday": "甲寅",
+      "homes": "辰寅",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": true,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": false,
+        "mixed": false
+      }
+    },
+    "乙卯11": {
+      "yesterday": "甲寅",
+      "homes": "辰寅",
+      "flags": {
+        "stem": true,
+        "branch": false,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": false,
+        "mixed": false
+      }
+    },
+    "乙卯12": {
+      "yesterday": "甲寅",
+      "homes": "辰寅",
+      "flags": {
+        "stem": false,
+        "branch": true,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": false,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "丙辰2": {
+      "yesterday": "乙卯",
+      "homes": "巳辰",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": true,
+        "reverseBranch": true,
+        "both": false,
+        "reverseBoth": true,
+        "paired": true,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "丙辰12": {
+      "yesterday": "乙卯",
+      "homes": "巳辰",
+      "flags": {
+        "stem": true,
+        "branch": true,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": true,
+        "reverseBoth": false,
+        "paired": true,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "丁巳2": {
+      "yesterday": "丙辰",
+      "homes": "未巳",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": false,
+        "reverseBranch": true,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": false,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "丁巳3": {
+      "yesterday": "丙辰",
+      "homes": "未巳",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": true,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": false,
+        "mixed": false
+      }
+    },
+    "丁巳11": {
+      "yesterday": "丙辰",
+      "homes": "未巳",
+      "flags": {
+        "stem": true,
+        "branch": false,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": false,
+        "mixed": false
+      }
+    },
+    "丁巳12": {
+      "yesterday": "丙辰",
+      "homes": "未巳",
+      "flags": {
+        "stem": false,
+        "branch": true,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": false,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "戊午2": {
+      "yesterday": "丁巳",
+      "homes": "巳未",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": false,
+        "reverseBranch": true,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": false,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "戊午3": {
+      "yesterday": "丁巳",
+      "homes": "巳未",
+      "flags": {
+        "stem": true,
+        "branch": false,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": false,
+        "mixed": false
+      }
+    },
+    "戊午11": {
+      "yesterday": "丁巳",
+      "homes": "巳未",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": true,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": false,
+        "mixed": false
+      }
+    },
+    "戊午12": {
+      "yesterday": "丁巳",
+      "homes": "巳未",
+      "flags": {
+        "stem": false,
+        "branch": true,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": false,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "己未2": {
+      "yesterday": "戊午",
+      "homes": "未巳",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": false,
+        "reverseBranch": true,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": false,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "己未3": {
+      "yesterday": "戊午",
+      "homes": "未巳",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": true,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": false,
+        "mixed": false
+      }
+    },
+    "己未11": {
+      "yesterday": "戊午",
+      "homes": "未巳",
+      "flags": {
+        "stem": true,
+        "branch": false,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": false,
+        "mixed": false
+      }
+    },
+    "己未12": {
+      "yesterday": "戊午",
+      "homes": "未巳",
+      "flags": {
+        "stem": false,
+        "branch": true,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": false,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "庚申2": {
+      "yesterday": "己未",
+      "homes": "申未",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": true,
+        "reverseBranch": true,
+        "both": false,
+        "reverseBoth": true,
+        "paired": true,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "庚申12": {
+      "yesterday": "己未",
+      "homes": "申未",
+      "flags": {
+        "stem": true,
+        "branch": true,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": true,
+        "reverseBoth": false,
+        "paired": true,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "辛酉2": {
+      "yesterday": "庚申",
+      "homes": "戌申",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": false,
+        "reverseBranch": true,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": false,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "辛酉3": {
+      "yesterday": "庚申",
+      "homes": "戌申",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": true,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": false,
+        "mixed": false
+      }
+    },
+    "辛酉11": {
+      "yesterday": "庚申",
+      "homes": "戌申",
+      "flags": {
+        "stem": true,
+        "branch": false,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": false,
+        "mixed": false
+      }
+    },
+    "辛酉12": {
+      "yesterday": "庚申",
+      "homes": "戌申",
+      "flags": {
+        "stem": false,
+        "branch": true,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": false,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "壬戌2": {
+      "yesterday": "辛酉",
+      "homes": "亥戌",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": true,
+        "reverseBranch": true,
+        "both": false,
+        "reverseBoth": true,
+        "paired": true,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "壬戌12": {
+      "yesterday": "辛酉",
+      "homes": "亥戌",
+      "flags": {
+        "stem": true,
+        "branch": true,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": true,
+        "reverseBoth": false,
+        "paired": true,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "癸亥2": {
+      "yesterday": "壬戌",
+      "homes": "丑亥",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": false,
+        "reverseBranch": true,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": false,
+        "anyBranch": true,
+        "mixed": false
+      }
+    },
+    "癸亥3": {
+      "yesterday": "壬戌",
+      "homes": "丑亥",
+      "flags": {
+        "stem": false,
+        "branch": false,
+        "reverseStem": true,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": false,
+        "mixed": false
+      }
+    },
+    "癸亥11": {
+      "yesterday": "壬戌",
+      "homes": "丑亥",
+      "flags": {
+        "stem": true,
+        "branch": false,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": true,
+        "anyBranch": false,
+        "mixed": false
+      }
+    },
+    "癸亥12": {
+      "yesterday": "壬戌",
+      "homes": "丑亥",
+      "flags": {
+        "stem": false,
+        "branch": true,
+        "reverseStem": false,
+        "reverseBranch": false,
+        "both": false,
+        "reverseBoth": false,
+        "paired": false,
+        "either": true,
+        "anyStem": false,
+        "anyBranch": true,
+        "mixed": false
+      }
+    }
+  },
+  "excluded": 528
+}
