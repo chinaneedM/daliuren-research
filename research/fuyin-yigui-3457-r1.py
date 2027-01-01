@@ -58,6 +58,24 @@ def main():
         else:
             assert rel not in ("a克b", "b克a"), (stem, HOMES[stem], rel)
 
+    # In a Fuyin chart, the four lesson lower/upper pairs reduce to:
+    # day stem -> stem's home; home -> itself; day branch -> itself; branch -> itself.
+    # Thus only the first lesson can overcome, and only on the six Yi/six Gui days.
+    for day in days:
+        stem, branch = day[0], day[1]
+        lessons = [
+            (stem, HOMES[stem]),
+            (HOMES[stem], HOMES[stem]),
+            (branch, branch),
+            (branch, branch),
+        ]
+        overcoming = [
+            i for i, (lower, upper) in enumerate(lessons, start=1)
+            if relation(lower, upper) in ("a克b", "b克a")
+        ]
+        expected = [1] if stem in ("乙", "癸") else []
+        assert overcoming == expected, (day, lessons, overcoming, expected)
+
     expected_yi = {
         "乙丑": ("辰", "丑", "戌"),
         "乙亥": ("辰", "亥", "巳"),
