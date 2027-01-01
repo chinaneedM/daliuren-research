@@ -1,0 +1,3542 @@
+{
+  "stats": {
+    "K": {
+      "transfer": {
+        "pun": 25,
+        "br": 27,
+        "opp": 43,
+        "both": 19,
+        "linked": 27,
+        "distinctPun": 19
+      },
+      "adjacent": {
+        "pun": 19,
+        "br": 24,
+        "opp": 19,
+        "both": 16,
+        "linked": 27
+      },
+      "day": {
+        "pun": 36,
+        "br": 27,
+        "opp": 43,
+        "both": 25,
+        "linked": 27,
+        "distinctPun": 22
+      },
+      "lessons": {
+        "pun": 43,
+        "br": 27,
+        "opp": 43,
+        "both": 27,
+        "linked": 27,
+        "distinctPun": 27
+      }
+    },
+    "T": {
+      "transfer": {
+        "pun": 25,
+        "br": 26,
+        "opp": 42,
+        "both": 19,
+        "linked": 26,
+        "distinctPun": 19
+      },
+      "adjacent": {
+        "pun": 19,
+        "br": 23,
+        "opp": 19,
+        "both": 16,
+        "linked": 26
+      },
+      "day": {
+        "pun": 36,
+        "br": 26,
+        "opp": 42,
+        "both": 25,
+        "linked": 26,
+        "distinctPun": 22
+      },
+      "lessons": {
+        "pun": 42,
+        "br": 26,
+        "opp": 42,
+        "both": 26,
+        "linked": 26,
+        "distinctPun": 26
+      }
+    },
+    "D": {
+      "transfer": {
+        "pun": 26,
+        "br": 28,
+        "opp": 44,
+        "both": 20,
+        "linked": 28,
+        "distinctPun": 20
+      },
+      "adjacent": {
+        "pun": 20,
+        "br": 25,
+        "opp": 19,
+        "both": 17,
+        "linked": 28
+      },
+      "day": {
+        "pun": 37,
+        "br": 28,
+        "opp": 44,
+        "both": 26,
+        "linked": 28,
+        "distinctPun": 23
+      },
+      "lessons": {
+        "pun": 44,
+        "br": 28,
+        "opp": 44,
+        "both": 28,
+        "linked": 28,
+        "distinctPun": 28
+      }
+    },
+    "F": {
+      "transfer": {
+        "pun": 26,
+        "br": 28,
+        "opp": 44,
+        "both": 20,
+        "linked": 28,
+        "distinctPun": 20
+      },
+      "adjacent": {
+        "pun": 20,
+        "br": 25,
+        "opp": 19,
+        "both": 17,
+        "linked": 28
+      },
+      "day": {
+        "pun": 37,
+        "br": 28,
+        "opp": 44,
+        "both": 26,
+        "linked": 28,
+        "distinctPun": 23
+      },
+      "lessons": {
+        "pun": 44,
+        "br": 28,
+        "opp": 44,
+        "both": 28,
+        "linked": 28,
+        "distinctPun": 28
+      }
+    },
+    "S": {
+      "transfer": {
+        "pun": 26,
+        "br": 28,
+        "opp": 44,
+        "both": 20,
+        "linked": 28,
+        "distinctPun": 20
+      },
+      "adjacent": {
+        "pun": 20,
+        "br": 25,
+        "opp": 19,
+        "both": 17,
+        "linked": 28
+      },
+      "day": {
+        "pun": 37,
+        "br": 28,
+        "opp": 44,
+        "both": 26,
+        "linked": 28,
+        "distinctPun": 23
+      },
+      "lessons": {
+        "pun": 44,
+        "br": 28,
+        "opp": 44,
+        "both": 28,
+        "linked": 28,
+        "distinctPun": 28
+      }
+    },
+    "Y": {
+      "transfer": {
+        "pun": 26,
+        "br": 28,
+        "opp": 44,
+        "both": 20,
+        "linked": 28,
+        "distinctPun": 20
+      },
+      "adjacent": {
+        "pun": 20,
+        "br": 25,
+        "opp": 19,
+        "both": 17,
+        "linked": 28
+      },
+      "day": {
+        "pun": 37,
+        "br": 28,
+        "opp": 44,
+        "both": 26,
+        "linked": 28,
+        "distinctPun": 23
+      },
+      "lessons": {
+        "pun": 44,
+        "br": 28,
+        "opp": 44,
+        "both": 28,
+        "linked": 28,
+        "distinctPun": 28
+      }
+    }
+  },
+  "kin": {
+    "K": {
+      "父子": 8,
+      "父-": 12,
+      "--": 11,
+      "-子": 12
+    },
+    "T": {
+      "父子": 7,
+      "父-": 13,
+      "--": 11,
+      "-子": 11
+    },
+    "D": {
+      "父子": 8,
+      "父-": 13,
+      "--": 11,
+      "-子": 12
+    },
+    "F": {
+      "父子": 8,
+      "父-": 13,
+      "--": 11,
+      "-子": 12
+    },
+    "S": {
+      "父子": 8,
+      "父-": 13,
+      "--": 11,
+      "-子": 12
+    },
+    "Y": {
+      "父子": 8,
+      "父-": 13,
+      "--": 11,
+      "-子": 12
+    }
+  },
+  "rows": {
+    "甲子4": {
+      "w": "午卯子",
+      "parent": "子",
+      "child": "午",
+      "scope": "子酉午午卯子",
+      "tables": "KTDFSY",
+      "checks": {
+        "transfer": {
+          "edges": {
+            "12": "破",
+            "13": "冲",
+            "23": "刑"
+          },
+          "pun": true,
+          "br": true,
+          "opp": true,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        },
+        "adjacent": {
+          "edges": {
+            "12": "破",
+            "23": "刑"
+          },
+          "pun": true,
+          "br": true,
+          "opp": false,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        },
+        "day": {
+          "edges": {
+            "12": "冲",
+            "13": "刑",
+            "14": "",
+            "23": "破",
+            "24": "冲",
+            "34": "刑"
+          },
+          "pun": true,
+          "br": true,
+          "opp": true,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        },
+        "lessons": {
+          "edges": {
+            "12": "破",
+            "13": "冲",
+            "14": "冲",
+            "15": "刑",
+            "16": "",
+            "23": "",
+            "24": "",
+            "25": "冲",
+            "26": "破",
+            "34": "刑",
+            "35": "破",
+            "36": "冲",
+            "45": "破",
+            "46": "冲",
+            "56": "刑"
+          },
+          "pun": true,
+          "br": true,
+          "opp": true,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        }
+      }
+    },
+    "丁卯1": {
+      "w": "卯子午",
+      "parent": "卯",
+      "child": "",
+      "scope": "卯卯卯卯子午",
+      "tables": "KTDFSY",
+      "checks": {
+        "transfer": {
+          "edges": {
+            "12": "刑",
+            "13": "破",
+            "23": "冲"
+          },
+          "pun": true,
+          "br": true,
+          "opp": true,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        },
+        "adjacent": {
+          "edges": {
+            "12": "刑",
+            "23": "冲"
+          },
+          "pun": true,
+          "br": false,
+          "opp": true,
+          "both": false,
+          "mutual": true,
+          "linked": true
+        },
+        "day": {
+          "edges": {
+            "12": "",
+            "13": "刑",
+            "14": "破",
+            "23": "刑",
+            "24": "破",
+            "34": "冲"
+          },
+          "pun": true,
+          "br": true,
+          "opp": true,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        },
+        "lessons": {
+          "edges": {
+            "12": "",
+            "13": "",
+            "14": "",
+            "15": "刑",
+            "16": "破",
+            "23": "",
+            "24": "",
+            "25": "刑",
+            "26": "破",
+            "34": "",
+            "35": "刑",
+            "36": "破",
+            "45": "刑",
+            "46": "破",
+            "56": "冲"
+          },
+          "pun": true,
+          "br": true,
+          "opp": true,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        }
+      }
+    },
+    "丁卯4": {
+      "w": "子酉午",
+      "parent": "",
+      "child": "",
+      "scope": "卯子酉子酉午",
+      "tables": "KTDFSY",
+      "checks": {
+        "transfer": {
+          "edges": {
+            "12": "破",
+            "13": "冲",
+            "23": ""
+          },
+          "pun": false,
+          "br": true,
+          "opp": true,
+          "both": false,
+          "mutual": false,
+          "linked": true
+        },
+        "adjacent": {
+          "edges": {
+            "12": "破",
+            "23": ""
+          },
+          "pun": false,
+          "br": true,
+          "opp": false,
+          "both": false,
+          "mutual": false,
+          "linked": true
+        },
+        "day": {
+          "edges": {
+            "12": "刑",
+            "13": "冲",
+            "14": "破",
+            "23": "破",
+            "24": "冲",
+            "34": ""
+          },
+          "pun": true,
+          "br": true,
+          "opp": true,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        },
+        "lessons": {
+          "edges": {
+            "12": "刑",
+            "13": "冲",
+            "14": "刑",
+            "15": "冲",
+            "16": "破",
+            "23": "破",
+            "24": "",
+            "25": "破",
+            "26": "冲",
+            "34": "破",
+            "35": "刑",
+            "36": "",
+            "45": "破",
+            "46": "冲",
+            "56": ""
+          },
+          "pun": true,
+          "br": true,
+          "opp": true,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        }
+      }
+    },
+    "丁卯7": {
+      "w": "卯酉卯",
+      "parent": "卯卯",
+      "child": "",
+      "scope": "卯酉卯卯酉卯",
+      "tables": "KTDFSY",
+      "checks": {
+        "transfer": {
+          "edges": {
+            "12": "冲",
+            "13": "",
+            "23": "冲"
+          },
+          "pun": false,
+          "br": false,
+          "opp": true,
+          "both": false,
+          "mutual": false,
+          "linked": false
+        },
+        "adjacent": {
+          "edges": {
+            "12": "冲",
+            "23": "冲"
+          },
+          "pun": false,
+          "br": false,
+          "opp": true,
+          "both": false,
+          "mutual": false,
+          "linked": false
+        },
+        "day": {
+          "edges": {
+            "12": "",
+            "13": "冲",
+            "14": "",
+            "23": "冲",
+            "24": "",
+            "34": "冲"
+          },
+          "pun": false,
+          "br": false,
+          "opp": true,
+          "both": false,
+          "mutual": false,
+          "linked": false
+        },
+        "lessons": {
+          "edges": {
+            "12": "冲",
+            "13": "",
+            "14": "",
+            "15": "冲",
+            "16": "",
+            "23": "冲",
+            "24": "冲",
+            "25": "刑",
+            "26": "冲",
+            "34": "",
+            "35": "冲",
+            "36": "",
+            "45": "冲",
+            "46": "",
+            "56": "冲"
+          },
+          "pun": true,
+          "br": false,
+          "opp": true,
+          "both": false,
+          "mutual": false,
+          "linked": false
+        }
+      }
+    },
+    "丁卯10": {
+      "w": "酉子卯",
+      "parent": "卯",
+      "child": "",
+      "scope": "卯午酉酉子卯",
+      "tables": "KTDFSY",
+      "checks": {
+        "transfer": {
+          "edges": {
+            "12": "破",
+            "13": "冲",
+            "23": "刑"
+          },
+          "pun": true,
+          "br": true,
+          "opp": true,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        },
+        "adjacent": {
+          "edges": {
+            "12": "破",
+            "23": "刑"
+          },
+          "pun": true,
+          "br": true,
+          "opp": false,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        },
+        "day": {
+          "edges": {
+            "12": "冲",
+            "13": "刑",
+            "14": "",
+            "23": "破",
+            "24": "冲",
+            "34": "刑"
+          },
+          "pun": true,
+          "br": true,
+          "opp": true,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        },
+        "lessons": {
+          "edges": {
+            "12": "破",
+            "13": "冲",
+            "14": "冲",
+            "15": "刑",
+            "16": "",
+            "23": "",
+            "24": "",
+            "25": "冲",
+            "26": "破",
+            "34": "刑",
+            "35": "破",
+            "36": "冲",
+            "45": "破",
+            "46": "冲",
+            "56": "刑"
+          },
+          "pun": true,
+          "br": true,
+          "opp": true,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        }
+      }
+    },
+    "庚午10": {
+      "w": "酉子卯",
+      "parent": "",
+      "child": "子",
+      "scope": "午酉子酉子卯",
+      "tables": "KTDFSY",
+      "checks": {
+        "transfer": {
+          "edges": {
+            "12": "破",
+            "13": "冲",
+            "23": "刑"
+          },
+          "pun": true,
+          "br": true,
+          "opp": true,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        },
+        "adjacent": {
+          "edges": {
+            "12": "破",
+            "23": "刑"
+          },
+          "pun": true,
+          "br": true,
+          "opp": false,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        },
+        "day": {
+          "edges": {
+            "12": "",
+            "13": "冲",
+            "14": "破",
+            "23": "破",
+            "24": "冲",
+            "34": "刑"
+          },
+          "pun": true,
+          "br": true,
+          "opp": true,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        },
+        "lessons": {
+          "edges": {
+            "12": "",
+            "13": "冲",
+            "14": "",
+            "15": "冲",
+            "16": "破",
+            "23": "破",
+            "24": "刑",
+            "25": "破",
+            "26": "冲",
+            "34": "破",
+            "35": "",
+            "36": "刑",
+            "45": "破",
+            "46": "冲",
+            "56": "刑"
+          },
+          "pun": true,
+          "br": true,
+          "opp": true,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        }
+      }
+    },
+    "癸酉4": {
+      "w": "午卯子",
+      "parent": "",
+      "child": "卯",
+      "scope": "酉午卯午卯子",
+      "tables": "KTDFSY",
+      "checks": {
+        "transfer": {
+          "edges": {
+            "12": "破",
+            "13": "冲",
+            "23": "刑"
+          },
+          "pun": true,
+          "br": true,
+          "opp": true,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        },
+        "adjacent": {
+          "edges": {
+            "12": "破",
+            "23": "刑"
+          },
+          "pun": true,
+          "br": true,
+          "opp": false,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        },
+        "day": {
+          "edges": {
+            "12": "",
+            "13": "冲",
+            "14": "破",
+            "23": "破",
+            "24": "冲",
+            "34": "刑"
+          },
+          "pun": true,
+          "br": true,
+          "opp": true,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        },
+        "lessons": {
+          "edges": {
+            "12": "",
+            "13": "冲",
+            "14": "",
+            "15": "冲",
+            "16": "破",
+            "23": "破",
+            "24": "刑",
+            "25": "破",
+            "26": "冲",
+            "34": "破",
+            "35": "",
+            "36": "刑",
+            "45": "破",
+            "46": "冲",
+            "56": "刑"
+          },
+          "pun": true,
+          "br": true,
+          "opp": true,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        }
+      }
+    },
+    "癸酉7": {
+      "w": "卯酉卯",
+      "parent": "酉",
+      "child": "卯卯",
+      "scope": "酉卯酉卯酉卯",
+      "tables": "KTDFSY",
+      "checks": {
+        "transfer": {
+          "edges": {
+            "12": "冲",
+            "13": "",
+            "23": "冲"
+          },
+          "pun": false,
+          "br": false,
+          "opp": true,
+          "both": false,
+          "mutual": false,
+          "linked": false
+        },
+        "adjacent": {
+          "edges": {
+            "12": "冲",
+            "23": "冲"
+          },
+          "pun": false,
+          "br": false,
+          "opp": true,
+          "both": false,
+          "mutual": false,
+          "linked": false
+        },
+        "day": {
+          "edges": {
+            "12": "冲",
+            "13": "刑",
+            "14": "冲",
+            "23": "冲",
+            "24": "",
+            "34": "冲"
+          },
+          "pun": true,
+          "br": false,
+          "opp": true,
+          "both": false,
+          "mutual": false,
+          "linked": false
+        },
+        "lessons": {
+          "edges": {
+            "12": "冲",
+            "13": "刑",
+            "14": "冲",
+            "15": "刑",
+            "16": "冲",
+            "23": "冲",
+            "24": "",
+            "25": "冲",
+            "26": "",
+            "34": "冲",
+            "35": "刑",
+            "36": "冲",
+            "45": "冲",
+            "46": "",
+            "56": "冲"
+          },
+          "pun": true,
+          "br": false,
+          "opp": true,
+          "both": false,
+          "mutual": false,
+          "linked": false
+        }
+      }
+    },
+    "丙子4": {
+      "w": "午卯子",
+      "parent": "卯",
+      "child": "",
+      "scope": "子酉午午卯子",
+      "tables": "KTDFSY",
+      "checks": {
+        "transfer": {
+          "edges": {
+            "12": "破",
+            "13": "冲",
+            "23": "刑"
+          },
+          "pun": true,
+          "br": true,
+          "opp": true,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        },
+        "adjacent": {
+          "edges": {
+            "12": "破",
+            "23": "刑"
+          },
+          "pun": true,
+          "br": true,
+          "opp": false,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        },
+        "day": {
+          "edges": {
+            "12": "冲",
+            "13": "刑",
+            "14": "",
+            "23": "破",
+            "24": "冲",
+            "34": "刑"
+          },
+          "pun": true,
+          "br": true,
+          "opp": true,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        },
+        "lessons": {
+          "edges": {
+            "12": "破",
+            "13": "冲",
+            "14": "冲",
+            "15": "刑",
+            "16": "",
+            "23": "",
+            "24": "",
+            "25": "冲",
+            "26": "破",
+            "34": "刑",
+            "35": "破",
+            "36": "冲",
+            "45": "破",
+            "46": "冲",
+            "56": "刑"
+          },
+          "pun": true,
+          "br": true,
+          "opp": true,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        }
+      }
+    },
+    "丙子7": {
+      "w": "午子午",
+      "parent": "",
+      "child": "",
+      "scope": "子午子午子午",
+      "tables": "KTDFSY",
+      "checks": {
+        "transfer": {
+          "edges": {
+            "12": "冲",
+            "13": "刑",
+            "23": "冲"
+          },
+          "pun": true,
+          "br": false,
+          "opp": true,
+          "both": false,
+          "mutual": false,
+          "linked": false
+        },
+        "adjacent": {
+          "edges": {
+            "12": "冲",
+            "23": "冲"
+          },
+          "pun": false,
+          "br": false,
+          "opp": true,
+          "both": false,
+          "mutual": false,
+          "linked": false
+        },
+        "day": {
+          "edges": {
+            "12": "冲",
+            "13": "",
+            "14": "冲",
+            "23": "冲",
+            "24": "刑",
+            "34": "冲"
+          },
+          "pun": true,
+          "br": false,
+          "opp": true,
+          "both": false,
+          "mutual": false,
+          "linked": false
+        },
+        "lessons": {
+          "edges": {
+            "12": "冲",
+            "13": "",
+            "14": "冲",
+            "15": "",
+            "16": "冲",
+            "23": "冲",
+            "24": "刑",
+            "25": "冲",
+            "26": "刑",
+            "34": "冲",
+            "35": "",
+            "36": "冲",
+            "45": "冲",
+            "46": "刑",
+            "56": "冲"
+          },
+          "pun": true,
+          "br": false,
+          "opp": true,
+          "both": false,
+          "mutual": false,
+          "linked": false
+        }
+      }
+    },
+    "己卯1": {
+      "w": "卯子午",
+      "parent": "午",
+      "child": "",
+      "scope": "卯卯卯卯子午",
+      "tables": "KTDFSY",
+      "checks": {
+        "transfer": {
+          "edges": {
+            "12": "刑",
+            "13": "破",
+            "23": "冲"
+          },
+          "pun": true,
+          "br": true,
+          "opp": true,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        },
+        "adjacent": {
+          "edges": {
+            "12": "刑",
+            "23": "冲"
+          },
+          "pun": true,
+          "br": false,
+          "opp": true,
+          "both": false,
+          "mutual": true,
+          "linked": true
+        },
+        "day": {
+          "edges": {
+            "12": "",
+            "13": "刑",
+            "14": "破",
+            "23": "刑",
+            "24": "破",
+            "34": "冲"
+          },
+          "pun": true,
+          "br": true,
+          "opp": true,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        },
+        "lessons": {
+          "edges": {
+            "12": "",
+            "13": "",
+            "14": "",
+            "15": "刑",
+            "16": "破",
+            "23": "",
+            "24": "",
+            "25": "刑",
+            "26": "破",
+            "34": "",
+            "35": "刑",
+            "36": "破",
+            "45": "刑",
+            "46": "破",
+            "56": "冲"
+          },
+          "pun": true,
+          "br": true,
+          "opp": true,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        }
+      }
+    },
+    "己卯4": {
+      "w": "子酉午",
+      "parent": "午",
+      "child": "酉",
+      "scope": "卯子酉子酉午",
+      "tables": "KTDFSY",
+      "checks": {
+        "transfer": {
+          "edges": {
+            "12": "破",
+            "13": "冲",
+            "23": ""
+          },
+          "pun": false,
+          "br": true,
+          "opp": true,
+          "both": false,
+          "mutual": false,
+          "linked": true
+        },
+        "adjacent": {
+          "edges": {
+            "12": "破",
+            "23": ""
+          },
+          "pun": false,
+          "br": true,
+          "opp": false,
+          "both": false,
+          "mutual": false,
+          "linked": true
+        },
+        "day": {
+          "edges": {
+            "12": "刑",
+            "13": "冲",
+            "14": "破",
+            "23": "破",
+            "24": "冲",
+            "34": ""
+          },
+          "pun": true,
+          "br": true,
+          "opp": true,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        },
+        "lessons": {
+          "edges": {
+            "12": "刑",
+            "13": "冲",
+            "14": "刑",
+            "15": "冲",
+            "16": "破",
+            "23": "破",
+            "24": "",
+            "25": "破",
+            "26": "冲",
+            "34": "破",
+            "35": "刑",
+            "36": "",
+            "45": "破",
+            "46": "冲",
+            "56": ""
+          },
+          "pun": true,
+          "br": true,
+          "opp": true,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        }
+      }
+    },
+    "己卯7": {
+      "w": "卯酉卯",
+      "parent": "",
+      "child": "酉",
+      "scope": "卯酉卯卯酉卯",
+      "tables": "KTDFSY",
+      "checks": {
+        "transfer": {
+          "edges": {
+            "12": "冲",
+            "13": "",
+            "23": "冲"
+          },
+          "pun": false,
+          "br": false,
+          "opp": true,
+          "both": false,
+          "mutual": false,
+          "linked": false
+        },
+        "adjacent": {
+          "edges": {
+            "12": "冲",
+            "23": "冲"
+          },
+          "pun": false,
+          "br": false,
+          "opp": true,
+          "both": false,
+          "mutual": false,
+          "linked": false
+        },
+        "day": {
+          "edges": {
+            "12": "",
+            "13": "冲",
+            "14": "",
+            "23": "冲",
+            "24": "",
+            "34": "冲"
+          },
+          "pun": false,
+          "br": false,
+          "opp": true,
+          "both": false,
+          "mutual": false,
+          "linked": false
+        },
+        "lessons": {
+          "edges": {
+            "12": "冲",
+            "13": "",
+            "14": "",
+            "15": "冲",
+            "16": "",
+            "23": "冲",
+            "24": "冲",
+            "25": "刑",
+            "26": "冲",
+            "34": "",
+            "35": "冲",
+            "36": "",
+            "45": "冲",
+            "46": "",
+            "56": "冲"
+          },
+          "pun": true,
+          "br": false,
+          "opp": true,
+          "both": false,
+          "mutual": false,
+          "linked": false
+        }
+      }
+    },
+    "己卯10": {
+      "w": "酉子卯",
+      "parent": "",
+      "child": "酉",
+      "scope": "卯午酉酉子卯",
+      "tables": "KTDFSY",
+      "checks": {
+        "transfer": {
+          "edges": {
+            "12": "破",
+            "13": "冲",
+            "23": "刑"
+          },
+          "pun": true,
+          "br": true,
+          "opp": true,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        },
+        "adjacent": {
+          "edges": {
+            "12": "破",
+            "23": "刑"
+          },
+          "pun": true,
+          "br": true,
+          "opp": false,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        },
+        "day": {
+          "edges": {
+            "12": "冲",
+            "13": "刑",
+            "14": "",
+            "23": "破",
+            "24": "冲",
+            "34": "刑"
+          },
+          "pun": true,
+          "br": true,
+          "opp": true,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        },
+        "lessons": {
+          "edges": {
+            "12": "破",
+            "13": "冲",
+            "14": "冲",
+            "15": "刑",
+            "16": "",
+            "23": "",
+            "24": "",
+            "25": "冲",
+            "26": "破",
+            "34": "刑",
+            "35": "破",
+            "36": "冲",
+            "45": "破",
+            "46": "冲",
+            "56": "刑"
+          },
+          "pun": true,
+          "br": true,
+          "opp": true,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        }
+      }
+    },
+    "壬午7": {
+      "w": "午子午",
+      "parent": "",
+      "child": "",
+      "scope": "午子午午子午",
+      "tables": "KTDFSY",
+      "checks": {
+        "transfer": {
+          "edges": {
+            "12": "冲",
+            "13": "刑",
+            "23": "冲"
+          },
+          "pun": true,
+          "br": false,
+          "opp": true,
+          "both": false,
+          "mutual": false,
+          "linked": false
+        },
+        "adjacent": {
+          "edges": {
+            "12": "冲",
+            "23": "冲"
+          },
+          "pun": false,
+          "br": false,
+          "opp": true,
+          "both": false,
+          "mutual": false,
+          "linked": false
+        },
+        "day": {
+          "edges": {
+            "12": "刑",
+            "13": "冲",
+            "14": "刑",
+            "23": "冲",
+            "24": "刑",
+            "34": "冲"
+          },
+          "pun": true,
+          "br": false,
+          "opp": true,
+          "both": false,
+          "mutual": false,
+          "linked": false
+        },
+        "lessons": {
+          "edges": {
+            "12": "冲",
+            "13": "刑",
+            "14": "刑",
+            "15": "冲",
+            "16": "刑",
+            "23": "冲",
+            "24": "冲",
+            "25": "",
+            "26": "冲",
+            "34": "刑",
+            "35": "冲",
+            "36": "刑",
+            "45": "冲",
+            "46": "刑",
+            "56": "冲"
+          },
+          "pun": true,
+          "br": false,
+          "opp": true,
+          "both": false,
+          "mutual": false,
+          "linked": false
+        }
+      }
+    },
+    "壬午10": {
+      "w": "酉子卯",
+      "parent": "酉",
+      "child": "卯",
+      "scope": "午酉子酉子卯",
+      "tables": "KTDFSY",
+      "checks": {
+        "transfer": {
+          "edges": {
+            "12": "破",
+            "13": "冲",
+            "23": "刑"
+          },
+          "pun": true,
+          "br": true,
+          "opp": true,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        },
+        "adjacent": {
+          "edges": {
+            "12": "破",
+            "23": "刑"
+          },
+          "pun": true,
+          "br": true,
+          "opp": false,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        },
+        "day": {
+          "edges": {
+            "12": "",
+            "13": "冲",
+            "14": "破",
+            "23": "破",
+            "24": "冲",
+            "34": "刑"
+          },
+          "pun": true,
+          "br": true,
+          "opp": true,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        },
+        "lessons": {
+          "edges": {
+            "12": "",
+            "13": "冲",
+            "14": "",
+            "15": "冲",
+            "16": "破",
+            "23": "破",
+            "24": "刑",
+            "25": "破",
+            "26": "冲",
+            "34": "破",
+            "35": "",
+            "36": "刑",
+            "45": "破",
+            "46": "冲",
+            "56": "刑"
+          },
+          "pun": true,
+          "br": true,
+          "opp": true,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        }
+      }
+    },
+    "乙酉7": {
+      "w": "卯酉卯",
+      "parent": "",
+      "child": "",
+      "scope": "酉卯酉卯酉卯",
+      "tables": "KTDFSY",
+      "checks": {
+        "transfer": {
+          "edges": {
+            "12": "冲",
+            "13": "",
+            "23": "冲"
+          },
+          "pun": false,
+          "br": false,
+          "opp": true,
+          "both": false,
+          "mutual": false,
+          "linked": false
+        },
+        "adjacent": {
+          "edges": {
+            "12": "冲",
+            "23": "冲"
+          },
+          "pun": false,
+          "br": false,
+          "opp": true,
+          "both": false,
+          "mutual": false,
+          "linked": false
+        },
+        "day": {
+          "edges": {
+            "12": "冲",
+            "13": "刑",
+            "14": "冲",
+            "23": "冲",
+            "24": "",
+            "34": "冲"
+          },
+          "pun": true,
+          "br": false,
+          "opp": true,
+          "both": false,
+          "mutual": false,
+          "linked": false
+        },
+        "lessons": {
+          "edges": {
+            "12": "冲",
+            "13": "刑",
+            "14": "冲",
+            "15": "刑",
+            "16": "冲",
+            "23": "冲",
+            "24": "",
+            "25": "冲",
+            "26": "",
+            "34": "冲",
+            "35": "刑",
+            "36": "冲",
+            "45": "冲",
+            "46": "",
+            "56": "冲"
+          },
+          "pun": true,
+          "br": false,
+          "opp": true,
+          "both": false,
+          "mutual": false,
+          "linked": false
+        }
+      }
+    },
+    "戊子7": {
+      "w": "午子午",
+      "parent": "午午",
+      "child": "",
+      "scope": "子午子午子午",
+      "tables": "KTDFSY",
+      "checks": {
+        "transfer": {
+          "edges": {
+            "12": "冲",
+            "13": "刑",
+            "23": "冲"
+          },
+          "pun": true,
+          "br": false,
+          "opp": true,
+          "both": false,
+          "mutual": false,
+          "linked": false
+        },
+        "adjacent": {
+          "edges": {
+            "12": "冲",
+            "23": "冲"
+          },
+          "pun": false,
+          "br": false,
+          "opp": true,
+          "both": false,
+          "mutual": false,
+          "linked": false
+        },
+        "day": {
+          "edges": {
+            "12": "冲",
+            "13": "",
+            "14": "冲",
+            "23": "冲",
+            "24": "刑",
+            "34": "冲"
+          },
+          "pun": true,
+          "br": false,
+          "opp": true,
+          "both": false,
+          "mutual": false,
+          "linked": false
+        },
+        "lessons": {
+          "edges": {
+            "12": "冲",
+            "13": "",
+            "14": "冲",
+            "15": "",
+            "16": "冲",
+            "23": "冲",
+            "24": "刑",
+            "25": "冲",
+            "26": "刑",
+            "34": "冲",
+            "35": "",
+            "36": "冲",
+            "45": "冲",
+            "46": "刑",
+            "56": "冲"
+          },
+          "pun": true,
+          "br": false,
+          "opp": true,
+          "both": false,
+          "mutual": false,
+          "linked": false
+        }
+      }
+    },
+    "戊子10": {
+      "w": "卯午酉",
+      "parent": "午",
+      "child": "酉",
+      "scope": "子卯午卯午酉",
+      "tables": "KTDFSY",
+      "checks": {
+        "transfer": {
+          "edges": {
+            "12": "破",
+            "13": "冲",
+            "23": ""
+          },
+          "pun": false,
+          "br": true,
+          "opp": true,
+          "both": false,
+          "mutual": false,
+          "linked": true
+        },
+        "adjacent": {
+          "edges": {
+            "12": "破",
+            "23": ""
+          },
+          "pun": false,
+          "br": true,
+          "opp": false,
+          "both": false,
+          "mutual": false,
+          "linked": true
+        },
+        "day": {
+          "edges": {
+            "12": "刑",
+            "13": "冲",
+            "14": "破",
+            "23": "破",
+            "24": "冲",
+            "34": ""
+          },
+          "pun": true,
+          "br": true,
+          "opp": true,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        },
+        "lessons": {
+          "edges": {
+            "12": "刑",
+            "13": "冲",
+            "14": "刑",
+            "15": "冲",
+            "16": "破",
+            "23": "破",
+            "24": "",
+            "25": "破",
+            "26": "冲",
+            "34": "破",
+            "35": "刑",
+            "36": "",
+            "45": "破",
+            "46": "冲",
+            "56": ""
+          },
+          "pun": true,
+          "br": true,
+          "opp": true,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        }
+      }
+    },
+    "辛卯1": {
+      "w": "卯子午",
+      "parent": "",
+      "child": "子",
+      "scope": "卯卯卯卯子午",
+      "tables": "KTDFSY",
+      "checks": {
+        "transfer": {
+          "edges": {
+            "12": "刑",
+            "13": "破",
+            "23": "冲"
+          },
+          "pun": true,
+          "br": true,
+          "opp": true,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        },
+        "adjacent": {
+          "edges": {
+            "12": "刑",
+            "23": "冲"
+          },
+          "pun": true,
+          "br": false,
+          "opp": true,
+          "both": false,
+          "mutual": true,
+          "linked": true
+        },
+        "day": {
+          "edges": {
+            "12": "",
+            "13": "刑",
+            "14": "破",
+            "23": "刑",
+            "24": "破",
+            "34": "冲"
+          },
+          "pun": true,
+          "br": true,
+          "opp": true,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        },
+        "lessons": {
+          "edges": {
+            "12": "",
+            "13": "",
+            "14": "",
+            "15": "刑",
+            "16": "破",
+            "23": "",
+            "24": "",
+            "25": "刑",
+            "26": "破",
+            "34": "",
+            "35": "刑",
+            "36": "破",
+            "45": "刑",
+            "46": "破",
+            "56": "冲"
+          },
+          "pun": true,
+          "br": true,
+          "opp": true,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        }
+      }
+    },
+    "辛卯7": {
+      "w": "卯酉卯",
+      "parent": "",
+      "child": "",
+      "scope": "卯酉卯卯酉卯",
+      "tables": "KTDFSY",
+      "checks": {
+        "transfer": {
+          "edges": {
+            "12": "冲",
+            "13": "",
+            "23": "冲"
+          },
+          "pun": false,
+          "br": false,
+          "opp": true,
+          "both": false,
+          "mutual": false,
+          "linked": false
+        },
+        "adjacent": {
+          "edges": {
+            "12": "冲",
+            "23": "冲"
+          },
+          "pun": false,
+          "br": false,
+          "opp": true,
+          "both": false,
+          "mutual": false,
+          "linked": false
+        },
+        "day": {
+          "edges": {
+            "12": "",
+            "13": "冲",
+            "14": "",
+            "23": "冲",
+            "24": "",
+            "34": "冲"
+          },
+          "pun": false,
+          "br": false,
+          "opp": true,
+          "both": false,
+          "mutual": false,
+          "linked": false
+        },
+        "lessons": {
+          "edges": {
+            "12": "冲",
+            "13": "",
+            "14": "",
+            "15": "冲",
+            "16": "",
+            "23": "冲",
+            "24": "冲",
+            "25": "刑",
+            "26": "冲",
+            "34": "",
+            "35": "冲",
+            "36": "",
+            "45": "冲",
+            "46": "",
+            "56": "冲"
+          },
+          "pun": true,
+          "br": false,
+          "opp": true,
+          "both": false,
+          "mutual": false,
+          "linked": false
+        }
+      }
+    },
+    "辛卯10": {
+      "w": "酉子卯",
+      "parent": "",
+      "child": "子",
+      "scope": "卯午酉酉子卯",
+      "tables": "KTDFSY",
+      "checks": {
+        "transfer": {
+          "edges": {
+            "12": "破",
+            "13": "冲",
+            "23": "刑"
+          },
+          "pun": true,
+          "br": true,
+          "opp": true,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        },
+        "adjacent": {
+          "edges": {
+            "12": "破",
+            "23": "刑"
+          },
+          "pun": true,
+          "br": true,
+          "opp": false,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        },
+        "day": {
+          "edges": {
+            "12": "冲",
+            "13": "刑",
+            "14": "",
+            "23": "破",
+            "24": "冲",
+            "34": "刑"
+          },
+          "pun": true,
+          "br": true,
+          "opp": true,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        },
+        "lessons": {
+          "edges": {
+            "12": "破",
+            "13": "冲",
+            "14": "冲",
+            "15": "刑",
+            "16": "",
+            "23": "",
+            "24": "",
+            "25": "冲",
+            "26": "破",
+            "34": "刑",
+            "35": "破",
+            "36": "冲",
+            "45": "破",
+            "46": "冲",
+            "56": "刑"
+          },
+          "pun": true,
+          "br": true,
+          "opp": true,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        }
+      }
+    },
+    "丁酉4": {
+      "w": "午卯子",
+      "parent": "卯",
+      "child": "",
+      "scope": "酉午卯午卯子",
+      "tables": "KTDFSY",
+      "checks": {
+        "transfer": {
+          "edges": {
+            "12": "破",
+            "13": "冲",
+            "23": "刑"
+          },
+          "pun": true,
+          "br": true,
+          "opp": true,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        },
+        "adjacent": {
+          "edges": {
+            "12": "破",
+            "23": "刑"
+          },
+          "pun": true,
+          "br": true,
+          "opp": false,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        },
+        "day": {
+          "edges": {
+            "12": "",
+            "13": "冲",
+            "14": "破",
+            "23": "破",
+            "24": "冲",
+            "34": "刑"
+          },
+          "pun": true,
+          "br": true,
+          "opp": true,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        },
+        "lessons": {
+          "edges": {
+            "12": "",
+            "13": "冲",
+            "14": "",
+            "15": "冲",
+            "16": "破",
+            "23": "破",
+            "24": "刑",
+            "25": "破",
+            "26": "冲",
+            "34": "破",
+            "35": "",
+            "36": "刑",
+            "45": "破",
+            "46": "冲",
+            "56": "刑"
+          },
+          "pun": true,
+          "br": true,
+          "opp": true,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        }
+      }
+    },
+    "丁酉7": {
+      "w": "卯酉卯",
+      "parent": "卯卯",
+      "child": "",
+      "scope": "酉卯酉卯酉卯",
+      "tables": "KTDFSY",
+      "checks": {
+        "transfer": {
+          "edges": {
+            "12": "冲",
+            "13": "",
+            "23": "冲"
+          },
+          "pun": false,
+          "br": false,
+          "opp": true,
+          "both": false,
+          "mutual": false,
+          "linked": false
+        },
+        "adjacent": {
+          "edges": {
+            "12": "冲",
+            "23": "冲"
+          },
+          "pun": false,
+          "br": false,
+          "opp": true,
+          "both": false,
+          "mutual": false,
+          "linked": false
+        },
+        "day": {
+          "edges": {
+            "12": "冲",
+            "13": "刑",
+            "14": "冲",
+            "23": "冲",
+            "24": "",
+            "34": "冲"
+          },
+          "pun": true,
+          "br": false,
+          "opp": true,
+          "both": false,
+          "mutual": false,
+          "linked": false
+        },
+        "lessons": {
+          "edges": {
+            "12": "冲",
+            "13": "刑",
+            "14": "冲",
+            "15": "刑",
+            "16": "冲",
+            "23": "冲",
+            "24": "",
+            "25": "冲",
+            "26": "",
+            "34": "冲",
+            "35": "刑",
+            "36": "冲",
+            "45": "冲",
+            "46": "",
+            "56": "冲"
+          },
+          "pun": true,
+          "br": false,
+          "opp": true,
+          "both": false,
+          "mutual": false,
+          "linked": false
+        }
+      }
+    },
+    "丁酉10": {
+      "w": "子卯午",
+      "parent": "卯",
+      "child": "",
+      "scope": "酉子卯子卯午",
+      "tables": "TDFSY",
+      "checks": {
+        "transfer": {
+          "edges": {
+            "12": "刑",
+            "13": "冲",
+            "23": "破"
+          },
+          "pun": true,
+          "br": true,
+          "opp": true,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        },
+        "adjacent": {
+          "edges": {
+            "12": "刑",
+            "23": "破"
+          },
+          "pun": true,
+          "br": true,
+          "opp": false,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        },
+        "day": {
+          "edges": {
+            "12": "破",
+            "13": "冲",
+            "14": "",
+            "23": "刑",
+            "24": "冲",
+            "34": "破"
+          },
+          "pun": true,
+          "br": true,
+          "opp": true,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        },
+        "lessons": {
+          "edges": {
+            "12": "破",
+            "13": "冲",
+            "14": "破",
+            "15": "冲",
+            "16": "",
+            "23": "刑",
+            "24": "",
+            "25": "刑",
+            "26": "冲",
+            "34": "刑",
+            "35": "",
+            "36": "破",
+            "45": "刑",
+            "46": "冲",
+            "56": "破"
+          },
+          "pun": true,
+          "br": true,
+          "opp": true,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        }
+      }
+    },
+    "庚子4": {
+      "w": "午卯子",
+      "parent": "",
+      "child": "子",
+      "scope": "子酉午午卯子",
+      "tables": "KTDFSY",
+      "checks": {
+        "transfer": {
+          "edges": {
+            "12": "破",
+            "13": "冲",
+            "23": "刑"
+          },
+          "pun": true,
+          "br": true,
+          "opp": true,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        },
+        "adjacent": {
+          "edges": {
+            "12": "破",
+            "23": "刑"
+          },
+          "pun": true,
+          "br": true,
+          "opp": false,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        },
+        "day": {
+          "edges": {
+            "12": "冲",
+            "13": "刑",
+            "14": "",
+            "23": "破",
+            "24": "冲",
+            "34": "刑"
+          },
+          "pun": true,
+          "br": true,
+          "opp": true,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        },
+        "lessons": {
+          "edges": {
+            "12": "破",
+            "13": "冲",
+            "14": "冲",
+            "15": "刑",
+            "16": "",
+            "23": "",
+            "24": "",
+            "25": "冲",
+            "26": "破",
+            "34": "刑",
+            "35": "破",
+            "36": "冲",
+            "45": "破",
+            "46": "冲",
+            "56": "刑"
+          },
+          "pun": true,
+          "br": true,
+          "opp": true,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        }
+      }
+    },
+    "庚子10": {
+      "w": "午酉子",
+      "parent": "",
+      "child": "子",
+      "scope": "子卯午午酉子",
+      "tables": "KDFSY",
+      "checks": {
+        "transfer": {
+          "edges": {
+            "12": "",
+            "13": "冲",
+            "23": "破"
+          },
+          "pun": false,
+          "br": true,
+          "opp": true,
+          "both": false,
+          "mutual": false,
+          "linked": true
+        },
+        "adjacent": {
+          "edges": {
+            "12": "",
+            "23": "破"
+          },
+          "pun": false,
+          "br": true,
+          "opp": false,
+          "both": false,
+          "mutual": false,
+          "linked": true
+        },
+        "day": {
+          "edges": {
+            "12": "冲",
+            "13": "破",
+            "14": "",
+            "23": "",
+            "24": "冲",
+            "34": "破"
+          },
+          "pun": false,
+          "br": true,
+          "opp": true,
+          "both": false,
+          "mutual": false,
+          "linked": true
+        },
+        "lessons": {
+          "edges": {
+            "12": "刑",
+            "13": "冲",
+            "14": "冲",
+            "15": "破",
+            "16": "",
+            "23": "破",
+            "24": "破",
+            "25": "冲",
+            "26": "刑",
+            "34": "刑",
+            "35": "",
+            "36": "冲",
+            "45": "",
+            "46": "冲",
+            "56": "破"
+          },
+          "pun": true,
+          "br": true,
+          "opp": true,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        }
+      }
+    },
+    "癸卯7": {
+      "w": "卯酉卯",
+      "parent": "酉",
+      "child": "卯卯",
+      "scope": "卯酉卯卯酉卯",
+      "tables": "KTDFSY",
+      "checks": {
+        "transfer": {
+          "edges": {
+            "12": "冲",
+            "13": "",
+            "23": "冲"
+          },
+          "pun": false,
+          "br": false,
+          "opp": true,
+          "both": false,
+          "mutual": false,
+          "linked": false
+        },
+        "adjacent": {
+          "edges": {
+            "12": "冲",
+            "23": "冲"
+          },
+          "pun": false,
+          "br": false,
+          "opp": true,
+          "both": false,
+          "mutual": false,
+          "linked": false
+        },
+        "day": {
+          "edges": {
+            "12": "",
+            "13": "冲",
+            "14": "",
+            "23": "冲",
+            "24": "",
+            "34": "冲"
+          },
+          "pun": false,
+          "br": false,
+          "opp": true,
+          "both": false,
+          "mutual": false,
+          "linked": false
+        },
+        "lessons": {
+          "edges": {
+            "12": "冲",
+            "13": "",
+            "14": "",
+            "15": "冲",
+            "16": "",
+            "23": "冲",
+            "24": "冲",
+            "25": "刑",
+            "26": "冲",
+            "34": "",
+            "35": "冲",
+            "36": "",
+            "45": "冲",
+            "46": "",
+            "56": "冲"
+          },
+          "pun": true,
+          "br": false,
+          "opp": true,
+          "both": false,
+          "mutual": false,
+          "linked": false
+        }
+      }
+    },
+    "癸卯10": {
+      "w": "酉子卯",
+      "parent": "酉",
+      "child": "卯",
+      "scope": "卯午酉酉子卯",
+      "tables": "KDFSY",
+      "checks": {
+        "transfer": {
+          "edges": {
+            "12": "破",
+            "13": "冲",
+            "23": "刑"
+          },
+          "pun": true,
+          "br": true,
+          "opp": true,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        },
+        "adjacent": {
+          "edges": {
+            "12": "破",
+            "23": "刑"
+          },
+          "pun": true,
+          "br": true,
+          "opp": false,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        },
+        "day": {
+          "edges": {
+            "12": "冲",
+            "13": "刑",
+            "14": "",
+            "23": "破",
+            "24": "冲",
+            "34": "刑"
+          },
+          "pun": true,
+          "br": true,
+          "opp": true,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        },
+        "lessons": {
+          "edges": {
+            "12": "破",
+            "13": "冲",
+            "14": "冲",
+            "15": "刑",
+            "16": "",
+            "23": "",
+            "24": "",
+            "25": "冲",
+            "26": "破",
+            "34": "刑",
+            "35": "破",
+            "36": "冲",
+            "45": "破",
+            "46": "冲",
+            "56": "刑"
+          },
+          "pun": true,
+          "br": true,
+          "opp": true,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        }
+      }
+    },
+    "丙午4": {
+      "w": "子酉午",
+      "parent": "",
+      "child": "",
+      "scope": "午卯子子酉午",
+      "tables": "KTDFSY",
+      "checks": {
+        "transfer": {
+          "edges": {
+            "12": "破",
+            "13": "冲",
+            "23": ""
+          },
+          "pun": false,
+          "br": true,
+          "opp": true,
+          "both": false,
+          "mutual": false,
+          "linked": true
+        },
+        "adjacent": {
+          "edges": {
+            "12": "破",
+            "23": ""
+          },
+          "pun": false,
+          "br": true,
+          "opp": false,
+          "both": false,
+          "mutual": false,
+          "linked": true
+        },
+        "day": {
+          "edges": {
+            "12": "冲",
+            "13": "",
+            "14": "刑",
+            "23": "破",
+            "24": "冲",
+            "34": ""
+          },
+          "pun": true,
+          "br": true,
+          "opp": true,
+          "both": true,
+          "mutual": false,
+          "linked": true
+        },
+        "lessons": {
+          "edges": {
+            "12": "破",
+            "13": "冲",
+            "14": "冲",
+            "15": "",
+            "16": "刑",
+            "23": "刑",
+            "24": "刑",
+            "25": "冲",
+            "26": "破",
+            "34": "",
+            "35": "破",
+            "36": "冲",
+            "45": "破",
+            "46": "冲",
+            "56": ""
+          },
+          "pun": true,
+          "br": true,
+          "opp": true,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        }
+      }
+    },
+    "丙午7": {
+      "w": "午子午",
+      "parent": "",
+      "child": "",
+      "scope": "午子午午子午",
+      "tables": "KTDFSY",
+      "checks": {
+        "transfer": {
+          "edges": {
+            "12": "冲",
+            "13": "刑",
+            "23": "冲"
+          },
+          "pun": true,
+          "br": false,
+          "opp": true,
+          "both": false,
+          "mutual": false,
+          "linked": false
+        },
+        "adjacent": {
+          "edges": {
+            "12": "冲",
+            "23": "冲"
+          },
+          "pun": false,
+          "br": false,
+          "opp": true,
+          "both": false,
+          "mutual": false,
+          "linked": false
+        },
+        "day": {
+          "edges": {
+            "12": "刑",
+            "13": "冲",
+            "14": "刑",
+            "23": "冲",
+            "24": "刑",
+            "34": "冲"
+          },
+          "pun": true,
+          "br": false,
+          "opp": true,
+          "both": false,
+          "mutual": false,
+          "linked": false
+        },
+        "lessons": {
+          "edges": {
+            "12": "冲",
+            "13": "刑",
+            "14": "刑",
+            "15": "冲",
+            "16": "刑",
+            "23": "冲",
+            "24": "冲",
+            "25": "",
+            "26": "冲",
+            "34": "刑",
+            "35": "冲",
+            "36": "刑",
+            "45": "冲",
+            "46": "刑",
+            "56": "冲"
+          },
+          "pun": true,
+          "br": false,
+          "opp": true,
+          "both": false,
+          "mutual": false,
+          "linked": false
+        }
+      }
+    },
+    "己酉4": {
+      "w": "午卯子",
+      "parent": "午",
+      "child": "",
+      "scope": "酉午卯午卯子",
+      "tables": "KTDFSY",
+      "checks": {
+        "transfer": {
+          "edges": {
+            "12": "破",
+            "13": "冲",
+            "23": "刑"
+          },
+          "pun": true,
+          "br": true,
+          "opp": true,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        },
+        "adjacent": {
+          "edges": {
+            "12": "破",
+            "23": "刑"
+          },
+          "pun": true,
+          "br": true,
+          "opp": false,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        },
+        "day": {
+          "edges": {
+            "12": "",
+            "13": "冲",
+            "14": "破",
+            "23": "破",
+            "24": "冲",
+            "34": "刑"
+          },
+          "pun": true,
+          "br": true,
+          "opp": true,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        },
+        "lessons": {
+          "edges": {
+            "12": "",
+            "13": "冲",
+            "14": "",
+            "15": "冲",
+            "16": "破",
+            "23": "破",
+            "24": "刑",
+            "25": "破",
+            "26": "冲",
+            "34": "破",
+            "35": "",
+            "36": "刑",
+            "45": "破",
+            "46": "冲",
+            "56": "刑"
+          },
+          "pun": true,
+          "br": true,
+          "opp": true,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        }
+      }
+    },
+    "己酉7": {
+      "w": "卯酉卯",
+      "parent": "",
+      "child": "酉",
+      "scope": "酉卯酉卯酉卯",
+      "tables": "KTDFSY",
+      "checks": {
+        "transfer": {
+          "edges": {
+            "12": "冲",
+            "13": "",
+            "23": "冲"
+          },
+          "pun": false,
+          "br": false,
+          "opp": true,
+          "both": false,
+          "mutual": false,
+          "linked": false
+        },
+        "adjacent": {
+          "edges": {
+            "12": "冲",
+            "23": "冲"
+          },
+          "pun": false,
+          "br": false,
+          "opp": true,
+          "both": false,
+          "mutual": false,
+          "linked": false
+        },
+        "day": {
+          "edges": {
+            "12": "冲",
+            "13": "刑",
+            "14": "冲",
+            "23": "冲",
+            "24": "",
+            "34": "冲"
+          },
+          "pun": true,
+          "br": false,
+          "opp": true,
+          "both": false,
+          "mutual": false,
+          "linked": false
+        },
+        "lessons": {
+          "edges": {
+            "12": "冲",
+            "13": "刑",
+            "14": "冲",
+            "15": "刑",
+            "16": "冲",
+            "23": "冲",
+            "24": "",
+            "25": "冲",
+            "26": "",
+            "34": "冲",
+            "35": "刑",
+            "36": "冲",
+            "45": "冲",
+            "46": "",
+            "56": "冲"
+          },
+          "pun": true,
+          "br": false,
+          "opp": true,
+          "both": false,
+          "mutual": false,
+          "linked": false
+        }
+      }
+    },
+    "己酉10": {
+      "w": "卯午酉",
+      "parent": "午",
+      "child": "酉",
+      "scope": "酉子卯卯午酉",
+      "tables": "KTDFSY",
+      "checks": {
+        "transfer": {
+          "edges": {
+            "12": "破",
+            "13": "冲",
+            "23": ""
+          },
+          "pun": false,
+          "br": true,
+          "opp": true,
+          "both": false,
+          "mutual": false,
+          "linked": true
+        },
+        "adjacent": {
+          "edges": {
+            "12": "破",
+            "23": ""
+          },
+          "pun": false,
+          "br": true,
+          "opp": false,
+          "both": false,
+          "mutual": false,
+          "linked": true
+        },
+        "day": {
+          "edges": {
+            "12": "冲",
+            "13": "",
+            "14": "刑",
+            "23": "破",
+            "24": "冲",
+            "34": ""
+          },
+          "pun": true,
+          "br": true,
+          "opp": true,
+          "both": true,
+          "mutual": false,
+          "linked": true
+        },
+        "lessons": {
+          "edges": {
+            "12": "破",
+            "13": "冲",
+            "14": "冲",
+            "15": "",
+            "16": "刑",
+            "23": "刑",
+            "24": "刑",
+            "25": "冲",
+            "26": "破",
+            "34": "",
+            "35": "破",
+            "36": "冲",
+            "45": "破",
+            "46": "冲",
+            "56": ""
+          },
+          "pun": true,
+          "br": true,
+          "opp": true,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        }
+      }
+    },
+    "壬子4": {
+      "w": "午卯子",
+      "parent": "",
+      "child": "卯",
+      "scope": "子酉午午卯子",
+      "tables": "KTDFSY",
+      "checks": {
+        "transfer": {
+          "edges": {
+            "12": "破",
+            "13": "冲",
+            "23": "刑"
+          },
+          "pun": true,
+          "br": true,
+          "opp": true,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        },
+        "adjacent": {
+          "edges": {
+            "12": "破",
+            "23": "刑"
+          },
+          "pun": true,
+          "br": true,
+          "opp": false,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        },
+        "day": {
+          "edges": {
+            "12": "冲",
+            "13": "刑",
+            "14": "",
+            "23": "破",
+            "24": "冲",
+            "34": "刑"
+          },
+          "pun": true,
+          "br": true,
+          "opp": true,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        },
+        "lessons": {
+          "edges": {
+            "12": "破",
+            "13": "冲",
+            "14": "冲",
+            "15": "刑",
+            "16": "",
+            "23": "",
+            "24": "",
+            "25": "冲",
+            "26": "破",
+            "34": "刑",
+            "35": "破",
+            "36": "冲",
+            "45": "破",
+            "46": "冲",
+            "56": "刑"
+          },
+          "pun": true,
+          "br": true,
+          "opp": true,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        }
+      }
+    },
+    "壬子7": {
+      "w": "午子午",
+      "parent": "",
+      "child": "",
+      "scope": "子午子午子午",
+      "tables": "KTDFSY",
+      "checks": {
+        "transfer": {
+          "edges": {
+            "12": "冲",
+            "13": "刑",
+            "23": "冲"
+          },
+          "pun": true,
+          "br": false,
+          "opp": true,
+          "both": false,
+          "mutual": false,
+          "linked": false
+        },
+        "adjacent": {
+          "edges": {
+            "12": "冲",
+            "23": "冲"
+          },
+          "pun": false,
+          "br": false,
+          "opp": true,
+          "both": false,
+          "mutual": false,
+          "linked": false
+        },
+        "day": {
+          "edges": {
+            "12": "冲",
+            "13": "",
+            "14": "冲",
+            "23": "冲",
+            "24": "刑",
+            "34": "冲"
+          },
+          "pun": true,
+          "br": false,
+          "opp": true,
+          "both": false,
+          "mutual": false,
+          "linked": false
+        },
+        "lessons": {
+          "edges": {
+            "12": "冲",
+            "13": "",
+            "14": "冲",
+            "15": "",
+            "16": "冲",
+            "23": "冲",
+            "24": "刑",
+            "25": "冲",
+            "26": "刑",
+            "34": "冲",
+            "35": "",
+            "36": "冲",
+            "45": "冲",
+            "46": "刑",
+            "56": "冲"
+          },
+          "pun": true,
+          "br": false,
+          "opp": true,
+          "both": false,
+          "mutual": false,
+          "linked": false
+        }
+      }
+    },
+    "壬子10": {
+      "w": "午酉子",
+      "parent": "酉",
+      "child": "",
+      "scope": "子卯午午酉子",
+      "tables": "KTDFSY",
+      "checks": {
+        "transfer": {
+          "edges": {
+            "12": "",
+            "13": "冲",
+            "23": "破"
+          },
+          "pun": false,
+          "br": true,
+          "opp": true,
+          "both": false,
+          "mutual": false,
+          "linked": true
+        },
+        "adjacent": {
+          "edges": {
+            "12": "",
+            "23": "破"
+          },
+          "pun": false,
+          "br": true,
+          "opp": false,
+          "both": false,
+          "mutual": false,
+          "linked": true
+        },
+        "day": {
+          "edges": {
+            "12": "冲",
+            "13": "破",
+            "14": "",
+            "23": "",
+            "24": "冲",
+            "34": "破"
+          },
+          "pun": false,
+          "br": true,
+          "opp": true,
+          "both": false,
+          "mutual": false,
+          "linked": true
+        },
+        "lessons": {
+          "edges": {
+            "12": "刑",
+            "13": "冲",
+            "14": "冲",
+            "15": "破",
+            "16": "",
+            "23": "破",
+            "24": "破",
+            "25": "冲",
+            "26": "刑",
+            "34": "刑",
+            "35": "",
+            "36": "冲",
+            "45": "",
+            "46": "冲",
+            "56": "破"
+          },
+          "pun": true,
+          "br": true,
+          "opp": true,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        }
+      }
+    },
+    "乙卯7": {
+      "w": "卯酉卯",
+      "parent": "",
+      "child": "",
+      "scope": "卯酉卯卯酉卯",
+      "tables": "KTDFSY",
+      "checks": {
+        "transfer": {
+          "edges": {
+            "12": "冲",
+            "13": "",
+            "23": "冲"
+          },
+          "pun": false,
+          "br": false,
+          "opp": true,
+          "both": false,
+          "mutual": false,
+          "linked": false
+        },
+        "adjacent": {
+          "edges": {
+            "12": "冲",
+            "23": "冲"
+          },
+          "pun": false,
+          "br": false,
+          "opp": true,
+          "both": false,
+          "mutual": false,
+          "linked": false
+        },
+        "day": {
+          "edges": {
+            "12": "",
+            "13": "冲",
+            "14": "",
+            "23": "冲",
+            "24": "",
+            "34": "冲"
+          },
+          "pun": false,
+          "br": false,
+          "opp": true,
+          "both": false,
+          "mutual": false,
+          "linked": false
+        },
+        "lessons": {
+          "edges": {
+            "12": "冲",
+            "13": "",
+            "14": "",
+            "15": "冲",
+            "16": "",
+            "23": "冲",
+            "24": "冲",
+            "25": "刑",
+            "26": "冲",
+            "34": "",
+            "35": "冲",
+            "36": "",
+            "45": "冲",
+            "46": "",
+            "56": "冲"
+          },
+          "pun": true,
+          "br": false,
+          "opp": true,
+          "both": false,
+          "mutual": false,
+          "linked": false
+        }
+      }
+    },
+    "乙卯10": {
+      "w": "酉子卯",
+      "parent": "子",
+      "child": "",
+      "scope": "卯午酉酉子卯",
+      "tables": "KTDFSY",
+      "checks": {
+        "transfer": {
+          "edges": {
+            "12": "破",
+            "13": "冲",
+            "23": "刑"
+          },
+          "pun": true,
+          "br": true,
+          "opp": true,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        },
+        "adjacent": {
+          "edges": {
+            "12": "破",
+            "23": "刑"
+          },
+          "pun": true,
+          "br": true,
+          "opp": false,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        },
+        "day": {
+          "edges": {
+            "12": "冲",
+            "13": "刑",
+            "14": "",
+            "23": "破",
+            "24": "冲",
+            "34": "刑"
+          },
+          "pun": true,
+          "br": true,
+          "opp": true,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        },
+        "lessons": {
+          "edges": {
+            "12": "破",
+            "13": "冲",
+            "14": "冲",
+            "15": "刑",
+            "16": "",
+            "23": "",
+            "24": "",
+            "25": "冲",
+            "26": "破",
+            "34": "刑",
+            "35": "破",
+            "36": "冲",
+            "45": "破",
+            "46": "冲",
+            "56": "刑"
+          },
+          "pun": true,
+          "br": true,
+          "opp": true,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        }
+      }
+    },
+    "戊午7": {
+      "w": "午子午",
+      "parent": "午午",
+      "child": "",
+      "scope": "午子午午子午",
+      "tables": "KTDFSY",
+      "checks": {
+        "transfer": {
+          "edges": {
+            "12": "冲",
+            "13": "刑",
+            "23": "冲"
+          },
+          "pun": true,
+          "br": false,
+          "opp": true,
+          "both": false,
+          "mutual": false,
+          "linked": false
+        },
+        "adjacent": {
+          "edges": {
+            "12": "冲",
+            "23": "冲"
+          },
+          "pun": false,
+          "br": false,
+          "opp": true,
+          "both": false,
+          "mutual": false,
+          "linked": false
+        },
+        "day": {
+          "edges": {
+            "12": "刑",
+            "13": "冲",
+            "14": "刑",
+            "23": "冲",
+            "24": "刑",
+            "34": "冲"
+          },
+          "pun": true,
+          "br": false,
+          "opp": true,
+          "both": false,
+          "mutual": false,
+          "linked": false
+        },
+        "lessons": {
+          "edges": {
+            "12": "冲",
+            "13": "刑",
+            "14": "刑",
+            "15": "冲",
+            "16": "刑",
+            "23": "冲",
+            "24": "冲",
+            "25": "",
+            "26": "冲",
+            "34": "刑",
+            "35": "冲",
+            "36": "刑",
+            "45": "冲",
+            "46": "刑",
+            "56": "冲"
+          },
+          "pun": true,
+          "br": false,
+          "opp": true,
+          "both": false,
+          "mutual": false,
+          "linked": false
+        }
+      }
+    },
+    "戊午10": {
+      "w": "酉子卯",
+      "parent": "",
+      "child": "酉",
+      "scope": "午酉子酉子卯",
+      "tables": "KTDFSY",
+      "checks": {
+        "transfer": {
+          "edges": {
+            "12": "破",
+            "13": "冲",
+            "23": "刑"
+          },
+          "pun": true,
+          "br": true,
+          "opp": true,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        },
+        "adjacent": {
+          "edges": {
+            "12": "破",
+            "23": "刑"
+          },
+          "pun": true,
+          "br": true,
+          "opp": false,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        },
+        "day": {
+          "edges": {
+            "12": "",
+            "13": "冲",
+            "14": "破",
+            "23": "破",
+            "24": "冲",
+            "34": "刑"
+          },
+          "pun": true,
+          "br": true,
+          "opp": true,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        },
+        "lessons": {
+          "edges": {
+            "12": "",
+            "13": "冲",
+            "14": "",
+            "15": "冲",
+            "16": "破",
+            "23": "破",
+            "24": "刑",
+            "25": "破",
+            "26": "冲",
+            "34": "破",
+            "35": "",
+            "36": "刑",
+            "45": "破",
+            "46": "冲",
+            "56": "刑"
+          },
+          "pun": true,
+          "br": true,
+          "opp": true,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        }
+      }
+    },
+    "辛酉4": {
+      "w": "午卯子",
+      "parent": "",
+      "child": "子",
+      "scope": "酉午卯午卯子",
+      "tables": "KTDFSY",
+      "checks": {
+        "transfer": {
+          "edges": {
+            "12": "破",
+            "13": "冲",
+            "23": "刑"
+          },
+          "pun": true,
+          "br": true,
+          "opp": true,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        },
+        "adjacent": {
+          "edges": {
+            "12": "破",
+            "23": "刑"
+          },
+          "pun": true,
+          "br": true,
+          "opp": false,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        },
+        "day": {
+          "edges": {
+            "12": "",
+            "13": "冲",
+            "14": "破",
+            "23": "破",
+            "24": "冲",
+            "34": "刑"
+          },
+          "pun": true,
+          "br": true,
+          "opp": true,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        },
+        "lessons": {
+          "edges": {
+            "12": "",
+            "13": "冲",
+            "14": "",
+            "15": "冲",
+            "16": "破",
+            "23": "破",
+            "24": "刑",
+            "25": "破",
+            "26": "冲",
+            "34": "破",
+            "35": "",
+            "36": "刑",
+            "45": "破",
+            "46": "冲",
+            "56": "刑"
+          },
+          "pun": true,
+          "br": true,
+          "opp": true,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        }
+      }
+    },
+    "辛酉7": {
+      "w": "卯酉卯",
+      "parent": "",
+      "child": "",
+      "scope": "酉卯酉卯酉卯",
+      "tables": "KTDFSY",
+      "checks": {
+        "transfer": {
+          "edges": {
+            "12": "冲",
+            "13": "",
+            "23": "冲"
+          },
+          "pun": false,
+          "br": false,
+          "opp": true,
+          "both": false,
+          "mutual": false,
+          "linked": false
+        },
+        "adjacent": {
+          "edges": {
+            "12": "冲",
+            "23": "冲"
+          },
+          "pun": false,
+          "br": false,
+          "opp": true,
+          "both": false,
+          "mutual": false,
+          "linked": false
+        },
+        "day": {
+          "edges": {
+            "12": "冲",
+            "13": "刑",
+            "14": "冲",
+            "23": "冲",
+            "24": "",
+            "34": "冲"
+          },
+          "pun": true,
+          "br": false,
+          "opp": true,
+          "both": false,
+          "mutual": false,
+          "linked": false
+        },
+        "lessons": {
+          "edges": {
+            "12": "冲",
+            "13": "刑",
+            "14": "冲",
+            "15": "刑",
+            "16": "冲",
+            "23": "冲",
+            "24": "",
+            "25": "冲",
+            "26": "",
+            "34": "冲",
+            "35": "刑",
+            "36": "冲",
+            "45": "冲",
+            "46": "",
+            "56": "冲"
+          },
+          "pun": true,
+          "br": false,
+          "opp": true,
+          "both": false,
+          "mutual": false,
+          "linked": false
+        }
+      }
+    },
+    "辛酉10": {
+      "w": "卯午酉",
+      "parent": "",
+      "child": "",
+      "scope": "酉子卯卯午酉",
+      "tables": "KTDFSY",
+      "checks": {
+        "transfer": {
+          "edges": {
+            "12": "破",
+            "13": "冲",
+            "23": ""
+          },
+          "pun": false,
+          "br": true,
+          "opp": true,
+          "both": false,
+          "mutual": false,
+          "linked": true
+        },
+        "adjacent": {
+          "edges": {
+            "12": "破",
+            "23": ""
+          },
+          "pun": false,
+          "br": true,
+          "opp": false,
+          "both": false,
+          "mutual": false,
+          "linked": true
+        },
+        "day": {
+          "edges": {
+            "12": "冲",
+            "13": "",
+            "14": "刑",
+            "23": "破",
+            "24": "冲",
+            "34": ""
+          },
+          "pun": true,
+          "br": true,
+          "opp": true,
+          "both": true,
+          "mutual": false,
+          "linked": true
+        },
+        "lessons": {
+          "edges": {
+            "12": "破",
+            "13": "冲",
+            "14": "冲",
+            "15": "",
+            "16": "刑",
+            "23": "刑",
+            "24": "刑",
+            "25": "冲",
+            "26": "破",
+            "34": "",
+            "35": "破",
+            "36": "冲",
+            "45": "破",
+            "46": "冲",
+            "56": ""
+          },
+          "pun": true,
+          "br": true,
+          "opp": true,
+          "both": true,
+          "mutual": true,
+          "linked": true
+        }
+      }
+    }
+  }
+}

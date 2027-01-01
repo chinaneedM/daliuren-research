@@ -1,0 +1,510 @@
+{
+  "stats": {
+    "K": {
+      "total": 43,
+      "inClass": 26,
+      "first": 5,
+      "any": 16,
+      "seat": 14,
+      "seatOnly": 3,
+      "upper": 15,
+      "stem": 0,
+      "branch": 6,
+      "both": 7,
+      "unique": 24,
+      "allScope": 25,
+      "notVoid": 16,
+      "real": 12
+    },
+    "T": {
+      "total": 42,
+      "inClass": 26,
+      "first": 5,
+      "any": 16,
+      "seat": 13,
+      "seatOnly": 3,
+      "upper": 15,
+      "stem": 0,
+      "branch": 6,
+      "both": 7,
+      "unique": 24,
+      "allScope": 25,
+      "notVoid": 16,
+      "real": 12
+    },
+    "D": {
+      "total": 44,
+      "inClass": 27,
+      "first": 5,
+      "any": 17,
+      "seat": 14,
+      "seatOnly": 3,
+      "upper": 15,
+      "stem": 0,
+      "branch": 6,
+      "both": 7,
+      "unique": 25,
+      "allScope": 26,
+      "notVoid": 17,
+      "real": 13
+    },
+    "F": {
+      "total": 44,
+      "inClass": 27,
+      "first": 5,
+      "any": 17,
+      "seat": 14,
+      "seatOnly": 3,
+      "upper": 15,
+      "stem": 0,
+      "branch": 6,
+      "both": 7,
+      "unique": 25,
+      "allScope": 26,
+      "notVoid": 17,
+      "real": 13
+    },
+    "S": {
+      "total": 44,
+      "inClass": 27,
+      "first": 5,
+      "any": 17,
+      "seat": 14,
+      "seatOnly": 3,
+      "upper": 15,
+      "stem": 0,
+      "branch": 6,
+      "both": 7,
+      "unique": 25,
+      "allScope": 26,
+      "notVoid": 17,
+      "real": 13
+    },
+    "Y": {
+      "total": 44,
+      "inClass": 27,
+      "first": 5,
+      "any": 17,
+      "seat": 14,
+      "seatOnly": 3,
+      "upper": 15,
+      "stem": 0,
+      "branch": 6,
+      "both": 7,
+      "unique": 25,
+      "allScope": 26,
+      "notVoid": 17,
+      "real": 13
+    }
+  },
+  "rows": {
+    "甲子4": {
+      "up": "亥申酉午",
+      "lu": "寅",
+      "seat": "酉午卯",
+      "w": "午卯子",
+      "mask": "000",
+      "where": "",
+      "tables": "KTDFSY"
+    },
+    "丁卯1": {
+      "up": "未未卯卯",
+      "lu": "午",
+      "seat": "卯子午",
+      "w": "卯子午",
+      "mask": "000",
+      "where": "末丙",
+      "tables": "KTDFSY"
+    },
+    "丁卯4": {
+      "up": "辰丑子酉",
+      "lu": "午",
+      "seat": "卯子酉",
+      "w": "子酉午",
+      "mask": "000",
+      "where": "末",
+      "tables": "KTDFSY"
+    },
+    "丁卯7": {
+      "up": "丑未酉卯",
+      "lu": "午",
+      "seat": "酉卯酉",
+      "w": "卯酉卯",
+      "mask": "000",
+      "where": "",
+      "tables": "KTDFSY"
+    },
+    "丁卯10": {
+      "up": "戌丑午酉",
+      "lu": "午",
+      "seat": "午酉子",
+      "w": "酉子卯",
+      "mask": "000",
+      "where": "三甲",
+      "tables": "KTDFSY"
+    },
+    "庚午10": {
+      "up": "亥寅酉子",
+      "lu": "申",
+      "seat": "午酉子",
+      "w": "酉子卯",
+      "mask": "000",
+      "where": "",
+      "tables": "KTDFSY"
+    },
+    "癸酉4": {
+      "up": "戌未午卯",
+      "lu": "子",
+      "seat": "酉午卯",
+      "w": "午卯子",
+      "mask": "000",
+      "where": "末",
+      "tables": "KTDFSY"
+    },
+    "癸酉7": {
+      "up": "未丑卯酉",
+      "lu": "子",
+      "seat": "酉卯酉",
+      "w": "卯酉卯",
+      "mask": "000",
+      "where": "",
+      "tables": "KTDFSY"
+    },
+    "丙子4": {
+      "up": "寅亥酉午",
+      "lu": "巳",
+      "seat": "酉午卯",
+      "w": "午卯子",
+      "mask": "200",
+      "where": "",
+      "tables": "KTDFSY"
+    },
+    "丙子7": {
+      "up": "亥巳午子",
+      "lu": "巳",
+      "seat": "子午子",
+      "w": "午子午",
+      "mask": "000",
+      "where": "二",
+      "tables": "KTDFSY"
+    },
+    "己卯1": {
+      "up": "未未卯卯",
+      "lu": "午",
+      "seat": "卯子午",
+      "w": "卯子午",
+      "mask": "000",
+      "where": "末丙",
+      "tables": "KTDFSY"
+    },
+    "己卯4": {
+      "up": "辰丑子酉",
+      "lu": "午",
+      "seat": "卯子酉",
+      "w": "子酉午",
+      "mask": "012",
+      "where": "末",
+      "tables": "KTDFSY"
+    },
+    "己卯7": {
+      "up": "丑未酉卯",
+      "lu": "午",
+      "seat": "酉卯酉",
+      "w": "卯酉卯",
+      "mask": "212",
+      "where": "",
+      "tables": "KTDFSY"
+    },
+    "己卯10": {
+      "up": "戌丑午酉",
+      "lu": "午",
+      "seat": "午酉子",
+      "w": "酉子卯",
+      "mask": "120",
+      "where": "三甲",
+      "tables": "KTDFSY"
+    },
+    "壬午7": {
+      "up": "巳亥子午",
+      "lu": "亥",
+      "seat": "子午子",
+      "w": "午子午",
+      "mask": "000",
+      "where": "二",
+      "tables": "KTDFSY"
+    },
+    "壬午10": {
+      "up": "寅巳酉子",
+      "lu": "亥",
+      "seat": "午酉子",
+      "w": "酉子卯",
+      "mask": "120",
+      "where": "",
+      "tables": "KTDFSY"
+    },
+    "乙酉7": {
+      "up": "戌辰卯酉",
+      "lu": "卯",
+      "seat": "酉卯酉",
+      "w": "卯酉卯",
+      "mask": "000",
+      "where": "三初末乙",
+      "tables": "KTDFSY"
+    },
+    "戊子7": {
+      "up": "亥巳午子",
+      "lu": "巳",
+      "seat": "子午子",
+      "w": "午子午",
+      "mask": "121",
+      "where": "二",
+      "tables": "KTDFSY"
+    },
+    "戊子10": {
+      "up": "申亥卯午",
+      "lu": "巳",
+      "seat": "子卯午",
+      "w": "卯午酉",
+      "mask": "012",
+      "where": "",
+      "tables": "KTDFSY"
+    },
+    "辛卯1": {
+      "up": "戌戌卯卯",
+      "lu": "酉",
+      "seat": "卯子午",
+      "w": "卯子午",
+      "mask": "003",
+      "where": "",
+      "tables": "KTDFSY"
+    },
+    "辛卯7": {
+      "up": "辰戌酉卯",
+      "lu": "酉",
+      "seat": "酉卯酉",
+      "w": "卯酉卯",
+      "mask": "000",
+      "where": "三中甲丙",
+      "tables": "KTDFSY"
+    },
+    "辛卯10": {
+      "up": "丑辰午酉",
+      "lu": "酉",
+      "seat": "午酉子",
+      "w": "酉子卯",
+      "mask": "200",
+      "where": "四初乙",
+      "tables": "KTDFSY"
+    },
+    "丁酉4": {
+      "up": "辰丑午卯",
+      "lu": "午",
+      "seat": "酉午卯",
+      "w": "午卯子",
+      "mask": "000",
+      "where": "三初乙",
+      "tables": "KTDFSY"
+    },
+    "丁酉7": {
+      "up": "丑未卯酉",
+      "lu": "午",
+      "seat": "酉卯酉",
+      "w": "卯酉卯",
+      "mask": "000",
+      "where": "",
+      "tables": "KTDFSY"
+    },
+    "丁酉10": {
+      "up": "戌丑子卯",
+      "lu": "午",
+      "seat": "酉子卯",
+      "w": "子卯午",
+      "mask": "000",
+      "where": "末",
+      "tables": "TDFSY"
+    },
+    "庚子4": {
+      "up": "巳寅酉午",
+      "lu": "申",
+      "seat": "酉午卯",
+      "w": "午卯子",
+      "mask": "000",
+      "where": "",
+      "tables": "KTDFSY"
+    },
+    "庚子10": {
+      "up": "亥寅卯午",
+      "lu": "申",
+      "seat": "卯午酉",
+      "w": "午酉子",
+      "mask": "000",
+      "where": "",
+      "tables": "KDFSY"
+    },
+    "癸卯7": {
+      "up": "未丑酉卯",
+      "lu": "子",
+      "seat": "酉卯酉",
+      "w": "卯酉卯",
+      "mask": "000",
+      "where": "",
+      "tables": "KTDFSY"
+    },
+    "癸卯10": {
+      "up": "辰未午酉",
+      "lu": "子",
+      "seat": "午酉子",
+      "w": "酉子卯",
+      "mask": "000",
+      "where": "中丙",
+      "tables": "KDFSY"
+    },
+    "丙午4": {
+      "up": "寅亥卯子",
+      "lu": "巳",
+      "seat": "卯子酉",
+      "w": "子酉午",
+      "mask": "200",
+      "where": "",
+      "tables": "KTDFSY"
+    },
+    "丙午7": {
+      "up": "亥巳子午",
+      "lu": "巳",
+      "seat": "子午子",
+      "w": "午子午",
+      "mask": "000",
+      "where": "二",
+      "tables": "KTDFSY"
+    },
+    "己酉4": {
+      "up": "辰丑午卯",
+      "lu": "午",
+      "seat": "酉午卯",
+      "w": "午卯子",
+      "mask": "012",
+      "where": "三初乙",
+      "tables": "KTDFSY"
+    },
+    "己酉7": {
+      "up": "丑未卯酉",
+      "lu": "午",
+      "seat": "酉卯酉",
+      "w": "卯酉卯",
+      "mask": "121",
+      "where": "",
+      "tables": "KTDFSY"
+    },
+    "己酉10": {
+      "up": "戌丑子卯",
+      "lu": "午",
+      "seat": "子卯午",
+      "w": "卯午酉",
+      "mask": "120",
+      "where": "中丙",
+      "tables": "KTDFSY"
+    },
+    "壬子4": {
+      "up": "申巳酉午",
+      "lu": "亥",
+      "seat": "酉午卯",
+      "w": "午卯子",
+      "mask": "012",
+      "where": "",
+      "tables": "KTDFSY"
+    },
+    "壬子7": {
+      "up": "巳亥午子",
+      "lu": "亥",
+      "seat": "子午子",
+      "w": "午子午",
+      "mask": "000",
+      "where": "二",
+      "tables": "KTDFSY"
+    },
+    "壬子10": {
+      "up": "寅巳卯午",
+      "lu": "亥",
+      "seat": "卯午酉",
+      "w": "午酉子",
+      "mask": "200",
+      "where": "",
+      "tables": "KTDFSY"
+    },
+    "乙卯7": {
+      "up": "戌辰酉卯",
+      "lu": "卯",
+      "seat": "酉卯酉",
+      "w": "卯酉卯",
+      "mask": "000",
+      "where": "四初末乙",
+      "tables": "KTDFSY"
+    },
+    "乙卯10": {
+      "up": "未戌午酉",
+      "lu": "卯",
+      "seat": "午酉子",
+      "w": "酉子卯",
+      "mask": "012",
+      "where": "末",
+      "tables": "KTDFSY"
+    },
+    "戊午7": {
+      "up": "亥巳子午",
+      "lu": "巳",
+      "seat": "子午子",
+      "w": "午子午",
+      "mask": "212",
+      "where": "二",
+      "tables": "KTDFSY"
+    },
+    "戊午10": {
+      "up": "申亥酉子",
+      "lu": "巳",
+      "seat": "午酉子",
+      "w": "酉子卯",
+      "mask": "012",
+      "where": "",
+      "tables": "KTDFSY"
+    },
+    "辛酉4": {
+      "up": "未辰午卯",
+      "lu": "酉",
+      "seat": "酉午卯",
+      "w": "午卯子",
+      "mask": "001",
+      "where": "甲",
+      "tables": "KTDFSY"
+    },
+    "辛酉7": {
+      "up": "辰戌卯酉",
+      "lu": "酉",
+      "seat": "酉卯酉",
+      "w": "卯酉卯",
+      "mask": "000",
+      "where": "四中甲丙",
+      "tables": "KTDFSY"
+    },
+    "辛酉10": {
+      "up": "丑辰子卯",
+      "lu": "酉",
+      "seat": "子卯午",
+      "w": "卯午酉",
+      "mask": "200",
+      "where": "末",
+      "tables": "KTDFSY"
+    }
+  },
+  "empty": {
+    "壬": "申",
+    "庚": "辰",
+    "辛": "巳",
+    "丁": "亥",
+    "己": "丑",
+    "丙": "申",
+    "戊": "戌",
+    "甲": "辰",
+    "乙": "巳",
+    "癸": "亥"
+  }
+}
