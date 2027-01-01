@@ -1,0 +1,592 @@
+{
+  "day_night": {
+    "A": "丑未",
+    "B": "未丑",
+    "C": "丑未"
+  },
+  "rows": {
+    "庚午1": {
+      "delta": 0,
+      "wu_seat": "午",
+      "lessons": [
+        "申庚",
+        "申申",
+        "午午",
+        "午午"
+      ],
+      "readings": {
+        "K": "申寅巳",
+        "T": "申寅巳",
+        "D": "申寅巳",
+        "F": "申寅巳",
+        "S": "申寅巳",
+        "Y": "申寅巳"
+      },
+      "depths": {},
+      "variants": {
+        "申寅巳": {
+          "丑": {
+            "seat": "丑",
+            "over_stem": false,
+            "marks": "白蛇勾",
+            "fire_slots": "末支",
+            "fire_count": 3,
+            "direct_fire": 1,
+            "fire_triad": false,
+            "tail_wood_feeds_first": false
+          },
+          "未": {
+            "seat": "未",
+            "over_stem": false,
+            "marks": "后青朱",
+            "fire_slots": "末支",
+            "fire_count": 3,
+            "direct_fire": 1,
+            "fire_triad": false,
+            "tail_wood_feeds_first": false
+          }
+        }
+      }
+    },
+    "庚午2": {
+      "delta": 11,
+      "wu_seat": "未",
+      "lessons": [
+        "未庚",
+        "午未",
+        "巳午",
+        "辰巳"
+      ],
+      "readings": {
+        "K": "午巳辰",
+        "T": "午巳辰",
+        "D": "午巳辰",
+        "F": "午巳辰",
+        "S": "午巳辰",
+        "Y": "午巳辰"
+      },
+      "depths": {},
+      "variants": {
+        "午巳辰": {
+          "丑": {
+            "seat": "寅",
+            "over_stem": false,
+            "marks": "青勾六",
+            "fire_slots": "初中支",
+            "fire_count": 3,
+            "direct_fire": 2,
+            "fire_triad": false,
+            "tail_wood_feeds_first": false
+          },
+          "未": {
+            "seat": "申",
+            "over_stem": true,
+            "marks": "蛇朱六",
+            "fire_slots": "初中支",
+            "fire_count": 5,
+            "direct_fire": 2,
+            "fire_triad": false,
+            "tail_wood_feeds_first": false
+          }
+        }
+      }
+    },
+    "庚午3": {
+      "delta": 10,
+      "wu_seat": "申",
+      "lessons": [
+        "午庚",
+        "辰午",
+        "辰午",
+        "寅辰"
+      ],
+      "readings": {
+        "K": "午辰寅",
+        "T": "午辰寅",
+        "D": "午辰寅",
+        "F": "午辰寅",
+        "S": "寅子戌",
+        "Y": "寅子戌"
+      },
+      "depths": {
+        "午": 4,
+        "寅": 6
+      },
+      "variants": {
+        "午辰寅": {
+          "丑": {
+            "seat": "卯",
+            "over_stem": false,
+            "marks": "青六蛇",
+            "fire_slots": "初支",
+            "fire_count": 3,
+            "direct_fire": 1,
+            "fire_triad": false,
+            "tail_wood_feeds_first": true
+          },
+          "未": {
+            "seat": "酉",
+            "over_stem": false,
+            "marks": "蛇六青",
+            "fire_slots": "初支",
+            "fire_count": 3,
+            "direct_fire": 1,
+            "fire_triad": false,
+            "tail_wood_feeds_first": true
+          }
+        },
+        "寅子戌": {
+          "丑": {
+            "seat": "卯",
+            "over_stem": false,
+            "marks": "蛇后玄",
+            "fire_slots": "支",
+            "fire_count": 2,
+            "direct_fire": 0,
+            "fire_triad": false,
+            "tail_wood_feeds_first": false
+          },
+          "未": {
+            "seat": "酉",
+            "over_stem": false,
+            "marks": "青白玄",
+            "fire_slots": "支",
+            "fire_count": 1,
+            "direct_fire": 0,
+            "fire_triad": false,
+            "tail_wood_feeds_first": false
+          }
+        }
+      }
+    },
+    "庚午4": {
+      "delta": 9,
+      "wu_seat": "酉",
+      "lessons": [
+        "巳庚",
+        "寅巳",
+        "卯午",
+        "子卯"
+      ],
+      "readings": {
+        "K": "巳寅亥",
+        "T": "□□□",
+        "D": "巳寅亥",
+        "F": "巳寅亥",
+        "S": "巳寅亥",
+        "Y": "巳寅亥"
+      },
+      "depths": {
+        "巳": 4
+      },
+      "variants": {
+        "巳寅亥": {
+          "丑": {
+            "seat": "辰",
+            "over_stem": false,
+            "marks": "勾蛇阴",
+            "fire_slots": "初支",
+            "fire_count": 3,
+            "direct_fire": 1,
+            "fire_triad": false,
+            "tail_wood_feeds_first": false
+          },
+          "未": {
+            "seat": "戌",
+            "over_stem": false,
+            "marks": "朱青常",
+            "fire_slots": "初支",
+            "fire_count": 3,
+            "direct_fire": 1,
+            "fire_triad": false,
+            "tail_wood_feeds_first": false
+          }
+        }
+      }
+    },
+    "庚午5": {
+      "delta": 8,
+      "wu_seat": "戌",
+      "lessons": [
+        "辰庚",
+        "子辰",
+        "寅午",
+        "戌寅"
+      ],
+      "readings": {
+        "K": "戌午寅",
+        "T": "戌午寅",
+        "D": "戌午寅",
+        "F": "戌午寅",
+        "S": "子申辰",
+        "Y": "子申辰"
+      },
+      "depths": {
+        "子": 5,
+        "戌": 4
+      },
+      "variants": {
+        "子申辰": {
+          "丑": {
+            "seat": "巳",
+            "over_stem": false,
+            "marks": "蛇青玄",
+            "fire_slots": "支",
+            "fire_count": 2,
+            "direct_fire": 0,
+            "fire_triad": false,
+            "tail_wood_feeds_first": false
+          },
+          "未": {
+            "seat": "亥",
+            "over_stem": false,
+            "marks": "青蛇玄",
+            "fire_slots": "支",
+            "fire_count": 2,
+            "direct_fire": 0,
+            "fire_triad": false,
+            "tail_wood_feeds_first": false
+          }
+        },
+        "戌午寅": {
+          "丑": {
+            "seat": "巳",
+            "over_stem": false,
+            "marks": "六白后",
+            "fire_slots": "中支",
+            "fire_count": 2,
+            "direct_fire": 1,
+            "fire_triad": true,
+            "tail_wood_feeds_first": false
+          },
+          "未": {
+            "seat": "亥",
+            "over_stem": false,
+            "marks": "六后白",
+            "fire_slots": "中支",
+            "fire_count": 2,
+            "direct_fire": 1,
+            "fire_triad": true,
+            "tail_wood_feeds_first": false
+          }
+        }
+      }
+    },
+    "庚午6": {
+      "delta": 7,
+      "wu_seat": "亥",
+      "lessons": [
+        "卯庚",
+        "戌卯",
+        "丑午",
+        "申丑"
+      ],
+      "readings": {
+        "K": "戌巳子",
+        "T": "□□□",
+        "D": "戌巳子",
+        "F": "戌巳子",
+        "S": "戌巳子",
+        "Y": "戌巳子"
+      },
+      "depths": {
+        "戌": 2
+      },
+      "variants": {
+        "戌巳子": {
+          "丑": {
+            "seat": "午",
+            "over_stem": false,
+            "marks": "六常蛇",
+            "fire_slots": "中支",
+            "fire_count": 3,
+            "direct_fire": 1,
+            "fire_triad": false,
+            "tail_wood_feeds_first": false
+          },
+          "未": {
+            "seat": "子",
+            "over_stem": false,
+            "marks": "六阴青",
+            "fire_slots": "中支",
+            "fire_count": 2,
+            "direct_fire": 1,
+            "fire_triad": false,
+            "tail_wood_feeds_first": false
+          }
+        }
+      }
+    },
+    "庚午7": {
+      "delta": 6,
+      "wu_seat": "子",
+      "lessons": [
+        "寅庚",
+        "申寅",
+        "子午",
+        "午子"
+      ],
+      "readings": {
+        "K": "寅申寅",
+        "T": "寅申寅",
+        "D": "寅申寅",
+        "F": "寅申寅",
+        "S": "寅申寅",
+        "Y": "寅申寅"
+      },
+      "depths": {
+        "寅": 4,
+        "午": 2
+      },
+      "variants": {
+        "寅申寅": {
+          "丑": {
+            "seat": "未",
+            "over_stem": false,
+            "marks": "后青后",
+            "fire_slots": "支",
+            "fire_count": 1,
+            "direct_fire": 0,
+            "fire_triad": false,
+            "tail_wood_feeds_first": false
+          },
+          "未": {
+            "seat": "丑",
+            "over_stem": false,
+            "marks": "白蛇白",
+            "fire_slots": "支",
+            "fire_count": 2,
+            "direct_fire": 0,
+            "fire_triad": false,
+            "tail_wood_feeds_first": false
+          }
+        }
+      }
+    },
+    "庚午8": {
+      "delta": 5,
+      "wu_seat": "丑",
+      "lessons": [
+        "丑庚",
+        "午丑",
+        "亥午",
+        "辰亥"
+      ],
+      "readings": {
+        "K": "辰酉寅",
+        "T": "辰酉寅",
+        "D": "辰酉寅",
+        "F": "辰酉寅",
+        "S": "辰酉寅",
+        "Y": "辰酉寅"
+      },
+      "depths": {
+        "辰": 4
+      },
+      "variants": {
+        "辰酉寅": {
+          "丑": {
+            "seat": "申",
+            "over_stem": true,
+            "marks": "玄勾后",
+            "fire_slots": "支",
+            "fire_count": 1,
+            "direct_fire": 0,
+            "fire_triad": false,
+            "tail_wood_feeds_first": false
+          },
+          "未": {
+            "seat": "寅",
+            "over_stem": false,
+            "marks": "玄朱白",
+            "fire_slots": "支",
+            "fire_count": 2,
+            "direct_fire": 0,
+            "fire_triad": false,
+            "tail_wood_feeds_first": false
+          }
+        }
+      }
+    },
+    "庚午9": {
+      "delta": 4,
+      "wu_seat": "寅",
+      "lessons": [
+        "子庚",
+        "辰子",
+        "戌午",
+        "寅戌"
+      ],
+      "readings": {
+        "K": "辰申子",
+        "T": "辰申子",
+        "D": "辰申子",
+        "F": "辰申子",
+        "S": "辰申子",
+        "Y": "辰申子"
+      },
+      "depths": {
+        "辰": 2,
+        "寅": 2
+      },
+      "variants": {
+        "辰申子": {
+          "丑": {
+            "seat": "酉",
+            "over_stem": false,
+            "marks": "玄青蛇",
+            "fire_slots": "支",
+            "fire_count": 2,
+            "direct_fire": 0,
+            "fire_triad": false,
+            "tail_wood_feeds_first": false
+          },
+          "未": {
+            "seat": "卯",
+            "over_stem": false,
+            "marks": "玄蛇青",
+            "fire_slots": "支",
+            "fire_count": 2,
+            "direct_fire": 0,
+            "fire_triad": false,
+            "tail_wood_feeds_first": false
+          }
+        }
+      }
+    },
+    "庚午10": {
+      "delta": 3,
+      "wu_seat": "卯",
+      "lessons": [
+        "亥庚",
+        "寅亥",
+        "酉午",
+        "子酉"
+      ],
+      "readings": {
+        "K": "酉子卯",
+        "T": "酉子卯",
+        "D": "酉子卯",
+        "F": "酉子卯",
+        "S": "酉子卯",
+        "Y": "酉子卯"
+      },
+      "depths": {
+        "酉": 2
+      },
+      "variants": {
+        "酉子卯": {
+          "丑": {
+            "seat": "戌",
+            "over_stem": false,
+            "marks": "勾蛇阴",
+            "fire_slots": "支",
+            "fire_count": 2,
+            "direct_fire": 0,
+            "fire_triad": false,
+            "tail_wood_feeds_first": false
+          },
+          "未": {
+            "seat": "辰",
+            "over_stem": false,
+            "marks": "朱青常",
+            "fire_slots": "支",
+            "fire_count": 2,
+            "direct_fire": 0,
+            "fire_triad": false,
+            "tail_wood_feeds_first": false
+          }
+        }
+      }
+    },
+    "庚午11": {
+      "delta": 2,
+      "wu_seat": "辰",
+      "lessons": [
+        "戌庚",
+        "子戌",
+        "申午",
+        "戌申"
+      ],
+      "readings": {
+        "K": "申戌子",
+        "T": "申戌子",
+        "D": "申戌子",
+        "F": "申戌子",
+        "S": "申戌子",
+        "Y": "申戌子"
+      },
+      "depths": {
+        "子": 1,
+        "申": 2
+      },
+      "variants": {
+        "申戌子": {
+          "丑": {
+            "seat": "亥",
+            "over_stem": false,
+            "marks": "白玄后",
+            "fire_slots": "支",
+            "fire_count": 1,
+            "direct_fire": 0,
+            "fire_triad": false,
+            "tail_wood_feeds_first": false
+          },
+          "未": {
+            "seat": "巳",
+            "over_stem": false,
+            "marks": "后玄白",
+            "fire_slots": "支",
+            "fire_count": 1,
+            "direct_fire": 0,
+            "fire_triad": false,
+            "tail_wood_feeds_first": false
+          }
+        }
+      }
+    },
+    "庚午12": {
+      "delta": 1,
+      "wu_seat": "巳",
+      "lessons": [
+        "酉庚",
+        "戌酉",
+        "未午",
+        "申未"
+      ],
+      "readings": {
+        "K": "戌未酉",
+        "T": "戌未酉",
+        "D": "戌未酉",
+        "F": "戌未酉",
+        "S": "戌未酉",
+        "Y": "戌未酉"
+      },
+      "depths": {},
+      "variants": {
+        "戌未酉": {
+          "丑": {
+            "seat": "子",
+            "over_stem": false,
+            "marks": "玄空常",
+            "fire_slots": "支",
+            "fire_count": 1,
+            "direct_fire": 0,
+            "fire_triad": false,
+            "tail_wood_feeds_first": false
+          },
+          "未": {
+            "seat": "午",
+            "over_stem": false,
+            "marks": "玄贵阴",
+            "fire_slots": "支",
+            "fire_count": 1,
+            "direct_fire": 0,
+            "fire_triad": false,
+            "tail_wood_feeds_first": false
+          }
+        }
+      }
+    }
+  }
+}
