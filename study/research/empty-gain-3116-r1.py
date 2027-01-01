@@ -11,8 +11,16 @@ R=A['R']
 CASES='丙午4 壬午4 癸未6 戊子12 癸未5 乙巳2 甲戌12 甲寅12'.split()
 
 
-def row(k,xy,word):
+def flags(k,word):
+    # Preserve a void seat even if the upper branch itself is void (1 + 2 = 3).
     raw=R['voids'](k,word)
+    v=raw['void']
+    raw['mask']=''.join(str(int(a in v)+2*int(b in v)) for a,b in zip(word,raw['seats']))
+    return raw
+
+
+def row(k,xy,word):
+    raw=flags(k,word)
     raw.update(xy=xy,relation=[S['relations'](x,k[0]) for x in word],
                generals=T['D']['A']['gods'](k,word),
                seated=[S['relations'](a,b) for a,b in zip(raw['seats'],word)],

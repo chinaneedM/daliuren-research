@@ -15,7 +15,7 @@ def audit():
         g=k[0]
         x,y=xy
         if S['relations'](x,g)=='克' and S['relations'](y,x)=='克':
-            cases[k]=dict(xy=xy,void=v,mask=E['R']['voids'](k,xy)['mask'],
+            cases[k]=dict(xy=xy,void=v,mask=E['flags'](k,xy)['mask'],
                           output=S['relations'](g,y)=='生',same=(S['ST'].index(g)-Z.index(y))%2==0,
                           seat_stage=S['stage'](y,k[1]),gods=E['T']['D']['A']['gods'](k,xy))
     ding=E['probe'](['丁'+b+'12' for b in '丑卯巳未酉亥']+['己丑5','壬辰2','甲戌6','乙丑8'])

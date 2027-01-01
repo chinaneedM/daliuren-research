@@ -53,3 +53,15 @@ class Canopy(unittest.TestCase):
         for k,r in js['clues'].items():
             row=self.y.get(k) or self.x['cases'][k]
             self.assertEqual(r['chains'],{s['word']:s['mask'] for s in row['words'].values()})
+
+    def test_both_void(self):
+        self.assertEqual(self.x['cases']['戊子12']['tops']['mask'],'1300')
+        self.assertEqual(self.x['cases']['乙巳2']['words']['D']['mask'],'132')
+        self.assertEqual(self.y['壬寅1']['words']['S']['mask'],'003')
+        # All branches and seats over the complete domain, independent of the legacy priority code.
+        for k,xy,v in X['S']['plates']():
+            z='子丑寅卯辰巳午未申酉戌亥'
+            d=int(k[2:])-1
+            mask=X['flags'](k,z)['mask']
+            for a,b,m in zip(z,z[d:]+z[:d],mask):
+                self.assertEqual((int(m)&1!=0,int(m)&2!=0),(a in v,b in v))

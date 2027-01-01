@@ -57,3 +57,4 @@ class Stipend(unittest.TestCase):
         self.assertEqual({k for k,v in r.items() if v['seat_stage']=='墓'},{'甲戌6','己丑5','己丑6','丙辰7'})
         self.assertEqual({k for k,v in self.w['ding'].items() if v['words']['S']['word']=='申酉戌'},
                          {'丁巳12','丁丑12','丁未12','丁亥12'})
+        self.assertEqual(self.w['ding']['丁丑12']['words']['S']['mask'],'132')
