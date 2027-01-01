@@ -1,0 +1,6792 @@
+{
+  "甲子2子亥戌": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": -1,
+    "flags": {
+      "word": "子亥戌",
+      "void": "戌亥",
+      "seats": "丑子亥",
+      "mask": "013"
+    },
+    "sky": true,
+    "ground": true,
+    "empty": true,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "丑",
+          "seat": "寅",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "未",
+          "seat": "申",
+          "direction": -1,
+          "agree": true
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "丑",
+          "seat": "寅",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "未",
+          "seat": "申",
+          "direction": -1,
+          "agree": true
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "未",
+          "seat": "申",
+          "direction": -1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "丑",
+          "seat": "寅",
+          "direction": 1,
+          "agree": false
+        }
+      }
+    }
+  },
+  "甲子12辰巳午": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": 1,
+    "flags": {
+      "word": "辰巳午",
+      "void": "戌亥",
+      "seats": "卯辰巳",
+      "mask": "000"
+    },
+    "sky": false,
+    "ground": false,
+    "empty": false,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "丑",
+          "seat": "子",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "未",
+          "seat": "午",
+          "direction": -1,
+          "agree": false
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "丑",
+          "seat": "子",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "未",
+          "seat": "午",
+          "direction": -1,
+          "agree": false
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "未",
+          "seat": "午",
+          "direction": -1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "丑",
+          "seat": "子",
+          "direction": 1,
+          "agree": true
+        }
+      }
+    }
+  },
+  "乙丑2子亥戌": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": -1,
+    "flags": {
+      "word": "子亥戌",
+      "void": "戌亥",
+      "seats": "丑子亥",
+      "mask": "013"
+    },
+    "sky": true,
+    "ground": true,
+    "empty": true,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "子",
+          "seat": "丑",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "申",
+          "seat": "酉",
+          "direction": -1,
+          "agree": true
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "子",
+          "seat": "丑",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "申",
+          "seat": "酉",
+          "direction": -1,
+          "agree": true
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "申",
+          "seat": "酉",
+          "direction": -1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "子",
+          "seat": "丑",
+          "direction": 1,
+          "agree": false
+        }
+      }
+    }
+  },
+  "乙丑12寅卯辰": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": 1,
+    "flags": {
+      "word": "寅卯辰",
+      "void": "戌亥",
+      "seats": "丑寅卯",
+      "mask": "000"
+    },
+    "sky": false,
+    "ground": false,
+    "empty": false,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "子",
+          "seat": "亥",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "申",
+          "seat": "未",
+          "direction": -1,
+          "agree": false
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "子",
+          "seat": "亥",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "申",
+          "seat": "未",
+          "direction": -1,
+          "agree": false
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "申",
+          "seat": "未",
+          "direction": -1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "子",
+          "seat": "亥",
+          "direction": 1,
+          "agree": true
+        }
+      }
+    }
+  },
+  "丙寅2子亥戌": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": -1,
+    "flags": {
+      "word": "子亥戌",
+      "void": "戌亥",
+      "seats": "丑子亥",
+      "mask": "013"
+    },
+    "sky": true,
+    "ground": true,
+    "empty": true,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "亥",
+          "seat": "子",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "酉",
+          "seat": "戌",
+          "direction": -1,
+          "agree": true
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "亥",
+          "seat": "子",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "酉",
+          "seat": "戌",
+          "direction": -1,
+          "agree": true
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "酉",
+          "seat": "戌",
+          "direction": -1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "亥",
+          "seat": "子",
+          "direction": 1,
+          "agree": false
+        }
+      }
+    }
+  },
+  "丙寅12辰巳午": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": 1,
+    "flags": {
+      "word": "辰巳午",
+      "void": "戌亥",
+      "seats": "卯辰巳",
+      "mask": "000"
+    },
+    "sky": false,
+    "ground": false,
+    "empty": false,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "亥",
+          "seat": "戌",
+          "direction": -1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "酉",
+          "seat": "申",
+          "direction": -1,
+          "agree": false
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "亥",
+          "seat": "戌",
+          "direction": -1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "酉",
+          "seat": "申",
+          "direction": -1,
+          "agree": false
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "酉",
+          "seat": "申",
+          "direction": -1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "亥",
+          "seat": "戌",
+          "direction": -1,
+          "agree": false
+        }
+      }
+    }
+  },
+  "丁卯2丑子亥": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": -1,
+    "flags": {
+      "word": "丑子亥",
+      "void": "戌亥",
+      "seats": "寅丑子",
+      "mask": "001"
+    },
+    "sky": true,
+    "ground": false,
+    "empty": true,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "亥",
+          "seat": "子",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "酉",
+          "seat": "戌",
+          "direction": -1,
+          "agree": true
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "酉",
+          "seat": "戌",
+          "direction": -1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "亥",
+          "seat": "子",
+          "direction": 1,
+          "agree": false
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "亥",
+          "seat": "子",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "酉",
+          "seat": "戌",
+          "direction": -1,
+          "agree": true
+        }
+      }
+    }
+  },
+  "丁卯12辰巳午": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": 1,
+    "flags": {
+      "word": "辰巳午",
+      "void": "戌亥",
+      "seats": "卯辰巳",
+      "mask": "000"
+    },
+    "sky": false,
+    "ground": false,
+    "empty": false,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "亥",
+          "seat": "戌",
+          "direction": -1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "酉",
+          "seat": "申",
+          "direction": -1,
+          "agree": false
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "酉",
+          "seat": "申",
+          "direction": -1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "亥",
+          "seat": "戌",
+          "direction": -1,
+          "agree": false
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "亥",
+          "seat": "戌",
+          "direction": -1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "酉",
+          "seat": "申",
+          "direction": -1,
+          "agree": false
+        }
+      }
+    }
+  },
+  "戊辰2卯寅丑": {
+    "tables": [
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": -1,
+    "flags": {
+      "word": "卯寅丑",
+      "void": "戌亥",
+      "seats": "辰卯寅",
+      "mask": "000"
+    },
+    "sky": false,
+    "ground": false,
+    "empty": false,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "丑",
+          "seat": "寅",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "未",
+          "seat": "申",
+          "direction": -1,
+          "agree": true
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "丑",
+          "seat": "寅",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "未",
+          "seat": "申",
+          "direction": -1,
+          "agree": true
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "丑",
+          "seat": "寅",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "未",
+          "seat": "申",
+          "direction": -1,
+          "agree": true
+        }
+      }
+    }
+  },
+  "己巳2卯寅丑": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": -1,
+    "flags": {
+      "word": "卯寅丑",
+      "void": "戌亥",
+      "seats": "辰卯寅",
+      "mask": "000"
+    },
+    "sky": false,
+    "ground": false,
+    "empty": false,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "子",
+          "seat": "丑",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "申",
+          "seat": "酉",
+          "direction": -1,
+          "agree": true
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "申",
+          "seat": "酉",
+          "direction": -1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "子",
+          "seat": "丑",
+          "direction": 1,
+          "agree": false
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "子",
+          "seat": "丑",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "申",
+          "seat": "酉",
+          "direction": -1,
+          "agree": true
+        }
+      }
+    }
+  },
+  "庚午2午巳辰": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": -1,
+    "flags": {
+      "word": "午巳辰",
+      "void": "戌亥",
+      "seats": "未午巳",
+      "mask": "000"
+    },
+    "sky": false,
+    "ground": false,
+    "empty": false,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "丑",
+          "seat": "寅",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "未",
+          "seat": "申",
+          "direction": -1,
+          "agree": true
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "未",
+          "seat": "申",
+          "direction": -1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "丑",
+          "seat": "寅",
+          "direction": 1,
+          "agree": false
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "丑",
+          "seat": "寅",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "未",
+          "seat": "申",
+          "direction": -1,
+          "agree": true
+        }
+      }
+    }
+  },
+  "辛未2巳辰卯": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": -1,
+    "flags": {
+      "word": "巳辰卯",
+      "void": "戌亥",
+      "seats": "午巳辰",
+      "mask": "000"
+    },
+    "sky": false,
+    "ground": false,
+    "empty": false,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "午",
+          "seat": "未",
+          "direction": -1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "寅",
+          "seat": "卯",
+          "direction": 1,
+          "agree": false
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "午",
+          "seat": "未",
+          "direction": -1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "寅",
+          "seat": "卯",
+          "direction": 1,
+          "agree": false
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "寅",
+          "seat": "卯",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "午",
+          "seat": "未",
+          "direction": -1,
+          "agree": true
+        }
+      }
+    }
+  },
+  "壬申2戌酉申": {
+    "tables": [
+      "K",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": -1,
+    "flags": {
+      "word": "戌酉申",
+      "void": "戌亥",
+      "seats": "亥戌酉",
+      "mask": "320"
+    },
+    "sky": true,
+    "ground": true,
+    "empty": true,
+    "initial": true,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "巳",
+          "seat": "午",
+          "direction": -1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "卯",
+          "seat": "辰",
+          "direction": 1,
+          "agree": false
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "巳",
+          "seat": "午",
+          "direction": -1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "卯",
+          "seat": "辰",
+          "direction": 1,
+          "agree": false
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "卯",
+          "seat": "辰",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "巳",
+          "seat": "午",
+          "direction": -1,
+          "agree": true
+        }
+      }
+    }
+  },
+  "壬申12丑寅卯": {
+    "tables": [
+      "K",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": 1,
+    "flags": {
+      "word": "丑寅卯",
+      "void": "戌亥",
+      "seats": "子丑寅",
+      "mask": "000"
+    },
+    "sky": false,
+    "ground": false,
+    "empty": false,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "巳",
+          "seat": "辰",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "卯",
+          "seat": "寅",
+          "direction": 1,
+          "agree": true
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "巳",
+          "seat": "辰",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "卯",
+          "seat": "寅",
+          "direction": 1,
+          "agree": true
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "卯",
+          "seat": "寅",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "巳",
+          "seat": "辰",
+          "direction": 1,
+          "agree": true
+        }
+      }
+    }
+  },
+  "癸酉2未午巳": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": -1,
+    "flags": {
+      "word": "未午巳",
+      "void": "戌亥",
+      "seats": "申未午",
+      "mask": "000"
+    },
+    "sky": false,
+    "ground": false,
+    "empty": false,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "巳",
+          "seat": "午",
+          "direction": -1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "卯",
+          "seat": "辰",
+          "direction": 1,
+          "agree": false
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "卯",
+          "seat": "辰",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "巳",
+          "seat": "午",
+          "direction": -1,
+          "agree": true
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "巳",
+          "seat": "午",
+          "direction": -1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "卯",
+          "seat": "辰",
+          "direction": 1,
+          "agree": false
+        }
+      }
+    }
+  },
+  "癸酉12亥子丑": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": 1,
+    "flags": {
+      "word": "亥子丑",
+      "void": "戌亥",
+      "seats": "戌亥子",
+      "mask": "320"
+    },
+    "sky": true,
+    "ground": true,
+    "empty": true,
+    "initial": true,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "巳",
+          "seat": "辰",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "卯",
+          "seat": "寅",
+          "direction": 1,
+          "agree": true
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "卯",
+          "seat": "寅",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "巳",
+          "seat": "辰",
+          "direction": 1,
+          "agree": true
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "巳",
+          "seat": "辰",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "卯",
+          "seat": "寅",
+          "direction": 1,
+          "agree": true
+        }
+      }
+    }
+  },
+  "甲戌2子亥戌": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": -1,
+    "flags": {
+      "word": "子亥戌",
+      "void": "申酉",
+      "seats": "丑子亥",
+      "mask": "000"
+    },
+    "sky": false,
+    "ground": false,
+    "empty": false,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "丑",
+          "seat": "寅",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "未",
+          "seat": "申",
+          "direction": -1,
+          "agree": true
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "丑",
+          "seat": "寅",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "未",
+          "seat": "申",
+          "direction": -1,
+          "agree": true
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "未",
+          "seat": "申",
+          "direction": -1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "丑",
+          "seat": "寅",
+          "direction": 1,
+          "agree": false
+        }
+      }
+    }
+  },
+  "甲戌12辰巳午": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": 1,
+    "flags": {
+      "word": "辰巳午",
+      "void": "申酉",
+      "seats": "卯辰巳",
+      "mask": "000"
+    },
+    "sky": false,
+    "ground": false,
+    "empty": false,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "丑",
+          "seat": "子",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "未",
+          "seat": "午",
+          "direction": -1,
+          "agree": false
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "丑",
+          "seat": "子",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "未",
+          "seat": "午",
+          "direction": -1,
+          "agree": false
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "未",
+          "seat": "午",
+          "direction": -1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "丑",
+          "seat": "子",
+          "direction": 1,
+          "agree": true
+        }
+      }
+    }
+  },
+  "乙亥2戌酉申": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": -1,
+    "flags": {
+      "word": "戌酉申",
+      "void": "申酉",
+      "seats": "亥戌酉",
+      "mask": "013"
+    },
+    "sky": true,
+    "ground": true,
+    "empty": true,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "子",
+          "seat": "丑",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "申",
+          "seat": "酉",
+          "direction": -1,
+          "agree": true
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "子",
+          "seat": "丑",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "申",
+          "seat": "酉",
+          "direction": -1,
+          "agree": true
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "申",
+          "seat": "酉",
+          "direction": -1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "子",
+          "seat": "丑",
+          "direction": 1,
+          "agree": false
+        }
+      }
+    }
+  },
+  "乙亥12丑寅卯": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": 1,
+    "flags": {
+      "word": "丑寅卯",
+      "void": "申酉",
+      "seats": "子丑寅",
+      "mask": "000"
+    },
+    "sky": false,
+    "ground": false,
+    "empty": false,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "子",
+          "seat": "亥",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "申",
+          "seat": "未",
+          "direction": -1,
+          "agree": false
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "子",
+          "seat": "亥",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "申",
+          "seat": "未",
+          "direction": -1,
+          "agree": false
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "申",
+          "seat": "未",
+          "direction": -1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "子",
+          "seat": "亥",
+          "direction": 1,
+          "agree": true
+        }
+      }
+    }
+  },
+  "丙子2戌酉申": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": -1,
+    "flags": {
+      "word": "戌酉申",
+      "void": "申酉",
+      "seats": "亥戌酉",
+      "mask": "013"
+    },
+    "sky": true,
+    "ground": true,
+    "empty": true,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "亥",
+          "seat": "子",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "酉",
+          "seat": "戌",
+          "direction": -1,
+          "agree": true
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "亥",
+          "seat": "子",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "酉",
+          "seat": "戌",
+          "direction": -1,
+          "agree": true
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "酉",
+          "seat": "戌",
+          "direction": -1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "亥",
+          "seat": "子",
+          "direction": 1,
+          "agree": false
+        }
+      }
+    }
+  },
+  "丙子12寅卯辰": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": 1,
+    "flags": {
+      "word": "寅卯辰",
+      "void": "申酉",
+      "seats": "丑寅卯",
+      "mask": "000"
+    },
+    "sky": false,
+    "ground": false,
+    "empty": false,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "亥",
+          "seat": "戌",
+          "direction": -1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "酉",
+          "seat": "申",
+          "direction": -1,
+          "agree": false
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "亥",
+          "seat": "戌",
+          "direction": -1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "酉",
+          "seat": "申",
+          "direction": -1,
+          "agree": false
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "酉",
+          "seat": "申",
+          "direction": -1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "亥",
+          "seat": "戌",
+          "direction": -1,
+          "agree": false
+        }
+      }
+    }
+  },
+  "丁丑2子亥戌": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": -1,
+    "flags": {
+      "word": "子亥戌",
+      "void": "申酉",
+      "seats": "丑子亥",
+      "mask": "000"
+    },
+    "sky": false,
+    "ground": false,
+    "empty": false,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "亥",
+          "seat": "子",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "酉",
+          "seat": "戌",
+          "direction": -1,
+          "agree": true
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "酉",
+          "seat": "戌",
+          "direction": -1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "亥",
+          "seat": "子",
+          "direction": 1,
+          "agree": false
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "亥",
+          "seat": "子",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "酉",
+          "seat": "戌",
+          "direction": -1,
+          "agree": true
+        }
+      }
+    }
+  },
+  "丁丑12申酉戌": {
+    "tables": [
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": 1,
+    "flags": {
+      "word": "申酉戌",
+      "void": "申酉",
+      "seats": "未申酉",
+      "mask": "132"
+    },
+    "sky": true,
+    "ground": true,
+    "empty": true,
+    "initial": true,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "亥",
+          "seat": "戌",
+          "direction": -1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "酉",
+          "seat": "申",
+          "direction": -1,
+          "agree": false
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "酉",
+          "seat": "申",
+          "direction": -1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "亥",
+          "seat": "戌",
+          "direction": -1,
+          "agree": false
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "亥",
+          "seat": "戌",
+          "direction": -1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "酉",
+          "seat": "申",
+          "direction": -1,
+          "agree": false
+        }
+      }
+    }
+  },
+  "戊寅2子亥戌": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": -1,
+    "flags": {
+      "word": "子亥戌",
+      "void": "申酉",
+      "seats": "丑子亥",
+      "mask": "000"
+    },
+    "sky": false,
+    "ground": false,
+    "empty": false,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "丑",
+          "seat": "寅",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "未",
+          "seat": "申",
+          "direction": -1,
+          "agree": true
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "丑",
+          "seat": "寅",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "未",
+          "seat": "申",
+          "direction": -1,
+          "agree": true
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "丑",
+          "seat": "寅",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "未",
+          "seat": "申",
+          "direction": -1,
+          "agree": true
+        }
+      }
+    }
+  },
+  "戊寅12辰巳午": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": 1,
+    "flags": {
+      "word": "辰巳午",
+      "void": "申酉",
+      "seats": "卯辰巳",
+      "mask": "000"
+    },
+    "sky": false,
+    "ground": false,
+    "empty": false,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "丑",
+          "seat": "子",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "未",
+          "seat": "午",
+          "direction": -1,
+          "agree": false
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "丑",
+          "seat": "子",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "未",
+          "seat": "午",
+          "direction": -1,
+          "agree": false
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "丑",
+          "seat": "子",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "未",
+          "seat": "午",
+          "direction": -1,
+          "agree": false
+        }
+      }
+    }
+  },
+  "己卯2丑子亥": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": -1,
+    "flags": {
+      "word": "丑子亥",
+      "void": "申酉",
+      "seats": "寅丑子",
+      "mask": "000"
+    },
+    "sky": false,
+    "ground": false,
+    "empty": false,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "子",
+          "seat": "丑",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "申",
+          "seat": "酉",
+          "direction": -1,
+          "agree": true
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "申",
+          "seat": "酉",
+          "direction": -1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "子",
+          "seat": "丑",
+          "direction": 1,
+          "agree": false
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "子",
+          "seat": "丑",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "申",
+          "seat": "酉",
+          "direction": -1,
+          "agree": true
+        }
+      }
+    }
+  },
+  "己卯12辰巳午": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": 1,
+    "flags": {
+      "word": "辰巳午",
+      "void": "申酉",
+      "seats": "卯辰巳",
+      "mask": "000"
+    },
+    "sky": false,
+    "ground": false,
+    "empty": false,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "子",
+          "seat": "亥",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "申",
+          "seat": "未",
+          "direction": -1,
+          "agree": false
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "申",
+          "seat": "未",
+          "direction": -1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "子",
+          "seat": "亥",
+          "direction": 1,
+          "agree": true
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "子",
+          "seat": "亥",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "申",
+          "seat": "未",
+          "direction": -1,
+          "agree": false
+        }
+      }
+    }
+  },
+  "庚辰2卯寅丑": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": -1,
+    "flags": {
+      "word": "卯寅丑",
+      "void": "申酉",
+      "seats": "辰卯寅",
+      "mask": "000"
+    },
+    "sky": false,
+    "ground": false,
+    "empty": false,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "丑",
+          "seat": "寅",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "未",
+          "seat": "申",
+          "direction": -1,
+          "agree": true
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "未",
+          "seat": "申",
+          "direction": -1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "丑",
+          "seat": "寅",
+          "direction": 1,
+          "agree": false
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "丑",
+          "seat": "寅",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "未",
+          "seat": "申",
+          "direction": -1,
+          "agree": true
+        }
+      }
+    }
+  },
+  "庚辰12午未申": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": 1,
+    "flags": {
+      "word": "午未申",
+      "void": "申酉",
+      "seats": "巳午未",
+      "mask": "001"
+    },
+    "sky": true,
+    "ground": false,
+    "empty": true,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "丑",
+          "seat": "子",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "未",
+          "seat": "午",
+          "direction": -1,
+          "agree": false
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "未",
+          "seat": "午",
+          "direction": -1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "丑",
+          "seat": "子",
+          "direction": 1,
+          "agree": true
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "丑",
+          "seat": "子",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "未",
+          "seat": "午",
+          "direction": -1,
+          "agree": false
+        }
+      }
+    }
+  },
+  "辛巳2卯寅丑": {
+    "tables": [
+      "K",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": -1,
+    "flags": {
+      "word": "卯寅丑",
+      "void": "申酉",
+      "seats": "辰卯寅",
+      "mask": "000"
+    },
+    "sky": false,
+    "ground": false,
+    "empty": false,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "午",
+          "seat": "未",
+          "direction": -1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "寅",
+          "seat": "卯",
+          "direction": 1,
+          "agree": false
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "午",
+          "seat": "未",
+          "direction": -1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "寅",
+          "seat": "卯",
+          "direction": 1,
+          "agree": false
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "寅",
+          "seat": "卯",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "午",
+          "seat": "未",
+          "direction": -1,
+          "agree": true
+        }
+      }
+    }
+  },
+  "辛巳12午未申": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": 1,
+    "flags": {
+      "word": "午未申",
+      "void": "申酉",
+      "seats": "巳午未",
+      "mask": "001"
+    },
+    "sky": true,
+    "ground": false,
+    "empty": true,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "午",
+          "seat": "巳",
+          "direction": -1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "寅",
+          "seat": "丑",
+          "direction": 1,
+          "agree": true
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "午",
+          "seat": "巳",
+          "direction": -1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "寅",
+          "seat": "丑",
+          "direction": 1,
+          "agree": true
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "寅",
+          "seat": "丑",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "午",
+          "seat": "巳",
+          "direction": -1,
+          "agree": false
+        }
+      }
+    }
+  },
+  "壬午2戌酉申": {
+    "tables": [
+      "K",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": -1,
+    "flags": {
+      "word": "戌酉申",
+      "void": "申酉",
+      "seats": "亥戌酉",
+      "mask": "013"
+    },
+    "sky": true,
+    "ground": true,
+    "empty": true,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "巳",
+          "seat": "午",
+          "direction": -1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "卯",
+          "seat": "辰",
+          "direction": 1,
+          "agree": false
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "巳",
+          "seat": "午",
+          "direction": -1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "卯",
+          "seat": "辰",
+          "direction": 1,
+          "agree": false
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "卯",
+          "seat": "辰",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "巳",
+          "seat": "午",
+          "direction": -1,
+          "agree": true
+        }
+      }
+    }
+  },
+  "壬午12丑寅卯": {
+    "tables": [
+      "K",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": 1,
+    "flags": {
+      "word": "丑寅卯",
+      "void": "申酉",
+      "seats": "子丑寅",
+      "mask": "000"
+    },
+    "sky": false,
+    "ground": false,
+    "empty": false,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "巳",
+          "seat": "辰",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "卯",
+          "seat": "寅",
+          "direction": 1,
+          "agree": true
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "巳",
+          "seat": "辰",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "卯",
+          "seat": "寅",
+          "direction": 1,
+          "agree": true
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "卯",
+          "seat": "寅",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "巳",
+          "seat": "辰",
+          "direction": 1,
+          "agree": true
+        }
+      }
+    }
+  },
+  "癸未2巳辰卯": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": -1,
+    "flags": {
+      "word": "巳辰卯",
+      "void": "申酉",
+      "seats": "午巳辰",
+      "mask": "000"
+    },
+    "sky": false,
+    "ground": false,
+    "empty": false,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "巳",
+          "seat": "午",
+          "direction": -1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "卯",
+          "seat": "辰",
+          "direction": 1,
+          "agree": false
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "卯",
+          "seat": "辰",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "巳",
+          "seat": "午",
+          "direction": -1,
+          "agree": true
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "巳",
+          "seat": "午",
+          "direction": -1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "卯",
+          "seat": "辰",
+          "direction": 1,
+          "agree": false
+        }
+      }
+    }
+  },
+  "甲申2子亥戌": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": -1,
+    "flags": {
+      "word": "子亥戌",
+      "void": "午未",
+      "seats": "丑子亥",
+      "mask": "000"
+    },
+    "sky": false,
+    "ground": false,
+    "empty": false,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "丑",
+          "seat": "寅",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "未",
+          "seat": "申",
+          "direction": -1,
+          "agree": true
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "丑",
+          "seat": "寅",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "未",
+          "seat": "申",
+          "direction": -1,
+          "agree": true
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "未",
+          "seat": "申",
+          "direction": -1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "丑",
+          "seat": "寅",
+          "direction": 1,
+          "agree": false
+        }
+      }
+    }
+  },
+  "甲申12辰巳午": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": 1,
+    "flags": {
+      "word": "辰巳午",
+      "void": "午未",
+      "seats": "卯辰巳",
+      "mask": "001"
+    },
+    "sky": true,
+    "ground": false,
+    "empty": true,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "丑",
+          "seat": "子",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "未",
+          "seat": "午",
+          "direction": -1,
+          "agree": false
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "丑",
+          "seat": "子",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "未",
+          "seat": "午",
+          "direction": -1,
+          "agree": false
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "未",
+          "seat": "午",
+          "direction": -1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "丑",
+          "seat": "子",
+          "direction": 1,
+          "agree": true
+        }
+      }
+    }
+  },
+  "乙酉2申未午": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": -1,
+    "flags": {
+      "word": "申未午",
+      "void": "午未",
+      "seats": "酉申未",
+      "mask": "013"
+    },
+    "sky": true,
+    "ground": true,
+    "empty": true,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "子",
+          "seat": "丑",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "申",
+          "seat": "酉",
+          "direction": -1,
+          "agree": true
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "子",
+          "seat": "丑",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "申",
+          "seat": "酉",
+          "direction": -1,
+          "agree": true
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "申",
+          "seat": "酉",
+          "direction": -1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "子",
+          "seat": "丑",
+          "direction": 1,
+          "agree": false
+        }
+      }
+    }
+  },
+  "乙酉12亥子丑": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": 1,
+    "flags": {
+      "word": "亥子丑",
+      "void": "午未",
+      "seats": "戌亥子",
+      "mask": "000"
+    },
+    "sky": false,
+    "ground": false,
+    "empty": false,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "子",
+          "seat": "亥",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "申",
+          "seat": "未",
+          "direction": -1,
+          "agree": false
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "子",
+          "seat": "亥",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "申",
+          "seat": "未",
+          "direction": -1,
+          "agree": false
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "申",
+          "seat": "未",
+          "direction": -1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "子",
+          "seat": "亥",
+          "direction": 1,
+          "agree": true
+        }
+      }
+    }
+  },
+  "丙戌2卯寅丑": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": -1,
+    "flags": {
+      "word": "卯寅丑",
+      "void": "午未",
+      "seats": "辰卯寅",
+      "mask": "000"
+    },
+    "sky": false,
+    "ground": false,
+    "empty": false,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "亥",
+          "seat": "子",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "酉",
+          "seat": "戌",
+          "direction": -1,
+          "agree": true
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "亥",
+          "seat": "子",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "酉",
+          "seat": "戌",
+          "direction": -1,
+          "agree": true
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "酉",
+          "seat": "戌",
+          "direction": -1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "亥",
+          "seat": "子",
+          "direction": 1,
+          "agree": false
+        }
+      }
+    }
+  },
+  "丙戌12亥子丑": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": 1,
+    "flags": {
+      "word": "亥子丑",
+      "void": "午未",
+      "seats": "戌亥子",
+      "mask": "000"
+    },
+    "sky": false,
+    "ground": false,
+    "empty": false,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "亥",
+          "seat": "戌",
+          "direction": -1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "酉",
+          "seat": "申",
+          "direction": -1,
+          "agree": false
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "亥",
+          "seat": "戌",
+          "direction": -1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "酉",
+          "seat": "申",
+          "direction": -1,
+          "agree": false
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "酉",
+          "seat": "申",
+          "direction": -1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "亥",
+          "seat": "戌",
+          "direction": -1,
+          "agree": false
+        }
+      }
+    }
+  },
+  "丁亥2戌酉申": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": -1,
+    "flags": {
+      "word": "戌酉申",
+      "void": "午未",
+      "seats": "亥戌酉",
+      "mask": "000"
+    },
+    "sky": false,
+    "ground": false,
+    "empty": false,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "亥",
+          "seat": "子",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "酉",
+          "seat": "戌",
+          "direction": -1,
+          "agree": true
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "酉",
+          "seat": "戌",
+          "direction": -1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "亥",
+          "seat": "子",
+          "direction": 1,
+          "agree": false
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "亥",
+          "seat": "子",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "酉",
+          "seat": "戌",
+          "direction": -1,
+          "agree": true
+        }
+      }
+    }
+  },
+  "丁亥12申酉戌": {
+    "tables": [
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": 1,
+    "flags": {
+      "word": "申酉戌",
+      "void": "午未",
+      "seats": "未申酉",
+      "mask": "200"
+    },
+    "sky": false,
+    "ground": true,
+    "empty": true,
+    "initial": true,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "亥",
+          "seat": "戌",
+          "direction": -1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "酉",
+          "seat": "申",
+          "direction": -1,
+          "agree": false
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "酉",
+          "seat": "申",
+          "direction": -1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "亥",
+          "seat": "戌",
+          "direction": -1,
+          "agree": false
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "亥",
+          "seat": "戌",
+          "direction": -1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "酉",
+          "seat": "申",
+          "direction": -1,
+          "agree": false
+        }
+      }
+    }
+  },
+  "戊子2戌酉申": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": -1,
+    "flags": {
+      "word": "戌酉申",
+      "void": "午未",
+      "seats": "亥戌酉",
+      "mask": "000"
+    },
+    "sky": false,
+    "ground": false,
+    "empty": false,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "丑",
+          "seat": "寅",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "未",
+          "seat": "申",
+          "direction": -1,
+          "agree": true
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "丑",
+          "seat": "寅",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "未",
+          "seat": "申",
+          "direction": -1,
+          "agree": true
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "丑",
+          "seat": "寅",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "未",
+          "seat": "申",
+          "direction": -1,
+          "agree": true
+        }
+      }
+    }
+  },
+  "戊子12寅卯辰": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": 1,
+    "flags": {
+      "word": "寅卯辰",
+      "void": "午未",
+      "seats": "丑寅卯",
+      "mask": "000"
+    },
+    "sky": false,
+    "ground": false,
+    "empty": false,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "丑",
+          "seat": "子",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "未",
+          "seat": "午",
+          "direction": -1,
+          "agree": false
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "丑",
+          "seat": "子",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "未",
+          "seat": "午",
+          "direction": -1,
+          "agree": false
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "丑",
+          "seat": "子",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "未",
+          "seat": "午",
+          "direction": -1,
+          "agree": false
+        }
+      }
+    }
+  },
+  "己丑2子亥戌": {
+    "tables": [
+      "K",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": -1,
+    "flags": {
+      "word": "子亥戌",
+      "void": "午未",
+      "seats": "丑子亥",
+      "mask": "000"
+    },
+    "sky": false,
+    "ground": false,
+    "empty": false,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "子",
+          "seat": "丑",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "申",
+          "seat": "酉",
+          "direction": -1,
+          "agree": true
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "申",
+          "seat": "酉",
+          "direction": -1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "子",
+          "seat": "丑",
+          "direction": 1,
+          "agree": false
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "子",
+          "seat": "丑",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "申",
+          "seat": "酉",
+          "direction": -1,
+          "agree": true
+        }
+      }
+    }
+  },
+  "己丑12寅卯辰": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": 1,
+    "flags": {
+      "word": "寅卯辰",
+      "void": "午未",
+      "seats": "丑寅卯",
+      "mask": "000"
+    },
+    "sky": false,
+    "ground": false,
+    "empty": false,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "子",
+          "seat": "亥",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "申",
+          "seat": "未",
+          "direction": -1,
+          "agree": false
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "申",
+          "seat": "未",
+          "direction": -1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "子",
+          "seat": "亥",
+          "direction": 1,
+          "agree": true
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "子",
+          "seat": "亥",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "申",
+          "seat": "未",
+          "direction": -1,
+          "agree": false
+        }
+      }
+    }
+  },
+  "庚寅2子亥戌": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": -1,
+    "flags": {
+      "word": "子亥戌",
+      "void": "午未",
+      "seats": "丑子亥",
+      "mask": "000"
+    },
+    "sky": false,
+    "ground": false,
+    "empty": false,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "丑",
+          "seat": "寅",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "未",
+          "seat": "申",
+          "direction": -1,
+          "agree": true
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "未",
+          "seat": "申",
+          "direction": -1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "丑",
+          "seat": "寅",
+          "direction": 1,
+          "agree": false
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "丑",
+          "seat": "寅",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "未",
+          "seat": "申",
+          "direction": -1,
+          "agree": true
+        }
+      }
+    }
+  },
+  "庚寅12辰巳午": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": 1,
+    "flags": {
+      "word": "辰巳午",
+      "void": "午未",
+      "seats": "卯辰巳",
+      "mask": "001"
+    },
+    "sky": true,
+    "ground": false,
+    "empty": true,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "丑",
+          "seat": "子",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "未",
+          "seat": "午",
+          "direction": -1,
+          "agree": false
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "未",
+          "seat": "午",
+          "direction": -1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "丑",
+          "seat": "子",
+          "direction": 1,
+          "agree": true
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "丑",
+          "seat": "子",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "未",
+          "seat": "午",
+          "direction": -1,
+          "agree": false
+        }
+      }
+    }
+  },
+  "辛卯2丑子亥": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": -1,
+    "flags": {
+      "word": "丑子亥",
+      "void": "午未",
+      "seats": "寅丑子",
+      "mask": "000"
+    },
+    "sky": false,
+    "ground": false,
+    "empty": false,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "午",
+          "seat": "未",
+          "direction": -1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "寅",
+          "seat": "卯",
+          "direction": 1,
+          "agree": false
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "午",
+          "seat": "未",
+          "direction": -1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "寅",
+          "seat": "卯",
+          "direction": 1,
+          "agree": false
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "寅",
+          "seat": "卯",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "午",
+          "seat": "未",
+          "direction": -1,
+          "agree": true
+        }
+      }
+    }
+  },
+  "辛卯12辰巳午": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": 1,
+    "flags": {
+      "word": "辰巳午",
+      "void": "午未",
+      "seats": "卯辰巳",
+      "mask": "001"
+    },
+    "sky": true,
+    "ground": false,
+    "empty": true,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "午",
+          "seat": "巳",
+          "direction": -1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "寅",
+          "seat": "丑",
+          "direction": 1,
+          "agree": true
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "午",
+          "seat": "巳",
+          "direction": -1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "寅",
+          "seat": "丑",
+          "direction": 1,
+          "agree": true
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "寅",
+          "seat": "丑",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "午",
+          "seat": "巳",
+          "direction": -1,
+          "agree": false
+        }
+      }
+    }
+  },
+  "壬辰2戌酉申": {
+    "tables": [
+      "K",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": -1,
+    "flags": {
+      "word": "戌酉申",
+      "void": "午未",
+      "seats": "亥戌酉",
+      "mask": "000"
+    },
+    "sky": false,
+    "ground": false,
+    "empty": false,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "巳",
+          "seat": "午",
+          "direction": -1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "卯",
+          "seat": "辰",
+          "direction": 1,
+          "agree": false
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "巳",
+          "seat": "午",
+          "direction": -1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "卯",
+          "seat": "辰",
+          "direction": 1,
+          "agree": false
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "卯",
+          "seat": "辰",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "巳",
+          "seat": "午",
+          "direction": -1,
+          "agree": true
+        }
+      }
+    }
+  },
+  "壬辰12丑寅卯": {
+    "tables": [
+      "K",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": 1,
+    "flags": {
+      "word": "丑寅卯",
+      "void": "午未",
+      "seats": "子丑寅",
+      "mask": "000"
+    },
+    "sky": false,
+    "ground": false,
+    "empty": false,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "巳",
+          "seat": "辰",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "卯",
+          "seat": "寅",
+          "direction": 1,
+          "agree": true
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "巳",
+          "seat": "辰",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "卯",
+          "seat": "寅",
+          "direction": 1,
+          "agree": true
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "卯",
+          "seat": "寅",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "巳",
+          "seat": "辰",
+          "direction": 1,
+          "agree": true
+        }
+      }
+    }
+  },
+  "癸巳2卯寅丑": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": -1,
+    "flags": {
+      "word": "卯寅丑",
+      "void": "午未",
+      "seats": "辰卯寅",
+      "mask": "000"
+    },
+    "sky": false,
+    "ground": false,
+    "empty": false,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "巳",
+          "seat": "午",
+          "direction": -1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "卯",
+          "seat": "辰",
+          "direction": 1,
+          "agree": false
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "卯",
+          "seat": "辰",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "巳",
+          "seat": "午",
+          "direction": -1,
+          "agree": true
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "巳",
+          "seat": "午",
+          "direction": -1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "卯",
+          "seat": "辰",
+          "direction": 1,
+          "agree": false
+        }
+      }
+    }
+  },
+  "癸巳12未申酉": {
+    "tables": [
+      "K",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": 1,
+    "flags": {
+      "word": "未申酉",
+      "void": "午未",
+      "seats": "午未申",
+      "mask": "320"
+    },
+    "sky": true,
+    "ground": true,
+    "empty": true,
+    "initial": true,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "巳",
+          "seat": "辰",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "卯",
+          "seat": "寅",
+          "direction": 1,
+          "agree": true
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "卯",
+          "seat": "寅",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "巳",
+          "seat": "辰",
+          "direction": 1,
+          "agree": true
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "巳",
+          "seat": "辰",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "卯",
+          "seat": "寅",
+          "direction": 1,
+          "agree": true
+        }
+      }
+    }
+  },
+  "甲午2子亥戌": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": -1,
+    "flags": {
+      "word": "子亥戌",
+      "void": "辰巳",
+      "seats": "丑子亥",
+      "mask": "000"
+    },
+    "sky": false,
+    "ground": false,
+    "empty": false,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "丑",
+          "seat": "寅",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "未",
+          "seat": "申",
+          "direction": -1,
+          "agree": true
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "丑",
+          "seat": "寅",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "未",
+          "seat": "申",
+          "direction": -1,
+          "agree": true
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "未",
+          "seat": "申",
+          "direction": -1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "丑",
+          "seat": "寅",
+          "direction": 1,
+          "agree": false
+        }
+      }
+    }
+  },
+  "甲午12辰巳午": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": 1,
+    "flags": {
+      "word": "辰巳午",
+      "void": "辰巳",
+      "seats": "卯辰巳",
+      "mask": "132"
+    },
+    "sky": true,
+    "ground": true,
+    "empty": true,
+    "initial": true,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "丑",
+          "seat": "子",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "未",
+          "seat": "午",
+          "direction": -1,
+          "agree": false
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "丑",
+          "seat": "子",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "未",
+          "seat": "午",
+          "direction": -1,
+          "agree": false
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "未",
+          "seat": "午",
+          "direction": -1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "丑",
+          "seat": "子",
+          "direction": 1,
+          "agree": true
+        }
+      }
+    }
+  },
+  "乙未12酉戌亥": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": 1,
+    "flags": {
+      "word": "酉戌亥",
+      "void": "辰巳",
+      "seats": "申酉戌",
+      "mask": "000"
+    },
+    "sky": false,
+    "ground": false,
+    "empty": false,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "子",
+          "seat": "亥",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "申",
+          "seat": "未",
+          "direction": -1,
+          "agree": false
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "子",
+          "seat": "亥",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "申",
+          "seat": "未",
+          "direction": -1,
+          "agree": false
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "申",
+          "seat": "未",
+          "direction": -1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "子",
+          "seat": "亥",
+          "direction": 1,
+          "agree": true
+        }
+      }
+    }
+  },
+  "丙申2卯寅丑": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": -1,
+    "flags": {
+      "word": "卯寅丑",
+      "void": "辰巳",
+      "seats": "辰卯寅",
+      "mask": "200"
+    },
+    "sky": false,
+    "ground": true,
+    "empty": true,
+    "initial": true,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "亥",
+          "seat": "子",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "酉",
+          "seat": "戌",
+          "direction": -1,
+          "agree": true
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "亥",
+          "seat": "子",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "酉",
+          "seat": "戌",
+          "direction": -1,
+          "agree": true
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "酉",
+          "seat": "戌",
+          "direction": -1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "亥",
+          "seat": "子",
+          "direction": 1,
+          "agree": false
+        }
+      }
+    }
+  },
+  "丙申12酉戌亥": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": 1,
+    "flags": {
+      "word": "酉戌亥",
+      "void": "辰巳",
+      "seats": "申酉戌",
+      "mask": "000"
+    },
+    "sky": false,
+    "ground": false,
+    "empty": false,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "亥",
+          "seat": "戌",
+          "direction": -1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "酉",
+          "seat": "申",
+          "direction": -1,
+          "agree": false
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "亥",
+          "seat": "戌",
+          "direction": -1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "酉",
+          "seat": "申",
+          "direction": -1,
+          "agree": false
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "酉",
+          "seat": "申",
+          "direction": -1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "亥",
+          "seat": "戌",
+          "direction": -1,
+          "agree": false
+        }
+      }
+    }
+  },
+  "丁酉2申未午": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": -1,
+    "flags": {
+      "word": "申未午",
+      "void": "辰巳",
+      "seats": "酉申未",
+      "mask": "000"
+    },
+    "sky": false,
+    "ground": false,
+    "empty": false,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "亥",
+          "seat": "子",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "酉",
+          "seat": "戌",
+          "direction": -1,
+          "agree": true
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "酉",
+          "seat": "戌",
+          "direction": -1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "亥",
+          "seat": "子",
+          "direction": 1,
+          "agree": false
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "亥",
+          "seat": "子",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "酉",
+          "seat": "戌",
+          "direction": -1,
+          "agree": true
+        }
+      }
+    }
+  },
+  "丁酉12亥子丑": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": 1,
+    "flags": {
+      "word": "亥子丑",
+      "void": "辰巳",
+      "seats": "戌亥子",
+      "mask": "000"
+    },
+    "sky": false,
+    "ground": false,
+    "empty": false,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "亥",
+          "seat": "戌",
+          "direction": -1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "酉",
+          "seat": "申",
+          "direction": -1,
+          "agree": false
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "酉",
+          "seat": "申",
+          "direction": -1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "亥",
+          "seat": "戌",
+          "direction": -1,
+          "agree": false
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "亥",
+          "seat": "戌",
+          "direction": -1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "酉",
+          "seat": "申",
+          "direction": -1,
+          "agree": false
+        }
+      }
+    }
+  },
+  "戊戌2卯寅丑": {
+    "tables": [
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": -1,
+    "flags": {
+      "word": "卯寅丑",
+      "void": "辰巳",
+      "seats": "辰卯寅",
+      "mask": "200"
+    },
+    "sky": false,
+    "ground": true,
+    "empty": true,
+    "initial": true,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "丑",
+          "seat": "寅",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "未",
+          "seat": "申",
+          "direction": -1,
+          "agree": true
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "丑",
+          "seat": "寅",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "未",
+          "seat": "申",
+          "direction": -1,
+          "agree": true
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "丑",
+          "seat": "寅",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "未",
+          "seat": "申",
+          "direction": -1,
+          "agree": true
+        }
+      }
+    }
+  },
+  "戊戌12亥子丑": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": 1,
+    "flags": {
+      "word": "亥子丑",
+      "void": "辰巳",
+      "seats": "戌亥子",
+      "mask": "000"
+    },
+    "sky": false,
+    "ground": false,
+    "empty": false,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "丑",
+          "seat": "子",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "未",
+          "seat": "午",
+          "direction": -1,
+          "agree": false
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "丑",
+          "seat": "子",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "未",
+          "seat": "午",
+          "direction": -1,
+          "agree": false
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "丑",
+          "seat": "子",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "未",
+          "seat": "午",
+          "direction": -1,
+          "agree": false
+        }
+      }
+    }
+  },
+  "己亥2戌酉申": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": -1,
+    "flags": {
+      "word": "戌酉申",
+      "void": "辰巳",
+      "seats": "亥戌酉",
+      "mask": "000"
+    },
+    "sky": false,
+    "ground": false,
+    "empty": false,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "子",
+          "seat": "丑",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "申",
+          "seat": "酉",
+          "direction": -1,
+          "agree": true
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "申",
+          "seat": "酉",
+          "direction": -1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "子",
+          "seat": "丑",
+          "direction": 1,
+          "agree": false
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "子",
+          "seat": "丑",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "申",
+          "seat": "酉",
+          "direction": -1,
+          "agree": true
+        }
+      }
+    }
+  },
+  "己亥12丑寅卯": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": 1,
+    "flags": {
+      "word": "丑寅卯",
+      "void": "辰巳",
+      "seats": "子丑寅",
+      "mask": "000"
+    },
+    "sky": false,
+    "ground": false,
+    "empty": false,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "子",
+          "seat": "亥",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "申",
+          "seat": "未",
+          "direction": -1,
+          "agree": false
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "申",
+          "seat": "未",
+          "direction": -1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "子",
+          "seat": "亥",
+          "direction": 1,
+          "agree": true
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "子",
+          "seat": "亥",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "申",
+          "seat": "未",
+          "direction": -1,
+          "agree": false
+        }
+      }
+    }
+  },
+  "庚子2戌酉申": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": -1,
+    "flags": {
+      "word": "戌酉申",
+      "void": "辰巳",
+      "seats": "亥戌酉",
+      "mask": "000"
+    },
+    "sky": false,
+    "ground": false,
+    "empty": false,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "丑",
+          "seat": "寅",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "未",
+          "seat": "申",
+          "direction": -1,
+          "agree": true
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "未",
+          "seat": "申",
+          "direction": -1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "丑",
+          "seat": "寅",
+          "direction": 1,
+          "agree": false
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "丑",
+          "seat": "寅",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "未",
+          "seat": "申",
+          "direction": -1,
+          "agree": true
+        }
+      }
+    }
+  },
+  "庚子12寅卯辰": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": 1,
+    "flags": {
+      "word": "寅卯辰",
+      "void": "辰巳",
+      "seats": "丑寅卯",
+      "mask": "001"
+    },
+    "sky": true,
+    "ground": false,
+    "empty": true,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "丑",
+          "seat": "子",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "未",
+          "seat": "午",
+          "direction": -1,
+          "agree": false
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "未",
+          "seat": "午",
+          "direction": -1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "丑",
+          "seat": "子",
+          "direction": 1,
+          "agree": true
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "丑",
+          "seat": "子",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "未",
+          "seat": "午",
+          "direction": -1,
+          "agree": false
+        }
+      }
+    }
+  },
+  "辛丑2子亥戌": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": -1,
+    "flags": {
+      "word": "子亥戌",
+      "void": "辰巳",
+      "seats": "丑子亥",
+      "mask": "000"
+    },
+    "sky": false,
+    "ground": false,
+    "empty": false,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "午",
+          "seat": "未",
+          "direction": -1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "寅",
+          "seat": "卯",
+          "direction": 1,
+          "agree": false
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "午",
+          "seat": "未",
+          "direction": -1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "寅",
+          "seat": "卯",
+          "direction": 1,
+          "agree": false
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "寅",
+          "seat": "卯",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "午",
+          "seat": "未",
+          "direction": -1,
+          "agree": true
+        }
+      }
+    }
+  },
+  "辛丑12寅卯辰": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": 1,
+    "flags": {
+      "word": "寅卯辰",
+      "void": "辰巳",
+      "seats": "丑寅卯",
+      "mask": "001"
+    },
+    "sky": true,
+    "ground": false,
+    "empty": true,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "午",
+          "seat": "巳",
+          "direction": -1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "寅",
+          "seat": "丑",
+          "direction": 1,
+          "agree": true
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "午",
+          "seat": "巳",
+          "direction": -1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "寅",
+          "seat": "丑",
+          "direction": 1,
+          "agree": true
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "寅",
+          "seat": "丑",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "午",
+          "seat": "巳",
+          "direction": -1,
+          "agree": false
+        }
+      }
+    }
+  },
+  "壬寅2子亥戌": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": -1,
+    "flags": {
+      "word": "子亥戌",
+      "void": "辰巳",
+      "seats": "丑子亥",
+      "mask": "000"
+    },
+    "sky": false,
+    "ground": false,
+    "empty": false,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "巳",
+          "seat": "午",
+          "direction": -1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "卯",
+          "seat": "辰",
+          "direction": 1,
+          "agree": false
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "巳",
+          "seat": "午",
+          "direction": -1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "卯",
+          "seat": "辰",
+          "direction": 1,
+          "agree": false
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "卯",
+          "seat": "辰",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "巳",
+          "seat": "午",
+          "direction": -1,
+          "agree": true
+        }
+      }
+    }
+  },
+  "壬寅12辰巳午": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": 1,
+    "flags": {
+      "word": "辰巳午",
+      "void": "辰巳",
+      "seats": "卯辰巳",
+      "mask": "132"
+    },
+    "sky": true,
+    "ground": true,
+    "empty": true,
+    "initial": true,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "巳",
+          "seat": "辰",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "卯",
+          "seat": "寅",
+          "direction": 1,
+          "agree": true
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "巳",
+          "seat": "辰",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "卯",
+          "seat": "寅",
+          "direction": 1,
+          "agree": true
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "卯",
+          "seat": "寅",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "巳",
+          "seat": "辰",
+          "direction": 1,
+          "agree": true
+        }
+      }
+    }
+  },
+  "癸卯2丑子亥": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": -1,
+    "flags": {
+      "word": "丑子亥",
+      "void": "辰巳",
+      "seats": "寅丑子",
+      "mask": "000"
+    },
+    "sky": false,
+    "ground": false,
+    "empty": false,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "巳",
+          "seat": "午",
+          "direction": -1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "卯",
+          "seat": "辰",
+          "direction": 1,
+          "agree": false
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "卯",
+          "seat": "辰",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "巳",
+          "seat": "午",
+          "direction": -1,
+          "agree": true
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "巳",
+          "seat": "午",
+          "direction": -1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "卯",
+          "seat": "辰",
+          "direction": 1,
+          "agree": false
+        }
+      }
+    }
+  },
+  "癸卯12辰巳午": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": 1,
+    "flags": {
+      "word": "辰巳午",
+      "void": "辰巳",
+      "seats": "卯辰巳",
+      "mask": "132"
+    },
+    "sky": true,
+    "ground": true,
+    "empty": true,
+    "initial": true,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "巳",
+          "seat": "辰",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "卯",
+          "seat": "寅",
+          "direction": 1,
+          "agree": true
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "卯",
+          "seat": "寅",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "巳",
+          "seat": "辰",
+          "direction": 1,
+          "agree": true
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "巳",
+          "seat": "辰",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "卯",
+          "seat": "寅",
+          "direction": 1,
+          "agree": true
+        }
+      }
+    }
+  },
+  "甲辰2子亥戌": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": -1,
+    "flags": {
+      "word": "子亥戌",
+      "void": "寅卯",
+      "seats": "丑子亥",
+      "mask": "000"
+    },
+    "sky": false,
+    "ground": false,
+    "empty": false,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "丑",
+          "seat": "寅",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "未",
+          "seat": "申",
+          "direction": -1,
+          "agree": true
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "丑",
+          "seat": "寅",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "未",
+          "seat": "申",
+          "direction": -1,
+          "agree": true
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "未",
+          "seat": "申",
+          "direction": -1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "丑",
+          "seat": "寅",
+          "direction": 1,
+          "agree": false
+        }
+      }
+    }
+  },
+  "甲辰12辰巳午": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": 1,
+    "flags": {
+      "word": "辰巳午",
+      "void": "寅卯",
+      "seats": "卯辰巳",
+      "mask": "200"
+    },
+    "sky": false,
+    "ground": true,
+    "empty": true,
+    "initial": true,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "丑",
+          "seat": "子",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "未",
+          "seat": "午",
+          "direction": -1,
+          "agree": false
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "丑",
+          "seat": "子",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "未",
+          "seat": "午",
+          "direction": -1,
+          "agree": false
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "未",
+          "seat": "午",
+          "direction": -1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "丑",
+          "seat": "子",
+          "direction": 1,
+          "agree": true
+        }
+      }
+    }
+  },
+  "乙巳2卯寅丑": {
+    "tables": [
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": -1,
+    "flags": {
+      "word": "卯寅丑",
+      "void": "寅卯",
+      "seats": "辰卯寅",
+      "mask": "132"
+    },
+    "sky": true,
+    "ground": true,
+    "empty": true,
+    "initial": true,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "子",
+          "seat": "丑",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "申",
+          "seat": "酉",
+          "direction": -1,
+          "agree": true
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "子",
+          "seat": "丑",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "申",
+          "seat": "酉",
+          "direction": -1,
+          "agree": true
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "申",
+          "seat": "酉",
+          "direction": -1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "子",
+          "seat": "丑",
+          "direction": 1,
+          "agree": false
+        }
+      }
+    }
+  },
+  "乙巳12未申酉": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": 1,
+    "flags": {
+      "word": "未申酉",
+      "void": "寅卯",
+      "seats": "午未申",
+      "mask": "000"
+    },
+    "sky": false,
+    "ground": false,
+    "empty": false,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "子",
+          "seat": "亥",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "申",
+          "seat": "未",
+          "direction": -1,
+          "agree": false
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "子",
+          "seat": "亥",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "申",
+          "seat": "未",
+          "direction": -1,
+          "agree": false
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "申",
+          "seat": "未",
+          "direction": -1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "子",
+          "seat": "亥",
+          "direction": 1,
+          "agree": true
+        }
+      }
+    }
+  },
+  "丙午2卯寅丑": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": -1,
+    "flags": {
+      "word": "卯寅丑",
+      "void": "寅卯",
+      "seats": "辰卯寅",
+      "mask": "132"
+    },
+    "sky": true,
+    "ground": true,
+    "empty": true,
+    "initial": true,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "亥",
+          "seat": "子",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "酉",
+          "seat": "戌",
+          "direction": -1,
+          "agree": true
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "亥",
+          "seat": "子",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "酉",
+          "seat": "戌",
+          "direction": -1,
+          "agree": true
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "酉",
+          "seat": "戌",
+          "direction": -1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "亥",
+          "seat": "子",
+          "direction": 1,
+          "agree": false
+        }
+      }
+    }
+  },
+  "丙午12申酉戌": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": 1,
+    "flags": {
+      "word": "申酉戌",
+      "void": "寅卯",
+      "seats": "未申酉",
+      "mask": "000"
+    },
+    "sky": false,
+    "ground": false,
+    "empty": false,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "亥",
+          "seat": "戌",
+          "direction": -1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "酉",
+          "seat": "申",
+          "direction": -1,
+          "agree": false
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "亥",
+          "seat": "戌",
+          "direction": -1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "酉",
+          "seat": "申",
+          "direction": -1,
+          "agree": false
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "酉",
+          "seat": "申",
+          "direction": -1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "亥",
+          "seat": "戌",
+          "direction": -1,
+          "agree": false
+        }
+      }
+    }
+  },
+  "丁未12申酉戌": {
+    "tables": [
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": 1,
+    "flags": {
+      "word": "申酉戌",
+      "void": "寅卯",
+      "seats": "未申酉",
+      "mask": "000"
+    },
+    "sky": false,
+    "ground": false,
+    "empty": false,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "亥",
+          "seat": "戌",
+          "direction": -1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "酉",
+          "seat": "申",
+          "direction": -1,
+          "agree": false
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "酉",
+          "seat": "申",
+          "direction": -1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "亥",
+          "seat": "戌",
+          "direction": -1,
+          "agree": false
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "亥",
+          "seat": "戌",
+          "direction": -1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "酉",
+          "seat": "申",
+          "direction": -1,
+          "agree": false
+        }
+      }
+    }
+  },
+  "戊申2卯寅丑": {
+    "tables": [
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": -1,
+    "flags": {
+      "word": "卯寅丑",
+      "void": "寅卯",
+      "seats": "辰卯寅",
+      "mask": "132"
+    },
+    "sky": true,
+    "ground": true,
+    "empty": true,
+    "initial": true,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "丑",
+          "seat": "寅",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "未",
+          "seat": "申",
+          "direction": -1,
+          "agree": true
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "丑",
+          "seat": "寅",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "未",
+          "seat": "申",
+          "direction": -1,
+          "agree": true
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "丑",
+          "seat": "寅",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "未",
+          "seat": "申",
+          "direction": -1,
+          "agree": true
+        }
+      }
+    }
+  },
+  "己酉12亥子丑": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": 1,
+    "flags": {
+      "word": "亥子丑",
+      "void": "寅卯",
+      "seats": "戌亥子",
+      "mask": "000"
+    },
+    "sky": false,
+    "ground": false,
+    "empty": false,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "子",
+          "seat": "亥",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "申",
+          "seat": "未",
+          "direction": -1,
+          "agree": false
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "申",
+          "seat": "未",
+          "direction": -1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "子",
+          "seat": "亥",
+          "direction": 1,
+          "agree": true
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "子",
+          "seat": "亥",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "申",
+          "seat": "未",
+          "direction": -1,
+          "agree": false
+        }
+      }
+    }
+  },
+  "庚戌2午巳辰": {
+    "tables": [
+      "K",
+      "T",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": -1,
+    "flags": {
+      "word": "午巳辰",
+      "void": "寅卯",
+      "seats": "未午巳",
+      "mask": "000"
+    },
+    "sky": false,
+    "ground": false,
+    "empty": false,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "丑",
+          "seat": "寅",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "未",
+          "seat": "申",
+          "direction": -1,
+          "agree": true
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "未",
+          "seat": "申",
+          "direction": -1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "丑",
+          "seat": "寅",
+          "direction": 1,
+          "agree": false
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "丑",
+          "seat": "寅",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "未",
+          "seat": "申",
+          "direction": -1,
+          "agree": true
+        }
+      }
+    }
+  },
+  "庚戌2卯寅丑": {
+    "tables": [
+      "D"
+    ],
+    "d": -1,
+    "flags": {
+      "word": "卯寅丑",
+      "void": "寅卯",
+      "seats": "辰卯寅",
+      "mask": "132"
+    },
+    "sky": true,
+    "ground": true,
+    "empty": true,
+    "initial": true,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "丑",
+          "seat": "寅",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "未",
+          "seat": "申",
+          "direction": -1,
+          "agree": true
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "未",
+          "seat": "申",
+          "direction": -1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "丑",
+          "seat": "寅",
+          "direction": 1,
+          "agree": false
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "丑",
+          "seat": "寅",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "未",
+          "seat": "申",
+          "direction": -1,
+          "agree": true
+        }
+      }
+    }
+  },
+  "庚戌12亥子丑": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": 1,
+    "flags": {
+      "word": "亥子丑",
+      "void": "寅卯",
+      "seats": "戌亥子",
+      "mask": "000"
+    },
+    "sky": false,
+    "ground": false,
+    "empty": false,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "丑",
+          "seat": "子",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "未",
+          "seat": "午",
+          "direction": -1,
+          "agree": false
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "未",
+          "seat": "午",
+          "direction": -1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "丑",
+          "seat": "子",
+          "direction": 1,
+          "agree": true
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "丑",
+          "seat": "子",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "未",
+          "seat": "午",
+          "direction": -1,
+          "agree": false
+        }
+      }
+    }
+  },
+  "辛亥2戌酉申": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": -1,
+    "flags": {
+      "word": "戌酉申",
+      "void": "寅卯",
+      "seats": "亥戌酉",
+      "mask": "000"
+    },
+    "sky": false,
+    "ground": false,
+    "empty": false,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "午",
+          "seat": "未",
+          "direction": -1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "寅",
+          "seat": "卯",
+          "direction": 1,
+          "agree": false
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "午",
+          "seat": "未",
+          "direction": -1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "寅",
+          "seat": "卯",
+          "direction": 1,
+          "agree": false
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "寅",
+          "seat": "卯",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "午",
+          "seat": "未",
+          "direction": -1,
+          "agree": true
+        }
+      }
+    }
+  },
+  "辛亥12丑寅卯": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": 1,
+    "flags": {
+      "word": "丑寅卯",
+      "void": "寅卯",
+      "seats": "子丑寅",
+      "mask": "013"
+    },
+    "sky": true,
+    "ground": true,
+    "empty": true,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "午",
+          "seat": "巳",
+          "direction": -1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "寅",
+          "seat": "丑",
+          "direction": 1,
+          "agree": true
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "午",
+          "seat": "巳",
+          "direction": -1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "寅",
+          "seat": "丑",
+          "direction": 1,
+          "agree": true
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "寅",
+          "seat": "丑",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "午",
+          "seat": "巳",
+          "direction": -1,
+          "agree": false
+        }
+      }
+    }
+  },
+  "壬子2戌酉申": {
+    "tables": [
+      "K",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": -1,
+    "flags": {
+      "word": "戌酉申",
+      "void": "寅卯",
+      "seats": "亥戌酉",
+      "mask": "000"
+    },
+    "sky": false,
+    "ground": false,
+    "empty": false,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "巳",
+          "seat": "午",
+          "direction": -1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "卯",
+          "seat": "辰",
+          "direction": 1,
+          "agree": false
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "巳",
+          "seat": "午",
+          "direction": -1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "卯",
+          "seat": "辰",
+          "direction": 1,
+          "agree": false
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "卯",
+          "seat": "辰",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "巳",
+          "seat": "午",
+          "direction": -1,
+          "agree": true
+        }
+      }
+    }
+  },
+  "壬子12寅卯辰": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": 1,
+    "flags": {
+      "word": "寅卯辰",
+      "void": "寅卯",
+      "seats": "丑寅卯",
+      "mask": "132"
+    },
+    "sky": true,
+    "ground": true,
+    "empty": true,
+    "initial": true,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "巳",
+          "seat": "辰",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "卯",
+          "seat": "寅",
+          "direction": 1,
+          "agree": true
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "巳",
+          "seat": "辰",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "卯",
+          "seat": "寅",
+          "direction": 1,
+          "agree": true
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "卯",
+          "seat": "寅",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "巳",
+          "seat": "辰",
+          "direction": 1,
+          "agree": true
+        }
+      }
+    }
+  },
+  "癸丑2子亥戌": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": -1,
+    "flags": {
+      "word": "子亥戌",
+      "void": "寅卯",
+      "seats": "丑子亥",
+      "mask": "000"
+    },
+    "sky": false,
+    "ground": false,
+    "empty": false,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "巳",
+          "seat": "午",
+          "direction": -1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "卯",
+          "seat": "辰",
+          "direction": 1,
+          "agree": false
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "卯",
+          "seat": "辰",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "巳",
+          "seat": "午",
+          "direction": -1,
+          "agree": true
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "巳",
+          "seat": "午",
+          "direction": -1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "卯",
+          "seat": "辰",
+          "direction": 1,
+          "agree": false
+        }
+      }
+    }
+  },
+  "癸丑12寅卯辰": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": 1,
+    "flags": {
+      "word": "寅卯辰",
+      "void": "寅卯",
+      "seats": "丑寅卯",
+      "mask": "132"
+    },
+    "sky": true,
+    "ground": true,
+    "empty": true,
+    "initial": true,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "巳",
+          "seat": "辰",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "卯",
+          "seat": "寅",
+          "direction": 1,
+          "agree": true
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "卯",
+          "seat": "寅",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "巳",
+          "seat": "辰",
+          "direction": 1,
+          "agree": true
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "巳",
+          "seat": "辰",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "卯",
+          "seat": "寅",
+          "direction": 1,
+          "agree": true
+        }
+      }
+    }
+  },
+  "甲寅2子亥戌": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": -1,
+    "flags": {
+      "word": "子亥戌",
+      "void": "子丑",
+      "seats": "丑子亥",
+      "mask": "320"
+    },
+    "sky": true,
+    "ground": true,
+    "empty": true,
+    "initial": true,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "丑",
+          "seat": "寅",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "未",
+          "seat": "申",
+          "direction": -1,
+          "agree": true
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "丑",
+          "seat": "寅",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "未",
+          "seat": "申",
+          "direction": -1,
+          "agree": true
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "未",
+          "seat": "申",
+          "direction": -1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "丑",
+          "seat": "寅",
+          "direction": 1,
+          "agree": false
+        }
+      }
+    }
+  },
+  "甲寅12辰巳午": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": 1,
+    "flags": {
+      "word": "辰巳午",
+      "void": "子丑",
+      "seats": "卯辰巳",
+      "mask": "000"
+    },
+    "sky": false,
+    "ground": false,
+    "empty": false,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "丑",
+          "seat": "子",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "未",
+          "seat": "午",
+          "direction": -1,
+          "agree": false
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "丑",
+          "seat": "子",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "未",
+          "seat": "午",
+          "direction": -1,
+          "agree": false
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "未",
+          "seat": "午",
+          "direction": -1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "丑",
+          "seat": "子",
+          "direction": 1,
+          "agree": true
+        }
+      }
+    }
+  },
+  "乙卯2丑子亥": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": -1,
+    "flags": {
+      "word": "丑子亥",
+      "void": "子丑",
+      "seats": "寅丑子",
+      "mask": "132"
+    },
+    "sky": true,
+    "ground": true,
+    "empty": true,
+    "initial": true,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "子",
+          "seat": "丑",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "申",
+          "seat": "酉",
+          "direction": -1,
+          "agree": true
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "子",
+          "seat": "丑",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "申",
+          "seat": "酉",
+          "direction": -1,
+          "agree": true
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "申",
+          "seat": "酉",
+          "direction": -1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "子",
+          "seat": "丑",
+          "direction": 1,
+          "agree": false
+        }
+      }
+    }
+  },
+  "乙卯12辰巳午": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": 1,
+    "flags": {
+      "word": "辰巳午",
+      "void": "子丑",
+      "seats": "卯辰巳",
+      "mask": "000"
+    },
+    "sky": false,
+    "ground": false,
+    "empty": false,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "子",
+          "seat": "亥",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "申",
+          "seat": "未",
+          "direction": -1,
+          "agree": false
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "子",
+          "seat": "亥",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "申",
+          "seat": "未",
+          "direction": -1,
+          "agree": false
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "申",
+          "seat": "未",
+          "direction": -1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "子",
+          "seat": "亥",
+          "direction": 1,
+          "agree": true
+        }
+      }
+    }
+  },
+  "丙辰2卯寅丑": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": -1,
+    "flags": {
+      "word": "卯寅丑",
+      "void": "子丑",
+      "seats": "辰卯寅",
+      "mask": "001"
+    },
+    "sky": true,
+    "ground": false,
+    "empty": true,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "亥",
+          "seat": "子",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "酉",
+          "seat": "戌",
+          "direction": -1,
+          "agree": true
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "亥",
+          "seat": "子",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "酉",
+          "seat": "戌",
+          "direction": -1,
+          "agree": true
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "酉",
+          "seat": "戌",
+          "direction": -1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "亥",
+          "seat": "子",
+          "direction": 1,
+          "agree": false
+        }
+      }
+    }
+  },
+  "丁巳2卯寅丑": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": -1,
+    "flags": {
+      "word": "卯寅丑",
+      "void": "子丑",
+      "seats": "辰卯寅",
+      "mask": "001"
+    },
+    "sky": true,
+    "ground": false,
+    "empty": true,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "亥",
+          "seat": "子",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "酉",
+          "seat": "戌",
+          "direction": -1,
+          "agree": true
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "酉",
+          "seat": "戌",
+          "direction": -1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "亥",
+          "seat": "子",
+          "direction": 1,
+          "agree": false
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "亥",
+          "seat": "子",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "酉",
+          "seat": "戌",
+          "direction": -1,
+          "agree": true
+        }
+      }
+    }
+  },
+  "丁巳12申酉戌": {
+    "tables": [
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": 1,
+    "flags": {
+      "word": "申酉戌",
+      "void": "子丑",
+      "seats": "未申酉",
+      "mask": "000"
+    },
+    "sky": false,
+    "ground": false,
+    "empty": false,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "亥",
+          "seat": "戌",
+          "direction": -1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "酉",
+          "seat": "申",
+          "direction": -1,
+          "agree": false
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "酉",
+          "seat": "申",
+          "direction": -1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "亥",
+          "seat": "戌",
+          "direction": -1,
+          "agree": false
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "亥",
+          "seat": "戌",
+          "direction": -1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "酉",
+          "seat": "申",
+          "direction": -1,
+          "agree": false
+        }
+      }
+    }
+  },
+  "戊午2卯寅丑": {
+    "tables": [
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": -1,
+    "flags": {
+      "word": "卯寅丑",
+      "void": "子丑",
+      "seats": "辰卯寅",
+      "mask": "001"
+    },
+    "sky": true,
+    "ground": false,
+    "empty": true,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "丑",
+          "seat": "寅",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "未",
+          "seat": "申",
+          "direction": -1,
+          "agree": true
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "丑",
+          "seat": "寅",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "未",
+          "seat": "申",
+          "direction": -1,
+          "agree": true
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "丑",
+          "seat": "寅",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "未",
+          "seat": "申",
+          "direction": -1,
+          "agree": true
+        }
+      }
+    }
+  },
+  "辛酉12亥子丑": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": 1,
+    "flags": {
+      "word": "亥子丑",
+      "void": "子丑",
+      "seats": "戌亥子",
+      "mask": "013"
+    },
+    "sky": true,
+    "ground": true,
+    "empty": true,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "午",
+          "seat": "巳",
+          "direction": -1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "寅",
+          "seat": "丑",
+          "direction": 1,
+          "agree": true
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "午",
+          "seat": "巳",
+          "direction": -1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "寅",
+          "seat": "丑",
+          "direction": 1,
+          "agree": true
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "寅",
+          "seat": "丑",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "午",
+          "seat": "巳",
+          "direction": -1,
+          "agree": false
+        }
+      }
+    }
+  },
+  "壬戌2戌酉申": {
+    "tables": [
+      "K",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": -1,
+    "flags": {
+      "word": "戌酉申",
+      "void": "子丑",
+      "seats": "亥戌酉",
+      "mask": "000"
+    },
+    "sky": false,
+    "ground": false,
+    "empty": false,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "巳",
+          "seat": "午",
+          "direction": -1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "卯",
+          "seat": "辰",
+          "direction": 1,
+          "agree": false
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "巳",
+          "seat": "午",
+          "direction": -1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "卯",
+          "seat": "辰",
+          "direction": 1,
+          "agree": false
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "卯",
+          "seat": "辰",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "巳",
+          "seat": "午",
+          "direction": -1,
+          "agree": true
+        }
+      }
+    }
+  },
+  "壬戌12亥子丑": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": 1,
+    "flags": {
+      "word": "亥子丑",
+      "void": "子丑",
+      "seats": "戌亥子",
+      "mask": "013"
+    },
+    "sky": true,
+    "ground": true,
+    "empty": true,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "巳",
+          "seat": "辰",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "卯",
+          "seat": "寅",
+          "direction": 1,
+          "agree": true
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "巳",
+          "seat": "辰",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "卯",
+          "seat": "寅",
+          "direction": 1,
+          "agree": true
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "卯",
+          "seat": "寅",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "巳",
+          "seat": "辰",
+          "direction": 1,
+          "agree": true
+        }
+      }
+    }
+  },
+  "癸亥2戌酉申": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": -1,
+    "flags": {
+      "word": "戌酉申",
+      "void": "子丑",
+      "seats": "亥戌酉",
+      "mask": "000"
+    },
+    "sky": false,
+    "ground": false,
+    "empty": false,
+    "initial": false,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "巳",
+          "seat": "午",
+          "direction": -1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "卯",
+          "seat": "辰",
+          "direction": 1,
+          "agree": false
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "卯",
+          "seat": "辰",
+          "direction": 1,
+          "agree": false
+        },
+        "夜": {
+          "noble": "巳",
+          "seat": "午",
+          "direction": -1,
+          "agree": true
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "巳",
+          "seat": "午",
+          "direction": -1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "卯",
+          "seat": "辰",
+          "direction": 1,
+          "agree": false
+        }
+      }
+    }
+  },
+  "癸亥12丑寅卯": {
+    "tables": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "d": 1,
+    "flags": {
+      "word": "丑寅卯",
+      "void": "子丑",
+      "seats": "子丑寅",
+      "mask": "320"
+    },
+    "sky": true,
+    "ground": true,
+    "empty": true,
+    "initial": true,
+    "g": {
+      "A": {
+        "昼": {
+          "noble": "巳",
+          "seat": "辰",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "卯",
+          "seat": "寅",
+          "direction": 1,
+          "agree": true
+        }
+      },
+      "B": {
+        "昼": {
+          "noble": "卯",
+          "seat": "寅",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "巳",
+          "seat": "辰",
+          "direction": 1,
+          "agree": true
+        }
+      },
+      "C": {
+        "昼": {
+          "noble": "巳",
+          "seat": "辰",
+          "direction": 1,
+          "agree": true
+        },
+        "夜": {
+          "noble": "卯",
+          "seat": "寅",
+          "direction": 1,
+          "agree": true
+        }
+      }
+    }
+  }
+}
