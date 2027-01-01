@@ -1,0 +1,4865 @@
+{
+  "seats": {
+    "子": {
+      "甲": {
+        "寅": {
+          "z": "酉",
+          "home": "寅",
+          "stage": "绝",
+          "stem": "官",
+          "attacks": false,
+          "direct": false,
+          "opposite": false
+        },
+        "巳": {
+          "z": "酉",
+          "home": "寅",
+          "stage": "生",
+          "stem": "病",
+          "attacks": true,
+          "direct": false,
+          "opposite": false
+        }
+      },
+      "乙": {
+        "寅": {
+          "z": "酉",
+          "home": "辰",
+          "stage": "绝",
+          "stem": "官",
+          "attacks": false,
+          "direct": false,
+          "opposite": false
+        },
+        "辰": {
+          "z": "酉",
+          "home": "辰",
+          "stage": "养",
+          "stem": "衰",
+          "attacks": false,
+          "direct": false,
+          "opposite": false
+        },
+        "巳": {
+          "z": "酉",
+          "home": "辰",
+          "stage": "生",
+          "stem": "病",
+          "attacks": true,
+          "direct": false,
+          "opposite": false
+        }
+      },
+      "丙": {
+        "巳": {
+          "z": "子",
+          "home": "巳",
+          "stage": "绝",
+          "stem": "官",
+          "attacks": false,
+          "direct": false,
+          "opposite": false
+        },
+        "申": {
+          "z": "子",
+          "home": "巳",
+          "stage": "生",
+          "stem": "病",
+          "attacks": false,
+          "direct": false,
+          "opposite": false
+        }
+      },
+      "丁": {
+        "巳": {
+          "z": "子",
+          "home": "未",
+          "stage": "绝",
+          "stem": "官",
+          "attacks": false,
+          "direct": false,
+          "opposite": false
+        },
+        "未": {
+          "z": "子",
+          "home": "未",
+          "stage": "养",
+          "stem": "衰",
+          "attacks": true,
+          "direct": false,
+          "opposite": false
+        },
+        "申": {
+          "z": "子",
+          "home": "未",
+          "stage": "生",
+          "stem": "病",
+          "attacks": false,
+          "direct": false,
+          "opposite": false
+        }
+      },
+      "戊": {
+        "巳": {
+          "z": "子",
+          "home": "巳",
+          "stage": "绝",
+          "stem": "绝",
+          "attacks": false,
+          "direct": true,
+          "opposite": false
+        },
+        "申": {
+          "z": "子",
+          "home": "巳",
+          "stage": "生",
+          "stem": "生",
+          "attacks": false,
+          "direct": true,
+          "opposite": false
+        }
+      },
+      "己": {
+        "巳": {
+          "z": "子",
+          "home": "未",
+          "stage": "绝",
+          "stem": "绝",
+          "attacks": false,
+          "direct": true,
+          "opposite": false
+        },
+        "未": {
+          "z": "子",
+          "home": "未",
+          "stage": "养",
+          "stem": "养",
+          "attacks": true,
+          "direct": true,
+          "opposite": false
+        },
+        "申": {
+          "z": "子",
+          "home": "未",
+          "stage": "生",
+          "stem": "生",
+          "attacks": false,
+          "direct": true,
+          "opposite": false
+        }
+      },
+      "庚": {
+        "申": {
+          "z": "卯",
+          "home": "申",
+          "stage": "绝",
+          "stem": "官",
+          "attacks": true,
+          "direct": true,
+          "opposite": false
+        },
+        "亥": {
+          "z": "卯",
+          "home": "申",
+          "stage": "生",
+          "stem": "病",
+          "attacks": false,
+          "direct": true,
+          "opposite": false
+        }
+      },
+      "辛": {
+        "申": {
+          "z": "卯",
+          "home": "戌",
+          "stage": "绝",
+          "stem": "官",
+          "attacks": true,
+          "direct": true,
+          "opposite": false
+        },
+        "戌": {
+          "z": "卯",
+          "home": "戌",
+          "stage": "养",
+          "stem": "衰",
+          "attacks": false,
+          "direct": true,
+          "opposite": false
+        },
+        "亥": {
+          "z": "卯",
+          "home": "戌",
+          "stage": "生",
+          "stem": "病",
+          "attacks": false,
+          "direct": true,
+          "opposite": false
+        }
+      },
+      "壬": {
+        "寅": {
+          "z": "午",
+          "home": "亥",
+          "stage": "生",
+          "stem": "病",
+          "attacks": false,
+          "direct": true,
+          "opposite": false
+        },
+        "亥": {
+          "z": "午",
+          "home": "亥",
+          "stage": "绝",
+          "stem": "官",
+          "attacks": true,
+          "direct": true,
+          "opposite": false
+        }
+      },
+      "癸": {
+        "丑": {
+          "z": "午",
+          "home": "丑",
+          "stage": "养",
+          "stem": "衰",
+          "attacks": false,
+          "direct": true,
+          "opposite": false
+        },
+        "寅": {
+          "z": "午",
+          "home": "丑",
+          "stage": "生",
+          "stem": "病",
+          "attacks": false,
+          "direct": true,
+          "opposite": false
+        },
+        "亥": {
+          "z": "午",
+          "home": "丑",
+          "stage": "绝",
+          "stem": "官",
+          "attacks": true,
+          "direct": true,
+          "opposite": false
+        }
+      }
+    },
+    "午": {
+      "甲": {
+        "寅": {
+          "z": "酉",
+          "home": "寅",
+          "stage": "绝",
+          "stem": "官",
+          "attacks": false,
+          "direct": false,
+          "opposite": false
+        },
+        "巳": {
+          "z": "酉",
+          "home": "寅",
+          "stage": "生",
+          "stem": "病",
+          "attacks": true,
+          "direct": false,
+          "opposite": false
+        }
+      },
+      "乙": {
+        "寅": {
+          "z": "酉",
+          "home": "辰",
+          "stage": "绝",
+          "stem": "官",
+          "attacks": false,
+          "direct": false,
+          "opposite": false
+        },
+        "辰": {
+          "z": "酉",
+          "home": "辰",
+          "stage": "养",
+          "stem": "衰",
+          "attacks": false,
+          "direct": false,
+          "opposite": false
+        },
+        "巳": {
+          "z": "酉",
+          "home": "辰",
+          "stage": "生",
+          "stem": "病",
+          "attacks": true,
+          "direct": false,
+          "opposite": false
+        }
+      },
+      "丙": {
+        "巳": {
+          "z": "子",
+          "home": "巳",
+          "stage": "绝",
+          "stem": "官",
+          "attacks": false,
+          "direct": false,
+          "opposite": false
+        },
+        "申": {
+          "z": "子",
+          "home": "巳",
+          "stage": "生",
+          "stem": "病",
+          "attacks": false,
+          "direct": false,
+          "opposite": false
+        }
+      },
+      "丁": {
+        "巳": {
+          "z": "子",
+          "home": "未",
+          "stage": "绝",
+          "stem": "官",
+          "attacks": false,
+          "direct": false,
+          "opposite": false
+        },
+        "未": {
+          "z": "子",
+          "home": "未",
+          "stage": "养",
+          "stem": "衰",
+          "attacks": true,
+          "direct": false,
+          "opposite": false
+        },
+        "申": {
+          "z": "子",
+          "home": "未",
+          "stage": "生",
+          "stem": "病",
+          "attacks": false,
+          "direct": false,
+          "opposite": false
+        }
+      },
+      "戊": {
+        "寅": {
+          "z": "午",
+          "home": "巳",
+          "stage": "生",
+          "stem": "病",
+          "attacks": false,
+          "direct": false,
+          "opposite": false
+        },
+        "巳": {
+          "z": "午",
+          "home": "巳",
+          "stage": "官",
+          "stem": "绝",
+          "attacks": false,
+          "direct": false,
+          "opposite": false
+        },
+        "亥": {
+          "z": "午",
+          "home": "巳",
+          "stage": "绝",
+          "stem": "官",
+          "attacks": true,
+          "direct": false,
+          "opposite": false
+        }
+      },
+      "己": {
+        "寅": {
+          "z": "午",
+          "home": "未",
+          "stage": "生",
+          "stem": "病",
+          "attacks": false,
+          "direct": false,
+          "opposite": false
+        },
+        "未": {
+          "z": "午",
+          "home": "未",
+          "stage": "衰",
+          "stem": "养",
+          "attacks": false,
+          "direct": false,
+          "opposite": false
+        },
+        "亥": {
+          "z": "午",
+          "home": "未",
+          "stage": "绝",
+          "stem": "官",
+          "attacks": true,
+          "direct": false,
+          "opposite": false
+        }
+      },
+      "庚": {
+        "申": {
+          "z": "卯",
+          "home": "申",
+          "stage": "绝",
+          "stem": "官",
+          "attacks": true,
+          "direct": true,
+          "opposite": false
+        },
+        "亥": {
+          "z": "卯",
+          "home": "申",
+          "stage": "生",
+          "stem": "病",
+          "attacks": false,
+          "direct": true,
+          "opposite": false
+        }
+      },
+      "辛": {
+        "申": {
+          "z": "卯",
+          "home": "戌",
+          "stage": "绝",
+          "stem": "官",
+          "attacks": true,
+          "direct": true,
+          "opposite": false
+        },
+        "戌": {
+          "z": "卯",
+          "home": "戌",
+          "stage": "养",
+          "stem": "衰",
+          "attacks": false,
+          "direct": true,
+          "opposite": false
+        },
+        "亥": {
+          "z": "卯",
+          "home": "戌",
+          "stage": "生",
+          "stem": "病",
+          "attacks": false,
+          "direct": true,
+          "opposite": false
+        }
+      },
+      "壬": {
+        "寅": {
+          "z": "午",
+          "home": "亥",
+          "stage": "生",
+          "stem": "病",
+          "attacks": false,
+          "direct": true,
+          "opposite": false
+        },
+        "亥": {
+          "z": "午",
+          "home": "亥",
+          "stage": "绝",
+          "stem": "官",
+          "attacks": true,
+          "direct": true,
+          "opposite": false
+        }
+      },
+      "癸": {
+        "丑": {
+          "z": "午",
+          "home": "丑",
+          "stage": "养",
+          "stem": "衰",
+          "attacks": false,
+          "direct": true,
+          "opposite": false
+        },
+        "寅": {
+          "z": "午",
+          "home": "丑",
+          "stage": "生",
+          "stem": "病",
+          "attacks": false,
+          "direct": true,
+          "opposite": false
+        },
+        "亥": {
+          "z": "午",
+          "home": "丑",
+          "stage": "绝",
+          "stem": "官",
+          "attacks": true,
+          "direct": true,
+          "opposite": false
+        }
+      }
+    }
+  },
+  "books": {
+    "K": {
+      "甲子10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "甲寅10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "甲辰10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "甲午10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "甲申10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "甲戌10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "甲子7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "甲寅7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "甲辰7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "甲午7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "甲申7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "甲戌7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "甲辰4": {
+        "w": "申巳寅",
+        "seats": "亥申巳",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "甲午4": {
+        "w": "申巳寅",
+        "seats": "亥申巳",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "甲申4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "甲戌4": {
+        "w": "申巳寅",
+        "seats": "亥申巳",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "甲子1": {
+        "w": "寅巳申",
+        "seats": "寅巳申",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "甲寅1": {
+        "w": "寅巳申",
+        "seats": "寅巳申",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "甲辰1": {
+        "w": "寅巳申",
+        "seats": "寅巳申",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "甲午1": {
+        "w": "寅巳申",
+        "seats": "寅巳申",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "甲申1": {
+        "w": "寅巳申",
+        "seats": "寅巳申",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "甲戌1": {
+        "w": "寅巳申",
+        "seats": "寅巳申",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "乙亥7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "丙子1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "丙寅1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "丙辰1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "丙午1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "丙申1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "丙戌1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "丙子10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "丙寅10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "丙辰10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "丙午10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "丙申10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "丙戌10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "丙寅7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "丙辰7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "丙申7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "丙戌7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "丙申4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "丁巳1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "丁巳10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "丁巳7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "丁亥7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "丁巳4": {
+        "w": "亥申巳",
+        "seats": "寅亥申",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "丁亥4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "戊子1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "戊寅1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "戊辰1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "戊午1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "戊申1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "戊戌1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "戊寅10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "戊辰10": {
+        "w": "亥寅巳",
+        "seats": "申亥寅",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "戊申10": {
+        "w": "寅巳申",
+        "seats": "亥寅巳",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "戊戌10": {
+        "w": "亥寅巳",
+        "seats": "申亥寅",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "戊寅7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "戊辰7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "戊申7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "戊戌7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "戊子4": {
+        "w": "寅亥申",
+        "seats": "巳寅亥",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "戊寅4": {
+        "w": "寅亥申",
+        "seats": "巳寅亥",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "戊辰4": {
+        "w": "寅亥申",
+        "seats": "巳寅亥",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "戊午4": {
+        "w": "寅亥申",
+        "seats": "巳寅亥",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "戊申4": {
+        "w": "寅亥申",
+        "seats": "巳寅亥",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "戊戌4": {
+        "w": "寅亥申",
+        "seats": "巳寅亥",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "己巳1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "己巳10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "己亥10": {
+        "w": "寅巳申",
+        "seats": "亥寅巳",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "己巳7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "己亥7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "己巳4": {
+        "w": "寅亥申",
+        "seats": "巳寅亥",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "己亥4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "庚寅4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "庚辰4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "庚午4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "庚申4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "庚戌4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "庚子1": {
+        "w": "申寅巳",
+        "seats": "申寅巳",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "庚寅1": {
+        "w": "申寅巳",
+        "seats": "申寅巳",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "庚辰1": {
+        "w": "申寅巳",
+        "seats": "申寅巳",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "庚午1": {
+        "w": "申寅巳",
+        "seats": "申寅巳",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "庚申1": {
+        "w": "申寅巳",
+        "seats": "申寅巳",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "庚戌1": {
+        "w": "申寅巳",
+        "seats": "申寅巳",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "庚寅10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "庚辰10": {
+        "w": "寅巳申",
+        "seats": "亥寅巳",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "庚戌10": {
+        "w": "寅巳申",
+        "seats": "亥寅巳",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "庚子7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "庚寅7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "庚辰7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "庚午7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "庚申7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "庚戌7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "辛巳4": {
+        "w": "寅亥申",
+        "seats": "巳寅亥",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "辛亥4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "辛巳1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "辛未12": {
+        "w": "申亥申",
+        "seats": "未戌未",
+        "distinct": 2,
+        "stages": "带带带"
+      },
+      "辛巳10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "辛亥10": {
+        "w": "巳申亥",
+        "seats": "寅巳申",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "辛巳7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "辛亥7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "壬寅7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "壬辰7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "壬申7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "壬戌7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "壬寅4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "壬辰4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "壬午4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "壬申4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "壬戌4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "壬寅1": {
+        "w": "亥寅巳",
+        "seats": "亥寅巳",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "壬申1": {
+        "w": "亥申寅",
+        "seats": "亥申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "壬寅10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "壬申10": {
+        "w": "巳申亥",
+        "seats": "寅巳申",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "癸巳7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "癸亥7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "癸亥4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "癸未12": {
+        "w": "申寅申",
+        "seats": "未丑未",
+        "distinct": 2,
+        "stages": "带带带"
+      },
+      "癸巳10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      }
+    },
+    "T": {
+      "甲子7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "甲寅7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "甲辰7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "甲午7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "甲申7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "甲戌7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "甲子10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "甲寅10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "甲辰10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "甲午10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "甲申10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "甲戌10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "甲子1": {
+        "w": "寅巳申",
+        "seats": "寅巳申",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "甲寅1": {
+        "w": "寅巳申",
+        "seats": "寅巳申",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "甲辰1": {
+        "w": "寅巳申",
+        "seats": "寅巳申",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "甲午1": {
+        "w": "寅巳申",
+        "seats": "寅巳申",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "甲申1": {
+        "w": "寅巳申",
+        "seats": "寅巳申",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "甲戌1": {
+        "w": "寅巳申",
+        "seats": "寅巳申",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "甲辰4": {
+        "w": "申巳寅",
+        "seats": "亥申巳",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "甲午4": {
+        "w": "申巳寅",
+        "seats": "亥申巳",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "甲申4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "甲戌4": {
+        "w": "申巳寅",
+        "seats": "亥申巳",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "乙未3": {
+        "w": "亥寅巳",
+        "seats": "丑辰未",
+        "distinct": 3,
+        "stages": "衰衰衰"
+      },
+      "乙巳7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "乙亥7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "丙子10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "丙寅10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "丙辰10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "丙午10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "丙申10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "丙戌10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "丙子1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "丙寅1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "丙辰1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "丙午1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "丙申1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "丙戌1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "丙申4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "丙寅7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "丙辰7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "丙申7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "丙戌7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "丁巳1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "丁巳4": {
+        "w": "亥申巳",
+        "seats": "寅亥申",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "丁亥4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "丁巳7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "丁亥7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "丁巳10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "戊寅10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "戊辰10": {
+        "w": "亥寅巳",
+        "seats": "申亥寅",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "戊申10": {
+        "w": "寅巳申",
+        "seats": "亥寅巳",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "戊戌10": {
+        "w": "亥寅巳",
+        "seats": "申亥寅",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "戊子1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "戊寅1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "戊辰1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "戊午1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "戊申1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "戊戌1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "戊子4": {
+        "w": "寅亥申",
+        "seats": "巳寅亥",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "戊寅4": {
+        "w": "寅亥申",
+        "seats": "巳寅亥",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "戊辰4": {
+        "w": "寅亥申",
+        "seats": "巳寅亥",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "戊午4": {
+        "w": "寅亥申",
+        "seats": "巳寅亥",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "戊申4": {
+        "w": "寅亥申",
+        "seats": "巳寅亥",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "戊戌4": {
+        "w": "寅亥申",
+        "seats": "巳寅亥",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "戊寅7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "戊辰7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "戊申7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "戊戌7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "己巳1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "己巳4": {
+        "w": "寅亥申",
+        "seats": "巳寅亥",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "己亥4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "己巳7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "己亥7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "己巳10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "己亥10": {
+        "w": "寅巳申",
+        "seats": "亥寅巳",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "庚子1": {
+        "w": "申寅巳",
+        "seats": "申寅巳",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "庚寅1": {
+        "w": "申寅巳",
+        "seats": "申寅巳",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "庚辰1": {
+        "w": "申寅巳",
+        "seats": "申寅巳",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "庚午1": {
+        "w": "申寅巳",
+        "seats": "申寅巳",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "庚申1": {
+        "w": "申寅巳",
+        "seats": "申寅巳",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "庚戌1": {
+        "w": "申寅巳",
+        "seats": "申寅巳",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "庚子7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "庚寅7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "庚辰7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "庚午7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "庚申7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "庚戌7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "庚寅10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "庚辰10": {
+        "w": "寅巳申",
+        "seats": "亥寅巳",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "庚戌10": {
+        "w": "寅巳申",
+        "seats": "亥寅巳",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "辛巳4": {
+        "w": "寅亥申",
+        "seats": "巳寅亥",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "辛亥4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "辛巳7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "辛亥7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "辛巳10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "辛亥10": {
+        "w": "巳申亥",
+        "seats": "寅巳申",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "辛未12": {
+        "w": "申亥申",
+        "seats": "未戌未",
+        "distinct": 2,
+        "stages": "带带带"
+      },
+      "辛巳1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "壬寅7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "壬辰7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "壬申7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "壬戌7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "壬寅10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "壬申10": {
+        "w": "巳申亥",
+        "seats": "寅巳申",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "壬寅1": {
+        "w": "亥寅巳",
+        "seats": "亥寅巳",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "壬申1": {
+        "w": "亥申寅",
+        "seats": "亥申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "癸巳7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "癸亥7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "癸巳10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "癸未12": {
+        "w": "申寅申",
+        "seats": "未丑未",
+        "distinct": 2,
+        "stages": "带带带"
+      },
+      "癸亥4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      }
+    },
+    "D": {
+      "甲子10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "甲寅10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "甲辰10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "甲午10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "甲申10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "甲戌10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "甲子7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "甲寅7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "甲辰7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "甲午7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "甲申7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "甲戌7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "甲子1": {
+        "w": "寅巳申",
+        "seats": "寅巳申",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "甲寅1": {
+        "w": "寅巳申",
+        "seats": "寅巳申",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "甲辰1": {
+        "w": "寅巳申",
+        "seats": "寅巳申",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "甲午1": {
+        "w": "寅巳申",
+        "seats": "寅巳申",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "甲申1": {
+        "w": "寅巳申",
+        "seats": "寅巳申",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "甲戌1": {
+        "w": "寅巳申",
+        "seats": "寅巳申",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "甲辰4": {
+        "w": "申巳寅",
+        "seats": "亥申巳",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "甲午4": {
+        "w": "申巳寅",
+        "seats": "亥申巳",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "甲申4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "甲戌4": {
+        "w": "申巳寅",
+        "seats": "亥申巳",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "乙亥7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "乙未3": {
+        "w": "亥寅巳",
+        "seats": "丑辰未",
+        "distinct": 3,
+        "stages": "衰衰衰"
+      },
+      "丙子1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "丙寅1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "丙辰1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "丙午1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "丙申1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "丙戌1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "丙子10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "丙寅10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "丙辰10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "丙午10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "丙申10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "丙戌10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "丙寅4": {
+        "w": "亥申巳",
+        "seats": "寅亥申",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "丙辰4": {
+        "w": "亥申巳",
+        "seats": "寅亥申",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "丙申4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "丙戌4": {
+        "w": "亥申巳",
+        "seats": "寅亥申",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "丙寅7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "丙辰7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "丙申7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "丙戌7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "丁巳1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "丁巳4": {
+        "w": "亥申巳",
+        "seats": "寅亥申",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "丁亥4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "丁巳10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "丁巳7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "丁亥7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "戊子1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "戊寅1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "戊辰1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "戊午1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "戊申1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "戊戌1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "戊寅10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "戊辰10": {
+        "w": "亥寅巳",
+        "seats": "申亥寅",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "戊申10": {
+        "w": "寅巳申",
+        "seats": "亥寅巳",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "戊戌10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "戊子4": {
+        "w": "寅亥申",
+        "seats": "巳寅亥",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "戊寅4": {
+        "w": "寅亥申",
+        "seats": "巳寅亥",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "戊辰4": {
+        "w": "寅亥申",
+        "seats": "巳寅亥",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "戊午4": {
+        "w": "寅亥申",
+        "seats": "巳寅亥",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "戊申4": {
+        "w": "寅亥申",
+        "seats": "巳寅亥",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "戊戌4": {
+        "w": "寅亥申",
+        "seats": "巳寅亥",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "戊寅7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "戊辰7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "戊申7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "戊戌7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "己巳1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "己巳4": {
+        "w": "寅亥申",
+        "seats": "巳寅亥",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "己亥4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "己巳10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "己亥10": {
+        "w": "寅巳申",
+        "seats": "亥寅巳",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "己巳7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "己亥7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "庚寅4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "庚辰4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "庚午4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "庚申4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "庚戌4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "庚子1": {
+        "w": "申寅巳",
+        "seats": "申寅巳",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "庚寅1": {
+        "w": "申寅巳",
+        "seats": "申寅巳",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "庚辰1": {
+        "w": "申寅巳",
+        "seats": "申寅巳",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "庚午1": {
+        "w": "申寅巳",
+        "seats": "申寅巳",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "庚申1": {
+        "w": "申寅巳",
+        "seats": "申寅巳",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "庚戌1": {
+        "w": "申寅巳",
+        "seats": "申寅巳",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "庚子7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "庚寅7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "庚辰7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "庚午7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "庚申7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "庚戌7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "庚寅10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "庚辰10": {
+        "w": "寅巳申",
+        "seats": "亥寅巳",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "庚戌10": {
+        "w": "寅巳申",
+        "seats": "亥寅巳",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "辛巳4": {
+        "w": "寅亥申",
+        "seats": "巳寅亥",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "辛亥4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "辛巳7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "辛亥7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "辛巳1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "辛巳10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "辛亥10": {
+        "w": "巳申亥",
+        "seats": "寅巳申",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "辛未12": {
+        "w": "申亥申",
+        "seats": "未戌未",
+        "distinct": 2,
+        "stages": "带带带"
+      },
+      "壬寅7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "壬辰7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "壬申7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "壬戌7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "壬寅4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "壬辰4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "壬午4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "壬申4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "壬戌4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "壬寅10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "壬申10": {
+        "w": "巳申亥",
+        "seats": "寅巳申",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "壬寅1": {
+        "w": "亥寅巳",
+        "seats": "亥寅巳",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "壬申1": {
+        "w": "亥申寅",
+        "seats": "亥申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "癸巳7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "癸亥7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "癸巳10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "癸亥4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "癸未12": {
+        "w": "申寅申",
+        "seats": "未丑未",
+        "distinct": 2,
+        "stages": "带带带"
+      }
+    },
+    "F": {
+      "甲子7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "戊辰7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "庚午7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "戊子4": {
+        "w": "寅亥申",
+        "seats": "巳寅亥",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "甲午7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "戊戌7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "庚子7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "丙寅7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "壬申7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "乙亥7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "戊寅7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "甲午10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "丙申7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "壬寅7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "乙巳7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "丙午10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "戊申4": {
+        "w": "寅亥申",
+        "seats": "巳寅亥",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "戊申7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "癸亥4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "甲子1": {
+        "w": "寅巳申",
+        "seats": "寅巳申",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "甲子10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "丙寅1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "丙寅4": {
+        "w": "亥申巳",
+        "seats": "寅亥申",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "丙寅10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "戊辰1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "戊辰4": {
+        "w": "寅亥申",
+        "seats": "巳寅亥",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "戊辰10": {
+        "w": "亥寅巳",
+        "seats": "申亥寅",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "己巳1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "己巳4": {
+        "w": "寅亥申",
+        "seats": "巳寅亥",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "己巳7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "己巳10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "庚午1": {
+        "w": "申寅巳",
+        "seats": "申寅巳",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "庚午4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "辛未12": {
+        "w": "申亥申",
+        "seats": "未戌未",
+        "distinct": 2,
+        "stages": "带带带"
+      },
+      "壬申1": {
+        "w": "亥申寅",
+        "seats": "亥申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "壬申4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "壬申10": {
+        "w": "巳申亥",
+        "seats": "寅巳申",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "甲戌1": {
+        "w": "寅巳申",
+        "seats": "寅巳申",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "甲戌4": {
+        "w": "申巳寅",
+        "seats": "亥申巳",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "甲戌7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "甲戌10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "丙子1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "丙子10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "戊寅1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "戊寅4": {
+        "w": "寅亥申",
+        "seats": "巳寅亥",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "戊寅10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "庚辰1": {
+        "w": "申寅巳",
+        "seats": "申寅巳",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "庚辰4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "庚辰7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "庚辰10": {
+        "w": "寅巳申",
+        "seats": "亥寅巳",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "辛巳1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "辛巳4": {
+        "w": "寅亥申",
+        "seats": "巳寅亥",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "辛巳7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "辛巳10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "壬午4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "癸未12": {
+        "w": "申寅申",
+        "seats": "未丑未",
+        "distinct": 2,
+        "stages": "带带带"
+      },
+      "甲申1": {
+        "w": "寅巳申",
+        "seats": "寅巳申",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "甲申4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "甲申7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "甲申10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "丙戌1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "丙戌4": {
+        "w": "亥申巳",
+        "seats": "寅亥申",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "丙戌7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "丙戌10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "丁亥4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "丁亥7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "戊子1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "庚寅1": {
+        "w": "申寅巳",
+        "seats": "申寅巳",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "庚寅4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "庚寅7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "庚寅10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "壬辰4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "壬辰7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "癸巳7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "癸巳10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "甲午1": {
+        "w": "寅巳申",
+        "seats": "寅巳申",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "甲午4": {
+        "w": "申巳寅",
+        "seats": "亥申巳",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "乙未3": {
+        "w": "亥寅巳",
+        "seats": "丑辰未",
+        "distinct": 3,
+        "stages": "衰衰衰"
+      },
+      "丙申1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "丙申4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "丙申10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "戊戌1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "戊戌4": {
+        "w": "寅亥申",
+        "seats": "巳寅亥",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "戊戌10": {
+        "w": "亥寅巳",
+        "seats": "申亥寅",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "己亥4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "己亥7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "己亥10": {
+        "w": "寅巳申",
+        "seats": "亥寅巳",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "庚子1": {
+        "w": "申寅巳",
+        "seats": "申寅巳",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "壬寅1": {
+        "w": "亥寅巳",
+        "seats": "亥寅巳",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "壬寅4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "壬寅10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "甲辰1": {
+        "w": "寅巳申",
+        "seats": "寅巳申",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "甲辰4": {
+        "w": "申巳寅",
+        "seats": "亥申巳",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "甲辰7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "甲辰10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "丙午1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "戊申1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "戊申10": {
+        "w": "寅巳申",
+        "seats": "亥寅巳",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "庚戌1": {
+        "w": "申寅巳",
+        "seats": "申寅巳",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "庚戌4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "庚戌7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "庚戌10": {
+        "w": "寅巳申",
+        "seats": "亥寅巳",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "辛亥4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "辛亥7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "辛亥10": {
+        "w": "巳申亥",
+        "seats": "寅巳申",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "甲寅1": {
+        "w": "寅巳申",
+        "seats": "寅巳申",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "甲寅7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "甲寅10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "丙辰1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "丙辰4": {
+        "w": "亥申巳",
+        "seats": "寅亥申",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "丙辰7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "丙辰10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "丁巳1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "丁巳4": {
+        "w": "亥申巳",
+        "seats": "寅亥申",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "丁巳7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "丁巳10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "戊午1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "戊午4": {
+        "w": "寅亥申",
+        "seats": "巳寅亥",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "庚申1": {
+        "w": "申寅巳",
+        "seats": "申寅巳",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "庚申4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "庚申7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "壬戌4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "壬戌7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "癸亥7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      }
+    },
+    "S": {
+      "甲子7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "丙寅7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "戊辰7": {
+        "w": "亥巳亥",
+        "seats": "巳亥巳",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "庚午7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "壬申7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "乙亥7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "戊寅7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "戊子4": {
+        "w": "寅亥申",
+        "seats": "巳寅亥",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "甲午10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "甲午7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "丙申7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "戊戌7": {
+        "w": "亥巳亥",
+        "seats": "巳亥巳",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "庚子7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "壬寅7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "乙巳7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "丙午10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "戊申4": {
+        "w": "寅亥申",
+        "seats": "巳寅亥",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "戊申7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "癸亥4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "甲子1": {
+        "w": "寅巳申",
+        "seats": "寅巳申",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "甲子10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "丙寅1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "丙寅4": {
+        "w": "亥申巳",
+        "seats": "寅亥申",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "丙寅10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "戊辰1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "戊辰4": {
+        "w": "寅亥申",
+        "seats": "巳寅亥",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "戊辰10": {
+        "w": "亥寅巳",
+        "seats": "申亥寅",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "己巳1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "己巳4": {
+        "w": "寅亥申",
+        "seats": "巳寅亥",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "己巳7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "己巳10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "庚午1": {
+        "w": "申寅巳",
+        "seats": "申寅巳",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "庚午4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "辛未12": {
+        "w": "申亥申",
+        "seats": "未戌未",
+        "distinct": 2,
+        "stages": "带带带"
+      },
+      "壬申1": {
+        "w": "亥申寅",
+        "seats": "亥申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "壬申4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "壬申10": {
+        "w": "巳申亥",
+        "seats": "寅巳申",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "甲戌1": {
+        "w": "寅巳申",
+        "seats": "寅巳申",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "甲戌4": {
+        "w": "申巳寅",
+        "seats": "亥申巳",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "甲戌7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "甲戌10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "丙子1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "丙子10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "戊寅1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "戊寅4": {
+        "w": "寅亥申",
+        "seats": "巳寅亥",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "戊寅10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "庚辰1": {
+        "w": "申寅巳",
+        "seats": "申寅巳",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "庚辰4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "庚辰7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "庚辰10": {
+        "w": "寅巳申",
+        "seats": "亥寅巳",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "辛巳1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "辛巳4": {
+        "w": "寅亥申",
+        "seats": "巳寅亥",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "辛巳7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "辛巳10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "壬午4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "癸未12": {
+        "w": "申寅申",
+        "seats": "未丑未",
+        "distinct": 2,
+        "stages": "带带带"
+      },
+      "甲申1": {
+        "w": "寅巳申",
+        "seats": "寅巳申",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "甲申4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "甲申7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "甲申10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "丙戌1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "丙戌4": {
+        "w": "亥申巳",
+        "seats": "寅亥申",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "丙戌7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "丙戌10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "丁亥4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "丁亥7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "戊子1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "庚寅1": {
+        "w": "申寅巳",
+        "seats": "申寅巳",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "庚寅4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "庚寅7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "庚寅10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "壬辰4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "壬辰7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "癸巳7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "癸巳10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "甲午1": {
+        "w": "寅巳申",
+        "seats": "寅巳申",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "甲午4": {
+        "w": "申巳寅",
+        "seats": "亥申巳",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "乙未3": {
+        "w": "亥寅巳",
+        "seats": "丑辰未",
+        "distinct": 3,
+        "stages": "衰衰衰"
+      },
+      "丙申1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "丙申4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "丙申10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "戊戌1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "戊戌4": {
+        "w": "寅亥申",
+        "seats": "巳寅亥",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "戊戌10": {
+        "w": "亥寅巳",
+        "seats": "申亥寅",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "己亥4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "己亥7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "己亥10": {
+        "w": "寅巳申",
+        "seats": "亥寅巳",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "庚子1": {
+        "w": "申寅巳",
+        "seats": "申寅巳",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "壬寅1": {
+        "w": "亥寅巳",
+        "seats": "亥寅巳",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "壬寅4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "壬寅10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "甲辰1": {
+        "w": "寅巳申",
+        "seats": "寅巳申",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "甲辰4": {
+        "w": "申巳寅",
+        "seats": "亥申巳",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "甲辰7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "甲辰10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "丙午1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "戊申1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "戊申10": {
+        "w": "寅巳申",
+        "seats": "亥寅巳",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "庚戌1": {
+        "w": "申寅巳",
+        "seats": "申寅巳",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "庚戌4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "庚戌7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "庚戌10": {
+        "w": "寅巳申",
+        "seats": "亥寅巳",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "辛亥4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "辛亥7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "辛亥10": {
+        "w": "巳申亥",
+        "seats": "寅巳申",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "甲寅1": {
+        "w": "寅巳申",
+        "seats": "寅巳申",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "甲寅7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "甲寅10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "丙辰1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "丙辰4": {
+        "w": "亥申巳",
+        "seats": "寅亥申",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "丙辰7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "丙辰10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "丁巳1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "丁巳4": {
+        "w": "亥申巳",
+        "seats": "寅亥申",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "丁巳7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "丁巳10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "戊午1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "戊午4": {
+        "w": "寅亥申",
+        "seats": "巳寅亥",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "庚申1": {
+        "w": "申寅巳",
+        "seats": "申寅巳",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "庚申4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "庚申7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "壬戌4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "壬戌7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "癸亥7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      }
+    },
+    "Y": {
+      "甲子7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "丙寅7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "戊辰7": {
+        "w": "亥巳亥",
+        "seats": "巳亥巳",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "庚午7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "壬申7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "乙亥7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "戊寅7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "戊子4": {
+        "w": "寅亥申",
+        "seats": "巳寅亥",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "甲午7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "甲午10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "丙申7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "戊戌7": {
+        "w": "亥巳亥",
+        "seats": "巳亥巳",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "庚子7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "壬寅7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "乙巳7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "丙午10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "戊申4": {
+        "w": "寅亥申",
+        "seats": "巳寅亥",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "戊申7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "癸亥4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "甲子1": {
+        "w": "寅巳申",
+        "seats": "寅巳申",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "甲子10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "丙寅1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "丙寅4": {
+        "w": "亥申巳",
+        "seats": "寅亥申",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "丙寅10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "戊辰1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "戊辰4": {
+        "w": "寅亥申",
+        "seats": "巳寅亥",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "戊辰10": {
+        "w": "亥寅巳",
+        "seats": "申亥寅",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "己巳1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "己巳4": {
+        "w": "寅亥申",
+        "seats": "巳寅亥",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "己巳7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "己巳10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "庚午1": {
+        "w": "申寅巳",
+        "seats": "申寅巳",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "庚午4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "辛未12": {
+        "w": "申亥申",
+        "seats": "未戌未",
+        "distinct": 2,
+        "stages": "带带带"
+      },
+      "壬申1": {
+        "w": "亥申寅",
+        "seats": "亥申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "壬申4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "壬申10": {
+        "w": "巳申亥",
+        "seats": "寅巳申",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "甲戌1": {
+        "w": "寅巳申",
+        "seats": "寅巳申",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "甲戌4": {
+        "w": "申巳寅",
+        "seats": "亥申巳",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "甲戌7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "甲戌10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "丙子1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "丙子10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "戊寅1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "戊寅4": {
+        "w": "寅亥申",
+        "seats": "巳寅亥",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "戊寅10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "庚辰1": {
+        "w": "申寅巳",
+        "seats": "申寅巳",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "庚辰4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "庚辰7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "庚辰10": {
+        "w": "寅巳申",
+        "seats": "亥寅巳",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "辛巳1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "辛巳4": {
+        "w": "寅亥申",
+        "seats": "巳寅亥",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "辛巳7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "辛巳10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "壬午4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "癸未12": {
+        "w": "申寅申",
+        "seats": "未丑未",
+        "distinct": 2,
+        "stages": "带带带"
+      },
+      "甲申1": {
+        "w": "寅巳申",
+        "seats": "寅巳申",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "甲申4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "甲申7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "甲申10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "丙戌1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "丙戌4": {
+        "w": "亥申巳",
+        "seats": "寅亥申",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "丙戌7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "丙戌10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "丁亥4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "丁亥7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "戊子1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "庚寅1": {
+        "w": "申寅巳",
+        "seats": "申寅巳",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "庚寅4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "庚寅7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "庚寅10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "壬辰4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "壬辰7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "癸巳7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "癸巳10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "甲午1": {
+        "w": "寅巳申",
+        "seats": "寅巳申",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "甲午4": {
+        "w": "申巳寅",
+        "seats": "亥申巳",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "乙未3": {
+        "w": "亥寅巳",
+        "seats": "丑辰未",
+        "distinct": 3,
+        "stages": "衰衰衰"
+      },
+      "丙申1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "丙申4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "丙申10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "戊戌1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "戊戌4": {
+        "w": "寅亥申",
+        "seats": "巳寅亥",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "戊戌10": {
+        "w": "亥寅巳",
+        "seats": "申亥寅",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "己亥4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "己亥7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "己亥10": {
+        "w": "寅巳申",
+        "seats": "亥寅巳",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "庚子1": {
+        "w": "申寅巳",
+        "seats": "申寅巳",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "壬寅1": {
+        "w": "亥寅巳",
+        "seats": "亥寅巳",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "壬寅4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "壬寅10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "甲辰1": {
+        "w": "寅巳申",
+        "seats": "寅巳申",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "甲辰4": {
+        "w": "申巳寅",
+        "seats": "亥申巳",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "甲辰7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "丙午1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "戊申1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "戊申10": {
+        "w": "寅巳申",
+        "seats": "亥寅巳",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "庚戌1": {
+        "w": "申寅巳",
+        "seats": "申寅巳",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "庚戌4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "庚戌7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "庚戌10": {
+        "w": "寅巳申",
+        "seats": "亥寅巳",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "辛亥4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "辛亥7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "辛亥10": {
+        "w": "巳申亥",
+        "seats": "寅巳申",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "甲寅1": {
+        "w": "寅巳申",
+        "seats": "寅巳申",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "甲寅7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "甲寅10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "丙辰1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "丙辰4": {
+        "w": "亥申巳",
+        "seats": "寅亥申",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "丙辰7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "丙辰10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "丁巳1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "丁巳4": {
+        "w": "亥申巳",
+        "seats": "寅亥申",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "丁巳7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "丁巳10": {
+        "w": "申亥寅",
+        "seats": "巳申亥",
+        "distinct": 3,
+        "stages": "生生生"
+      },
+      "戊午1": {
+        "w": "巳申寅",
+        "seats": "巳申寅",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "戊午4": {
+        "w": "寅亥申",
+        "seats": "巳寅亥",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "庚申1": {
+        "w": "申寅巳",
+        "seats": "申寅巳",
+        "distinct": 3,
+        "stages": "官官官"
+      },
+      "庚申4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "庚申7": {
+        "w": "寅申寅",
+        "seats": "申寅申",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "壬戌4": {
+        "w": "巳寅亥",
+        "seats": "申巳寅",
+        "distinct": 3,
+        "stages": "病病病"
+      },
+      "壬戌7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      },
+      "癸亥7": {
+        "w": "巳亥巳",
+        "seats": "亥巳亥",
+        "distinct": 2,
+        "stages": "绝绝绝"
+      }
+    }
+  }
+}
