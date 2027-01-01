@@ -1,0 +1,5794 @@
+{
+  "lessons": {
+    "戊辰7": {
+      "word": "亥巳戌辰",
+      "void": "戌亥",
+      "seats": "巳亥辰戌",
+      "mask": "1212"
+    },
+    "己丑7": {
+      "word": "丑未未丑",
+      "void": "午未",
+      "seats": "未丑丑未",
+      "mask": "2112"
+    },
+    "戊戌7": {
+      "word": "亥巳辰戌",
+      "void": "辰巳",
+      "seats": "巳亥戌辰",
+      "mask": "2112"
+    },
+    "乙巳3": {
+      "word": "寅子卯丑",
+      "void": "寅卯",
+      "seats": "辰寅巳卯",
+      "mask": "1212"
+    },
+    "丙午4": {
+      "word": "寅亥卯子",
+      "void": "寅卯",
+      "seats": "巳寅午卯",
+      "mask": "1212"
+    },
+    "丁未5": {
+      "word": "卯亥卯亥",
+      "void": "寅卯",
+      "seats": "未卯未卯",
+      "mask": "1212"
+    },
+    "丁未6": {
+      "word": "寅酉寅酉",
+      "void": "寅卯",
+      "seats": "未寅未寅",
+      "mask": "1212"
+    },
+    "辛亥9": {
+      "word": "寅午卯未",
+      "void": "寅卯",
+      "seats": "戌寅亥卯",
+      "mask": "1212"
+    },
+    "壬子10": {
+      "word": "寅巳卯午",
+      "void": "寅卯",
+      "seats": "亥寅子卯",
+      "mask": "1212"
+    },
+    "癸丑11": {
+      "word": "卯巳卯巳",
+      "void": "寅卯",
+      "seats": "丑卯丑卯",
+      "mask": "1212"
+    },
+    "癸丑12": {
+      "word": "寅卯寅卯",
+      "void": "寅卯",
+      "seats": "丑寅丑寅",
+      "mask": "1313"
+    },
+    "甲寅2": {
+      "word": "丑子丑子",
+      "void": "子丑",
+      "seats": "寅丑寅丑",
+      "mask": "1313"
+    },
+    "甲寅3": {
+      "word": "子戌子戌",
+      "void": "子丑",
+      "seats": "寅子寅子",
+      "mask": "1212"
+    },
+    "乙卯4": {
+      "word": "丑戌子酉",
+      "void": "子丑",
+      "seats": "辰丑卯子",
+      "mask": "1212"
+    },
+    "丙辰5": {
+      "word": "丑酉子申",
+      "void": "子丑",
+      "seats": "巳丑辰子",
+      "mask": "1212"
+    },
+    "戊午6": {
+      "word": "子未丑申",
+      "void": "子丑",
+      "seats": "巳子午丑",
+      "mask": "1212"
+    },
+    "己未7": {
+      "word": "丑未丑未",
+      "void": "子丑",
+      "seats": "未丑未丑",
+      "mask": "1212"
+    },
+    "己未8": {
+      "word": "子巳子巳",
+      "void": "子丑",
+      "seats": "未子未子",
+      "mask": "1212"
+    },
+    "庚申8": {
+      "word": "丑午丑午",
+      "void": "子丑",
+      "seats": "申丑申丑",
+      "mask": "1212"
+    },
+    "庚申9": {
+      "word": "子辰子辰",
+      "void": "子丑",
+      "seats": "申子申子",
+      "mask": "1212"
+    },
+    "辛酉10": {
+      "word": "丑辰子卯",
+      "void": "子丑",
+      "seats": "戌丑酉子",
+      "mask": "1212"
+    },
+    "壬戌11": {
+      "word": "丑卯子寅",
+      "void": "子丑",
+      "seats": "亥丑戌子",
+      "mask": "1212"
+    }
+  },
+  "seen": {
+    "K": 700,
+    "T": 632,
+    "D": 710,
+    "F": 711,
+    "S": 720,
+    "Y": 720
+  },
+  "data": {
+    "K": {
+      "乙丑7": {
+        "word": "戌辰戌",
+        "void": "戌亥",
+        "seats": "辰戌辰",
+        "mask": "121",
+        "trine": false,
+        "gods": [
+          "朱常朱",
+          "朱常朱"
+        ],
+        "exception": []
+      },
+      "丙寅5": {
+        "word": "戌午寅",
+        "void": "戌亥",
+        "seats": "寅戌午",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "后白六",
+          "蛇玄青"
+        ],
+        "exception": []
+      },
+      "丁卯5": {
+        "word": "未卯亥",
+        "void": "戌亥",
+        "seats": "亥未卯",
+        "mask": "201",
+        "trine": true,
+        "gods": [
+          "常勾贵",
+          "阴空朱"
+        ],
+        "exception": [
+          "夜"
+        ]
+      },
+      "丁卯9": {
+        "word": "未亥卯",
+        "void": "戌亥",
+        "seats": "卯未亥",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "勾贵常",
+          "朱阴空"
+        ],
+        "exception": []
+      },
+      "戊辰7": {
+        "word": "巳亥巳",
+        "void": "戌亥",
+        "seats": "亥巳亥",
+        "mask": "212",
+        "trine": false,
+        "gods": [
+          "常朱常",
+          "阴勾阴"
+        ],
+        "exception": []
+      },
+      "己巳5": {
+        "word": "卯亥未",
+        "void": "戌亥",
+        "seats": "未卯亥",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "六后白",
+          "白六后"
+        ],
+        "exception": []
+      },
+      "己巳7": {
+        "word": "巳亥巳",
+        "void": "戌亥",
+        "seats": "亥巳亥",
+        "mask": "212",
+        "trine": false,
+        "gods": [
+          "白蛇白",
+          "玄六玄"
+        ],
+        "exception": []
+      },
+      "庚午5": {
+        "word": "戌午寅",
+        "void": "戌亥",
+        "seats": "寅戌午",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "六白后",
+          "六后白"
+        ],
+        "exception": []
+      },
+      "辛未4": {
+        "word": "亥未未",
+        "void": "戌亥",
+        "seats": "寅戌戌",
+        "mask": "122",
+        "trine": false,
+        "gods": [
+          "白后后",
+          "六白白"
+        ],
+        "exception": []
+      },
+      "辛未5": {
+        "word": "卯亥未",
+        "void": "戌亥",
+        "seats": "未卯亥",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "六白后",
+          "后六白"
+        ],
+        "exception": []
+      },
+      "辛未9": {
+        "word": "亥卯未",
+        "void": "戌亥",
+        "seats": "未亥卯",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "青玄蛇",
+          "六后白"
+        ],
+        "exception": []
+      },
+      "辛未10": {
+        "word": "亥丑丑",
+        "void": "戌亥",
+        "seats": "申戌戌",
+        "mask": "122",
+        "trine": false,
+        "gods": [
+          "青白白",
+          "玄后后"
+        ],
+        "exception": []
+      },
+      "壬申9": {
+        "word": "未亥卯",
+        "void": "戌亥",
+        "seats": "卯未亥",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "朱空阴",
+          "勾常贵"
+        ],
+        "exception": []
+      },
+      "甲戌7": {
+        "word": "寅申寅",
+        "void": "申酉",
+        "seats": "申寅申",
+        "mask": "212",
+        "trine": false,
+        "gods": [
+          "后青后",
+          "白蛇白"
+        ],
+        "exception": []
+      },
+      "丙子5": {
+        "word": "申辰子",
+        "void": "申酉",
+        "seats": "子申辰",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "玄青蛇",
+          "后白六"
+        ],
+        "exception": []
+      },
+      "丙子9": {
+        "word": "酉丑巳",
+        "void": "申酉",
+        "seats": "巳酉丑",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "朱阴空",
+          "贵常勾"
+        ],
+        "exception": [
+          "昼"
+        ]
+      },
+      "丁丑5": {
+        "word": "巳丑酉",
+        "void": "申酉",
+        "seats": "酉巳丑",
+        "mask": "201",
+        "trine": true,
+        "gods": [
+          "空朱阴",
+          "常勾贵"
+        ],
+        "exception": []
+      },
+      "丁丑9": {
+        "word": "酉丑巳",
+        "void": "申酉",
+        "seats": "巳酉丑",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "朱阴空",
+          "贵常勾"
+        ],
+        "exception": [
+          "昼"
+        ]
+      },
+      "戊寅7": {
+        "word": "寅申寅",
+        "void": "申酉",
+        "seats": "申寅申",
+        "mask": "212",
+        "trine": false,
+        "gods": [
+          "后青后",
+          "白蛇白"
+        ],
+        "exception": []
+      },
+      "己卯7": {
+        "word": "卯酉卯",
+        "void": "申酉",
+        "seats": "酉卯酉",
+        "mask": "212",
+        "trine": false,
+        "gods": [
+          "玄六玄",
+          "白蛇白"
+        ],
+        "exception": []
+      },
+      "庚辰5": {
+        "word": "子申辰",
+        "void": "申酉",
+        "seats": "辰子申",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "蛇青玄",
+          "青蛇玄"
+        ],
+        "exception": []
+      },
+      "庚辰7": {
+        "word": "寅申寅",
+        "void": "申酉",
+        "seats": "申寅申",
+        "mask": "212",
+        "trine": false,
+        "gods": [
+          "后青后",
+          "白蛇白"
+        ],
+        "exception": []
+      },
+      "庚辰9": {
+        "word": "辰申子",
+        "void": "申酉",
+        "seats": "子辰申",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "exception": []
+      },
+      "辛巳9": {
+        "word": "酉丑巳",
+        "void": "申酉",
+        "seats": "巳酉丑",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "六白后",
+          "青蛇玄"
+        ],
+        "exception": []
+      },
+      "癸未5": {
+        "word": "巳丑酉",
+        "void": "申酉",
+        "seats": "酉巳丑",
+        "mask": "201",
+        "trine": true,
+        "gods": [
+          "贵勾常",
+          "阴朱空"
+        ],
+        "exception": []
+      },
+      "癸未9": {
+        "word": "酉丑巳",
+        "void": "申酉",
+        "seats": "巳酉丑",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "勾常贵",
+          "空阴朱"
+        ],
+        "exception": []
+      },
+      "丁亥5": {
+        "word": "未卯亥",
+        "void": "午未",
+        "seats": "亥未卯",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "常勾贵",
+          "阴空朱"
+        ],
+        "exception": []
+      },
+      "丁亥9": {
+        "word": "未亥卯",
+        "void": "午未",
+        "seats": "卯未亥",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "勾贵常",
+          "朱阴空"
+        ],
+        "exception": [
+          "夜"
+        ]
+      },
+      "丁亥10": {
+        "word": "午戌寅",
+        "void": "午未",
+        "seats": "卯未亥",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "青蛇玄",
+          "六后白"
+        ],
+        "exception": []
+      },
+      "戊子7": {
+        "word": "午子午",
+        "void": "午未",
+        "seats": "子午子",
+        "mask": "121",
+        "trine": false,
+        "gods": [
+          "白蛇白",
+          "后青后"
+        ],
+        "exception": []
+      },
+      "庚寅5": {
+        "word": "戌午寅",
+        "void": "午未",
+        "seats": "寅戌午",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "六白后",
+          "六后白"
+        ],
+        "exception": []
+      },
+      "辛卯5": {
+        "word": "未卯亥",
+        "void": "午未",
+        "seats": "亥未卯",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "后六白",
+          "白后六"
+        ],
+        "exception": []
+      },
+      "辛卯9": {
+        "word": "未亥卯",
+        "void": "午未",
+        "seats": "卯未亥",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "蛇青玄",
+          "白六后"
+        ],
+        "exception": []
+      },
+      "壬辰9": {
+        "word": "未亥卯",
+        "void": "午未",
+        "seats": "卯未亥",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "朱空阴",
+          "勾常贵"
+        ],
+        "exception": []
+      },
+      "甲午12": {
+        "word": "辰巳午",
+        "void": "辰巳",
+        "seats": "卯辰巳",
+        "mask": "132",
+        "trine": false,
+        "gods": [
+          "六勾青",
+          "六朱蛇"
+        ],
+        "exception": []
+      },
+      "乙未7": {
+        "word": "戌辰戌",
+        "void": "辰巳",
+        "seats": "辰戌辰",
+        "mask": "212",
+        "trine": false,
+        "gods": [
+          "朱常朱",
+          "朱常朱"
+        ],
+        "exception": []
+      },
+      "丙申5": {
+        "word": "子申辰",
+        "void": "辰巳",
+        "seats": "辰子申",
+        "mask": "201",
+        "trine": true,
+        "gods": [
+          "蛇玄青",
+          "六后白"
+        ],
+        "exception": []
+      },
+      "丙申9": {
+        "word": "酉丑巳",
+        "void": "辰巳",
+        "seats": "巳酉丑",
+        "mask": "201",
+        "trine": true,
+        "gods": [
+          "朱阴空",
+          "贵常勾"
+        ],
+        "exception": []
+      },
+      "丁酉5": {
+        "word": "巳丑酉",
+        "void": "辰巳",
+        "seats": "酉巳丑",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "空朱阴",
+          "常勾贵"
+        ],
+        "exception": []
+      },
+      "戊戌7": {
+        "word": "巳亥巳",
+        "void": "辰巳",
+        "seats": "亥巳亥",
+        "mask": "121",
+        "trine": false,
+        "gods": [
+          "常朱常",
+          "阴勾阴"
+        ],
+        "exception": []
+      },
+      "己亥7": {
+        "word": "巳亥巳",
+        "void": "辰巳",
+        "seats": "亥巳亥",
+        "mask": "121",
+        "trine": false,
+        "gods": [
+          "白蛇白",
+          "玄六玄"
+        ],
+        "exception": []
+      },
+      "庚子5": {
+        "word": "子申辰",
+        "void": "辰巳",
+        "seats": "辰子申",
+        "mask": "201",
+        "trine": true,
+        "gods": [
+          "蛇青玄",
+          "青蛇玄"
+        ],
+        "exception": []
+      },
+      "庚子9": {
+        "word": "辰申子",
+        "void": "辰巳",
+        "seats": "子辰申",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "exception": []
+      },
+      "辛丑5": {
+        "word": "巳酉丑",
+        "void": "辰巳",
+        "seats": "酉丑巳",
+        "mask": "102",
+        "trine": true,
+        "gods": [
+          "蛇玄青",
+          "玄青蛇"
+        ],
+        "exception": []
+      },
+      "辛丑9": {
+        "word": "酉丑巳",
+        "void": "辰巳",
+        "seats": "巳酉丑",
+        "mask": "201",
+        "trine": true,
+        "gods": [
+          "六白后",
+          "青蛇玄"
+        ],
+        "exception": []
+      },
+      "壬寅12": {
+        "word": "辰巳午",
+        "void": "辰巳",
+        "seats": "卯辰巳",
+        "mask": "132",
+        "trine": false,
+        "gods": [
+          "后贵蛇",
+          "蛇朱六"
+        ],
+        "exception": []
+      },
+      "癸卯9": {
+        "word": "酉丑巳",
+        "void": "辰巳",
+        "seats": "巳酉丑",
+        "mask": "201",
+        "trine": true,
+        "gods": [
+          "勾常贵",
+          "空阴朱"
+        ],
+        "exception": []
+      },
+      "癸卯12": {
+        "word": "辰巳午",
+        "void": "辰巳",
+        "seats": "卯辰巳",
+        "mask": "132",
+        "trine": false,
+        "gods": [
+          "后贵蛇",
+          "蛇朱六"
+        ],
+        "exception": []
+      },
+      "甲辰7": {
+        "word": "寅申寅",
+        "void": "寅卯",
+        "seats": "申寅申",
+        "mask": "121",
+        "trine": false,
+        "gods": [
+          "后青后",
+          "白蛇白"
+        ],
+        "exception": []
+      },
+      "乙巳2": {
+        "word": "卯丑寅",
+        "void": "寅卯",
+        "seats": "辰寅卯",
+        "mask": "123",
+        "trine": false,
+        "gods": [
+          "六蛇朱",
+          "青白空"
+        ],
+        "exception": []
+      },
+      "乙巳7": {
+        "word": "卯酉卯",
+        "void": "寅卯",
+        "seats": "酉卯酉",
+        "mask": "121",
+        "trine": false,
+        "gods": [
+          "玄六玄",
+          "白蛇白"
+        ],
+        "exception": []
+      },
+      "丙午2": {
+        "word": "卯寅丑",
+        "void": "寅卯",
+        "seats": "辰卯寅",
+        "mask": "132",
+        "trine": false,
+        "gods": [
+          "勾六朱",
+          "空白常"
+        ],
+        "exception": []
+      },
+      "丙午5": {
+        "word": "戌午寅",
+        "void": "寅卯",
+        "seats": "寅戌午",
+        "mask": "201",
+        "trine": true,
+        "gods": [
+          "后白六",
+          "蛇玄青"
+        ],
+        "exception": []
+      },
+      "丁未5": {
+        "word": "卯亥未",
+        "void": "寅卯",
+        "seats": "未卯亥",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "勾贵常",
+          "空朱阴"
+        ],
+        "exception": []
+      },
+      "丁未9": {
+        "word": "亥卯未",
+        "void": "寅卯",
+        "seats": "未亥卯",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "贵常勾",
+          "阴空朱"
+        ],
+        "exception": []
+      },
+      "戊申2": {
+        "word": "卯丑寅",
+        "void": "寅卯",
+        "seats": "辰寅卯",
+        "mask": "123",
+        "trine": false,
+        "gods": [
+          "朱贵蛇",
+          "勾空青"
+        ],
+        "exception": []
+      },
+      "戊申7": {
+        "word": "寅申寅",
+        "void": "寅卯",
+        "seats": "申寅申",
+        "mask": "121",
+        "trine": false,
+        "gods": [
+          "后青后",
+          "白蛇白"
+        ],
+        "exception": []
+      },
+      "己酉7": {
+        "word": "卯酉卯",
+        "void": "寅卯",
+        "seats": "酉卯酉",
+        "mask": "121",
+        "trine": false,
+        "gods": [
+          "玄六玄",
+          "白蛇白"
+        ],
+        "exception": []
+      },
+      "己酉9": {
+        "word": "亥卯未",
+        "void": "寅卯",
+        "seats": "未亥卯",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "蛇玄青",
+          "六白后"
+        ],
+        "exception": []
+      },
+      "庚戌7": {
+        "word": "寅申寅",
+        "void": "寅卯",
+        "seats": "申寅申",
+        "mask": "121",
+        "trine": false,
+        "gods": [
+          "后青后",
+          "白蛇白"
+        ],
+        "exception": []
+      },
+      "辛亥5": {
+        "word": "未卯亥",
+        "void": "寅卯",
+        "seats": "亥未卯",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "后六白",
+          "白后六"
+        ],
+        "exception": []
+      },
+      "辛亥9": {
+        "word": "未亥卯",
+        "void": "寅卯",
+        "seats": "卯未亥",
+        "mask": "201",
+        "trine": true,
+        "gods": [
+          "蛇青玄",
+          "白六后"
+        ],
+        "exception": []
+      },
+      "壬子5": {
+        "word": "未卯亥",
+        "void": "寅卯",
+        "seats": "亥未卯",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "阴朱空",
+          "常贵勾"
+        ],
+        "exception": []
+      },
+      "壬子9": {
+        "word": "未亥卯",
+        "void": "寅卯",
+        "seats": "卯未亥",
+        "mask": "201",
+        "trine": true,
+        "gods": [
+          "朱空阴",
+          "勾常贵"
+        ],
+        "exception": [
+          "昼"
+        ]
+      },
+      "壬子12": {
+        "word": "寅卯辰",
+        "void": "寅卯",
+        "seats": "丑寅卯",
+        "mask": "132",
+        "trine": false,
+        "gods": [
+          "玄阴后",
+          "后贵蛇"
+        ],
+        "exception": []
+      },
+      "癸丑12": {
+        "word": "寅卯辰",
+        "void": "寅卯",
+        "seats": "丑寅卯",
+        "mask": "132",
+        "trine": false,
+        "gods": [
+          "玄阴后",
+          "后贵蛇"
+        ],
+        "exception": []
+      },
+      "乙卯2": {
+        "word": "丑子亥",
+        "void": "子丑",
+        "seats": "寅丑子",
+        "mask": "132",
+        "trine": false,
+        "gods": [
+          "蛇贵后",
+          "白常玄"
+        ],
+        "exception": []
+      },
+      "丙辰5": {
+        "word": "子申辰",
+        "void": "子丑",
+        "seats": "辰子申",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "蛇玄青",
+          "六后白"
+        ],
+        "exception": []
+      },
+      "丙辰9": {
+        "word": "酉丑巳",
+        "void": "子丑",
+        "seats": "巳酉丑",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "朱阴空",
+          "贵常勾"
+        ],
+        "exception": []
+      },
+      "丁巳9": {
+        "word": "酉丑巳",
+        "void": "子丑",
+        "seats": "巳酉丑",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "朱阴空",
+          "贵常勾"
+        ],
+        "exception": []
+      },
+      "戊午7": {
+        "word": "午子午",
+        "void": "子丑",
+        "seats": "子午子",
+        "mask": "212",
+        "trine": false,
+        "gods": [
+          "白蛇白",
+          "后青后"
+        ],
+        "exception": []
+      },
+      "庚申5": {
+        "word": "子申辰",
+        "void": "子丑",
+        "seats": "辰子申",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "蛇青玄",
+          "青蛇玄"
+        ],
+        "exception": []
+      },
+      "庚申9": {
+        "word": "辰申子",
+        "void": "子丑",
+        "seats": "子辰申",
+        "mask": "201",
+        "trine": true,
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "exception": []
+      },
+      "辛酉5": {
+        "word": "巳酉丑",
+        "void": "子丑",
+        "seats": "酉丑巳",
+        "mask": "021",
+        "trine": true,
+        "gods": [
+          "蛇玄青",
+          "玄青蛇"
+        ],
+        "exception": []
+      },
+      "癸亥9": {
+        "word": "酉丑巳",
+        "void": "子丑",
+        "seats": "巳酉丑",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "勾常贵",
+          "空阴朱"
+        ],
+        "exception": [
+          "夜"
+        ]
+      }
+    },
+    "T": {
+      "乙丑7": {
+        "word": "戌辰戌",
+        "void": "戌亥",
+        "seats": "辰戌辰",
+        "mask": "121",
+        "trine": false,
+        "gods": [
+          "朱常朱",
+          "朱常朱"
+        ],
+        "exception": []
+      },
+      "丙寅5": {
+        "word": "戌午寅",
+        "void": "戌亥",
+        "seats": "寅戌午",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "后白六",
+          "蛇玄青"
+        ],
+        "exception": []
+      },
+      "丁卯5": {
+        "word": "未卯亥",
+        "void": "戌亥",
+        "seats": "亥未卯",
+        "mask": "201",
+        "trine": true,
+        "gods": [
+          "常勾贵",
+          "阴空朱"
+        ],
+        "exception": [
+          "夜"
+        ]
+      },
+      "丁卯9": {
+        "word": "未亥卯",
+        "void": "戌亥",
+        "seats": "卯未亥",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "勾贵常",
+          "朱阴空"
+        ],
+        "exception": []
+      },
+      "戊辰7": {
+        "word": "巳亥巳",
+        "void": "戌亥",
+        "seats": "亥巳亥",
+        "mask": "212",
+        "trine": false,
+        "gods": [
+          "常朱常",
+          "阴勾阴"
+        ],
+        "exception": []
+      },
+      "己巳5": {
+        "word": "卯亥未",
+        "void": "戌亥",
+        "seats": "未卯亥",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "六后白",
+          "白六后"
+        ],
+        "exception": []
+      },
+      "己巳7": {
+        "word": "巳亥巳",
+        "void": "戌亥",
+        "seats": "亥巳亥",
+        "mask": "212",
+        "trine": false,
+        "gods": [
+          "白蛇白",
+          "玄六玄"
+        ],
+        "exception": []
+      },
+      "庚午5": {
+        "word": "戌午寅",
+        "void": "戌亥",
+        "seats": "寅戌午",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "六白后",
+          "六后白"
+        ],
+        "exception": []
+      },
+      "辛未4": {
+        "word": "亥未未",
+        "void": "戌亥",
+        "seats": "寅戌戌",
+        "mask": "122",
+        "trine": false,
+        "gods": [
+          "白后后",
+          "六白白"
+        ],
+        "exception": []
+      },
+      "辛未5": {
+        "word": "卯亥未",
+        "void": "戌亥",
+        "seats": "未卯亥",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "六白后",
+          "后六白"
+        ],
+        "exception": []
+      },
+      "辛未9": {
+        "word": "亥卯未",
+        "void": "戌亥",
+        "seats": "未亥卯",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "青玄蛇",
+          "六后白"
+        ],
+        "exception": []
+      },
+      "辛未10": {
+        "word": "亥丑丑",
+        "void": "戌亥",
+        "seats": "申戌戌",
+        "mask": "122",
+        "trine": false,
+        "gods": [
+          "青白白",
+          "玄后后"
+        ],
+        "exception": []
+      },
+      "壬申9": {
+        "word": "未亥卯",
+        "void": "戌亥",
+        "seats": "卯未亥",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "朱空阴",
+          "勾常贵"
+        ],
+        "exception": []
+      },
+      "甲戌7": {
+        "word": "寅申寅",
+        "void": "申酉",
+        "seats": "申寅申",
+        "mask": "212",
+        "trine": false,
+        "gods": [
+          "后青后",
+          "白蛇白"
+        ],
+        "exception": []
+      },
+      "丙子5": {
+        "word": "申辰子",
+        "void": "申酉",
+        "seats": "子申辰",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "玄青蛇",
+          "后白六"
+        ],
+        "exception": []
+      },
+      "丙子9": {
+        "word": "酉丑巳",
+        "void": "申酉",
+        "seats": "巳酉丑",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "朱阴空",
+          "贵常勾"
+        ],
+        "exception": [
+          "昼"
+        ]
+      },
+      "丁丑9": {
+        "word": "酉丑巳",
+        "void": "申酉",
+        "seats": "巳酉丑",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "朱阴空",
+          "贵常勾"
+        ],
+        "exception": [
+          "昼"
+        ]
+      },
+      "戊寅7": {
+        "word": "寅申寅",
+        "void": "申酉",
+        "seats": "申寅申",
+        "mask": "212",
+        "trine": false,
+        "gods": [
+          "后青后",
+          "白蛇白"
+        ],
+        "exception": []
+      },
+      "己卯7": {
+        "word": "卯酉卯",
+        "void": "申酉",
+        "seats": "酉卯酉",
+        "mask": "212",
+        "trine": false,
+        "gods": [
+          "玄六玄",
+          "白蛇白"
+        ],
+        "exception": []
+      },
+      "庚辰5": {
+        "word": "子申辰",
+        "void": "申酉",
+        "seats": "辰子申",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "蛇青玄",
+          "青蛇玄"
+        ],
+        "exception": []
+      },
+      "庚辰7": {
+        "word": "寅申寅",
+        "void": "申酉",
+        "seats": "申寅申",
+        "mask": "212",
+        "trine": false,
+        "gods": [
+          "后青后",
+          "白蛇白"
+        ],
+        "exception": []
+      },
+      "庚辰9": {
+        "word": "辰申子",
+        "void": "申酉",
+        "seats": "子辰申",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "exception": []
+      },
+      "辛巳9": {
+        "word": "酉丑巳",
+        "void": "申酉",
+        "seats": "巳酉丑",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "六白后",
+          "青蛇玄"
+        ],
+        "exception": []
+      },
+      "癸未5": {
+        "word": "巳丑酉",
+        "void": "申酉",
+        "seats": "酉巳丑",
+        "mask": "201",
+        "trine": true,
+        "gods": [
+          "贵勾常",
+          "阴朱空"
+        ],
+        "exception": []
+      },
+      "丁亥5": {
+        "word": "未卯亥",
+        "void": "午未",
+        "seats": "亥未卯",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "常勾贵",
+          "阴空朱"
+        ],
+        "exception": []
+      },
+      "丁亥10": {
+        "word": "午戌寅",
+        "void": "午未",
+        "seats": "卯未亥",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "青蛇玄",
+          "六后白"
+        ],
+        "exception": []
+      },
+      "戊子7": {
+        "word": "午子午",
+        "void": "午未",
+        "seats": "子午子",
+        "mask": "121",
+        "trine": false,
+        "gods": [
+          "白蛇白",
+          "后青后"
+        ],
+        "exception": []
+      },
+      "庚寅5": {
+        "word": "戌午寅",
+        "void": "午未",
+        "seats": "寅戌午",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "六白后",
+          "六后白"
+        ],
+        "exception": []
+      },
+      "辛卯5": {
+        "word": "未卯亥",
+        "void": "午未",
+        "seats": "亥未卯",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "后六白",
+          "白后六"
+        ],
+        "exception": []
+      },
+      "辛卯9": {
+        "word": "未亥卯",
+        "void": "午未",
+        "seats": "卯未亥",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "蛇青玄",
+          "白六后"
+        ],
+        "exception": []
+      },
+      "壬辰9": {
+        "word": "未亥卯",
+        "void": "午未",
+        "seats": "卯未亥",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "朱空阴",
+          "勾常贵"
+        ],
+        "exception": []
+      },
+      "甲午12": {
+        "word": "辰巳午",
+        "void": "辰巳",
+        "seats": "卯辰巳",
+        "mask": "132",
+        "trine": false,
+        "gods": [
+          "六勾青",
+          "六朱蛇"
+        ],
+        "exception": []
+      },
+      "乙未7": {
+        "word": "戌辰戌",
+        "void": "辰巳",
+        "seats": "辰戌辰",
+        "mask": "212",
+        "trine": false,
+        "gods": [
+          "朱常朱",
+          "朱常朱"
+        ],
+        "exception": []
+      },
+      "丙申5": {
+        "word": "子申辰",
+        "void": "辰巳",
+        "seats": "辰子申",
+        "mask": "201",
+        "trine": true,
+        "gods": [
+          "蛇玄青",
+          "六后白"
+        ],
+        "exception": []
+      },
+      "丙申9": {
+        "word": "酉丑巳",
+        "void": "辰巳",
+        "seats": "巳酉丑",
+        "mask": "201",
+        "trine": true,
+        "gods": [
+          "朱阴空",
+          "贵常勾"
+        ],
+        "exception": []
+      },
+      "丁酉5": {
+        "word": "巳丑酉",
+        "void": "辰巳",
+        "seats": "酉巳丑",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "空朱阴",
+          "常勾贵"
+        ],
+        "exception": []
+      },
+      "戊戌7": {
+        "word": "巳亥巳",
+        "void": "辰巳",
+        "seats": "亥巳亥",
+        "mask": "121",
+        "trine": false,
+        "gods": [
+          "常朱常",
+          "阴勾阴"
+        ],
+        "exception": []
+      },
+      "己亥7": {
+        "word": "巳亥巳",
+        "void": "辰巳",
+        "seats": "亥巳亥",
+        "mask": "121",
+        "trine": false,
+        "gods": [
+          "白蛇白",
+          "玄六玄"
+        ],
+        "exception": []
+      },
+      "庚子5": {
+        "word": "子申辰",
+        "void": "辰巳",
+        "seats": "辰子申",
+        "mask": "201",
+        "trine": true,
+        "gods": [
+          "蛇青玄",
+          "青蛇玄"
+        ],
+        "exception": []
+      },
+      "庚子9": {
+        "word": "辰申子",
+        "void": "辰巳",
+        "seats": "子辰申",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "exception": []
+      },
+      "辛丑5": {
+        "word": "巳酉丑",
+        "void": "辰巳",
+        "seats": "酉丑巳",
+        "mask": "102",
+        "trine": true,
+        "gods": [
+          "蛇玄青",
+          "玄青蛇"
+        ],
+        "exception": []
+      },
+      "辛丑9": {
+        "word": "酉丑巳",
+        "void": "辰巳",
+        "seats": "巳酉丑",
+        "mask": "201",
+        "trine": true,
+        "gods": [
+          "六白后",
+          "青蛇玄"
+        ],
+        "exception": []
+      },
+      "壬寅12": {
+        "word": "辰巳午",
+        "void": "辰巳",
+        "seats": "卯辰巳",
+        "mask": "132",
+        "trine": false,
+        "gods": [
+          "后贵蛇",
+          "蛇朱六"
+        ],
+        "exception": []
+      },
+      "癸卯12": {
+        "word": "辰巳午",
+        "void": "辰巳",
+        "seats": "卯辰巳",
+        "mask": "132",
+        "trine": false,
+        "gods": [
+          "后贵蛇",
+          "蛇朱六"
+        ],
+        "exception": []
+      },
+      "甲辰7": {
+        "word": "寅申寅",
+        "void": "寅卯",
+        "seats": "申寅申",
+        "mask": "121",
+        "trine": false,
+        "gods": [
+          "后青后",
+          "白蛇白"
+        ],
+        "exception": []
+      },
+      "乙巳2": {
+        "word": "卯丑寅",
+        "void": "寅卯",
+        "seats": "辰寅卯",
+        "mask": "123",
+        "trine": false,
+        "gods": [
+          "六蛇朱",
+          "青白空"
+        ],
+        "exception": []
+      },
+      "丙午2": {
+        "word": "卯寅丑",
+        "void": "寅卯",
+        "seats": "辰卯寅",
+        "mask": "132",
+        "trine": false,
+        "gods": [
+          "勾六朱",
+          "空白常"
+        ],
+        "exception": []
+      },
+      "丙午5": {
+        "word": "戌午寅",
+        "void": "寅卯",
+        "seats": "寅戌午",
+        "mask": "201",
+        "trine": true,
+        "gods": [
+          "后白六",
+          "蛇玄青"
+        ],
+        "exception": []
+      },
+      "丁未5": {
+        "word": "卯亥未",
+        "void": "寅卯",
+        "seats": "未卯亥",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "勾贵常",
+          "空朱阴"
+        ],
+        "exception": []
+      },
+      "丁未9": {
+        "word": "亥卯未",
+        "void": "寅卯",
+        "seats": "未亥卯",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "贵常勾",
+          "阴空朱"
+        ],
+        "exception": []
+      },
+      "戊申7": {
+        "word": "寅申寅",
+        "void": "寅卯",
+        "seats": "申寅申",
+        "mask": "121",
+        "trine": false,
+        "gods": [
+          "后青后",
+          "白蛇白"
+        ],
+        "exception": []
+      },
+      "己酉7": {
+        "word": "卯酉卯",
+        "void": "寅卯",
+        "seats": "酉卯酉",
+        "mask": "121",
+        "trine": false,
+        "gods": [
+          "玄六玄",
+          "白蛇白"
+        ],
+        "exception": []
+      },
+      "己酉9": {
+        "word": "亥卯未",
+        "void": "寅卯",
+        "seats": "未亥卯",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "蛇玄青",
+          "六白后"
+        ],
+        "exception": []
+      },
+      "庚戌7": {
+        "word": "寅申寅",
+        "void": "寅卯",
+        "seats": "申寅申",
+        "mask": "121",
+        "trine": false,
+        "gods": [
+          "后青后",
+          "白蛇白"
+        ],
+        "exception": []
+      },
+      "辛亥5": {
+        "word": "未卯亥",
+        "void": "寅卯",
+        "seats": "亥未卯",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "后六白",
+          "白后六"
+        ],
+        "exception": []
+      },
+      "辛亥9": {
+        "word": "未亥卯",
+        "void": "寅卯",
+        "seats": "卯未亥",
+        "mask": "201",
+        "trine": true,
+        "gods": [
+          "蛇青玄",
+          "白六后"
+        ],
+        "exception": []
+      },
+      "壬子5": {
+        "word": "未卯亥",
+        "void": "寅卯",
+        "seats": "亥未卯",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "阴朱空",
+          "常贵勾"
+        ],
+        "exception": []
+      },
+      "壬子9": {
+        "word": "未亥卯",
+        "void": "寅卯",
+        "seats": "卯未亥",
+        "mask": "201",
+        "trine": true,
+        "gods": [
+          "朱空阴",
+          "勾常贵"
+        ],
+        "exception": [
+          "昼"
+        ]
+      },
+      "壬子12": {
+        "word": "寅卯辰",
+        "void": "寅卯",
+        "seats": "丑寅卯",
+        "mask": "132",
+        "trine": false,
+        "gods": [
+          "玄阴后",
+          "后贵蛇"
+        ],
+        "exception": []
+      },
+      "癸丑12": {
+        "word": "寅卯辰",
+        "void": "寅卯",
+        "seats": "丑寅卯",
+        "mask": "132",
+        "trine": false,
+        "gods": [
+          "玄阴后",
+          "后贵蛇"
+        ],
+        "exception": []
+      },
+      "乙卯2": {
+        "word": "丑子亥",
+        "void": "子丑",
+        "seats": "寅丑子",
+        "mask": "132",
+        "trine": false,
+        "gods": [
+          "蛇贵后",
+          "白常玄"
+        ],
+        "exception": []
+      },
+      "丙辰5": {
+        "word": "子申辰",
+        "void": "子丑",
+        "seats": "辰子申",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "蛇玄青",
+          "六后白"
+        ],
+        "exception": []
+      },
+      "丙辰9": {
+        "word": "酉丑巳",
+        "void": "子丑",
+        "seats": "巳酉丑",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "朱阴空",
+          "贵常勾"
+        ],
+        "exception": []
+      },
+      "丁巳9": {
+        "word": "酉丑巳",
+        "void": "子丑",
+        "seats": "巳酉丑",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "朱阴空",
+          "贵常勾"
+        ],
+        "exception": []
+      },
+      "戊午7": {
+        "word": "午子午",
+        "void": "子丑",
+        "seats": "子午子",
+        "mask": "212",
+        "trine": false,
+        "gods": [
+          "白蛇白",
+          "后青后"
+        ],
+        "exception": []
+      },
+      "庚申5": {
+        "word": "子申辰",
+        "void": "子丑",
+        "seats": "辰子申",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "蛇青玄",
+          "青蛇玄"
+        ],
+        "exception": []
+      },
+      "庚申9": {
+        "word": "辰申子",
+        "void": "子丑",
+        "seats": "子辰申",
+        "mask": "201",
+        "trine": true,
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "exception": []
+      },
+      "辛酉5": {
+        "word": "巳酉丑",
+        "void": "子丑",
+        "seats": "酉丑巳",
+        "mask": "021",
+        "trine": true,
+        "gods": [
+          "蛇玄青",
+          "玄青蛇"
+        ],
+        "exception": []
+      }
+    },
+    "D": {
+      "丙寅5": {
+        "word": "戌午寅",
+        "void": "戌亥",
+        "seats": "寅戌午",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "后白六",
+          "蛇玄青"
+        ],
+        "exception": []
+      },
+      "丁卯5": {
+        "word": "未卯亥",
+        "void": "戌亥",
+        "seats": "亥未卯",
+        "mask": "201",
+        "trine": true,
+        "gods": [
+          "常勾贵",
+          "阴空朱"
+        ],
+        "exception": [
+          "夜"
+        ]
+      },
+      "丁卯9": {
+        "word": "未亥卯",
+        "void": "戌亥",
+        "seats": "卯未亥",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "勾贵常",
+          "朱阴空"
+        ],
+        "exception": []
+      },
+      "戊辰7": {
+        "word": "巳亥巳",
+        "void": "戌亥",
+        "seats": "亥巳亥",
+        "mask": "212",
+        "trine": false,
+        "gods": [
+          "常朱常",
+          "阴勾阴"
+        ],
+        "exception": []
+      },
+      "己巳5": {
+        "word": "卯亥未",
+        "void": "戌亥",
+        "seats": "未卯亥",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "六后白",
+          "白六后"
+        ],
+        "exception": []
+      },
+      "己巳7": {
+        "word": "巳亥巳",
+        "void": "戌亥",
+        "seats": "亥巳亥",
+        "mask": "212",
+        "trine": false,
+        "gods": [
+          "白蛇白",
+          "玄六玄"
+        ],
+        "exception": []
+      },
+      "庚午5": {
+        "word": "戌午寅",
+        "void": "戌亥",
+        "seats": "寅戌午",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "六白后",
+          "六后白"
+        ],
+        "exception": []
+      },
+      "辛未4": {
+        "word": "亥未未",
+        "void": "戌亥",
+        "seats": "寅戌戌",
+        "mask": "122",
+        "trine": false,
+        "gods": [
+          "白后后",
+          "六白白"
+        ],
+        "exception": []
+      },
+      "辛未5": {
+        "word": "卯亥未",
+        "void": "戌亥",
+        "seats": "未卯亥",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "六白后",
+          "后六白"
+        ],
+        "exception": []
+      },
+      "辛未9": {
+        "word": "亥卯未",
+        "void": "戌亥",
+        "seats": "未亥卯",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "青玄蛇",
+          "六后白"
+        ],
+        "exception": []
+      },
+      "辛未10": {
+        "word": "亥丑丑",
+        "void": "戌亥",
+        "seats": "申戌戌",
+        "mask": "122",
+        "trine": false,
+        "gods": [
+          "青白白",
+          "玄后后"
+        ],
+        "exception": []
+      },
+      "壬申9": {
+        "word": "未亥卯",
+        "void": "戌亥",
+        "seats": "卯未亥",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "朱空阴",
+          "勾常贵"
+        ],
+        "exception": []
+      },
+      "甲戌7": {
+        "word": "寅申寅",
+        "void": "申酉",
+        "seats": "申寅申",
+        "mask": "212",
+        "trine": false,
+        "gods": [
+          "后青后",
+          "白蛇白"
+        ],
+        "exception": []
+      },
+      "丙子5": {
+        "word": "申辰子",
+        "void": "申酉",
+        "seats": "子申辰",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "玄青蛇",
+          "后白六"
+        ],
+        "exception": []
+      },
+      "丙子9": {
+        "word": "酉丑巳",
+        "void": "申酉",
+        "seats": "巳酉丑",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "朱阴空",
+          "贵常勾"
+        ],
+        "exception": [
+          "昼"
+        ]
+      },
+      "丁丑5": {
+        "word": "巳丑酉",
+        "void": "申酉",
+        "seats": "酉巳丑",
+        "mask": "201",
+        "trine": true,
+        "gods": [
+          "空朱阴",
+          "常勾贵"
+        ],
+        "exception": []
+      },
+      "丁丑9": {
+        "word": "酉丑巳",
+        "void": "申酉",
+        "seats": "巳酉丑",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "朱阴空",
+          "贵常勾"
+        ],
+        "exception": [
+          "昼"
+        ]
+      },
+      "丁丑12": {
+        "word": "申酉戌",
+        "void": "申酉",
+        "seats": "未申酉",
+        "mask": "132",
+        "trine": false,
+        "gods": [
+          "六朱蛇",
+          "蛇贵后"
+        ],
+        "exception": []
+      },
+      "戊寅7": {
+        "word": "寅申寅",
+        "void": "申酉",
+        "seats": "申寅申",
+        "mask": "212",
+        "trine": false,
+        "gods": [
+          "后青后",
+          "白蛇白"
+        ],
+        "exception": []
+      },
+      "己卯7": {
+        "word": "卯酉卯",
+        "void": "申酉",
+        "seats": "酉卯酉",
+        "mask": "212",
+        "trine": false,
+        "gods": [
+          "玄六玄",
+          "白蛇白"
+        ],
+        "exception": []
+      },
+      "庚辰5": {
+        "word": "子申辰",
+        "void": "申酉",
+        "seats": "辰子申",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "蛇青玄",
+          "青蛇玄"
+        ],
+        "exception": []
+      },
+      "庚辰7": {
+        "word": "寅申寅",
+        "void": "申酉",
+        "seats": "申寅申",
+        "mask": "212",
+        "trine": false,
+        "gods": [
+          "后青后",
+          "白蛇白"
+        ],
+        "exception": []
+      },
+      "庚辰9": {
+        "word": "辰申子",
+        "void": "申酉",
+        "seats": "子辰申",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "exception": []
+      },
+      "辛巳9": {
+        "word": "酉丑巳",
+        "void": "申酉",
+        "seats": "巳酉丑",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "六白后",
+          "青蛇玄"
+        ],
+        "exception": []
+      },
+      "癸未5": {
+        "word": "巳丑酉",
+        "void": "申酉",
+        "seats": "酉巳丑",
+        "mask": "201",
+        "trine": true,
+        "gods": [
+          "贵勾常",
+          "阴朱空"
+        ],
+        "exception": []
+      },
+      "癸未9": {
+        "word": "酉丑巳",
+        "void": "申酉",
+        "seats": "巳酉丑",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "勾常贵",
+          "空阴朱"
+        ],
+        "exception": []
+      },
+      "丁亥5": {
+        "word": "未卯亥",
+        "void": "午未",
+        "seats": "亥未卯",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "常勾贵",
+          "阴空朱"
+        ],
+        "exception": []
+      },
+      "丁亥9": {
+        "word": "未亥卯",
+        "void": "午未",
+        "seats": "卯未亥",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "勾贵常",
+          "朱阴空"
+        ],
+        "exception": [
+          "夜"
+        ]
+      },
+      "丁亥10": {
+        "word": "午戌寅",
+        "void": "午未",
+        "seats": "卯未亥",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "青蛇玄",
+          "六后白"
+        ],
+        "exception": []
+      },
+      "戊子7": {
+        "word": "午子午",
+        "void": "午未",
+        "seats": "子午子",
+        "mask": "121",
+        "trine": false,
+        "gods": [
+          "白蛇白",
+          "后青后"
+        ],
+        "exception": []
+      },
+      "庚寅5": {
+        "word": "戌午寅",
+        "void": "午未",
+        "seats": "寅戌午",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "六白后",
+          "六后白"
+        ],
+        "exception": []
+      },
+      "辛卯5": {
+        "word": "未卯亥",
+        "void": "午未",
+        "seats": "亥未卯",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "后六白",
+          "白后六"
+        ],
+        "exception": []
+      },
+      "辛卯9": {
+        "word": "未亥卯",
+        "void": "午未",
+        "seats": "卯未亥",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "蛇青玄",
+          "白六后"
+        ],
+        "exception": []
+      },
+      "壬辰9": {
+        "word": "未亥卯",
+        "void": "午未",
+        "seats": "卯未亥",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "朱空阴",
+          "勾常贵"
+        ],
+        "exception": []
+      },
+      "甲午12": {
+        "word": "辰巳午",
+        "void": "辰巳",
+        "seats": "卯辰巳",
+        "mask": "132",
+        "trine": false,
+        "gods": [
+          "六勾青",
+          "六朱蛇"
+        ],
+        "exception": []
+      },
+      "乙未7": {
+        "word": "戌辰戌",
+        "void": "辰巳",
+        "seats": "辰戌辰",
+        "mask": "212",
+        "trine": false,
+        "gods": [
+          "朱常朱",
+          "朱常朱"
+        ],
+        "exception": []
+      },
+      "丙申5": {
+        "word": "子申辰",
+        "void": "辰巳",
+        "seats": "辰子申",
+        "mask": "201",
+        "trine": true,
+        "gods": [
+          "蛇玄青",
+          "六后白"
+        ],
+        "exception": []
+      },
+      "丙申9": {
+        "word": "酉丑巳",
+        "void": "辰巳",
+        "seats": "巳酉丑",
+        "mask": "201",
+        "trine": true,
+        "gods": [
+          "朱阴空",
+          "贵常勾"
+        ],
+        "exception": []
+      },
+      "丁酉5": {
+        "word": "巳丑酉",
+        "void": "辰巳",
+        "seats": "酉巳丑",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "空朱阴",
+          "常勾贵"
+        ],
+        "exception": []
+      },
+      "戊戌7": {
+        "word": "巳亥巳",
+        "void": "辰巳",
+        "seats": "亥巳亥",
+        "mask": "121",
+        "trine": false,
+        "gods": [
+          "常朱常",
+          "阴勾阴"
+        ],
+        "exception": []
+      },
+      "己亥7": {
+        "word": "巳亥巳",
+        "void": "辰巳",
+        "seats": "亥巳亥",
+        "mask": "121",
+        "trine": false,
+        "gods": [
+          "白蛇白",
+          "玄六玄"
+        ],
+        "exception": []
+      },
+      "庚子5": {
+        "word": "子申辰",
+        "void": "辰巳",
+        "seats": "辰子申",
+        "mask": "201",
+        "trine": true,
+        "gods": [
+          "蛇青玄",
+          "青蛇玄"
+        ],
+        "exception": []
+      },
+      "庚子9": {
+        "word": "辰申子",
+        "void": "辰巳",
+        "seats": "子辰申",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "exception": []
+      },
+      "辛丑5": {
+        "word": "巳丑酉",
+        "void": "辰巳",
+        "seats": "酉巳丑",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "蛇青玄",
+          "玄蛇青"
+        ],
+        "exception": []
+      },
+      "辛丑9": {
+        "word": "酉丑巳",
+        "void": "辰巳",
+        "seats": "巳酉丑",
+        "mask": "201",
+        "trine": true,
+        "gods": [
+          "六白后",
+          "青蛇玄"
+        ],
+        "exception": []
+      },
+      "壬寅12": {
+        "word": "辰巳午",
+        "void": "辰巳",
+        "seats": "卯辰巳",
+        "mask": "132",
+        "trine": false,
+        "gods": [
+          "后贵蛇",
+          "蛇朱六"
+        ],
+        "exception": []
+      },
+      "癸卯9": {
+        "word": "酉丑巳",
+        "void": "辰巳",
+        "seats": "巳酉丑",
+        "mask": "201",
+        "trine": true,
+        "gods": [
+          "勾常贵",
+          "空阴朱"
+        ],
+        "exception": []
+      },
+      "癸卯12": {
+        "word": "辰巳午",
+        "void": "辰巳",
+        "seats": "卯辰巳",
+        "mask": "132",
+        "trine": false,
+        "gods": [
+          "后贵蛇",
+          "蛇朱六"
+        ],
+        "exception": []
+      },
+      "甲辰7": {
+        "word": "寅申寅",
+        "void": "寅卯",
+        "seats": "申寅申",
+        "mask": "121",
+        "trine": false,
+        "gods": [
+          "后青后",
+          "白蛇白"
+        ],
+        "exception": []
+      },
+      "乙巳2": {
+        "word": "卯寅丑",
+        "void": "寅卯",
+        "seats": "辰卯寅",
+        "mask": "132",
+        "trine": false,
+        "gods": [
+          "六朱蛇",
+          "青空白"
+        ],
+        "exception": []
+      },
+      "丙午2": {
+        "word": "卯寅丑",
+        "void": "寅卯",
+        "seats": "辰卯寅",
+        "mask": "132",
+        "trine": false,
+        "gods": [
+          "勾六朱",
+          "空白常"
+        ],
+        "exception": []
+      },
+      "丙午5": {
+        "word": "戌午寅",
+        "void": "寅卯",
+        "seats": "寅戌午",
+        "mask": "201",
+        "trine": true,
+        "gods": [
+          "后白六",
+          "蛇玄青"
+        ],
+        "exception": []
+      },
+      "丁未5": {
+        "word": "卯亥未",
+        "void": "寅卯",
+        "seats": "未卯亥",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "勾贵常",
+          "空朱阴"
+        ],
+        "exception": []
+      },
+      "丁未9": {
+        "word": "亥卯未",
+        "void": "寅卯",
+        "seats": "未亥卯",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "贵常勾",
+          "阴空朱"
+        ],
+        "exception": []
+      },
+      "戊申2": {
+        "word": "卯寅丑",
+        "void": "寅卯",
+        "seats": "辰卯寅",
+        "mask": "132",
+        "trine": false,
+        "gods": [
+          "朱蛇贵",
+          "勾青空"
+        ],
+        "exception": []
+      },
+      "戊申7": {
+        "word": "寅申寅",
+        "void": "寅卯",
+        "seats": "申寅申",
+        "mask": "121",
+        "trine": false,
+        "gods": [
+          "后青后",
+          "白蛇白"
+        ],
+        "exception": []
+      },
+      "己酉7": {
+        "word": "卯酉卯",
+        "void": "寅卯",
+        "seats": "酉卯酉",
+        "mask": "121",
+        "trine": false,
+        "gods": [
+          "玄六玄",
+          "白蛇白"
+        ],
+        "exception": []
+      },
+      "己酉9": {
+        "word": "亥卯未",
+        "void": "寅卯",
+        "seats": "未亥卯",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "蛇玄青",
+          "六白后"
+        ],
+        "exception": []
+      },
+      "庚戌2": {
+        "word": "卯寅丑",
+        "void": "寅卯",
+        "seats": "辰卯寅",
+        "mask": "132",
+        "trine": false,
+        "gods": [
+          "朱蛇贵",
+          "勾青空"
+        ],
+        "exception": []
+      },
+      "庚戌7": {
+        "word": "寅申寅",
+        "void": "寅卯",
+        "seats": "申寅申",
+        "mask": "121",
+        "trine": false,
+        "gods": [
+          "后青后",
+          "白蛇白"
+        ],
+        "exception": []
+      },
+      "辛亥5": {
+        "word": "未卯亥",
+        "void": "寅卯",
+        "seats": "亥未卯",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "后六白",
+          "白后六"
+        ],
+        "exception": []
+      },
+      "辛亥9": {
+        "word": "未亥卯",
+        "void": "寅卯",
+        "seats": "卯未亥",
+        "mask": "201",
+        "trine": true,
+        "gods": [
+          "蛇青玄",
+          "白六后"
+        ],
+        "exception": []
+      },
+      "壬子5": {
+        "word": "未卯亥",
+        "void": "寅卯",
+        "seats": "亥未卯",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "阴朱空",
+          "常贵勾"
+        ],
+        "exception": []
+      },
+      "壬子9": {
+        "word": "未亥卯",
+        "void": "寅卯",
+        "seats": "卯未亥",
+        "mask": "201",
+        "trine": true,
+        "gods": [
+          "朱空阴",
+          "勾常贵"
+        ],
+        "exception": [
+          "昼"
+        ]
+      },
+      "壬子12": {
+        "word": "寅卯辰",
+        "void": "寅卯",
+        "seats": "丑寅卯",
+        "mask": "132",
+        "trine": false,
+        "gods": [
+          "玄阴后",
+          "后贵蛇"
+        ],
+        "exception": []
+      },
+      "癸丑12": {
+        "word": "寅卯辰",
+        "void": "寅卯",
+        "seats": "丑寅卯",
+        "mask": "132",
+        "trine": false,
+        "gods": [
+          "玄阴后",
+          "后贵蛇"
+        ],
+        "exception": []
+      },
+      "乙卯2": {
+        "word": "丑子亥",
+        "void": "子丑",
+        "seats": "寅丑子",
+        "mask": "132",
+        "trine": false,
+        "gods": [
+          "蛇贵后",
+          "白常玄"
+        ],
+        "exception": []
+      },
+      "丙辰5": {
+        "word": "子申辰",
+        "void": "子丑",
+        "seats": "辰子申",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "蛇玄青",
+          "六后白"
+        ],
+        "exception": []
+      },
+      "丙辰9": {
+        "word": "酉丑巳",
+        "void": "子丑",
+        "seats": "巳酉丑",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "朱阴空",
+          "贵常勾"
+        ],
+        "exception": []
+      },
+      "丁巳9": {
+        "word": "酉丑巳",
+        "void": "子丑",
+        "seats": "巳酉丑",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "朱阴空",
+          "贵常勾"
+        ],
+        "exception": []
+      },
+      "戊午7": {
+        "word": "午子午",
+        "void": "子丑",
+        "seats": "子午子",
+        "mask": "212",
+        "trine": false,
+        "gods": [
+          "白蛇白",
+          "后青后"
+        ],
+        "exception": []
+      },
+      "庚申5": {
+        "word": "子申辰",
+        "void": "子丑",
+        "seats": "辰子申",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "蛇青玄",
+          "青蛇玄"
+        ],
+        "exception": []
+      },
+      "庚申9": {
+        "word": "辰申子",
+        "void": "子丑",
+        "seats": "子辰申",
+        "mask": "201",
+        "trine": true,
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "exception": []
+      },
+      "辛酉5": {
+        "word": "巳丑酉",
+        "void": "子丑",
+        "seats": "酉巳丑",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "蛇青玄",
+          "玄蛇青"
+        ],
+        "exception": []
+      },
+      "癸亥9": {
+        "word": "酉丑巳",
+        "void": "子丑",
+        "seats": "巳酉丑",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "勾常贵",
+          "空阴朱"
+        ],
+        "exception": [
+          "夜"
+        ]
+      }
+    },
+    "F": {
+      "甲子5": {
+        "word": "戌午寅",
+        "void": "戌亥",
+        "seats": "寅戌午",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "六白后",
+          "六后白"
+        ],
+        "exception": []
+      },
+      "乙丑7": {
+        "word": "戌辰戌",
+        "void": "戌亥",
+        "seats": "辰戌辰",
+        "mask": "121",
+        "trine": false,
+        "gods": [
+          "朱常朱",
+          "朱常朱"
+        ],
+        "exception": []
+      },
+      "丙寅5": {
+        "word": "戌午寅",
+        "void": "戌亥",
+        "seats": "寅戌午",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "后白六",
+          "蛇玄青"
+        ],
+        "exception": []
+      },
+      "丁卯5": {
+        "word": "未卯亥",
+        "void": "戌亥",
+        "seats": "亥未卯",
+        "mask": "201",
+        "trine": true,
+        "gods": [
+          "常勾贵",
+          "阴空朱"
+        ],
+        "exception": [
+          "夜"
+        ]
+      },
+      "戊辰7": {
+        "word": "巳亥巳",
+        "void": "戌亥",
+        "seats": "亥巳亥",
+        "mask": "212",
+        "trine": false,
+        "gods": [
+          "常朱常",
+          "阴勾阴"
+        ],
+        "exception": []
+      },
+      "己巳5": {
+        "word": "卯亥未",
+        "void": "戌亥",
+        "seats": "未卯亥",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "六后白",
+          "白六后"
+        ],
+        "exception": []
+      },
+      "己巳7": {
+        "word": "巳亥巳",
+        "void": "戌亥",
+        "seats": "亥巳亥",
+        "mask": "212",
+        "trine": false,
+        "gods": [
+          "白蛇白",
+          "玄六玄"
+        ],
+        "exception": []
+      },
+      "庚午5": {
+        "word": "戌午寅",
+        "void": "戌亥",
+        "seats": "寅戌午",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "六白后",
+          "六后白"
+        ],
+        "exception": []
+      },
+      "辛未4": {
+        "word": "亥未未",
+        "void": "戌亥",
+        "seats": "寅戌戌",
+        "mask": "122",
+        "trine": false,
+        "gods": [
+          "白后后",
+          "六白白"
+        ],
+        "exception": []
+      },
+      "辛未5": {
+        "word": "卯亥未",
+        "void": "戌亥",
+        "seats": "未卯亥",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "六白后",
+          "后六白"
+        ],
+        "exception": []
+      },
+      "辛未9": {
+        "word": "亥卯未",
+        "void": "戌亥",
+        "seats": "未亥卯",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "青玄蛇",
+          "六后白"
+        ],
+        "exception": []
+      },
+      "辛未10": {
+        "word": "亥丑丑",
+        "void": "戌亥",
+        "seats": "申戌戌",
+        "mask": "122",
+        "trine": false,
+        "gods": [
+          "青白白",
+          "玄后后"
+        ],
+        "exception": []
+      },
+      "壬申9": {
+        "word": "未亥卯",
+        "void": "戌亥",
+        "seats": "卯未亥",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "朱空阴",
+          "勾常贵"
+        ],
+        "exception": []
+      },
+      "甲戌7": {
+        "word": "寅申寅",
+        "void": "申酉",
+        "seats": "申寅申",
+        "mask": "212",
+        "trine": false,
+        "gods": [
+          "后青后",
+          "白蛇白"
+        ],
+        "exception": []
+      },
+      "丙子5": {
+        "word": "申辰子",
+        "void": "申酉",
+        "seats": "子申辰",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "玄青蛇",
+          "后白六"
+        ],
+        "exception": []
+      },
+      "丙子9": {
+        "word": "酉丑巳",
+        "void": "申酉",
+        "seats": "巳酉丑",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "朱阴空",
+          "贵常勾"
+        ],
+        "exception": [
+          "昼"
+        ]
+      },
+      "丁丑5": {
+        "word": "巳丑酉",
+        "void": "申酉",
+        "seats": "酉巳丑",
+        "mask": "201",
+        "trine": true,
+        "gods": [
+          "空朱阴",
+          "常勾贵"
+        ],
+        "exception": []
+      },
+      "丁丑9": {
+        "word": "酉丑巳",
+        "void": "申酉",
+        "seats": "巳酉丑",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "朱阴空",
+          "贵常勾"
+        ],
+        "exception": [
+          "昼"
+        ]
+      },
+      "丁丑12": {
+        "word": "申酉戌",
+        "void": "申酉",
+        "seats": "未申酉",
+        "mask": "132",
+        "trine": false,
+        "gods": [
+          "六朱蛇",
+          "蛇贵后"
+        ],
+        "exception": []
+      },
+      "戊寅7": {
+        "word": "寅申寅",
+        "void": "申酉",
+        "seats": "申寅申",
+        "mask": "212",
+        "trine": false,
+        "gods": [
+          "后青后",
+          "白蛇白"
+        ],
+        "exception": []
+      },
+      "己卯7": {
+        "word": "卯酉卯",
+        "void": "申酉",
+        "seats": "酉卯酉",
+        "mask": "212",
+        "trine": false,
+        "gods": [
+          "玄六玄",
+          "白蛇白"
+        ],
+        "exception": []
+      },
+      "庚辰5": {
+        "word": "子申辰",
+        "void": "申酉",
+        "seats": "辰子申",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "蛇青玄",
+          "青蛇玄"
+        ],
+        "exception": []
+      },
+      "庚辰7": {
+        "word": "寅申寅",
+        "void": "申酉",
+        "seats": "申寅申",
+        "mask": "212",
+        "trine": false,
+        "gods": [
+          "后青后",
+          "白蛇白"
+        ],
+        "exception": []
+      },
+      "庚辰9": {
+        "word": "辰申子",
+        "void": "申酉",
+        "seats": "子辰申",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "exception": []
+      },
+      "辛巳9": {
+        "word": "酉丑巳",
+        "void": "申酉",
+        "seats": "巳酉丑",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "六白后",
+          "青蛇玄"
+        ],
+        "exception": []
+      },
+      "癸未5": {
+        "word": "巳丑酉",
+        "void": "申酉",
+        "seats": "酉巳丑",
+        "mask": "201",
+        "trine": true,
+        "gods": [
+          "贵勾常",
+          "阴朱空"
+        ],
+        "exception": []
+      },
+      "癸未9": {
+        "word": "酉丑巳",
+        "void": "申酉",
+        "seats": "巳酉丑",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "勾常贵",
+          "空阴朱"
+        ],
+        "exception": []
+      },
+      "甲申5": {
+        "word": "戌午寅",
+        "void": "午未",
+        "seats": "寅戌午",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "六白后",
+          "六后白"
+        ],
+        "exception": []
+      },
+      "丁亥5": {
+        "word": "未卯亥",
+        "void": "午未",
+        "seats": "亥未卯",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "常勾贵",
+          "阴空朱"
+        ],
+        "exception": []
+      },
+      "丁亥10": {
+        "word": "午戌寅",
+        "void": "午未",
+        "seats": "卯未亥",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "青蛇玄",
+          "六后白"
+        ],
+        "exception": []
+      },
+      "戊子7": {
+        "word": "午子午",
+        "void": "午未",
+        "seats": "子午子",
+        "mask": "121",
+        "trine": false,
+        "gods": [
+          "白蛇白",
+          "后青后"
+        ],
+        "exception": []
+      },
+      "庚寅5": {
+        "word": "戌午寅",
+        "void": "午未",
+        "seats": "寅戌午",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "六白后",
+          "六后白"
+        ],
+        "exception": []
+      },
+      "辛卯5": {
+        "word": "未卯亥",
+        "void": "午未",
+        "seats": "亥未卯",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "后六白",
+          "白后六"
+        ],
+        "exception": []
+      },
+      "辛卯9": {
+        "word": "未亥卯",
+        "void": "午未",
+        "seats": "卯未亥",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "蛇青玄",
+          "白六后"
+        ],
+        "exception": []
+      },
+      "壬辰9": {
+        "word": "未亥卯",
+        "void": "午未",
+        "seats": "卯未亥",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "朱空阴",
+          "勾常贵"
+        ],
+        "exception": []
+      },
+      "甲午12": {
+        "word": "辰巳午",
+        "void": "辰巳",
+        "seats": "卯辰巳",
+        "mask": "132",
+        "trine": false,
+        "gods": [
+          "六勾青",
+          "六朱蛇"
+        ],
+        "exception": []
+      },
+      "乙未7": {
+        "word": "戌辰戌",
+        "void": "辰巳",
+        "seats": "辰戌辰",
+        "mask": "212",
+        "trine": false,
+        "gods": [
+          "朱常朱",
+          "朱常朱"
+        ],
+        "exception": []
+      },
+      "丙申5": {
+        "word": "子申辰",
+        "void": "辰巳",
+        "seats": "辰子申",
+        "mask": "201",
+        "trine": true,
+        "gods": [
+          "蛇玄青",
+          "六后白"
+        ],
+        "exception": []
+      },
+      "丙申9": {
+        "word": "酉丑巳",
+        "void": "辰巳",
+        "seats": "巳酉丑",
+        "mask": "201",
+        "trine": true,
+        "gods": [
+          "朱阴空",
+          "贵常勾"
+        ],
+        "exception": []
+      },
+      "丁酉5": {
+        "word": "巳丑酉",
+        "void": "辰巳",
+        "seats": "酉巳丑",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "空朱阴",
+          "常勾贵"
+        ],
+        "exception": []
+      },
+      "戊戌7": {
+        "word": "巳亥巳",
+        "void": "辰巳",
+        "seats": "亥巳亥",
+        "mask": "121",
+        "trine": false,
+        "gods": [
+          "常朱常",
+          "阴勾阴"
+        ],
+        "exception": []
+      },
+      "己亥7": {
+        "word": "巳亥巳",
+        "void": "辰巳",
+        "seats": "亥巳亥",
+        "mask": "121",
+        "trine": false,
+        "gods": [
+          "白蛇白",
+          "玄六玄"
+        ],
+        "exception": []
+      },
+      "庚子5": {
+        "word": "子申辰",
+        "void": "辰巳",
+        "seats": "辰子申",
+        "mask": "201",
+        "trine": true,
+        "gods": [
+          "蛇青玄",
+          "青蛇玄"
+        ],
+        "exception": []
+      },
+      "庚子9": {
+        "word": "辰申子",
+        "void": "辰巳",
+        "seats": "子辰申",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "exception": []
+      },
+      "辛丑5": {
+        "word": "巳丑酉",
+        "void": "辰巳",
+        "seats": "酉巳丑",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "蛇青玄",
+          "玄蛇青"
+        ],
+        "exception": []
+      },
+      "辛丑9": {
+        "word": "酉丑巳",
+        "void": "辰巳",
+        "seats": "巳酉丑",
+        "mask": "201",
+        "trine": true,
+        "gods": [
+          "六白后",
+          "青蛇玄"
+        ],
+        "exception": []
+      },
+      "壬寅12": {
+        "word": "辰巳午",
+        "void": "辰巳",
+        "seats": "卯辰巳",
+        "mask": "132",
+        "trine": false,
+        "gods": [
+          "后贵蛇",
+          "蛇朱六"
+        ],
+        "exception": []
+      },
+      "癸卯9": {
+        "word": "酉丑巳",
+        "void": "辰巳",
+        "seats": "巳酉丑",
+        "mask": "201",
+        "trine": true,
+        "gods": [
+          "勾常贵",
+          "空阴朱"
+        ],
+        "exception": []
+      },
+      "癸卯12": {
+        "word": "辰巳午",
+        "void": "辰巳",
+        "seats": "卯辰巳",
+        "mask": "132",
+        "trine": false,
+        "gods": [
+          "后贵蛇",
+          "蛇朱六"
+        ],
+        "exception": []
+      },
+      "甲辰5": {
+        "word": "戌午寅",
+        "void": "寅卯",
+        "seats": "寅戌午",
+        "mask": "201",
+        "trine": true,
+        "gods": [
+          "六白后",
+          "六后白"
+        ],
+        "exception": []
+      },
+      "甲辰7": {
+        "word": "寅申寅",
+        "void": "寅卯",
+        "seats": "申寅申",
+        "mask": "121",
+        "trine": false,
+        "gods": [
+          "后青后",
+          "白蛇白"
+        ],
+        "exception": []
+      },
+      "乙巳2": {
+        "word": "卯寅丑",
+        "void": "寅卯",
+        "seats": "辰卯寅",
+        "mask": "132",
+        "trine": false,
+        "gods": [
+          "六朱蛇",
+          "青空白"
+        ],
+        "exception": []
+      },
+      "丙午2": {
+        "word": "卯寅丑",
+        "void": "寅卯",
+        "seats": "辰卯寅",
+        "mask": "132",
+        "trine": false,
+        "gods": [
+          "勾六朱",
+          "空白常"
+        ],
+        "exception": []
+      },
+      "丙午5": {
+        "word": "戌午寅",
+        "void": "寅卯",
+        "seats": "寅戌午",
+        "mask": "201",
+        "trine": true,
+        "gods": [
+          "后白六",
+          "蛇玄青"
+        ],
+        "exception": []
+      },
+      "丁未5": {
+        "word": "卯亥未",
+        "void": "寅卯",
+        "seats": "未卯亥",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "勾贵常",
+          "空朱阴"
+        ],
+        "exception": []
+      },
+      "丁未9": {
+        "word": "亥卯未",
+        "void": "寅卯",
+        "seats": "未亥卯",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "贵常勾",
+          "阴空朱"
+        ],
+        "exception": []
+      },
+      "戊申2": {
+        "word": "卯寅丑",
+        "void": "寅卯",
+        "seats": "辰卯寅",
+        "mask": "132",
+        "trine": false,
+        "gods": [
+          "朱蛇贵",
+          "勾青空"
+        ],
+        "exception": []
+      },
+      "戊申7": {
+        "word": "寅申寅",
+        "void": "寅卯",
+        "seats": "申寅申",
+        "mask": "121",
+        "trine": false,
+        "gods": [
+          "后青后",
+          "白蛇白"
+        ],
+        "exception": []
+      },
+      "己酉7": {
+        "word": "卯酉卯",
+        "void": "寅卯",
+        "seats": "酉卯酉",
+        "mask": "121",
+        "trine": false,
+        "gods": [
+          "玄六玄",
+          "白蛇白"
+        ],
+        "exception": []
+      },
+      "己酉9": {
+        "word": "亥卯未",
+        "void": "寅卯",
+        "seats": "未亥卯",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "蛇玄青",
+          "六白后"
+        ],
+        "exception": []
+      },
+      "庚戌7": {
+        "word": "寅申寅",
+        "void": "寅卯",
+        "seats": "申寅申",
+        "mask": "121",
+        "trine": false,
+        "gods": [
+          "后青后",
+          "白蛇白"
+        ],
+        "exception": []
+      },
+      "辛亥5": {
+        "word": "未卯亥",
+        "void": "寅卯",
+        "seats": "亥未卯",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "后六白",
+          "白后六"
+        ],
+        "exception": []
+      },
+      "辛亥9": {
+        "word": "未亥卯",
+        "void": "寅卯",
+        "seats": "卯未亥",
+        "mask": "201",
+        "trine": true,
+        "gods": [
+          "蛇青玄",
+          "白六后"
+        ],
+        "exception": []
+      },
+      "壬子5": {
+        "word": "未卯亥",
+        "void": "寅卯",
+        "seats": "亥未卯",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "阴朱空",
+          "常贵勾"
+        ],
+        "exception": []
+      },
+      "壬子9": {
+        "word": "未亥卯",
+        "void": "寅卯",
+        "seats": "卯未亥",
+        "mask": "201",
+        "trine": true,
+        "gods": [
+          "朱空阴",
+          "勾常贵"
+        ],
+        "exception": [
+          "昼"
+        ]
+      },
+      "壬子12": {
+        "word": "寅卯辰",
+        "void": "寅卯",
+        "seats": "丑寅卯",
+        "mask": "132",
+        "trine": false,
+        "gods": [
+          "玄阴后",
+          "后贵蛇"
+        ],
+        "exception": []
+      },
+      "癸丑12": {
+        "word": "寅卯辰",
+        "void": "寅卯",
+        "seats": "丑寅卯",
+        "mask": "132",
+        "trine": false,
+        "gods": [
+          "玄阴后",
+          "后贵蛇"
+        ],
+        "exception": []
+      },
+      "乙卯2": {
+        "word": "丑子亥",
+        "void": "子丑",
+        "seats": "寅丑子",
+        "mask": "132",
+        "trine": false,
+        "gods": [
+          "蛇贵后",
+          "白常玄"
+        ],
+        "exception": []
+      },
+      "丙辰5": {
+        "word": "子申辰",
+        "void": "子丑",
+        "seats": "辰子申",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "蛇玄青",
+          "六后白"
+        ],
+        "exception": []
+      },
+      "丙辰9": {
+        "word": "酉丑巳",
+        "void": "子丑",
+        "seats": "巳酉丑",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "朱阴空",
+          "贵常勾"
+        ],
+        "exception": []
+      },
+      "丁巳9": {
+        "word": "酉丑巳",
+        "void": "子丑",
+        "seats": "巳酉丑",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "朱阴空",
+          "贵常勾"
+        ],
+        "exception": []
+      },
+      "戊午7": {
+        "word": "午子午",
+        "void": "子丑",
+        "seats": "子午子",
+        "mask": "212",
+        "trine": false,
+        "gods": [
+          "白蛇白",
+          "后青后"
+        ],
+        "exception": []
+      },
+      "庚申5": {
+        "word": "子申辰",
+        "void": "子丑",
+        "seats": "辰子申",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "蛇青玄",
+          "青蛇玄"
+        ],
+        "exception": []
+      },
+      "庚申9": {
+        "word": "辰申子",
+        "void": "子丑",
+        "seats": "子辰申",
+        "mask": "201",
+        "trine": true,
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "exception": []
+      },
+      "辛酉5": {
+        "word": "巳丑酉",
+        "void": "子丑",
+        "seats": "酉巳丑",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "蛇青玄",
+          "玄蛇青"
+        ],
+        "exception": []
+      },
+      "癸亥9": {
+        "word": "酉丑巳",
+        "void": "子丑",
+        "seats": "巳酉丑",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "勾常贵",
+          "空阴朱"
+        ],
+        "exception": [
+          "夜"
+        ]
+      }
+    },
+    "S": {
+      "甲子5": {
+        "word": "戌午寅",
+        "void": "戌亥",
+        "seats": "寅戌午",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "六白后",
+          "六后白"
+        ],
+        "exception": []
+      },
+      "乙丑7": {
+        "word": "戌辰戌",
+        "void": "戌亥",
+        "seats": "辰戌辰",
+        "mask": "121",
+        "trine": false,
+        "gods": [
+          "朱常朱",
+          "朱常朱"
+        ],
+        "exception": []
+      },
+      "丙寅5": {
+        "word": "戌午寅",
+        "void": "戌亥",
+        "seats": "寅戌午",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "后白六",
+          "蛇玄青"
+        ],
+        "exception": []
+      },
+      "丁卯5": {
+        "word": "未卯亥",
+        "void": "戌亥",
+        "seats": "亥未卯",
+        "mask": "201",
+        "trine": true,
+        "gods": [
+          "常勾贵",
+          "阴空朱"
+        ],
+        "exception": [
+          "夜"
+        ]
+      },
+      "丁卯9": {
+        "word": "亥卯未",
+        "void": "戌亥",
+        "seats": "未亥卯",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "贵常勾",
+          "阴空朱"
+        ],
+        "exception": []
+      },
+      "戊辰7": {
+        "word": "亥巳亥",
+        "void": "戌亥",
+        "seats": "巳亥巳",
+        "mask": "121",
+        "trine": false,
+        "gods": [
+          "朱常朱",
+          "勾阴勾"
+        ],
+        "exception": []
+      },
+      "己巳5": {
+        "word": "卯亥未",
+        "void": "戌亥",
+        "seats": "未卯亥",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "六后白",
+          "白六后"
+        ],
+        "exception": []
+      },
+      "己巳7": {
+        "word": "巳亥巳",
+        "void": "戌亥",
+        "seats": "亥巳亥",
+        "mask": "212",
+        "trine": false,
+        "gods": [
+          "白蛇白",
+          "玄六玄"
+        ],
+        "exception": []
+      },
+      "辛未4": {
+        "word": "亥未未",
+        "void": "戌亥",
+        "seats": "寅戌戌",
+        "mask": "122",
+        "trine": false,
+        "gods": [
+          "白后后",
+          "六白白"
+        ],
+        "exception": []
+      },
+      "辛未5": {
+        "word": "卯亥未",
+        "void": "戌亥",
+        "seats": "未卯亥",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "六白后",
+          "后六白"
+        ],
+        "exception": []
+      },
+      "辛未9": {
+        "word": "亥卯未",
+        "void": "戌亥",
+        "seats": "未亥卯",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "青玄蛇",
+          "六后白"
+        ],
+        "exception": []
+      },
+      "辛未10": {
+        "word": "亥丑丑",
+        "void": "戌亥",
+        "seats": "申戌戌",
+        "mask": "122",
+        "trine": false,
+        "gods": [
+          "青白白",
+          "玄后后"
+        ],
+        "exception": []
+      },
+      "壬申9": {
+        "word": "未亥卯",
+        "void": "戌亥",
+        "seats": "卯未亥",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "朱空阴",
+          "勾常贵"
+        ],
+        "exception": []
+      },
+      "甲戌7": {
+        "word": "寅申寅",
+        "void": "申酉",
+        "seats": "申寅申",
+        "mask": "212",
+        "trine": false,
+        "gods": [
+          "后青后",
+          "白蛇白"
+        ],
+        "exception": []
+      },
+      "丙子5": {
+        "word": "申辰子",
+        "void": "申酉",
+        "seats": "子申辰",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "玄青蛇",
+          "后白六"
+        ],
+        "exception": []
+      },
+      "丙子9": {
+        "word": "酉丑巳",
+        "void": "申酉",
+        "seats": "巳酉丑",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "朱阴空",
+          "贵常勾"
+        ],
+        "exception": [
+          "昼"
+        ]
+      },
+      "丁丑5": {
+        "word": "巳丑酉",
+        "void": "申酉",
+        "seats": "酉巳丑",
+        "mask": "201",
+        "trine": true,
+        "gods": [
+          "空朱阴",
+          "常勾贵"
+        ],
+        "exception": []
+      },
+      "丁丑9": {
+        "word": "酉丑巳",
+        "void": "申酉",
+        "seats": "巳酉丑",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "朱阴空",
+          "贵常勾"
+        ],
+        "exception": [
+          "昼"
+        ]
+      },
+      "丁丑12": {
+        "word": "申酉戌",
+        "void": "申酉",
+        "seats": "未申酉",
+        "mask": "132",
+        "trine": false,
+        "gods": [
+          "六朱蛇",
+          "蛇贵后"
+        ],
+        "exception": []
+      },
+      "戊寅7": {
+        "word": "寅申寅",
+        "void": "申酉",
+        "seats": "申寅申",
+        "mask": "212",
+        "trine": false,
+        "gods": [
+          "后青后",
+          "白蛇白"
+        ],
+        "exception": []
+      },
+      "己卯7": {
+        "word": "卯酉卯",
+        "void": "申酉",
+        "seats": "酉卯酉",
+        "mask": "212",
+        "trine": false,
+        "gods": [
+          "玄六玄",
+          "白蛇白"
+        ],
+        "exception": []
+      },
+      "庚辰5": {
+        "word": "子申辰",
+        "void": "申酉",
+        "seats": "辰子申",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "蛇青玄",
+          "青蛇玄"
+        ],
+        "exception": []
+      },
+      "庚辰7": {
+        "word": "寅申寅",
+        "void": "申酉",
+        "seats": "申寅申",
+        "mask": "212",
+        "trine": false,
+        "gods": [
+          "后青后",
+          "白蛇白"
+        ],
+        "exception": []
+      },
+      "庚辰9": {
+        "word": "辰申子",
+        "void": "申酉",
+        "seats": "子辰申",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "exception": []
+      },
+      "辛巳9": {
+        "word": "酉丑巳",
+        "void": "申酉",
+        "seats": "巳酉丑",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "六白后",
+          "青蛇玄"
+        ],
+        "exception": []
+      },
+      "癸未9": {
+        "word": "酉丑巳",
+        "void": "申酉",
+        "seats": "巳酉丑",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "勾常贵",
+          "空阴朱"
+        ],
+        "exception": []
+      },
+      "丁亥5": {
+        "word": "未卯亥",
+        "void": "午未",
+        "seats": "亥未卯",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "常勾贵",
+          "阴空朱"
+        ],
+        "exception": []
+      },
+      "丁亥9": {
+        "word": "未亥卯",
+        "void": "午未",
+        "seats": "卯未亥",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "勾贵常",
+          "朱阴空"
+        ],
+        "exception": [
+          "夜"
+        ]
+      },
+      "丁亥10": {
+        "word": "午戌寅",
+        "void": "午未",
+        "seats": "卯未亥",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "青蛇玄",
+          "六后白"
+        ],
+        "exception": []
+      },
+      "戊子7": {
+        "word": "午子午",
+        "void": "午未",
+        "seats": "子午子",
+        "mask": "121",
+        "trine": false,
+        "gods": [
+          "白蛇白",
+          "后青后"
+        ],
+        "exception": []
+      },
+      "己丑5": {
+        "word": "卯亥未",
+        "void": "午未",
+        "seats": "未卯亥",
+        "mask": "201",
+        "trine": true,
+        "gods": [
+          "六后白",
+          "白六后"
+        ],
+        "exception": []
+      },
+      "辛卯5": {
+        "word": "未卯亥",
+        "void": "午未",
+        "seats": "亥未卯",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "后六白",
+          "白后六"
+        ],
+        "exception": []
+      },
+      "辛卯9": {
+        "word": "亥卯未",
+        "void": "午未",
+        "seats": "未亥卯",
+        "mask": "201",
+        "trine": true,
+        "gods": [
+          "青玄蛇",
+          "六后白"
+        ],
+        "exception": []
+      },
+      "壬辰9": {
+        "word": "未亥卯",
+        "void": "午未",
+        "seats": "卯未亥",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "朱空阴",
+          "勾常贵"
+        ],
+        "exception": []
+      },
+      "甲午12": {
+        "word": "辰巳午",
+        "void": "辰巳",
+        "seats": "卯辰巳",
+        "mask": "132",
+        "trine": false,
+        "gods": [
+          "六勾青",
+          "六朱蛇"
+        ],
+        "exception": []
+      },
+      "乙未7": {
+        "word": "戌辰戌",
+        "void": "辰巳",
+        "seats": "辰戌辰",
+        "mask": "212",
+        "trine": false,
+        "gods": [
+          "朱常朱",
+          "朱常朱"
+        ],
+        "exception": []
+      },
+      "丙申5": {
+        "word": "子申辰",
+        "void": "辰巳",
+        "seats": "辰子申",
+        "mask": "201",
+        "trine": true,
+        "gods": [
+          "蛇玄青",
+          "六后白"
+        ],
+        "exception": []
+      },
+      "丙申9": {
+        "word": "酉丑巳",
+        "void": "辰巳",
+        "seats": "巳酉丑",
+        "mask": "201",
+        "trine": true,
+        "gods": [
+          "朱阴空",
+          "贵常勾"
+        ],
+        "exception": []
+      },
+      "丁酉5": {
+        "word": "巳丑酉",
+        "void": "辰巳",
+        "seats": "酉巳丑",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "空朱阴",
+          "常勾贵"
+        ],
+        "exception": []
+      },
+      "戊戌7": {
+        "word": "亥巳亥",
+        "void": "辰巳",
+        "seats": "巳亥巳",
+        "mask": "212",
+        "trine": false,
+        "gods": [
+          "朱常朱",
+          "勾阴勾"
+        ],
+        "exception": []
+      },
+      "己亥7": {
+        "word": "巳亥巳",
+        "void": "辰巳",
+        "seats": "亥巳亥",
+        "mask": "121",
+        "trine": false,
+        "gods": [
+          "白蛇白",
+          "玄六玄"
+        ],
+        "exception": []
+      },
+      "庚子5": {
+        "word": "子申辰",
+        "void": "辰巳",
+        "seats": "辰子申",
+        "mask": "201",
+        "trine": true,
+        "gods": [
+          "蛇青玄",
+          "青蛇玄"
+        ],
+        "exception": []
+      },
+      "庚子9": {
+        "word": "辰申子",
+        "void": "辰巳",
+        "seats": "子辰申",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "exception": []
+      },
+      "辛丑5": {
+        "word": "巳丑酉",
+        "void": "辰巳",
+        "seats": "酉巳丑",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "蛇青玄",
+          "玄蛇青"
+        ],
+        "exception": []
+      },
+      "辛丑9": {
+        "word": "酉丑巳",
+        "void": "辰巳",
+        "seats": "巳酉丑",
+        "mask": "201",
+        "trine": true,
+        "gods": [
+          "六白后",
+          "青蛇玄"
+        ],
+        "exception": []
+      },
+      "壬寅12": {
+        "word": "辰巳午",
+        "void": "辰巳",
+        "seats": "卯辰巳",
+        "mask": "132",
+        "trine": false,
+        "gods": [
+          "后贵蛇",
+          "蛇朱六"
+        ],
+        "exception": []
+      },
+      "癸卯9": {
+        "word": "酉丑巳",
+        "void": "辰巳",
+        "seats": "巳酉丑",
+        "mask": "201",
+        "trine": true,
+        "gods": [
+          "勾常贵",
+          "空阴朱"
+        ],
+        "exception": []
+      },
+      "癸卯12": {
+        "word": "辰巳午",
+        "void": "辰巳",
+        "seats": "卯辰巳",
+        "mask": "132",
+        "trine": false,
+        "gods": [
+          "后贵蛇",
+          "蛇朱六"
+        ],
+        "exception": []
+      },
+      "甲辰7": {
+        "word": "寅申寅",
+        "void": "寅卯",
+        "seats": "申寅申",
+        "mask": "121",
+        "trine": false,
+        "gods": [
+          "后青后",
+          "白蛇白"
+        ],
+        "exception": []
+      },
+      "乙巳2": {
+        "word": "卯寅丑",
+        "void": "寅卯",
+        "seats": "辰卯寅",
+        "mask": "132",
+        "trine": false,
+        "gods": [
+          "六朱蛇",
+          "青空白"
+        ],
+        "exception": []
+      },
+      "丙午2": {
+        "word": "卯寅丑",
+        "void": "寅卯",
+        "seats": "辰卯寅",
+        "mask": "132",
+        "trine": false,
+        "gods": [
+          "勾六朱",
+          "空白常"
+        ],
+        "exception": []
+      },
+      "丙午5": {
+        "word": "戌午寅",
+        "void": "寅卯",
+        "seats": "寅戌午",
+        "mask": "201",
+        "trine": true,
+        "gods": [
+          "后白六",
+          "蛇玄青"
+        ],
+        "exception": []
+      },
+      "丁未5": {
+        "word": "卯亥未",
+        "void": "寅卯",
+        "seats": "未卯亥",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "勾贵常",
+          "空朱阴"
+        ],
+        "exception": []
+      },
+      "丁未9": {
+        "word": "亥卯未",
+        "void": "寅卯",
+        "seats": "未亥卯",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "贵常勾",
+          "阴空朱"
+        ],
+        "exception": []
+      },
+      "戊申2": {
+        "word": "卯寅丑",
+        "void": "寅卯",
+        "seats": "辰卯寅",
+        "mask": "132",
+        "trine": false,
+        "gods": [
+          "朱蛇贵",
+          "勾青空"
+        ],
+        "exception": []
+      },
+      "戊申7": {
+        "word": "寅申寅",
+        "void": "寅卯",
+        "seats": "申寅申",
+        "mask": "121",
+        "trine": false,
+        "gods": [
+          "后青后",
+          "白蛇白"
+        ],
+        "exception": []
+      },
+      "己酉5": {
+        "word": "卯亥未",
+        "void": "寅卯",
+        "seats": "未卯亥",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "六后白",
+          "白六后"
+        ],
+        "exception": []
+      },
+      "己酉7": {
+        "word": "卯酉卯",
+        "void": "寅卯",
+        "seats": "酉卯酉",
+        "mask": "121",
+        "trine": false,
+        "gods": [
+          "玄六玄",
+          "白蛇白"
+        ],
+        "exception": []
+      },
+      "己酉9": {
+        "word": "亥卯未",
+        "void": "寅卯",
+        "seats": "未亥卯",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "蛇玄青",
+          "六白后"
+        ],
+        "exception": []
+      },
+      "庚戌7": {
+        "word": "寅申寅",
+        "void": "寅卯",
+        "seats": "申寅申",
+        "mask": "121",
+        "trine": false,
+        "gods": [
+          "后青后",
+          "白蛇白"
+        ],
+        "exception": []
+      },
+      "辛亥5": {
+        "word": "未卯亥",
+        "void": "寅卯",
+        "seats": "亥未卯",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "后六白",
+          "白后六"
+        ],
+        "exception": []
+      },
+      "辛亥9": {
+        "word": "未亥卯",
+        "void": "寅卯",
+        "seats": "卯未亥",
+        "mask": "201",
+        "trine": true,
+        "gods": [
+          "蛇青玄",
+          "白六后"
+        ],
+        "exception": []
+      },
+      "壬子5": {
+        "word": "未卯亥",
+        "void": "寅卯",
+        "seats": "亥未卯",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "阴朱空",
+          "常贵勾"
+        ],
+        "exception": []
+      },
+      "壬子9": {
+        "word": "未亥卯",
+        "void": "寅卯",
+        "seats": "卯未亥",
+        "mask": "201",
+        "trine": true,
+        "gods": [
+          "朱空阴",
+          "勾常贵"
+        ],
+        "exception": [
+          "昼"
+        ]
+      },
+      "壬子12": {
+        "word": "寅卯辰",
+        "void": "寅卯",
+        "seats": "丑寅卯",
+        "mask": "132",
+        "trine": false,
+        "gods": [
+          "玄阴后",
+          "后贵蛇"
+        ],
+        "exception": []
+      },
+      "癸丑12": {
+        "word": "寅卯辰",
+        "void": "寅卯",
+        "seats": "丑寅卯",
+        "mask": "132",
+        "trine": false,
+        "gods": [
+          "玄阴后",
+          "后贵蛇"
+        ],
+        "exception": []
+      },
+      "乙卯2": {
+        "word": "丑子亥",
+        "void": "子丑",
+        "seats": "寅丑子",
+        "mask": "132",
+        "trine": false,
+        "gods": [
+          "蛇贵后",
+          "白常玄"
+        ],
+        "exception": []
+      },
+      "丙辰5": {
+        "word": "子申辰",
+        "void": "子丑",
+        "seats": "辰子申",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "蛇玄青",
+          "六后白"
+        ],
+        "exception": []
+      },
+      "丙辰9": {
+        "word": "酉丑巳",
+        "void": "子丑",
+        "seats": "巳酉丑",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "朱阴空",
+          "贵常勾"
+        ],
+        "exception": []
+      },
+      "丁巳9": {
+        "word": "酉丑巳",
+        "void": "子丑",
+        "seats": "巳酉丑",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "朱阴空",
+          "贵常勾"
+        ],
+        "exception": []
+      },
+      "戊午7": {
+        "word": "午子午",
+        "void": "子丑",
+        "seats": "子午子",
+        "mask": "212",
+        "trine": false,
+        "gods": [
+          "白蛇白",
+          "后青后"
+        ],
+        "exception": []
+      },
+      "庚申5": {
+        "word": "子申辰",
+        "void": "子丑",
+        "seats": "辰子申",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "蛇青玄",
+          "青蛇玄"
+        ],
+        "exception": []
+      },
+      "庚申9": {
+        "word": "辰申子",
+        "void": "子丑",
+        "seats": "子辰申",
+        "mask": "201",
+        "trine": true,
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "exception": []
+      },
+      "辛酉5": {
+        "word": "巳丑酉",
+        "void": "子丑",
+        "seats": "酉巳丑",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "蛇青玄",
+          "玄蛇青"
+        ],
+        "exception": []
+      },
+      "癸亥9": {
+        "word": "酉丑巳",
+        "void": "子丑",
+        "seats": "巳酉丑",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "勾常贵",
+          "空阴朱"
+        ],
+        "exception": [
+          "夜"
+        ]
+      }
+    },
+    "Y": {
+      "甲子5": {
+        "word": "戌午寅",
+        "void": "戌亥",
+        "seats": "寅戌午",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "六白后",
+          "六后白"
+        ],
+        "exception": []
+      },
+      "乙丑7": {
+        "word": "戌辰戌",
+        "void": "戌亥",
+        "seats": "辰戌辰",
+        "mask": "121",
+        "trine": false,
+        "gods": [
+          "朱常朱",
+          "朱常朱"
+        ],
+        "exception": []
+      },
+      "丙寅5": {
+        "word": "戌午寅",
+        "void": "戌亥",
+        "seats": "寅戌午",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "后白六",
+          "蛇玄青"
+        ],
+        "exception": []
+      },
+      "丁卯5": {
+        "word": "未卯亥",
+        "void": "戌亥",
+        "seats": "亥未卯",
+        "mask": "201",
+        "trine": true,
+        "gods": [
+          "常勾贵",
+          "阴空朱"
+        ],
+        "exception": [
+          "夜"
+        ]
+      },
+      "丁卯9": {
+        "word": "亥卯未",
+        "void": "戌亥",
+        "seats": "未亥卯",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "贵常勾",
+          "阴空朱"
+        ],
+        "exception": []
+      },
+      "戊辰7": {
+        "word": "亥巳亥",
+        "void": "戌亥",
+        "seats": "巳亥巳",
+        "mask": "121",
+        "trine": false,
+        "gods": [
+          "朱常朱",
+          "勾阴勾"
+        ],
+        "exception": []
+      },
+      "己巳5": {
+        "word": "卯亥未",
+        "void": "戌亥",
+        "seats": "未卯亥",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "六后白",
+          "白六后"
+        ],
+        "exception": []
+      },
+      "己巳7": {
+        "word": "巳亥巳",
+        "void": "戌亥",
+        "seats": "亥巳亥",
+        "mask": "212",
+        "trine": false,
+        "gods": [
+          "白蛇白",
+          "玄六玄"
+        ],
+        "exception": []
+      },
+      "辛未4": {
+        "word": "亥未未",
+        "void": "戌亥",
+        "seats": "寅戌戌",
+        "mask": "122",
+        "trine": false,
+        "gods": [
+          "白后后",
+          "六白白"
+        ],
+        "exception": []
+      },
+      "辛未5": {
+        "word": "卯亥未",
+        "void": "戌亥",
+        "seats": "未卯亥",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "六白后",
+          "后六白"
+        ],
+        "exception": []
+      },
+      "辛未9": {
+        "word": "亥卯未",
+        "void": "戌亥",
+        "seats": "未亥卯",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "青玄蛇",
+          "六后白"
+        ],
+        "exception": []
+      },
+      "辛未10": {
+        "word": "亥丑丑",
+        "void": "戌亥",
+        "seats": "申戌戌",
+        "mask": "122",
+        "trine": false,
+        "gods": [
+          "青白白",
+          "玄后后"
+        ],
+        "exception": []
+      },
+      "壬申9": {
+        "word": "未亥卯",
+        "void": "戌亥",
+        "seats": "卯未亥",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "朱空阴",
+          "勾常贵"
+        ],
+        "exception": []
+      },
+      "甲戌7": {
+        "word": "寅申寅",
+        "void": "申酉",
+        "seats": "申寅申",
+        "mask": "212",
+        "trine": false,
+        "gods": [
+          "后青后",
+          "白蛇白"
+        ],
+        "exception": []
+      },
+      "丙子5": {
+        "word": "申辰子",
+        "void": "申酉",
+        "seats": "子申辰",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "玄青蛇",
+          "后白六"
+        ],
+        "exception": []
+      },
+      "丙子9": {
+        "word": "酉丑巳",
+        "void": "申酉",
+        "seats": "巳酉丑",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "朱阴空",
+          "贵常勾"
+        ],
+        "exception": [
+          "昼"
+        ]
+      },
+      "丁丑5": {
+        "word": "巳丑酉",
+        "void": "申酉",
+        "seats": "酉巳丑",
+        "mask": "201",
+        "trine": true,
+        "gods": [
+          "空朱阴",
+          "常勾贵"
+        ],
+        "exception": []
+      },
+      "丁丑9": {
+        "word": "酉丑巳",
+        "void": "申酉",
+        "seats": "巳酉丑",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "朱阴空",
+          "贵常勾"
+        ],
+        "exception": [
+          "昼"
+        ]
+      },
+      "丁丑12": {
+        "word": "申酉戌",
+        "void": "申酉",
+        "seats": "未申酉",
+        "mask": "132",
+        "trine": false,
+        "gods": [
+          "六朱蛇",
+          "蛇贵后"
+        ],
+        "exception": []
+      },
+      "戊寅7": {
+        "word": "寅申寅",
+        "void": "申酉",
+        "seats": "申寅申",
+        "mask": "212",
+        "trine": false,
+        "gods": [
+          "后青后",
+          "白蛇白"
+        ],
+        "exception": []
+      },
+      "己卯7": {
+        "word": "卯酉卯",
+        "void": "申酉",
+        "seats": "酉卯酉",
+        "mask": "212",
+        "trine": false,
+        "gods": [
+          "玄六玄",
+          "白蛇白"
+        ],
+        "exception": []
+      },
+      "庚辰5": {
+        "word": "子申辰",
+        "void": "申酉",
+        "seats": "辰子申",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "蛇青玄",
+          "青蛇玄"
+        ],
+        "exception": []
+      },
+      "庚辰7": {
+        "word": "寅申寅",
+        "void": "申酉",
+        "seats": "申寅申",
+        "mask": "212",
+        "trine": false,
+        "gods": [
+          "后青后",
+          "白蛇白"
+        ],
+        "exception": []
+      },
+      "庚辰9": {
+        "word": "辰申子",
+        "void": "申酉",
+        "seats": "子辰申",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "exception": []
+      },
+      "辛巳9": {
+        "word": "酉丑巳",
+        "void": "申酉",
+        "seats": "巳酉丑",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "六白后",
+          "青蛇玄"
+        ],
+        "exception": []
+      },
+      "癸未9": {
+        "word": "酉丑巳",
+        "void": "申酉",
+        "seats": "巳酉丑",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "勾常贵",
+          "空阴朱"
+        ],
+        "exception": []
+      },
+      "丁亥5": {
+        "word": "未卯亥",
+        "void": "午未",
+        "seats": "亥未卯",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "常勾贵",
+          "阴空朱"
+        ],
+        "exception": []
+      },
+      "丁亥9": {
+        "word": "未亥卯",
+        "void": "午未",
+        "seats": "卯未亥",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "勾贵常",
+          "朱阴空"
+        ],
+        "exception": [
+          "夜"
+        ]
+      },
+      "丁亥10": {
+        "word": "午戌寅",
+        "void": "午未",
+        "seats": "卯未亥",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "青蛇玄",
+          "六后白"
+        ],
+        "exception": []
+      },
+      "戊子7": {
+        "word": "午子午",
+        "void": "午未",
+        "seats": "子午子",
+        "mask": "121",
+        "trine": false,
+        "gods": [
+          "白蛇白",
+          "后青后"
+        ],
+        "exception": []
+      },
+      "己丑5": {
+        "word": "卯亥未",
+        "void": "午未",
+        "seats": "未卯亥",
+        "mask": "201",
+        "trine": true,
+        "gods": [
+          "六后白",
+          "白六后"
+        ],
+        "exception": []
+      },
+      "辛卯5": {
+        "word": "未卯亥",
+        "void": "午未",
+        "seats": "亥未卯",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "后六白",
+          "白后六"
+        ],
+        "exception": []
+      },
+      "辛卯9": {
+        "word": "亥卯未",
+        "void": "午未",
+        "seats": "未亥卯",
+        "mask": "201",
+        "trine": true,
+        "gods": [
+          "青玄蛇",
+          "六后白"
+        ],
+        "exception": []
+      },
+      "壬辰9": {
+        "word": "未亥卯",
+        "void": "午未",
+        "seats": "卯未亥",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "朱空阴",
+          "勾常贵"
+        ],
+        "exception": []
+      },
+      "甲午12": {
+        "word": "辰巳午",
+        "void": "辰巳",
+        "seats": "卯辰巳",
+        "mask": "132",
+        "trine": false,
+        "gods": [
+          "六勾青",
+          "六朱蛇"
+        ],
+        "exception": []
+      },
+      "乙未7": {
+        "word": "戌辰戌",
+        "void": "辰巳",
+        "seats": "辰戌辰",
+        "mask": "212",
+        "trine": false,
+        "gods": [
+          "朱常朱",
+          "朱常朱"
+        ],
+        "exception": []
+      },
+      "丙申5": {
+        "word": "子申辰",
+        "void": "辰巳",
+        "seats": "辰子申",
+        "mask": "201",
+        "trine": true,
+        "gods": [
+          "蛇玄青",
+          "六后白"
+        ],
+        "exception": []
+      },
+      "丙申9": {
+        "word": "酉丑巳",
+        "void": "辰巳",
+        "seats": "巳酉丑",
+        "mask": "201",
+        "trine": true,
+        "gods": [
+          "朱阴空",
+          "贵常勾"
+        ],
+        "exception": []
+      },
+      "丁酉5": {
+        "word": "巳丑酉",
+        "void": "辰巳",
+        "seats": "酉巳丑",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "空朱阴",
+          "常勾贵"
+        ],
+        "exception": []
+      },
+      "戊戌7": {
+        "word": "亥巳亥",
+        "void": "辰巳",
+        "seats": "巳亥巳",
+        "mask": "212",
+        "trine": false,
+        "gods": [
+          "朱常朱",
+          "勾阴勾"
+        ],
+        "exception": []
+      },
+      "己亥7": {
+        "word": "巳亥巳",
+        "void": "辰巳",
+        "seats": "亥巳亥",
+        "mask": "121",
+        "trine": false,
+        "gods": [
+          "白蛇白",
+          "玄六玄"
+        ],
+        "exception": []
+      },
+      "庚子5": {
+        "word": "子申辰",
+        "void": "辰巳",
+        "seats": "辰子申",
+        "mask": "201",
+        "trine": true,
+        "gods": [
+          "蛇青玄",
+          "青蛇玄"
+        ],
+        "exception": []
+      },
+      "庚子9": {
+        "word": "辰申子",
+        "void": "辰巳",
+        "seats": "子辰申",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "exception": []
+      },
+      "辛丑5": {
+        "word": "巳丑酉",
+        "void": "辰巳",
+        "seats": "酉巳丑",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "蛇青玄",
+          "玄蛇青"
+        ],
+        "exception": []
+      },
+      "辛丑9": {
+        "word": "酉丑巳",
+        "void": "辰巳",
+        "seats": "巳酉丑",
+        "mask": "201",
+        "trine": true,
+        "gods": [
+          "六白后",
+          "青蛇玄"
+        ],
+        "exception": []
+      },
+      "壬寅12": {
+        "word": "辰巳午",
+        "void": "辰巳",
+        "seats": "卯辰巳",
+        "mask": "132",
+        "trine": false,
+        "gods": [
+          "后贵蛇",
+          "蛇朱六"
+        ],
+        "exception": []
+      },
+      "癸卯9": {
+        "word": "酉丑巳",
+        "void": "辰巳",
+        "seats": "巳酉丑",
+        "mask": "201",
+        "trine": true,
+        "gods": [
+          "勾常贵",
+          "空阴朱"
+        ],
+        "exception": []
+      },
+      "癸卯12": {
+        "word": "辰巳午",
+        "void": "辰巳",
+        "seats": "卯辰巳",
+        "mask": "132",
+        "trine": false,
+        "gods": [
+          "后贵蛇",
+          "蛇朱六"
+        ],
+        "exception": []
+      },
+      "甲辰7": {
+        "word": "寅申寅",
+        "void": "寅卯",
+        "seats": "申寅申",
+        "mask": "121",
+        "trine": false,
+        "gods": [
+          "后青后",
+          "白蛇白"
+        ],
+        "exception": []
+      },
+      "乙巳2": {
+        "word": "卯寅丑",
+        "void": "寅卯",
+        "seats": "辰卯寅",
+        "mask": "132",
+        "trine": false,
+        "gods": [
+          "六朱蛇",
+          "青空白"
+        ],
+        "exception": []
+      },
+      "丙午2": {
+        "word": "卯寅丑",
+        "void": "寅卯",
+        "seats": "辰卯寅",
+        "mask": "132",
+        "trine": false,
+        "gods": [
+          "勾六朱",
+          "空白常"
+        ],
+        "exception": []
+      },
+      "丙午5": {
+        "word": "戌午寅",
+        "void": "寅卯",
+        "seats": "寅戌午",
+        "mask": "201",
+        "trine": true,
+        "gods": [
+          "后白六",
+          "蛇玄青"
+        ],
+        "exception": []
+      },
+      "丁未5": {
+        "word": "卯亥未",
+        "void": "寅卯",
+        "seats": "未卯亥",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "勾贵常",
+          "空朱阴"
+        ],
+        "exception": []
+      },
+      "丁未9": {
+        "word": "亥卯未",
+        "void": "寅卯",
+        "seats": "未亥卯",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "贵常勾",
+          "阴空朱"
+        ],
+        "exception": []
+      },
+      "戊申2": {
+        "word": "卯寅丑",
+        "void": "寅卯",
+        "seats": "辰卯寅",
+        "mask": "132",
+        "trine": false,
+        "gods": [
+          "朱蛇贵",
+          "勾青空"
+        ],
+        "exception": []
+      },
+      "戊申7": {
+        "word": "寅申寅",
+        "void": "寅卯",
+        "seats": "申寅申",
+        "mask": "121",
+        "trine": false,
+        "gods": [
+          "后青后",
+          "白蛇白"
+        ],
+        "exception": []
+      },
+      "己酉5": {
+        "word": "卯亥未",
+        "void": "寅卯",
+        "seats": "未卯亥",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "六后白",
+          "白六后"
+        ],
+        "exception": []
+      },
+      "己酉7": {
+        "word": "卯酉卯",
+        "void": "寅卯",
+        "seats": "酉卯酉",
+        "mask": "121",
+        "trine": false,
+        "gods": [
+          "玄六玄",
+          "白蛇白"
+        ],
+        "exception": []
+      },
+      "己酉9": {
+        "word": "亥卯未",
+        "void": "寅卯",
+        "seats": "未亥卯",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "蛇玄青",
+          "六白后"
+        ],
+        "exception": []
+      },
+      "庚戌7": {
+        "word": "寅申寅",
+        "void": "寅卯",
+        "seats": "申寅申",
+        "mask": "121",
+        "trine": false,
+        "gods": [
+          "后青后",
+          "白蛇白"
+        ],
+        "exception": []
+      },
+      "辛亥5": {
+        "word": "未卯亥",
+        "void": "寅卯",
+        "seats": "亥未卯",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "后六白",
+          "白后六"
+        ],
+        "exception": []
+      },
+      "辛亥9": {
+        "word": "未亥卯",
+        "void": "寅卯",
+        "seats": "卯未亥",
+        "mask": "201",
+        "trine": true,
+        "gods": [
+          "蛇青玄",
+          "白六后"
+        ],
+        "exception": []
+      },
+      "壬子5": {
+        "word": "未卯亥",
+        "void": "寅卯",
+        "seats": "亥未卯",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "阴朱空",
+          "常贵勾"
+        ],
+        "exception": []
+      },
+      "壬子9": {
+        "word": "未亥卯",
+        "void": "寅卯",
+        "seats": "卯未亥",
+        "mask": "201",
+        "trine": true,
+        "gods": [
+          "朱空阴",
+          "勾常贵"
+        ],
+        "exception": [
+          "昼"
+        ]
+      },
+      "壬子12": {
+        "word": "寅卯辰",
+        "void": "寅卯",
+        "seats": "丑寅卯",
+        "mask": "132",
+        "trine": false,
+        "gods": [
+          "玄阴后",
+          "后贵蛇"
+        ],
+        "exception": []
+      },
+      "癸丑12": {
+        "word": "寅卯辰",
+        "void": "寅卯",
+        "seats": "丑寅卯",
+        "mask": "132",
+        "trine": false,
+        "gods": [
+          "玄阴后",
+          "后贵蛇"
+        ],
+        "exception": []
+      },
+      "乙卯2": {
+        "word": "丑子亥",
+        "void": "子丑",
+        "seats": "寅丑子",
+        "mask": "132",
+        "trine": false,
+        "gods": [
+          "蛇贵后",
+          "白常玄"
+        ],
+        "exception": []
+      },
+      "丙辰5": {
+        "word": "子申辰",
+        "void": "子丑",
+        "seats": "辰子申",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "蛇玄青",
+          "六后白"
+        ],
+        "exception": []
+      },
+      "丙辰9": {
+        "word": "酉丑巳",
+        "void": "子丑",
+        "seats": "巳酉丑",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "朱阴空",
+          "贵常勾"
+        ],
+        "exception": []
+      },
+      "丁巳9": {
+        "word": "酉丑巳",
+        "void": "子丑",
+        "seats": "巳酉丑",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "朱阴空",
+          "贵常勾"
+        ],
+        "exception": []
+      },
+      "戊午7": {
+        "word": "午子午",
+        "void": "子丑",
+        "seats": "子午子",
+        "mask": "212",
+        "trine": false,
+        "gods": [
+          "白蛇白",
+          "后青后"
+        ],
+        "exception": []
+      },
+      "庚申5": {
+        "word": "子申辰",
+        "void": "子丑",
+        "seats": "辰子申",
+        "mask": "120",
+        "trine": true,
+        "gods": [
+          "蛇青玄",
+          "青蛇玄"
+        ],
+        "exception": []
+      },
+      "庚申9": {
+        "word": "辰申子",
+        "void": "子丑",
+        "seats": "子辰申",
+        "mask": "201",
+        "trine": true,
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "exception": []
+      },
+      "辛酉5": {
+        "word": "巳丑酉",
+        "void": "子丑",
+        "seats": "酉巳丑",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "蛇青玄",
+          "玄蛇青"
+        ],
+        "exception": []
+      },
+      "癸亥9": {
+        "word": "酉丑巳",
+        "void": "子丑",
+        "seats": "巳酉丑",
+        "mask": "012",
+        "trine": true,
+        "gods": [
+          "勾常贵",
+          "空阴朱"
+        ],
+        "exception": [
+          "夜"
+        ]
+      }
+    }
+  },
+  "compare": {
+    "丁丑12": {
+      "K": "□□□",
+      "T": "□□□",
+      "D": "申酉戌",
+      "F": "申酉戌",
+      "S": "申酉戌",
+      "Y": "申酉戌"
+    },
+    "丙午2": {
+      "K": "卯寅丑",
+      "T": "卯寅丑",
+      "D": "卯寅丑",
+      "F": "卯寅丑",
+      "S": "卯寅丑",
+      "Y": "卯寅丑"
+    },
+    "乙丑7": {
+      "K": "戌辰戌",
+      "T": "戌辰戌",
+      "D": "□□□",
+      "F": "戌辰戌",
+      "S": "戌辰戌",
+      "Y": "戌辰戌"
+    },
+    "乙卯2": {
+      "K": "丑子亥",
+      "T": "丑子亥",
+      "D": "丑子亥",
+      "F": "丑子亥",
+      "S": "丑子亥",
+      "Y": "丑子亥"
+    },
+    "乙巳2": {
+      "K": "卯丑寅",
+      "T": "卯丑寅",
+      "D": "卯寅丑",
+      "F": "卯寅丑",
+      "S": "卯寅丑",
+      "Y": "卯寅丑"
+    },
+    "乙巳7": {
+      "K": "卯酉卯",
+      "T": "巳亥巳",
+      "D": "□□□",
+      "F": "巳亥巳",
+      "S": "巳亥巳",
+      "Y": "巳亥巳"
+    },
+    "乙未7": {
+      "K": "戌辰戌",
+      "T": "戌辰戌",
+      "D": "戌辰戌",
+      "F": "戌辰戌",
+      "S": "戌辰戌",
+      "Y": "戌辰戌"
+    },
+    "壬子12": {
+      "K": "寅卯辰",
+      "T": "寅卯辰",
+      "D": "寅卯辰",
+      "F": "寅卯辰",
+      "S": "寅卯辰",
+      "Y": "寅卯辰"
+    },
+    "壬寅12": {
+      "K": "辰巳午",
+      "T": "辰巳午",
+      "D": "辰巳午",
+      "F": "辰巳午",
+      "S": "辰巳午",
+      "Y": "辰巳午"
+    },
+    "己亥7": {
+      "K": "巳亥巳",
+      "T": "巳亥巳",
+      "D": "巳亥巳",
+      "F": "巳亥巳",
+      "S": "巳亥巳",
+      "Y": "巳亥巳"
+    },
+    "己卯7": {
+      "K": "卯酉卯",
+      "T": "卯酉卯",
+      "D": "卯酉卯",
+      "F": "卯酉卯",
+      "S": "卯酉卯",
+      "Y": "卯酉卯"
+    },
+    "己巳7": {
+      "K": "巳亥巳",
+      "T": "巳亥巳",
+      "D": "巳亥巳",
+      "F": "巳亥巳",
+      "S": "巳亥巳",
+      "Y": "巳亥巳"
+    },
+    "己酉7": {
+      "K": "卯酉卯",
+      "T": "卯酉卯",
+      "D": "卯酉卯",
+      "F": "卯酉卯",
+      "S": "卯酉卯",
+      "Y": "卯酉卯"
+    },
+    "庚戌2": {
+      "K": "午巳辰",
+      "T": "午巳辰",
+      "D": "卯寅丑",
+      "F": "午巳辰",
+      "S": "午巳辰",
+      "Y": "午巳辰"
+    },
+    "庚戌7": {
+      "K": "寅申寅",
+      "T": "寅申寅",
+      "D": "寅申寅",
+      "F": "寅申寅",
+      "S": "寅申寅",
+      "Y": "寅申寅"
+    },
+    "庚辰7": {
+      "K": "寅申寅",
+      "T": "寅申寅",
+      "D": "寅申寅",
+      "F": "寅申寅",
+      "S": "寅申寅",
+      "Y": "寅申寅"
+    },
+    "戊午7": {
+      "K": "午子午",
+      "T": "午子午",
+      "D": "午子午",
+      "F": "午子午",
+      "S": "午子午",
+      "Y": "午子午"
+    },
+    "戊子7": {
+      "K": "午子午",
+      "T": "午子午",
+      "D": "午子午",
+      "F": "午子午",
+      "S": "午子午",
+      "Y": "午子午"
+    },
+    "戊寅7": {
+      "K": "寅申寅",
+      "T": "寅申寅",
+      "D": "寅申寅",
+      "F": "寅申寅",
+      "S": "寅申寅",
+      "Y": "寅申寅"
+    },
+    "戊戌7": {
+      "K": "巳亥巳",
+      "T": "巳亥巳",
+      "D": "巳亥巳",
+      "F": "巳亥巳",
+      "S": "亥巳亥",
+      "Y": "亥巳亥"
+    },
+    "戊申2": {
+      "K": "卯丑寅",
+      "T": "□□□",
+      "D": "卯寅丑",
+      "F": "卯寅丑",
+      "S": "卯寅丑",
+      "Y": "卯寅丑"
+    },
+    "戊申7": {
+      "K": "寅申寅",
+      "T": "寅申寅",
+      "D": "寅申寅",
+      "F": "寅申寅",
+      "S": "寅申寅",
+      "Y": "寅申寅"
+    },
+    "戊辰7": {
+      "K": "巳亥巳",
+      "T": "巳亥巳",
+      "D": "巳亥巳",
+      "F": "巳亥巳",
+      "S": "亥巳亥",
+      "Y": "亥巳亥"
+    },
+    "甲午12": {
+      "K": "辰巳午",
+      "T": "辰巳午",
+      "D": "辰巳午",
+      "F": "辰巳午",
+      "S": "辰巳午",
+      "Y": "辰巳午"
+    },
+    "甲戌7": {
+      "K": "寅申寅",
+      "T": "寅申寅",
+      "D": "寅申寅",
+      "F": "寅申寅",
+      "S": "寅申寅",
+      "Y": "寅申寅"
+    },
+    "甲辰7": {
+      "K": "寅申寅",
+      "T": "寅申寅",
+      "D": "寅申寅",
+      "F": "寅申寅",
+      "S": "寅申寅",
+      "Y": "寅申寅"
+    },
+    "癸丑12": {
+      "K": "寅卯辰",
+      "T": "寅卯辰",
+      "D": "寅卯辰",
+      "F": "寅卯辰",
+      "S": "寅卯辰",
+      "Y": "寅卯辰"
+    },
+    "癸卯12": {
+      "K": "辰巳午",
+      "T": "辰巳午",
+      "D": "辰巳午",
+      "F": "辰巳午",
+      "S": "辰巳午",
+      "Y": "辰巳午"
+    },
+    "辛未10": {
+      "K": "亥丑丑",
+      "T": "亥丑丑",
+      "D": "亥丑丑",
+      "F": "亥丑丑",
+      "S": "亥丑丑",
+      "Y": "亥丑丑"
+    },
+    "辛未4": {
+      "K": "亥未未",
+      "T": "亥未未",
+      "D": "亥未未",
+      "F": "亥未未",
+      "S": "亥未未",
+      "Y": "亥未未"
+    }
+  }
+}
