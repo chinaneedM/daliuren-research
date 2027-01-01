@@ -1,0 +1,3516 @@
+{
+  "pairs": {
+    "KT同": 614,
+    "KD同": 671,
+    "KF同": 664,
+    "KS同": 660,
+    "KY同": 658,
+    "TD同": 617,
+    "TF同": 610,
+    "TS同": 603,
+    "TY同": 601,
+    "DF同": 688,
+    "DS同": 688,
+    "DY同": 686,
+    "FS同": 683,
+    "FY同": 681,
+    "SY同": 718,
+    "KT异": 13,
+    "TD异": 13,
+    "TF异": 18,
+    "TS异": 29,
+    "TY异": 31,
+    "KD异": 23,
+    "KF异": 31,
+    "KS异": 40,
+    "KY异": 42,
+    "DF异": 13,
+    "FS异": 28,
+    "FY异": 30,
+    "DS异": 22,
+    "DY异": 24,
+    "SY异": 2
+  },
+  "timing": {
+    "末": 10,
+    "中末": 12,
+    "初中末": 32,
+    "中": 2,
+    "初": 2
+  },
+  "changed": {
+    "last": 54,
+    "symbols": 36,
+    "follows": 22,
+    "returned": 10,
+    "mask": 39,
+    "anyVoid": 19,
+    "middle": 46,
+    "feeds": 13,
+    "first": 34,
+    "initialVoid": 18,
+    "initialGhost": 12,
+    "complete": 3,
+    "initialWealth": 20,
+    "salary": 12,
+    "phase": 11,
+    "inside": 8,
+    "mode": 4,
+    "fullVoid": 2
+  },
+  "rows": {
+    "甲子6": {
+      "up": "酉辰未寅",
+      "forms": {
+        "寅酉辰": "KDFSY",
+        "寅酉申": "T"
+      },
+      "missing": {},
+      "different": "末",
+      "diff": [
+        "last",
+        "symbols",
+        "follows",
+        "returned"
+      ],
+      "fields": {
+        "寅酉辰": {
+          "first": "寅",
+          "middle": "酉",
+          "last": "辰",
+          "symbols": "寅辰酉",
+          "mask": "000",
+          "initialVoid": false,
+          "anyVoid": false,
+          "fullVoid": false,
+          "follows": true,
+          "inside": true,
+          "returned": true,
+          "salary": true,
+          "phase": null,
+          "mode": "-",
+          "initialGhost": false,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": false
+        },
+        "寅酉申": {
+          "first": "寅",
+          "middle": "酉",
+          "last": "申",
+          "symbols": "寅申酉",
+          "mask": "000",
+          "initialVoid": false,
+          "anyVoid": false,
+          "fullVoid": false,
+          "follows": false,
+          "inside": true,
+          "returned": false,
+          "salary": true,
+          "phase": null,
+          "mode": "-",
+          "initialGhost": false,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": false
+        }
+      }
+    },
+    "甲子11": {
+      "up": "辰午寅辰",
+      "forms": {
+        "辰午戌": "K",
+        "辰午申": "TDFSY"
+      },
+      "missing": {},
+      "different": "末",
+      "diff": [
+        "last",
+        "symbols",
+        "mask",
+        "anyVoid",
+        "follows"
+      ],
+      "fields": {
+        "辰午戌": {
+          "first": "辰",
+          "middle": "午",
+          "last": "戌",
+          "symbols": "午戌辰",
+          "mask": "001",
+          "initialVoid": false,
+          "anyVoid": true,
+          "fullVoid": false,
+          "follows": false,
+          "inside": true,
+          "returned": false,
+          "salary": false,
+          "phase": null,
+          "mode": "-",
+          "initialGhost": false,
+          "initialWealth": true,
+          "complete": false,
+          "feeds": false
+        },
+        "辰午申": {
+          "first": "辰",
+          "middle": "午",
+          "last": "申",
+          "symbols": "午申辰",
+          "mask": "000",
+          "initialVoid": false,
+          "anyVoid": false,
+          "fullVoid": false,
+          "follows": true,
+          "inside": true,
+          "returned": false,
+          "salary": false,
+          "phase": null,
+          "mode": "-",
+          "initialGhost": false,
+          "initialWealth": true,
+          "complete": false,
+          "feeds": false
+        }
+      }
+    },
+    "乙丑5": {
+      "up": "子申酉巳",
+      "forms": {
+        "巳酉丑": "KT",
+        "巳丑酉": "DFSY"
+      },
+      "missing": {},
+      "different": "中末",
+      "diff": [
+        "middle",
+        "last",
+        "follows",
+        "feeds"
+      ],
+      "fields": {
+        "巳酉丑": {
+          "first": "巳",
+          "middle": "酉",
+          "last": "丑",
+          "symbols": "丑巳酉",
+          "mask": "000",
+          "initialVoid": false,
+          "anyVoid": false,
+          "fullVoid": false,
+          "follows": false,
+          "inside": true,
+          "returned": false,
+          "salary": false,
+          "phase": "金",
+          "mode": "合",
+          "initialGhost": false,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": false
+        },
+        "巳丑酉": {
+          "first": "巳",
+          "middle": "丑",
+          "last": "酉",
+          "symbols": "丑巳酉",
+          "mask": "000",
+          "initialVoid": false,
+          "anyVoid": false,
+          "fullVoid": false,
+          "follows": true,
+          "inside": true,
+          "returned": false,
+          "salary": false,
+          "phase": "金",
+          "mode": "合",
+          "initialGhost": false,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": true
+        }
+      }
+    },
+    "丁卯3": {
+      "up": "巳卯丑亥",
+      "forms": {
+        "亥酉未": "KTDSY",
+        "丑亥酉": "F"
+      },
+      "missing": {},
+      "different": "初中末",
+      "diff": [
+        "first",
+        "middle",
+        "last",
+        "symbols",
+        "mask",
+        "initialVoid",
+        "initialGhost",
+        "complete"
+      ],
+      "fields": {
+        "亥酉未": {
+          "first": "亥",
+          "middle": "酉",
+          "last": "未",
+          "symbols": "亥未酉",
+          "mask": "120",
+          "initialVoid": true,
+          "anyVoid": true,
+          "fullVoid": false,
+          "follows": true,
+          "inside": true,
+          "returned": false,
+          "salary": false,
+          "phase": null,
+          "mode": "-",
+          "initialGhost": true,
+          "initialWealth": false,
+          "complete": true,
+          "feeds": false
+        },
+        "丑亥酉": {
+          "first": "丑",
+          "middle": "亥",
+          "last": "酉",
+          "symbols": "丑亥酉",
+          "mask": "012",
+          "initialVoid": false,
+          "anyVoid": true,
+          "fullVoid": false,
+          "follows": true,
+          "inside": true,
+          "returned": false,
+          "salary": false,
+          "phase": null,
+          "mode": "-",
+          "initialGhost": false,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": false
+        }
+      }
+    },
+    "丁卯9": {
+      "up": "亥卯未亥",
+      "forms": {
+        "未亥卯": "KTD",
+        "亥卯未": "SY"
+      },
+      "missing": {
+        "F": "□亥卯"
+      },
+      "different": "初中末",
+      "diff": [
+        "first",
+        "middle",
+        "last",
+        "mask",
+        "initialVoid",
+        "initialGhost"
+      ],
+      "fields": {
+        "未亥卯": {
+          "first": "未",
+          "middle": "亥",
+          "last": "卯",
+          "symbols": "亥卯未",
+          "mask": "012",
+          "initialVoid": false,
+          "anyVoid": true,
+          "fullVoid": false,
+          "follows": true,
+          "inside": true,
+          "returned": true,
+          "salary": false,
+          "phase": "木",
+          "mode": "合",
+          "initialGhost": false,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": false
+        },
+        "亥卯未": {
+          "first": "亥",
+          "middle": "卯",
+          "last": "未",
+          "symbols": "亥卯未",
+          "mask": "120",
+          "initialVoid": true,
+          "anyVoid": true,
+          "fullVoid": false,
+          "follows": true,
+          "inside": true,
+          "returned": true,
+          "salary": false,
+          "phase": "木",
+          "mode": "合",
+          "initialGhost": true,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": false
+        }
+      }
+    },
+    "戊辰2": {
+      "up": "辰卯卯寅",
+      "forms": {
+        "卯丑寅": "K",
+        "卯寅丑": "DFSY"
+      },
+      "missing": {
+        "T": "□□□"
+      },
+      "different": "中末",
+      "diff": [
+        "middle",
+        "last",
+        "follows"
+      ],
+      "fields": {
+        "卯丑寅": {
+          "first": "卯",
+          "middle": "丑",
+          "last": "寅",
+          "symbols": "丑卯寅",
+          "mask": "000",
+          "initialVoid": false,
+          "anyVoid": false,
+          "fullVoid": false,
+          "follows": false,
+          "inside": true,
+          "returned": false,
+          "salary": false,
+          "phase": null,
+          "mode": "-",
+          "initialGhost": true,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": false
+        },
+        "卯寅丑": {
+          "first": "卯",
+          "middle": "寅",
+          "last": "丑",
+          "symbols": "丑卯寅",
+          "mask": "000",
+          "initialVoid": false,
+          "anyVoid": false,
+          "fullVoid": false,
+          "follows": true,
+          "inside": true,
+          "returned": false,
+          "salary": false,
+          "phase": null,
+          "mode": "-",
+          "initialGhost": true,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": false
+        }
+      }
+    },
+    "戊辰7": {
+      "up": "亥巳戌辰",
+      "forms": {
+        "巳亥巳": "KTDF",
+        "亥巳亥": "SY"
+      },
+      "missing": {},
+      "different": "初中末",
+      "diff": [
+        "first",
+        "middle",
+        "last",
+        "mask",
+        "initialWealth"
+      ],
+      "fields": {
+        "巳亥巳": {
+          "first": "巳",
+          "middle": "亥",
+          "last": "巳",
+          "symbols": "亥巳",
+          "mask": "212",
+          "initialVoid": true,
+          "anyVoid": true,
+          "fullVoid": true,
+          "follows": true,
+          "inside": true,
+          "returned": true,
+          "salary": true,
+          "phase": null,
+          "mode": "-",
+          "initialGhost": false,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": false
+        },
+        "亥巳亥": {
+          "first": "亥",
+          "middle": "巳",
+          "last": "亥",
+          "symbols": "亥巳",
+          "mask": "121",
+          "initialVoid": true,
+          "anyVoid": true,
+          "fullVoid": true,
+          "follows": true,
+          "inside": true,
+          "returned": true,
+          "salary": true,
+          "phase": null,
+          "mode": "-",
+          "initialGhost": false,
+          "initialWealth": true,
+          "complete": false,
+          "feeds": false
+        }
+      }
+    },
+    "庚午3": {
+      "up": "午辰辰寅",
+      "forms": {
+        "午辰寅": "KTDF",
+        "寅子戌": "SY"
+      },
+      "missing": {},
+      "different": "初中末",
+      "diff": [
+        "first",
+        "middle",
+        "last",
+        "symbols",
+        "mask",
+        "anyVoid",
+        "returned",
+        "initialGhost",
+        "initialWealth"
+      ],
+      "fields": {
+        "午辰寅": {
+          "first": "午",
+          "middle": "辰",
+          "last": "寅",
+          "symbols": "午寅辰",
+          "mask": "000",
+          "initialVoid": false,
+          "anyVoid": false,
+          "fullVoid": false,
+          "follows": true,
+          "inside": true,
+          "returned": true,
+          "salary": false,
+          "phase": null,
+          "mode": "-",
+          "initialGhost": true,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": false
+        },
+        "寅子戌": {
+          "first": "寅",
+          "middle": "子",
+          "last": "戌",
+          "symbols": "子寅戌",
+          "mask": "001",
+          "initialVoid": false,
+          "anyVoid": true,
+          "fullVoid": false,
+          "follows": true,
+          "inside": true,
+          "returned": false,
+          "salary": false,
+          "phase": null,
+          "mode": "-",
+          "initialGhost": false,
+          "initialWealth": true,
+          "complete": false,
+          "feeds": false
+        }
+      }
+    },
+    "庚午5": {
+      "up": "辰子寅戌",
+      "forms": {
+        "戌午寅": "KTDF",
+        "子申辰": "SY"
+      },
+      "missing": {},
+      "different": "初中末",
+      "diff": [
+        "first",
+        "middle",
+        "last",
+        "symbols",
+        "mask",
+        "initialVoid",
+        "anyVoid",
+        "salary",
+        "phase"
+      ],
+      "fields": {
+        "戌午寅": {
+          "first": "戌",
+          "middle": "午",
+          "last": "寅",
+          "symbols": "午寅戌",
+          "mask": "120",
+          "initialVoid": true,
+          "anyVoid": true,
+          "fullVoid": false,
+          "follows": true,
+          "inside": true,
+          "returned": false,
+          "salary": false,
+          "phase": "火",
+          "mode": "合",
+          "initialGhost": false,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": false
+        },
+        "子申辰": {
+          "first": "子",
+          "middle": "申",
+          "last": "辰",
+          "symbols": "子申辰",
+          "mask": "000",
+          "initialVoid": false,
+          "anyVoid": false,
+          "fullVoid": false,
+          "follows": true,
+          "inside": true,
+          "returned": false,
+          "salary": true,
+          "phase": "水",
+          "mode": "合",
+          "initialGhost": false,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": false
+        }
+      }
+    },
+    "癸酉6": {
+      "up": "申卯辰亥",
+      "forms": {
+        "卯戌巳": "KTDF",
+        "亥午丑": "SY"
+      },
+      "missing": {},
+      "different": "初中末",
+      "diff": [
+        "first",
+        "middle",
+        "last",
+        "symbols",
+        "mask",
+        "initialVoid"
+      ],
+      "fields": {
+        "卯戌巳": {
+          "first": "卯",
+          "middle": "戌",
+          "last": "巳",
+          "symbols": "卯巳戌",
+          "mask": "012",
+          "initialVoid": false,
+          "anyVoid": true,
+          "fullVoid": false,
+          "follows": true,
+          "inside": true,
+          "returned": false,
+          "salary": false,
+          "phase": null,
+          "mode": "-",
+          "initialGhost": false,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": false
+        },
+        "亥午丑": {
+          "first": "亥",
+          "middle": "午",
+          "last": "丑",
+          "symbols": "丑亥午",
+          "mask": "120",
+          "initialVoid": true,
+          "anyVoid": true,
+          "fullVoid": false,
+          "follows": true,
+          "inside": true,
+          "returned": false,
+          "salary": false,
+          "phase": null,
+          "mode": "-",
+          "initialGhost": false,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": false
+        }
+      }
+    },
+    "甲戌3": {
+      "up": "子戌申午",
+      "forms": {
+        "午寅辰": "KT",
+        "午辰寅": "DFSY"
+      },
+      "missing": {},
+      "different": "中末",
+      "diff": [
+        "middle",
+        "last",
+        "follows"
+      ],
+      "fields": {
+        "午寅辰": {
+          "first": "午",
+          "middle": "寅",
+          "last": "辰",
+          "symbols": "午寅辰",
+          "mask": "200",
+          "initialVoid": true,
+          "anyVoid": true,
+          "fullVoid": false,
+          "follows": false,
+          "inside": true,
+          "returned": false,
+          "salary": true,
+          "phase": null,
+          "mode": "-",
+          "initialGhost": false,
+          "initialWealth": false,
+          "complete": true,
+          "feeds": false
+        },
+        "午辰寅": {
+          "first": "午",
+          "middle": "辰",
+          "last": "寅",
+          "symbols": "午寅辰",
+          "mask": "200",
+          "initialVoid": true,
+          "anyVoid": true,
+          "fullVoid": false,
+          "follows": true,
+          "inside": true,
+          "returned": false,
+          "salary": true,
+          "phase": null,
+          "mode": "-",
+          "initialGhost": false,
+          "initialWealth": false,
+          "complete": true,
+          "feeds": false
+        }
+      }
+    },
+    "甲戌11": {
+      "up": "辰午子寅",
+      "forms": {
+        "辰午戌": "K",
+        "辰午申": "TDFSY"
+      },
+      "missing": {},
+      "different": "末",
+      "diff": [
+        "last",
+        "symbols",
+        "mask",
+        "follows"
+      ],
+      "fields": {
+        "辰午戌": {
+          "first": "辰",
+          "middle": "午",
+          "last": "戌",
+          "symbols": "午戌辰",
+          "mask": "002",
+          "initialVoid": false,
+          "anyVoid": true,
+          "fullVoid": false,
+          "follows": false,
+          "inside": true,
+          "returned": false,
+          "salary": false,
+          "phase": null,
+          "mode": "-",
+          "initialGhost": false,
+          "initialWealth": true,
+          "complete": false,
+          "feeds": false
+        },
+        "辰午申": {
+          "first": "辰",
+          "middle": "午",
+          "last": "申",
+          "symbols": "午申辰",
+          "mask": "001",
+          "initialVoid": false,
+          "anyVoid": true,
+          "fullVoid": false,
+          "follows": true,
+          "inside": true,
+          "returned": false,
+          "salary": false,
+          "phase": null,
+          "mode": "-",
+          "initialGhost": false,
+          "initialWealth": true,
+          "complete": false,
+          "feeds": false
+        }
+      }
+    },
+    "己卯3": {
+      "up": "巳卯丑亥",
+      "forms": {
+        "亥酉未": "KTDSY",
+        "丑亥酉": "F"
+      },
+      "missing": {},
+      "different": "初中末",
+      "diff": [
+        "first",
+        "middle",
+        "last",
+        "symbols",
+        "mask",
+        "initialWealth",
+        "complete"
+      ],
+      "fields": {
+        "亥酉未": {
+          "first": "亥",
+          "middle": "酉",
+          "last": "未",
+          "symbols": "亥未酉",
+          "mask": "012",
+          "initialVoid": false,
+          "anyVoid": true,
+          "fullVoid": false,
+          "follows": true,
+          "inside": true,
+          "returned": false,
+          "salary": false,
+          "phase": null,
+          "mode": "-",
+          "initialGhost": false,
+          "initialWealth": true,
+          "complete": true,
+          "feeds": false
+        },
+        "丑亥酉": {
+          "first": "丑",
+          "middle": "亥",
+          "last": "酉",
+          "symbols": "丑亥酉",
+          "mask": "001",
+          "initialVoid": false,
+          "anyVoid": true,
+          "fullVoid": false,
+          "follows": true,
+          "inside": true,
+          "returned": false,
+          "salary": false,
+          "phase": null,
+          "mode": "-",
+          "initialGhost": false,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": false
+        }
+      }
+    },
+    "己卯9": {
+      "up": "亥卯未亥",
+      "forms": {
+        "未亥卯": "KTDF",
+        "亥卯未": "SY"
+      },
+      "missing": {},
+      "different": "初中末",
+      "diff": [
+        "first",
+        "middle",
+        "last",
+        "initialWealth"
+      ],
+      "fields": {
+        "未亥卯": {
+          "first": "未",
+          "middle": "亥",
+          "last": "卯",
+          "symbols": "亥卯未",
+          "mask": "000",
+          "initialVoid": false,
+          "anyVoid": false,
+          "fullVoid": false,
+          "follows": true,
+          "inside": true,
+          "returned": true,
+          "salary": false,
+          "phase": "木",
+          "mode": "合",
+          "initialGhost": false,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": false
+        },
+        "亥卯未": {
+          "first": "亥",
+          "middle": "卯",
+          "last": "未",
+          "symbols": "亥卯未",
+          "mask": "000",
+          "initialVoid": false,
+          "anyVoid": false,
+          "fullVoid": false,
+          "follows": true,
+          "inside": true,
+          "returned": true,
+          "salary": false,
+          "phase": "木",
+          "mode": "合",
+          "initialGhost": false,
+          "initialWealth": true,
+          "complete": false,
+          "feeds": false
+        }
+      }
+    },
+    "庚辰3": {
+      "up": "午辰寅子",
+      "forms": {
+        "午辰寅": "KTDF",
+        "寅子戌": "SY"
+      },
+      "missing": {},
+      "different": "初中末",
+      "diff": [
+        "first",
+        "middle",
+        "last",
+        "symbols",
+        "mask",
+        "initialVoid",
+        "anyVoid",
+        "returned",
+        "initialGhost",
+        "initialWealth"
+      ],
+      "fields": {
+        "午辰寅": {
+          "first": "午",
+          "middle": "辰",
+          "last": "寅",
+          "symbols": "午寅辰",
+          "mask": "200",
+          "initialVoid": true,
+          "anyVoid": true,
+          "fullVoid": false,
+          "follows": true,
+          "inside": true,
+          "returned": true,
+          "salary": false,
+          "phase": null,
+          "mode": "-",
+          "initialGhost": true,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": false
+        },
+        "寅子戌": {
+          "first": "寅",
+          "middle": "子",
+          "last": "戌",
+          "symbols": "子寅戌",
+          "mask": "000",
+          "initialVoid": false,
+          "anyVoid": false,
+          "fullVoid": false,
+          "follows": true,
+          "inside": true,
+          "returned": false,
+          "salary": false,
+          "phase": null,
+          "mode": "-",
+          "initialGhost": false,
+          "initialWealth": true,
+          "complete": false,
+          "feeds": false
+        }
+      }
+    },
+    "辛巳11": {
+      "up": "子寅未酉",
+      "forms": {
+        "寅辰午": "KDSY",
+        "巳未酉": "F"
+      },
+      "missing": {
+        "T": "□□□"
+      },
+      "different": "初中末",
+      "diff": [
+        "first",
+        "middle",
+        "last",
+        "symbols",
+        "mask",
+        "anyVoid",
+        "inside",
+        "salary",
+        "initialGhost",
+        "initialWealth",
+        "feeds"
+      ],
+      "fields": {
+        "寅辰午": {
+          "first": "寅",
+          "middle": "辰",
+          "last": "午",
+          "symbols": "午寅辰",
+          "mask": "000",
+          "initialVoid": false,
+          "anyVoid": false,
+          "fullVoid": false,
+          "follows": true,
+          "inside": true,
+          "returned": false,
+          "salary": false,
+          "phase": null,
+          "mode": "-",
+          "initialGhost": false,
+          "initialWealth": true,
+          "complete": false,
+          "feeds": false
+        },
+        "巳未酉": {
+          "first": "巳",
+          "middle": "未",
+          "last": "酉",
+          "symbols": "巳未酉",
+          "mask": "001",
+          "initialVoid": false,
+          "anyVoid": true,
+          "fullVoid": false,
+          "follows": true,
+          "inside": false,
+          "returned": false,
+          "salary": true,
+          "phase": null,
+          "mode": "-",
+          "initialGhost": true,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": true
+        }
+      }
+    },
+    "癸未5": {
+      "up": "酉巳卯亥",
+      "forms": {
+        "巳丑酉": "KTDF",
+        "卯亥未": "SY"
+      },
+      "missing": {},
+      "different": "初中末",
+      "diff": [
+        "first",
+        "middle",
+        "last",
+        "symbols",
+        "mask",
+        "initialVoid",
+        "anyVoid",
+        "phase",
+        "initialWealth",
+        "feeds"
+      ],
+      "fields": {
+        "巳丑酉": {
+          "first": "巳",
+          "middle": "丑",
+          "last": "酉",
+          "symbols": "丑巳酉",
+          "mask": "201",
+          "initialVoid": true,
+          "anyVoid": true,
+          "fullVoid": false,
+          "follows": true,
+          "inside": true,
+          "returned": false,
+          "salary": false,
+          "phase": "金",
+          "mode": "合",
+          "initialGhost": false,
+          "initialWealth": true,
+          "complete": false,
+          "feeds": true
+        },
+        "卯亥未": {
+          "first": "卯",
+          "middle": "亥",
+          "last": "未",
+          "symbols": "亥卯未",
+          "mask": "000",
+          "initialVoid": false,
+          "anyVoid": false,
+          "fullVoid": false,
+          "follows": true,
+          "inside": true,
+          "returned": false,
+          "salary": false,
+          "phase": "木",
+          "mode": "合",
+          "initialGhost": false,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": false
+        }
+      }
+    },
+    "甲申3": {
+      "up": "子戌午辰",
+      "forms": {
+        "午寅辰": "KT",
+        "午辰寅": "DFSY"
+      },
+      "missing": {},
+      "different": "中末",
+      "diff": [
+        "middle",
+        "last",
+        "mask",
+        "follows"
+      ],
+      "fields": {
+        "午寅辰": {
+          "first": "午",
+          "middle": "寅",
+          "last": "辰",
+          "symbols": "午寅辰",
+          "mask": "102",
+          "initialVoid": true,
+          "anyVoid": true,
+          "fullVoid": false,
+          "follows": false,
+          "inside": true,
+          "returned": false,
+          "salary": true,
+          "phase": null,
+          "mode": "-",
+          "initialGhost": false,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": false
+        },
+        "午辰寅": {
+          "first": "午",
+          "middle": "辰",
+          "last": "寅",
+          "symbols": "午寅辰",
+          "mask": "120",
+          "initialVoid": true,
+          "anyVoid": true,
+          "fullVoid": false,
+          "follows": true,
+          "inside": true,
+          "returned": false,
+          "salary": true,
+          "phase": null,
+          "mode": "-",
+          "initialGhost": false,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": false
+        }
+      }
+    },
+    "甲申5": {
+      "up": "戌午辰子",
+      "forms": {
+        "子申辰": "KTDSY",
+        "戌午寅": "F"
+      },
+      "missing": {},
+      "different": "初中末",
+      "diff": [
+        "first",
+        "middle",
+        "last",
+        "symbols",
+        "mask",
+        "anyVoid",
+        "salary",
+        "phase",
+        "initialWealth"
+      ],
+      "fields": {
+        "子申辰": {
+          "first": "子",
+          "middle": "申",
+          "last": "辰",
+          "symbols": "子申辰",
+          "mask": "000",
+          "initialVoid": false,
+          "anyVoid": false,
+          "fullVoid": false,
+          "follows": true,
+          "inside": true,
+          "returned": false,
+          "salary": false,
+          "phase": "水",
+          "mode": "合",
+          "initialGhost": false,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": false
+        },
+        "戌午寅": {
+          "first": "戌",
+          "middle": "午",
+          "last": "寅",
+          "symbols": "午寅戌",
+          "mask": "012",
+          "initialVoid": false,
+          "anyVoid": true,
+          "fullVoid": false,
+          "follows": true,
+          "inside": true,
+          "returned": false,
+          "salary": true,
+          "phase": "火",
+          "mode": "合",
+          "initialGhost": false,
+          "initialWealth": true,
+          "complete": false,
+          "feeds": false
+        }
+      }
+    },
+    "甲申11": {
+      "up": "辰午戌子",
+      "forms": {
+        "辰午戌": "K",
+        "辰午申": "TDFSY"
+      },
+      "missing": {},
+      "different": "末",
+      "diff": [
+        "last",
+        "symbols",
+        "mask",
+        "follows",
+        "returned"
+      ],
+      "fields": {
+        "辰午戌": {
+          "first": "辰",
+          "middle": "午",
+          "last": "戌",
+          "symbols": "午戌辰",
+          "mask": "010",
+          "initialVoid": false,
+          "anyVoid": true,
+          "fullVoid": false,
+          "follows": false,
+          "inside": true,
+          "returned": true,
+          "salary": false,
+          "phase": null,
+          "mode": "-",
+          "initialGhost": false,
+          "initialWealth": true,
+          "complete": false,
+          "feeds": false
+        },
+        "辰午申": {
+          "first": "辰",
+          "middle": "午",
+          "last": "申",
+          "symbols": "午申辰",
+          "mask": "012",
+          "initialVoid": false,
+          "anyVoid": true,
+          "fullVoid": false,
+          "follows": true,
+          "inside": true,
+          "returned": false,
+          "salary": false,
+          "phase": null,
+          "mode": "-",
+          "initialGhost": false,
+          "initialWealth": true,
+          "complete": false,
+          "feeds": false
+        }
+      }
+    },
+    "乙酉5": {
+      "up": "子申巳丑",
+      "forms": {
+        "巳酉丑": "KT",
+        "巳丑酉": "DFSY"
+      },
+      "missing": {},
+      "different": "中末",
+      "diff": [
+        "middle",
+        "last",
+        "follows",
+        "feeds"
+      ],
+      "fields": {
+        "巳酉丑": {
+          "first": "巳",
+          "middle": "酉",
+          "last": "丑",
+          "symbols": "丑巳酉",
+          "mask": "000",
+          "initialVoid": false,
+          "anyVoid": false,
+          "fullVoid": false,
+          "follows": false,
+          "inside": true,
+          "returned": false,
+          "salary": false,
+          "phase": "金",
+          "mode": "合",
+          "initialGhost": false,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": false
+        },
+        "巳丑酉": {
+          "first": "巳",
+          "middle": "丑",
+          "last": "酉",
+          "symbols": "丑巳酉",
+          "mask": "000",
+          "initialVoid": false,
+          "anyVoid": false,
+          "fullVoid": false,
+          "follows": true,
+          "inside": true,
+          "returned": false,
+          "salary": false,
+          "phase": "金",
+          "mode": "合",
+          "initialGhost": false,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": true
+        }
+      }
+    },
+    "己丑5": {
+      "up": "卯亥酉巳",
+      "forms": {
+        "巳丑酉": "KTDF",
+        "卯亥未": "SY"
+      },
+      "missing": {},
+      "different": "初中末",
+      "diff": [
+        "first",
+        "middle",
+        "last",
+        "symbols",
+        "mask",
+        "initialVoid",
+        "anyVoid",
+        "phase",
+        "initialGhost",
+        "feeds"
+      ],
+      "fields": {
+        "巳丑酉": {
+          "first": "巳",
+          "middle": "丑",
+          "last": "酉",
+          "symbols": "丑巳酉",
+          "mask": "000",
+          "initialVoid": false,
+          "anyVoid": false,
+          "fullVoid": false,
+          "follows": true,
+          "inside": true,
+          "returned": false,
+          "salary": false,
+          "phase": "金",
+          "mode": "合",
+          "initialGhost": false,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": true
+        },
+        "卯亥未": {
+          "first": "卯",
+          "middle": "亥",
+          "last": "未",
+          "symbols": "亥卯未",
+          "mask": "201",
+          "initialVoid": true,
+          "anyVoid": true,
+          "fullVoid": false,
+          "follows": true,
+          "inside": true,
+          "returned": false,
+          "salary": false,
+          "phase": "木",
+          "mode": "合",
+          "initialGhost": true,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": false
+        }
+      }
+    },
+    "庚寅5": {
+      "up": "辰子戌午",
+      "forms": {
+        "戌午寅": "KTDF",
+        "子申辰": "SY"
+      },
+      "missing": {},
+      "different": "初中末",
+      "diff": [
+        "first",
+        "middle",
+        "last",
+        "symbols",
+        "mask",
+        "anyVoid",
+        "salary",
+        "phase"
+      ],
+      "fields": {
+        "戌午寅": {
+          "first": "戌",
+          "middle": "午",
+          "last": "寅",
+          "symbols": "午寅戌",
+          "mask": "012",
+          "initialVoid": false,
+          "anyVoid": true,
+          "fullVoid": false,
+          "follows": true,
+          "inside": true,
+          "returned": false,
+          "salary": false,
+          "phase": "火",
+          "mode": "合",
+          "initialGhost": false,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": false
+        },
+        "子申辰": {
+          "first": "子",
+          "middle": "申",
+          "last": "辰",
+          "symbols": "子申辰",
+          "mask": "000",
+          "initialVoid": false,
+          "anyVoid": false,
+          "fullVoid": false,
+          "follows": true,
+          "inside": true,
+          "returned": false,
+          "salary": true,
+          "phase": "水",
+          "mode": "合",
+          "initialGhost": false,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": false
+        }
+      }
+    },
+    "辛卯3": {
+      "up": "申午丑亥",
+      "forms": {
+        "亥酉未": "KTDSY",
+        "丑亥酉": "F"
+      },
+      "missing": {},
+      "different": "初中末",
+      "diff": [
+        "first",
+        "middle",
+        "last",
+        "symbols",
+        "mask",
+        "anyVoid"
+      ],
+      "fields": {
+        "亥酉未": {
+          "first": "亥",
+          "middle": "酉",
+          "last": "未",
+          "symbols": "亥未酉",
+          "mask": "001",
+          "initialVoid": false,
+          "anyVoid": true,
+          "fullVoid": false,
+          "follows": true,
+          "inside": true,
+          "returned": false,
+          "salary": true,
+          "phase": null,
+          "mode": "-",
+          "initialGhost": false,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": false
+        },
+        "丑亥酉": {
+          "first": "丑",
+          "middle": "亥",
+          "last": "酉",
+          "symbols": "丑亥酉",
+          "mask": "000",
+          "initialVoid": false,
+          "anyVoid": false,
+          "fullVoid": false,
+          "follows": true,
+          "inside": true,
+          "returned": false,
+          "salary": true,
+          "phase": null,
+          "mode": "-",
+          "initialGhost": false,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": false
+        }
+      }
+    },
+    "辛卯9": {
+      "up": "寅午未亥",
+      "forms": {
+        "未亥卯": "KTDF",
+        "亥卯未": "SY"
+      },
+      "missing": {},
+      "different": "初中末",
+      "diff": [
+        "first",
+        "middle",
+        "last",
+        "mask"
+      ],
+      "fields": {
+        "未亥卯": {
+          "first": "未",
+          "middle": "亥",
+          "last": "卯",
+          "symbols": "亥卯未",
+          "mask": "120",
+          "initialVoid": true,
+          "anyVoid": true,
+          "fullVoid": false,
+          "follows": true,
+          "inside": true,
+          "returned": false,
+          "salary": false,
+          "phase": "木",
+          "mode": "合",
+          "initialGhost": false,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": false
+        },
+        "亥卯未": {
+          "first": "亥",
+          "middle": "卯",
+          "last": "未",
+          "symbols": "亥卯未",
+          "mask": "201",
+          "initialVoid": true,
+          "anyVoid": true,
+          "fullVoid": false,
+          "follows": true,
+          "inside": true,
+          "returned": false,
+          "salary": false,
+          "phase": "木",
+          "mode": "合",
+          "initialGhost": false,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": false
+        }
+      }
+    },
+    "辛卯11": {
+      "up": "子寅巳未",
+      "forms": {
+        "巳未酉": "KDSY",
+        "卯巳未": "F"
+      },
+      "missing": {
+        "T": "□□□"
+      },
+      "different": "初中末",
+      "diff": [
+        "first",
+        "middle",
+        "last",
+        "symbols",
+        "mask",
+        "inside",
+        "salary",
+        "initialGhost",
+        "initialWealth"
+      ],
+      "fields": {
+        "巳未酉": {
+          "first": "巳",
+          "middle": "未",
+          "last": "酉",
+          "symbols": "巳未酉",
+          "mask": "012",
+          "initialVoid": false,
+          "anyVoid": true,
+          "fullVoid": false,
+          "follows": true,
+          "inside": true,
+          "returned": false,
+          "salary": true,
+          "phase": null,
+          "mode": "-",
+          "initialGhost": true,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": true
+        },
+        "卯巳未": {
+          "first": "卯",
+          "middle": "巳",
+          "last": "未",
+          "symbols": "卯巳未",
+          "mask": "001",
+          "initialVoid": false,
+          "anyVoid": true,
+          "fullVoid": false,
+          "follows": true,
+          "inside": false,
+          "returned": false,
+          "salary": false,
+          "phase": null,
+          "mode": "-",
+          "initialGhost": false,
+          "initialWealth": true,
+          "complete": false,
+          "feeds": true
+        }
+      }
+    },
+    "甲午3": {
+      "up": "子戌辰寅",
+      "forms": {
+        "戌申午": "KTDF",
+        "寅子戌": "SY"
+      },
+      "missing": {},
+      "different": "初中末",
+      "diff": [
+        "first",
+        "middle",
+        "last",
+        "symbols",
+        "mask",
+        "initialVoid",
+        "anyVoid",
+        "returned",
+        "salary",
+        "initialWealth",
+        "complete"
+      ],
+      "fields": {
+        "戌申午": {
+          "first": "戌",
+          "middle": "申",
+          "last": "午",
+          "symbols": "午戌申",
+          "mask": "000",
+          "initialVoid": false,
+          "anyVoid": false,
+          "fullVoid": false,
+          "follows": true,
+          "inside": true,
+          "returned": false,
+          "salary": false,
+          "phase": null,
+          "mode": "-",
+          "initialGhost": false,
+          "initialWealth": true,
+          "complete": true,
+          "feeds": false
+        },
+        "寅子戌": {
+          "first": "寅",
+          "middle": "子",
+          "last": "戌",
+          "symbols": "子寅戌",
+          "mask": "200",
+          "initialVoid": true,
+          "anyVoid": true,
+          "fullVoid": false,
+          "follows": true,
+          "inside": true,
+          "returned": true,
+          "salary": true,
+          "phase": null,
+          "mode": "-",
+          "initialGhost": false,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": false
+        }
+      }
+    },
+    "甲午11": {
+      "up": "辰午申戌",
+      "forms": {
+        "辰午戌": "K",
+        "辰午申": "TDFSY"
+      },
+      "missing": {},
+      "different": "末",
+      "diff": [
+        "last",
+        "symbols",
+        "follows"
+      ],
+      "fields": {
+        "辰午戌": {
+          "first": "辰",
+          "middle": "午",
+          "last": "戌",
+          "symbols": "午戌辰",
+          "mask": "120",
+          "initialVoid": true,
+          "anyVoid": true,
+          "fullVoid": false,
+          "follows": false,
+          "inside": true,
+          "returned": true,
+          "salary": false,
+          "phase": null,
+          "mode": "-",
+          "initialGhost": false,
+          "initialWealth": true,
+          "complete": false,
+          "feeds": false
+        },
+        "辰午申": {
+          "first": "辰",
+          "middle": "午",
+          "last": "申",
+          "symbols": "午申辰",
+          "mask": "120",
+          "initialVoid": true,
+          "anyVoid": true,
+          "fullVoid": false,
+          "follows": true,
+          "inside": true,
+          "returned": true,
+          "salary": false,
+          "phase": null,
+          "mode": "-",
+          "initialGhost": false,
+          "initialWealth": true,
+          "complete": false,
+          "feeds": false
+        }
+      }
+    },
+    "乙未1": {
+      "up": "辰辰未未",
+      "forms": {
+        "辰未丑": "KDFSY",
+        "辰丑未": "T"
+      },
+      "missing": {},
+      "different": "中末",
+      "diff": [
+        "middle",
+        "last"
+      ],
+      "fields": {
+        "辰未丑": {
+          "first": "辰",
+          "middle": "未",
+          "last": "丑",
+          "symbols": "丑未辰",
+          "mask": "300",
+          "initialVoid": true,
+          "anyVoid": true,
+          "fullVoid": false,
+          "follows": false,
+          "inside": true,
+          "returned": false,
+          "salary": false,
+          "phase": "土",
+          "mode": "同",
+          "initialGhost": false,
+          "initialWealth": true,
+          "complete": false,
+          "feeds": false
+        },
+        "辰丑未": {
+          "first": "辰",
+          "middle": "丑",
+          "last": "未",
+          "symbols": "丑未辰",
+          "mask": "300",
+          "initialVoid": true,
+          "anyVoid": true,
+          "fullVoid": false,
+          "follows": false,
+          "inside": true,
+          "returned": false,
+          "salary": false,
+          "phase": "土",
+          "mode": "同",
+          "initialGhost": false,
+          "initialWealth": true,
+          "complete": false,
+          "feeds": false
+        }
+      }
+    },
+    "乙未3": {
+      "up": "寅子巳卯",
+      "forms": {
+        "亥酉巳": "K",
+        "亥寅巳": "TDFSY"
+      },
+      "missing": {},
+      "different": "中",
+      "diff": [
+        "middle",
+        "symbols",
+        "mask",
+        "feeds"
+      ],
+      "fields": {
+        "亥酉巳": {
+          "first": "亥",
+          "middle": "酉",
+          "last": "巳",
+          "symbols": "亥巳酉",
+          "mask": "001",
+          "initialVoid": false,
+          "anyVoid": true,
+          "fullVoid": false,
+          "follows": false,
+          "inside": false,
+          "returned": false,
+          "salary": false,
+          "phase": null,
+          "mode": "-",
+          "initialGhost": false,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": false
+        },
+        "亥寅巳": {
+          "first": "亥",
+          "middle": "寅",
+          "last": "巳",
+          "symbols": "亥寅巳",
+          "mask": "021",
+          "initialVoid": false,
+          "anyVoid": true,
+          "fullVoid": false,
+          "follows": false,
+          "inside": false,
+          "returned": false,
+          "salary": false,
+          "phase": null,
+          "mode": "-",
+          "initialGhost": false,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": true
+        }
+      }
+    },
+    "丁酉9": {
+      "up": "亥卯丑巳",
+      "forms": {
+        "亥卯未": "KTDFS",
+        "亥卯午": "Y"
+      },
+      "missing": {},
+      "different": "末",
+      "diff": [
+        "last",
+        "symbols",
+        "follows",
+        "salary",
+        "phase",
+        "mode",
+        "feeds"
+      ],
+      "fields": {
+        "亥卯未": {
+          "first": "亥",
+          "middle": "卯",
+          "last": "未",
+          "symbols": "亥卯未",
+          "mask": "000",
+          "initialVoid": false,
+          "anyVoid": false,
+          "fullVoid": false,
+          "follows": true,
+          "inside": true,
+          "returned": false,
+          "salary": false,
+          "phase": "木",
+          "mode": "合",
+          "initialGhost": true,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": false
+        },
+        "亥卯午": {
+          "first": "亥",
+          "middle": "卯",
+          "last": "午",
+          "symbols": "亥午卯",
+          "mask": "000",
+          "initialVoid": false,
+          "anyVoid": false,
+          "fullVoid": false,
+          "follows": false,
+          "inside": true,
+          "returned": false,
+          "salary": true,
+          "phase": null,
+          "mode": "-",
+          "initialGhost": true,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": true
+        }
+      }
+    },
+    "戊戌2": {
+      "up": "辰卯酉申",
+      "forms": {
+        "卯丑寅": "K",
+        "卯寅丑": "DFSY"
+      },
+      "missing": {
+        "T": "□□□"
+      },
+      "different": "中末",
+      "diff": [
+        "middle",
+        "last",
+        "follows"
+      ],
+      "fields": {
+        "卯丑寅": {
+          "first": "卯",
+          "middle": "丑",
+          "last": "寅",
+          "symbols": "丑卯寅",
+          "mask": "200",
+          "initialVoid": true,
+          "anyVoid": true,
+          "fullVoid": false,
+          "follows": false,
+          "inside": true,
+          "returned": false,
+          "salary": false,
+          "phase": null,
+          "mode": "-",
+          "initialGhost": true,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": false
+        },
+        "卯寅丑": {
+          "first": "卯",
+          "middle": "寅",
+          "last": "丑",
+          "symbols": "丑卯寅",
+          "mask": "200",
+          "initialVoid": true,
+          "anyVoid": true,
+          "fullVoid": false,
+          "follows": true,
+          "inside": true,
+          "returned": false,
+          "salary": false,
+          "phase": null,
+          "mode": "-",
+          "initialGhost": true,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": false
+        }
+      }
+    },
+    "戊戌7": {
+      "up": "亥巳辰戌",
+      "forms": {
+        "巳亥巳": "KTDF",
+        "亥巳亥": "SY"
+      },
+      "missing": {},
+      "different": "初中末",
+      "diff": [
+        "first",
+        "middle",
+        "last",
+        "mask",
+        "initialWealth"
+      ],
+      "fields": {
+        "巳亥巳": {
+          "first": "巳",
+          "middle": "亥",
+          "last": "巳",
+          "symbols": "亥巳",
+          "mask": "121",
+          "initialVoid": true,
+          "anyVoid": true,
+          "fullVoid": true,
+          "follows": true,
+          "inside": true,
+          "returned": true,
+          "salary": true,
+          "phase": null,
+          "mode": "-",
+          "initialGhost": false,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": false
+        },
+        "亥巳亥": {
+          "first": "亥",
+          "middle": "巳",
+          "last": "亥",
+          "symbols": "亥巳",
+          "mask": "212",
+          "initialVoid": true,
+          "anyVoid": true,
+          "fullVoid": true,
+          "follows": true,
+          "inside": true,
+          "returned": true,
+          "salary": true,
+          "phase": null,
+          "mode": "-",
+          "initialGhost": false,
+          "initialWealth": true,
+          "complete": false,
+          "feeds": false
+        }
+      }
+    },
+    "戊戌9": {
+      "up": "酉丑寅午",
+      "forms": {
+        "辰午戌": "K",
+        "寅午戌": "TDFSY"
+      },
+      "missing": {},
+      "different": "初",
+      "diff": [
+        "first",
+        "symbols",
+        "mask",
+        "initialVoid",
+        "anyVoid",
+        "follows",
+        "inside",
+        "phase",
+        "mode",
+        "initialGhost",
+        "feeds"
+      ],
+      "fields": {
+        "辰午戌": {
+          "first": "辰",
+          "middle": "午",
+          "last": "戌",
+          "symbols": "午戌辰",
+          "mask": "100",
+          "initialVoid": true,
+          "anyVoid": true,
+          "fullVoid": false,
+          "follows": false,
+          "inside": false,
+          "returned": false,
+          "salary": false,
+          "phase": null,
+          "mode": "-",
+          "initialGhost": false,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": false
+        },
+        "寅午戌": {
+          "first": "寅",
+          "middle": "午",
+          "last": "戌",
+          "symbols": "午寅戌",
+          "mask": "000",
+          "initialVoid": false,
+          "anyVoid": false,
+          "fullVoid": false,
+          "follows": true,
+          "inside": true,
+          "returned": false,
+          "salary": false,
+          "phase": "火",
+          "mode": "合",
+          "initialGhost": true,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": true
+        }
+      }
+    },
+    "戊戌10": {
+      "up": "申亥丑辰",
+      "forms": {
+        "亥寅巳": "KTFSY",
+        "申亥寅": "D"
+      },
+      "missing": {},
+      "different": "初中末",
+      "diff": [
+        "first",
+        "middle",
+        "last",
+        "symbols",
+        "mask",
+        "initialVoid",
+        "salary",
+        "initialWealth"
+      ],
+      "fields": {
+        "亥寅巳": {
+          "first": "亥",
+          "middle": "寅",
+          "last": "巳",
+          "symbols": "亥寅巳",
+          "mask": "001",
+          "initialVoid": false,
+          "anyVoid": true,
+          "fullVoid": false,
+          "follows": true,
+          "inside": true,
+          "returned": false,
+          "salary": true,
+          "phase": null,
+          "mode": "-",
+          "initialGhost": false,
+          "initialWealth": true,
+          "complete": false,
+          "feeds": true
+        },
+        "申亥寅": {
+          "first": "申",
+          "middle": "亥",
+          "last": "寅",
+          "symbols": "亥寅申",
+          "mask": "200",
+          "initialVoid": true,
+          "anyVoid": true,
+          "fullVoid": false,
+          "follows": true,
+          "inside": true,
+          "returned": false,
+          "salary": false,
+          "phase": null,
+          "mode": "-",
+          "initialGhost": false,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": true
+        }
+      }
+    },
+    "己亥9": {
+      "up": "亥卯卯未",
+      "forms": {
+        "未亥卯": "KTDF",
+        "亥卯未": "SY"
+      },
+      "missing": {},
+      "different": "初中末",
+      "diff": [
+        "first",
+        "middle",
+        "last",
+        "initialWealth"
+      ],
+      "fields": {
+        "未亥卯": {
+          "first": "未",
+          "middle": "亥",
+          "last": "卯",
+          "symbols": "亥卯未",
+          "mask": "000",
+          "initialVoid": false,
+          "anyVoid": false,
+          "fullVoid": false,
+          "follows": true,
+          "inside": true,
+          "returned": true,
+          "salary": false,
+          "phase": "木",
+          "mode": "合",
+          "initialGhost": false,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": false
+        },
+        "亥卯未": {
+          "first": "亥",
+          "middle": "卯",
+          "last": "未",
+          "symbols": "亥卯未",
+          "mask": "000",
+          "initialVoid": false,
+          "anyVoid": false,
+          "fullVoid": false,
+          "follows": true,
+          "inside": true,
+          "returned": true,
+          "salary": false,
+          "phase": "木",
+          "mode": "合",
+          "initialGhost": false,
+          "initialWealth": true,
+          "complete": false,
+          "feeds": false
+        }
+      }
+    },
+    "辛丑5": {
+      "up": "午寅酉巳",
+      "forms": {
+        "巳酉丑": "KT",
+        "巳丑酉": "DFSY"
+      },
+      "missing": {},
+      "different": "中末",
+      "diff": [
+        "middle",
+        "last",
+        "mask",
+        "follows",
+        "feeds"
+      ],
+      "fields": {
+        "巳酉丑": {
+          "first": "巳",
+          "middle": "酉",
+          "last": "丑",
+          "symbols": "丑巳酉",
+          "mask": "102",
+          "initialVoid": true,
+          "anyVoid": true,
+          "fullVoid": false,
+          "follows": false,
+          "inside": true,
+          "returned": false,
+          "salary": true,
+          "phase": "金",
+          "mode": "合",
+          "initialGhost": true,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": false
+        },
+        "巳丑酉": {
+          "first": "巳",
+          "middle": "丑",
+          "last": "酉",
+          "symbols": "丑巳酉",
+          "mask": "120",
+          "initialVoid": true,
+          "anyVoid": true,
+          "fullVoid": false,
+          "follows": true,
+          "inside": true,
+          "returned": false,
+          "salary": true,
+          "phase": "金",
+          "mode": "合",
+          "initialGhost": true,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": true
+        }
+      }
+    },
+    "癸卯3": {
+      "up": "亥酉丑亥",
+      "forms": {
+        "丑亥酉": "KTDF",
+        "亥酉未": "SY"
+      },
+      "missing": {},
+      "different": "初中末",
+      "diff": [
+        "first",
+        "middle",
+        "last",
+        "symbols",
+        "returned",
+        "initialGhost"
+      ],
+      "fields": {
+        "丑亥酉": {
+          "first": "丑",
+          "middle": "亥",
+          "last": "酉",
+          "symbols": "丑亥酉",
+          "mask": "000",
+          "initialVoid": false,
+          "anyVoid": false,
+          "fullVoid": false,
+          "follows": true,
+          "inside": true,
+          "returned": true,
+          "salary": false,
+          "phase": null,
+          "mode": "-",
+          "initialGhost": true,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": false
+        },
+        "亥酉未": {
+          "first": "亥",
+          "middle": "酉",
+          "last": "未",
+          "symbols": "亥未酉",
+          "mask": "000",
+          "initialVoid": false,
+          "anyVoid": false,
+          "fullVoid": false,
+          "follows": true,
+          "inside": true,
+          "returned": false,
+          "salary": false,
+          "phase": null,
+          "mode": "-",
+          "initialGhost": false,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": false
+        }
+      }
+    },
+    "甲辰3": {
+      "up": "子戌寅子",
+      "forms": {
+        "戌申午": "KTDF",
+        "寅子戌": "SY"
+      },
+      "missing": {},
+      "different": "初中末",
+      "diff": [
+        "first",
+        "middle",
+        "last",
+        "symbols",
+        "mask",
+        "initialVoid",
+        "anyVoid",
+        "returned",
+        "salary",
+        "initialWealth"
+      ],
+      "fields": {
+        "戌申午": {
+          "first": "戌",
+          "middle": "申",
+          "last": "午",
+          "symbols": "午戌申",
+          "mask": "000",
+          "initialVoid": false,
+          "anyVoid": false,
+          "fullVoid": false,
+          "follows": true,
+          "inside": true,
+          "returned": false,
+          "salary": false,
+          "phase": null,
+          "mode": "-",
+          "initialGhost": false,
+          "initialWealth": true,
+          "complete": false,
+          "feeds": false
+        },
+        "寅子戌": {
+          "first": "寅",
+          "middle": "子",
+          "last": "戌",
+          "symbols": "子寅戌",
+          "mask": "120",
+          "initialVoid": true,
+          "anyVoid": true,
+          "fullVoid": false,
+          "follows": true,
+          "inside": true,
+          "returned": true,
+          "salary": true,
+          "phase": null,
+          "mode": "-",
+          "initialGhost": false,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": false
+        }
+      }
+    },
+    "甲辰5": {
+      "up": "戌午子申",
+      "forms": {
+        "子申辰": "KTDSY",
+        "戌午寅": "F"
+      },
+      "missing": {},
+      "different": "初中末",
+      "diff": [
+        "first",
+        "middle",
+        "last",
+        "symbols",
+        "mask",
+        "initialVoid",
+        "anyVoid",
+        "salary",
+        "phase",
+        "initialWealth"
+      ],
+      "fields": {
+        "子申辰": {
+          "first": "子",
+          "middle": "申",
+          "last": "辰",
+          "symbols": "子申辰",
+          "mask": "000",
+          "initialVoid": false,
+          "anyVoid": false,
+          "fullVoid": false,
+          "follows": true,
+          "inside": true,
+          "returned": false,
+          "salary": false,
+          "phase": "水",
+          "mode": "合",
+          "initialGhost": false,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": false
+        },
+        "戌午寅": {
+          "first": "戌",
+          "middle": "午",
+          "last": "寅",
+          "symbols": "午寅戌",
+          "mask": "201",
+          "initialVoid": true,
+          "anyVoid": true,
+          "fullVoid": false,
+          "follows": true,
+          "inside": true,
+          "returned": false,
+          "salary": true,
+          "phase": "火",
+          "mode": "合",
+          "initialGhost": false,
+          "initialWealth": true,
+          "complete": false,
+          "feeds": false
+        }
+      }
+    },
+    "甲辰8": {
+      "up": "未子酉寅",
+      "forms": {
+        "寅未子": "KTDF",
+        "子巳戌": "SY"
+      },
+      "missing": {},
+      "different": "初中末",
+      "diff": [
+        "first",
+        "middle",
+        "last",
+        "symbols",
+        "mask",
+        "initialVoid",
+        "anyVoid",
+        "returned",
+        "salary"
+      ],
+      "fields": {
+        "寅未子": {
+          "first": "寅",
+          "middle": "未",
+          "last": "子",
+          "symbols": "子寅未",
+          "mask": "120",
+          "initialVoid": true,
+          "anyVoid": true,
+          "fullVoid": false,
+          "follows": true,
+          "inside": true,
+          "returned": true,
+          "salary": true,
+          "phase": null,
+          "mode": "-",
+          "initialGhost": false,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": false
+        },
+        "子巳戌": {
+          "first": "子",
+          "middle": "巳",
+          "last": "戌",
+          "symbols": "子巳戌",
+          "mask": "000",
+          "initialVoid": false,
+          "anyVoid": false,
+          "fullVoid": false,
+          "follows": true,
+          "inside": true,
+          "returned": false,
+          "salary": false,
+          "phase": null,
+          "mode": "-",
+          "initialGhost": false,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": false
+        }
+      }
+    },
+    "甲辰10": {
+      "up": "巳申未戌",
+      "forms": {
+        "申亥寅": "KTDFS",
+        "申辰寅": "Y"
+      },
+      "missing": {},
+      "different": "中",
+      "diff": [
+        "middle",
+        "symbols",
+        "follows",
+        "feeds"
+      ],
+      "fields": {
+        "申亥寅": {
+          "first": "申",
+          "middle": "亥",
+          "last": "寅",
+          "symbols": "亥寅申",
+          "mask": "001",
+          "initialVoid": false,
+          "anyVoid": true,
+          "fullVoid": false,
+          "follows": true,
+          "inside": true,
+          "returned": false,
+          "salary": true,
+          "phase": null,
+          "mode": "-",
+          "initialGhost": true,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": true
+        },
+        "申辰寅": {
+          "first": "申",
+          "middle": "辰",
+          "last": "寅",
+          "symbols": "寅申辰",
+          "mask": "001",
+          "initialVoid": false,
+          "anyVoid": true,
+          "fullVoid": false,
+          "follows": false,
+          "inside": true,
+          "returned": false,
+          "salary": true,
+          "phase": null,
+          "mode": "-",
+          "initialGhost": true,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": false
+        }
+      }
+    },
+    "甲辰11": {
+      "up": "辰午午申",
+      "forms": {
+        "辰午戌": "K",
+        "辰午申": "TDFSY"
+      },
+      "missing": {},
+      "different": "末",
+      "diff": [
+        "last",
+        "symbols",
+        "follows",
+        "returned"
+      ],
+      "fields": {
+        "辰午戌": {
+          "first": "辰",
+          "middle": "午",
+          "last": "戌",
+          "symbols": "午戌辰",
+          "mask": "200",
+          "initialVoid": true,
+          "anyVoid": true,
+          "fullVoid": false,
+          "follows": false,
+          "inside": true,
+          "returned": false,
+          "salary": false,
+          "phase": null,
+          "mode": "-",
+          "initialGhost": false,
+          "initialWealth": true,
+          "complete": false,
+          "feeds": false
+        },
+        "辰午申": {
+          "first": "辰",
+          "middle": "午",
+          "last": "申",
+          "symbols": "午申辰",
+          "mask": "200",
+          "initialVoid": true,
+          "anyVoid": true,
+          "fullVoid": false,
+          "follows": true,
+          "inside": true,
+          "returned": true,
+          "salary": false,
+          "phase": null,
+          "mode": "-",
+          "initialGhost": false,
+          "initialWealth": true,
+          "complete": false,
+          "feeds": false
+        }
+      }
+    },
+    "乙巳2": {
+      "up": "卯寅辰卯",
+      "forms": {
+        "卯丑寅": "KT",
+        "卯寅丑": "DFSY"
+      },
+      "missing": {},
+      "different": "中末",
+      "diff": [
+        "middle",
+        "last",
+        "mask",
+        "follows"
+      ],
+      "fields": {
+        "卯丑寅": {
+          "first": "卯",
+          "middle": "丑",
+          "last": "寅",
+          "symbols": "丑卯寅",
+          "mask": "123",
+          "initialVoid": true,
+          "anyVoid": true,
+          "fullVoid": true,
+          "follows": false,
+          "inside": true,
+          "returned": false,
+          "salary": true,
+          "phase": null,
+          "mode": "-",
+          "initialGhost": false,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": false
+        },
+        "卯寅丑": {
+          "first": "卯",
+          "middle": "寅",
+          "last": "丑",
+          "symbols": "丑卯寅",
+          "mask": "132",
+          "initialVoid": true,
+          "anyVoid": true,
+          "fullVoid": true,
+          "follows": true,
+          "inside": true,
+          "returned": false,
+          "salary": true,
+          "phase": null,
+          "mode": "-",
+          "initialGhost": false,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": false
+        }
+      }
+    },
+    "乙巳7": {
+      "up": "戌辰亥巳",
+      "forms": {
+        "卯酉卯": "K",
+        "巳亥巳": "TFSY"
+      },
+      "missing": {
+        "D": "□□□"
+      },
+      "different": "初中末",
+      "diff": [
+        "first",
+        "middle",
+        "last",
+        "symbols",
+        "mask",
+        "initialVoid",
+        "anyVoid",
+        "fullVoid",
+        "inside",
+        "returned",
+        "salary"
+      ],
+      "fields": {
+        "卯酉卯": {
+          "first": "卯",
+          "middle": "酉",
+          "last": "卯",
+          "symbols": "卯酉",
+          "mask": "121",
+          "initialVoid": true,
+          "anyVoid": true,
+          "fullVoid": true,
+          "follows": true,
+          "inside": false,
+          "returned": false,
+          "salary": true,
+          "phase": null,
+          "mode": "-",
+          "initialGhost": false,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": false
+        },
+        "巳亥巳": {
+          "first": "巳",
+          "middle": "亥",
+          "last": "巳",
+          "symbols": "亥巳",
+          "mask": "000",
+          "initialVoid": false,
+          "anyVoid": false,
+          "fullVoid": false,
+          "follows": true,
+          "inside": true,
+          "returned": true,
+          "salary": false,
+          "phase": null,
+          "mode": "-",
+          "initialGhost": false,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": false
+        }
+      }
+    },
+    "丁未7": {
+      "up": "丑未丑未",
+      "forms": {
+        "巳丑丑": "KDFSY",
+        "巳丑巳": "T"
+      },
+      "missing": {},
+      "different": "末",
+      "diff": [
+        "last"
+      ],
+      "fields": {
+        "巳丑丑": {
+          "first": "巳",
+          "middle": "丑",
+          "last": "丑",
+          "symbols": "丑巳",
+          "mask": "000",
+          "initialVoid": false,
+          "anyVoid": false,
+          "fullVoid": false,
+          "follows": false,
+          "inside": false,
+          "returned": false,
+          "salary": false,
+          "phase": null,
+          "mode": "-",
+          "initialGhost": false,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": false
+        },
+        "巳丑巳": {
+          "first": "巳",
+          "middle": "丑",
+          "last": "巳",
+          "symbols": "丑巳",
+          "mask": "000",
+          "initialVoid": false,
+          "anyVoid": false,
+          "fullVoid": false,
+          "follows": false,
+          "inside": false,
+          "returned": false,
+          "salary": false,
+          "phase": null,
+          "mode": "-",
+          "initialGhost": false,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": false
+        }
+      }
+    },
+    "戊申2": {
+      "up": "辰卯未午",
+      "forms": {
+        "卯丑寅": "K",
+        "卯寅丑": "DFSY"
+      },
+      "missing": {
+        "T": "□□□"
+      },
+      "different": "中末",
+      "diff": [
+        "middle",
+        "last",
+        "mask",
+        "follows"
+      ],
+      "fields": {
+        "卯丑寅": {
+          "first": "卯",
+          "middle": "丑",
+          "last": "寅",
+          "symbols": "丑卯寅",
+          "mask": "123",
+          "initialVoid": true,
+          "anyVoid": true,
+          "fullVoid": true,
+          "follows": false,
+          "inside": true,
+          "returned": false,
+          "salary": false,
+          "phase": null,
+          "mode": "-",
+          "initialGhost": true,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": false
+        },
+        "卯寅丑": {
+          "first": "卯",
+          "middle": "寅",
+          "last": "丑",
+          "symbols": "丑卯寅",
+          "mask": "132",
+          "initialVoid": true,
+          "anyVoid": true,
+          "fullVoid": true,
+          "follows": true,
+          "inside": true,
+          "returned": false,
+          "salary": false,
+          "phase": null,
+          "mode": "-",
+          "initialGhost": true,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": false
+        }
+      }
+    },
+    "己酉5": {
+      "up": "卯亥巳丑",
+      "forms": {
+        "巳丑酉": "KTDF",
+        "卯亥未": "SY"
+      },
+      "missing": {},
+      "different": "初中末",
+      "diff": [
+        "first",
+        "middle",
+        "last",
+        "symbols",
+        "mask",
+        "initialVoid",
+        "anyVoid",
+        "phase",
+        "initialGhost",
+        "feeds"
+      ],
+      "fields": {
+        "巳丑酉": {
+          "first": "巳",
+          "middle": "丑",
+          "last": "酉",
+          "symbols": "丑巳酉",
+          "mask": "000",
+          "initialVoid": false,
+          "anyVoid": false,
+          "fullVoid": false,
+          "follows": true,
+          "inside": true,
+          "returned": false,
+          "salary": false,
+          "phase": "金",
+          "mode": "合",
+          "initialGhost": false,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": true
+        },
+        "卯亥未": {
+          "first": "卯",
+          "middle": "亥",
+          "last": "未",
+          "symbols": "亥卯未",
+          "mask": "120",
+          "initialVoid": true,
+          "anyVoid": true,
+          "fullVoid": false,
+          "follows": true,
+          "inside": true,
+          "returned": false,
+          "salary": false,
+          "phase": "木",
+          "mode": "合",
+          "initialGhost": true,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": false
+        }
+      }
+    },
+    "庚戌2": {
+      "up": "未午酉申",
+      "forms": {
+        "午巳辰": "KTFSY",
+        "卯寅丑": "D"
+      },
+      "missing": {},
+      "different": "初中末",
+      "diff": [
+        "first",
+        "middle",
+        "last",
+        "symbols",
+        "mask",
+        "initialVoid",
+        "anyVoid",
+        "fullVoid",
+        "inside",
+        "initialGhost",
+        "initialWealth"
+      ],
+      "fields": {
+        "午巳辰": {
+          "first": "午",
+          "middle": "巳",
+          "last": "辰",
+          "symbols": "午巳辰",
+          "mask": "000",
+          "initialVoid": false,
+          "anyVoid": false,
+          "fullVoid": false,
+          "follows": true,
+          "inside": true,
+          "returned": false,
+          "salary": false,
+          "phase": null,
+          "mode": "-",
+          "initialGhost": true,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": false
+        },
+        "卯寅丑": {
+          "first": "卯",
+          "middle": "寅",
+          "last": "丑",
+          "symbols": "丑卯寅",
+          "mask": "132",
+          "initialVoid": true,
+          "anyVoid": true,
+          "fullVoid": true,
+          "follows": true,
+          "inside": false,
+          "returned": false,
+          "salary": false,
+          "phase": null,
+          "mode": "-",
+          "initialGhost": false,
+          "initialWealth": true,
+          "complete": false,
+          "feeds": false
+        }
+      }
+    },
+    "甲寅4": {
+      "up": "亥申亥申",
+      "forms": {
+        "丑亥亥": "KTDSY",
+        "亥丑丑": "F"
+      },
+      "missing": {},
+      "different": "初中末",
+      "diff": [
+        "first",
+        "middle",
+        "last",
+        "mask",
+        "initialVoid",
+        "inside",
+        "initialWealth"
+      ],
+      "fields": {
+        "丑亥亥": {
+          "first": "丑",
+          "middle": "亥",
+          "last": "亥",
+          "symbols": "丑亥",
+          "mask": "100",
+          "initialVoid": true,
+          "anyVoid": true,
+          "fullVoid": false,
+          "follows": false,
+          "inside": false,
+          "returned": false,
+          "salary": false,
+          "phase": null,
+          "mode": "-",
+          "initialGhost": false,
+          "initialWealth": true,
+          "complete": false,
+          "feeds": false
+        },
+        "亥丑丑": {
+          "first": "亥",
+          "middle": "丑",
+          "last": "丑",
+          "symbols": "丑亥",
+          "mask": "011",
+          "initialVoid": false,
+          "anyVoid": true,
+          "fullVoid": false,
+          "follows": false,
+          "inside": true,
+          "returned": false,
+          "salary": false,
+          "phase": null,
+          "mode": "-",
+          "initialGhost": false,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": false
+        }
+      }
+    },
+    "甲寅11": {
+      "up": "辰午辰午",
+      "forms": {
+        "辰午戌": "K",
+        "辰午申": "TDFSY"
+      },
+      "missing": {},
+      "different": "末",
+      "diff": [
+        "last",
+        "symbols",
+        "follows"
+      ],
+      "fields": {
+        "辰午戌": {
+          "first": "辰",
+          "middle": "午",
+          "last": "戌",
+          "symbols": "午戌辰",
+          "mask": "000",
+          "initialVoid": false,
+          "anyVoid": false,
+          "fullVoid": false,
+          "follows": false,
+          "inside": true,
+          "returned": false,
+          "salary": false,
+          "phase": null,
+          "mode": "-",
+          "initialGhost": false,
+          "initialWealth": true,
+          "complete": false,
+          "feeds": false
+        },
+        "辰午申": {
+          "first": "辰",
+          "middle": "午",
+          "last": "申",
+          "symbols": "午申辰",
+          "mask": "000",
+          "initialVoid": false,
+          "anyVoid": false,
+          "fullVoid": false,
+          "follows": true,
+          "inside": true,
+          "returned": false,
+          "salary": false,
+          "phase": null,
+          "mode": "-",
+          "initialGhost": false,
+          "initialWealth": true,
+          "complete": false,
+          "feeds": false
+        }
+      }
+    },
+    "乙卯3": {
+      "up": "寅子丑亥",
+      "forms": {
+        "亥酉未": "KTDSY",
+        "丑亥酉": "F"
+      },
+      "missing": {},
+      "different": "初中末",
+      "diff": [
+        "first",
+        "middle",
+        "last",
+        "symbols",
+        "mask",
+        "initialWealth"
+      ],
+      "fields": {
+        "亥酉未": {
+          "first": "亥",
+          "middle": "酉",
+          "last": "未",
+          "symbols": "亥未酉",
+          "mask": "200",
+          "initialVoid": true,
+          "anyVoid": true,
+          "fullVoid": false,
+          "follows": true,
+          "inside": true,
+          "returned": false,
+          "salary": false,
+          "phase": null,
+          "mode": "-",
+          "initialGhost": false,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": false
+        },
+        "丑亥酉": {
+          "first": "丑",
+          "middle": "亥",
+          "last": "酉",
+          "symbols": "丑亥酉",
+          "mask": "120",
+          "initialVoid": true,
+          "anyVoid": true,
+          "fullVoid": false,
+          "follows": true,
+          "inside": true,
+          "returned": false,
+          "salary": false,
+          "phase": null,
+          "mode": "-",
+          "initialGhost": false,
+          "initialWealth": true,
+          "complete": false,
+          "feeds": false
+        }
+      }
+    },
+    "乙卯9": {
+      "up": "申子未亥",
+      "forms": {
+        "未亥卯": "KTDF",
+        "亥卯未": "SY"
+      },
+      "missing": {},
+      "different": "初中末",
+      "diff": [
+        "first",
+        "middle",
+        "last",
+        "initialWealth"
+      ],
+      "fields": {
+        "未亥卯": {
+          "first": "未",
+          "middle": "亥",
+          "last": "卯",
+          "symbols": "亥卯未",
+          "mask": "000",
+          "initialVoid": false,
+          "anyVoid": false,
+          "fullVoid": false,
+          "follows": true,
+          "inside": true,
+          "returned": false,
+          "salary": true,
+          "phase": "木",
+          "mode": "合",
+          "initialGhost": false,
+          "initialWealth": true,
+          "complete": false,
+          "feeds": false
+        },
+        "亥卯未": {
+          "first": "亥",
+          "middle": "卯",
+          "last": "未",
+          "symbols": "亥卯未",
+          "mask": "000",
+          "initialVoid": false,
+          "anyVoid": false,
+          "fullVoid": false,
+          "follows": true,
+          "inside": true,
+          "returned": false,
+          "salary": true,
+          "phase": "木",
+          "mode": "合",
+          "initialGhost": false,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": false
+        }
+      }
+    },
+    "戊午2": {
+      "up": "辰卯巳辰",
+      "forms": {
+        "卯丑寅": "K",
+        "卯寅丑": "DFSY"
+      },
+      "missing": {
+        "T": "□□□"
+      },
+      "different": "中末",
+      "diff": [
+        "middle",
+        "last",
+        "mask",
+        "follows"
+      ],
+      "fields": {
+        "卯丑寅": {
+          "first": "卯",
+          "middle": "丑",
+          "last": "寅",
+          "symbols": "丑卯寅",
+          "mask": "010",
+          "initialVoid": false,
+          "anyVoid": true,
+          "fullVoid": false,
+          "follows": false,
+          "inside": true,
+          "returned": false,
+          "salary": false,
+          "phase": null,
+          "mode": "-",
+          "initialGhost": true,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": false
+        },
+        "卯寅丑": {
+          "first": "卯",
+          "middle": "寅",
+          "last": "丑",
+          "symbols": "丑卯寅",
+          "mask": "001",
+          "initialVoid": false,
+          "anyVoid": true,
+          "fullVoid": false,
+          "follows": true,
+          "inside": true,
+          "returned": false,
+          "salary": false,
+          "phase": null,
+          "mode": "-",
+          "initialGhost": true,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": false
+        }
+      }
+    },
+    "戊午9": {
+      "up": "酉丑戌寅",
+      "forms": {
+        "辰午戌": "K",
+        "寅午戌": "TDFSY"
+      },
+      "missing": {},
+      "different": "初",
+      "diff": [
+        "first",
+        "symbols",
+        "mask",
+        "initialVoid",
+        "anyVoid",
+        "follows",
+        "inside",
+        "phase",
+        "mode",
+        "initialGhost",
+        "feeds"
+      ],
+      "fields": {
+        "辰午戌": {
+          "first": "辰",
+          "middle": "午",
+          "last": "戌",
+          "symbols": "午戌辰",
+          "mask": "200",
+          "initialVoid": true,
+          "anyVoid": true,
+          "fullVoid": false,
+          "follows": false,
+          "inside": false,
+          "returned": false,
+          "salary": false,
+          "phase": null,
+          "mode": "-",
+          "initialGhost": false,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": false
+        },
+        "寅午戌": {
+          "first": "寅",
+          "middle": "午",
+          "last": "戌",
+          "symbols": "午寅戌",
+          "mask": "000",
+          "initialVoid": false,
+          "anyVoid": false,
+          "fullVoid": false,
+          "follows": true,
+          "inside": true,
+          "returned": false,
+          "salary": false,
+          "phase": "火",
+          "mode": "合",
+          "initialGhost": true,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": true
+        }
+      }
+    },
+    "己未1": {
+      "up": "未未未未",
+      "forms": {
+        "未丑戌": "KTFSY",
+        "未丑亥": "D"
+      },
+      "missing": {},
+      "different": "末",
+      "diff": [
+        "last",
+        "symbols",
+        "phase",
+        "mode"
+      ],
+      "fields": {
+        "未丑戌": {
+          "first": "未",
+          "middle": "丑",
+          "last": "戌",
+          "symbols": "丑戌未",
+          "mask": "030",
+          "initialVoid": false,
+          "anyVoid": true,
+          "fullVoid": false,
+          "follows": false,
+          "inside": true,
+          "returned": false,
+          "salary": false,
+          "phase": "土",
+          "mode": "同",
+          "initialGhost": false,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": false
+        },
+        "未丑亥": {
+          "first": "未",
+          "middle": "丑",
+          "last": "亥",
+          "symbols": "丑亥未",
+          "mask": "030",
+          "initialVoid": false,
+          "anyVoid": true,
+          "fullVoid": false,
+          "follows": false,
+          "inside": true,
+          "returned": false,
+          "salary": false,
+          "phase": null,
+          "mode": "-",
+          "initialGhost": false,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": false
+        }
+      }
+    },
+    "己未9": {
+      "up": "亥卯亥卯",
+      "forms": {
+        "亥卯未": "KTDSY",
+        "未亥卯": "F"
+      },
+      "missing": {},
+      "different": "初中末",
+      "diff": [
+        "first",
+        "middle",
+        "last",
+        "inside",
+        "initialWealth"
+      ],
+      "fields": {
+        "亥卯未": {
+          "first": "亥",
+          "middle": "卯",
+          "last": "未",
+          "symbols": "亥卯未",
+          "mask": "000",
+          "initialVoid": false,
+          "anyVoid": false,
+          "fullVoid": false,
+          "follows": true,
+          "inside": true,
+          "returned": false,
+          "salary": false,
+          "phase": "木",
+          "mode": "合",
+          "initialGhost": false,
+          "initialWealth": true,
+          "complete": false,
+          "feeds": false
+        },
+        "未亥卯": {
+          "first": "未",
+          "middle": "亥",
+          "last": "卯",
+          "symbols": "亥卯未",
+          "mask": "000",
+          "initialVoid": false,
+          "anyVoid": false,
+          "fullVoid": false,
+          "follows": true,
+          "inside": false,
+          "returned": false,
+          "salary": false,
+          "phase": "木",
+          "mode": "合",
+          "initialGhost": false,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": false
+        }
+      }
+    },
+    "辛酉5": {
+      "up": "午寅巳丑",
+      "forms": {
+        "巳酉丑": "KT",
+        "巳丑酉": "DFSY"
+      },
+      "missing": {},
+      "different": "中末",
+      "diff": [
+        "middle",
+        "last",
+        "mask",
+        "follows",
+        "feeds"
+      ],
+      "fields": {
+        "巳酉丑": {
+          "first": "巳",
+          "middle": "酉",
+          "last": "丑",
+          "symbols": "丑巳酉",
+          "mask": "021",
+          "initialVoid": false,
+          "anyVoid": true,
+          "fullVoid": false,
+          "follows": false,
+          "inside": true,
+          "returned": false,
+          "salary": true,
+          "phase": "金",
+          "mode": "合",
+          "initialGhost": true,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": false
+        },
+        "巳丑酉": {
+          "first": "巳",
+          "middle": "丑",
+          "last": "酉",
+          "symbols": "丑巳酉",
+          "mask": "012",
+          "initialVoid": false,
+          "anyVoid": true,
+          "fullVoid": false,
+          "follows": true,
+          "inside": true,
+          "returned": false,
+          "salary": true,
+          "phase": "金",
+          "mode": "合",
+          "initialGhost": true,
+          "initialWealth": false,
+          "complete": false,
+          "feeds": true
+        }
+      }
+    }
+  }
+}
