@@ -1,0 +1,818 @@
+{
+  "乙丑1": {
+    "lessons": [
+      "辰乙",
+      "辰辰",
+      "丑丑",
+      "丑丑"
+    ],
+    "raw": "辰",
+    "eligible": "辰",
+    "up": "辰辰丑丑",
+    "tables": {
+      "K": "辰丑戌",
+      "T": "辰丑戌",
+      "D": "辰丑戌",
+      "F": "辰丑戌",
+      "S": "辰丑戌",
+      "Y": "辰丑戌"
+    },
+    "checks": {
+      "up": false,
+      "triple": false,
+      "ground": false,
+      "gang": false,
+      "edge": false
+    },
+    "gang": "辰",
+    "seat": "辰",
+    "wei": "未",
+    "tomb": false,
+    "lowerOvercomes": false,
+    "generalIfNoon": "午",
+    "hourIfSi": "巳",
+    "noonGiven": false
+  },
+  "乙丑2": {
+    "lessons": [
+      "卯乙",
+      "寅卯",
+      "子丑",
+      "亥子"
+    ],
+    "raw": "子",
+    "eligible": "子",
+    "up": "卯寅子亥",
+    "tables": {
+      "K": "子亥戌",
+      "T": "子亥戌",
+      "D": "子亥戌",
+      "F": "子亥戌",
+      "S": "子亥戌",
+      "Y": "子亥戌"
+    },
+    "checks": {
+      "up": false,
+      "triple": false,
+      "ground": false,
+      "gang": false,
+      "edge": false
+    },
+    "gang": "巳",
+    "seat": "丑",
+    "wei": "申",
+    "tomb": false,
+    "lowerOvercomes": true,
+    "generalIfNoon": "巳",
+    "hourIfSi": "午",
+    "noonGiven": false
+  },
+  "乙丑3": {
+    "lessons": [
+      "寅乙",
+      "子寅",
+      "亥丑",
+      "酉亥"
+    ],
+    "raw": "亥",
+    "eligible": "亥",
+    "up": "寅子亥酉",
+    "tables": {
+      "K": "亥酉未",
+      "T": "亥酉未",
+      "D": "亥酉未",
+      "F": "亥酉未",
+      "S": "亥酉未",
+      "Y": "亥酉未"
+    },
+    "checks": {
+      "up": false,
+      "triple": false,
+      "ground": false,
+      "gang": false,
+      "edge": false
+    },
+    "gang": "午",
+    "seat": "丑",
+    "wei": "酉",
+    "tomb": false,
+    "lowerOvercomes": true,
+    "generalIfNoon": "辰",
+    "hourIfSi": "未",
+    "noonGiven": false
+  },
+  "乙丑4": {
+    "lessons": [
+      "丑乙",
+      "戌丑",
+      "戌丑",
+      "未戌"
+    ],
+    "raw": "丑",
+    "eligible": "丑",
+    "up": "丑戌戌未",
+    "tables": {
+      "K": "丑戌未",
+      "T": "丑戌未",
+      "D": "丑戌未",
+      "F": "丑戌未",
+      "S": "丑戌未",
+      "Y": "丑戌未"
+    },
+    "checks": {
+      "up": false,
+      "triple": false,
+      "ground": false,
+      "gang": false,
+      "edge": false
+    },
+    "gang": "未",
+    "seat": "辰",
+    "wei": "戌",
+    "tomb": false,
+    "lowerOvercomes": false,
+    "generalIfNoon": "卯",
+    "hourIfSi": "申",
+    "noonGiven": false
+  },
+  "乙丑5": {
+    "lessons": [
+      "子乙",
+      "申子",
+      "酉丑",
+      "巳酉"
+    ],
+    "raw": "巳",
+    "eligible": "巳",
+    "up": "子申酉巳",
+    "tables": {
+      "K": "巳酉丑",
+      "T": "巳酉丑",
+      "D": "巳丑酉",
+      "F": "巳丑酉",
+      "S": "巳丑酉",
+      "Y": "巳丑酉"
+    },
+    "checks": {
+      "up": false,
+      "triple": false,
+      "ground": false,
+      "gang": false,
+      "edge": false
+    },
+    "gang": "申",
+    "seat": "酉",
+    "wei": "亥",
+    "tomb": false,
+    "lowerOvercomes": false,
+    "generalIfNoon": "寅",
+    "hourIfSi": "酉",
+    "noonGiven": false
+  },
+  "乙丑6": {
+    "lessons": [
+      "亥乙",
+      "午亥",
+      "申丑",
+      "卯申"
+    ],
+    "raw": "午卯",
+    "eligible": "卯",
+    "up": "亥午申卯",
+    "tables": {
+      "K": "卯戌巳",
+      "T": "卯戌巳",
+      "D": "卯戌巳",
+      "F": "卯戌巳",
+      "S": "卯戌巳",
+      "Y": "卯戌巳"
+    },
+    "checks": {
+      "up": false,
+      "triple": false,
+      "ground": false,
+      "gang": false,
+      "edge": false
+    },
+    "gang": "酉",
+    "seat": "申",
+    "wei": "子",
+    "tomb": false,
+    "lowerOvercomes": true,
+    "generalIfNoon": "丑",
+    "hourIfSi": "戌",
+    "noonGiven": false
+  },
+  "乙丑7": {
+    "lessons": [
+      "戌乙",
+      "辰戌",
+      "未丑",
+      "丑未"
+    ],
+    "raw": "戌",
+    "eligible": "戌",
+    "up": "戌辰未丑",
+    "tables": {
+      "K": "戌辰戌",
+      "T": "戌辰戌",
+      "D": "□□□",
+      "F": "戌辰戌",
+      "S": "戌辰戌",
+      "Y": "戌辰戌"
+    },
+    "checks": {
+      "up": false,
+      "triple": false,
+      "ground": false,
+      "gang": false,
+      "edge": false
+    },
+    "gang": "戌",
+    "seat": "辰",
+    "wei": "丑",
+    "tomb": false,
+    "lowerOvercomes": false,
+    "generalIfNoon": "子",
+    "hourIfSi": "亥",
+    "noonGiven": false
+  },
+  "乙丑8": {
+    "lessons": [
+      "酉乙",
+      "寅酉",
+      "午丑",
+      "亥午"
+    ],
+    "raw": "寅",
+    "eligible": "寅",
+    "up": "酉寅午亥",
+    "tables": {
+      "K": "寅未子",
+      "T": "寅未子",
+      "D": "寅未子",
+      "F": "寅未子",
+      "S": "寅未子",
+      "Y": "寅未子"
+    },
+    "checks": {
+      "up": true,
+      "triple": true,
+      "ground": true,
+      "gang": true,
+      "edge": true
+    },
+    "gang": "亥",
+    "seat": "酉",
+    "wei": "寅",
+    "tomb": false,
+    "lowerOvercomes": true,
+    "generalIfNoon": "亥",
+    "hourIfSi": "子",
+    "noonGiven": false
+  },
+  "乙丑9": {
+    "lessons": [
+      "申乙",
+      "子申",
+      "巳丑",
+      "酉巳"
+    ],
+    "raw": "酉",
+    "eligible": "酉",
+    "up": "申子巳酉",
+    "tables": {
+      "K": "酉丑巳",
+      "T": "酉丑巳",
+      "D": "酉丑巳",
+      "F": "酉丑巳",
+      "S": "酉丑巳",
+      "Y": "酉丑巳"
+    },
+    "checks": {
+      "up": false,
+      "triple": false,
+      "ground": false,
+      "gang": false,
+      "edge": false
+    },
+    "gang": "子",
+    "seat": "巳",
+    "wei": "卯",
+    "tomb": false,
+    "lowerOvercomes": true,
+    "generalIfNoon": "戌",
+    "hourIfSi": "丑",
+    "noonGiven": false
+  },
+  "乙丑10": {
+    "lessons": [
+      "未乙",
+      "戌未",
+      "辰丑",
+      "未辰"
+    ],
+    "raw": "未",
+    "eligible": "未",
+    "up": "未戌辰未",
+    "tables": {
+      "K": "未戌丑",
+      "T": "□□□",
+      "D": "未戌丑",
+      "F": "未戌丑",
+      "S": "未戌丑",
+      "Y": "未戌丑"
+    },
+    "checks": {
+      "up": false,
+      "triple": false,
+      "ground": false,
+      "gang": false,
+      "edge": false
+    },
+    "gang": "丑",
+    "seat": "辰",
+    "wei": "辰",
+    "tomb": true,
+    "lowerOvercomes": false,
+    "generalIfNoon": "酉",
+    "hourIfSi": "寅",
+    "noonGiven": false
+  },
+  "乙丑11": {
+    "lessons": [
+      "午乙",
+      "申午",
+      "卯丑",
+      "巳卯"
+    ],
+    "raw": "申",
+    "eligible": "申",
+    "up": "午申卯巳",
+    "tables": {
+      "K": "申戌子",
+      "T": "申戌子",
+      "D": "申戌子",
+      "F": "申戌子",
+      "S": "申戌子",
+      "Y": "申戌子"
+    },
+    "checks": {
+      "up": false,
+      "triple": false,
+      "ground": false,
+      "gang": false,
+      "edge": false
+    },
+    "gang": "寅",
+    "seat": "午",
+    "wei": "巳",
+    "tomb": false,
+    "lowerOvercomes": true,
+    "generalIfNoon": "申",
+    "hourIfSi": "卯",
+    "noonGiven": false
+  },
+  "乙丑12": {
+    "lessons": [
+      "巳乙",
+      "午巳",
+      "寅丑",
+      "卯寅"
+    ],
+    "raw": "寅",
+    "eligible": "寅",
+    "up": "巳午寅卯",
+    "tables": {
+      "K": "寅卯辰",
+      "T": "寅卯辰",
+      "D": "寅卯辰",
+      "F": "寅卯辰",
+      "S": "寅卯辰",
+      "Y": "寅卯辰"
+    },
+    "checks": {
+      "up": false,
+      "triple": false,
+      "ground": false,
+      "gang": false,
+      "edge": false
+    },
+    "gang": "卯",
+    "seat": "丑",
+    "wei": "午",
+    "tomb": false,
+    "lowerOvercomes": false,
+    "generalIfNoon": "未",
+    "hourIfSi": "辰",
+    "noonGiven": false
+  },
+  "乙酉1": {
+    "lessons": [
+      "辰乙",
+      "辰辰",
+      "酉酉",
+      "酉酉"
+    ],
+    "raw": "辰",
+    "eligible": "辰",
+    "up": "辰辰酉酉",
+    "tables": {
+      "K": "辰酉卯",
+      "T": "辰酉卯",
+      "D": "辰酉卯",
+      "F": "辰酉卯",
+      "S": "辰酉卯",
+      "Y": "辰酉卯"
+    },
+    "checks": {
+      "up": false,
+      "triple": false,
+      "ground": false,
+      "gang": false,
+      "edge": false
+    },
+    "gang": "辰",
+    "seat": "辰",
+    "wei": "未",
+    "tomb": false,
+    "lowerOvercomes": false,
+    "generalIfNoon": "午",
+    "hourIfSi": "巳",
+    "noonGiven": true
+  },
+  "乙酉2": {
+    "lessons": [
+      "卯乙",
+      "寅卯",
+      "申酉",
+      "未申"
+    ],
+    "raw": "",
+    "eligible": "",
+    "up": "卯寅申未",
+    "tables": {
+      "K": "申未午",
+      "T": "申未午",
+      "D": "申未午",
+      "F": "申未午",
+      "S": "申未午",
+      "Y": "申未午"
+    },
+    "checks": {
+      "up": false,
+      "triple": false,
+      "ground": false,
+      "gang": false,
+      "edge": false
+    },
+    "gang": "巳",
+    "seat": "酉",
+    "wei": "申",
+    "tomb": false,
+    "lowerOvercomes": false,
+    "generalIfNoon": "巳",
+    "hourIfSi": "午",
+    "noonGiven": true
+  },
+  "乙酉3": {
+    "lessons": [
+      "寅乙",
+      "子寅",
+      "未酉",
+      "巳未"
+    ],
+    "raw": "",
+    "eligible": "",
+    "up": "寅子未巳",
+    "tables": {
+      "K": "未巳卯",
+      "T": "未巳卯",
+      "D": "未巳卯",
+      "F": "未巳卯",
+      "S": "未巳卯",
+      "Y": "未巳卯"
+    },
+    "checks": {
+      "up": false,
+      "triple": false,
+      "ground": false,
+      "gang": false,
+      "edge": false
+    },
+    "gang": "午",
+    "seat": "酉",
+    "wei": "酉",
+    "tomb": true,
+    "lowerOvercomes": false,
+    "generalIfNoon": "辰",
+    "hourIfSi": "未",
+    "noonGiven": true
+  },
+  "乙酉4": {
+    "lessons": [
+      "丑乙",
+      "戌丑",
+      "午酉",
+      "卯午"
+    ],
+    "raw": "丑",
+    "eligible": "丑",
+    "up": "丑戌午卯",
+    "tables": {
+      "K": "丑戌未",
+      "T": "丑戌未",
+      "D": "丑戌未",
+      "F": "丑戌未",
+      "S": "丑戌未",
+      "Y": "丑戌未"
+    },
+    "checks": {
+      "up": false,
+      "triple": false,
+      "ground": false,
+      "gang": false,
+      "edge": false
+    },
+    "gang": "未",
+    "seat": "辰",
+    "wei": "戌",
+    "tomb": false,
+    "lowerOvercomes": false,
+    "generalIfNoon": "卯",
+    "hourIfSi": "申",
+    "noonGiven": true
+  },
+  "乙酉5": {
+    "lessons": [
+      "子乙",
+      "申子",
+      "巳酉",
+      "丑巳"
+    ],
+    "raw": "巳",
+    "eligible": "巳",
+    "up": "子申巳丑",
+    "tables": {
+      "K": "巳酉丑",
+      "T": "巳酉丑",
+      "D": "巳丑酉",
+      "F": "巳丑酉",
+      "S": "巳丑酉",
+      "Y": "巳丑酉"
+    },
+    "checks": {
+      "up": false,
+      "triple": false,
+      "ground": false,
+      "gang": false,
+      "edge": false
+    },
+    "gang": "申",
+    "seat": "酉",
+    "wei": "亥",
+    "tomb": false,
+    "lowerOvercomes": false,
+    "generalIfNoon": "寅",
+    "hourIfSi": "酉",
+    "noonGiven": true
+  },
+  "乙酉6": {
+    "lessons": [
+      "亥乙",
+      "午亥",
+      "辰酉",
+      "亥辰"
+    ],
+    "raw": "午亥",
+    "eligible": "亥",
+    "up": "亥午辰亥",
+    "tables": {
+      "K": "亥午丑",
+      "T": "亥午丑",
+      "D": "亥午丑",
+      "F": "亥午丑",
+      "S": "亥午丑",
+      "Y": "亥午丑"
+    },
+    "checks": {
+      "up": false,
+      "triple": false,
+      "ground": false,
+      "gang": false,
+      "edge": false
+    },
+    "gang": "酉",
+    "seat": "辰",
+    "wei": "子",
+    "tomb": false,
+    "lowerOvercomes": true,
+    "generalIfNoon": "丑",
+    "hourIfSi": "戌",
+    "noonGiven": true
+  },
+  "乙酉7": {
+    "lessons": [
+      "戌乙",
+      "辰戌",
+      "卯酉",
+      "酉卯"
+    ],
+    "raw": "戌卯",
+    "eligible": "卯",
+    "up": "戌辰卯酉",
+    "tables": {
+      "K": "卯酉卯",
+      "T": "卯酉卯",
+      "D": "卯酉卯",
+      "F": "卯酉卯",
+      "S": "卯酉卯",
+      "Y": "卯酉卯"
+    },
+    "checks": {
+      "up": false,
+      "triple": false,
+      "ground": false,
+      "gang": false,
+      "edge": false
+    },
+    "gang": "戌",
+    "seat": "酉",
+    "wei": "丑",
+    "tomb": false,
+    "lowerOvercomes": true,
+    "generalIfNoon": "子",
+    "hourIfSi": "亥",
+    "noonGiven": true
+  },
+  "乙酉8": {
+    "lessons": [
+      "酉乙",
+      "寅酉",
+      "寅酉",
+      "未寅"
+    ],
+    "raw": "寅寅未",
+    "eligible": "未",
+    "up": "酉寅寅未",
+    "tables": {
+      "K": "未子巳",
+      "T": "未子巳",
+      "D": "未子巳",
+      "F": "未子巳",
+      "S": "未子巳",
+      "Y": "未子巳"
+    },
+    "checks": {
+      "up": true,
+      "triple": true,
+      "ground": true,
+      "gang": true,
+      "edge": true
+    },
+    "gang": "亥",
+    "seat": "寅",
+    "wei": "寅",
+    "tomb": true,
+    "lowerOvercomes": true,
+    "generalIfNoon": "亥",
+    "hourIfSi": "子",
+    "noonGiven": true
+  },
+  "乙酉9": {
+    "lessons": [
+      "申乙",
+      "子申",
+      "丑酉",
+      "巳丑"
+    ],
+    "raw": "申",
+    "eligible": "申",
+    "up": "申子丑巳",
+    "tables": {
+      "K": "申子辰",
+      "T": "申子辰",
+      "D": "申子辰",
+      "F": "申子辰",
+      "S": "申子辰",
+      "Y": "申子辰"
+    },
+    "checks": {
+      "up": false,
+      "triple": false,
+      "ground": false,
+      "gang": false,
+      "edge": false
+    },
+    "gang": "子",
+    "seat": "辰",
+    "wei": "卯",
+    "tomb": false,
+    "lowerOvercomes": false,
+    "generalIfNoon": "戌",
+    "hourIfSi": "丑",
+    "noonGiven": true
+  },
+  "乙酉10": {
+    "lessons": [
+      "未乙",
+      "戌未",
+      "子酉",
+      "卯子"
+    ],
+    "raw": "未",
+    "eligible": "未",
+    "up": "未戌子卯",
+    "tables": {
+      "K": "未戌丑",
+      "T": "□□□",
+      "D": "未戌丑",
+      "F": "未戌丑",
+      "S": "未戌丑",
+      "Y": "未戌丑"
+    },
+    "checks": {
+      "up": false,
+      "triple": false,
+      "ground": false,
+      "gang": false,
+      "edge": false
+    },
+    "gang": "丑",
+    "seat": "辰",
+    "wei": "辰",
+    "tomb": true,
+    "lowerOvercomes": false,
+    "generalIfNoon": "酉",
+    "hourIfSi": "寅",
+    "noonGiven": true
+  },
+  "乙酉11": {
+    "lessons": [
+      "午乙",
+      "申午",
+      "亥酉",
+      "丑亥"
+    ],
+    "raw": "申",
+    "eligible": "申",
+    "up": "午申亥丑",
+    "tables": {
+      "K": "申戌子",
+      "T": "申戌子",
+      "D": "申戌子",
+      "F": "申戌子",
+      "S": "申戌子",
+      "Y": "申戌子"
+    },
+    "checks": {
+      "up": false,
+      "triple": false,
+      "ground": false,
+      "gang": false,
+      "edge": false
+    },
+    "gang": "寅",
+    "seat": "午",
+    "wei": "巳",
+    "tomb": false,
+    "lowerOvercomes": true,
+    "generalIfNoon": "申",
+    "hourIfSi": "卯",
+    "noonGiven": true
+  },
+  "乙酉12": {
+    "lessons": [
+      "巳乙",
+      "午巳",
+      "戌酉",
+      "亥戌"
+    ],
+    "raw": "亥",
+    "eligible": "亥",
+    "up": "巳午戌亥",
+    "tables": {
+      "K": "亥子丑",
+      "T": "亥子丑",
+      "D": "亥子丑",
+      "F": "亥子丑",
+      "S": "亥子丑",
+      "Y": "亥子丑"
+    },
+    "checks": {
+      "up": false,
+      "triple": false,
+      "ground": false,
+      "gang": false,
+      "edge": false
+    },
+    "gang": "卯",
+    "seat": "戌",
+    "wei": "午",
+    "tomb": false,
+    "lowerOvercomes": true,
+    "generalIfNoon": "未",
+    "hourIfSi": "辰",
+    "noonGiven": true
+  }
+}
