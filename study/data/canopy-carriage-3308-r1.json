@@ -1,0 +1,356 @@
+{
+  "months": {
+    "1": {
+      "horse": "午",
+      "seasonal": "丑",
+      "build": "寅",
+      "current": "亥",
+      "prior": "子"
+    },
+    "2": {
+      "horse": "申",
+      "seasonal": "丑",
+      "build": "卯",
+      "current": "戌",
+      "prior": "亥"
+    },
+    "3": {
+      "horse": "戌",
+      "seasonal": "丑",
+      "build": "辰",
+      "current": "酉",
+      "prior": "戌"
+    },
+    "4": {
+      "horse": "子",
+      "seasonal": "辰",
+      "build": "巳",
+      "current": "申",
+      "prior": "酉"
+    },
+    "5": {
+      "horse": "寅",
+      "seasonal": "辰",
+      "build": "午",
+      "current": "未",
+      "prior": "申"
+    },
+    "6": {
+      "horse": "辰",
+      "seasonal": "辰",
+      "build": "未",
+      "current": "午",
+      "prior": "未"
+    },
+    "7": {
+      "horse": "午",
+      "seasonal": "未",
+      "build": "申",
+      "current": "巳",
+      "prior": "午"
+    },
+    "8": {
+      "horse": "申",
+      "seasonal": "未",
+      "build": "酉",
+      "current": "辰",
+      "prior": "巳"
+    },
+    "9": {
+      "horse": "戌",
+      "seasonal": "未",
+      "build": "戌",
+      "current": "卯",
+      "prior": "辰"
+    },
+    "10": {
+      "horse": "子",
+      "seasonal": "戌",
+      "build": "亥",
+      "current": "寅",
+      "prior": "卯"
+    },
+    "11": {
+      "horse": "寅",
+      "seasonal": "戌",
+      "build": "子",
+      "current": "丑",
+      "prior": "寅"
+    },
+    "12": {
+      "horse": "辰",
+      "seasonal": "戌",
+      "build": "丑",
+      "current": "子",
+      "prior": "丑"
+    }
+  },
+  "exact": {
+    "甲子4": {
+      "up": "亥申酉午",
+      "w": "午卯子",
+      "line": 161,
+      "tags": "三交 高盖 天烦 三奇",
+      "start": "子",
+      "yi": "末",
+      "wonder": "丑",
+      "qi": "",
+      "dayWonder": "初",
+      "mask": "000",
+      "void": "戌亥",
+      "generals": {
+        "昼": {
+          "word": "青朱后",
+          "carriers": "午"
+        },
+        "夜": {
+          "word": "蛇勾白",
+          "carriers": ""
+        }
+      },
+      "classes": "KTDFSY"
+    },
+    "癸酉4": {
+      "up": "戌未午卯",
+      "w": "午卯子",
+      "line": 2218,
+      "tags": "三交 轩盖 二烦",
+      "start": "子",
+      "yi": "末",
+      "wonder": "丑",
+      "qi": "",
+      "dayWonder": "",
+      "mask": "000",
+      "void": "戌亥",
+      "generals": {
+        "昼": {
+          "word": "后朱青",
+          "carriers": "子"
+        },
+        "夜": {
+          "word": "玄贵六",
+          "carriers": ""
+        }
+      },
+      "classes": "KTDFSY"
+    },
+    "丙子4": {
+      "up": "寅亥酉午",
+      "w": "午卯子",
+      "line": 2848,
+      "tags": "三交 轩盖 二烦",
+      "start": "戌",
+      "yi": "",
+      "wonder": "丑",
+      "qi": "",
+      "dayWonder": "",
+      "mask": "200",
+      "void": "申酉",
+      "generals": {
+        "昼": {
+          "word": "白勾蛇",
+          "carriers": ""
+        },
+        "夜": {
+          "word": "玄空六",
+          "carriers": ""
+        }
+      },
+      "classes": "KTDFSY"
+    },
+    "丁酉4": {
+      "up": "辰丑午卯",
+      "w": "午卯子",
+      "line": 7511,
+      "tags": "三交 轩盖",
+      "start": "午",
+      "yi": "初",
+      "wonder": "子",
+      "qi": "末",
+      "dayWonder": "中",
+      "mask": "000",
+      "void": "辰巳",
+      "generals": {
+        "昼": {
+          "word": "白勾蛇",
+          "carriers": ""
+        },
+        "夜": {
+          "word": "玄空六",
+          "carriers": ""
+        }
+      },
+      "classes": "KTDFSY"
+    },
+    "庚子4": {
+      "up": "巳寅酉午",
+      "w": "午卯子",
+      "line": 8170,
+      "tags": "高盖 六仪",
+      "start": "午",
+      "yi": "初",
+      "wonder": "子",
+      "qi": "末",
+      "dayWonder": "",
+      "mask": "000",
+      "void": "辰巳",
+      "generals": {
+        "昼": {
+          "word": "青朱后",
+          "carriers": "午"
+        },
+        "夜": {
+          "word": "蛇勾白",
+          "carriers": ""
+        }
+      },
+      "classes": "KTDFSY"
+    },
+    "己酉4": {
+      "up": "辰丑午卯",
+      "w": "午卯子",
+      "line": 10090,
+      "tags": "高盖",
+      "start": "辰",
+      "yi": "",
+      "wonder": "亥",
+      "qi": "",
+      "dayWonder": "",
+      "mask": "012",
+      "void": "寅卯",
+      "generals": {
+        "昼": {
+          "word": "空六贵",
+          "carriers": ""
+        },
+        "夜": {
+          "word": "阴白勾",
+          "carriers": ""
+        }
+      },
+      "classes": "KTDFSY"
+    },
+    "壬子4": {
+      "up": "申巳酉午",
+      "w": "午卯子",
+      "line": 10625,
+      "tags": "三交 高盖",
+      "start": "辰",
+      "yi": "",
+      "wonder": "亥",
+      "qi": "",
+      "dayWonder": "",
+      "mask": "012",
+      "void": "寅卯",
+      "generals": {
+        "昼": {
+          "word": "后朱青",
+          "carriers": "子"
+        },
+        "夜": {
+          "word": "玄贵六",
+          "carriers": ""
+        }
+      },
+      "classes": "KTDFSY"
+    },
+    "辛酉4": {
+      "up": "未辰午卯",
+      "w": "午卯子",
+      "line": 12563,
+      "tags": "三交 高盖",
+      "start": "寅",
+      "yi": "",
+      "wonder": "亥",
+      "qi": "",
+      "dayWonder": "",
+      "mask": "001",
+      "void": "子丑",
+      "generals": {
+        "昼": {
+          "word": "贵六空",
+          "carriers": ""
+        },
+        "夜": {
+          "word": "常后朱",
+          "carriers": "午"
+        }
+      },
+      "classes": "KTDFSY"
+    }
+  },
+  "other": {
+    "庚午10": {
+      "up": "亥寅酉子",
+      "w": "酉子卯",
+      "line": 1669,
+      "tags": "三交 高盖 二烦",
+      "start": "子",
+      "yi": "中",
+      "wonder": "丑",
+      "qi": "",
+      "dayWonder": "",
+      "mask": "000",
+      "void": "戌亥",
+      "generals": {
+        "昼": {
+          "word": "勾蛇阴",
+          "carriers": ""
+        },
+        "夜": {
+          "word": "朱青常",
+          "carriers": "子卯"
+        }
+      },
+      "classes": "KTDFSY"
+    },
+    "戊子7": {
+      "up": "亥巳午子",
+      "w": "午子午",
+      "line": 5688,
+      "tags": "高盖",
+      "start": "申",
+      "yi": "",
+      "wonder": "子",
+      "qi": "中",
+      "dayWonder": "",
+      "mask": "121",
+      "void": "午未",
+      "generals": {
+        "昼": {
+          "word": "白蛇白",
+          "carriers": ""
+        },
+        "夜": {
+          "word": "后青后",
+          "carriers": "子"
+        }
+      },
+      "classes": "KTDFSY"
+    },
+    "丁酉10": {
+      "up": "戌丑子卯",
+      "w": "子卯午",
+      "line": 7625,
+      "tags": "高盖",
+      "start": "午",
+      "yi": "末",
+      "wonder": "子",
+      "qi": "初",
+      "dayWonder": "中",
+      "mask": "000",
+      "void": "辰巳",
+      "generals": {
+        "昼": {
+          "word": "后常青",
+          "carriers": "卯午"
+        },
+        "夜": {
+          "word": "玄空六",
+          "carriers": ""
+        }
+      },
+      "classes": "TDFSY"
+    }
+  }
+}
