@@ -1,0 +1,6438 @@
+{
+  "petition": {
+    "甲子6": "酉未",
+    "丙寅6": "子酉",
+    "丙寅7": "亥申",
+    "丁卯8": "子申",
+    "己巳6": "寅子",
+    "庚午4": "巳卯",
+    "辛未5": "午卯",
+    "辛未6": "巳寅",
+    "癸酉4": "戌午",
+    "甲戌7": "申辰",
+    "乙亥8": "酉辰",
+    "戊寅3": "卯子",
+    "戊寅4": "寅亥",
+    "己卯5": "卯亥",
+    "庚辰3": "午寅",
+    "壬午2": "戌巳",
+    "乙酉9": "申丑",
+    "壬辰11": "丑午",
+    "癸巳1": "丑巳",
+    "甲午6": "酉丑",
+    "癸卯10": "辰午",
+    "甲辰7": "申戌",
+    "乙巳8": "酉戌",
+    "壬子8": "辰巳",
+    "乙卯9": "申未",
+    "丁巳9": "亥酉",
+    "壬戌5": "未午",
+    "癸亥7": "未巳"
+  },
+  "books": {
+    "K": {
+      "甲子3": {
+        "word": "戌申午",
+        "xy": "子戌",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "120",
+        "toUpper": "克",
+        "through": false
+      },
+      "甲子12": {
+        "word": "辰巳午",
+        "xy": "卯丑",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "受克",
+        "through": false
+      },
+      "乙丑8": {
+        "word": "寅未子",
+        "xy": "酉午",
+        "kind": "同",
+        "last": "生",
+        "mask": "000",
+        "toUpper": "受克",
+        "through": false
+      },
+      "丙寅1": {
+        "word": "巳申寅",
+        "xy": "巳寅",
+        "kind": "同",
+        "last": "生",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "丙寅12": {
+        "word": "辰巳午",
+        "xy": "午卯",
+        "kind": "受生",
+        "last": "同",
+        "mask": "000",
+        "toUpper": "受生",
+        "through": false
+      },
+      "丁卯8": {
+        "word": "巳戌卯",
+        "xy": "子申",
+        "kind": "同",
+        "last": "生",
+        "mask": "012",
+        "toUpper": "受克",
+        "through": false
+      },
+      "丁卯11": {
+        "word": "酉亥丑",
+        "xy": "酉巳",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "012",
+        "toUpper": "同",
+        "through": false
+      },
+      "丁卯12": {
+        "word": "辰巳午",
+        "xy": "申辰",
+        "kind": "受生",
+        "last": "同",
+        "mask": "000",
+        "toUpper": "生",
+        "through": false
+      },
+      "戊辰1": {
+        "word": "巳申寅",
+        "xy": "巳辰",
+        "kind": "生",
+        "last": "克",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "戊辰8": {
+        "word": "寅未子",
+        "xy": "戌酉",
+        "kind": "克",
+        "last": "受克",
+        "mask": "000",
+        "toUpper": "克",
+        "through": false
+      },
+      "戊辰9": {
+        "word": "子辰申",
+        "xy": "酉申",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "受生",
+        "through": false
+      },
+      "己巳1": {
+        "word": "巳申寅",
+        "xy": "未巳",
+        "kind": "生",
+        "last": "克",
+        "mask": "000",
+        "toUpper": "生",
+        "through": false
+      },
+      "己巳8": {
+        "word": "巳戌卯",
+        "xy": "子戌",
+        "kind": "生",
+        "last": "克",
+        "mask": "012",
+        "toUpper": "受克",
+        "through": false
+      },
+      "庚午3": {
+        "word": "午辰寅",
+        "xy": "午辰",
+        "kind": "克",
+        "last": "受克",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "辛未2": {
+        "word": "巳辰卯",
+        "xy": "酉午",
+        "kind": "克",
+        "last": "受克",
+        "mask": "000",
+        "toUpper": "克",
+        "through": false
+      },
+      "辛未3": {
+        "word": "午辰寅",
+        "xy": "申巳",
+        "kind": "克",
+        "last": "受克",
+        "mask": "000",
+        "toUpper": "克",
+        "through": false
+      },
+      "辛未8": {
+        "word": "巳戌卯",
+        "xy": "卯子",
+        "kind": "克",
+        "last": "受克",
+        "mask": "012",
+        "toUpper": "受生",
+        "through": false
+      },
+      "壬申3": {
+        "word": "午辰寅",
+        "xy": "酉午",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "克",
+        "through": false
+      },
+      "癸酉2": {
+        "word": "未午巳",
+        "xy": "子申",
+        "kind": "克",
+        "last": "受克",
+        "mask": "000",
+        "toUpper": "克",
+        "through": false
+      },
+      "癸酉8": {
+        "word": "未子巳",
+        "xy": "午寅",
+        "kind": "克",
+        "last": "受克",
+        "mask": "000",
+        "toUpper": "受生",
+        "through": false
+      },
+      "癸酉11": {
+        "word": "丑卯巳",
+        "xy": "卯亥",
+        "kind": "克",
+        "last": "受克",
+        "mask": "200",
+        "toUpper": "受克",
+        "through": false
+      },
+      "甲戌12": {
+        "word": "辰巳午",
+        "xy": "卯亥",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "受克",
+        "through": false
+      },
+      "乙亥1": {
+        "word": "辰亥巳",
+        "xy": "辰亥",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "乙亥8": {
+        "word": "寅未子",
+        "xy": "酉辰",
+        "kind": "同",
+        "last": "生",
+        "mask": "200",
+        "toUpper": "受克",
+        "through": false
+      },
+      "丙子1": {
+        "word": "巳申寅",
+        "xy": "巳子",
+        "kind": "同",
+        "last": "生",
+        "mask": "030",
+        "toUpper": "同",
+        "through": false
+      },
+      "丙子8": {
+        "word": "巳戌卯",
+        "xy": "戌巳",
+        "kind": "同",
+        "last": "生",
+        "mask": "000",
+        "toUpper": "生",
+        "through": false
+      },
+      "丁丑8": {
+        "word": "巳戌卯",
+        "xy": "子午",
+        "kind": "同",
+        "last": "生",
+        "mask": "000",
+        "toUpper": "受克",
+        "through": false
+      },
+      "丁丑11": {
+        "word": "酉亥丑",
+        "xy": "酉卯",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "120",
+        "toUpper": "同",
+        "through": false
+      },
+      "戊寅1": {
+        "word": "巳申寅",
+        "xy": "巳寅",
+        "kind": "生",
+        "last": "克",
+        "mask": "030",
+        "toUpper": "同",
+        "through": false
+      },
+      "戊寅12": {
+        "word": "辰巳午",
+        "xy": "午卯",
+        "kind": "同",
+        "last": "生",
+        "mask": "000",
+        "toUpper": "受生",
+        "through": false
+      },
+      "己卯8": {
+        "word": "巳戌卯",
+        "xy": "子申",
+        "kind": "生",
+        "last": "克",
+        "mask": "000",
+        "toUpper": "受克",
+        "through": false
+      },
+      "己卯12": {
+        "word": "辰巳午",
+        "xy": "申辰",
+        "kind": "同",
+        "last": "生",
+        "mask": "000",
+        "toUpper": "生",
+        "through": false
+      },
+      "庚辰3": {
+        "word": "午辰寅",
+        "xy": "午寅",
+        "kind": "克",
+        "last": "受克",
+        "mask": "200",
+        "toUpper": "同",
+        "through": false
+      },
+      "庚辰8": {
+        "word": "寅未子",
+        "xy": "丑酉",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "200",
+        "toUpper": "克",
+        "through": false
+      },
+      "辛巳1": {
+        "word": "巳申寅",
+        "xy": "戌巳",
+        "kind": "克",
+        "last": "受克",
+        "mask": "030",
+        "toUpper": "生",
+        "through": false
+      },
+      "癸未2": {
+        "word": "巳辰卯",
+        "xy": "子午",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "受克",
+        "through": false
+      },
+      "癸未8": {
+        "word": "巳戌卯",
+        "xy": "午子",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "甲申12": {
+        "word": "辰巳午",
+        "xy": "卯酉",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "001",
+        "toUpper": "受克",
+        "through": false
+      },
+      "乙酉8": {
+        "word": "未子巳",
+        "xy": "酉寅",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "120",
+        "toUpper": "生",
+        "through": false
+      },
+      "乙酉9": {
+        "word": "申子辰",
+        "xy": "申丑",
+        "kind": "克",
+        "last": "受克",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "丙戌1": {
+        "word": "巳申寅",
+        "xy": "巳戌",
+        "kind": "同",
+        "last": "生",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "丙戌5": {
+        "word": "酉巳丑",
+        "xy": "丑午",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "受生",
+        "through": false
+      },
+      "丁亥8": {
+        "word": "巳戌卯",
+        "xy": "子辰",
+        "kind": "同",
+        "last": "生",
+        "mask": "000",
+        "toUpper": "受克",
+        "through": false
+      },
+      "丁亥10": {
+        "word": "午戌寅",
+        "xy": "戌寅",
+        "kind": "同",
+        "last": "生",
+        "mask": "120",
+        "toUpper": "生",
+        "through": false
+      },
+      "丁亥11": {
+        "word": "酉亥丑",
+        "xy": "酉丑",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "200",
+        "toUpper": "同",
+        "through": false
+      },
+      "戊子1": {
+        "word": "巳申寅",
+        "xy": "巳子",
+        "kind": "生",
+        "last": "克",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "戊子8": {
+        "word": "巳戌卯",
+        "xy": "戌巳",
+        "kind": "生",
+        "last": "克",
+        "mask": "000",
+        "toUpper": "生",
+        "through": false
+      },
+      "己丑8": {
+        "word": "巳戌卯",
+        "xy": "子午",
+        "kind": "生",
+        "last": "克",
+        "mask": "000",
+        "toUpper": "受克",
+        "through": false
+      },
+      "庚寅3": {
+        "word": "午辰寅",
+        "xy": "午子",
+        "kind": "克",
+        "last": "受克",
+        "mask": "120",
+        "toUpper": "同",
+        "through": false
+      },
+      "庚寅12": {
+        "word": "辰巳午",
+        "xy": "酉卯",
+        "kind": "生",
+        "last": "克",
+        "mask": "001",
+        "toUpper": "生",
+        "through": false
+      },
+      "辛卯12": {
+        "word": "辰巳午",
+        "xy": "亥辰",
+        "kind": "生",
+        "last": "克",
+        "mask": "001",
+        "toUpper": "克",
+        "through": false
+      },
+      "甲午3": {
+        "word": "戌申午",
+        "xy": "子辰",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "克",
+        "through": false
+      },
+      "甲午12": {
+        "word": "辰巳午",
+        "xy": "卯未",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "132",
+        "toUpper": "受克",
+        "through": false
+      },
+      "乙未2": {
+        "word": "戌卯午",
+        "xy": "卯午",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "020",
+        "toUpper": "受克",
+        "through": false
+      },
+      "乙未8": {
+        "word": "巳戌卯",
+        "xy": "酉子",
+        "kind": "受生",
+        "last": "同",
+        "mask": "120",
+        "toUpper": "克",
+        "through": false
+      },
+      "丙申1": {
+        "word": "巳申寅",
+        "xy": "巳申",
+        "kind": "同",
+        "last": "生",
+        "mask": "300",
+        "toUpper": "同",
+        "through": false
+      },
+      "丁酉1": {
+        "word": "酉未丑",
+        "xy": "未酉",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "受生",
+        "through": false
+      },
+      "丁酉3": {
+        "word": "丑巳巳",
+        "xy": "巳未",
+        "kind": "受生",
+        "last": "同",
+        "mask": "011",
+        "toUpper": "受生",
+        "through": false
+      },
+      "丁酉8": {
+        "word": "未子巳",
+        "xy": "子寅",
+        "kind": "受生",
+        "last": "同",
+        "mask": "001",
+        "toUpper": "克",
+        "through": false
+      },
+      "丁酉11": {
+        "word": "酉亥丑",
+        "xy": "酉亥",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "戊戌1": {
+        "word": "巳申寅",
+        "xy": "巳戌",
+        "kind": "生",
+        "last": "克",
+        "mask": "300",
+        "toUpper": "同",
+        "through": false
+      },
+      "己亥3": {
+        "word": "卯丑亥",
+        "xy": "巳酉",
+        "kind": "克",
+        "last": "受克",
+        "mask": "200",
+        "toUpper": "生",
+        "through": false
+      },
+      "己亥8": {
+        "word": "巳戌卯",
+        "xy": "子辰",
+        "kind": "生",
+        "last": "克",
+        "mask": "120",
+        "toUpper": "受克",
+        "through": false
+      },
+      "己亥11": {
+        "word": "丑卯巳",
+        "xy": "酉丑",
+        "kind": "同",
+        "last": "生",
+        "mask": "001",
+        "toUpper": "生",
+        "through": false
+      },
+      "庚子3": {
+        "word": "午辰寅",
+        "xy": "午戌",
+        "kind": "克",
+        "last": "受克",
+        "mask": "012",
+        "toUpper": "同",
+        "through": false
+      },
+      "庚子8": {
+        "word": "巳戌卯",
+        "xy": "丑巳",
+        "kind": "克",
+        "last": "受克",
+        "mask": "120",
+        "toUpper": "生",
+        "through": false
+      },
+      "壬寅3": {
+        "word": "戌申午",
+        "xy": "酉子",
+        "kind": "克",
+        "last": "受克",
+        "mask": "000",
+        "toUpper": "生",
+        "through": false
+      },
+      "壬寅12": {
+        "word": "辰巳午",
+        "xy": "子卯",
+        "kind": "克",
+        "last": "受克",
+        "mask": "132",
+        "toUpper": "克",
+        "through": false
+      },
+      "癸卯12": {
+        "word": "辰巳午",
+        "xy": "寅辰",
+        "kind": "克",
+        "last": "受克",
+        "mask": "132",
+        "toUpper": "受克",
+        "through": false
+      },
+      "甲辰3": {
+        "word": "戌申午",
+        "xy": "子寅",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "克",
+        "through": false
+      },
+      "甲辰8": {
+        "word": "寅未子",
+        "xy": "未酉",
+        "kind": "同",
+        "last": "生",
+        "mask": "120",
+        "toUpper": "克",
+        "through": false
+      },
+      "甲辰9": {
+        "word": "申子辰",
+        "xy": "午申",
+        "kind": "克",
+        "last": "受克",
+        "mask": "000",
+        "toUpper": "受克",
+        "through": false
+      },
+      "甲辰12": {
+        "word": "辰巳午",
+        "xy": "卯巳",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "200",
+        "toUpper": "受克",
+        "through": false
+      },
+      "乙巳5": {
+        "word": "酉巳丑",
+        "xy": "子丑",
+        "kind": "克",
+        "last": "受克",
+        "mask": "000",
+        "toUpper": "生",
+        "through": false
+      },
+      "乙巳8": {
+        "word": "寅未子",
+        "xy": "酉戌",
+        "kind": "同",
+        "last": "生",
+        "mask": "120",
+        "toUpper": "受克",
+        "through": false
+      },
+      "丙午1": {
+        "word": "巳申寅",
+        "xy": "巳午",
+        "kind": "同",
+        "last": "生",
+        "mask": "003",
+        "toUpper": "同",
+        "through": false
+      },
+      "丙午12": {
+        "word": "申酉戌",
+        "xy": "午未",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "受克",
+        "through": false
+      },
+      "丁未3": {
+        "word": "丑巳巳",
+        "xy": "巳巳",
+        "kind": "受生",
+        "last": "同",
+        "mask": "200",
+        "toUpper": "受生",
+        "through": false
+      },
+      "丁未8": {
+        "word": "巳戌卯",
+        "xy": "子子",
+        "kind": "同",
+        "last": "生",
+        "mask": "001",
+        "toUpper": "受克",
+        "through": false
+      },
+      "丁未11": {
+        "word": "酉亥丑",
+        "xy": "酉酉",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "戊申1": {
+        "word": "巳申寅",
+        "xy": "巳申",
+        "kind": "生",
+        "last": "克",
+        "mask": "003",
+        "toUpper": "同",
+        "through": false
+      },
+      "戊申12": {
+        "word": "戌酉午",
+        "xy": "午酉",
+        "kind": "同",
+        "last": "生",
+        "mask": "000",
+        "toUpper": "受生",
+        "through": false
+      },
+      "己酉1": {
+        "word": "酉未丑",
+        "xy": "未酉",
+        "kind": "受生",
+        "last": "同",
+        "mask": "000",
+        "toUpper": "受生",
+        "through": false
+      },
+      "己酉3": {
+        "word": "卯丑亥",
+        "xy": "巳未",
+        "kind": "克",
+        "last": "受克",
+        "mask": "120",
+        "toUpper": "生",
+        "through": false
+      },
+      "己酉8": {
+        "word": "未子巳",
+        "xy": "子寅",
+        "kind": "同",
+        "last": "生",
+        "mask": "200",
+        "toUpper": "克",
+        "through": false
+      },
+      "己酉11": {
+        "word": "丑卯巳",
+        "xy": "酉亥",
+        "kind": "同",
+        "last": "生",
+        "mask": "012",
+        "toUpper": "生",
+        "through": false
+      },
+      "庚戌3": {
+        "word": "午辰寅",
+        "xy": "午申",
+        "kind": "克",
+        "last": "受克",
+        "mask": "001",
+        "toUpper": "同",
+        "through": false
+      },
+      "辛亥3": {
+        "word": "午辰寅",
+        "xy": "申酉",
+        "kind": "克",
+        "last": "受克",
+        "mask": "001",
+        "toUpper": "克",
+        "through": false
+      },
+      "辛亥11": {
+        "word": "丑卯巳",
+        "xy": "子丑",
+        "kind": "生",
+        "last": "克",
+        "mask": "012",
+        "toUpper": "克",
+        "through": false
+      },
+      "壬子3": {
+        "word": "戌申午",
+        "xy": "酉戌",
+        "kind": "克",
+        "last": "受克",
+        "mask": "000",
+        "toUpper": "生",
+        "through": false
+      },
+      "壬子8": {
+        "word": "巳戌卯",
+        "xy": "辰巳",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "001",
+        "toUpper": "生",
+        "through": false
+      },
+      "甲寅3": {
+        "word": "戌申午",
+        "xy": "子子",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "200",
+        "toUpper": "克",
+        "through": false
+      },
+      "甲寅12": {
+        "word": "辰巳午",
+        "xy": "卯卯",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "受克",
+        "through": false
+      },
+      "乙卯8": {
+        "word": "寅未子",
+        "xy": "酉申",
+        "kind": "同",
+        "last": "生",
+        "mask": "001",
+        "toUpper": "受克",
+        "through": false
+      },
+      "乙卯12": {
+        "word": "辰巳午",
+        "xy": "巳辰",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "受生",
+        "through": false
+      },
+      "丙辰1": {
+        "word": "巳申寅",
+        "xy": "巳辰",
+        "kind": "同",
+        "last": "生",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "丙辰8": {
+        "word": "寅未子",
+        "xy": "戌酉",
+        "kind": "生",
+        "last": "克",
+        "mask": "001",
+        "toUpper": "克",
+        "through": false
+      },
+      "丁巳1": {
+        "word": "巳申寅",
+        "xy": "未巳",
+        "kind": "同",
+        "last": "生",
+        "mask": "000",
+        "toUpper": "生",
+        "through": false
+      },
+      "丁巳8": {
+        "word": "巳戌卯",
+        "xy": "子戌",
+        "kind": "同",
+        "last": "生",
+        "mask": "200",
+        "toUpper": "受克",
+        "through": false
+      },
+      "丁巳11": {
+        "word": "酉亥丑",
+        "xy": "酉未",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "001",
+        "toUpper": "同",
+        "through": false
+      },
+      "戊午1": {
+        "word": "巳申寅",
+        "xy": "巳午",
+        "kind": "生",
+        "last": "克",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "己未3": {
+        "word": "丑巳巳",
+        "xy": "巳巳",
+        "kind": "同",
+        "last": "生",
+        "mask": "100",
+        "toUpper": "受生",
+        "through": false
+      },
+      "己未8": {
+        "word": "巳戌卯",
+        "xy": "子子",
+        "kind": "生",
+        "last": "克",
+        "mask": "200",
+        "toUpper": "受克",
+        "through": false
+      },
+      "庚申2": {
+        "word": "酉未未",
+        "xy": "未未",
+        "kind": "同",
+        "last": "生",
+        "mask": "000",
+        "toUpper": "受生",
+        "through": false
+      },
+      "庚申3": {
+        "word": "午辰寅",
+        "xy": "午午",
+        "kind": "克",
+        "last": "受克",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "庚申12": {
+        "word": "亥酉酉",
+        "xy": "酉酉",
+        "kind": "受生",
+        "last": "同",
+        "mask": "000",
+        "toUpper": "受生",
+        "through": false
+      },
+      "辛酉1": {
+        "word": "酉戌未",
+        "xy": "戌酉",
+        "kind": "同",
+        "last": "生",
+        "mask": "000",
+        "toUpper": "受生",
+        "through": false
+      },
+      "辛酉3": {
+        "word": "午辰寅",
+        "xy": "申未",
+        "kind": "克",
+        "last": "受克",
+        "mask": "000",
+        "toUpper": "克",
+        "through": false
+      },
+      "辛酉8": {
+        "word": "未子巳",
+        "xy": "卯寅",
+        "kind": "生",
+        "last": "克",
+        "mask": "012",
+        "toUpper": "受克",
+        "through": false
+      },
+      "辛酉11": {
+        "word": "丑卯巳",
+        "xy": "子亥",
+        "kind": "生",
+        "last": "克",
+        "mask": "120",
+        "toUpper": "克",
+        "through": false
+      },
+      "壬戌3": {
+        "word": "午辰寅",
+        "xy": "酉申",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "克",
+        "through": false
+      },
+      "癸亥11": {
+        "word": "丑卯巳",
+        "xy": "卯丑",
+        "kind": "克",
+        "last": "受克",
+        "mask": "120",
+        "toUpper": "受克",
+        "through": false
+      }
+    },
+    "T": {
+      "甲子3": {
+        "word": "戌申午",
+        "xy": "子戌",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "120",
+        "toUpper": "克",
+        "through": false
+      },
+      "甲子12": {
+        "word": "辰巳午",
+        "xy": "卯丑",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "受克",
+        "through": false
+      },
+      "乙丑8": {
+        "word": "寅未子",
+        "xy": "酉午",
+        "kind": "同",
+        "last": "生",
+        "mask": "000",
+        "toUpper": "受克",
+        "through": false
+      },
+      "丙寅1": {
+        "word": "巳申寅",
+        "xy": "巳寅",
+        "kind": "同",
+        "last": "生",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "丙寅12": {
+        "word": "辰巳午",
+        "xy": "午卯",
+        "kind": "受生",
+        "last": "同",
+        "mask": "000",
+        "toUpper": "受生",
+        "through": false
+      },
+      "丁卯11": {
+        "word": "酉亥丑",
+        "xy": "酉巳",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "012",
+        "toUpper": "同",
+        "through": false
+      },
+      "丁卯12": {
+        "word": "辰巳午",
+        "xy": "申辰",
+        "kind": "受生",
+        "last": "同",
+        "mask": "000",
+        "toUpper": "生",
+        "through": false
+      },
+      "戊辰1": {
+        "word": "巳申寅",
+        "xy": "巳辰",
+        "kind": "生",
+        "last": "克",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "戊辰8": {
+        "word": "寅未子",
+        "xy": "戌酉",
+        "kind": "克",
+        "last": "受克",
+        "mask": "000",
+        "toUpper": "克",
+        "through": false
+      },
+      "戊辰9": {
+        "word": "子辰申",
+        "xy": "酉申",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "受生",
+        "through": false
+      },
+      "己巳1": {
+        "word": "巳申寅",
+        "xy": "未巳",
+        "kind": "生",
+        "last": "克",
+        "mask": "000",
+        "toUpper": "生",
+        "through": false
+      },
+      "庚午3": {
+        "word": "午辰寅",
+        "xy": "午辰",
+        "kind": "克",
+        "last": "受克",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "辛未2": {
+        "word": "巳辰卯",
+        "xy": "酉午",
+        "kind": "克",
+        "last": "受克",
+        "mask": "000",
+        "toUpper": "克",
+        "through": false
+      },
+      "辛未3": {
+        "word": "午辰寅",
+        "xy": "申巳",
+        "kind": "克",
+        "last": "受克",
+        "mask": "000",
+        "toUpper": "克",
+        "through": false
+      },
+      "辛未8": {
+        "word": "巳戌卯",
+        "xy": "卯子",
+        "kind": "克",
+        "last": "受克",
+        "mask": "012",
+        "toUpper": "受生",
+        "through": false
+      },
+      "壬申3": {
+        "word": "午辰寅",
+        "xy": "酉午",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "克",
+        "through": false
+      },
+      "癸酉2": {
+        "word": "未午巳",
+        "xy": "子申",
+        "kind": "克",
+        "last": "受克",
+        "mask": "000",
+        "toUpper": "克",
+        "through": false
+      },
+      "癸酉8": {
+        "word": "未子巳",
+        "xy": "午寅",
+        "kind": "克",
+        "last": "受克",
+        "mask": "000",
+        "toUpper": "受生",
+        "through": false
+      },
+      "癸酉11": {
+        "word": "丑卯巳",
+        "xy": "卯亥",
+        "kind": "克",
+        "last": "受克",
+        "mask": "200",
+        "toUpper": "受克",
+        "through": false
+      },
+      "甲戌12": {
+        "word": "辰巳午",
+        "xy": "卯亥",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "受克",
+        "through": false
+      },
+      "乙亥1": {
+        "word": "辰亥巳",
+        "xy": "辰亥",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "乙亥8": {
+        "word": "寅未子",
+        "xy": "酉辰",
+        "kind": "同",
+        "last": "生",
+        "mask": "200",
+        "toUpper": "受克",
+        "through": false
+      },
+      "丙子1": {
+        "word": "巳申寅",
+        "xy": "巳子",
+        "kind": "同",
+        "last": "生",
+        "mask": "030",
+        "toUpper": "同",
+        "through": false
+      },
+      "丙子8": {
+        "word": "巳戌卯",
+        "xy": "戌巳",
+        "kind": "同",
+        "last": "生",
+        "mask": "000",
+        "toUpper": "生",
+        "through": false
+      },
+      "丁丑11": {
+        "word": "酉亥丑",
+        "xy": "酉卯",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "120",
+        "toUpper": "同",
+        "through": false
+      },
+      "戊寅1": {
+        "word": "巳申寅",
+        "xy": "巳寅",
+        "kind": "生",
+        "last": "克",
+        "mask": "030",
+        "toUpper": "同",
+        "through": false
+      },
+      "戊寅12": {
+        "word": "辰巳午",
+        "xy": "午卯",
+        "kind": "同",
+        "last": "生",
+        "mask": "000",
+        "toUpper": "受生",
+        "through": false
+      },
+      "己卯12": {
+        "word": "辰巳午",
+        "xy": "申辰",
+        "kind": "同",
+        "last": "生",
+        "mask": "000",
+        "toUpper": "生",
+        "through": false
+      },
+      "庚辰3": {
+        "word": "午辰寅",
+        "xy": "午寅",
+        "kind": "克",
+        "last": "受克",
+        "mask": "200",
+        "toUpper": "同",
+        "through": false
+      },
+      "庚辰8": {
+        "word": "寅未子",
+        "xy": "丑酉",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "200",
+        "toUpper": "克",
+        "through": false
+      },
+      "辛巳1": {
+        "word": "巳申寅",
+        "xy": "戌巳",
+        "kind": "克",
+        "last": "受克",
+        "mask": "030",
+        "toUpper": "生",
+        "through": false
+      },
+      "癸未2": {
+        "word": "巳辰卯",
+        "xy": "子午",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "受克",
+        "through": false
+      },
+      "癸未8": {
+        "word": "巳戌卯",
+        "xy": "午子",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "甲申12": {
+        "word": "辰巳午",
+        "xy": "卯酉",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "001",
+        "toUpper": "受克",
+        "through": false
+      },
+      "乙酉8": {
+        "word": "未子巳",
+        "xy": "酉寅",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "120",
+        "toUpper": "生",
+        "through": false
+      },
+      "乙酉9": {
+        "word": "申子辰",
+        "xy": "申丑",
+        "kind": "克",
+        "last": "受克",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "丙戌1": {
+        "word": "巳申寅",
+        "xy": "巳戌",
+        "kind": "同",
+        "last": "生",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "丙戌5": {
+        "word": "酉巳丑",
+        "xy": "丑午",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "受生",
+        "through": false
+      },
+      "丁亥10": {
+        "word": "午戌寅",
+        "xy": "戌寅",
+        "kind": "同",
+        "last": "生",
+        "mask": "120",
+        "toUpper": "生",
+        "through": false
+      },
+      "丁亥11": {
+        "word": "酉亥丑",
+        "xy": "酉丑",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "200",
+        "toUpper": "同",
+        "through": false
+      },
+      "戊子1": {
+        "word": "巳申寅",
+        "xy": "巳子",
+        "kind": "生",
+        "last": "克",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "戊子8": {
+        "word": "巳戌卯",
+        "xy": "戌巳",
+        "kind": "生",
+        "last": "克",
+        "mask": "000",
+        "toUpper": "生",
+        "through": false
+      },
+      "庚寅3": {
+        "word": "午辰寅",
+        "xy": "午子",
+        "kind": "克",
+        "last": "受克",
+        "mask": "120",
+        "toUpper": "同",
+        "through": false
+      },
+      "庚寅12": {
+        "word": "辰巳午",
+        "xy": "酉卯",
+        "kind": "生",
+        "last": "克",
+        "mask": "001",
+        "toUpper": "生",
+        "through": false
+      },
+      "辛卯12": {
+        "word": "辰巳午",
+        "xy": "亥辰",
+        "kind": "生",
+        "last": "克",
+        "mask": "001",
+        "toUpper": "克",
+        "through": false
+      },
+      "壬辰8": {
+        "word": "寅未子",
+        "xy": "辰酉",
+        "kind": "受生",
+        "last": "同",
+        "mask": "012",
+        "toUpper": "克",
+        "through": false
+      },
+      "甲午3": {
+        "word": "戌申午",
+        "xy": "子辰",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "克",
+        "through": false
+      },
+      "甲午12": {
+        "word": "辰巳午",
+        "xy": "卯未",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "132",
+        "toUpper": "受克",
+        "through": false
+      },
+      "乙未2": {
+        "word": "戌卯午",
+        "xy": "卯午",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "020",
+        "toUpper": "受克",
+        "through": false
+      },
+      "乙未8": {
+        "word": "巳戌卯",
+        "xy": "酉子",
+        "kind": "受生",
+        "last": "同",
+        "mask": "120",
+        "toUpper": "克",
+        "through": false
+      },
+      "丙申1": {
+        "word": "巳申寅",
+        "xy": "巳申",
+        "kind": "同",
+        "last": "生",
+        "mask": "300",
+        "toUpper": "同",
+        "through": false
+      },
+      "丁酉1": {
+        "word": "酉未丑",
+        "xy": "未酉",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "受生",
+        "through": false
+      },
+      "丁酉3": {
+        "word": "丑巳巳",
+        "xy": "巳未",
+        "kind": "受生",
+        "last": "同",
+        "mask": "011",
+        "toUpper": "受生",
+        "through": false
+      },
+      "丁酉8": {
+        "word": "未子巳",
+        "xy": "子寅",
+        "kind": "受生",
+        "last": "同",
+        "mask": "001",
+        "toUpper": "克",
+        "through": false
+      },
+      "丁酉11": {
+        "word": "酉亥丑",
+        "xy": "酉亥",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "戊戌1": {
+        "word": "巳申寅",
+        "xy": "巳戌",
+        "kind": "生",
+        "last": "克",
+        "mask": "300",
+        "toUpper": "同",
+        "through": false
+      },
+      "己亥3": {
+        "word": "卯丑亥",
+        "xy": "巳酉",
+        "kind": "克",
+        "last": "受克",
+        "mask": "200",
+        "toUpper": "生",
+        "through": false
+      },
+      "己亥11": {
+        "word": "丑卯巳",
+        "xy": "酉丑",
+        "kind": "同",
+        "last": "生",
+        "mask": "001",
+        "toUpper": "生",
+        "through": false
+      },
+      "庚子3": {
+        "word": "午辰寅",
+        "xy": "午戌",
+        "kind": "克",
+        "last": "受克",
+        "mask": "012",
+        "toUpper": "同",
+        "through": false
+      },
+      "庚子8": {
+        "word": "巳戌卯",
+        "xy": "丑巳",
+        "kind": "克",
+        "last": "受克",
+        "mask": "120",
+        "toUpper": "生",
+        "through": false
+      },
+      "壬寅3": {
+        "word": "戌申午",
+        "xy": "酉子",
+        "kind": "克",
+        "last": "受克",
+        "mask": "000",
+        "toUpper": "生",
+        "through": false
+      },
+      "壬寅12": {
+        "word": "辰巳午",
+        "xy": "子卯",
+        "kind": "克",
+        "last": "受克",
+        "mask": "132",
+        "toUpper": "克",
+        "through": false
+      },
+      "癸卯12": {
+        "word": "辰巳午",
+        "xy": "寅辰",
+        "kind": "克",
+        "last": "受克",
+        "mask": "132",
+        "toUpper": "受克",
+        "through": false
+      },
+      "甲辰3": {
+        "word": "戌申午",
+        "xy": "子寅",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "克",
+        "through": false
+      },
+      "甲辰8": {
+        "word": "寅未子",
+        "xy": "未酉",
+        "kind": "同",
+        "last": "生",
+        "mask": "120",
+        "toUpper": "克",
+        "through": false
+      },
+      "甲辰9": {
+        "word": "申子辰",
+        "xy": "午申",
+        "kind": "克",
+        "last": "受克",
+        "mask": "000",
+        "toUpper": "受克",
+        "through": false
+      },
+      "甲辰12": {
+        "word": "辰巳午",
+        "xy": "卯巳",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "200",
+        "toUpper": "受克",
+        "through": false
+      },
+      "乙巳5": {
+        "word": "酉巳丑",
+        "xy": "子丑",
+        "kind": "克",
+        "last": "受克",
+        "mask": "000",
+        "toUpper": "生",
+        "through": false
+      },
+      "乙巳8": {
+        "word": "寅未子",
+        "xy": "酉戌",
+        "kind": "同",
+        "last": "生",
+        "mask": "120",
+        "toUpper": "受克",
+        "through": false
+      },
+      "丙午1": {
+        "word": "巳申寅",
+        "xy": "巳午",
+        "kind": "同",
+        "last": "生",
+        "mask": "003",
+        "toUpper": "同",
+        "through": false
+      },
+      "丙午12": {
+        "word": "申酉戌",
+        "xy": "午未",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "受克",
+        "through": false
+      },
+      "丁未3": {
+        "word": "丑巳巳",
+        "xy": "巳巳",
+        "kind": "受生",
+        "last": "同",
+        "mask": "200",
+        "toUpper": "受生",
+        "through": false
+      },
+      "丁未11": {
+        "word": "酉亥丑",
+        "xy": "酉酉",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "戊申1": {
+        "word": "巳申寅",
+        "xy": "巳申",
+        "kind": "生",
+        "last": "克",
+        "mask": "003",
+        "toUpper": "同",
+        "through": false
+      },
+      "戊申12": {
+        "word": "戌酉午",
+        "xy": "午酉",
+        "kind": "同",
+        "last": "生",
+        "mask": "000",
+        "toUpper": "受生",
+        "through": false
+      },
+      "己酉1": {
+        "word": "酉未丑",
+        "xy": "未酉",
+        "kind": "受生",
+        "last": "同",
+        "mask": "000",
+        "toUpper": "受生",
+        "through": false
+      },
+      "己酉3": {
+        "word": "卯丑亥",
+        "xy": "巳未",
+        "kind": "克",
+        "last": "受克",
+        "mask": "120",
+        "toUpper": "生",
+        "through": false
+      },
+      "己酉8": {
+        "word": "未子巳",
+        "xy": "子寅",
+        "kind": "同",
+        "last": "生",
+        "mask": "200",
+        "toUpper": "克",
+        "through": false
+      },
+      "己酉11": {
+        "word": "丑卯巳",
+        "xy": "酉亥",
+        "kind": "同",
+        "last": "生",
+        "mask": "012",
+        "toUpper": "生",
+        "through": false
+      },
+      "庚戌3": {
+        "word": "午辰寅",
+        "xy": "午申",
+        "kind": "克",
+        "last": "受克",
+        "mask": "001",
+        "toUpper": "同",
+        "through": false
+      },
+      "辛亥3": {
+        "word": "午辰寅",
+        "xy": "申酉",
+        "kind": "克",
+        "last": "受克",
+        "mask": "001",
+        "toUpper": "克",
+        "through": false
+      },
+      "辛亥11": {
+        "word": "丑卯巳",
+        "xy": "子丑",
+        "kind": "生",
+        "last": "克",
+        "mask": "012",
+        "toUpper": "克",
+        "through": false
+      },
+      "壬子3": {
+        "word": "戌申午",
+        "xy": "酉戌",
+        "kind": "克",
+        "last": "受克",
+        "mask": "000",
+        "toUpper": "生",
+        "through": false
+      },
+      "壬子8": {
+        "word": "巳戌卯",
+        "xy": "辰巳",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "001",
+        "toUpper": "生",
+        "through": false
+      },
+      "甲寅3": {
+        "word": "戌申午",
+        "xy": "子子",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "200",
+        "toUpper": "克",
+        "through": false
+      },
+      "甲寅12": {
+        "word": "辰巳午",
+        "xy": "卯卯",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "受克",
+        "through": false
+      },
+      "乙卯8": {
+        "word": "寅未子",
+        "xy": "酉申",
+        "kind": "同",
+        "last": "生",
+        "mask": "001",
+        "toUpper": "受克",
+        "through": false
+      },
+      "乙卯12": {
+        "word": "辰巳午",
+        "xy": "巳辰",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "受生",
+        "through": false
+      },
+      "丙辰1": {
+        "word": "巳申寅",
+        "xy": "巳辰",
+        "kind": "同",
+        "last": "生",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "丙辰8": {
+        "word": "寅未子",
+        "xy": "戌酉",
+        "kind": "生",
+        "last": "克",
+        "mask": "001",
+        "toUpper": "克",
+        "through": false
+      },
+      "丁巳1": {
+        "word": "巳申寅",
+        "xy": "未巳",
+        "kind": "同",
+        "last": "生",
+        "mask": "000",
+        "toUpper": "生",
+        "through": false
+      },
+      "丁巳11": {
+        "word": "酉亥丑",
+        "xy": "酉未",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "001",
+        "toUpper": "同",
+        "through": false
+      },
+      "戊午1": {
+        "word": "巳申寅",
+        "xy": "巳午",
+        "kind": "生",
+        "last": "克",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "己未3": {
+        "word": "丑巳巳",
+        "xy": "巳巳",
+        "kind": "同",
+        "last": "生",
+        "mask": "100",
+        "toUpper": "受生",
+        "through": false
+      },
+      "庚申2": {
+        "word": "酉未未",
+        "xy": "未未",
+        "kind": "同",
+        "last": "生",
+        "mask": "000",
+        "toUpper": "受生",
+        "through": false
+      },
+      "庚申3": {
+        "word": "午辰寅",
+        "xy": "午午",
+        "kind": "克",
+        "last": "受克",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "庚申12": {
+        "word": "亥酉酉",
+        "xy": "酉酉",
+        "kind": "受生",
+        "last": "同",
+        "mask": "000",
+        "toUpper": "受生",
+        "through": false
+      },
+      "辛酉1": {
+        "word": "酉戌未",
+        "xy": "戌酉",
+        "kind": "同",
+        "last": "生",
+        "mask": "000",
+        "toUpper": "受生",
+        "through": false
+      },
+      "辛酉3": {
+        "word": "午辰寅",
+        "xy": "申未",
+        "kind": "克",
+        "last": "受克",
+        "mask": "000",
+        "toUpper": "克",
+        "through": false
+      },
+      "辛酉8": {
+        "word": "未子巳",
+        "xy": "卯寅",
+        "kind": "生",
+        "last": "克",
+        "mask": "012",
+        "toUpper": "受克",
+        "through": false
+      },
+      "辛酉11": {
+        "word": "丑卯巳",
+        "xy": "子亥",
+        "kind": "生",
+        "last": "克",
+        "mask": "120",
+        "toUpper": "克",
+        "through": false
+      },
+      "壬戌3": {
+        "word": "午辰寅",
+        "xy": "酉申",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "克",
+        "through": false
+      },
+      "癸亥11": {
+        "word": "丑卯巳",
+        "xy": "卯丑",
+        "kind": "克",
+        "last": "受克",
+        "mask": "120",
+        "toUpper": "受克",
+        "through": false
+      }
+    },
+    "D": {
+      "甲子3": {
+        "word": "戌申午",
+        "xy": "子戌",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "120",
+        "toUpper": "克",
+        "through": false
+      },
+      "甲子12": {
+        "word": "辰巳午",
+        "xy": "卯丑",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "受克",
+        "through": false
+      },
+      "乙丑8": {
+        "word": "寅未子",
+        "xy": "酉午",
+        "kind": "同",
+        "last": "生",
+        "mask": "000",
+        "toUpper": "受克",
+        "through": false
+      },
+      "丙寅1": {
+        "word": "巳申寅",
+        "xy": "巳寅",
+        "kind": "同",
+        "last": "生",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "丙寅12": {
+        "word": "辰巳午",
+        "xy": "午卯",
+        "kind": "受生",
+        "last": "同",
+        "mask": "000",
+        "toUpper": "受生",
+        "through": false
+      },
+      "丁卯8": {
+        "word": "巳戌卯",
+        "xy": "子申",
+        "kind": "同",
+        "last": "生",
+        "mask": "012",
+        "toUpper": "受克",
+        "through": false
+      },
+      "丁卯11": {
+        "word": "酉亥丑",
+        "xy": "酉巳",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "012",
+        "toUpper": "同",
+        "through": false
+      },
+      "丁卯12": {
+        "word": "辰巳午",
+        "xy": "申辰",
+        "kind": "受生",
+        "last": "同",
+        "mask": "000",
+        "toUpper": "生",
+        "through": false
+      },
+      "戊辰1": {
+        "word": "巳申寅",
+        "xy": "巳辰",
+        "kind": "生",
+        "last": "克",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "戊辰8": {
+        "word": "寅未子",
+        "xy": "戌酉",
+        "kind": "克",
+        "last": "受克",
+        "mask": "000",
+        "toUpper": "克",
+        "through": false
+      },
+      "戊辰9": {
+        "word": "子辰申",
+        "xy": "酉申",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "受生",
+        "through": false
+      },
+      "己巳1": {
+        "word": "巳申寅",
+        "xy": "未巳",
+        "kind": "生",
+        "last": "克",
+        "mask": "000",
+        "toUpper": "生",
+        "through": false
+      },
+      "己巳8": {
+        "word": "巳戌卯",
+        "xy": "子戌",
+        "kind": "生",
+        "last": "克",
+        "mask": "012",
+        "toUpper": "受克",
+        "through": false
+      },
+      "庚午3": {
+        "word": "午辰寅",
+        "xy": "午辰",
+        "kind": "克",
+        "last": "受克",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "辛未2": {
+        "word": "巳辰卯",
+        "xy": "酉午",
+        "kind": "克",
+        "last": "受克",
+        "mask": "000",
+        "toUpper": "克",
+        "through": false
+      },
+      "辛未3": {
+        "word": "午辰寅",
+        "xy": "申巳",
+        "kind": "克",
+        "last": "受克",
+        "mask": "000",
+        "toUpper": "克",
+        "through": false
+      },
+      "辛未8": {
+        "word": "巳戌卯",
+        "xy": "卯子",
+        "kind": "克",
+        "last": "受克",
+        "mask": "012",
+        "toUpper": "受生",
+        "through": false
+      },
+      "壬申3": {
+        "word": "午辰寅",
+        "xy": "酉午",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "克",
+        "through": false
+      },
+      "癸酉2": {
+        "word": "未午巳",
+        "xy": "子申",
+        "kind": "克",
+        "last": "受克",
+        "mask": "000",
+        "toUpper": "克",
+        "through": false
+      },
+      "癸酉8": {
+        "word": "未子巳",
+        "xy": "午寅",
+        "kind": "克",
+        "last": "受克",
+        "mask": "000",
+        "toUpper": "受生",
+        "through": false
+      },
+      "癸酉11": {
+        "word": "丑卯巳",
+        "xy": "卯亥",
+        "kind": "克",
+        "last": "受克",
+        "mask": "200",
+        "toUpper": "受克",
+        "through": false
+      },
+      "甲戌3": {
+        "word": "午辰寅",
+        "xy": "子申",
+        "kind": "受生",
+        "last": "同",
+        "mask": "200",
+        "toUpper": "受克",
+        "through": false
+      },
+      "甲戌12": {
+        "word": "辰巳午",
+        "xy": "卯亥",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "受克",
+        "through": false
+      },
+      "乙亥1": {
+        "word": "辰亥巳",
+        "xy": "辰亥",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "乙亥8": {
+        "word": "寅未子",
+        "xy": "酉辰",
+        "kind": "同",
+        "last": "生",
+        "mask": "200",
+        "toUpper": "受克",
+        "through": false
+      },
+      "丙子1": {
+        "word": "巳申寅",
+        "xy": "巳子",
+        "kind": "同",
+        "last": "生",
+        "mask": "030",
+        "toUpper": "同",
+        "through": false
+      },
+      "丙子8": {
+        "word": "巳戌卯",
+        "xy": "戌巳",
+        "kind": "同",
+        "last": "生",
+        "mask": "000",
+        "toUpper": "生",
+        "through": false
+      },
+      "丁丑8": {
+        "word": "巳戌卯",
+        "xy": "子午",
+        "kind": "同",
+        "last": "生",
+        "mask": "000",
+        "toUpper": "受克",
+        "through": false
+      },
+      "丁丑11": {
+        "word": "酉亥丑",
+        "xy": "酉卯",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "120",
+        "toUpper": "同",
+        "through": false
+      },
+      "丁丑12": {
+        "word": "申酉戌",
+        "xy": "申寅",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "132",
+        "toUpper": "同",
+        "through": false
+      },
+      "戊寅1": {
+        "word": "巳申寅",
+        "xy": "巳寅",
+        "kind": "生",
+        "last": "克",
+        "mask": "030",
+        "toUpper": "同",
+        "through": false
+      },
+      "戊寅12": {
+        "word": "辰巳午",
+        "xy": "午卯",
+        "kind": "同",
+        "last": "生",
+        "mask": "000",
+        "toUpper": "受生",
+        "through": false
+      },
+      "己卯8": {
+        "word": "巳戌卯",
+        "xy": "子申",
+        "kind": "生",
+        "last": "克",
+        "mask": "000",
+        "toUpper": "受克",
+        "through": false
+      },
+      "己卯12": {
+        "word": "辰巳午",
+        "xy": "申辰",
+        "kind": "同",
+        "last": "生",
+        "mask": "000",
+        "toUpper": "生",
+        "through": false
+      },
+      "庚辰3": {
+        "word": "午辰寅",
+        "xy": "午寅",
+        "kind": "克",
+        "last": "受克",
+        "mask": "200",
+        "toUpper": "同",
+        "through": false
+      },
+      "庚辰8": {
+        "word": "寅未子",
+        "xy": "丑酉",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "200",
+        "toUpper": "克",
+        "through": false
+      },
+      "辛巳1": {
+        "word": "巳申寅",
+        "xy": "戌巳",
+        "kind": "克",
+        "last": "受克",
+        "mask": "030",
+        "toUpper": "生",
+        "through": false
+      },
+      "癸未2": {
+        "word": "巳辰卯",
+        "xy": "子午",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "受克",
+        "through": false
+      },
+      "癸未8": {
+        "word": "巳戌卯",
+        "xy": "午子",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "甲申3": {
+        "word": "午辰寅",
+        "xy": "子午",
+        "kind": "受生",
+        "last": "同",
+        "mask": "120",
+        "toUpper": "受克",
+        "through": false
+      },
+      "甲申12": {
+        "word": "辰巳午",
+        "xy": "卯酉",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "001",
+        "toUpper": "受克",
+        "through": false
+      },
+      "乙酉8": {
+        "word": "未子巳",
+        "xy": "酉寅",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "120",
+        "toUpper": "生",
+        "through": false
+      },
+      "乙酉9": {
+        "word": "申子辰",
+        "xy": "申丑",
+        "kind": "克",
+        "last": "受克",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "丙戌1": {
+        "word": "巳申寅",
+        "xy": "巳戌",
+        "kind": "同",
+        "last": "生",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "丙戌5": {
+        "word": "酉巳丑",
+        "xy": "丑午",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "受生",
+        "through": false
+      },
+      "丁亥8": {
+        "word": "巳戌卯",
+        "xy": "子辰",
+        "kind": "同",
+        "last": "生",
+        "mask": "000",
+        "toUpper": "受克",
+        "through": false
+      },
+      "丁亥10": {
+        "word": "午戌寅",
+        "xy": "戌寅",
+        "kind": "同",
+        "last": "生",
+        "mask": "120",
+        "toUpper": "生",
+        "through": false
+      },
+      "丁亥11": {
+        "word": "酉亥丑",
+        "xy": "酉丑",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "200",
+        "toUpper": "同",
+        "through": false
+      },
+      "丁亥12": {
+        "word": "申酉戌",
+        "xy": "申子",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "200",
+        "toUpper": "同",
+        "through": false
+      },
+      "戊子1": {
+        "word": "巳申寅",
+        "xy": "巳子",
+        "kind": "生",
+        "last": "克",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "戊子8": {
+        "word": "巳戌卯",
+        "xy": "戌巳",
+        "kind": "生",
+        "last": "克",
+        "mask": "000",
+        "toUpper": "生",
+        "through": false
+      },
+      "己丑8": {
+        "word": "巳戌卯",
+        "xy": "子午",
+        "kind": "生",
+        "last": "克",
+        "mask": "000",
+        "toUpper": "受克",
+        "through": false
+      },
+      "庚寅3": {
+        "word": "午辰寅",
+        "xy": "午子",
+        "kind": "克",
+        "last": "受克",
+        "mask": "120",
+        "toUpper": "同",
+        "through": false
+      },
+      "庚寅12": {
+        "word": "辰巳午",
+        "xy": "酉卯",
+        "kind": "生",
+        "last": "克",
+        "mask": "001",
+        "toUpper": "生",
+        "through": false
+      },
+      "辛卯12": {
+        "word": "辰巳午",
+        "xy": "亥辰",
+        "kind": "生",
+        "last": "克",
+        "mask": "001",
+        "toUpper": "克",
+        "through": false
+      },
+      "壬辰8": {
+        "word": "寅未子",
+        "xy": "辰酉",
+        "kind": "受生",
+        "last": "同",
+        "mask": "012",
+        "toUpper": "克",
+        "through": false
+      },
+      "甲午3": {
+        "word": "戌申午",
+        "xy": "子辰",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "克",
+        "through": false
+      },
+      "甲午12": {
+        "word": "辰巳午",
+        "xy": "卯未",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "132",
+        "toUpper": "受克",
+        "through": false
+      },
+      "乙未2": {
+        "word": "戌卯午",
+        "xy": "卯午",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "020",
+        "toUpper": "受克",
+        "through": false
+      },
+      "乙未8": {
+        "word": "巳戌卯",
+        "xy": "酉子",
+        "kind": "受生",
+        "last": "同",
+        "mask": "120",
+        "toUpper": "克",
+        "through": false
+      },
+      "丙申1": {
+        "word": "巳申寅",
+        "xy": "巳申",
+        "kind": "同",
+        "last": "生",
+        "mask": "300",
+        "toUpper": "同",
+        "through": false
+      },
+      "丁酉1": {
+        "word": "酉未丑",
+        "xy": "未酉",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "受生",
+        "through": false
+      },
+      "丁酉3": {
+        "word": "丑巳巳",
+        "xy": "巳未",
+        "kind": "受生",
+        "last": "同",
+        "mask": "011",
+        "toUpper": "受生",
+        "through": false
+      },
+      "丁酉8": {
+        "word": "未子巳",
+        "xy": "子寅",
+        "kind": "受生",
+        "last": "同",
+        "mask": "001",
+        "toUpper": "克",
+        "through": false
+      },
+      "丁酉11": {
+        "word": "酉亥丑",
+        "xy": "酉亥",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "戊戌1": {
+        "word": "巳申寅",
+        "xy": "巳戌",
+        "kind": "生",
+        "last": "克",
+        "mask": "300",
+        "toUpper": "同",
+        "through": false
+      },
+      "己亥3": {
+        "word": "卯丑亥",
+        "xy": "巳酉",
+        "kind": "克",
+        "last": "受克",
+        "mask": "200",
+        "toUpper": "生",
+        "through": false
+      },
+      "己亥8": {
+        "word": "巳戌卯",
+        "xy": "子辰",
+        "kind": "生",
+        "last": "克",
+        "mask": "120",
+        "toUpper": "受克",
+        "through": false
+      },
+      "己亥11": {
+        "word": "丑卯巳",
+        "xy": "酉丑",
+        "kind": "同",
+        "last": "生",
+        "mask": "001",
+        "toUpper": "生",
+        "through": false
+      },
+      "庚子3": {
+        "word": "午辰寅",
+        "xy": "午戌",
+        "kind": "克",
+        "last": "受克",
+        "mask": "012",
+        "toUpper": "同",
+        "through": false
+      },
+      "庚子8": {
+        "word": "巳戌卯",
+        "xy": "丑巳",
+        "kind": "克",
+        "last": "受克",
+        "mask": "120",
+        "toUpper": "生",
+        "through": false
+      },
+      "壬寅3": {
+        "word": "戌申午",
+        "xy": "酉子",
+        "kind": "克",
+        "last": "受克",
+        "mask": "000",
+        "toUpper": "生",
+        "through": false
+      },
+      "壬寅12": {
+        "word": "辰巳午",
+        "xy": "子卯",
+        "kind": "克",
+        "last": "受克",
+        "mask": "132",
+        "toUpper": "克",
+        "through": false
+      },
+      "癸卯12": {
+        "word": "辰巳午",
+        "xy": "寅辰",
+        "kind": "克",
+        "last": "受克",
+        "mask": "132",
+        "toUpper": "受克",
+        "through": false
+      },
+      "甲辰3": {
+        "word": "戌申午",
+        "xy": "子寅",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "克",
+        "through": false
+      },
+      "甲辰8": {
+        "word": "寅未子",
+        "xy": "未酉",
+        "kind": "同",
+        "last": "生",
+        "mask": "120",
+        "toUpper": "克",
+        "through": false
+      },
+      "甲辰9": {
+        "word": "申子辰",
+        "xy": "午申",
+        "kind": "克",
+        "last": "受克",
+        "mask": "000",
+        "toUpper": "受克",
+        "through": false
+      },
+      "甲辰12": {
+        "word": "辰巳午",
+        "xy": "卯巳",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "200",
+        "toUpper": "受克",
+        "through": false
+      },
+      "乙巳5": {
+        "word": "酉巳丑",
+        "xy": "子丑",
+        "kind": "克",
+        "last": "受克",
+        "mask": "000",
+        "toUpper": "生",
+        "through": false
+      },
+      "乙巳8": {
+        "word": "寅未子",
+        "xy": "酉戌",
+        "kind": "同",
+        "last": "生",
+        "mask": "120",
+        "toUpper": "受克",
+        "through": false
+      },
+      "丙午1": {
+        "word": "巳申寅",
+        "xy": "巳午",
+        "kind": "同",
+        "last": "生",
+        "mask": "003",
+        "toUpper": "同",
+        "through": false
+      },
+      "丙午12": {
+        "word": "申酉戌",
+        "xy": "午未",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "受克",
+        "through": false
+      },
+      "丁未3": {
+        "word": "丑巳巳",
+        "xy": "巳巳",
+        "kind": "受生",
+        "last": "同",
+        "mask": "200",
+        "toUpper": "受生",
+        "through": false
+      },
+      "丁未8": {
+        "word": "巳戌卯",
+        "xy": "子子",
+        "kind": "同",
+        "last": "生",
+        "mask": "001",
+        "toUpper": "受克",
+        "through": false
+      },
+      "丁未11": {
+        "word": "酉亥丑",
+        "xy": "酉酉",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "丁未12": {
+        "word": "申酉戌",
+        "xy": "申申",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "戊申1": {
+        "word": "巳申寅",
+        "xy": "巳申",
+        "kind": "生",
+        "last": "克",
+        "mask": "003",
+        "toUpper": "同",
+        "through": false
+      },
+      "戊申12": {
+        "word": "戌酉午",
+        "xy": "午酉",
+        "kind": "同",
+        "last": "生",
+        "mask": "000",
+        "toUpper": "受生",
+        "through": false
+      },
+      "己酉1": {
+        "word": "酉未丑",
+        "xy": "未酉",
+        "kind": "受生",
+        "last": "同",
+        "mask": "000",
+        "toUpper": "受生",
+        "through": false
+      },
+      "己酉3": {
+        "word": "卯丑亥",
+        "xy": "巳未",
+        "kind": "克",
+        "last": "受克",
+        "mask": "120",
+        "toUpper": "生",
+        "through": false
+      },
+      "己酉8": {
+        "word": "未子巳",
+        "xy": "子寅",
+        "kind": "同",
+        "last": "生",
+        "mask": "200",
+        "toUpper": "克",
+        "through": false
+      },
+      "己酉11": {
+        "word": "丑卯巳",
+        "xy": "酉亥",
+        "kind": "同",
+        "last": "生",
+        "mask": "012",
+        "toUpper": "生",
+        "through": false
+      },
+      "庚戌3": {
+        "word": "午辰寅",
+        "xy": "午申",
+        "kind": "克",
+        "last": "受克",
+        "mask": "001",
+        "toUpper": "同",
+        "through": false
+      },
+      "辛亥3": {
+        "word": "午辰寅",
+        "xy": "申酉",
+        "kind": "克",
+        "last": "受克",
+        "mask": "001",
+        "toUpper": "克",
+        "through": false
+      },
+      "辛亥11": {
+        "word": "丑卯巳",
+        "xy": "子丑",
+        "kind": "生",
+        "last": "克",
+        "mask": "012",
+        "toUpper": "克",
+        "through": false
+      },
+      "壬子3": {
+        "word": "戌申午",
+        "xy": "酉戌",
+        "kind": "克",
+        "last": "受克",
+        "mask": "000",
+        "toUpper": "生",
+        "through": false
+      },
+      "壬子8": {
+        "word": "巳戌卯",
+        "xy": "辰巳",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "001",
+        "toUpper": "生",
+        "through": false
+      },
+      "甲寅3": {
+        "word": "戌申午",
+        "xy": "子子",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "200",
+        "toUpper": "克",
+        "through": false
+      },
+      "甲寅12": {
+        "word": "辰巳午",
+        "xy": "卯卯",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "受克",
+        "through": false
+      },
+      "乙卯8": {
+        "word": "寅未子",
+        "xy": "酉申",
+        "kind": "同",
+        "last": "生",
+        "mask": "001",
+        "toUpper": "受克",
+        "through": false
+      },
+      "乙卯12": {
+        "word": "辰巳午",
+        "xy": "巳辰",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "受生",
+        "through": false
+      },
+      "丙辰1": {
+        "word": "巳申寅",
+        "xy": "巳辰",
+        "kind": "同",
+        "last": "生",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "丙辰8": {
+        "word": "寅未子",
+        "xy": "戌酉",
+        "kind": "生",
+        "last": "克",
+        "mask": "001",
+        "toUpper": "克",
+        "through": false
+      },
+      "丁巳1": {
+        "word": "巳申寅",
+        "xy": "未巳",
+        "kind": "同",
+        "last": "生",
+        "mask": "000",
+        "toUpper": "生",
+        "through": false
+      },
+      "丁巳8": {
+        "word": "巳戌卯",
+        "xy": "子戌",
+        "kind": "同",
+        "last": "生",
+        "mask": "200",
+        "toUpper": "受克",
+        "through": false
+      },
+      "丁巳11": {
+        "word": "酉亥丑",
+        "xy": "酉未",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "001",
+        "toUpper": "同",
+        "through": false
+      },
+      "丁巳12": {
+        "word": "申酉戌",
+        "xy": "申午",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "戊午1": {
+        "word": "巳申寅",
+        "xy": "巳午",
+        "kind": "生",
+        "last": "克",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "己未3": {
+        "word": "丑巳巳",
+        "xy": "巳巳",
+        "kind": "同",
+        "last": "生",
+        "mask": "100",
+        "toUpper": "受生",
+        "through": false
+      },
+      "己未8": {
+        "word": "巳戌卯",
+        "xy": "子子",
+        "kind": "生",
+        "last": "克",
+        "mask": "200",
+        "toUpper": "受克",
+        "through": false
+      },
+      "庚申2": {
+        "word": "酉未未",
+        "xy": "未未",
+        "kind": "同",
+        "last": "生",
+        "mask": "000",
+        "toUpper": "受生",
+        "through": false
+      },
+      "庚申3": {
+        "word": "午辰寅",
+        "xy": "午午",
+        "kind": "克",
+        "last": "受克",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "庚申12": {
+        "word": "亥酉酉",
+        "xy": "酉酉",
+        "kind": "受生",
+        "last": "同",
+        "mask": "000",
+        "toUpper": "受生",
+        "through": false
+      },
+      "辛酉1": {
+        "word": "酉戌未",
+        "xy": "戌酉",
+        "kind": "同",
+        "last": "生",
+        "mask": "000",
+        "toUpper": "受生",
+        "through": false
+      },
+      "辛酉3": {
+        "word": "午辰寅",
+        "xy": "申未",
+        "kind": "克",
+        "last": "受克",
+        "mask": "000",
+        "toUpper": "克",
+        "through": false
+      },
+      "辛酉8": {
+        "word": "未子巳",
+        "xy": "卯寅",
+        "kind": "生",
+        "last": "克",
+        "mask": "012",
+        "toUpper": "受克",
+        "through": false
+      },
+      "辛酉11": {
+        "word": "丑卯巳",
+        "xy": "子亥",
+        "kind": "生",
+        "last": "克",
+        "mask": "120",
+        "toUpper": "克",
+        "through": false
+      },
+      "壬戌3": {
+        "word": "午辰寅",
+        "xy": "酉申",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "克",
+        "through": false
+      },
+      "癸亥11": {
+        "word": "丑卯巳",
+        "xy": "卯丑",
+        "kind": "克",
+        "last": "受克",
+        "mask": "120",
+        "toUpper": "受克",
+        "through": false
+      }
+    },
+    "F": {
+      "甲子3": {
+        "word": "戌申午",
+        "xy": "子戌",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "120",
+        "toUpper": "克",
+        "through": false
+      },
+      "甲子12": {
+        "word": "辰巳午",
+        "xy": "卯丑",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "受克",
+        "through": false
+      },
+      "乙丑8": {
+        "word": "寅未子",
+        "xy": "酉午",
+        "kind": "同",
+        "last": "生",
+        "mask": "000",
+        "toUpper": "受克",
+        "through": false
+      },
+      "丙寅1": {
+        "word": "巳申寅",
+        "xy": "巳寅",
+        "kind": "同",
+        "last": "生",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "丙寅12": {
+        "word": "辰巳午",
+        "xy": "午卯",
+        "kind": "受生",
+        "last": "同",
+        "mask": "000",
+        "toUpper": "受生",
+        "through": false
+      },
+      "丁卯8": {
+        "word": "巳戌卯",
+        "xy": "子申",
+        "kind": "同",
+        "last": "生",
+        "mask": "012",
+        "toUpper": "受克",
+        "through": false
+      },
+      "丁卯11": {
+        "word": "酉亥丑",
+        "xy": "酉巳",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "012",
+        "toUpper": "同",
+        "through": false
+      },
+      "丁卯12": {
+        "word": "辰巳午",
+        "xy": "申辰",
+        "kind": "受生",
+        "last": "同",
+        "mask": "000",
+        "toUpper": "生",
+        "through": false
+      },
+      "戊辰1": {
+        "word": "巳申寅",
+        "xy": "巳辰",
+        "kind": "生",
+        "last": "克",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "戊辰8": {
+        "word": "寅未子",
+        "xy": "戌酉",
+        "kind": "克",
+        "last": "受克",
+        "mask": "000",
+        "toUpper": "克",
+        "through": false
+      },
+      "戊辰9": {
+        "word": "子辰申",
+        "xy": "酉申",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "受生",
+        "through": false
+      },
+      "己巳1": {
+        "word": "巳申寅",
+        "xy": "未巳",
+        "kind": "生",
+        "last": "克",
+        "mask": "000",
+        "toUpper": "生",
+        "through": false
+      },
+      "己巳8": {
+        "word": "巳戌卯",
+        "xy": "子戌",
+        "kind": "生",
+        "last": "克",
+        "mask": "012",
+        "toUpper": "受克",
+        "through": false
+      },
+      "庚午3": {
+        "word": "午辰寅",
+        "xy": "午辰",
+        "kind": "克",
+        "last": "受克",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "辛未2": {
+        "word": "巳辰卯",
+        "xy": "酉午",
+        "kind": "克",
+        "last": "受克",
+        "mask": "000",
+        "toUpper": "克",
+        "through": false
+      },
+      "辛未3": {
+        "word": "午辰寅",
+        "xy": "申巳",
+        "kind": "克",
+        "last": "受克",
+        "mask": "000",
+        "toUpper": "克",
+        "through": false
+      },
+      "辛未8": {
+        "word": "巳戌卯",
+        "xy": "卯子",
+        "kind": "克",
+        "last": "受克",
+        "mask": "012",
+        "toUpper": "受生",
+        "through": false
+      },
+      "壬申3": {
+        "word": "午辰寅",
+        "xy": "酉午",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "克",
+        "through": false
+      },
+      "癸酉2": {
+        "word": "未午巳",
+        "xy": "子申",
+        "kind": "克",
+        "last": "受克",
+        "mask": "000",
+        "toUpper": "克",
+        "through": false
+      },
+      "癸酉11": {
+        "word": "丑卯巳",
+        "xy": "卯亥",
+        "kind": "克",
+        "last": "受克",
+        "mask": "200",
+        "toUpper": "受克",
+        "through": false
+      },
+      "甲戌3": {
+        "word": "午辰寅",
+        "xy": "子申",
+        "kind": "受生",
+        "last": "同",
+        "mask": "200",
+        "toUpper": "受克",
+        "through": false
+      },
+      "甲戌12": {
+        "word": "辰巳午",
+        "xy": "卯亥",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "受克",
+        "through": false
+      },
+      "乙亥1": {
+        "word": "辰亥巳",
+        "xy": "辰亥",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "乙亥8": {
+        "word": "寅未子",
+        "xy": "酉辰",
+        "kind": "同",
+        "last": "生",
+        "mask": "200",
+        "toUpper": "受克",
+        "through": false
+      },
+      "丙子1": {
+        "word": "巳申寅",
+        "xy": "巳子",
+        "kind": "同",
+        "last": "生",
+        "mask": "030",
+        "toUpper": "同",
+        "through": false
+      },
+      "丙子8": {
+        "word": "巳戌卯",
+        "xy": "戌巳",
+        "kind": "同",
+        "last": "生",
+        "mask": "000",
+        "toUpper": "生",
+        "through": false
+      },
+      "丁丑8": {
+        "word": "巳戌卯",
+        "xy": "子午",
+        "kind": "同",
+        "last": "生",
+        "mask": "000",
+        "toUpper": "受克",
+        "through": false
+      },
+      "丁丑11": {
+        "word": "酉亥丑",
+        "xy": "酉卯",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "120",
+        "toUpper": "同",
+        "through": false
+      },
+      "丁丑12": {
+        "word": "申酉戌",
+        "xy": "申寅",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "132",
+        "toUpper": "同",
+        "through": false
+      },
+      "戊寅1": {
+        "word": "巳申寅",
+        "xy": "巳寅",
+        "kind": "生",
+        "last": "克",
+        "mask": "030",
+        "toUpper": "同",
+        "through": false
+      },
+      "戊寅12": {
+        "word": "辰巳午",
+        "xy": "午卯",
+        "kind": "同",
+        "last": "生",
+        "mask": "000",
+        "toUpper": "受生",
+        "through": false
+      },
+      "己卯8": {
+        "word": "巳戌卯",
+        "xy": "子申",
+        "kind": "生",
+        "last": "克",
+        "mask": "000",
+        "toUpper": "受克",
+        "through": false
+      },
+      "己卯12": {
+        "word": "辰巳午",
+        "xy": "申辰",
+        "kind": "同",
+        "last": "生",
+        "mask": "000",
+        "toUpper": "生",
+        "through": false
+      },
+      "庚辰3": {
+        "word": "午辰寅",
+        "xy": "午寅",
+        "kind": "克",
+        "last": "受克",
+        "mask": "200",
+        "toUpper": "同",
+        "through": false
+      },
+      "庚辰8": {
+        "word": "寅未子",
+        "xy": "丑酉",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "200",
+        "toUpper": "克",
+        "through": false
+      },
+      "辛巳1": {
+        "word": "巳申寅",
+        "xy": "戌巳",
+        "kind": "克",
+        "last": "受克",
+        "mask": "030",
+        "toUpper": "生",
+        "through": false
+      },
+      "癸未2": {
+        "word": "巳辰卯",
+        "xy": "子午",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "受克",
+        "through": false
+      },
+      "癸未8": {
+        "word": "巳戌卯",
+        "xy": "午子",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "甲申3": {
+        "word": "午辰寅",
+        "xy": "子午",
+        "kind": "受生",
+        "last": "同",
+        "mask": "120",
+        "toUpper": "受克",
+        "through": false
+      },
+      "甲申12": {
+        "word": "辰巳午",
+        "xy": "卯酉",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "001",
+        "toUpper": "受克",
+        "through": false
+      },
+      "乙酉8": {
+        "word": "未子巳",
+        "xy": "酉寅",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "120",
+        "toUpper": "生",
+        "through": false
+      },
+      "乙酉9": {
+        "word": "申子辰",
+        "xy": "申丑",
+        "kind": "克",
+        "last": "受克",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "丙戌1": {
+        "word": "巳申寅",
+        "xy": "巳戌",
+        "kind": "同",
+        "last": "生",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "丙戌5": {
+        "word": "酉巳丑",
+        "xy": "丑午",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "受生",
+        "through": false
+      },
+      "丁亥8": {
+        "word": "巳戌卯",
+        "xy": "子辰",
+        "kind": "同",
+        "last": "生",
+        "mask": "000",
+        "toUpper": "受克",
+        "through": false
+      },
+      "丁亥10": {
+        "word": "午戌寅",
+        "xy": "戌寅",
+        "kind": "同",
+        "last": "生",
+        "mask": "120",
+        "toUpper": "生",
+        "through": false
+      },
+      "丁亥11": {
+        "word": "酉亥丑",
+        "xy": "酉丑",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "200",
+        "toUpper": "同",
+        "through": false
+      },
+      "丁亥12": {
+        "word": "申酉戌",
+        "xy": "申子",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "200",
+        "toUpper": "同",
+        "through": false
+      },
+      "戊子1": {
+        "word": "巳申寅",
+        "xy": "巳子",
+        "kind": "生",
+        "last": "克",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "戊子8": {
+        "word": "巳戌卯",
+        "xy": "戌巳",
+        "kind": "生",
+        "last": "克",
+        "mask": "000",
+        "toUpper": "生",
+        "through": false
+      },
+      "己丑8": {
+        "word": "巳戌卯",
+        "xy": "子午",
+        "kind": "生",
+        "last": "克",
+        "mask": "000",
+        "toUpper": "受克",
+        "through": false
+      },
+      "庚寅3": {
+        "word": "午辰寅",
+        "xy": "午子",
+        "kind": "克",
+        "last": "受克",
+        "mask": "120",
+        "toUpper": "同",
+        "through": false
+      },
+      "庚寅12": {
+        "word": "辰巳午",
+        "xy": "酉卯",
+        "kind": "生",
+        "last": "克",
+        "mask": "001",
+        "toUpper": "生",
+        "through": false
+      },
+      "辛卯12": {
+        "word": "辰巳午",
+        "xy": "亥辰",
+        "kind": "生",
+        "last": "克",
+        "mask": "001",
+        "toUpper": "克",
+        "through": false
+      },
+      "壬辰8": {
+        "word": "寅未子",
+        "xy": "辰酉",
+        "kind": "受生",
+        "last": "同",
+        "mask": "012",
+        "toUpper": "克",
+        "through": false
+      },
+      "甲午3": {
+        "word": "戌申午",
+        "xy": "子辰",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "克",
+        "through": false
+      },
+      "甲午12": {
+        "word": "辰巳午",
+        "xy": "卯未",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "132",
+        "toUpper": "受克",
+        "through": false
+      },
+      "乙未2": {
+        "word": "戌卯午",
+        "xy": "卯午",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "020",
+        "toUpper": "受克",
+        "through": false
+      },
+      "乙未8": {
+        "word": "巳戌卯",
+        "xy": "酉子",
+        "kind": "受生",
+        "last": "同",
+        "mask": "120",
+        "toUpper": "克",
+        "through": false
+      },
+      "丙申1": {
+        "word": "巳申寅",
+        "xy": "巳申",
+        "kind": "同",
+        "last": "生",
+        "mask": "300",
+        "toUpper": "同",
+        "through": false
+      },
+      "丁酉1": {
+        "word": "酉未丑",
+        "xy": "未酉",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "受生",
+        "through": false
+      },
+      "丁酉3": {
+        "word": "丑巳巳",
+        "xy": "巳未",
+        "kind": "受生",
+        "last": "同",
+        "mask": "011",
+        "toUpper": "受生",
+        "through": false
+      },
+      "丁酉8": {
+        "word": "未子巳",
+        "xy": "子寅",
+        "kind": "受生",
+        "last": "同",
+        "mask": "001",
+        "toUpper": "克",
+        "through": false
+      },
+      "丁酉11": {
+        "word": "酉亥丑",
+        "xy": "酉亥",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "戊戌1": {
+        "word": "巳申寅",
+        "xy": "巳戌",
+        "kind": "生",
+        "last": "克",
+        "mask": "300",
+        "toUpper": "同",
+        "through": false
+      },
+      "己亥3": {
+        "word": "卯丑亥",
+        "xy": "巳酉",
+        "kind": "克",
+        "last": "受克",
+        "mask": "200",
+        "toUpper": "生",
+        "through": false
+      },
+      "己亥8": {
+        "word": "巳戌卯",
+        "xy": "子辰",
+        "kind": "生",
+        "last": "克",
+        "mask": "120",
+        "toUpper": "受克",
+        "through": false
+      },
+      "己亥11": {
+        "word": "丑卯巳",
+        "xy": "酉丑",
+        "kind": "同",
+        "last": "生",
+        "mask": "001",
+        "toUpper": "生",
+        "through": false
+      },
+      "庚子3": {
+        "word": "午辰寅",
+        "xy": "午戌",
+        "kind": "克",
+        "last": "受克",
+        "mask": "012",
+        "toUpper": "同",
+        "through": false
+      },
+      "庚子8": {
+        "word": "巳戌卯",
+        "xy": "丑巳",
+        "kind": "克",
+        "last": "受克",
+        "mask": "120",
+        "toUpper": "生",
+        "through": false
+      },
+      "壬寅3": {
+        "word": "戌申午",
+        "xy": "酉子",
+        "kind": "克",
+        "last": "受克",
+        "mask": "000",
+        "toUpper": "生",
+        "through": false
+      },
+      "壬寅12": {
+        "word": "辰巳午",
+        "xy": "子卯",
+        "kind": "克",
+        "last": "受克",
+        "mask": "132",
+        "toUpper": "克",
+        "through": false
+      },
+      "癸卯12": {
+        "word": "辰巳午",
+        "xy": "寅辰",
+        "kind": "克",
+        "last": "受克",
+        "mask": "132",
+        "toUpper": "受克",
+        "through": false
+      },
+      "甲辰3": {
+        "word": "戌申午",
+        "xy": "子寅",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "克",
+        "through": false
+      },
+      "甲辰8": {
+        "word": "寅未子",
+        "xy": "未酉",
+        "kind": "同",
+        "last": "生",
+        "mask": "120",
+        "toUpper": "克",
+        "through": false
+      },
+      "甲辰9": {
+        "word": "申子辰",
+        "xy": "午申",
+        "kind": "克",
+        "last": "受克",
+        "mask": "000",
+        "toUpper": "受克",
+        "through": false
+      },
+      "甲辰12": {
+        "word": "辰巳午",
+        "xy": "卯巳",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "200",
+        "toUpper": "受克",
+        "through": false
+      },
+      "乙巳5": {
+        "word": "酉巳丑",
+        "xy": "子丑",
+        "kind": "克",
+        "last": "受克",
+        "mask": "000",
+        "toUpper": "生",
+        "through": false
+      },
+      "乙巳8": {
+        "word": "寅未子",
+        "xy": "酉戌",
+        "kind": "同",
+        "last": "生",
+        "mask": "120",
+        "toUpper": "受克",
+        "through": false
+      },
+      "丙午1": {
+        "word": "巳申寅",
+        "xy": "巳午",
+        "kind": "同",
+        "last": "生",
+        "mask": "003",
+        "toUpper": "同",
+        "through": false
+      },
+      "丙午12": {
+        "word": "申酉戌",
+        "xy": "午未",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "受克",
+        "through": false
+      },
+      "丁未3": {
+        "word": "丑巳巳",
+        "xy": "巳巳",
+        "kind": "受生",
+        "last": "同",
+        "mask": "200",
+        "toUpper": "受生",
+        "through": false
+      },
+      "丁未8": {
+        "word": "巳戌卯",
+        "xy": "子子",
+        "kind": "同",
+        "last": "生",
+        "mask": "001",
+        "toUpper": "受克",
+        "through": false
+      },
+      "丁未11": {
+        "word": "酉亥丑",
+        "xy": "酉酉",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "丁未12": {
+        "word": "申酉戌",
+        "xy": "申申",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "戊申1": {
+        "word": "巳申寅",
+        "xy": "巳申",
+        "kind": "生",
+        "last": "克",
+        "mask": "003",
+        "toUpper": "同",
+        "through": false
+      },
+      "戊申12": {
+        "word": "戌酉午",
+        "xy": "午酉",
+        "kind": "同",
+        "last": "生",
+        "mask": "000",
+        "toUpper": "受生",
+        "through": false
+      },
+      "己酉1": {
+        "word": "酉未丑",
+        "xy": "未酉",
+        "kind": "受生",
+        "last": "同",
+        "mask": "000",
+        "toUpper": "受生",
+        "through": false
+      },
+      "己酉3": {
+        "word": "卯丑亥",
+        "xy": "巳未",
+        "kind": "克",
+        "last": "受克",
+        "mask": "120",
+        "toUpper": "生",
+        "through": false
+      },
+      "己酉8": {
+        "word": "未子巳",
+        "xy": "子寅",
+        "kind": "同",
+        "last": "生",
+        "mask": "200",
+        "toUpper": "克",
+        "through": false
+      },
+      "己酉11": {
+        "word": "丑卯巳",
+        "xy": "酉亥",
+        "kind": "同",
+        "last": "生",
+        "mask": "012",
+        "toUpper": "生",
+        "through": false
+      },
+      "庚戌3": {
+        "word": "午辰寅",
+        "xy": "午申",
+        "kind": "克",
+        "last": "受克",
+        "mask": "001",
+        "toUpper": "同",
+        "through": false
+      },
+      "辛亥3": {
+        "word": "午辰寅",
+        "xy": "申酉",
+        "kind": "克",
+        "last": "受克",
+        "mask": "001",
+        "toUpper": "克",
+        "through": false
+      },
+      "辛亥11": {
+        "word": "丑卯巳",
+        "xy": "子丑",
+        "kind": "生",
+        "last": "克",
+        "mask": "012",
+        "toUpper": "克",
+        "through": false
+      },
+      "壬子3": {
+        "word": "戌申午",
+        "xy": "酉戌",
+        "kind": "克",
+        "last": "受克",
+        "mask": "000",
+        "toUpper": "生",
+        "through": false
+      },
+      "壬子8": {
+        "word": "巳戌卯",
+        "xy": "辰巳",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "001",
+        "toUpper": "生",
+        "through": false
+      },
+      "甲寅3": {
+        "word": "戌申午",
+        "xy": "子子",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "200",
+        "toUpper": "克",
+        "through": false
+      },
+      "甲寅12": {
+        "word": "辰巳午",
+        "xy": "卯卯",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "受克",
+        "through": false
+      },
+      "乙卯8": {
+        "word": "寅未子",
+        "xy": "酉申",
+        "kind": "同",
+        "last": "生",
+        "mask": "001",
+        "toUpper": "受克",
+        "through": false
+      },
+      "乙卯12": {
+        "word": "辰巳午",
+        "xy": "巳辰",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "受生",
+        "through": false
+      },
+      "丙辰1": {
+        "word": "巳申寅",
+        "xy": "巳辰",
+        "kind": "同",
+        "last": "生",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "丙辰8": {
+        "word": "寅未子",
+        "xy": "戌酉",
+        "kind": "生",
+        "last": "克",
+        "mask": "001",
+        "toUpper": "克",
+        "through": false
+      },
+      "丁巳1": {
+        "word": "巳申寅",
+        "xy": "未巳",
+        "kind": "同",
+        "last": "生",
+        "mask": "000",
+        "toUpper": "生",
+        "through": false
+      },
+      "丁巳8": {
+        "word": "巳戌卯",
+        "xy": "子戌",
+        "kind": "同",
+        "last": "生",
+        "mask": "200",
+        "toUpper": "受克",
+        "through": false
+      },
+      "丁巳11": {
+        "word": "酉亥丑",
+        "xy": "酉未",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "001",
+        "toUpper": "同",
+        "through": false
+      },
+      "丁巳12": {
+        "word": "申酉戌",
+        "xy": "申午",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "戊午1": {
+        "word": "巳申寅",
+        "xy": "巳午",
+        "kind": "生",
+        "last": "克",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "己未3": {
+        "word": "丑巳巳",
+        "xy": "巳巳",
+        "kind": "同",
+        "last": "生",
+        "mask": "100",
+        "toUpper": "受生",
+        "through": false
+      },
+      "己未8": {
+        "word": "巳戌卯",
+        "xy": "子子",
+        "kind": "生",
+        "last": "克",
+        "mask": "200",
+        "toUpper": "受克",
+        "through": false
+      },
+      "庚申2": {
+        "word": "酉未未",
+        "xy": "未未",
+        "kind": "同",
+        "last": "生",
+        "mask": "000",
+        "toUpper": "受生",
+        "through": false
+      },
+      "庚申3": {
+        "word": "午辰寅",
+        "xy": "午午",
+        "kind": "克",
+        "last": "受克",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "庚申12": {
+        "word": "亥酉酉",
+        "xy": "酉酉",
+        "kind": "受生",
+        "last": "同",
+        "mask": "000",
+        "toUpper": "受生",
+        "through": false
+      },
+      "辛酉1": {
+        "word": "酉戌未",
+        "xy": "戌酉",
+        "kind": "同",
+        "last": "生",
+        "mask": "000",
+        "toUpper": "受生",
+        "through": false
+      },
+      "辛酉3": {
+        "word": "午辰寅",
+        "xy": "申未",
+        "kind": "克",
+        "last": "受克",
+        "mask": "000",
+        "toUpper": "克",
+        "through": false
+      },
+      "辛酉11": {
+        "word": "丑卯巳",
+        "xy": "子亥",
+        "kind": "生",
+        "last": "克",
+        "mask": "120",
+        "toUpper": "克",
+        "through": false
+      },
+      "壬戌3": {
+        "word": "午辰寅",
+        "xy": "酉申",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "克",
+        "through": false
+      },
+      "癸亥11": {
+        "word": "丑卯巳",
+        "xy": "卯丑",
+        "kind": "克",
+        "last": "受克",
+        "mask": "120",
+        "toUpper": "受克",
+        "through": false
+      }
+    },
+    "S": {
+      "甲子3": {
+        "word": "戌申午",
+        "xy": "子戌",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "120",
+        "toUpper": "克",
+        "through": false
+      },
+      "甲子12": {
+        "word": "辰巳午",
+        "xy": "卯丑",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "受克",
+        "through": false
+      },
+      "乙丑8": {
+        "word": "寅未子",
+        "xy": "酉午",
+        "kind": "同",
+        "last": "生",
+        "mask": "000",
+        "toUpper": "受克",
+        "through": false
+      },
+      "丙寅1": {
+        "word": "巳申寅",
+        "xy": "巳寅",
+        "kind": "同",
+        "last": "生",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "丙寅12": {
+        "word": "辰巳午",
+        "xy": "午卯",
+        "kind": "受生",
+        "last": "同",
+        "mask": "000",
+        "toUpper": "受生",
+        "through": false
+      },
+      "丁卯8": {
+        "word": "巳戌卯",
+        "xy": "子申",
+        "kind": "同",
+        "last": "生",
+        "mask": "012",
+        "toUpper": "受克",
+        "through": false
+      },
+      "丁卯11": {
+        "word": "酉亥丑",
+        "xy": "酉巳",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "012",
+        "toUpper": "同",
+        "through": false
+      },
+      "丁卯12": {
+        "word": "辰巳午",
+        "xy": "申辰",
+        "kind": "受生",
+        "last": "同",
+        "mask": "000",
+        "toUpper": "生",
+        "through": false
+      },
+      "戊辰1": {
+        "word": "巳申寅",
+        "xy": "巳辰",
+        "kind": "生",
+        "last": "克",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "戊辰8": {
+        "word": "寅未子",
+        "xy": "戌酉",
+        "kind": "克",
+        "last": "受克",
+        "mask": "000",
+        "toUpper": "克",
+        "through": false
+      },
+      "戊辰9": {
+        "word": "子辰申",
+        "xy": "酉申",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "受生",
+        "through": false
+      },
+      "己巳1": {
+        "word": "巳申寅",
+        "xy": "未巳",
+        "kind": "生",
+        "last": "克",
+        "mask": "000",
+        "toUpper": "生",
+        "through": false
+      },
+      "己巳8": {
+        "word": "巳戌卯",
+        "xy": "子戌",
+        "kind": "生",
+        "last": "克",
+        "mask": "012",
+        "toUpper": "受克",
+        "through": false
+      },
+      "辛未2": {
+        "word": "巳辰卯",
+        "xy": "酉午",
+        "kind": "克",
+        "last": "受克",
+        "mask": "000",
+        "toUpper": "克",
+        "through": false
+      },
+      "辛未3": {
+        "word": "午辰寅",
+        "xy": "申巳",
+        "kind": "克",
+        "last": "受克",
+        "mask": "000",
+        "toUpper": "克",
+        "through": false
+      },
+      "辛未8": {
+        "word": "巳戌卯",
+        "xy": "卯子",
+        "kind": "克",
+        "last": "受克",
+        "mask": "012",
+        "toUpper": "受生",
+        "through": false
+      },
+      "壬申3": {
+        "word": "午辰寅",
+        "xy": "酉午",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "克",
+        "through": false
+      },
+      "癸酉2": {
+        "word": "未午巳",
+        "xy": "子申",
+        "kind": "克",
+        "last": "受克",
+        "mask": "000",
+        "toUpper": "克",
+        "through": false
+      },
+      "癸酉8": {
+        "word": "未子巳",
+        "xy": "午寅",
+        "kind": "克",
+        "last": "受克",
+        "mask": "000",
+        "toUpper": "受生",
+        "through": false
+      },
+      "癸酉11": {
+        "word": "丑卯巳",
+        "xy": "卯亥",
+        "kind": "克",
+        "last": "受克",
+        "mask": "200",
+        "toUpper": "受克",
+        "through": false
+      },
+      "甲戌3": {
+        "word": "午辰寅",
+        "xy": "子申",
+        "kind": "受生",
+        "last": "同",
+        "mask": "200",
+        "toUpper": "受克",
+        "through": false
+      },
+      "甲戌12": {
+        "word": "辰巳午",
+        "xy": "卯亥",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "受克",
+        "through": false
+      },
+      "乙亥1": {
+        "word": "辰亥巳",
+        "xy": "辰亥",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "乙亥8": {
+        "word": "寅未子",
+        "xy": "酉辰",
+        "kind": "同",
+        "last": "生",
+        "mask": "200",
+        "toUpper": "受克",
+        "through": false
+      },
+      "丙子1": {
+        "word": "巳申寅",
+        "xy": "巳子",
+        "kind": "同",
+        "last": "生",
+        "mask": "030",
+        "toUpper": "同",
+        "through": false
+      },
+      "丙子8": {
+        "word": "巳戌卯",
+        "xy": "戌巳",
+        "kind": "同",
+        "last": "生",
+        "mask": "000",
+        "toUpper": "生",
+        "through": false
+      },
+      "丁丑8": {
+        "word": "巳戌卯",
+        "xy": "子午",
+        "kind": "同",
+        "last": "生",
+        "mask": "000",
+        "toUpper": "受克",
+        "through": false
+      },
+      "丁丑11": {
+        "word": "酉亥丑",
+        "xy": "酉卯",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "120",
+        "toUpper": "同",
+        "through": false
+      },
+      "丁丑12": {
+        "word": "申酉戌",
+        "xy": "申寅",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "132",
+        "toUpper": "同",
+        "through": false
+      },
+      "戊寅1": {
+        "word": "巳申寅",
+        "xy": "巳寅",
+        "kind": "生",
+        "last": "克",
+        "mask": "030",
+        "toUpper": "同",
+        "through": false
+      },
+      "戊寅12": {
+        "word": "辰巳午",
+        "xy": "午卯",
+        "kind": "同",
+        "last": "生",
+        "mask": "000",
+        "toUpper": "受生",
+        "through": false
+      },
+      "己卯8": {
+        "word": "巳戌卯",
+        "xy": "子申",
+        "kind": "生",
+        "last": "克",
+        "mask": "000",
+        "toUpper": "受克",
+        "through": false
+      },
+      "己卯12": {
+        "word": "辰巳午",
+        "xy": "申辰",
+        "kind": "同",
+        "last": "生",
+        "mask": "000",
+        "toUpper": "生",
+        "through": false
+      },
+      "庚辰8": {
+        "word": "寅未子",
+        "xy": "丑酉",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "200",
+        "toUpper": "克",
+        "through": false
+      },
+      "辛巳1": {
+        "word": "巳申寅",
+        "xy": "戌巳",
+        "kind": "克",
+        "last": "受克",
+        "mask": "030",
+        "toUpper": "生",
+        "through": false
+      },
+      "癸未2": {
+        "word": "巳辰卯",
+        "xy": "子午",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "受克",
+        "through": false
+      },
+      "癸未8": {
+        "word": "巳戌卯",
+        "xy": "午子",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "甲申3": {
+        "word": "午辰寅",
+        "xy": "子午",
+        "kind": "受生",
+        "last": "同",
+        "mask": "120",
+        "toUpper": "受克",
+        "through": false
+      },
+      "甲申12": {
+        "word": "辰巳午",
+        "xy": "卯酉",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "001",
+        "toUpper": "受克",
+        "through": false
+      },
+      "乙酉8": {
+        "word": "未子巳",
+        "xy": "酉寅",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "120",
+        "toUpper": "生",
+        "through": false
+      },
+      "乙酉9": {
+        "word": "申子辰",
+        "xy": "申丑",
+        "kind": "克",
+        "last": "受克",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "丙戌1": {
+        "word": "巳申寅",
+        "xy": "巳戌",
+        "kind": "同",
+        "last": "生",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "丙戌5": {
+        "word": "酉巳丑",
+        "xy": "丑午",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "受生",
+        "through": false
+      },
+      "丁亥8": {
+        "word": "巳戌卯",
+        "xy": "子辰",
+        "kind": "同",
+        "last": "生",
+        "mask": "000",
+        "toUpper": "受克",
+        "through": false
+      },
+      "丁亥10": {
+        "word": "午戌寅",
+        "xy": "戌寅",
+        "kind": "同",
+        "last": "生",
+        "mask": "120",
+        "toUpper": "生",
+        "through": false
+      },
+      "丁亥11": {
+        "word": "酉亥丑",
+        "xy": "酉丑",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "200",
+        "toUpper": "同",
+        "through": false
+      },
+      "丁亥12": {
+        "word": "申酉戌",
+        "xy": "申子",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "200",
+        "toUpper": "同",
+        "through": false
+      },
+      "戊子1": {
+        "word": "巳申寅",
+        "xy": "巳子",
+        "kind": "生",
+        "last": "克",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "戊子8": {
+        "word": "巳戌卯",
+        "xy": "戌巳",
+        "kind": "生",
+        "last": "克",
+        "mask": "000",
+        "toUpper": "生",
+        "through": false
+      },
+      "己丑8": {
+        "word": "巳戌卯",
+        "xy": "子午",
+        "kind": "生",
+        "last": "克",
+        "mask": "000",
+        "toUpper": "受克",
+        "through": false
+      },
+      "庚寅3": {
+        "word": "午辰寅",
+        "xy": "午子",
+        "kind": "克",
+        "last": "受克",
+        "mask": "120",
+        "toUpper": "同",
+        "through": false
+      },
+      "庚寅12": {
+        "word": "辰巳午",
+        "xy": "酉卯",
+        "kind": "生",
+        "last": "克",
+        "mask": "001",
+        "toUpper": "生",
+        "through": false
+      },
+      "辛卯12": {
+        "word": "辰巳午",
+        "xy": "亥辰",
+        "kind": "生",
+        "last": "克",
+        "mask": "001",
+        "toUpper": "克",
+        "through": false
+      },
+      "壬辰8": {
+        "word": "寅未子",
+        "xy": "辰酉",
+        "kind": "受生",
+        "last": "同",
+        "mask": "012",
+        "toUpper": "克",
+        "through": false
+      },
+      "甲午12": {
+        "word": "辰巳午",
+        "xy": "卯未",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "132",
+        "toUpper": "受克",
+        "through": false
+      },
+      "乙未2": {
+        "word": "戌卯午",
+        "xy": "卯午",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "020",
+        "toUpper": "受克",
+        "through": false
+      },
+      "乙未8": {
+        "word": "巳戌卯",
+        "xy": "酉子",
+        "kind": "受生",
+        "last": "同",
+        "mask": "120",
+        "toUpper": "克",
+        "through": false
+      },
+      "丙申1": {
+        "word": "巳申寅",
+        "xy": "巳申",
+        "kind": "同",
+        "last": "生",
+        "mask": "300",
+        "toUpper": "同",
+        "through": false
+      },
+      "丁酉1": {
+        "word": "酉未丑",
+        "xy": "未酉",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "受生",
+        "through": false
+      },
+      "丁酉3": {
+        "word": "丑巳巳",
+        "xy": "巳未",
+        "kind": "受生",
+        "last": "同",
+        "mask": "011",
+        "toUpper": "受生",
+        "through": false
+      },
+      "丁酉8": {
+        "word": "未子巳",
+        "xy": "子寅",
+        "kind": "受生",
+        "last": "同",
+        "mask": "001",
+        "toUpper": "克",
+        "through": false
+      },
+      "丁酉11": {
+        "word": "酉亥丑",
+        "xy": "酉亥",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "戊戌1": {
+        "word": "巳申寅",
+        "xy": "巳戌",
+        "kind": "生",
+        "last": "克",
+        "mask": "300",
+        "toUpper": "同",
+        "through": false
+      },
+      "己亥3": {
+        "word": "卯丑亥",
+        "xy": "巳酉",
+        "kind": "克",
+        "last": "受克",
+        "mask": "200",
+        "toUpper": "生",
+        "through": false
+      },
+      "己亥8": {
+        "word": "巳戌卯",
+        "xy": "子辰",
+        "kind": "生",
+        "last": "克",
+        "mask": "120",
+        "toUpper": "受克",
+        "through": false
+      },
+      "己亥11": {
+        "word": "丑卯巳",
+        "xy": "酉丑",
+        "kind": "同",
+        "last": "生",
+        "mask": "001",
+        "toUpper": "生",
+        "through": false
+      },
+      "庚子3": {
+        "word": "午辰寅",
+        "xy": "午戌",
+        "kind": "克",
+        "last": "受克",
+        "mask": "012",
+        "toUpper": "同",
+        "through": false
+      },
+      "庚子8": {
+        "word": "巳戌卯",
+        "xy": "丑巳",
+        "kind": "克",
+        "last": "受克",
+        "mask": "120",
+        "toUpper": "生",
+        "through": false
+      },
+      "壬寅3": {
+        "word": "戌申午",
+        "xy": "酉子",
+        "kind": "克",
+        "last": "受克",
+        "mask": "000",
+        "toUpper": "生",
+        "through": false
+      },
+      "壬寅12": {
+        "word": "辰巳午",
+        "xy": "子卯",
+        "kind": "克",
+        "last": "受克",
+        "mask": "132",
+        "toUpper": "克",
+        "through": false
+      },
+      "癸卯12": {
+        "word": "辰巳午",
+        "xy": "寅辰",
+        "kind": "克",
+        "last": "受克",
+        "mask": "132",
+        "toUpper": "受克",
+        "through": false
+      },
+      "甲辰9": {
+        "word": "申子辰",
+        "xy": "午申",
+        "kind": "克",
+        "last": "受克",
+        "mask": "000",
+        "toUpper": "受克",
+        "through": false
+      },
+      "甲辰12": {
+        "word": "辰巳午",
+        "xy": "卯巳",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "200",
+        "toUpper": "受克",
+        "through": false
+      },
+      "乙巳5": {
+        "word": "酉巳丑",
+        "xy": "子丑",
+        "kind": "克",
+        "last": "受克",
+        "mask": "000",
+        "toUpper": "生",
+        "through": false
+      },
+      "乙巳8": {
+        "word": "寅未子",
+        "xy": "酉戌",
+        "kind": "同",
+        "last": "生",
+        "mask": "120",
+        "toUpper": "受克",
+        "through": false
+      },
+      "丙午1": {
+        "word": "巳申寅",
+        "xy": "巳午",
+        "kind": "同",
+        "last": "生",
+        "mask": "003",
+        "toUpper": "同",
+        "through": false
+      },
+      "丙午12": {
+        "word": "申酉戌",
+        "xy": "午未",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "受克",
+        "through": false
+      },
+      "丁未3": {
+        "word": "丑巳巳",
+        "xy": "巳巳",
+        "kind": "受生",
+        "last": "同",
+        "mask": "200",
+        "toUpper": "受生",
+        "through": false
+      },
+      "丁未8": {
+        "word": "巳戌卯",
+        "xy": "子子",
+        "kind": "同",
+        "last": "生",
+        "mask": "001",
+        "toUpper": "受克",
+        "through": false
+      },
+      "丁未11": {
+        "word": "酉亥丑",
+        "xy": "酉酉",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "丁未12": {
+        "word": "申酉戌",
+        "xy": "申申",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "戊申1": {
+        "word": "巳申寅",
+        "xy": "巳申",
+        "kind": "生",
+        "last": "克",
+        "mask": "003",
+        "toUpper": "同",
+        "through": false
+      },
+      "戊申12": {
+        "word": "戌酉午",
+        "xy": "午酉",
+        "kind": "同",
+        "last": "生",
+        "mask": "000",
+        "toUpper": "受生",
+        "through": false
+      },
+      "己酉1": {
+        "word": "酉未丑",
+        "xy": "未酉",
+        "kind": "受生",
+        "last": "同",
+        "mask": "000",
+        "toUpper": "受生",
+        "through": false
+      },
+      "己酉3": {
+        "word": "卯丑亥",
+        "xy": "巳未",
+        "kind": "克",
+        "last": "受克",
+        "mask": "120",
+        "toUpper": "生",
+        "through": false
+      },
+      "己酉8": {
+        "word": "未子巳",
+        "xy": "子寅",
+        "kind": "同",
+        "last": "生",
+        "mask": "200",
+        "toUpper": "克",
+        "through": false
+      },
+      "己酉11": {
+        "word": "丑卯巳",
+        "xy": "酉亥",
+        "kind": "同",
+        "last": "生",
+        "mask": "012",
+        "toUpper": "生",
+        "through": false
+      },
+      "庚戌3": {
+        "word": "午辰寅",
+        "xy": "午申",
+        "kind": "克",
+        "last": "受克",
+        "mask": "001",
+        "toUpper": "同",
+        "through": false
+      },
+      "辛亥3": {
+        "word": "午辰寅",
+        "xy": "申酉",
+        "kind": "克",
+        "last": "受克",
+        "mask": "001",
+        "toUpper": "克",
+        "through": false
+      },
+      "辛亥11": {
+        "word": "丑卯巳",
+        "xy": "子丑",
+        "kind": "生",
+        "last": "克",
+        "mask": "012",
+        "toUpper": "克",
+        "through": false
+      },
+      "壬子3": {
+        "word": "戌申午",
+        "xy": "酉戌",
+        "kind": "克",
+        "last": "受克",
+        "mask": "000",
+        "toUpper": "生",
+        "through": false
+      },
+      "壬子8": {
+        "word": "巳戌卯",
+        "xy": "辰巳",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "001",
+        "toUpper": "生",
+        "through": false
+      },
+      "甲寅3": {
+        "word": "戌申午",
+        "xy": "子子",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "200",
+        "toUpper": "克",
+        "through": false
+      },
+      "甲寅12": {
+        "word": "辰巳午",
+        "xy": "卯卯",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "受克",
+        "through": false
+      },
+      "乙卯8": {
+        "word": "寅未子",
+        "xy": "酉申",
+        "kind": "同",
+        "last": "生",
+        "mask": "001",
+        "toUpper": "受克",
+        "through": false
+      },
+      "乙卯12": {
+        "word": "辰巳午",
+        "xy": "巳辰",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "受生",
+        "through": false
+      },
+      "丙辰1": {
+        "word": "巳申寅",
+        "xy": "巳辰",
+        "kind": "同",
+        "last": "生",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "丙辰8": {
+        "word": "寅未子",
+        "xy": "戌酉",
+        "kind": "生",
+        "last": "克",
+        "mask": "001",
+        "toUpper": "克",
+        "through": false
+      },
+      "丁巳1": {
+        "word": "巳申寅",
+        "xy": "未巳",
+        "kind": "同",
+        "last": "生",
+        "mask": "000",
+        "toUpper": "生",
+        "through": false
+      },
+      "丁巳8": {
+        "word": "巳戌卯",
+        "xy": "子戌",
+        "kind": "同",
+        "last": "生",
+        "mask": "200",
+        "toUpper": "受克",
+        "through": false
+      },
+      "丁巳11": {
+        "word": "酉亥丑",
+        "xy": "酉未",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "001",
+        "toUpper": "同",
+        "through": false
+      },
+      "丁巳12": {
+        "word": "申酉戌",
+        "xy": "申午",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "戊午1": {
+        "word": "巳申寅",
+        "xy": "巳午",
+        "kind": "生",
+        "last": "克",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "己未3": {
+        "word": "丑巳巳",
+        "xy": "巳巳",
+        "kind": "同",
+        "last": "生",
+        "mask": "100",
+        "toUpper": "受生",
+        "through": false
+      },
+      "己未8": {
+        "word": "巳戌卯",
+        "xy": "子子",
+        "kind": "生",
+        "last": "克",
+        "mask": "200",
+        "toUpper": "受克",
+        "through": false
+      },
+      "庚申2": {
+        "word": "酉未未",
+        "xy": "未未",
+        "kind": "同",
+        "last": "生",
+        "mask": "000",
+        "toUpper": "受生",
+        "through": false
+      },
+      "庚申3": {
+        "word": "午辰寅",
+        "xy": "午午",
+        "kind": "克",
+        "last": "受克",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "庚申12": {
+        "word": "亥酉酉",
+        "xy": "酉酉",
+        "kind": "受生",
+        "last": "同",
+        "mask": "000",
+        "toUpper": "受生",
+        "through": false
+      },
+      "辛酉1": {
+        "word": "酉戌未",
+        "xy": "戌酉",
+        "kind": "同",
+        "last": "生",
+        "mask": "000",
+        "toUpper": "受生",
+        "through": false
+      },
+      "辛酉3": {
+        "word": "午辰寅",
+        "xy": "申未",
+        "kind": "克",
+        "last": "受克",
+        "mask": "000",
+        "toUpper": "克",
+        "through": false
+      },
+      "辛酉8": {
+        "word": "未子巳",
+        "xy": "卯寅",
+        "kind": "生",
+        "last": "克",
+        "mask": "012",
+        "toUpper": "受克",
+        "through": false
+      },
+      "辛酉11": {
+        "word": "丑卯巳",
+        "xy": "子亥",
+        "kind": "生",
+        "last": "克",
+        "mask": "120",
+        "toUpper": "克",
+        "through": false
+      },
+      "壬戌3": {
+        "word": "午辰寅",
+        "xy": "酉申",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "克",
+        "through": false
+      },
+      "癸亥11": {
+        "word": "丑卯巳",
+        "xy": "卯丑",
+        "kind": "克",
+        "last": "受克",
+        "mask": "120",
+        "toUpper": "受克",
+        "through": false
+      }
+    },
+    "Y": {
+      "甲子3": {
+        "word": "戌申午",
+        "xy": "子戌",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "120",
+        "toUpper": "克",
+        "through": false
+      },
+      "甲子12": {
+        "word": "辰巳午",
+        "xy": "卯丑",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "受克",
+        "through": false
+      },
+      "乙丑8": {
+        "word": "寅未子",
+        "xy": "酉午",
+        "kind": "同",
+        "last": "生",
+        "mask": "000",
+        "toUpper": "受克",
+        "through": false
+      },
+      "丙寅1": {
+        "word": "巳申寅",
+        "xy": "巳寅",
+        "kind": "同",
+        "last": "生",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "丙寅12": {
+        "word": "辰巳午",
+        "xy": "午卯",
+        "kind": "受生",
+        "last": "同",
+        "mask": "000",
+        "toUpper": "受生",
+        "through": false
+      },
+      "丁卯8": {
+        "word": "巳戌卯",
+        "xy": "子申",
+        "kind": "同",
+        "last": "生",
+        "mask": "012",
+        "toUpper": "受克",
+        "through": false
+      },
+      "丁卯11": {
+        "word": "酉亥丑",
+        "xy": "酉巳",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "012",
+        "toUpper": "同",
+        "through": false
+      },
+      "丁卯12": {
+        "word": "辰巳午",
+        "xy": "申辰",
+        "kind": "受生",
+        "last": "同",
+        "mask": "000",
+        "toUpper": "生",
+        "through": false
+      },
+      "戊辰1": {
+        "word": "巳申寅",
+        "xy": "巳辰",
+        "kind": "生",
+        "last": "克",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "戊辰8": {
+        "word": "寅未子",
+        "xy": "戌酉",
+        "kind": "克",
+        "last": "受克",
+        "mask": "000",
+        "toUpper": "克",
+        "through": false
+      },
+      "戊辰9": {
+        "word": "子辰申",
+        "xy": "酉申",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "受生",
+        "through": false
+      },
+      "己巳1": {
+        "word": "巳申寅",
+        "xy": "未巳",
+        "kind": "生",
+        "last": "克",
+        "mask": "000",
+        "toUpper": "生",
+        "through": false
+      },
+      "己巳8": {
+        "word": "巳戌卯",
+        "xy": "子戌",
+        "kind": "生",
+        "last": "克",
+        "mask": "012",
+        "toUpper": "受克",
+        "through": false
+      },
+      "辛未2": {
+        "word": "巳辰卯",
+        "xy": "酉午",
+        "kind": "克",
+        "last": "受克",
+        "mask": "000",
+        "toUpper": "克",
+        "through": false
+      },
+      "辛未3": {
+        "word": "午辰寅",
+        "xy": "申巳",
+        "kind": "克",
+        "last": "受克",
+        "mask": "000",
+        "toUpper": "克",
+        "through": false
+      },
+      "辛未8": {
+        "word": "巳戌卯",
+        "xy": "卯子",
+        "kind": "克",
+        "last": "受克",
+        "mask": "012",
+        "toUpper": "受生",
+        "through": false
+      },
+      "壬申3": {
+        "word": "午辰寅",
+        "xy": "酉午",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "克",
+        "through": false
+      },
+      "癸酉2": {
+        "word": "未午巳",
+        "xy": "子申",
+        "kind": "克",
+        "last": "受克",
+        "mask": "000",
+        "toUpper": "克",
+        "through": false
+      },
+      "癸酉8": {
+        "word": "未子巳",
+        "xy": "午寅",
+        "kind": "克",
+        "last": "受克",
+        "mask": "000",
+        "toUpper": "受生",
+        "through": false
+      },
+      "癸酉11": {
+        "word": "丑卯巳",
+        "xy": "卯亥",
+        "kind": "克",
+        "last": "受克",
+        "mask": "200",
+        "toUpper": "受克",
+        "through": false
+      },
+      "甲戌3": {
+        "word": "午辰寅",
+        "xy": "子申",
+        "kind": "受生",
+        "last": "同",
+        "mask": "200",
+        "toUpper": "受克",
+        "through": false
+      },
+      "甲戌12": {
+        "word": "辰巳午",
+        "xy": "卯亥",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "受克",
+        "through": false
+      },
+      "乙亥1": {
+        "word": "辰亥巳",
+        "xy": "辰亥",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "乙亥8": {
+        "word": "寅未子",
+        "xy": "酉辰",
+        "kind": "同",
+        "last": "生",
+        "mask": "200",
+        "toUpper": "受克",
+        "through": false
+      },
+      "丙子1": {
+        "word": "巳申寅",
+        "xy": "巳子",
+        "kind": "同",
+        "last": "生",
+        "mask": "030",
+        "toUpper": "同",
+        "through": false
+      },
+      "丙子8": {
+        "word": "巳戌卯",
+        "xy": "戌巳",
+        "kind": "同",
+        "last": "生",
+        "mask": "000",
+        "toUpper": "生",
+        "through": false
+      },
+      "丁丑8": {
+        "word": "巳戌卯",
+        "xy": "子午",
+        "kind": "同",
+        "last": "生",
+        "mask": "000",
+        "toUpper": "受克",
+        "through": false
+      },
+      "丁丑11": {
+        "word": "酉亥丑",
+        "xy": "酉卯",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "120",
+        "toUpper": "同",
+        "through": false
+      },
+      "丁丑12": {
+        "word": "申酉戌",
+        "xy": "申寅",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "132",
+        "toUpper": "同",
+        "through": false
+      },
+      "戊寅1": {
+        "word": "巳申寅",
+        "xy": "巳寅",
+        "kind": "生",
+        "last": "克",
+        "mask": "030",
+        "toUpper": "同",
+        "through": false
+      },
+      "戊寅12": {
+        "word": "辰巳午",
+        "xy": "午卯",
+        "kind": "同",
+        "last": "生",
+        "mask": "000",
+        "toUpper": "受生",
+        "through": false
+      },
+      "己卯8": {
+        "word": "巳戌卯",
+        "xy": "子申",
+        "kind": "生",
+        "last": "克",
+        "mask": "000",
+        "toUpper": "受克",
+        "through": false
+      },
+      "己卯12": {
+        "word": "辰巳午",
+        "xy": "申辰",
+        "kind": "同",
+        "last": "生",
+        "mask": "000",
+        "toUpper": "生",
+        "through": false
+      },
+      "庚辰8": {
+        "word": "寅未子",
+        "xy": "丑酉",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "200",
+        "toUpper": "克",
+        "through": false
+      },
+      "辛巳1": {
+        "word": "巳申寅",
+        "xy": "戌巳",
+        "kind": "克",
+        "last": "受克",
+        "mask": "030",
+        "toUpper": "生",
+        "through": false
+      },
+      "癸未2": {
+        "word": "巳辰卯",
+        "xy": "子午",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "受克",
+        "through": false
+      },
+      "癸未8": {
+        "word": "巳戌卯",
+        "xy": "午子",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "甲申3": {
+        "word": "午辰寅",
+        "xy": "子午",
+        "kind": "受生",
+        "last": "同",
+        "mask": "120",
+        "toUpper": "受克",
+        "through": false
+      },
+      "甲申12": {
+        "word": "辰巳午",
+        "xy": "卯酉",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "001",
+        "toUpper": "受克",
+        "through": false
+      },
+      "乙酉8": {
+        "word": "未子巳",
+        "xy": "酉寅",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "120",
+        "toUpper": "生",
+        "through": false
+      },
+      "乙酉9": {
+        "word": "申子辰",
+        "xy": "申丑",
+        "kind": "克",
+        "last": "受克",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "丙戌1": {
+        "word": "巳申寅",
+        "xy": "巳戌",
+        "kind": "同",
+        "last": "生",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "丙戌5": {
+        "word": "酉巳丑",
+        "xy": "丑午",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "受生",
+        "through": false
+      },
+      "丁亥8": {
+        "word": "巳戌卯",
+        "xy": "子辰",
+        "kind": "同",
+        "last": "生",
+        "mask": "000",
+        "toUpper": "受克",
+        "through": false
+      },
+      "丁亥10": {
+        "word": "午戌寅",
+        "xy": "戌寅",
+        "kind": "同",
+        "last": "生",
+        "mask": "120",
+        "toUpper": "生",
+        "through": false
+      },
+      "丁亥11": {
+        "word": "酉亥丑",
+        "xy": "酉丑",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "200",
+        "toUpper": "同",
+        "through": false
+      },
+      "丁亥12": {
+        "word": "申酉戌",
+        "xy": "申子",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "200",
+        "toUpper": "同",
+        "through": false
+      },
+      "戊子1": {
+        "word": "巳申寅",
+        "xy": "巳子",
+        "kind": "生",
+        "last": "克",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "戊子8": {
+        "word": "巳戌卯",
+        "xy": "戌巳",
+        "kind": "生",
+        "last": "克",
+        "mask": "000",
+        "toUpper": "生",
+        "through": false
+      },
+      "己丑8": {
+        "word": "巳戌卯",
+        "xy": "子午",
+        "kind": "生",
+        "last": "克",
+        "mask": "000",
+        "toUpper": "受克",
+        "through": false
+      },
+      "庚寅3": {
+        "word": "午辰寅",
+        "xy": "午子",
+        "kind": "克",
+        "last": "受克",
+        "mask": "120",
+        "toUpper": "同",
+        "through": false
+      },
+      "庚寅12": {
+        "word": "辰巳午",
+        "xy": "酉卯",
+        "kind": "生",
+        "last": "克",
+        "mask": "001",
+        "toUpper": "生",
+        "through": false
+      },
+      "辛卯12": {
+        "word": "辰巳午",
+        "xy": "亥辰",
+        "kind": "生",
+        "last": "克",
+        "mask": "001",
+        "toUpper": "克",
+        "through": false
+      },
+      "壬辰8": {
+        "word": "寅未子",
+        "xy": "辰酉",
+        "kind": "受生",
+        "last": "同",
+        "mask": "012",
+        "toUpper": "克",
+        "through": false
+      },
+      "甲午12": {
+        "word": "辰巳午",
+        "xy": "卯未",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "132",
+        "toUpper": "受克",
+        "through": false
+      },
+      "乙未2": {
+        "word": "戌卯午",
+        "xy": "卯午",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "020",
+        "toUpper": "受克",
+        "through": false
+      },
+      "乙未8": {
+        "word": "巳戌卯",
+        "xy": "酉子",
+        "kind": "受生",
+        "last": "同",
+        "mask": "120",
+        "toUpper": "克",
+        "through": false
+      },
+      "丙申1": {
+        "word": "巳申寅",
+        "xy": "巳申",
+        "kind": "同",
+        "last": "生",
+        "mask": "300",
+        "toUpper": "同",
+        "through": false
+      },
+      "丁酉1": {
+        "word": "酉未丑",
+        "xy": "未酉",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "受生",
+        "through": false
+      },
+      "丁酉3": {
+        "word": "丑巳巳",
+        "xy": "巳未",
+        "kind": "受生",
+        "last": "同",
+        "mask": "011",
+        "toUpper": "受生",
+        "through": false
+      },
+      "丁酉8": {
+        "word": "未子巳",
+        "xy": "子寅",
+        "kind": "受生",
+        "last": "同",
+        "mask": "001",
+        "toUpper": "克",
+        "through": false
+      },
+      "丁酉11": {
+        "word": "酉亥丑",
+        "xy": "酉亥",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "戊戌1": {
+        "word": "巳申寅",
+        "xy": "巳戌",
+        "kind": "生",
+        "last": "克",
+        "mask": "300",
+        "toUpper": "同",
+        "through": false
+      },
+      "己亥3": {
+        "word": "卯丑亥",
+        "xy": "巳酉",
+        "kind": "克",
+        "last": "受克",
+        "mask": "200",
+        "toUpper": "生",
+        "through": false
+      },
+      "己亥8": {
+        "word": "巳戌卯",
+        "xy": "子辰",
+        "kind": "生",
+        "last": "克",
+        "mask": "120",
+        "toUpper": "受克",
+        "through": false
+      },
+      "己亥11": {
+        "word": "丑卯巳",
+        "xy": "酉丑",
+        "kind": "同",
+        "last": "生",
+        "mask": "001",
+        "toUpper": "生",
+        "through": false
+      },
+      "庚子3": {
+        "word": "午辰寅",
+        "xy": "午戌",
+        "kind": "克",
+        "last": "受克",
+        "mask": "012",
+        "toUpper": "同",
+        "through": false
+      },
+      "庚子8": {
+        "word": "巳戌卯",
+        "xy": "丑巳",
+        "kind": "克",
+        "last": "受克",
+        "mask": "120",
+        "toUpper": "生",
+        "through": false
+      },
+      "壬寅3": {
+        "word": "戌申午",
+        "xy": "酉子",
+        "kind": "克",
+        "last": "受克",
+        "mask": "000",
+        "toUpper": "生",
+        "through": false
+      },
+      "壬寅12": {
+        "word": "辰巳午",
+        "xy": "子卯",
+        "kind": "克",
+        "last": "受克",
+        "mask": "132",
+        "toUpper": "克",
+        "through": false
+      },
+      "癸卯12": {
+        "word": "辰巳午",
+        "xy": "寅辰",
+        "kind": "克",
+        "last": "受克",
+        "mask": "132",
+        "toUpper": "受克",
+        "through": false
+      },
+      "甲辰9": {
+        "word": "申子辰",
+        "xy": "午申",
+        "kind": "克",
+        "last": "受克",
+        "mask": "000",
+        "toUpper": "受克",
+        "through": false
+      },
+      "甲辰12": {
+        "word": "辰巳午",
+        "xy": "卯巳",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "200",
+        "toUpper": "受克",
+        "through": false
+      },
+      "乙巳5": {
+        "word": "酉巳丑",
+        "xy": "子丑",
+        "kind": "克",
+        "last": "受克",
+        "mask": "000",
+        "toUpper": "生",
+        "through": false
+      },
+      "乙巳8": {
+        "word": "寅未子",
+        "xy": "酉戌",
+        "kind": "同",
+        "last": "生",
+        "mask": "120",
+        "toUpper": "受克",
+        "through": false
+      },
+      "丙午1": {
+        "word": "巳申寅",
+        "xy": "巳午",
+        "kind": "同",
+        "last": "生",
+        "mask": "003",
+        "toUpper": "同",
+        "through": false
+      },
+      "丙午12": {
+        "word": "申酉戌",
+        "xy": "午未",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "受克",
+        "through": false
+      },
+      "丁未3": {
+        "word": "丑巳巳",
+        "xy": "巳巳",
+        "kind": "受生",
+        "last": "同",
+        "mask": "200",
+        "toUpper": "受生",
+        "through": false
+      },
+      "丁未8": {
+        "word": "巳戌卯",
+        "xy": "子子",
+        "kind": "同",
+        "last": "生",
+        "mask": "001",
+        "toUpper": "受克",
+        "through": false
+      },
+      "丁未11": {
+        "word": "酉亥丑",
+        "xy": "酉酉",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "丁未12": {
+        "word": "申酉戌",
+        "xy": "申申",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "戊申1": {
+        "word": "巳申寅",
+        "xy": "巳申",
+        "kind": "生",
+        "last": "克",
+        "mask": "003",
+        "toUpper": "同",
+        "through": false
+      },
+      "戊申12": {
+        "word": "戌酉午",
+        "xy": "午酉",
+        "kind": "同",
+        "last": "生",
+        "mask": "000",
+        "toUpper": "受生",
+        "through": false
+      },
+      "己酉1": {
+        "word": "酉未丑",
+        "xy": "未酉",
+        "kind": "受生",
+        "last": "同",
+        "mask": "000",
+        "toUpper": "受生",
+        "through": false
+      },
+      "己酉3": {
+        "word": "卯丑亥",
+        "xy": "巳未",
+        "kind": "克",
+        "last": "受克",
+        "mask": "120",
+        "toUpper": "生",
+        "through": false
+      },
+      "己酉8": {
+        "word": "未子巳",
+        "xy": "子寅",
+        "kind": "同",
+        "last": "生",
+        "mask": "200",
+        "toUpper": "克",
+        "through": false
+      },
+      "己酉11": {
+        "word": "丑卯巳",
+        "xy": "酉亥",
+        "kind": "同",
+        "last": "生",
+        "mask": "012",
+        "toUpper": "生",
+        "through": false
+      },
+      "庚戌3": {
+        "word": "午辰寅",
+        "xy": "午申",
+        "kind": "克",
+        "last": "受克",
+        "mask": "001",
+        "toUpper": "同",
+        "through": false
+      },
+      "辛亥3": {
+        "word": "午辰寅",
+        "xy": "申酉",
+        "kind": "克",
+        "last": "受克",
+        "mask": "001",
+        "toUpper": "克",
+        "through": false
+      },
+      "辛亥11": {
+        "word": "丑卯巳",
+        "xy": "子丑",
+        "kind": "生",
+        "last": "克",
+        "mask": "012",
+        "toUpper": "克",
+        "through": false
+      },
+      "壬子3": {
+        "word": "戌申午",
+        "xy": "酉戌",
+        "kind": "克",
+        "last": "受克",
+        "mask": "000",
+        "toUpper": "生",
+        "through": false
+      },
+      "壬子8": {
+        "word": "巳戌卯",
+        "xy": "辰巳",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "001",
+        "toUpper": "生",
+        "through": false
+      },
+      "甲寅3": {
+        "word": "戌申午",
+        "xy": "子子",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "200",
+        "toUpper": "克",
+        "through": false
+      },
+      "甲寅12": {
+        "word": "辰巳午",
+        "xy": "卯卯",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "受克",
+        "through": false
+      },
+      "乙卯8": {
+        "word": "寅未子",
+        "xy": "酉申",
+        "kind": "同",
+        "last": "生",
+        "mask": "001",
+        "toUpper": "受克",
+        "through": false
+      },
+      "乙卯12": {
+        "word": "辰巳午",
+        "xy": "巳辰",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "受生",
+        "through": false
+      },
+      "丙辰1": {
+        "word": "巳申寅",
+        "xy": "巳辰",
+        "kind": "同",
+        "last": "生",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "丙辰8": {
+        "word": "寅未子",
+        "xy": "戌酉",
+        "kind": "生",
+        "last": "克",
+        "mask": "001",
+        "toUpper": "克",
+        "through": false
+      },
+      "丁巳1": {
+        "word": "巳申寅",
+        "xy": "未巳",
+        "kind": "同",
+        "last": "生",
+        "mask": "000",
+        "toUpper": "生",
+        "through": false
+      },
+      "丁巳8": {
+        "word": "巳戌卯",
+        "xy": "子戌",
+        "kind": "同",
+        "last": "生",
+        "mask": "200",
+        "toUpper": "受克",
+        "through": false
+      },
+      "丁巳11": {
+        "word": "酉亥丑",
+        "xy": "酉未",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "001",
+        "toUpper": "同",
+        "through": false
+      },
+      "丁巳12": {
+        "word": "申酉戌",
+        "xy": "申午",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "戊午1": {
+        "word": "巳申寅",
+        "xy": "巳午",
+        "kind": "生",
+        "last": "克",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "己未3": {
+        "word": "丑巳巳",
+        "xy": "巳巳",
+        "kind": "同",
+        "last": "生",
+        "mask": "100",
+        "toUpper": "受生",
+        "through": false
+      },
+      "己未8": {
+        "word": "巳戌卯",
+        "xy": "子子",
+        "kind": "生",
+        "last": "克",
+        "mask": "200",
+        "toUpper": "受克",
+        "through": false
+      },
+      "庚申2": {
+        "word": "酉未未",
+        "xy": "未未",
+        "kind": "同",
+        "last": "生",
+        "mask": "000",
+        "toUpper": "受生",
+        "through": false
+      },
+      "庚申3": {
+        "word": "午辰寅",
+        "xy": "午午",
+        "kind": "克",
+        "last": "受克",
+        "mask": "000",
+        "toUpper": "同",
+        "through": false
+      },
+      "庚申12": {
+        "word": "亥酉酉",
+        "xy": "酉酉",
+        "kind": "受生",
+        "last": "同",
+        "mask": "000",
+        "toUpper": "受生",
+        "through": false
+      },
+      "辛酉1": {
+        "word": "酉戌未",
+        "xy": "戌酉",
+        "kind": "同",
+        "last": "生",
+        "mask": "000",
+        "toUpper": "受生",
+        "through": false
+      },
+      "辛酉3": {
+        "word": "午辰寅",
+        "xy": "申未",
+        "kind": "克",
+        "last": "受克",
+        "mask": "000",
+        "toUpper": "克",
+        "through": false
+      },
+      "辛酉8": {
+        "word": "未子巳",
+        "xy": "卯寅",
+        "kind": "生",
+        "last": "克",
+        "mask": "012",
+        "toUpper": "受克",
+        "through": false
+      },
+      "辛酉11": {
+        "word": "丑卯巳",
+        "xy": "子亥",
+        "kind": "生",
+        "last": "克",
+        "mask": "120",
+        "toUpper": "克",
+        "through": false
+      },
+      "壬戌3": {
+        "word": "午辰寅",
+        "xy": "酉申",
+        "kind": "受克",
+        "last": "受生",
+        "mask": "000",
+        "toUpper": "克",
+        "through": false
+      },
+      "癸亥11": {
+        "word": "丑卯巳",
+        "xy": "卯丑",
+        "kind": "克",
+        "last": "受克",
+        "mask": "120",
+        "toUpper": "受克",
+        "through": false
+      }
+    }
+  },
+  "contrast": {
+    "甲午3": {
+      "path": {
+        "key": "甲午3",
+        "delta": 10,
+        "lessons": [
+          "子甲",
+          "戌子",
+          "辰午",
+          "寅辰"
+        ],
+        "layer": "克",
+        "positions": "24",
+        "raw": "戌寅",
+        "ground": {
+          "戌": "子",
+          "寅": "辰"
+        },
+        "eligible": "戌寅",
+        "marks": {
+          "戌": [
+            "子=子",
+            "丑=癸"
+          ],
+          "寅": [
+            "辰=辰",
+            "巳=戊",
+            "未=未己",
+            "戌=戌",
+            "丑=丑"
+          ]
+        },
+        "depths": {
+          "戌": 2,
+          "寅": 6
+        },
+        "parity_first": "戌",
+        "rank_first": "戌",
+        "depth_after_parity": "寅"
+      },
+      "words": {
+        "K": "戌申午",
+        "T": "戌申午",
+        "D": "戌申午",
+        "F": "戌申午",
+        "S": "寅子戌",
+        "Y": "寅子戌"
+      }
+    },
+    "甲辰3": {
+      "path": {
+        "key": "甲辰3",
+        "delta": 10,
+        "lessons": [
+          "子甲",
+          "戌子",
+          "寅辰",
+          "子寅"
+        ],
+        "layer": "克",
+        "positions": "23",
+        "raw": "戌寅",
+        "ground": {
+          "戌": "子",
+          "寅": "辰"
+        },
+        "eligible": "戌寅",
+        "marks": {
+          "戌": [
+            "子=子",
+            "丑=癸"
+          ],
+          "寅": [
+            "辰=辰",
+            "巳=戊",
+            "未=未己",
+            "戌=戌",
+            "丑=丑"
+          ]
+        },
+        "depths": {
+          "戌": 2,
+          "寅": 6
+        },
+        "parity_first": "戌",
+        "rank_first": "戌",
+        "depth_after_parity": "寅"
+      },
+      "words": {
+        "K": "戌申午",
+        "T": "戌申午",
+        "D": "戌申午",
+        "F": "戌申午",
+        "S": "寅子戌",
+        "Y": "寅子戌"
+      }
+    },
+    "庚午3": {
+      "path": {
+        "key": "庚午3",
+        "delta": 10,
+        "lessons": [
+          "午庚",
+          "辰午",
+          "辰午",
+          "寅辰"
+        ],
+        "layer": "克",
+        "positions": "14",
+        "raw": "午寅",
+        "ground": {
+          "午": "申",
+          "寅": "辰"
+        },
+        "eligible": "午寅",
+        "marks": {
+          "午": [
+            "申=申庚",
+            "酉=酉",
+            "戌=辛"
+          ],
+          "寅": [
+            "辰=辰",
+            "巳=戊",
+            "未=未己",
+            "戌=戌",
+            "丑=丑"
+          ]
+        },
+        "depths": {
+          "午": 4,
+          "寅": 6
+        },
+        "parity_first": "午",
+        "rank_first": "午",
+        "depth_after_parity": "寅"
+      },
+      "words": {
+        "K": "午辰寅",
+        "T": "午辰寅",
+        "D": "午辰寅",
+        "F": "午辰寅",
+        "S": "寅子戌",
+        "Y": "寅子戌"
+      }
+    },
+    "庚辰3": {
+      "path": {
+        "key": "庚辰3",
+        "delta": 10,
+        "lessons": [
+          "午庚",
+          "辰午",
+          "寅辰",
+          "子寅"
+        ],
+        "layer": "克",
+        "positions": "13",
+        "raw": "午寅",
+        "ground": {
+          "午": "申",
+          "寅": "辰"
+        },
+        "eligible": "午寅",
+        "marks": {
+          "午": [
+            "申=申庚",
+            "酉=酉",
+            "戌=辛"
+          ],
+          "寅": [
+            "辰=辰",
+            "巳=戊",
+            "未=未己",
+            "戌=戌",
+            "丑=丑"
+          ]
+        },
+        "depths": {
+          "午": 4,
+          "寅": 6
+        },
+        "parity_first": "午",
+        "rank_first": "午",
+        "depth_after_parity": "寅"
+      },
+      "words": {
+        "K": "午辰寅",
+        "T": "午辰寅",
+        "D": "午辰寅",
+        "F": "午辰寅",
+        "S": "寅子戌",
+        "Y": "寅子戌"
+      }
+    },
+    "甲寅3": {
+      "path": {
+        "key": "甲寅3",
+        "delta": 10,
+        "lessons": [
+          "子甲",
+          "戌子",
+          "子寅",
+          "戌子"
+        ],
+        "layer": "克",
+        "positions": "24",
+        "raw": "戌戌",
+        "ground": {
+          "戌": "子"
+        },
+        "eligible": "戌",
+        "marks": {
+          "戌": [
+            "子=子",
+            "丑=癸"
+          ]
+        },
+        "depths": {
+          "戌": 2
+        },
+        "parity_first": "戌",
+        "rank_first": "戌",
+        "depth_after_parity": "戌"
+      },
+      "words": {
+        "K": "戌申午",
+        "T": "戌申午",
+        "D": "戌申午",
+        "F": "戌申午",
+        "S": "戌申午",
+        "Y": "戌申午"
+      }
+    },
+    "庚寅3": {
+      "path": {
+        "key": "庚寅3",
+        "delta": 10,
+        "lessons": [
+          "午庚",
+          "辰午",
+          "子寅",
+          "戌子"
+        ],
+        "layer": "克",
+        "positions": "14",
+        "raw": "午戌",
+        "ground": {
+          "午": "申",
+          "戌": "子"
+        },
+        "eligible": "午戌",
+        "marks": {
+          "午": [
+            "申=申庚",
+            "酉=酉",
+            "戌=辛"
+          ],
+          "戌": [
+            "子=子",
+            "丑=癸"
+          ]
+        },
+        "depths": {
+          "午": 4,
+          "戌": 2
+        },
+        "parity_first": "午",
+        "rank_first": "午",
+        "depth_after_parity": "午"
+      },
+      "words": {
+        "K": "午辰寅",
+        "T": "午辰寅",
+        "D": "午辰寅",
+        "F": "午辰寅",
+        "S": "午辰寅",
+        "Y": "午辰寅"
+      }
+    }
+  }
+}
