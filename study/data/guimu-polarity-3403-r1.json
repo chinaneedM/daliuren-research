@@ -1,0 +1,450 @@
+{
+  "ghost": {
+    "甲": "申",
+    "乙": "酉",
+    "丙": "子",
+    "丁": "亥",
+    "戊": "寅",
+    "己": "卯",
+    "庚": "午",
+    "辛": "巳",
+    "壬": "辰戌",
+    "癸": "丑未"
+  },
+  "totals": {
+    "K": {
+      "stemghost": 187,
+      "stemlike": 129,
+      "stemtomb": 45,
+      "stemboth": 10,
+      "stemsameBoth": 5,
+      "stemdirect": 5,
+      "stemsameDirect": 1,
+      "branchghost": 138,
+      "branchlike": 100,
+      "branchtomb": 55,
+      "branchboth": 11,
+      "branchsameBoth": 9,
+      "branchdirect": 3,
+      "branchsameDirect": 3
+    },
+    "T": {
+      "stemghost": 168,
+      "stemlike": 125,
+      "stemtomb": 36,
+      "stemboth": 8,
+      "stemsameBoth": 7,
+      "stemdirect": 3,
+      "stemsameDirect": 3,
+      "branchghost": 128,
+      "branchlike": 95,
+      "branchtomb": 48,
+      "branchboth": 10,
+      "branchsameBoth": 9,
+      "branchdirect": 3,
+      "branchsameDirect": 3
+    },
+    "D": {
+      "stemghost": 194,
+      "stemlike": 132,
+      "stemtomb": 45,
+      "stemboth": 12,
+      "stemsameBoth": 7,
+      "stemdirect": 7,
+      "stemsameDirect": 3,
+      "branchghost": 142,
+      "branchlike": 103,
+      "branchtomb": 54,
+      "branchboth": 11,
+      "branchsameBoth": 9,
+      "branchdirect": 3,
+      "branchsameDirect": 3
+    },
+    "F": {
+      "stemghost": 193,
+      "stemlike": 131,
+      "stemtomb": 46,
+      "stemboth": 12,
+      "stemsameBoth": 7,
+      "stemdirect": 7,
+      "stemsameDirect": 3,
+      "branchghost": 139,
+      "branchlike": 101,
+      "branchtomb": 54,
+      "branchboth": 11,
+      "branchsameBoth": 9,
+      "branchdirect": 3,
+      "branchsameDirect": 3
+    },
+    "S": {
+      "stemghost": 195,
+      "stemlike": 133,
+      "stemtomb": 44,
+      "stemboth": 12,
+      "stemsameBoth": 7,
+      "stemdirect": 7,
+      "stemsameDirect": 3,
+      "branchghost": 144,
+      "branchlike": 106,
+      "branchtomb": 49,
+      "branchboth": 11,
+      "branchsameBoth": 9,
+      "branchdirect": 3,
+      "branchsameDirect": 3
+    },
+    "Y": {
+      "stemghost": 195,
+      "stemlike": 133,
+      "stemtomb": 44,
+      "stemboth": 12,
+      "stemsameBoth": 7,
+      "stemdirect": 7,
+      "stemsameDirect": 3,
+      "branchghost": 144,
+      "branchlike": 106,
+      "branchtomb": 49,
+      "branchboth": 11,
+      "branchsameBoth": 9,
+      "branchdirect": 3,
+      "branchsameDirect": 3
+    }
+  },
+  "rows": {
+    "甲子9": {
+      "up": "午戌辰申",
+      "triple": "辰申子",
+      "stem": {
+        "tomb": false,
+        "ghost": false,
+        "like": false,
+        "direct": false
+      },
+      "branch": {
+        "tomb": true,
+        "ghost": true,
+        "like": true,
+        "direct": true
+      }
+    },
+    "甲子11": {
+      "up": "辰午寅辰",
+      "triple": "辰午申",
+      "stem": {
+        "tomb": false,
+        "ghost": false,
+        "like": false,
+        "direct": true
+      },
+      "branch": {
+        "tomb": true,
+        "ghost": true,
+        "like": true,
+        "direct": false
+      }
+    },
+    "甲子12": {
+      "up": "卯辰丑寅",
+      "triple": "辰巳午",
+      "stem": {
+        "tomb": false,
+        "ghost": false,
+        "like": false,
+        "direct": false
+      },
+      "branch": {
+        "tomb": true,
+        "ghost": true,
+        "like": true,
+        "direct": false
+      }
+    },
+    "壬申8": {
+      "up": "辰酉丑午",
+      "triple": "辰酉寅",
+      "stem": {
+        "tomb": true,
+        "ghost": true,
+        "like": true,
+        "direct": true
+      },
+      "branch": {
+        "tomb": false,
+        "ghost": false,
+        "like": false,
+        "direct": false
+      }
+    },
+    "癸酉10": {
+      "up": "辰未子卯",
+      "triple": "辰未戌",
+      "stem": {
+        "tomb": true,
+        "ghost": true,
+        "like": false,
+        "direct": true
+      },
+      "branch": {
+        "tomb": false,
+        "ghost": false,
+        "like": false,
+        "direct": false
+      }
+    },
+    "乙亥1": {
+      "up": "辰辰亥亥",
+      "triple": "辰亥巳",
+      "stem": {
+        "tomb": false,
+        "ghost": false,
+        "like": false,
+        "direct": true
+      },
+      "branch": {
+        "tomb": true,
+        "ghost": true,
+        "like": false,
+        "direct": false
+      }
+    },
+    "丙子11": {
+      "up": "未酉寅辰",
+      "triple": "辰午申",
+      "stem": {
+        "tomb": false,
+        "ghost": false,
+        "like": false,
+        "direct": false
+      },
+      "branch": {
+        "tomb": true,
+        "ghost": true,
+        "like": true,
+        "direct": false
+      }
+    },
+    "壬午8": {
+      "up": "辰酉亥辰",
+      "triple": "辰酉寅",
+      "stem": {
+        "tomb": true,
+        "ghost": true,
+        "like": true,
+        "direct": true
+      },
+      "branch": {
+        "tomb": false,
+        "ghost": false,
+        "like": false,
+        "direct": false
+      }
+    },
+    "癸未10": {
+      "up": "辰未戌丑",
+      "triple": "辰未戌",
+      "stem": {
+        "tomb": true,
+        "ghost": true,
+        "like": false,
+        "direct": true
+      },
+      "branch": {
+        "tomb": true,
+        "ghost": false,
+        "like": false,
+        "direct": false
+      }
+    },
+    "戊子9": {
+      "up": "酉丑辰申",
+      "triple": "辰申子",
+      "stem": {
+        "tomb": true,
+        "ghost": false,
+        "like": false,
+        "direct": false
+      },
+      "branch": {
+        "tomb": true,
+        "ghost": true,
+        "like": true,
+        "direct": true
+      }
+    },
+    "戊子11": {
+      "up": "未酉寅辰",
+      "triple": "辰午申",
+      "stem": {
+        "tomb": true,
+        "ghost": false,
+        "like": false,
+        "direct": false
+      },
+      "branch": {
+        "tomb": true,
+        "ghost": true,
+        "like": true,
+        "direct": false
+      }
+    },
+    "庚子9": {
+      "up": "子辰辰申",
+      "triple": "辰申子",
+      "stem": {
+        "tomb": false,
+        "ghost": false,
+        "like": false,
+        "direct": false
+      },
+      "branch": {
+        "tomb": true,
+        "ghost": true,
+        "like": true,
+        "direct": true
+      }
+    },
+    "庚子11": {
+      "up": "戌子寅辰",
+      "triple": "辰午申",
+      "stem": {
+        "tomb": false,
+        "ghost": false,
+        "like": false,
+        "direct": false
+      },
+      "branch": {
+        "tomb": true,
+        "ghost": true,
+        "like": true,
+        "direct": false
+      }
+    },
+    "壬寅11": {
+      "up": "丑卯辰午",
+      "triple": "辰午申",
+      "stem": {
+        "tomb": true,
+        "ghost": true,
+        "like": true,
+        "direct": false
+      },
+      "branch": {
+        "tomb": false,
+        "ghost": false,
+        "like": false,
+        "direct": true
+      }
+    },
+    "壬寅12": {
+      "up": "子丑卯辰",
+      "triple": "辰巳午",
+      "stem": {
+        "tomb": true,
+        "ghost": true,
+        "like": true,
+        "direct": false
+      },
+      "branch": {
+        "tomb": false,
+        "ghost": false,
+        "like": false,
+        "direct": false
+      }
+    },
+    "癸卯12": {
+      "up": "寅卯辰巳",
+      "triple": "辰巳午",
+      "stem": {
+        "tomb": true,
+        "ghost": true,
+        "like": false,
+        "direct": false
+      },
+      "branch": {
+        "tomb": false,
+        "ghost": false,
+        "like": false,
+        "direct": true
+      }
+    },
+    "壬子11": {
+      "up": "丑卯寅辰",
+      "triple": "辰午申",
+      "stem": {
+        "tomb": true,
+        "ghost": true,
+        "like": true,
+        "direct": false
+      },
+      "branch": {
+        "tomb": true,
+        "ghost": true,
+        "like": true,
+        "direct": false
+      }
+    },
+    "癸丑10": {
+      "up": "辰未辰未",
+      "triple": "辰未戌",
+      "stem": {
+        "tomb": true,
+        "ghost": true,
+        "like": false,
+        "direct": true
+      },
+      "branch": {
+        "tomb": true,
+        "ghost": false,
+        "like": false,
+        "direct": true
+      }
+    },
+    "壬戌8": {
+      "up": "辰酉卯申",
+      "triple": "辰酉寅",
+      "stem": {
+        "tomb": true,
+        "ghost": true,
+        "like": true,
+        "direct": true
+      },
+      "branch": {
+        "tomb": true,
+        "ghost": false,
+        "like": false,
+        "direct": false
+      }
+    },
+    "壬戌10": {
+      "up": "寅巳丑辰",
+      "triple": "辰未戌",
+      "stem": {
+        "tomb": true,
+        "ghost": true,
+        "like": true,
+        "direct": false
+      },
+      "branch": {
+        "tomb": true,
+        "ghost": false,
+        "like": false,
+        "direct": false
+      }
+    },
+    "癸亥10": {
+      "up": "辰未寅巳",
+      "triple": "辰未戌",
+      "stem": {
+        "tomb": true,
+        "ghost": true,
+        "like": false,
+        "direct": true
+      },
+      "branch": {
+        "tomb": true,
+        "ghost": true,
+        "like": false,
+        "direct": false
+      }
+    }
+  }
+}
