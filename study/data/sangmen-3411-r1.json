@@ -1,0 +1,917 @@
+{
+  "months": [
+    {
+      "month": 1,
+      "f": "未",
+      "year": "巳"
+    },
+    {
+      "month": 2,
+      "f": "辰",
+      "year": "寅"
+    },
+    {
+      "month": 3,
+      "f": "丑",
+      "year": "亥"
+    },
+    {
+      "month": 4,
+      "f": "戌",
+      "year": "申"
+    },
+    {
+      "month": 5,
+      "f": "未",
+      "year": "巳"
+    },
+    {
+      "month": 6,
+      "f": "辰",
+      "year": "寅"
+    },
+    {
+      "month": 7,
+      "f": "丑",
+      "year": "亥"
+    },
+    {
+      "month": 8,
+      "f": "戌",
+      "year": "申"
+    },
+    {
+      "month": 9,
+      "f": "未",
+      "year": "巳"
+    },
+    {
+      "month": 10,
+      "f": "辰",
+      "year": "寅"
+    },
+    {
+      "month": 11,
+      "f": "丑",
+      "year": "亥"
+    },
+    {
+      "month": 12,
+      "f": "戌",
+      "year": "申"
+    }
+  ],
+  "totals": {
+    "K": {
+      "first": 639,
+      "direct": 291,
+      "tiger": 80,
+      "both": 46,
+      "bothStem": 25,
+      "bothBranch": 25
+    },
+    "T": {
+      "first": 561,
+      "direct": 255,
+      "tiger": 64,
+      "both": 31,
+      "bothStem": 10,
+      "bothBranch": 25
+    },
+    "D": {
+      "first": 636,
+      "direct": 294,
+      "tiger": 80,
+      "both": 46,
+      "bothStem": 25,
+      "bothBranch": 25
+    },
+    "F": {
+      "first": 657,
+      "direct": 324,
+      "tiger": 80,
+      "both": 48,
+      "bothStem": 25,
+      "bothBranch": 27
+    },
+    "S": {
+      "first": 621,
+      "direct": 291,
+      "tiger": 79,
+      "both": 45,
+      "bothStem": 25,
+      "bothBranch": 24
+    },
+    "Y": {
+      "first": 621,
+      "direct": 291,
+      "tiger": 79,
+      "both": 45,
+      "bothStem": 25,
+      "bothBranch": 24
+    }
+  },
+  "rows": {
+    "丙寅11": [
+      {
+        "upper": "未酉辰午",
+        "triple": "辰午申",
+        "on": "寅",
+        "hour": "申",
+        "month": 2,
+        "year": "寅",
+        "direct": true
+      },
+      {
+        "upper": "未酉辰午",
+        "triple": "辰午申",
+        "on": "寅",
+        "hour": "辰",
+        "month": 6,
+        "year": "寅",
+        "direct": true
+      }
+    ],
+    "丙寅12": [
+      {
+        "upper": "午未卯辰",
+        "triple": "辰巳午",
+        "on": "卯",
+        "hour": "巳",
+        "month": 6,
+        "year": "寅",
+        "direct": false
+      }
+    ],
+    "丁卯12": [
+      {
+        "upper": "申酉辰巳",
+        "triple": "辰巳午",
+        "on": "卯",
+        "hour": "巳",
+        "month": 6,
+        "year": "寅",
+        "direct": true
+      }
+    ],
+    "己巳3": [
+      {
+        "upper": "巳卯卯丑",
+        "triple": "丑亥酉",
+        "on": "卯",
+        "hour": "亥",
+        "month": 3,
+        "year": "亥",
+        "direct": false
+      }
+    ],
+    "壬申2": [
+      {
+        "upper": "戌酉未午",
+        "triple": "戌酉申",
+        "on": "亥",
+        "hour": "酉",
+        "month": 4,
+        "year": "申",
+        "direct": true
+      },
+      {
+        "upper": "戌酉未午",
+        "triple": "戌酉申",
+        "on": "亥",
+        "hour": "巳",
+        "month": 8,
+        "year": "申",
+        "direct": true
+      },
+      {
+        "upper": "戌酉未午",
+        "triple": "戌酉申",
+        "on": "亥",
+        "hour": "丑",
+        "month": 12,
+        "year": "申",
+        "direct": true
+      }
+    ],
+    "乙亥5": [
+      {
+        "upper": "子申未卯",
+        "triple": "未卯亥",
+        "on": "亥",
+        "hour": "卯",
+        "month": 1,
+        "year": "巳",
+        "direct": true
+      },
+      {
+        "upper": "子申未卯",
+        "triple": "未卯亥",
+        "on": "亥",
+        "hour": "未",
+        "month": 9,
+        "year": "巳",
+        "direct": true
+      }
+    ],
+    "乙亥12": [
+      {
+        "upper": "巳午子丑",
+        "triple": "丑寅卯",
+        "on": "子",
+        "hour": "子",
+        "month": 11,
+        "year": "亥",
+        "direct": false
+      }
+    ],
+    "丙子11": [
+      {
+        "upper": "未酉寅辰",
+        "triple": "辰午申",
+        "on": "寅",
+        "hour": "申",
+        "month": 2,
+        "year": "寅",
+        "direct": false
+      },
+      {
+        "upper": "未酉寅辰",
+        "triple": "辰午申",
+        "on": "寅",
+        "hour": "辰",
+        "month": 6,
+        "year": "寅",
+        "direct": false
+      }
+    ],
+    "己卯2": [
+      {
+        "upper": "午巳寅丑",
+        "triple": "丑子亥",
+        "on": "寅",
+        "hour": "戌",
+        "month": 3,
+        "year": "亥",
+        "direct": false
+      },
+      {
+        "upper": "午巳寅丑",
+        "triple": "丑子亥",
+        "on": "寅",
+        "hour": "寅",
+        "month": 11,
+        "year": "亥",
+        "direct": false
+      }
+    ],
+    "己卯5": [
+      {
+        "upper": "卯亥亥未",
+        "triple": "未卯亥",
+        "on": "亥",
+        "hour": "卯",
+        "month": 1,
+        "year": "巳",
+        "direct": false
+      },
+      {
+        "upper": "卯亥亥未",
+        "triple": "未卯亥",
+        "on": "亥",
+        "hour": "未",
+        "month": 9,
+        "year": "巳",
+        "direct": false
+      }
+    ],
+    "辛巳6": [
+      {
+        "upper": "巳子子未",
+        "triple": "未寅酉",
+        "on": "子",
+        "hour": "子",
+        "month": 5,
+        "year": "巳",
+        "direct": false
+      }
+    ],
+    "壬午2": [
+      {
+        "upper": "戌酉巳辰",
+        "triple": "戌酉申",
+        "on": "亥",
+        "hour": "酉",
+        "month": 4,
+        "year": "申",
+        "direct": true
+      },
+      {
+        "upper": "戌酉巳辰",
+        "triple": "戌酉申",
+        "on": "亥",
+        "hour": "巳",
+        "month": 8,
+        "year": "申",
+        "direct": true
+      },
+      {
+        "upper": "戌酉巳辰",
+        "triple": "戌酉申",
+        "on": "亥",
+        "hour": "丑",
+        "month": 12,
+        "year": "申",
+        "direct": true
+      }
+    ],
+    "壬午5": [
+      {
+        "upper": "未卯寅戌",
+        "triple": "戌午寅",
+        "on": "寅",
+        "hour": "申",
+        "month": 8,
+        "year": "申",
+        "direct": false
+      },
+      {
+        "upper": "未卯寅戌",
+        "triple": "戌午寅",
+        "on": "寅",
+        "hour": "辰",
+        "month": 12,
+        "year": "申",
+        "direct": false
+      }
+    ],
+    "癸未4": [
+      {
+        "upper": "戌未辰丑",
+        "triple": "戌未辰",
+        "on": "丑",
+        "hour": "未",
+        "month": 8,
+        "year": "申",
+        "direct": true
+      },
+      {
+        "upper": "戌未辰丑",
+        "triple": "戌未辰",
+        "on": "丑",
+        "hour": "卯",
+        "month": 12,
+        "year": "申",
+        "direct": true
+      }
+    ],
+    "乙酉3": [
+      {
+        "upper": "寅子未巳",
+        "triple": "未巳卯",
+        "on": "酉",
+        "hour": "巳",
+        "month": 9,
+        "year": "巳",
+        "direct": true
+      }
+    ],
+    "己丑1": [
+      {
+        "upper": "未未丑丑",
+        "triple": "丑戌未",
+        "on": "丑",
+        "hour": "酉",
+        "month": 3,
+        "year": "亥",
+        "direct": true
+      },
+      {
+        "upper": "未未丑丑",
+        "triple": "丑戌未",
+        "on": "丑",
+        "hour": "丑",
+        "month": 11,
+        "year": "亥",
+        "direct": true
+      }
+    ],
+    "辛卯5": [
+      {
+        "upper": "午寅亥未",
+        "triple": "未卯亥",
+        "on": "亥",
+        "hour": "亥",
+        "month": 5,
+        "year": "巳",
+        "direct": false
+      }
+    ],
+    "壬辰2": [
+      {
+        "upper": "戌酉卯寅",
+        "triple": "戌酉申",
+        "on": "亥",
+        "hour": "酉",
+        "month": 4,
+        "year": "申",
+        "direct": true
+      },
+      {
+        "upper": "戌酉卯寅",
+        "triple": "戌酉申",
+        "on": "亥",
+        "hour": "巳",
+        "month": 8,
+        "year": "申",
+        "direct": true
+      },
+      {
+        "upper": "戌酉卯寅",
+        "triple": "戌酉申",
+        "on": "亥",
+        "hour": "丑",
+        "month": 12,
+        "year": "申",
+        "direct": true
+      }
+    ],
+    "壬辰10": [
+      {
+        "upper": "寅巳未戌",
+        "triple": "戌丑辰",
+        "on": "未",
+        "hour": "丑",
+        "month": 8,
+        "year": "申",
+        "direct": false
+      },
+      {
+        "upper": "寅巳未戌",
+        "triple": "戌丑辰",
+        "on": "未",
+        "hour": "酉",
+        "month": 12,
+        "year": "申",
+        "direct": false
+      }
+    ],
+    "癸巳4": [
+      {
+        "upper": "戌未寅亥",
+        "triple": "戌未辰",
+        "on": "丑",
+        "hour": "未",
+        "month": 8,
+        "year": "申",
+        "direct": true
+      },
+      {
+        "upper": "戌未寅亥",
+        "triple": "戌未辰",
+        "on": "丑",
+        "hour": "卯",
+        "month": 12,
+        "year": "申",
+        "direct": true
+      }
+    ],
+    "己亥5": [
+      {
+        "upper": "卯亥未卯",
+        "triple": "未卯亥",
+        "on": "亥",
+        "hour": "卯",
+        "month": 1,
+        "year": "巳",
+        "direct": true
+      },
+      {
+        "upper": "卯亥未卯",
+        "triple": "未卯亥",
+        "on": "亥",
+        "hour": "未",
+        "month": 9,
+        "year": "巳",
+        "direct": true
+      }
+    ],
+    "己亥11": [
+      {
+        "upper": "酉亥丑卯",
+        "triple": "丑卯巳",
+        "on": "亥",
+        "hour": "亥",
+        "month": 11,
+        "year": "亥",
+        "direct": true
+      }
+    ],
+    "己亥12": [
+      {
+        "upper": "申酉子丑",
+        "triple": "丑寅卯",
+        "on": "子",
+        "hour": "子",
+        "month": 11,
+        "year": "亥",
+        "direct": false
+      }
+    ],
+    "壬寅3": [
+      {
+        "upper": "酉未子戌",
+        "triple": "戌申午",
+        "on": "子",
+        "hour": "午",
+        "month": 8,
+        "year": "申",
+        "direct": false
+      }
+    ],
+    "壬寅5": [
+      {
+        "upper": "未卯戌午",
+        "triple": "戌午寅",
+        "on": "寅",
+        "hour": "申",
+        "month": 8,
+        "year": "申",
+        "direct": true
+      },
+      {
+        "upper": "未卯戌午",
+        "triple": "戌午寅",
+        "on": "寅",
+        "hour": "辰",
+        "month": 12,
+        "year": "申",
+        "direct": true
+      }
+    ],
+    "癸卯4": [
+      {
+        "upper": "戌未子酉",
+        "triple": "戌未辰",
+        "on": "丑",
+        "hour": "未",
+        "month": 8,
+        "year": "申",
+        "direct": true
+      },
+      {
+        "upper": "戌未子酉",
+        "triple": "戌未辰",
+        "on": "丑",
+        "hour": "卯",
+        "month": 12,
+        "year": "申",
+        "direct": true
+      }
+    ],
+    "乙巳3": [
+      {
+        "upper": "寅子卯丑",
+        "triple": "丑亥酉",
+        "on": "卯",
+        "hour": "亥",
+        "month": 3,
+        "year": "亥",
+        "direct": false
+      }
+    ],
+    "乙巳12": [
+      {
+        "upper": "巳午午未",
+        "triple": "未申酉",
+        "on": "午",
+        "hour": "午",
+        "month": 5,
+        "year": "巳",
+        "direct": false
+      }
+    ],
+    "丙午8": [
+      {
+        "upper": "戌卯亥辰",
+        "triple": "辰酉寅",
+        "on": "亥",
+        "hour": "巳",
+        "month": 2,
+        "year": "寅",
+        "direct": false
+      },
+      {
+        "upper": "戌卯亥辰",
+        "triple": "辰酉寅",
+        "on": "亥",
+        "hour": "丑",
+        "month": 6,
+        "year": "寅",
+        "direct": false
+      },
+      {
+        "upper": "戌卯亥辰",
+        "triple": "辰酉寅",
+        "on": "亥",
+        "hour": "酉",
+        "month": 10,
+        "year": "寅",
+        "direct": false
+      }
+    ],
+    "己酉11": [
+      {
+        "upper": "酉亥亥丑",
+        "triple": "丑卯巳",
+        "on": "亥",
+        "hour": "亥",
+        "month": 11,
+        "year": "亥",
+        "direct": false
+      }
+    ],
+    "辛亥5": [
+      {
+        "upper": "午寅未卯",
+        "triple": "未卯亥",
+        "on": "亥",
+        "hour": "亥",
+        "month": 5,
+        "year": "巳",
+        "direct": true
+      }
+    ],
+    "辛亥9": [
+      {
+        "upper": "寅午卯未",
+        "triple": "未亥卯",
+        "on": "卯",
+        "hour": "亥",
+        "month": 9,
+        "year": "巳",
+        "direct": false
+      }
+    ],
+    "辛亥11": [
+      {
+        "upper": "子寅丑卯",
+        "triple": "丑卯巳",
+        "on": "亥",
+        "hour": "未",
+        "month": 3,
+        "year": "亥",
+        "direct": true
+      },
+      {
+        "upper": "子寅丑卯",
+        "triple": "丑卯巳",
+        "on": "亥",
+        "hour": "卯",
+        "month": 7,
+        "year": "亥",
+        "direct": true
+      }
+    ],
+    "壬子2": [
+      {
+        "upper": "戌酉亥戌",
+        "triple": "戌酉申",
+        "on": "亥",
+        "hour": "酉",
+        "month": 4,
+        "year": "申",
+        "direct": true
+      },
+      {
+        "upper": "戌酉亥戌",
+        "triple": "戌酉申",
+        "on": "亥",
+        "hour": "巳",
+        "month": 8,
+        "year": "申",
+        "direct": true
+      },
+      {
+        "upper": "戌酉亥戌",
+        "triple": "戌酉申",
+        "on": "亥",
+        "hour": "丑",
+        "month": 12,
+        "year": "申",
+        "direct": true
+      }
+    ],
+    "壬子3": [
+      {
+        "upper": "酉未戌申",
+        "triple": "戌申午",
+        "on": "子",
+        "hour": "午",
+        "month": 8,
+        "year": "申",
+        "direct": true
+      }
+    ],
+    "癸丑4": [
+      {
+        "upper": "戌未戌未",
+        "triple": "戌未辰",
+        "on": "丑",
+        "hour": "未",
+        "month": 8,
+        "year": "申",
+        "direct": true
+      },
+      {
+        "upper": "戌未戌未",
+        "triple": "戌未辰",
+        "on": "丑",
+        "hour": "卯",
+        "month": 12,
+        "year": "申",
+        "direct": true
+      }
+    ],
+    "乙卯2": [
+      {
+        "upper": "卯寅寅丑",
+        "triple": "丑子亥",
+        "on": "寅",
+        "hour": "戌",
+        "month": 3,
+        "year": "亥",
+        "direct": false
+      },
+      {
+        "upper": "卯寅寅丑",
+        "triple": "丑子亥",
+        "on": "寅",
+        "hour": "寅",
+        "month": 11,
+        "year": "亥",
+        "direct": false
+      }
+    ],
+    "乙卯5": [
+      {
+        "upper": "子申亥未",
+        "triple": "未卯亥",
+        "on": "亥",
+        "hour": "卯",
+        "month": 1,
+        "year": "巳",
+        "direct": false
+      },
+      {
+        "upper": "子申亥未",
+        "triple": "未卯亥",
+        "on": "亥",
+        "hour": "未",
+        "month": 9,
+        "year": "巳",
+        "direct": false
+      }
+    ],
+    "己未1": [
+      {
+        "upper": "未未未未",
+        "triple": "未丑戌",
+        "on": "未",
+        "hour": "未",
+        "month": 5,
+        "year": "巳",
+        "direct": true
+      },
+      {
+        "upper": "未未未未",
+        "triple": "未丑戌",
+        "on": "未",
+        "hour": "卯",
+        "month": 9,
+        "year": "巳",
+        "direct": true
+      }
+    ],
+    "己未3": [
+      {
+        "upper": "巳卯巳卯",
+        "triple": "丑巳巳",
+        "on": "卯",
+        "hour": "亥",
+        "month": 3,
+        "year": "亥",
+        "direct": false
+      }
+    ],
+    "己未12": [
+      {
+        "upper": "申酉申酉",
+        "triple": "未申申",
+        "on": "午",
+        "hour": "午",
+        "month": 5,
+        "year": "巳",
+        "direct": false
+      }
+    ],
+    "辛酉8": [
+      {
+        "upper": "卯申寅未",
+        "triple": "未子巳",
+        "on": "寅",
+        "hour": "寅",
+        "month": 5,
+        "year": "巳",
+        "direct": false
+      },
+      {
+        "upper": "卯申寅未",
+        "triple": "未子巳",
+        "on": "寅",
+        "hour": "戌",
+        "month": 9,
+        "year": "巳",
+        "direct": false
+      }
+    ],
+    "辛酉11": [
+      {
+        "upper": "子寅亥丑",
+        "triple": "丑卯巳",
+        "on": "亥",
+        "hour": "未",
+        "month": 3,
+        "year": "亥",
+        "direct": false
+      },
+      {
+        "upper": "子寅亥丑",
+        "triple": "丑卯巳",
+        "on": "亥",
+        "hour": "卯",
+        "month": 7,
+        "year": "亥",
+        "direct": false
+      }
+    ],
+    "壬戌2": [
+      {
+        "upper": "戌酉酉申",
+        "triple": "戌酉申",
+        "on": "亥",
+        "hour": "酉",
+        "month": 4,
+        "year": "申",
+        "direct": true
+      },
+      {
+        "upper": "戌酉酉申",
+        "triple": "戌酉申",
+        "on": "亥",
+        "hour": "巳",
+        "month": 8,
+        "year": "申",
+        "direct": true
+      },
+      {
+        "upper": "戌酉酉申",
+        "triple": "戌酉申",
+        "on": "亥",
+        "hour": "丑",
+        "month": 12,
+        "year": "申",
+        "direct": true
+      }
+    ],
+    "癸亥2": [
+      {
+        "upper": "子亥戌酉",
+        "triple": "戌酉申",
+        "on": "亥",
+        "hour": "酉",
+        "month": 4,
+        "year": "申",
+        "direct": true
+      },
+      {
+        "upper": "子亥戌酉",
+        "triple": "戌酉申",
+        "on": "亥",
+        "hour": "巳",
+        "month": 8,
+        "year": "申",
+        "direct": true
+      },
+      {
+        "upper": "子亥戌酉",
+        "triple": "戌酉申",
+        "on": "亥",
+        "hour": "丑",
+        "month": 12,
+        "year": "申",
+        "direct": true
+      }
+    ]
+  }
+}
