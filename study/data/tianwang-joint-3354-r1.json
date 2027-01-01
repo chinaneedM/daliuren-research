@@ -1,0 +1,908 @@
+{
+  "counts": {
+    "K": {
+      "notFull": 20,
+      "noFirst": 16,
+      "daysPlates": 187,
+      "both": 492,
+      "equal": 187,
+      "sameGeneral": 26,
+      "last": 150,
+      "mid": 84,
+      "either": 206
+    },
+    "T": {
+      "notFull": 88,
+      "noFirst": 79,
+      "daysPlates": 168,
+      "both": 432,
+      "equal": 168,
+      "sameGeneral": 22,
+      "last": 134,
+      "mid": 72,
+      "either": 190
+    },
+    "D": {
+      "notFull": 10,
+      "noFirst": 10,
+      "daysPlates": 194,
+      "both": 510,
+      "equal": 194,
+      "sameGeneral": 26,
+      "last": 158,
+      "mid": 84,
+      "either": 214
+    },
+    "F": {
+      "daysPlates": 193,
+      "both": 506,
+      "equal": 193,
+      "sameGeneral": 26,
+      "last": 156,
+      "mid": 84,
+      "either": 212,
+      "notFull": 9,
+      "noFirst": 9
+    },
+    "S": {
+      "daysPlates": 195,
+      "both": 510,
+      "equal": 195,
+      "sameGeneral": 26,
+      "last": 160,
+      "mid": 84,
+      "either": 216
+    },
+    "Y": {
+      "daysPlates": 195,
+      "both": 510,
+      "equal": 195,
+      "sameGeneral": 26,
+      "last": 158,
+      "mid": 84,
+      "either": 214
+    }
+  },
+  "byStem": {
+    "K": {
+      "甲": {
+        "daysPlates": 13,
+        "both": 26,
+        "equal": 13,
+        "sameGeneral": 0,
+        "last": 2,
+        "mid": 8,
+        "either": 8
+      },
+      "乙": {
+        "daysPlates": 14,
+        "both": 28,
+        "equal": 14,
+        "sameGeneral": 2,
+        "last": 8,
+        "mid": 2,
+        "either": 10
+      },
+      "丙": {
+        "daysPlates": 13,
+        "both": 26,
+        "equal": 13,
+        "sameGeneral": 0,
+        "last": 14,
+        "mid": 8,
+        "either": 22
+      },
+      "丁": {
+        "daysPlates": 15,
+        "both": 30,
+        "equal": 15,
+        "sameGeneral": 1,
+        "last": 24,
+        "mid": 12,
+        "either": 26
+      },
+      "戊": {
+        "daysPlates": 20,
+        "both": 40,
+        "equal": 20,
+        "sameGeneral": 0,
+        "last": 16,
+        "mid": 6,
+        "either": 22
+      },
+      "己": {
+        "daysPlates": 15,
+        "both": 30,
+        "equal": 15,
+        "sameGeneral": 1,
+        "last": 6,
+        "mid": 4,
+        "either": 10
+      },
+      "庚": {
+        "daysPlates": 18,
+        "both": 36,
+        "equal": 18,
+        "sameGeneral": 1,
+        "last": 14,
+        "mid": 0,
+        "either": 14
+      },
+      "辛": {
+        "daysPlates": 20,
+        "both": 40,
+        "equal": 20,
+        "sameGeneral": 3,
+        "last": 6,
+        "mid": 4,
+        "either": 10
+      },
+      "壬": {
+        "daysPlates": 26,
+        "both": 104,
+        "equal": 26,
+        "sameGeneral": 2,
+        "last": 48,
+        "mid": 20,
+        "either": 56
+      },
+      "癸": {
+        "daysPlates": 33,
+        "both": 132,
+        "equal": 33,
+        "sameGeneral": 16,
+        "last": 12,
+        "mid": 20,
+        "either": 28
+      }
+    },
+    "T": {
+      "甲": {
+        "daysPlates": 13,
+        "both": 26,
+        "equal": 13,
+        "sameGeneral": 0,
+        "last": 2,
+        "mid": 8,
+        "either": 8
+      },
+      "乙": {
+        "daysPlates": 14,
+        "both": 28,
+        "equal": 14,
+        "sameGeneral": 2,
+        "last": 8,
+        "mid": 2,
+        "either": 10
+      },
+      "丙": {
+        "daysPlates": 13,
+        "both": 26,
+        "equal": 13,
+        "sameGeneral": 0,
+        "last": 14,
+        "mid": 8,
+        "either": 22
+      },
+      "丁": {
+        "daysPlates": 16,
+        "both": 32,
+        "equal": 16,
+        "sameGeneral": 1,
+        "last": 24,
+        "mid": 12,
+        "either": 26
+      },
+      "戊": {
+        "daysPlates": 18,
+        "both": 36,
+        "equal": 18,
+        "sameGeneral": 0,
+        "last": 16,
+        "mid": 6,
+        "either": 22
+      },
+      "己": {
+        "daysPlates": 15,
+        "both": 30,
+        "equal": 15,
+        "sameGeneral": 1,
+        "last": 6,
+        "mid": 4,
+        "either": 10
+      },
+      "庚": {
+        "daysPlates": 12,
+        "both": 24,
+        "equal": 12,
+        "sameGeneral": 1,
+        "last": 2,
+        "mid": 0,
+        "either": 2
+      },
+      "辛": {
+        "daysPlates": 19,
+        "both": 38,
+        "equal": 19,
+        "sameGeneral": 3,
+        "last": 6,
+        "mid": 4,
+        "either": 10
+      },
+      "壬": {
+        "daysPlates": 20,
+        "both": 80,
+        "equal": 20,
+        "sameGeneral": 2,
+        "last": 44,
+        "mid": 8,
+        "either": 52
+      },
+      "癸": {
+        "daysPlates": 28,
+        "both": 112,
+        "equal": 28,
+        "sameGeneral": 12,
+        "last": 12,
+        "mid": 20,
+        "either": 28
+      }
+    },
+    "D": {
+      "甲": {
+        "daysPlates": 13,
+        "both": 26,
+        "equal": 13,
+        "sameGeneral": 0,
+        "last": 2,
+        "mid": 8,
+        "either": 8
+      },
+      "乙": {
+        "daysPlates": 14,
+        "both": 28,
+        "equal": 14,
+        "sameGeneral": 2,
+        "last": 8,
+        "mid": 2,
+        "either": 10
+      },
+      "丙": {
+        "daysPlates": 16,
+        "both": 32,
+        "equal": 16,
+        "sameGeneral": 0,
+        "last": 14,
+        "mid": 8,
+        "either": 22
+      },
+      "丁": {
+        "daysPlates": 16,
+        "both": 32,
+        "equal": 16,
+        "sameGeneral": 1,
+        "last": 24,
+        "mid": 12,
+        "either": 26
+      },
+      "戊": {
+        "daysPlates": 22,
+        "both": 44,
+        "equal": 22,
+        "sameGeneral": 0,
+        "last": 16,
+        "mid": 6,
+        "either": 22
+      },
+      "己": {
+        "daysPlates": 15,
+        "both": 30,
+        "equal": 15,
+        "sameGeneral": 1,
+        "last": 6,
+        "mid": 4,
+        "either": 10
+      },
+      "庚": {
+        "daysPlates": 17,
+        "both": 34,
+        "equal": 17,
+        "sameGeneral": 1,
+        "last": 14,
+        "mid": 0,
+        "either": 14
+      },
+      "辛": {
+        "daysPlates": 20,
+        "both": 40,
+        "equal": 20,
+        "sameGeneral": 3,
+        "last": 6,
+        "mid": 4,
+        "either": 10
+      },
+      "壬": {
+        "daysPlates": 28,
+        "both": 112,
+        "equal": 28,
+        "sameGeneral": 2,
+        "last": 56,
+        "mid": 20,
+        "either": 64
+      },
+      "癸": {
+        "daysPlates": 33,
+        "both": 132,
+        "equal": 33,
+        "sameGeneral": 16,
+        "last": 12,
+        "mid": 20,
+        "either": 28
+      }
+    },
+    "F": {
+      "甲": {
+        "daysPlates": 13,
+        "both": 26,
+        "equal": 13,
+        "sameGeneral": 0,
+        "last": 2,
+        "mid": 8,
+        "either": 8
+      },
+      "乙": {
+        "daysPlates": 14,
+        "both": 28,
+        "equal": 14,
+        "sameGeneral": 2,
+        "last": 8,
+        "mid": 2,
+        "either": 10
+      },
+      "丙": {
+        "daysPlates": 16,
+        "both": 32,
+        "equal": 16,
+        "sameGeneral": 0,
+        "last": 14,
+        "mid": 8,
+        "either": 22
+      },
+      "丁": {
+        "daysPlates": 15,
+        "both": 30,
+        "equal": 15,
+        "sameGeneral": 1,
+        "last": 22,
+        "mid": 12,
+        "either": 24
+      },
+      "戊": {
+        "daysPlates": 22,
+        "both": 44,
+        "equal": 22,
+        "sameGeneral": 0,
+        "last": 16,
+        "mid": 6,
+        "either": 22
+      },
+      "己": {
+        "daysPlates": 15,
+        "both": 30,
+        "equal": 15,
+        "sameGeneral": 1,
+        "last": 6,
+        "mid": 4,
+        "either": 10
+      },
+      "庚": {
+        "daysPlates": 18,
+        "both": 36,
+        "equal": 18,
+        "sameGeneral": 1,
+        "last": 14,
+        "mid": 0,
+        "either": 14
+      },
+      "辛": {
+        "daysPlates": 20,
+        "both": 40,
+        "equal": 20,
+        "sameGeneral": 3,
+        "last": 6,
+        "mid": 4,
+        "either": 10
+      },
+      "壬": {
+        "daysPlates": 28,
+        "both": 112,
+        "equal": 28,
+        "sameGeneral": 2,
+        "last": 56,
+        "mid": 20,
+        "either": 64
+      },
+      "癸": {
+        "daysPlates": 32,
+        "both": 128,
+        "equal": 32,
+        "sameGeneral": 16,
+        "last": 12,
+        "mid": 20,
+        "either": 28
+      }
+    },
+    "S": {
+      "甲": {
+        "daysPlates": 13,
+        "both": 26,
+        "equal": 13,
+        "sameGeneral": 0,
+        "last": 2,
+        "mid": 8,
+        "either": 8
+      },
+      "乙": {
+        "daysPlates": 14,
+        "both": 28,
+        "equal": 14,
+        "sameGeneral": 2,
+        "last": 8,
+        "mid": 2,
+        "either": 10
+      },
+      "丙": {
+        "daysPlates": 16,
+        "both": 32,
+        "equal": 16,
+        "sameGeneral": 0,
+        "last": 14,
+        "mid": 8,
+        "either": 22
+      },
+      "丁": {
+        "daysPlates": 17,
+        "both": 34,
+        "equal": 17,
+        "sameGeneral": 1,
+        "last": 26,
+        "mid": 12,
+        "either": 28
+      },
+      "戊": {
+        "daysPlates": 22,
+        "both": 44,
+        "equal": 22,
+        "sameGeneral": 0,
+        "last": 16,
+        "mid": 6,
+        "either": 22
+      },
+      "己": {
+        "daysPlates": 17,
+        "both": 34,
+        "equal": 17,
+        "sameGeneral": 1,
+        "last": 6,
+        "mid": 4,
+        "either": 10
+      },
+      "庚": {
+        "daysPlates": 16,
+        "both": 32,
+        "equal": 16,
+        "sameGeneral": 1,
+        "last": 14,
+        "mid": 0,
+        "either": 14
+      },
+      "辛": {
+        "daysPlates": 20,
+        "both": 40,
+        "equal": 20,
+        "sameGeneral": 3,
+        "last": 6,
+        "mid": 4,
+        "either": 10
+      },
+      "壬": {
+        "daysPlates": 28,
+        "both": 112,
+        "equal": 28,
+        "sameGeneral": 2,
+        "last": 56,
+        "mid": 20,
+        "either": 64
+      },
+      "癸": {
+        "daysPlates": 32,
+        "both": 128,
+        "equal": 32,
+        "sameGeneral": 16,
+        "last": 12,
+        "mid": 20,
+        "either": 28
+      }
+    },
+    "Y": {
+      "甲": {
+        "daysPlates": 13,
+        "both": 26,
+        "equal": 13,
+        "sameGeneral": 0,
+        "last": 2,
+        "mid": 8,
+        "either": 8
+      },
+      "乙": {
+        "daysPlates": 14,
+        "both": 28,
+        "equal": 14,
+        "sameGeneral": 2,
+        "last": 8,
+        "mid": 2,
+        "either": 10
+      },
+      "丙": {
+        "daysPlates": 16,
+        "both": 32,
+        "equal": 16,
+        "sameGeneral": 0,
+        "last": 14,
+        "mid": 8,
+        "either": 22
+      },
+      "丁": {
+        "daysPlates": 17,
+        "both": 34,
+        "equal": 17,
+        "sameGeneral": 1,
+        "last": 24,
+        "mid": 12,
+        "either": 26
+      },
+      "戊": {
+        "daysPlates": 22,
+        "both": 44,
+        "equal": 22,
+        "sameGeneral": 0,
+        "last": 16,
+        "mid": 6,
+        "either": 22
+      },
+      "己": {
+        "daysPlates": 17,
+        "both": 34,
+        "equal": 17,
+        "sameGeneral": 1,
+        "last": 6,
+        "mid": 4,
+        "either": 10
+      },
+      "庚": {
+        "daysPlates": 16,
+        "both": 32,
+        "equal": 16,
+        "sameGeneral": 1,
+        "last": 14,
+        "mid": 0,
+        "either": 14
+      },
+      "辛": {
+        "daysPlates": 20,
+        "both": 40,
+        "equal": 20,
+        "sameGeneral": 3,
+        "last": 6,
+        "mid": 4,
+        "either": 10
+      },
+      "壬": {
+        "daysPlates": 28,
+        "both": 112,
+        "equal": 28,
+        "sameGeneral": 2,
+        "last": 56,
+        "mid": 20,
+        "either": 64
+      },
+      "癸": {
+        "daysPlates": 32,
+        "both": 128,
+        "equal": 32,
+        "sameGeneral": 16,
+        "last": 12,
+        "mid": 20,
+        "either": 28
+      }
+    }
+  },
+  "differences": {
+    "丁卯3": {
+      "readings": {
+        "K": "亥",
+        "T": "亥",
+        "D": "亥",
+        "F": "",
+        "S": "亥",
+        "Y": "亥"
+      },
+      "hours": "子亥",
+      "changesClass": true
+    },
+    "丁卯9": {
+      "readings": {
+        "K": "",
+        "T": "",
+        "D": "",
+        "S": "亥",
+        "Y": "亥"
+      },
+      "hours": "子亥",
+      "changesClass": true
+    },
+    "庚午3": {
+      "readings": {
+        "K": "午",
+        "T": "午",
+        "D": "午",
+        "F": "午",
+        "S": "",
+        "Y": ""
+      },
+      "hours": "巳午",
+      "changesClass": true
+    },
+    "庚辰3": {
+      "readings": {
+        "K": "午",
+        "T": "午",
+        "D": "午",
+        "F": "午",
+        "S": "",
+        "Y": ""
+      },
+      "hours": "巳午",
+      "changesClass": true
+    },
+    "辛巳11": {
+      "readings": {
+        "K": "",
+        "D": "",
+        "F": "巳",
+        "S": "",
+        "Y": ""
+      },
+      "hours": "巳午",
+      "changesClass": true
+    },
+    "己丑5": {
+      "readings": {
+        "K": "",
+        "T": "",
+        "D": "",
+        "F": "",
+        "S": "卯",
+        "Y": "卯"
+      },
+      "hours": "寅卯",
+      "changesClass": true
+    },
+    "辛卯11": {
+      "readings": {
+        "K": "巳",
+        "D": "巳",
+        "F": "",
+        "S": "巳",
+        "Y": "巳"
+      },
+      "hours": "巳午",
+      "changesClass": true
+    },
+    "戊戌9": {
+      "readings": {
+        "K": "",
+        "T": "寅",
+        "D": "寅",
+        "F": "寅",
+        "S": "寅",
+        "Y": "寅"
+      },
+      "hours": "寅卯",
+      "changesClass": true
+    },
+    "癸卯3": {
+      "readings": {
+        "K": "丑",
+        "T": "丑",
+        "D": "丑",
+        "F": "丑",
+        "S": "",
+        "Y": ""
+      },
+      "hours": "丑辰未戌",
+      "changesClass": true
+    },
+    "己酉5": {
+      "readings": {
+        "K": "",
+        "T": "",
+        "D": "",
+        "F": "",
+        "S": "卯",
+        "Y": "卯"
+      },
+      "hours": "寅卯",
+      "changesClass": true
+    },
+    "庚戌2": {
+      "readings": {
+        "K": "午",
+        "T": "午",
+        "D": "",
+        "F": "午",
+        "S": "午",
+        "Y": "午"
+      },
+      "hours": "巳午",
+      "changesClass": true
+    },
+    "戊午9": {
+      "readings": {
+        "K": "",
+        "T": "寅",
+        "D": "寅",
+        "F": "寅",
+        "S": "寅",
+        "Y": "寅"
+      },
+      "hours": "寅卯",
+      "changesClass": true
+    }
+  },
+  "rescue": {
+    "丁酉9": {
+      "triples": {
+        "K": "亥卯未",
+        "T": "亥卯未",
+        "D": "亥卯未",
+        "F": "亥卯未",
+        "S": "亥卯未",
+        "Y": "亥卯午"
+      },
+      "checks": {
+        "K": true,
+        "T": true,
+        "D": true,
+        "F": true,
+        "S": true,
+        "Y": false
+      },
+      "hours": "子亥"
+    }
+  },
+  "tiers": {
+    "K": {
+      "season": {
+        "囚旺": 136,
+        "休相": 102,
+        "相囚": 101,
+        "旺死": 50,
+        "死休": 103
+      },
+      "earth": {
+        "囚旺": 112,
+        "相囚": 83,
+        "休相": 86,
+        "死休": 87,
+        "旺死": 124
+      }
+    },
+    "T": {
+      "season": {
+        "囚旺": 120,
+        "休相": 95,
+        "相囚": 82,
+        "旺死": 48,
+        "死休": 87
+      },
+      "earth": {
+        "囚旺": 106,
+        "相囚": 67,
+        "休相": 74,
+        "死休": 75,
+        "旺死": 110
+      }
+    },
+    "D": {
+      "season": {
+        "囚旺": 139,
+        "休相": 111,
+        "相囚": 104,
+        "旺死": 51,
+        "死休": 105
+      },
+      "earth": {
+        "囚旺": 115,
+        "相囚": 83,
+        "休相": 88,
+        "死休": 91,
+        "旺死": 133
+      }
+    },
+    "F": {
+      "season": {
+        "囚旺": 140,
+        "休相": 108,
+        "相囚": 103,
+        "旺死": 51,
+        "死休": 104
+      },
+      "earth": {
+        "囚旺": 117,
+        "相囚": 83,
+        "休相": 87,
+        "死休": 90,
+        "旺死": 129
+      }
+    },
+    "S": {
+      "season": {
+        "囚旺": 136,
+        "休相": 110,
+        "相囚": 105,
+        "旺死": 55,
+        "死休": 104
+      },
+      "earth": {
+        "囚旺": 114,
+        "相囚": 83,
+        "休相": 85,
+        "死休": 91,
+        "旺死": 137
+      }
+    },
+    "Y": {
+      "season": {
+        "囚旺": 136,
+        "休相": 110,
+        "相囚": 105,
+        "旺死": 55,
+        "死休": 104
+      },
+      "earth": {
+        "囚旺": 114,
+        "相囚": 83,
+        "休相": 85,
+        "死休": 91,
+        "旺死": 137
+      }
+    }
+  },
+  "overlap": {
+    "K": {
+      "earth": 49,
+      "season": 51
+    },
+    "T": {
+      "earth": 53,
+      "season": 48
+    },
+    "D": {
+      "earth": 57,
+      "season": 53
+    },
+    "F": {
+      "earth": 57,
+      "season": 53
+    },
+    "S": {
+      "earth": 58,
+      "season": 55
+    },
+    "Y": {
+      "earth": 57,
+      "season": 53
+    }
+  }
+}

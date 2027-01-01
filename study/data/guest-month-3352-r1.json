@@ -1,0 +1,458 @@
+{
+  "乙酉4": {
+    "w": "丑戌未",
+    "up": "丑戌午卯",
+    "locations": {
+      "子": {
+        "seat": "卯",
+        "inUp": false,
+        "inTriple": false,
+        "initial": false,
+        "atHour": false,
+        "overHour": false
+      },
+      "丑": {
+        "seat": "辰",
+        "inUp": true,
+        "inTriple": true,
+        "initial": true,
+        "atHour": false,
+        "overHour": false
+      },
+      "寅": {
+        "seat": "巳",
+        "inUp": false,
+        "inTriple": false,
+        "initial": false,
+        "atHour": false,
+        "overHour": false
+      },
+      "卯": {
+        "seat": "午",
+        "inUp": true,
+        "inTriple": false,
+        "initial": false,
+        "atHour": false,
+        "overHour": false
+      },
+      "辰": {
+        "seat": "未",
+        "inUp": false,
+        "inTriple": false,
+        "initial": false,
+        "atHour": false,
+        "overHour": false
+      },
+      "巳": {
+        "seat": "申",
+        "inUp": false,
+        "inTriple": false,
+        "initial": false,
+        "atHour": false,
+        "overHour": false
+      },
+      "午": {
+        "seat": "酉",
+        "inUp": true,
+        "inTriple": false,
+        "initial": false,
+        "atHour": false,
+        "overHour": true
+      },
+      "未": {
+        "seat": "戌",
+        "inUp": false,
+        "inTriple": true,
+        "initial": false,
+        "atHour": false,
+        "overHour": false
+      },
+      "申": {
+        "seat": "亥",
+        "inUp": false,
+        "inTriple": false,
+        "initial": false,
+        "atHour": false,
+        "overHour": false
+      },
+      "酉": {
+        "seat": "子",
+        "inUp": false,
+        "inTriple": false,
+        "initial": false,
+        "atHour": true,
+        "overHour": false
+      },
+      "戌": {
+        "seat": "丑",
+        "inUp": true,
+        "inTriple": true,
+        "initial": false,
+        "atHour": false,
+        "overHour": false
+      },
+      "亥": {
+        "seat": "寅",
+        "inUp": false,
+        "inTriple": false,
+        "initial": false,
+        "atHour": false,
+        "overHour": false
+      }
+    },
+    "readings": {
+      "A": [
+        {
+          "triple": "蛇阴白",
+          "up": "蛇阴空六",
+          "dragon": "巳",
+          "below": "申",
+          "onMetalTomb": false,
+          "aboveMetalTomb": false
+        },
+        {
+          "triple": "青朱后",
+          "up": "青朱阴白",
+          "dragon": "丑",
+          "below": "辰",
+          "onMetalTomb": true,
+          "aboveMetalTomb": false
+        }
+      ],
+      "B": [
+        {
+          "triple": "蛇阴白",
+          "up": "蛇阴空六",
+          "dragon": "巳",
+          "below": "申",
+          "onMetalTomb": false,
+          "aboveMetalTomb": false
+        },
+        {
+          "triple": "青朱后",
+          "up": "青朱阴白",
+          "dragon": "丑",
+          "below": "辰",
+          "onMetalTomb": true,
+          "aboveMetalTomb": false
+        }
+      ],
+      "C": [
+        {
+          "triple": "青朱后",
+          "up": "青朱阴白",
+          "dragon": "丑",
+          "below": "辰",
+          "onMetalTomb": true,
+          "aboveMetalTomb": false
+        },
+        {
+          "triple": "蛇阴白",
+          "up": "蛇阴空六",
+          "dragon": "巳",
+          "below": "申",
+          "onMetalTomb": false,
+          "aboveMetalTomb": false
+        }
+      ]
+    },
+    "states": {
+      "春": {
+        "申": "囚",
+        "酉": "囚",
+        "辰": "死",
+        "丑": "死"
+      },
+      "夏": {
+        "申": "死",
+        "酉": "死",
+        "辰": "相",
+        "丑": "相"
+      },
+      "秋": {
+        "申": "旺",
+        "酉": "旺",
+        "辰": "休",
+        "丑": "休"
+      },
+      "冬": {
+        "申": "休",
+        "酉": "休",
+        "辰": "囚",
+        "丑": "囚"
+      },
+      "土": {
+        "申": "相",
+        "酉": "相",
+        "辰": "旺",
+        "丑": "旺"
+      }
+    },
+    "markers": {
+      "六月": {
+        "劫": {
+          "seat": "亥",
+          "inUp": false,
+          "inTriple": false,
+          "initial": false,
+          "atHour": false,
+          "overHour": false
+        },
+        "灾": {
+          "seat": "子",
+          "inUp": false,
+          "inTriple": false,
+          "initial": false,
+          "atHour": true,
+          "overHour": false
+        }
+      },
+      "十一月": {
+        "劫": {
+          "seat": "申",
+          "inUp": false,
+          "inTriple": false,
+          "initial": false,
+          "atHour": false,
+          "overHour": false
+        },
+        "灾": {
+          "seat": "酉",
+          "inUp": true,
+          "inTriple": false,
+          "initial": false,
+          "atHour": false,
+          "overHour": true
+        }
+      }
+    }
+  },
+  "乙酉9": {
+    "w": "申子辰",
+    "up": "申子丑巳",
+    "locations": {
+      "子": {
+        "seat": "申",
+        "inUp": true,
+        "inTriple": true,
+        "initial": false,
+        "atHour": false,
+        "overHour": false
+      },
+      "丑": {
+        "seat": "酉",
+        "inUp": true,
+        "inTriple": false,
+        "initial": false,
+        "atHour": false,
+        "overHour": true
+      },
+      "寅": {
+        "seat": "戌",
+        "inUp": false,
+        "inTriple": false,
+        "initial": false,
+        "atHour": false,
+        "overHour": false
+      },
+      "卯": {
+        "seat": "亥",
+        "inUp": false,
+        "inTriple": false,
+        "initial": false,
+        "atHour": false,
+        "overHour": false
+      },
+      "辰": {
+        "seat": "子",
+        "inUp": false,
+        "inTriple": true,
+        "initial": false,
+        "atHour": false,
+        "overHour": false
+      },
+      "巳": {
+        "seat": "丑",
+        "inUp": true,
+        "inTriple": false,
+        "initial": false,
+        "atHour": false,
+        "overHour": false
+      },
+      "午": {
+        "seat": "寅",
+        "inUp": false,
+        "inTriple": false,
+        "initial": false,
+        "atHour": false,
+        "overHour": false
+      },
+      "未": {
+        "seat": "卯",
+        "inUp": false,
+        "inTriple": false,
+        "initial": false,
+        "atHour": false,
+        "overHour": false
+      },
+      "申": {
+        "seat": "辰",
+        "inUp": true,
+        "inTriple": true,
+        "initial": true,
+        "atHour": false,
+        "overHour": false
+      },
+      "酉": {
+        "seat": "巳",
+        "inUp": false,
+        "inTriple": false,
+        "initial": false,
+        "atHour": true,
+        "overHour": false
+      },
+      "戌": {
+        "seat": "午",
+        "inUp": false,
+        "inTriple": false,
+        "initial": false,
+        "atHour": false,
+        "overHour": false
+      },
+      "亥": {
+        "seat": "未",
+        "inUp": false,
+        "inTriple": false,
+        "initial": false,
+        "atHour": false,
+        "overHour": false
+      }
+    },
+    "readings": {
+      "A": [
+        {
+          "triple": "勾贵常",
+          "up": "勾贵后白",
+          "dragon": "未",
+          "below": "卯",
+          "onMetalTomb": false,
+          "aboveMetalTomb": false
+        },
+        {
+          "triple": "贵勾常",
+          "up": "贵勾青玄",
+          "dragon": "丑",
+          "below": "酉",
+          "onMetalTomb": true,
+          "aboveMetalTomb": false
+        }
+      ],
+      "B": [
+        {
+          "triple": "勾贵常",
+          "up": "勾贵后白",
+          "dragon": "未",
+          "below": "卯",
+          "onMetalTomb": false,
+          "aboveMetalTomb": false
+        },
+        {
+          "triple": "贵勾常",
+          "up": "贵勾青玄",
+          "dragon": "丑",
+          "below": "酉",
+          "onMetalTomb": true,
+          "aboveMetalTomb": false
+        }
+      ],
+      "C": [
+        {
+          "triple": "贵勾常",
+          "up": "贵勾青玄",
+          "dragon": "丑",
+          "below": "酉",
+          "onMetalTomb": true,
+          "aboveMetalTomb": false
+        },
+        {
+          "triple": "勾贵常",
+          "up": "勾贵后白",
+          "dragon": "未",
+          "below": "卯",
+          "onMetalTomb": false,
+          "aboveMetalTomb": false
+        }
+      ]
+    },
+    "states": {
+      "春": {
+        "申": "囚",
+        "酉": "囚",
+        "辰": "死",
+        "丑": "死"
+      },
+      "夏": {
+        "申": "死",
+        "酉": "死",
+        "辰": "相",
+        "丑": "相"
+      },
+      "秋": {
+        "申": "旺",
+        "酉": "旺",
+        "辰": "休",
+        "丑": "休"
+      },
+      "冬": {
+        "申": "休",
+        "酉": "休",
+        "辰": "囚",
+        "丑": "囚"
+      },
+      "土": {
+        "申": "相",
+        "酉": "相",
+        "辰": "旺",
+        "丑": "旺"
+      }
+    },
+    "markers": {
+      "六月": {
+        "劫": {
+          "seat": "辰",
+          "inUp": true,
+          "inTriple": true,
+          "initial": true,
+          "atHour": false,
+          "overHour": false
+        },
+        "灾": {
+          "seat": "巳",
+          "inUp": false,
+          "inTriple": false,
+          "initial": false,
+          "atHour": true,
+          "overHour": false
+        }
+      },
+      "十一月": {
+        "劫": {
+          "seat": "丑",
+          "inUp": true,
+          "inTriple": false,
+          "initial": false,
+          "atHour": false,
+          "overHour": false
+        },
+        "灾": {
+          "seat": "寅",
+          "inUp": false,
+          "inTriple": false,
+          "initial": false,
+          "atHour": false,
+          "overHour": false
+        }
+      }
+    }
+  }
+}
