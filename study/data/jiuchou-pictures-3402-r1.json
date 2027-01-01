@@ -1,0 +1,245 @@
+{
+  "乙亥12": {
+    "line": 2799,
+    "base": "辰亥",
+    "up": "巳午子丑",
+    "upper": "巳",
+    "seat": "辰",
+    "isChen": true,
+    "isDayBranch": false,
+    "tables": {
+      "K": "丑寅卯",
+      "T": "丑寅卯",
+      "D": "丑寅卯",
+      "F": "丑寅卯",
+      "S": "丑寅卯",
+      "Y": "丑寅卯"
+    },
+    "target": "",
+    "match": [],
+    "flags": null,
+    "gods": {},
+    "generalBranch": "丑"
+  },
+  "戊寅11": {
+    "line": 3395,
+    "base": "巳寅",
+    "up": "未酉辰午",
+    "upper": "辰",
+    "seat": "寅",
+    "isChen": false,
+    "isDayBranch": true,
+    "tables": {
+      "K": "辰午申",
+      "T": "辰午申",
+      "D": "辰午申",
+      "F": "辰午申",
+      "S": "辰午申",
+      "Y": "辰午申"
+    },
+    "target": "辰午申",
+    "match": [
+      "K",
+      "T",
+      "D",
+      "F",
+      "S",
+      "Y"
+    ],
+    "flags": {
+      "word": "辰午申",
+      "void": "申酉",
+      "seats": "寅辰午",
+      "mask": "001"
+    },
+    "gods": {
+      "A": [
+        "六青白",
+        "六蛇后"
+      ],
+      "B": [
+        "六青白",
+        "六蛇后"
+      ],
+      "C": [
+        "六青白",
+        "六蛇后"
+      ]
+    },
+    "generalBranch": "寅"
+  },
+  "己卯3": {
+    "line": 3479,
+    "base": "未卯",
+    "up": "巳卯丑亥",
+    "upper": "丑",
+    "seat": "卯",
+    "isChen": false,
+    "isDayBranch": true,
+    "tables": {
+      "K": "亥酉未",
+      "T": "亥酉未",
+      "D": "亥酉未",
+      "F": "丑亥酉",
+      "S": "亥酉未",
+      "Y": "亥酉未"
+    },
+    "target": "丑亥酉",
+    "match": [
+      "F"
+    ],
+    "flags": {
+      "word": "丑亥酉",
+      "void": "申酉",
+      "seats": "卯丑亥",
+      "mask": "001"
+    },
+    "gods": {
+      "A": [
+        "蛇后玄",
+        "白玄后"
+      ],
+      "B": [
+        "白玄后",
+        "蛇后玄"
+      ],
+      "C": [
+        "蛇后玄",
+        "白玄后"
+      ]
+    },
+    "generalBranch": "戌"
+  },
+  "己卯6": {
+    "line": 3537,
+    "base": "未卯",
+    "up": "寅酉戌巳",
+    "upper": "戌",
+    "seat": "卯",
+    "isChen": false,
+    "isDayBranch": true,
+    "tables": {
+      "K": "戌巳子",
+      "T": "戌巳子",
+      "D": "戌巳子",
+      "F": "戌巳子",
+      "S": "戌巳子",
+      "Y": "戌巳子"
+    },
+    "target": "",
+    "match": [],
+    "flags": null,
+    "gods": {},
+    "generalBranch": "未"
+  },
+  "己卯12": {
+    "line": 3663,
+    "base": "未卯",
+    "up": "申酉辰巳",
+    "upper": "辰",
+    "seat": "卯",
+    "isChen": false,
+    "isDayBranch": true,
+    "tables": {
+      "K": "辰巳午",
+      "T": "辰巳午",
+      "D": "辰巳午",
+      "F": "辰巳午",
+      "S": "辰巳午",
+      "Y": "辰巳午"
+    },
+    "target": "",
+    "match": [],
+    "flags": null,
+    "gods": {},
+    "generalBranch": "丑"
+  },
+  "辛卯3": {
+    "line": 6177,
+    "base": "戌卯",
+    "up": "申午丑亥",
+    "upper": "亥",
+    "seat": "丑",
+    "isChen": false,
+    "isDayBranch": false,
+    "tables": {
+      "K": "亥酉未",
+      "T": "亥酉未",
+      "D": "亥酉未",
+      "F": "丑亥酉",
+      "S": "亥酉未",
+      "Y": "亥酉未"
+    },
+    "target": "亥酉未",
+    "match": [
+      "K",
+      "T",
+      "D",
+      "S",
+      "Y"
+    ],
+    "flags": {
+      "word": "亥酉未",
+      "void": "午未",
+      "seats": "丑亥酉",
+      "mask": "001"
+    },
+    "gods": {
+      "A": [
+        "白玄后",
+        "玄白青"
+      ],
+      "B": [
+        "白玄后",
+        "玄白青"
+      ],
+      "C": [
+        "玄白青",
+        "白玄后"
+      ]
+    },
+    "generalBranch": "戌"
+  },
+  "乙卯3": {
+    "line": 11127,
+    "base": "辰卯",
+    "up": "寅子丑亥",
+    "upper": "丑",
+    "seat": "卯",
+    "isChen": false,
+    "isDayBranch": true,
+    "tables": {
+      "K": "亥酉未",
+      "T": "亥酉未",
+      "D": "亥酉未",
+      "F": "丑亥酉",
+      "S": "亥酉未",
+      "Y": "亥酉未"
+    },
+    "target": "丑亥酉",
+    "match": [
+      "F"
+    ],
+    "flags": {
+      "word": "丑亥酉",
+      "void": "子丑",
+      "seats": "卯丑亥",
+      "mask": "120"
+    },
+    "gods": {
+      "A": [
+        "蛇后玄",
+        "白玄后"
+      ],
+      "B": [
+        "蛇后玄",
+        "白玄后"
+      ],
+      "C": [
+        "白玄后",
+        "蛇后玄"
+      ]
+    },
+    "generalBranch": "戌"
+  }
+}
