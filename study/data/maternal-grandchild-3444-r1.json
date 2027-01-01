@@ -1,0 +1,1058 @@
+{
+  "groups": {
+    "甲乙": {
+      "song": "丁",
+      "born": "生",
+      "next_phases": [
+        "土"
+      ],
+      "roles": {
+        "午": "男",
+        "未": "弟之男女",
+        "戌": "姐妹之男女"
+      }
+    },
+    "丙丁": {
+      "song": "己",
+      "born": "生",
+      "next_phases": [
+        "金"
+      ],
+      "roles": {
+        "丑": "弟之男女",
+        "未": "女"
+      }
+    },
+    "戊己": {
+      "song": "辛",
+      "born": "生",
+      "next_phases": [
+        "水"
+      ],
+      "roles": {
+        "丑": "姐妹之男女",
+        "酉": "女",
+        "戌": "弟之男女"
+      }
+    },
+    "庚辛": {
+      "song": "癸",
+      "born": "生",
+      "next_phases": [
+        "木"
+      ],
+      "roles": {
+        "子": "女",
+        "丑": "姐妹之男女",
+        "辰": "弟之男女"
+      }
+    },
+    "壬癸": {
+      "song": "乙",
+      "born": "生",
+      "next_phases": [
+        "火"
+      ],
+      "roles": {
+        "卯": "女",
+        "辰": "弟之男女",
+        "未": "姐妹之男女"
+      }
+    }
+  },
+  "seen": {
+    "甲子6寅酉申": {
+      "ground": "未",
+      "phase": "木",
+      "same": true,
+      "table": [
+        "T"
+      ],
+      "mapped": true,
+      "seated": [
+        "乙"
+      ],
+      "explicit": "弟之男女"
+    },
+    "甲子6寅酉辰": {
+      "ground": "未",
+      "phase": "木",
+      "same": true,
+      "table": [
+        "K",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "mapped": true,
+      "seated": [
+        "乙"
+      ],
+      "explicit": "弟之男女"
+    },
+    "乙丑1辰丑戌": {
+      "ground": "辰",
+      "phase": "土",
+      "same": false,
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "mapped": false,
+      "seated": [
+        "戊"
+      ],
+      "explicit": null
+    },
+    "乙丑4丑戌未": {
+      "ground": "辰",
+      "phase": "土",
+      "same": false,
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "mapped": false,
+      "seated": [
+        "戊"
+      ],
+      "explicit": null
+    },
+    "乙丑7戌辰戌": {
+      "ground": "辰",
+      "phase": "土",
+      "same": false,
+      "table": [
+        "K",
+        "T",
+        "F",
+        "S",
+        "Y"
+      ],
+      "mapped": false,
+      "seated": [
+        "戊"
+      ],
+      "explicit": null
+    },
+    "乙丑10未戌丑": {
+      "ground": "辰",
+      "phase": "土",
+      "same": false,
+      "table": [
+        "K",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "mapped": false,
+      "seated": [
+        "戊"
+      ],
+      "explicit": null
+    },
+    "戊辰5子申辰": {
+      "ground": "辰",
+      "phase": "水",
+      "same": false,
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "mapped": true,
+      "seated": [
+        "癸"
+      ],
+      "explicit": null
+    },
+    "己巳5卯亥未": {
+      "ground": "未",
+      "phase": "木",
+      "same": false,
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "mapped": true,
+      "seated": [
+        "乙"
+      ],
+      "explicit": null
+    },
+    "庚午5子申辰": {
+      "ground": "辰",
+      "phase": "水",
+      "same": false,
+      "table": [
+        "S",
+        "Y"
+      ],
+      "mapped": true,
+      "seated": [
+        "癸"
+      ],
+      "explicit": "弟之男女"
+    },
+    "辛未1未丑戌": {
+      "ground": "未",
+      "phase": "土",
+      "same": false,
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "mapped": false,
+      "seated": [
+        "己"
+      ],
+      "explicit": null
+    },
+    "辛未5卯亥未": {
+      "ground": "未",
+      "phase": "木",
+      "same": false,
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "mapped": true,
+      "seated": [
+        "乙"
+      ],
+      "explicit": null
+    },
+    "壬申5子申辰": {
+      "ground": "辰",
+      "phase": "水",
+      "same": true,
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "mapped": true,
+      "seated": [
+        "癸"
+      ],
+      "explicit": "弟之男女"
+    },
+    "癸酉6亥午丑": {
+      "ground": "辰",
+      "phase": "水",
+      "same": true,
+      "table": [
+        "S",
+        "Y"
+      ],
+      "mapped": true,
+      "seated": [
+        "癸"
+      ],
+      "explicit": "弟之男女"
+    },
+    "乙亥1辰亥巳": {
+      "ground": "辰",
+      "phase": "土",
+      "same": false,
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "mapped": false,
+      "seated": [
+        "戊"
+      ],
+      "explicit": null
+    },
+    "乙亥4丑戌未": {
+      "ground": "辰",
+      "phase": "土",
+      "same": false,
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "mapped": false,
+      "seated": [
+        "戊"
+      ],
+      "explicit": null
+    },
+    "乙亥10未戌丑": {
+      "ground": "辰",
+      "phase": "土",
+      "same": false,
+      "table": [
+        "K",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "mapped": false,
+      "seated": [
+        "戊"
+      ],
+      "explicit": null
+    },
+    "庚辰5子申辰": {
+      "ground": "辰",
+      "phase": "水",
+      "same": false,
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "mapped": true,
+      "seated": [
+        "癸"
+      ],
+      "explicit": "弟之男女"
+    },
+    "辛巳5午寅戌": {
+      "ground": "戌",
+      "phase": "火",
+      "same": false,
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "mapped": true,
+      "seated": [
+        "丁"
+      ],
+      "explicit": null
+    },
+    "癸未5卯亥未": {
+      "ground": "未",
+      "phase": "木",
+      "same": false,
+      "table": [
+        "S",
+        "Y"
+      ],
+      "mapped": true,
+      "seated": [
+        "乙"
+      ],
+      "explicit": "姐妹之男女"
+    },
+    "甲申5子申辰": {
+      "ground": "辰",
+      "phase": "水",
+      "same": false,
+      "table": [
+        "K",
+        "T",
+        "D",
+        "S",
+        "Y"
+      ],
+      "mapped": true,
+      "seated": [
+        "癸"
+      ],
+      "explicit": null
+    },
+    "乙酉1辰酉卯": {
+      "ground": "辰",
+      "phase": "土",
+      "same": false,
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "mapped": false,
+      "seated": [
+        "戊"
+      ],
+      "explicit": null
+    },
+    "乙酉4丑戌未": {
+      "ground": "辰",
+      "phase": "土",
+      "same": false,
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "mapped": false,
+      "seated": [
+        "戊"
+      ],
+      "explicit": null
+    },
+    "乙酉6亥午丑": {
+      "ground": "辰",
+      "phase": "水",
+      "same": false,
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "mapped": true,
+      "seated": [
+        "癸"
+      ],
+      "explicit": null
+    },
+    "乙酉10未戌丑": {
+      "ground": "辰",
+      "phase": "土",
+      "same": false,
+      "table": [
+        "K",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "mapped": false,
+      "seated": [
+        "戊"
+      ],
+      "explicit": null
+    },
+    "丙戌5酉巳丑": {
+      "ground": "丑",
+      "phase": "金",
+      "same": false,
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "mapped": false,
+      "seated": [
+        "辛"
+      ],
+      "explicit": "弟之男女"
+    },
+    "己丑5卯亥未": {
+      "ground": "未",
+      "phase": "木",
+      "same": false,
+      "table": [
+        "S",
+        "Y"
+      ],
+      "mapped": true,
+      "seated": [
+        "乙"
+      ],
+      "explicit": null
+    },
+    "庚寅5子申辰": {
+      "ground": "辰",
+      "phase": "水",
+      "same": false,
+      "table": [
+        "S",
+        "Y"
+      ],
+      "mapped": true,
+      "seated": [
+        "癸"
+      ],
+      "explicit": "弟之男女"
+    },
+    "壬辰5子申辰": {
+      "ground": "辰",
+      "phase": "水",
+      "same": true,
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "mapped": true,
+      "seated": [
+        "癸"
+      ],
+      "explicit": "弟之男女"
+    },
+    "壬辰10戌丑辰": {
+      "ground": "未",
+      "phase": "土",
+      "same": false,
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "mapped": false,
+      "seated": [
+        "己"
+      ],
+      "explicit": "姐妹之男女"
+    },
+    "乙未1辰丑未": {
+      "ground": "辰",
+      "phase": "土",
+      "same": false,
+      "table": [
+        "T"
+      ],
+      "mapped": false,
+      "seated": [
+        "戊"
+      ],
+      "explicit": null
+    },
+    "乙未1辰未丑": {
+      "ground": "辰",
+      "phase": "土",
+      "same": false,
+      "table": [
+        "K",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "mapped": false,
+      "seated": [
+        "戊"
+      ],
+      "explicit": null
+    },
+    "乙未4丑戌未": {
+      "ground": "辰",
+      "phase": "土",
+      "same": false,
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "mapped": false,
+      "seated": [
+        "戊"
+      ],
+      "explicit": null
+    },
+    "乙未5卯亥未": {
+      "ground": "未",
+      "phase": "木",
+      "same": true,
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "mapped": true,
+      "seated": [
+        "乙"
+      ],
+      "explicit": "弟之男女"
+    },
+    "乙未7戌辰戌": {
+      "ground": "辰",
+      "phase": "土",
+      "same": false,
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "mapped": false,
+      "seated": [
+        "戊"
+      ],
+      "explicit": null
+    },
+    "乙未10未戌丑": {
+      "ground": "辰",
+      "phase": "土",
+      "same": false,
+      "table": [
+        "K",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "mapped": false,
+      "seated": [
+        "戊"
+      ],
+      "explicit": null
+    },
+    "丙申5子申辰": {
+      "ground": "辰",
+      "phase": "水",
+      "same": false,
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "mapped": true,
+      "seated": [
+        "癸"
+      ],
+      "explicit": null
+    },
+    "丁酉6亥午丑": {
+      "ground": "辰",
+      "phase": "水",
+      "same": false,
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "mapped": true,
+      "seated": [
+        "癸"
+      ],
+      "explicit": null
+    },
+    "庚子5子申辰": {
+      "ground": "辰",
+      "phase": "水",
+      "same": false,
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "mapped": true,
+      "seated": [
+        "癸"
+      ],
+      "explicit": "弟之男女"
+    },
+    "甲辰5子申辰": {
+      "ground": "辰",
+      "phase": "水",
+      "same": false,
+      "table": [
+        "K",
+        "T",
+        "D",
+        "S",
+        "Y"
+      ],
+      "mapped": true,
+      "seated": [
+        "癸"
+      ],
+      "explicit": null
+    },
+    "乙巳1辰巳申": {
+      "ground": "辰",
+      "phase": "土",
+      "same": false,
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "mapped": false,
+      "seated": [
+        "戊"
+      ],
+      "explicit": null
+    },
+    "乙巳4丑戌未": {
+      "ground": "辰",
+      "phase": "土",
+      "same": false,
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "mapped": false,
+      "seated": [
+        "戊"
+      ],
+      "explicit": null
+    },
+    "乙巳5酉巳丑": {
+      "ground": "丑",
+      "phase": "金",
+      "same": false,
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "mapped": false,
+      "seated": [
+        "辛"
+      ],
+      "explicit": null
+    },
+    "乙巳10未戌丑": {
+      "ground": "辰",
+      "phase": "土",
+      "same": false,
+      "table": [
+        "K",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "mapped": false,
+      "seated": [
+        "戊"
+      ],
+      "explicit": null
+    },
+    "丁未1未丑戌": {
+      "ground": "未",
+      "phase": "土",
+      "same": false,
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "mapped": false,
+      "seated": [
+        "己"
+      ],
+      "explicit": "女"
+    },
+    "丁未5卯亥未": {
+      "ground": "未",
+      "phase": "木",
+      "same": false,
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "mapped": true,
+      "seated": [
+        "乙"
+      ],
+      "explicit": "女"
+    },
+    "戊申5子申辰": {
+      "ground": "辰",
+      "phase": "水",
+      "same": false,
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "mapped": true,
+      "seated": [
+        "癸"
+      ],
+      "explicit": null
+    },
+    "己酉5卯亥未": {
+      "ground": "未",
+      "phase": "木",
+      "same": false,
+      "table": [
+        "S",
+        "Y"
+      ],
+      "mapped": true,
+      "seated": [
+        "乙"
+      ],
+      "explicit": null
+    },
+    "己酉6亥午丑": {
+      "ground": "辰",
+      "phase": "水",
+      "same": false,
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "mapped": true,
+      "seated": [
+        "癸"
+      ],
+      "explicit": null
+    },
+    "庚戌5子申辰": {
+      "ground": "辰",
+      "phase": "水",
+      "same": false,
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "mapped": true,
+      "seated": [
+        "癸"
+      ],
+      "explicit": "弟之男女"
+    },
+    "甲寅4丑亥亥": {
+      "ground": "辰",
+      "phase": "土",
+      "same": false,
+      "table": [
+        "K",
+        "T",
+        "D",
+        "S",
+        "Y"
+      ],
+      "mapped": false,
+      "seated": [
+        "戊"
+      ],
+      "explicit": null
+    },
+    "乙卯1辰卯子": {
+      "ground": "辰",
+      "phase": "土",
+      "same": false,
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "mapped": false,
+      "seated": [
+        "戊"
+      ],
+      "explicit": null
+    },
+    "乙卯4丑戌未": {
+      "ground": "辰",
+      "phase": "土",
+      "same": false,
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "mapped": false,
+      "seated": [
+        "戊"
+      ],
+      "explicit": null
+    },
+    "丙辰5子申辰": {
+      "ground": "辰",
+      "phase": "水",
+      "same": false,
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "mapped": true,
+      "seated": [
+        "癸"
+      ],
+      "explicit": null
+    },
+    "己未1未丑亥": {
+      "ground": "未",
+      "phase": "土",
+      "same": true,
+      "table": [
+        "D"
+      ],
+      "mapped": false,
+      "seated": [
+        "己"
+      ],
+      "explicit": null
+    },
+    "己未1未丑戌": {
+      "ground": "未",
+      "phase": "土",
+      "same": true,
+      "table": [
+        "K",
+        "T",
+        "F",
+        "S",
+        "Y"
+      ],
+      "mapped": false,
+      "seated": [
+        "己"
+      ],
+      "explicit": null
+    },
+    "己未5卯亥未": {
+      "ground": "未",
+      "phase": "木",
+      "same": false,
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "mapped": true,
+      "seated": [
+        "乙"
+      ],
+      "explicit": null
+    },
+    "庚申5子申辰": {
+      "ground": "辰",
+      "phase": "水",
+      "same": false,
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "mapped": true,
+      "seated": [
+        "癸"
+      ],
+      "explicit": "弟之男女"
+    },
+    "辛酉6亥午丑": {
+      "ground": "辰",
+      "phase": "水",
+      "same": false,
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "mapped": true,
+      "seated": [
+        "癸"
+      ],
+      "explicit": "弟之男女"
+    }
+  }
+}
