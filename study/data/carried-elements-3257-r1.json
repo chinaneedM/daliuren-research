@@ -1,0 +1,121 @@
+{
+  "rows": {
+    "乙": {
+      "to": "己",
+      "own": "木",
+      "held": "金",
+      "other": "土",
+      "otherHeld": "木",
+      "signs": "申酉",
+      "whole": "碧",
+      "inner": "白",
+      "outerControl": true,
+      "innerControl": true,
+      "shared": true
+    },
+    "己": {
+      "to": "癸",
+      "own": "土",
+      "held": "木",
+      "other": "水",
+      "otherHeld": "土",
+      "signs": "寅卯",
+      "whole": "绛",
+      "inner": "青",
+      "outerControl": true,
+      "innerControl": true,
+      "shared": true
+    },
+    "癸": {
+      "to": "丁",
+      "own": "水",
+      "held": "土",
+      "other": "火",
+      "otherHeld": "水",
+      "signs": "辰戌丑未",
+      "whole": "绿",
+      "inner": "黄",
+      "outerControl": true,
+      "innerControl": true,
+      "shared": true
+    },
+    "丁": {
+      "to": "辛",
+      "own": "火",
+      "held": "水",
+      "other": "金",
+      "otherHeld": "火",
+      "signs": "亥子",
+      "whole": "紫",
+      "inner": "黑",
+      "outerControl": true,
+      "innerControl": true,
+      "shared": true
+    },
+    "辛": {
+      "to": "乙",
+      "own": "金",
+      "held": "火",
+      "other": "木",
+      "otherHeld": "金",
+      "signs": "巳午",
+      "whole": "栗",
+      "inner": "赤",
+      "outerControl": true,
+      "innerControl": true,
+      "shared": true
+    }
+  },
+  "compatible": [
+    {
+      "mapping": {
+        "乙": "木",
+        "丁": "火",
+        "己": "土",
+        "辛": "金",
+        "癸": "水"
+      },
+      "fits": 0
+    },
+    {
+      "mapping": {
+        "乙": "火",
+        "丁": "土",
+        "己": "金",
+        "辛": "水",
+        "癸": "木"
+      },
+      "fits": 0
+    },
+    {
+      "mapping": {
+        "乙": "土",
+        "丁": "金",
+        "己": "水",
+        "辛": "木",
+        "癸": "火"
+      },
+      "fits": 0
+    },
+    {
+      "mapping": {
+        "乙": "金",
+        "丁": "水",
+        "己": "木",
+        "辛": "火",
+        "癸": "土"
+      },
+      "fits": 5
+    },
+    {
+      "mapping": {
+        "乙": "水",
+        "丁": "木",
+        "己": "火",
+        "辛": "土",
+        "癸": "金"
+      },
+      "fits": 0
+    }
+  ]
+}

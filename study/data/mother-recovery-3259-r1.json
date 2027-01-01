@@ -1,0 +1,80 @@
+{
+  "rows": {
+    "木": {
+      "attacker": "金",
+      "child": "火",
+      "canBlock": true,
+      "held": "金",
+      "childEqualsHeld": false
+    },
+    "火": {
+      "attacker": "水",
+      "child": "土",
+      "canBlock": true,
+      "held": "水",
+      "childEqualsHeld": false
+    },
+    "土": {
+      "attacker": "木",
+      "child": "金",
+      "canBlock": true,
+      "held": "木",
+      "childEqualsHeld": false
+    },
+    "金": {
+      "attacker": "火",
+      "child": "水",
+      "canBlock": true,
+      "held": "火",
+      "childEqualsHeld": false
+    },
+    "水": {
+      "attacker": "土",
+      "child": "木",
+      "canBlock": true,
+      "held": "土",
+      "childEqualsHeld": false
+    }
+  },
+  "controls": {
+    "0": 64,
+    "2": 30,
+    "1": 25,
+    "5": 1
+  },
+  "exact": [
+    {
+      "木": "土",
+      "火": "金",
+      "土": "水",
+      "金": "木",
+      "水": "火"
+    }
+  ],
+  "cyclic": [
+    [
+      3,
+      1
+    ],
+    [
+      5,
+      2
+    ],
+    [
+      7,
+      3
+    ],
+    [
+      9,
+      4
+    ],
+    [
+      11,
+      5
+    ],
+    [
+      13,
+      6
+    ]
+  ]
+}

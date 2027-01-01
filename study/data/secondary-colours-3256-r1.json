@@ -1,0 +1,61 @@
+{
+  "rows": {
+    "木": {
+      "main": "青",
+      "spirit": "乙",
+      "held": "金",
+      "colour": "碧",
+      "sameAnchor": "绿",
+      "pair": "木金",
+      "ritualAnchor": "金",
+      "samePair": "碧"
+    },
+    "火": {
+      "main": "赤",
+      "spirit": "丁",
+      "held": "水",
+      "colour": "紫",
+      "sameAnchor": "红",
+      "pair": "火水",
+      "ritualAnchor": "水",
+      "samePair": "紫"
+    },
+    "土": {
+      "main": "黄",
+      "spirit": "己",
+      "held": "木",
+      "colour": "绛",
+      "sameAnchor": "駵黄",
+      "pair": "木土",
+      "ritualAnchor": "木",
+      "samePair": "绿"
+    },
+    "金": {
+      "main": "白",
+      "spirit": "辛",
+      "held": "火",
+      "colour": "栗",
+      "sameAnchor": "碧",
+      "pair": "火金",
+      "ritualAnchor": "火",
+      "samePair": "红"
+    },
+    "水": {
+      "main": "黑",
+      "spirit": "癸",
+      "held": "土",
+      "colour": "绿",
+      "sameAnchor": "紫",
+      "pair": "土水",
+      "ritualAnchor": "土",
+      "samePair": "駵黄"
+    }
+  },
+  "rotations": {
+    "木火土金水": 0,
+    "火土金水木": 1,
+    "土金水木火": 0,
+    "金水木火土": 2,
+    "水木火土金": 0
+  }
+}
