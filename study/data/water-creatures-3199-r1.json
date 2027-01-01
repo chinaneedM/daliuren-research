@@ -1,0 +1,6474 @@
+{
+  "empty": {
+    "乙未4": {
+      "xy": "丑辰",
+      "mask": "21"
+    },
+    "辛亥9": {
+      "xy": "寅卯",
+      "mask": "11"
+    },
+    "甲寅2": {
+      "xy": "丑丑",
+      "mask": "11"
+    },
+    "己未8": {
+      "xy": "子子",
+      "mask": "11"
+    }
+  },
+  "books": {
+    "K": {
+      "甲子9": {
+        "w": "辰申子",
+        "xy": "午辰",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "element": [
+          "水木火",
+          "水火木"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "子"
+      },
+      "乙丑5": {
+        "w": "巳酉丑",
+        "xy": "子酉",
+        "water": false,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "青玄蛇",
+          "玄蛇青"
+        ],
+        "element": [
+          "木水火",
+          "水火木"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "酉"
+      },
+      "乙丑9": {
+        "w": "酉丑巳",
+        "xy": "申巳",
+        "water": false,
+        "hit": [
+          false,
+          true
+        ],
+        "gods": [
+          "六后白",
+          "蛇青玄"
+        ],
+        "element": [
+          "木水金",
+          "火木水"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "巳"
+      },
+      "丙寅5": {
+        "w": "戌午寅",
+        "xy": "丑戌",
+        "water": false,
+        "hit": [
+          false,
+          true
+        ],
+        "gods": [
+          "后白六",
+          "蛇玄青"
+        ],
+        "element": [
+          "水金木",
+          "火水木"
+        ],
+        "group": "受克",
+        "mask": "120",
+        "firstSeat": "寅"
+      },
+      "戊辰5": {
+        "w": "子申辰",
+        "xy": "丑子",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "蛇青玄",
+          "青蛇玄"
+        ],
+        "element": [
+          "火木水",
+          "木火水"
+        ],
+        "group": "克",
+        "mask": "000",
+        "firstSeat": "辰"
+      },
+      "戊辰9": {
+        "w": "子辰申",
+        "xy": "酉申",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "蛇玄青",
+          "青玄蛇"
+        ],
+        "element": [
+          "火水木",
+          "木水火"
+        ],
+        "group": "克",
+        "mask": "000",
+        "firstSeat": "申"
+      },
+      "己巳9": {
+        "w": "酉丑巳",
+        "xy": "亥酉",
+        "water": false,
+        "hit": [
+          false,
+          true
+        ],
+        "gods": [
+          "六后白",
+          "蛇青玄"
+        ],
+        "element": [
+          "木水金",
+          "火木水"
+        ],
+        "group": "克",
+        "mask": "000",
+        "firstSeat": "巳"
+      },
+      "庚午9": {
+        "w": "辰申子",
+        "xy": "子戌",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "element": [
+          "水木火",
+          "水火木"
+        ],
+        "group": "生",
+        "mask": "000",
+        "firstSeat": "子"
+      },
+      "辛未9": {
+        "w": "亥卯未",
+        "xy": "寅亥",
+        "water": false,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "青玄蛇",
+          "六后白"
+        ],
+        "element": [
+          "木水火",
+          "木水金"
+        ],
+        "group": "生",
+        "mask": "120",
+        "firstSeat": "未"
+      },
+      "壬申5": {
+        "w": "子申辰",
+        "xy": "未辰",
+        "water": true,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "青玄蛇",
+          "六白后"
+        ],
+        "element": [
+          "木水火",
+          "木金水"
+        ],
+        "group": "同",
+        "mask": "000",
+        "firstSeat": "辰"
+      },
+      "乙亥9": {
+        "w": "未亥卯",
+        "xy": "申卯",
+        "water": false,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "青蛇玄",
+          "后六白"
+        ],
+        "element": [
+          "木火水",
+          "水木金"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "卯"
+      },
+      "丙子5": {
+        "w": "申辰子",
+        "xy": "丑申",
+        "water": true,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "玄青蛇",
+          "后白六"
+        ],
+        "element": [
+          "水木火",
+          "水金木"
+        ],
+        "group": "受克",
+        "mask": "120",
+        "firstSeat": "子"
+      },
+      "己卯9": {
+        "w": "未亥卯",
+        "xy": "亥未",
+        "water": false,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "青蛇玄",
+          "后六白"
+        ],
+        "element": [
+          "木火水",
+          "水木金"
+        ],
+        "group": "克",
+        "mask": "000",
+        "firstSeat": "卯"
+      },
+      "庚辰5": {
+        "w": "子申辰",
+        "xy": "辰子",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "蛇青玄",
+          "青蛇玄"
+        ],
+        "element": [
+          "火木水",
+          "木火水"
+        ],
+        "group": "生",
+        "mask": "012",
+        "firstSeat": "辰"
+      },
+      "庚辰9": {
+        "w": "辰申子",
+        "xy": "子申",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "element": [
+          "水木火",
+          "水火木"
+        ],
+        "group": "生",
+        "mask": "012",
+        "firstSeat": "子"
+      },
+      "辛巳9": {
+        "w": "酉丑巳",
+        "xy": "寅酉",
+        "water": false,
+        "hit": [
+          false,
+          true
+        ],
+        "gods": [
+          "六白后",
+          "青蛇玄"
+        ],
+        "element": [
+          "木金水",
+          "木火水"
+        ],
+        "group": "生",
+        "mask": "120",
+        "firstSeat": "巳"
+      },
+      "壬午5": {
+        "w": "戌午寅",
+        "xy": "未寅",
+        "water": false,
+        "hit": [
+          false,
+          true
+        ],
+        "gods": [
+          "白后六",
+          "青玄蛇"
+        ],
+        "element": [
+          "金水木",
+          "木水火"
+        ],
+        "group": "同",
+        "mask": "000",
+        "firstSeat": "寅"
+      },
+      "甲申5": {
+        "w": "子申辰",
+        "xy": "戌辰",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "蛇青玄",
+          "青蛇玄"
+        ],
+        "element": [
+          "火木水",
+          "木火水"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "辰"
+      },
+      "甲申9": {
+        "w": "辰申子",
+        "xy": "午子",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "element": [
+          "水木火",
+          "水火木"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "子"
+      },
+      "乙酉5": {
+        "w": "巳酉丑",
+        "xy": "子巳",
+        "water": false,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "青玄蛇",
+          "玄蛇青"
+        ],
+        "element": [
+          "木水火",
+          "水火木"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "酉"
+      },
+      "乙酉9": {
+        "w": "申子辰",
+        "xy": "申丑",
+        "water": true,
+        "hit": [
+          false,
+          false
+        ],
+        "gods": [
+          "勾贵常",
+          "贵勾常"
+        ],
+        "element": [
+          "土土土",
+          "土土土"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "辰"
+      },
+      "丁亥10": {
+        "w": "午戌寅",
+        "xy": "戌寅",
+        "water": false,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "青蛇玄",
+          "六后白"
+        ],
+        "element": [
+          "木火水",
+          "木水金"
+        ],
+        "group": "受克",
+        "mask": "120",
+        "firstSeat": "卯"
+      },
+      "戊子9": {
+        "w": "辰申子",
+        "xy": "酉辰",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "element": [
+          "水木火",
+          "水火木"
+        ],
+        "group": "克",
+        "mask": "000",
+        "firstSeat": "子"
+      },
+      "己丑5": {
+        "w": "巳丑酉",
+        "xy": "卯酉",
+        "water": false,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "青蛇玄",
+          "玄青蛇"
+        ],
+        "element": [
+          "木火水",
+          "水木火"
+        ],
+        "group": "克",
+        "mask": "000",
+        "firstSeat": "酉"
+      },
+      "己丑9": {
+        "w": "酉丑巳",
+        "xy": "亥巳",
+        "water": false,
+        "hit": [
+          false,
+          true
+        ],
+        "gods": [
+          "六后白",
+          "蛇青玄"
+        ],
+        "element": [
+          "木水金",
+          "火木水"
+        ],
+        "group": "克",
+        "mask": "000",
+        "firstSeat": "巳"
+      },
+      "庚寅9": {
+        "w": "辰申子",
+        "xy": "子午",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "element": [
+          "水木火",
+          "水火木"
+        ],
+        "group": "生",
+        "mask": "000",
+        "firstSeat": "子"
+      },
+      "辛卯9": {
+        "w": "未亥卯",
+        "xy": "寅未",
+        "water": false,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "蛇青玄",
+          "白六后"
+        ],
+        "element": [
+          "火木水",
+          "金木水"
+        ],
+        "group": "生",
+        "mask": "120",
+        "firstSeat": "卯"
+      },
+      "壬辰5": {
+        "w": "子申辰",
+        "xy": "未子",
+        "water": true,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "青玄蛇",
+          "六白后"
+        ],
+        "element": [
+          "木水火",
+          "木金水"
+        ],
+        "group": "同",
+        "mask": "000",
+        "firstSeat": "辰"
+      },
+      "乙未9": {
+        "w": "亥卯未",
+        "xy": "申亥",
+        "water": false,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "蛇玄青",
+          "六白后"
+        ],
+        "element": [
+          "火水木",
+          "木金水"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "未"
+      },
+      "丙申5": {
+        "w": "子申辰",
+        "xy": "丑辰",
+        "water": true,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "蛇玄青",
+          "六后白"
+        ],
+        "element": [
+          "火水木",
+          "木水金"
+        ],
+        "group": "受克",
+        "mask": "201",
+        "firstSeat": "辰"
+      },
+      "己亥9": {
+        "w": "未亥卯",
+        "xy": "亥卯",
+        "water": false,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "青蛇玄",
+          "后六白"
+        ],
+        "element": [
+          "木火水",
+          "水木金"
+        ],
+        "group": "克",
+        "mask": "000",
+        "firstSeat": "卯"
+      },
+      "庚子5": {
+        "w": "子申辰",
+        "xy": "辰申",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "蛇青玄",
+          "青蛇玄"
+        ],
+        "element": [
+          "火木水",
+          "木火水"
+        ],
+        "group": "生",
+        "mask": "201",
+        "firstSeat": "辰"
+      },
+      "庚子9": {
+        "w": "辰申子",
+        "xy": "子辰",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "element": [
+          "水木火",
+          "水火木"
+        ],
+        "group": "生",
+        "mask": "120",
+        "firstSeat": "子"
+      },
+      "辛丑5": {
+        "w": "巳酉丑",
+        "xy": "午酉",
+        "water": false,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "蛇玄青",
+          "玄青蛇"
+        ],
+        "element": [
+          "火水木",
+          "水木火"
+        ],
+        "group": "生",
+        "mask": "102",
+        "firstSeat": "酉"
+      },
+      "辛丑9": {
+        "w": "酉丑巳",
+        "xy": "寅巳",
+        "water": false,
+        "hit": [
+          false,
+          true
+        ],
+        "gods": [
+          "六白后",
+          "青蛇玄"
+        ],
+        "element": [
+          "木金水",
+          "木火水"
+        ],
+        "group": "生",
+        "mask": "201",
+        "firstSeat": "巳"
+      },
+      "壬寅5": {
+        "w": "戌午寅",
+        "xy": "未戌",
+        "water": false,
+        "hit": [
+          false,
+          true
+        ],
+        "gods": [
+          "白后六",
+          "青玄蛇"
+        ],
+        "element": [
+          "金水木",
+          "木水火"
+        ],
+        "group": "同",
+        "mask": "000",
+        "firstSeat": "寅"
+      },
+      "甲辰5": {
+        "w": "子申辰",
+        "xy": "戌子",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "蛇青玄",
+          "青蛇玄"
+        ],
+        "element": [
+          "火木水",
+          "木火水"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "辰"
+      },
+      "甲辰9": {
+        "w": "申子辰",
+        "xy": "午申",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "青蛇玄",
+          "蛇青玄"
+        ],
+        "element": [
+          "木火水",
+          "火木水"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "辰"
+      },
+      "乙巳5": {
+        "w": "酉巳丑",
+        "xy": "子丑",
+        "water": false,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "玄青蛇",
+          "蛇玄青"
+        ],
+        "element": [
+          "水木火",
+          "火水木"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "丑"
+      },
+      "乙巳9": {
+        "w": "酉丑巳",
+        "xy": "申酉",
+        "water": false,
+        "hit": [
+          false,
+          true
+        ],
+        "gods": [
+          "六后白",
+          "蛇青玄"
+        ],
+        "element": [
+          "木水金",
+          "火木水"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "巳"
+      },
+      "丙午5": {
+        "w": "戌午寅",
+        "xy": "丑寅",
+        "water": false,
+        "hit": [
+          false,
+          true
+        ],
+        "gods": [
+          "后白六",
+          "蛇玄青"
+        ],
+        "element": [
+          "水金木",
+          "火水木"
+        ],
+        "group": "受克",
+        "mask": "201",
+        "firstSeat": "寅"
+      },
+      "戊申5": {
+        "w": "子申辰",
+        "xy": "丑辰",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "蛇青玄",
+          "青蛇玄"
+        ],
+        "element": [
+          "火木水",
+          "木火水"
+        ],
+        "group": "克",
+        "mask": "000",
+        "firstSeat": "辰"
+      },
+      "戊申9": {
+        "w": "辰申子",
+        "xy": "酉子",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "element": [
+          "水木火",
+          "水火木"
+        ],
+        "group": "克",
+        "mask": "000",
+        "firstSeat": "子"
+      },
+      "己酉5": {
+        "w": "巳丑酉",
+        "xy": "卯巳",
+        "water": false,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "青蛇玄",
+          "玄青蛇"
+        ],
+        "element": [
+          "木火水",
+          "水木火"
+        ],
+        "group": "克",
+        "mask": "000",
+        "firstSeat": "酉"
+      },
+      "己酉9": {
+        "w": "亥卯未",
+        "xy": "亥丑",
+        "water": false,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "蛇玄青",
+          "六白后"
+        ],
+        "element": [
+          "火水木",
+          "木金水"
+        ],
+        "group": "克",
+        "mask": "012",
+        "firstSeat": "未"
+      },
+      "庚戌5": {
+        "w": "子申辰",
+        "xy": "辰午",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "蛇青玄",
+          "青蛇玄"
+        ],
+        "element": [
+          "火木水",
+          "木火水"
+        ],
+        "group": "生",
+        "mask": "000",
+        "firstSeat": "辰"
+      },
+      "庚戌9": {
+        "w": "辰申子",
+        "xy": "子寅",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "element": [
+          "水木火",
+          "水火木"
+        ],
+        "group": "生",
+        "mask": "000",
+        "firstSeat": "子"
+      },
+      "辛亥9": {
+        "w": "未亥卯",
+        "xy": "寅卯",
+        "water": false,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "蛇青玄",
+          "白六后"
+        ],
+        "element": [
+          "火木水",
+          "金木水"
+        ],
+        "group": "生",
+        "mask": "201",
+        "firstSeat": "卯"
+      },
+      "乙卯9": {
+        "w": "未亥卯",
+        "xy": "申未",
+        "water": false,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "青蛇玄",
+          "后六白"
+        ],
+        "element": [
+          "木火水",
+          "水木金"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "卯"
+      },
+      "丙辰5": {
+        "w": "子申辰",
+        "xy": "丑子",
+        "water": true,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "蛇玄青",
+          "六后白"
+        ],
+        "element": [
+          "火水木",
+          "木水金"
+        ],
+        "group": "受克",
+        "mask": "120",
+        "firstSeat": "辰"
+      },
+      "己未9": {
+        "w": "亥卯未",
+        "xy": "亥亥",
+        "water": false,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "蛇玄青",
+          "六白后"
+        ],
+        "element": [
+          "火水木",
+          "木金水"
+        ],
+        "group": "克",
+        "mask": "000",
+        "firstSeat": "未"
+      },
+      "庚申5": {
+        "w": "子申辰",
+        "xy": "辰辰",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "蛇青玄",
+          "青蛇玄"
+        ],
+        "element": [
+          "火木水",
+          "木火水"
+        ],
+        "group": "生",
+        "mask": "120",
+        "firstSeat": "辰"
+      },
+      "庚申9": {
+        "w": "辰申子",
+        "xy": "子子",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "element": [
+          "水木火",
+          "水火木"
+        ],
+        "group": "生",
+        "mask": "201",
+        "firstSeat": "子"
+      },
+      "辛酉5": {
+        "w": "巳酉丑",
+        "xy": "午巳",
+        "water": false,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "蛇玄青",
+          "玄青蛇"
+        ],
+        "element": [
+          "火水木",
+          "水木火"
+        ],
+        "group": "生",
+        "mask": "021",
+        "firstSeat": "酉"
+      }
+    },
+    "T": {
+      "甲子9": {
+        "w": "辰申子",
+        "xy": "午辰",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "element": [
+          "水木火",
+          "水火木"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "子"
+      },
+      "乙丑5": {
+        "w": "巳酉丑",
+        "xy": "子酉",
+        "water": false,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "青玄蛇",
+          "玄蛇青"
+        ],
+        "element": [
+          "木水火",
+          "水火木"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "酉"
+      },
+      "乙丑9": {
+        "w": "酉丑巳",
+        "xy": "申巳",
+        "water": false,
+        "hit": [
+          false,
+          true
+        ],
+        "gods": [
+          "六后白",
+          "蛇青玄"
+        ],
+        "element": [
+          "木水金",
+          "火木水"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "巳"
+      },
+      "丙寅5": {
+        "w": "戌午寅",
+        "xy": "丑戌",
+        "water": false,
+        "hit": [
+          false,
+          true
+        ],
+        "gods": [
+          "后白六",
+          "蛇玄青"
+        ],
+        "element": [
+          "水金木",
+          "火水木"
+        ],
+        "group": "受克",
+        "mask": "120",
+        "firstSeat": "寅"
+      },
+      "戊辰5": {
+        "w": "子申辰",
+        "xy": "丑子",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "蛇青玄",
+          "青蛇玄"
+        ],
+        "element": [
+          "火木水",
+          "木火水"
+        ],
+        "group": "克",
+        "mask": "000",
+        "firstSeat": "辰"
+      },
+      "戊辰9": {
+        "w": "子辰申",
+        "xy": "酉申",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "蛇玄青",
+          "青玄蛇"
+        ],
+        "element": [
+          "火水木",
+          "木水火"
+        ],
+        "group": "克",
+        "mask": "000",
+        "firstSeat": "申"
+      },
+      "己巳9": {
+        "w": "酉丑巳",
+        "xy": "亥酉",
+        "water": false,
+        "hit": [
+          false,
+          true
+        ],
+        "gods": [
+          "六后白",
+          "蛇青玄"
+        ],
+        "element": [
+          "木水金",
+          "火木水"
+        ],
+        "group": "克",
+        "mask": "000",
+        "firstSeat": "巳"
+      },
+      "庚午9": {
+        "w": "辰申子",
+        "xy": "子戌",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "element": [
+          "水木火",
+          "水火木"
+        ],
+        "group": "生",
+        "mask": "000",
+        "firstSeat": "子"
+      },
+      "辛未9": {
+        "w": "亥卯未",
+        "xy": "寅亥",
+        "water": false,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "青玄蛇",
+          "六后白"
+        ],
+        "element": [
+          "木水火",
+          "木水金"
+        ],
+        "group": "生",
+        "mask": "120",
+        "firstSeat": "未"
+      },
+      "壬申5": {
+        "w": "子申辰",
+        "xy": "未辰",
+        "water": true,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "青玄蛇",
+          "六白后"
+        ],
+        "element": [
+          "木水火",
+          "木金水"
+        ],
+        "group": "同",
+        "mask": "000",
+        "firstSeat": "辰"
+      },
+      "乙亥9": {
+        "w": "未亥卯",
+        "xy": "申卯",
+        "water": false,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "青蛇玄",
+          "后六白"
+        ],
+        "element": [
+          "木火水",
+          "水木金"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "卯"
+      },
+      "丙子5": {
+        "w": "申辰子",
+        "xy": "丑申",
+        "water": true,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "玄青蛇",
+          "后白六"
+        ],
+        "element": [
+          "水木火",
+          "水金木"
+        ],
+        "group": "受克",
+        "mask": "120",
+        "firstSeat": "子"
+      },
+      "己卯9": {
+        "w": "未亥卯",
+        "xy": "亥未",
+        "water": false,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "青蛇玄",
+          "后六白"
+        ],
+        "element": [
+          "木火水",
+          "水木金"
+        ],
+        "group": "克",
+        "mask": "000",
+        "firstSeat": "卯"
+      },
+      "庚辰5": {
+        "w": "子申辰",
+        "xy": "辰子",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "蛇青玄",
+          "青蛇玄"
+        ],
+        "element": [
+          "火木水",
+          "木火水"
+        ],
+        "group": "生",
+        "mask": "012",
+        "firstSeat": "辰"
+      },
+      "庚辰9": {
+        "w": "辰申子",
+        "xy": "子申",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "element": [
+          "水木火",
+          "水火木"
+        ],
+        "group": "生",
+        "mask": "012",
+        "firstSeat": "子"
+      },
+      "辛巳9": {
+        "w": "酉丑巳",
+        "xy": "寅酉",
+        "water": false,
+        "hit": [
+          false,
+          true
+        ],
+        "gods": [
+          "六白后",
+          "青蛇玄"
+        ],
+        "element": [
+          "木金水",
+          "木火水"
+        ],
+        "group": "生",
+        "mask": "120",
+        "firstSeat": "巳"
+      },
+      "壬午5": {
+        "w": "戌午寅",
+        "xy": "未寅",
+        "water": false,
+        "hit": [
+          false,
+          true
+        ],
+        "gods": [
+          "白后六",
+          "青玄蛇"
+        ],
+        "element": [
+          "金水木",
+          "木水火"
+        ],
+        "group": "同",
+        "mask": "000",
+        "firstSeat": "寅"
+      },
+      "甲申5": {
+        "w": "子申辰",
+        "xy": "戌辰",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "蛇青玄",
+          "青蛇玄"
+        ],
+        "element": [
+          "火木水",
+          "木火水"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "辰"
+      },
+      "甲申9": {
+        "w": "辰申子",
+        "xy": "午子",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "element": [
+          "水木火",
+          "水火木"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "子"
+      },
+      "乙酉5": {
+        "w": "巳酉丑",
+        "xy": "子巳",
+        "water": false,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "青玄蛇",
+          "玄蛇青"
+        ],
+        "element": [
+          "木水火",
+          "水火木"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "酉"
+      },
+      "乙酉9": {
+        "w": "申子辰",
+        "xy": "申丑",
+        "water": true,
+        "hit": [
+          false,
+          false
+        ],
+        "gods": [
+          "勾贵常",
+          "贵勾常"
+        ],
+        "element": [
+          "土土土",
+          "土土土"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "辰"
+      },
+      "丁亥10": {
+        "w": "午戌寅",
+        "xy": "戌寅",
+        "water": false,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "青蛇玄",
+          "六后白"
+        ],
+        "element": [
+          "木火水",
+          "木水金"
+        ],
+        "group": "受克",
+        "mask": "120",
+        "firstSeat": "卯"
+      },
+      "戊子9": {
+        "w": "辰申子",
+        "xy": "酉辰",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "element": [
+          "水木火",
+          "水火木"
+        ],
+        "group": "克",
+        "mask": "000",
+        "firstSeat": "子"
+      },
+      "己丑5": {
+        "w": "巳丑酉",
+        "xy": "卯酉",
+        "water": false,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "青蛇玄",
+          "玄青蛇"
+        ],
+        "element": [
+          "木火水",
+          "水木火"
+        ],
+        "group": "克",
+        "mask": "000",
+        "firstSeat": "酉"
+      },
+      "己丑9": {
+        "w": "酉丑巳",
+        "xy": "亥巳",
+        "water": false,
+        "hit": [
+          false,
+          true
+        ],
+        "gods": [
+          "六后白",
+          "蛇青玄"
+        ],
+        "element": [
+          "木水金",
+          "火木水"
+        ],
+        "group": "克",
+        "mask": "000",
+        "firstSeat": "巳"
+      },
+      "庚寅9": {
+        "w": "辰申子",
+        "xy": "子午",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "element": [
+          "水木火",
+          "水火木"
+        ],
+        "group": "生",
+        "mask": "000",
+        "firstSeat": "子"
+      },
+      "辛卯9": {
+        "w": "未亥卯",
+        "xy": "寅未",
+        "water": false,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "蛇青玄",
+          "白六后"
+        ],
+        "element": [
+          "火木水",
+          "金木水"
+        ],
+        "group": "生",
+        "mask": "120",
+        "firstSeat": "卯"
+      },
+      "壬辰5": {
+        "w": "子申辰",
+        "xy": "未子",
+        "water": true,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "青玄蛇",
+          "六白后"
+        ],
+        "element": [
+          "木水火",
+          "木金水"
+        ],
+        "group": "同",
+        "mask": "000",
+        "firstSeat": "辰"
+      },
+      "乙未9": {
+        "w": "亥卯未",
+        "xy": "申亥",
+        "water": false,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "蛇玄青",
+          "六白后"
+        ],
+        "element": [
+          "火水木",
+          "木金水"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "未"
+      },
+      "丙申5": {
+        "w": "子申辰",
+        "xy": "丑辰",
+        "water": true,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "蛇玄青",
+          "六后白"
+        ],
+        "element": [
+          "火水木",
+          "木水金"
+        ],
+        "group": "受克",
+        "mask": "201",
+        "firstSeat": "辰"
+      },
+      "己亥9": {
+        "w": "未亥卯",
+        "xy": "亥卯",
+        "water": false,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "青蛇玄",
+          "后六白"
+        ],
+        "element": [
+          "木火水",
+          "水木金"
+        ],
+        "group": "克",
+        "mask": "000",
+        "firstSeat": "卯"
+      },
+      "庚子5": {
+        "w": "子申辰",
+        "xy": "辰申",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "蛇青玄",
+          "青蛇玄"
+        ],
+        "element": [
+          "火木水",
+          "木火水"
+        ],
+        "group": "生",
+        "mask": "201",
+        "firstSeat": "辰"
+      },
+      "庚子9": {
+        "w": "辰申子",
+        "xy": "子辰",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "element": [
+          "水木火",
+          "水火木"
+        ],
+        "group": "生",
+        "mask": "120",
+        "firstSeat": "子"
+      },
+      "辛丑5": {
+        "w": "巳酉丑",
+        "xy": "午酉",
+        "water": false,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "蛇玄青",
+          "玄青蛇"
+        ],
+        "element": [
+          "火水木",
+          "水木火"
+        ],
+        "group": "生",
+        "mask": "102",
+        "firstSeat": "酉"
+      },
+      "辛丑9": {
+        "w": "酉丑巳",
+        "xy": "寅巳",
+        "water": false,
+        "hit": [
+          false,
+          true
+        ],
+        "gods": [
+          "六白后",
+          "青蛇玄"
+        ],
+        "element": [
+          "木金水",
+          "木火水"
+        ],
+        "group": "生",
+        "mask": "201",
+        "firstSeat": "巳"
+      },
+      "壬寅5": {
+        "w": "戌午寅",
+        "xy": "未戌",
+        "water": false,
+        "hit": [
+          false,
+          true
+        ],
+        "gods": [
+          "白后六",
+          "青玄蛇"
+        ],
+        "element": [
+          "金水木",
+          "木水火"
+        ],
+        "group": "同",
+        "mask": "000",
+        "firstSeat": "寅"
+      },
+      "甲辰5": {
+        "w": "子申辰",
+        "xy": "戌子",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "蛇青玄",
+          "青蛇玄"
+        ],
+        "element": [
+          "火木水",
+          "木火水"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "辰"
+      },
+      "甲辰9": {
+        "w": "申子辰",
+        "xy": "午申",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "青蛇玄",
+          "蛇青玄"
+        ],
+        "element": [
+          "木火水",
+          "火木水"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "辰"
+      },
+      "乙巳5": {
+        "w": "酉巳丑",
+        "xy": "子丑",
+        "water": false,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "玄青蛇",
+          "蛇玄青"
+        ],
+        "element": [
+          "水木火",
+          "火水木"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "丑"
+      },
+      "乙巳9": {
+        "w": "酉丑巳",
+        "xy": "申酉",
+        "water": false,
+        "hit": [
+          false,
+          true
+        ],
+        "gods": [
+          "六后白",
+          "蛇青玄"
+        ],
+        "element": [
+          "木水金",
+          "火木水"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "巳"
+      },
+      "丙午5": {
+        "w": "戌午寅",
+        "xy": "丑寅",
+        "water": false,
+        "hit": [
+          false,
+          true
+        ],
+        "gods": [
+          "后白六",
+          "蛇玄青"
+        ],
+        "element": [
+          "水金木",
+          "火水木"
+        ],
+        "group": "受克",
+        "mask": "201",
+        "firstSeat": "寅"
+      },
+      "戊申5": {
+        "w": "子申辰",
+        "xy": "丑辰",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "蛇青玄",
+          "青蛇玄"
+        ],
+        "element": [
+          "火木水",
+          "木火水"
+        ],
+        "group": "克",
+        "mask": "000",
+        "firstSeat": "辰"
+      },
+      "戊申9": {
+        "w": "辰申子",
+        "xy": "酉子",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "element": [
+          "水木火",
+          "水火木"
+        ],
+        "group": "克",
+        "mask": "000",
+        "firstSeat": "子"
+      },
+      "己酉5": {
+        "w": "巳丑酉",
+        "xy": "卯巳",
+        "water": false,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "青蛇玄",
+          "玄青蛇"
+        ],
+        "element": [
+          "木火水",
+          "水木火"
+        ],
+        "group": "克",
+        "mask": "000",
+        "firstSeat": "酉"
+      },
+      "己酉9": {
+        "w": "亥卯未",
+        "xy": "亥丑",
+        "water": false,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "蛇玄青",
+          "六白后"
+        ],
+        "element": [
+          "火水木",
+          "木金水"
+        ],
+        "group": "克",
+        "mask": "012",
+        "firstSeat": "未"
+      },
+      "庚戌5": {
+        "w": "子申辰",
+        "xy": "辰午",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "蛇青玄",
+          "青蛇玄"
+        ],
+        "element": [
+          "火木水",
+          "木火水"
+        ],
+        "group": "生",
+        "mask": "000",
+        "firstSeat": "辰"
+      },
+      "庚戌9": {
+        "w": "辰申子",
+        "xy": "子寅",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "element": [
+          "水木火",
+          "水火木"
+        ],
+        "group": "生",
+        "mask": "000",
+        "firstSeat": "子"
+      },
+      "辛亥9": {
+        "w": "未亥卯",
+        "xy": "寅卯",
+        "water": false,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "蛇青玄",
+          "白六后"
+        ],
+        "element": [
+          "火木水",
+          "金木水"
+        ],
+        "group": "生",
+        "mask": "201",
+        "firstSeat": "卯"
+      },
+      "乙卯9": {
+        "w": "未亥卯",
+        "xy": "申未",
+        "water": false,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "青蛇玄",
+          "后六白"
+        ],
+        "element": [
+          "木火水",
+          "水木金"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "卯"
+      },
+      "丙辰5": {
+        "w": "子申辰",
+        "xy": "丑子",
+        "water": true,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "蛇玄青",
+          "六后白"
+        ],
+        "element": [
+          "火水木",
+          "木水金"
+        ],
+        "group": "受克",
+        "mask": "120",
+        "firstSeat": "辰"
+      },
+      "己未9": {
+        "w": "亥卯未",
+        "xy": "亥亥",
+        "water": false,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "蛇玄青",
+          "六白后"
+        ],
+        "element": [
+          "火水木",
+          "木金水"
+        ],
+        "group": "克",
+        "mask": "000",
+        "firstSeat": "未"
+      },
+      "庚申5": {
+        "w": "子申辰",
+        "xy": "辰辰",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "蛇青玄",
+          "青蛇玄"
+        ],
+        "element": [
+          "火木水",
+          "木火水"
+        ],
+        "group": "生",
+        "mask": "120",
+        "firstSeat": "辰"
+      },
+      "庚申9": {
+        "w": "辰申子",
+        "xy": "子子",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "element": [
+          "水木火",
+          "水火木"
+        ],
+        "group": "生",
+        "mask": "201",
+        "firstSeat": "子"
+      },
+      "辛酉5": {
+        "w": "巳酉丑",
+        "xy": "午巳",
+        "water": false,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "蛇玄青",
+          "玄青蛇"
+        ],
+        "element": [
+          "火水木",
+          "水木火"
+        ],
+        "group": "生",
+        "mask": "021",
+        "firstSeat": "酉"
+      }
+    },
+    "D": {
+      "甲子9": {
+        "w": "辰申子",
+        "xy": "午辰",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "element": [
+          "水木火",
+          "水火木"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "子"
+      },
+      "乙丑5": {
+        "w": "巳丑酉",
+        "xy": "子酉",
+        "water": false,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "青蛇玄",
+          "玄青蛇"
+        ],
+        "element": [
+          "木火水",
+          "水木火"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "酉"
+      },
+      "乙丑9": {
+        "w": "酉丑巳",
+        "xy": "申巳",
+        "water": false,
+        "hit": [
+          false,
+          true
+        ],
+        "gods": [
+          "六后白",
+          "蛇青玄"
+        ],
+        "element": [
+          "木水金",
+          "火木水"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "巳"
+      },
+      "丙寅5": {
+        "w": "戌午寅",
+        "xy": "丑戌",
+        "water": false,
+        "hit": [
+          false,
+          true
+        ],
+        "gods": [
+          "后白六",
+          "蛇玄青"
+        ],
+        "element": [
+          "水金木",
+          "火水木"
+        ],
+        "group": "受克",
+        "mask": "120",
+        "firstSeat": "寅"
+      },
+      "戊辰5": {
+        "w": "子申辰",
+        "xy": "丑子",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "蛇青玄",
+          "青蛇玄"
+        ],
+        "element": [
+          "火木水",
+          "木火水"
+        ],
+        "group": "克",
+        "mask": "000",
+        "firstSeat": "辰"
+      },
+      "戊辰9": {
+        "w": "子辰申",
+        "xy": "酉申",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "蛇玄青",
+          "青玄蛇"
+        ],
+        "element": [
+          "火水木",
+          "木水火"
+        ],
+        "group": "克",
+        "mask": "000",
+        "firstSeat": "申"
+      },
+      "己巳9": {
+        "w": "酉丑巳",
+        "xy": "亥酉",
+        "water": false,
+        "hit": [
+          false,
+          true
+        ],
+        "gods": [
+          "六后白",
+          "蛇青玄"
+        ],
+        "element": [
+          "木水金",
+          "火木水"
+        ],
+        "group": "克",
+        "mask": "000",
+        "firstSeat": "巳"
+      },
+      "庚午9": {
+        "w": "辰申子",
+        "xy": "子戌",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "element": [
+          "水木火",
+          "水火木"
+        ],
+        "group": "生",
+        "mask": "000",
+        "firstSeat": "子"
+      },
+      "辛未9": {
+        "w": "亥卯未",
+        "xy": "寅亥",
+        "water": false,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "青玄蛇",
+          "六后白"
+        ],
+        "element": [
+          "木水火",
+          "木水金"
+        ],
+        "group": "生",
+        "mask": "120",
+        "firstSeat": "未"
+      },
+      "壬申5": {
+        "w": "子申辰",
+        "xy": "未辰",
+        "water": true,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "青玄蛇",
+          "六白后"
+        ],
+        "element": [
+          "木水火",
+          "木金水"
+        ],
+        "group": "同",
+        "mask": "000",
+        "firstSeat": "辰"
+      },
+      "乙亥9": {
+        "w": "未亥卯",
+        "xy": "申卯",
+        "water": false,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "青蛇玄",
+          "后六白"
+        ],
+        "element": [
+          "木火水",
+          "水木金"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "卯"
+      },
+      "丙子5": {
+        "w": "申辰子",
+        "xy": "丑申",
+        "water": true,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "玄青蛇",
+          "后白六"
+        ],
+        "element": [
+          "水木火",
+          "水金木"
+        ],
+        "group": "受克",
+        "mask": "120",
+        "firstSeat": "子"
+      },
+      "己卯9": {
+        "w": "未亥卯",
+        "xy": "亥未",
+        "water": false,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "青蛇玄",
+          "后六白"
+        ],
+        "element": [
+          "木火水",
+          "水木金"
+        ],
+        "group": "克",
+        "mask": "000",
+        "firstSeat": "卯"
+      },
+      "庚辰5": {
+        "w": "子申辰",
+        "xy": "辰子",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "蛇青玄",
+          "青蛇玄"
+        ],
+        "element": [
+          "火木水",
+          "木火水"
+        ],
+        "group": "生",
+        "mask": "012",
+        "firstSeat": "辰"
+      },
+      "庚辰9": {
+        "w": "辰申子",
+        "xy": "子申",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "element": [
+          "水木火",
+          "水火木"
+        ],
+        "group": "生",
+        "mask": "012",
+        "firstSeat": "子"
+      },
+      "辛巳9": {
+        "w": "酉丑巳",
+        "xy": "寅酉",
+        "water": false,
+        "hit": [
+          false,
+          true
+        ],
+        "gods": [
+          "六白后",
+          "青蛇玄"
+        ],
+        "element": [
+          "木金水",
+          "木火水"
+        ],
+        "group": "生",
+        "mask": "120",
+        "firstSeat": "巳"
+      },
+      "壬午5": {
+        "w": "戌午寅",
+        "xy": "未寅",
+        "water": false,
+        "hit": [
+          false,
+          true
+        ],
+        "gods": [
+          "白后六",
+          "青玄蛇"
+        ],
+        "element": [
+          "金水木",
+          "木水火"
+        ],
+        "group": "同",
+        "mask": "000",
+        "firstSeat": "寅"
+      },
+      "甲申5": {
+        "w": "子申辰",
+        "xy": "戌辰",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "蛇青玄",
+          "青蛇玄"
+        ],
+        "element": [
+          "火木水",
+          "木火水"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "辰"
+      },
+      "甲申9": {
+        "w": "辰申子",
+        "xy": "午子",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "element": [
+          "水木火",
+          "水火木"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "子"
+      },
+      "乙酉5": {
+        "w": "巳丑酉",
+        "xy": "子巳",
+        "water": false,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "青蛇玄",
+          "玄青蛇"
+        ],
+        "element": [
+          "木火水",
+          "水木火"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "酉"
+      },
+      "乙酉9": {
+        "w": "申子辰",
+        "xy": "申丑",
+        "water": true,
+        "hit": [
+          false,
+          false
+        ],
+        "gods": [
+          "勾贵常",
+          "贵勾常"
+        ],
+        "element": [
+          "土土土",
+          "土土土"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "辰"
+      },
+      "丁亥10": {
+        "w": "午戌寅",
+        "xy": "戌寅",
+        "water": false,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "青蛇玄",
+          "六后白"
+        ],
+        "element": [
+          "木火水",
+          "木水金"
+        ],
+        "group": "受克",
+        "mask": "120",
+        "firstSeat": "卯"
+      },
+      "戊子9": {
+        "w": "辰申子",
+        "xy": "酉辰",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "element": [
+          "水木火",
+          "水火木"
+        ],
+        "group": "克",
+        "mask": "000",
+        "firstSeat": "子"
+      },
+      "己丑5": {
+        "w": "巳丑酉",
+        "xy": "卯酉",
+        "water": false,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "青蛇玄",
+          "玄青蛇"
+        ],
+        "element": [
+          "木火水",
+          "水木火"
+        ],
+        "group": "克",
+        "mask": "000",
+        "firstSeat": "酉"
+      },
+      "己丑9": {
+        "w": "酉丑巳",
+        "xy": "亥巳",
+        "water": false,
+        "hit": [
+          false,
+          true
+        ],
+        "gods": [
+          "六后白",
+          "蛇青玄"
+        ],
+        "element": [
+          "木水金",
+          "火木水"
+        ],
+        "group": "克",
+        "mask": "000",
+        "firstSeat": "巳"
+      },
+      "庚寅9": {
+        "w": "辰申子",
+        "xy": "子午",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "element": [
+          "水木火",
+          "水火木"
+        ],
+        "group": "生",
+        "mask": "000",
+        "firstSeat": "子"
+      },
+      "辛卯9": {
+        "w": "未亥卯",
+        "xy": "寅未",
+        "water": false,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "蛇青玄",
+          "白六后"
+        ],
+        "element": [
+          "火木水",
+          "金木水"
+        ],
+        "group": "生",
+        "mask": "120",
+        "firstSeat": "卯"
+      },
+      "壬辰5": {
+        "w": "子申辰",
+        "xy": "未子",
+        "water": true,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "青玄蛇",
+          "六白后"
+        ],
+        "element": [
+          "木水火",
+          "木金水"
+        ],
+        "group": "同",
+        "mask": "000",
+        "firstSeat": "辰"
+      },
+      "乙未9": {
+        "w": "亥卯未",
+        "xy": "申亥",
+        "water": false,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "蛇玄青",
+          "六白后"
+        ],
+        "element": [
+          "火水木",
+          "木金水"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "未"
+      },
+      "丙申5": {
+        "w": "子申辰",
+        "xy": "丑辰",
+        "water": true,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "蛇玄青",
+          "六后白"
+        ],
+        "element": [
+          "火水木",
+          "木水金"
+        ],
+        "group": "受克",
+        "mask": "201",
+        "firstSeat": "辰"
+      },
+      "己亥9": {
+        "w": "未亥卯",
+        "xy": "亥卯",
+        "water": false,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "青蛇玄",
+          "后六白"
+        ],
+        "element": [
+          "木火水",
+          "水木金"
+        ],
+        "group": "克",
+        "mask": "000",
+        "firstSeat": "卯"
+      },
+      "庚子5": {
+        "w": "子申辰",
+        "xy": "辰申",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "蛇青玄",
+          "青蛇玄"
+        ],
+        "element": [
+          "火木水",
+          "木火水"
+        ],
+        "group": "生",
+        "mask": "201",
+        "firstSeat": "辰"
+      },
+      "庚子9": {
+        "w": "辰申子",
+        "xy": "子辰",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "element": [
+          "水木火",
+          "水火木"
+        ],
+        "group": "生",
+        "mask": "120",
+        "firstSeat": "子"
+      },
+      "辛丑5": {
+        "w": "巳丑酉",
+        "xy": "午酉",
+        "water": false,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "蛇青玄",
+          "玄蛇青"
+        ],
+        "element": [
+          "火木水",
+          "水火木"
+        ],
+        "group": "生",
+        "mask": "120",
+        "firstSeat": "酉"
+      },
+      "辛丑9": {
+        "w": "酉丑巳",
+        "xy": "寅巳",
+        "water": false,
+        "hit": [
+          false,
+          true
+        ],
+        "gods": [
+          "六白后",
+          "青蛇玄"
+        ],
+        "element": [
+          "木金水",
+          "木火水"
+        ],
+        "group": "生",
+        "mask": "201",
+        "firstSeat": "巳"
+      },
+      "壬寅5": {
+        "w": "戌午寅",
+        "xy": "未戌",
+        "water": false,
+        "hit": [
+          false,
+          true
+        ],
+        "gods": [
+          "白后六",
+          "青玄蛇"
+        ],
+        "element": [
+          "金水木",
+          "木水火"
+        ],
+        "group": "同",
+        "mask": "000",
+        "firstSeat": "寅"
+      },
+      "甲辰5": {
+        "w": "子申辰",
+        "xy": "戌子",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "蛇青玄",
+          "青蛇玄"
+        ],
+        "element": [
+          "火木水",
+          "木火水"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "辰"
+      },
+      "甲辰9": {
+        "w": "申子辰",
+        "xy": "午申",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "青蛇玄",
+          "蛇青玄"
+        ],
+        "element": [
+          "木火水",
+          "火木水"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "辰"
+      },
+      "乙巳5": {
+        "w": "酉巳丑",
+        "xy": "子丑",
+        "water": false,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "玄青蛇",
+          "蛇玄青"
+        ],
+        "element": [
+          "水木火",
+          "火水木"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "丑"
+      },
+      "乙巳9": {
+        "w": "酉丑巳",
+        "xy": "申酉",
+        "water": false,
+        "hit": [
+          false,
+          true
+        ],
+        "gods": [
+          "六后白",
+          "蛇青玄"
+        ],
+        "element": [
+          "木水金",
+          "火木水"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "巳"
+      },
+      "丙午5": {
+        "w": "戌午寅",
+        "xy": "丑寅",
+        "water": false,
+        "hit": [
+          false,
+          true
+        ],
+        "gods": [
+          "后白六",
+          "蛇玄青"
+        ],
+        "element": [
+          "水金木",
+          "火水木"
+        ],
+        "group": "受克",
+        "mask": "201",
+        "firstSeat": "寅"
+      },
+      "戊申5": {
+        "w": "子申辰",
+        "xy": "丑辰",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "蛇青玄",
+          "青蛇玄"
+        ],
+        "element": [
+          "火木水",
+          "木火水"
+        ],
+        "group": "克",
+        "mask": "000",
+        "firstSeat": "辰"
+      },
+      "戊申9": {
+        "w": "辰申子",
+        "xy": "酉子",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "element": [
+          "水木火",
+          "水火木"
+        ],
+        "group": "克",
+        "mask": "000",
+        "firstSeat": "子"
+      },
+      "己酉5": {
+        "w": "巳丑酉",
+        "xy": "卯巳",
+        "water": false,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "青蛇玄",
+          "玄青蛇"
+        ],
+        "element": [
+          "木火水",
+          "水木火"
+        ],
+        "group": "克",
+        "mask": "000",
+        "firstSeat": "酉"
+      },
+      "己酉9": {
+        "w": "亥卯未",
+        "xy": "亥丑",
+        "water": false,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "蛇玄青",
+          "六白后"
+        ],
+        "element": [
+          "火水木",
+          "木金水"
+        ],
+        "group": "克",
+        "mask": "012",
+        "firstSeat": "未"
+      },
+      "庚戌5": {
+        "w": "子申辰",
+        "xy": "辰午",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "蛇青玄",
+          "青蛇玄"
+        ],
+        "element": [
+          "火木水",
+          "木火水"
+        ],
+        "group": "生",
+        "mask": "000",
+        "firstSeat": "辰"
+      },
+      "庚戌9": {
+        "w": "辰申子",
+        "xy": "子寅",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "element": [
+          "水木火",
+          "水火木"
+        ],
+        "group": "生",
+        "mask": "000",
+        "firstSeat": "子"
+      },
+      "辛亥9": {
+        "w": "未亥卯",
+        "xy": "寅卯",
+        "water": false,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "蛇青玄",
+          "白六后"
+        ],
+        "element": [
+          "火木水",
+          "金木水"
+        ],
+        "group": "生",
+        "mask": "201",
+        "firstSeat": "卯"
+      },
+      "乙卯9": {
+        "w": "未亥卯",
+        "xy": "申未",
+        "water": false,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "青蛇玄",
+          "后六白"
+        ],
+        "element": [
+          "木火水",
+          "水木金"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "卯"
+      },
+      "丙辰5": {
+        "w": "子申辰",
+        "xy": "丑子",
+        "water": true,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "蛇玄青",
+          "六后白"
+        ],
+        "element": [
+          "火水木",
+          "木水金"
+        ],
+        "group": "受克",
+        "mask": "120",
+        "firstSeat": "辰"
+      },
+      "己未9": {
+        "w": "亥卯未",
+        "xy": "亥亥",
+        "water": false,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "蛇玄青",
+          "六白后"
+        ],
+        "element": [
+          "火水木",
+          "木金水"
+        ],
+        "group": "克",
+        "mask": "000",
+        "firstSeat": "未"
+      },
+      "庚申5": {
+        "w": "子申辰",
+        "xy": "辰辰",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "蛇青玄",
+          "青蛇玄"
+        ],
+        "element": [
+          "火木水",
+          "木火水"
+        ],
+        "group": "生",
+        "mask": "120",
+        "firstSeat": "辰"
+      },
+      "庚申9": {
+        "w": "辰申子",
+        "xy": "子子",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "element": [
+          "水木火",
+          "水火木"
+        ],
+        "group": "生",
+        "mask": "201",
+        "firstSeat": "子"
+      },
+      "辛酉5": {
+        "w": "巳丑酉",
+        "xy": "午巳",
+        "water": false,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "蛇青玄",
+          "玄蛇青"
+        ],
+        "element": [
+          "火木水",
+          "水火木"
+        ],
+        "group": "生",
+        "mask": "012",
+        "firstSeat": "酉"
+      }
+    },
+    "F": {
+      "甲子9": {
+        "w": "辰申子",
+        "xy": "午辰",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "element": [
+          "水木火",
+          "水火木"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "子"
+      },
+      "乙丑5": {
+        "w": "巳丑酉",
+        "xy": "子酉",
+        "water": false,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "青蛇玄",
+          "玄青蛇"
+        ],
+        "element": [
+          "木火水",
+          "水木火"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "酉"
+      },
+      "乙丑9": {
+        "w": "酉丑巳",
+        "xy": "申巳",
+        "water": false,
+        "hit": [
+          false,
+          true
+        ],
+        "gods": [
+          "六后白",
+          "蛇青玄"
+        ],
+        "element": [
+          "木水金",
+          "火木水"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "巳"
+      },
+      "丙寅5": {
+        "w": "戌午寅",
+        "xy": "丑戌",
+        "water": false,
+        "hit": [
+          false,
+          true
+        ],
+        "gods": [
+          "后白六",
+          "蛇玄青"
+        ],
+        "element": [
+          "水金木",
+          "火水木"
+        ],
+        "group": "受克",
+        "mask": "120",
+        "firstSeat": "寅"
+      },
+      "戊辰5": {
+        "w": "子申辰",
+        "xy": "丑子",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "蛇青玄",
+          "青蛇玄"
+        ],
+        "element": [
+          "火木水",
+          "木火水"
+        ],
+        "group": "克",
+        "mask": "000",
+        "firstSeat": "辰"
+      },
+      "戊辰9": {
+        "w": "子辰申",
+        "xy": "酉申",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "蛇玄青",
+          "青玄蛇"
+        ],
+        "element": [
+          "火水木",
+          "木水火"
+        ],
+        "group": "克",
+        "mask": "000",
+        "firstSeat": "申"
+      },
+      "己巳9": {
+        "w": "酉丑巳",
+        "xy": "亥酉",
+        "water": false,
+        "hit": [
+          false,
+          true
+        ],
+        "gods": [
+          "六后白",
+          "蛇青玄"
+        ],
+        "element": [
+          "木水金",
+          "火木水"
+        ],
+        "group": "克",
+        "mask": "000",
+        "firstSeat": "巳"
+      },
+      "庚午9": {
+        "w": "辰申子",
+        "xy": "子戌",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "element": [
+          "水木火",
+          "水火木"
+        ],
+        "group": "生",
+        "mask": "000",
+        "firstSeat": "子"
+      },
+      "辛未9": {
+        "w": "亥卯未",
+        "xy": "寅亥",
+        "water": false,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "青玄蛇",
+          "六后白"
+        ],
+        "element": [
+          "木水火",
+          "木水金"
+        ],
+        "group": "生",
+        "mask": "120",
+        "firstSeat": "未"
+      },
+      "壬申5": {
+        "w": "子申辰",
+        "xy": "未辰",
+        "water": true,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "青玄蛇",
+          "六白后"
+        ],
+        "element": [
+          "木水火",
+          "木金水"
+        ],
+        "group": "同",
+        "mask": "000",
+        "firstSeat": "辰"
+      },
+      "乙亥9": {
+        "w": "未亥卯",
+        "xy": "申卯",
+        "water": false,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "青蛇玄",
+          "后六白"
+        ],
+        "element": [
+          "木火水",
+          "水木金"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "卯"
+      },
+      "丙子5": {
+        "w": "申辰子",
+        "xy": "丑申",
+        "water": true,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "玄青蛇",
+          "后白六"
+        ],
+        "element": [
+          "水木火",
+          "水金木"
+        ],
+        "group": "受克",
+        "mask": "120",
+        "firstSeat": "子"
+      },
+      "己卯9": {
+        "w": "未亥卯",
+        "xy": "亥未",
+        "water": false,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "青蛇玄",
+          "后六白"
+        ],
+        "element": [
+          "木火水",
+          "水木金"
+        ],
+        "group": "克",
+        "mask": "000",
+        "firstSeat": "卯"
+      },
+      "庚辰5": {
+        "w": "子申辰",
+        "xy": "辰子",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "蛇青玄",
+          "青蛇玄"
+        ],
+        "element": [
+          "火木水",
+          "木火水"
+        ],
+        "group": "生",
+        "mask": "012",
+        "firstSeat": "辰"
+      },
+      "庚辰9": {
+        "w": "辰申子",
+        "xy": "子申",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "element": [
+          "水木火",
+          "水火木"
+        ],
+        "group": "生",
+        "mask": "012",
+        "firstSeat": "子"
+      },
+      "辛巳9": {
+        "w": "酉丑巳",
+        "xy": "寅酉",
+        "water": false,
+        "hit": [
+          false,
+          true
+        ],
+        "gods": [
+          "六白后",
+          "青蛇玄"
+        ],
+        "element": [
+          "木金水",
+          "木火水"
+        ],
+        "group": "生",
+        "mask": "120",
+        "firstSeat": "巳"
+      },
+      "壬午5": {
+        "w": "戌午寅",
+        "xy": "未寅",
+        "water": false,
+        "hit": [
+          false,
+          true
+        ],
+        "gods": [
+          "白后六",
+          "青玄蛇"
+        ],
+        "element": [
+          "金水木",
+          "木水火"
+        ],
+        "group": "同",
+        "mask": "000",
+        "firstSeat": "寅"
+      },
+      "甲申9": {
+        "w": "辰申子",
+        "xy": "午子",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "element": [
+          "水木火",
+          "水火木"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "子"
+      },
+      "乙酉5": {
+        "w": "巳丑酉",
+        "xy": "子巳",
+        "water": false,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "青蛇玄",
+          "玄青蛇"
+        ],
+        "element": [
+          "木火水",
+          "水木火"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "酉"
+      },
+      "乙酉9": {
+        "w": "申子辰",
+        "xy": "申丑",
+        "water": true,
+        "hit": [
+          false,
+          false
+        ],
+        "gods": [
+          "勾贵常",
+          "贵勾常"
+        ],
+        "element": [
+          "土土土",
+          "土土土"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "辰"
+      },
+      "丁亥10": {
+        "w": "午戌寅",
+        "xy": "戌寅",
+        "water": false,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "青蛇玄",
+          "六后白"
+        ],
+        "element": [
+          "木火水",
+          "木水金"
+        ],
+        "group": "受克",
+        "mask": "120",
+        "firstSeat": "卯"
+      },
+      "戊子9": {
+        "w": "辰申子",
+        "xy": "酉辰",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "element": [
+          "水木火",
+          "水火木"
+        ],
+        "group": "克",
+        "mask": "000",
+        "firstSeat": "子"
+      },
+      "己丑5": {
+        "w": "巳丑酉",
+        "xy": "卯酉",
+        "water": false,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "青蛇玄",
+          "玄青蛇"
+        ],
+        "element": [
+          "木火水",
+          "水木火"
+        ],
+        "group": "克",
+        "mask": "000",
+        "firstSeat": "酉"
+      },
+      "己丑9": {
+        "w": "酉丑巳",
+        "xy": "亥巳",
+        "water": false,
+        "hit": [
+          false,
+          true
+        ],
+        "gods": [
+          "六后白",
+          "蛇青玄"
+        ],
+        "element": [
+          "木水金",
+          "火木水"
+        ],
+        "group": "克",
+        "mask": "000",
+        "firstSeat": "巳"
+      },
+      "庚寅9": {
+        "w": "辰申子",
+        "xy": "子午",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "element": [
+          "水木火",
+          "水火木"
+        ],
+        "group": "生",
+        "mask": "000",
+        "firstSeat": "子"
+      },
+      "辛卯9": {
+        "w": "未亥卯",
+        "xy": "寅未",
+        "water": false,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "蛇青玄",
+          "白六后"
+        ],
+        "element": [
+          "火木水",
+          "金木水"
+        ],
+        "group": "生",
+        "mask": "120",
+        "firstSeat": "卯"
+      },
+      "壬辰5": {
+        "w": "子申辰",
+        "xy": "未子",
+        "water": true,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "青玄蛇",
+          "六白后"
+        ],
+        "element": [
+          "木水火",
+          "木金水"
+        ],
+        "group": "同",
+        "mask": "000",
+        "firstSeat": "辰"
+      },
+      "乙未9": {
+        "w": "亥卯未",
+        "xy": "申亥",
+        "water": false,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "蛇玄青",
+          "六白后"
+        ],
+        "element": [
+          "火水木",
+          "木金水"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "未"
+      },
+      "丙申5": {
+        "w": "子申辰",
+        "xy": "丑辰",
+        "water": true,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "蛇玄青",
+          "六后白"
+        ],
+        "element": [
+          "火水木",
+          "木水金"
+        ],
+        "group": "受克",
+        "mask": "201",
+        "firstSeat": "辰"
+      },
+      "己亥9": {
+        "w": "未亥卯",
+        "xy": "亥卯",
+        "water": false,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "青蛇玄",
+          "后六白"
+        ],
+        "element": [
+          "木火水",
+          "水木金"
+        ],
+        "group": "克",
+        "mask": "000",
+        "firstSeat": "卯"
+      },
+      "庚子5": {
+        "w": "子申辰",
+        "xy": "辰申",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "蛇青玄",
+          "青蛇玄"
+        ],
+        "element": [
+          "火木水",
+          "木火水"
+        ],
+        "group": "生",
+        "mask": "201",
+        "firstSeat": "辰"
+      },
+      "庚子9": {
+        "w": "辰申子",
+        "xy": "子辰",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "element": [
+          "水木火",
+          "水火木"
+        ],
+        "group": "生",
+        "mask": "120",
+        "firstSeat": "子"
+      },
+      "辛丑5": {
+        "w": "巳丑酉",
+        "xy": "午酉",
+        "water": false,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "蛇青玄",
+          "玄蛇青"
+        ],
+        "element": [
+          "火木水",
+          "水火木"
+        ],
+        "group": "生",
+        "mask": "120",
+        "firstSeat": "酉"
+      },
+      "辛丑9": {
+        "w": "酉丑巳",
+        "xy": "寅巳",
+        "water": false,
+        "hit": [
+          false,
+          true
+        ],
+        "gods": [
+          "六白后",
+          "青蛇玄"
+        ],
+        "element": [
+          "木金水",
+          "木火水"
+        ],
+        "group": "生",
+        "mask": "201",
+        "firstSeat": "巳"
+      },
+      "壬寅5": {
+        "w": "戌午寅",
+        "xy": "未戌",
+        "water": false,
+        "hit": [
+          false,
+          true
+        ],
+        "gods": [
+          "白后六",
+          "青玄蛇"
+        ],
+        "element": [
+          "金水木",
+          "木水火"
+        ],
+        "group": "同",
+        "mask": "000",
+        "firstSeat": "寅"
+      },
+      "甲辰9": {
+        "w": "申子辰",
+        "xy": "午申",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "青蛇玄",
+          "蛇青玄"
+        ],
+        "element": [
+          "木火水",
+          "火木水"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "辰"
+      },
+      "乙巳5": {
+        "w": "酉巳丑",
+        "xy": "子丑",
+        "water": false,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "玄青蛇",
+          "蛇玄青"
+        ],
+        "element": [
+          "水木火",
+          "火水木"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "丑"
+      },
+      "乙巳9": {
+        "w": "酉丑巳",
+        "xy": "申酉",
+        "water": false,
+        "hit": [
+          false,
+          true
+        ],
+        "gods": [
+          "六后白",
+          "蛇青玄"
+        ],
+        "element": [
+          "木水金",
+          "火木水"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "巳"
+      },
+      "丙午5": {
+        "w": "戌午寅",
+        "xy": "丑寅",
+        "water": false,
+        "hit": [
+          false,
+          true
+        ],
+        "gods": [
+          "后白六",
+          "蛇玄青"
+        ],
+        "element": [
+          "水金木",
+          "火水木"
+        ],
+        "group": "受克",
+        "mask": "201",
+        "firstSeat": "寅"
+      },
+      "戊申5": {
+        "w": "子申辰",
+        "xy": "丑辰",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "蛇青玄",
+          "青蛇玄"
+        ],
+        "element": [
+          "火木水",
+          "木火水"
+        ],
+        "group": "克",
+        "mask": "000",
+        "firstSeat": "辰"
+      },
+      "戊申9": {
+        "w": "辰申子",
+        "xy": "酉子",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "element": [
+          "水木火",
+          "水火木"
+        ],
+        "group": "克",
+        "mask": "000",
+        "firstSeat": "子"
+      },
+      "己酉5": {
+        "w": "巳丑酉",
+        "xy": "卯巳",
+        "water": false,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "青蛇玄",
+          "玄青蛇"
+        ],
+        "element": [
+          "木火水",
+          "水木火"
+        ],
+        "group": "克",
+        "mask": "000",
+        "firstSeat": "酉"
+      },
+      "己酉9": {
+        "w": "亥卯未",
+        "xy": "亥丑",
+        "water": false,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "蛇玄青",
+          "六白后"
+        ],
+        "element": [
+          "火水木",
+          "木金水"
+        ],
+        "group": "克",
+        "mask": "012",
+        "firstSeat": "未"
+      },
+      "庚戌5": {
+        "w": "子申辰",
+        "xy": "辰午",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "蛇青玄",
+          "青蛇玄"
+        ],
+        "element": [
+          "火木水",
+          "木火水"
+        ],
+        "group": "生",
+        "mask": "000",
+        "firstSeat": "辰"
+      },
+      "庚戌9": {
+        "w": "辰申子",
+        "xy": "子寅",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "element": [
+          "水木火",
+          "水火木"
+        ],
+        "group": "生",
+        "mask": "000",
+        "firstSeat": "子"
+      },
+      "辛亥9": {
+        "w": "未亥卯",
+        "xy": "寅卯",
+        "water": false,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "蛇青玄",
+          "白六后"
+        ],
+        "element": [
+          "火木水",
+          "金木水"
+        ],
+        "group": "生",
+        "mask": "201",
+        "firstSeat": "卯"
+      },
+      "乙卯9": {
+        "w": "未亥卯",
+        "xy": "申未",
+        "water": false,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "青蛇玄",
+          "后六白"
+        ],
+        "element": [
+          "木火水",
+          "水木金"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "卯"
+      },
+      "丙辰5": {
+        "w": "子申辰",
+        "xy": "丑子",
+        "water": true,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "蛇玄青",
+          "六后白"
+        ],
+        "element": [
+          "火水木",
+          "木水金"
+        ],
+        "group": "受克",
+        "mask": "120",
+        "firstSeat": "辰"
+      },
+      "己未9": {
+        "w": "未亥卯",
+        "xy": "亥亥",
+        "water": false,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "青蛇玄",
+          "后六白"
+        ],
+        "element": [
+          "木火水",
+          "水木金"
+        ],
+        "group": "克",
+        "mask": "000",
+        "firstSeat": "卯"
+      },
+      "庚申5": {
+        "w": "子申辰",
+        "xy": "辰辰",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "蛇青玄",
+          "青蛇玄"
+        ],
+        "element": [
+          "火木水",
+          "木火水"
+        ],
+        "group": "生",
+        "mask": "120",
+        "firstSeat": "辰"
+      },
+      "庚申9": {
+        "w": "辰申子",
+        "xy": "子子",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "element": [
+          "水木火",
+          "水火木"
+        ],
+        "group": "生",
+        "mask": "201",
+        "firstSeat": "子"
+      },
+      "辛酉5": {
+        "w": "巳丑酉",
+        "xy": "午巳",
+        "water": false,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "蛇青玄",
+          "玄蛇青"
+        ],
+        "element": [
+          "火木水",
+          "水火木"
+        ],
+        "group": "生",
+        "mask": "012",
+        "firstSeat": "酉"
+      }
+    },
+    "S": {
+      "甲子9": {
+        "w": "辰申子",
+        "xy": "午辰",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "element": [
+          "水木火",
+          "水火木"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "子"
+      },
+      "乙丑5": {
+        "w": "巳丑酉",
+        "xy": "子酉",
+        "water": false,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "青蛇玄",
+          "玄青蛇"
+        ],
+        "element": [
+          "木火水",
+          "水木火"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "酉"
+      },
+      "乙丑9": {
+        "w": "酉丑巳",
+        "xy": "申巳",
+        "water": false,
+        "hit": [
+          false,
+          true
+        ],
+        "gods": [
+          "六后白",
+          "蛇青玄"
+        ],
+        "element": [
+          "木水金",
+          "火木水"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "巳"
+      },
+      "丙寅5": {
+        "w": "戌午寅",
+        "xy": "丑戌",
+        "water": false,
+        "hit": [
+          false,
+          true
+        ],
+        "gods": [
+          "后白六",
+          "蛇玄青"
+        ],
+        "element": [
+          "水金木",
+          "火水木"
+        ],
+        "group": "受克",
+        "mask": "120",
+        "firstSeat": "寅"
+      },
+      "戊辰5": {
+        "w": "子申辰",
+        "xy": "丑子",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "蛇青玄",
+          "青蛇玄"
+        ],
+        "element": [
+          "火木水",
+          "木火水"
+        ],
+        "group": "克",
+        "mask": "000",
+        "firstSeat": "辰"
+      },
+      "戊辰9": {
+        "w": "子辰申",
+        "xy": "酉申",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "蛇玄青",
+          "青玄蛇"
+        ],
+        "element": [
+          "火水木",
+          "木水火"
+        ],
+        "group": "克",
+        "mask": "000",
+        "firstSeat": "申"
+      },
+      "己巳9": {
+        "w": "酉丑巳",
+        "xy": "亥酉",
+        "water": false,
+        "hit": [
+          false,
+          true
+        ],
+        "gods": [
+          "六后白",
+          "蛇青玄"
+        ],
+        "element": [
+          "木水金",
+          "火木水"
+        ],
+        "group": "克",
+        "mask": "000",
+        "firstSeat": "巳"
+      },
+      "庚午5": {
+        "w": "子申辰",
+        "xy": "辰寅",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "蛇青玄",
+          "青蛇玄"
+        ],
+        "element": [
+          "火木水",
+          "木火水"
+        ],
+        "group": "生",
+        "mask": "000",
+        "firstSeat": "辰"
+      },
+      "庚午9": {
+        "w": "辰申子",
+        "xy": "子戌",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "element": [
+          "水木火",
+          "水火木"
+        ],
+        "group": "生",
+        "mask": "000",
+        "firstSeat": "子"
+      },
+      "辛未9": {
+        "w": "亥卯未",
+        "xy": "寅亥",
+        "water": false,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "青玄蛇",
+          "六后白"
+        ],
+        "element": [
+          "木水火",
+          "木水金"
+        ],
+        "group": "生",
+        "mask": "120",
+        "firstSeat": "未"
+      },
+      "壬申5": {
+        "w": "子申辰",
+        "xy": "未辰",
+        "water": true,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "青玄蛇",
+          "六白后"
+        ],
+        "element": [
+          "木水火",
+          "木金水"
+        ],
+        "group": "同",
+        "mask": "000",
+        "firstSeat": "辰"
+      },
+      "乙亥9": {
+        "w": "未亥卯",
+        "xy": "申卯",
+        "water": false,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "青蛇玄",
+          "后六白"
+        ],
+        "element": [
+          "木火水",
+          "水木金"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "卯"
+      },
+      "丙子5": {
+        "w": "申辰子",
+        "xy": "丑申",
+        "water": true,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "玄青蛇",
+          "后白六"
+        ],
+        "element": [
+          "水木火",
+          "水金木"
+        ],
+        "group": "受克",
+        "mask": "120",
+        "firstSeat": "子"
+      },
+      "己卯9": {
+        "w": "亥卯未",
+        "xy": "亥未",
+        "water": false,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "蛇玄青",
+          "六白后"
+        ],
+        "element": [
+          "火水木",
+          "木金水"
+        ],
+        "group": "克",
+        "mask": "000",
+        "firstSeat": "未"
+      },
+      "庚辰5": {
+        "w": "子申辰",
+        "xy": "辰子",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "蛇青玄",
+          "青蛇玄"
+        ],
+        "element": [
+          "火木水",
+          "木火水"
+        ],
+        "group": "生",
+        "mask": "012",
+        "firstSeat": "辰"
+      },
+      "庚辰9": {
+        "w": "辰申子",
+        "xy": "子申",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "element": [
+          "水木火",
+          "水火木"
+        ],
+        "group": "生",
+        "mask": "012",
+        "firstSeat": "子"
+      },
+      "辛巳9": {
+        "w": "酉丑巳",
+        "xy": "寅酉",
+        "water": false,
+        "hit": [
+          false,
+          true
+        ],
+        "gods": [
+          "六白后",
+          "青蛇玄"
+        ],
+        "element": [
+          "木金水",
+          "木火水"
+        ],
+        "group": "生",
+        "mask": "120",
+        "firstSeat": "巳"
+      },
+      "壬午5": {
+        "w": "戌午寅",
+        "xy": "未寅",
+        "water": false,
+        "hit": [
+          false,
+          true
+        ],
+        "gods": [
+          "白后六",
+          "青玄蛇"
+        ],
+        "element": [
+          "金水木",
+          "木水火"
+        ],
+        "group": "同",
+        "mask": "000",
+        "firstSeat": "寅"
+      },
+      "甲申5": {
+        "w": "子申辰",
+        "xy": "戌辰",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "蛇青玄",
+          "青蛇玄"
+        ],
+        "element": [
+          "火木水",
+          "木火水"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "辰"
+      },
+      "甲申9": {
+        "w": "辰申子",
+        "xy": "午子",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "element": [
+          "水木火",
+          "水火木"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "子"
+      },
+      "乙酉5": {
+        "w": "巳丑酉",
+        "xy": "子巳",
+        "water": false,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "青蛇玄",
+          "玄青蛇"
+        ],
+        "element": [
+          "木火水",
+          "水木火"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "酉"
+      },
+      "乙酉9": {
+        "w": "申子辰",
+        "xy": "申丑",
+        "water": true,
+        "hit": [
+          false,
+          false
+        ],
+        "gods": [
+          "勾贵常",
+          "贵勾常"
+        ],
+        "element": [
+          "土土土",
+          "土土土"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "辰"
+      },
+      "丁亥10": {
+        "w": "午戌寅",
+        "xy": "戌寅",
+        "water": false,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "青蛇玄",
+          "六后白"
+        ],
+        "element": [
+          "木火水",
+          "木水金"
+        ],
+        "group": "受克",
+        "mask": "120",
+        "firstSeat": "卯"
+      },
+      "戊子9": {
+        "w": "辰申子",
+        "xy": "酉辰",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "element": [
+          "水木火",
+          "水火木"
+        ],
+        "group": "克",
+        "mask": "000",
+        "firstSeat": "子"
+      },
+      "己丑9": {
+        "w": "酉丑巳",
+        "xy": "亥巳",
+        "water": false,
+        "hit": [
+          false,
+          true
+        ],
+        "gods": [
+          "六后白",
+          "蛇青玄"
+        ],
+        "element": [
+          "木水金",
+          "火木水"
+        ],
+        "group": "克",
+        "mask": "000",
+        "firstSeat": "巳"
+      },
+      "庚寅5": {
+        "w": "子申辰",
+        "xy": "辰戌",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "蛇青玄",
+          "青蛇玄"
+        ],
+        "element": [
+          "火木水",
+          "木火水"
+        ],
+        "group": "生",
+        "mask": "000",
+        "firstSeat": "辰"
+      },
+      "庚寅9": {
+        "w": "辰申子",
+        "xy": "子午",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "element": [
+          "水木火",
+          "水火木"
+        ],
+        "group": "生",
+        "mask": "000",
+        "firstSeat": "子"
+      },
+      "辛卯9": {
+        "w": "亥卯未",
+        "xy": "寅未",
+        "water": false,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "青玄蛇",
+          "六后白"
+        ],
+        "element": [
+          "木水火",
+          "木水金"
+        ],
+        "group": "生",
+        "mask": "201",
+        "firstSeat": "未"
+      },
+      "壬辰5": {
+        "w": "子申辰",
+        "xy": "未子",
+        "water": true,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "青玄蛇",
+          "六白后"
+        ],
+        "element": [
+          "木水火",
+          "木金水"
+        ],
+        "group": "同",
+        "mask": "000",
+        "firstSeat": "辰"
+      },
+      "乙未9": {
+        "w": "亥卯未",
+        "xy": "申亥",
+        "water": false,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "蛇玄青",
+          "六白后"
+        ],
+        "element": [
+          "火水木",
+          "木金水"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "未"
+      },
+      "丙申5": {
+        "w": "子申辰",
+        "xy": "丑辰",
+        "water": true,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "蛇玄青",
+          "六后白"
+        ],
+        "element": [
+          "火水木",
+          "木水金"
+        ],
+        "group": "受克",
+        "mask": "201",
+        "firstSeat": "辰"
+      },
+      "己亥9": {
+        "w": "亥卯未",
+        "xy": "亥卯",
+        "water": false,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "蛇玄青",
+          "六白后"
+        ],
+        "element": [
+          "火水木",
+          "木金水"
+        ],
+        "group": "克",
+        "mask": "000",
+        "firstSeat": "未"
+      },
+      "庚子5": {
+        "w": "子申辰",
+        "xy": "辰申",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "蛇青玄",
+          "青蛇玄"
+        ],
+        "element": [
+          "火木水",
+          "木火水"
+        ],
+        "group": "生",
+        "mask": "201",
+        "firstSeat": "辰"
+      },
+      "庚子9": {
+        "w": "辰申子",
+        "xy": "子辰",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "element": [
+          "水木火",
+          "水火木"
+        ],
+        "group": "生",
+        "mask": "120",
+        "firstSeat": "子"
+      },
+      "辛丑5": {
+        "w": "巳丑酉",
+        "xy": "午酉",
+        "water": false,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "蛇青玄",
+          "玄蛇青"
+        ],
+        "element": [
+          "火木水",
+          "水火木"
+        ],
+        "group": "生",
+        "mask": "120",
+        "firstSeat": "酉"
+      },
+      "辛丑9": {
+        "w": "酉丑巳",
+        "xy": "寅巳",
+        "water": false,
+        "hit": [
+          false,
+          true
+        ],
+        "gods": [
+          "六白后",
+          "青蛇玄"
+        ],
+        "element": [
+          "木金水",
+          "木火水"
+        ],
+        "group": "生",
+        "mask": "201",
+        "firstSeat": "巳"
+      },
+      "壬寅5": {
+        "w": "戌午寅",
+        "xy": "未戌",
+        "water": false,
+        "hit": [
+          false,
+          true
+        ],
+        "gods": [
+          "白后六",
+          "青玄蛇"
+        ],
+        "element": [
+          "金水木",
+          "木水火"
+        ],
+        "group": "同",
+        "mask": "000",
+        "firstSeat": "寅"
+      },
+      "甲辰5": {
+        "w": "子申辰",
+        "xy": "戌子",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "蛇青玄",
+          "青蛇玄"
+        ],
+        "element": [
+          "火木水",
+          "木火水"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "辰"
+      },
+      "甲辰9": {
+        "w": "申子辰",
+        "xy": "午申",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "青蛇玄",
+          "蛇青玄"
+        ],
+        "element": [
+          "木火水",
+          "火木水"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "辰"
+      },
+      "乙巳5": {
+        "w": "酉巳丑",
+        "xy": "子丑",
+        "water": false,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "玄青蛇",
+          "蛇玄青"
+        ],
+        "element": [
+          "水木火",
+          "火水木"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "丑"
+      },
+      "乙巳9": {
+        "w": "酉丑巳",
+        "xy": "申酉",
+        "water": false,
+        "hit": [
+          false,
+          true
+        ],
+        "gods": [
+          "六后白",
+          "蛇青玄"
+        ],
+        "element": [
+          "木水金",
+          "火木水"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "巳"
+      },
+      "丙午5": {
+        "w": "戌午寅",
+        "xy": "丑寅",
+        "water": false,
+        "hit": [
+          false,
+          true
+        ],
+        "gods": [
+          "后白六",
+          "蛇玄青"
+        ],
+        "element": [
+          "水金木",
+          "火水木"
+        ],
+        "group": "受克",
+        "mask": "201",
+        "firstSeat": "寅"
+      },
+      "戊申5": {
+        "w": "子申辰",
+        "xy": "丑辰",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "蛇青玄",
+          "青蛇玄"
+        ],
+        "element": [
+          "火木水",
+          "木火水"
+        ],
+        "group": "克",
+        "mask": "000",
+        "firstSeat": "辰"
+      },
+      "戊申9": {
+        "w": "辰申子",
+        "xy": "酉子",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "element": [
+          "水木火",
+          "水火木"
+        ],
+        "group": "克",
+        "mask": "000",
+        "firstSeat": "子"
+      },
+      "己酉9": {
+        "w": "亥卯未",
+        "xy": "亥丑",
+        "water": false,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "蛇玄青",
+          "六白后"
+        ],
+        "element": [
+          "火水木",
+          "木金水"
+        ],
+        "group": "克",
+        "mask": "012",
+        "firstSeat": "未"
+      },
+      "庚戌5": {
+        "w": "子申辰",
+        "xy": "辰午",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "蛇青玄",
+          "青蛇玄"
+        ],
+        "element": [
+          "火木水",
+          "木火水"
+        ],
+        "group": "生",
+        "mask": "000",
+        "firstSeat": "辰"
+      },
+      "庚戌9": {
+        "w": "辰申子",
+        "xy": "子寅",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "element": [
+          "水木火",
+          "水火木"
+        ],
+        "group": "生",
+        "mask": "000",
+        "firstSeat": "子"
+      },
+      "辛亥9": {
+        "w": "未亥卯",
+        "xy": "寅卯",
+        "water": false,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "蛇青玄",
+          "白六后"
+        ],
+        "element": [
+          "火木水",
+          "金木水"
+        ],
+        "group": "生",
+        "mask": "201",
+        "firstSeat": "卯"
+      },
+      "乙卯9": {
+        "w": "亥卯未",
+        "xy": "申未",
+        "water": false,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "蛇玄青",
+          "六白后"
+        ],
+        "element": [
+          "火水木",
+          "木金水"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "未"
+      },
+      "丙辰5": {
+        "w": "子申辰",
+        "xy": "丑子",
+        "water": true,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "蛇玄青",
+          "六后白"
+        ],
+        "element": [
+          "火水木",
+          "木水金"
+        ],
+        "group": "受克",
+        "mask": "120",
+        "firstSeat": "辰"
+      },
+      "己未9": {
+        "w": "亥卯未",
+        "xy": "亥亥",
+        "water": false,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "蛇玄青",
+          "六白后"
+        ],
+        "element": [
+          "火水木",
+          "木金水"
+        ],
+        "group": "克",
+        "mask": "000",
+        "firstSeat": "未"
+      },
+      "庚申5": {
+        "w": "子申辰",
+        "xy": "辰辰",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "蛇青玄",
+          "青蛇玄"
+        ],
+        "element": [
+          "火木水",
+          "木火水"
+        ],
+        "group": "生",
+        "mask": "120",
+        "firstSeat": "辰"
+      },
+      "庚申9": {
+        "w": "辰申子",
+        "xy": "子子",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "element": [
+          "水木火",
+          "水火木"
+        ],
+        "group": "生",
+        "mask": "201",
+        "firstSeat": "子"
+      },
+      "辛酉5": {
+        "w": "巳丑酉",
+        "xy": "午巳",
+        "water": false,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "蛇青玄",
+          "玄蛇青"
+        ],
+        "element": [
+          "火木水",
+          "水火木"
+        ],
+        "group": "生",
+        "mask": "012",
+        "firstSeat": "酉"
+      }
+    },
+    "Y": {
+      "甲子9": {
+        "w": "辰申子",
+        "xy": "午辰",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "element": [
+          "水木火",
+          "水火木"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "子"
+      },
+      "乙丑5": {
+        "w": "巳丑酉",
+        "xy": "子酉",
+        "water": false,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "青蛇玄",
+          "玄青蛇"
+        ],
+        "element": [
+          "木火水",
+          "水木火"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "酉"
+      },
+      "乙丑9": {
+        "w": "酉丑巳",
+        "xy": "申巳",
+        "water": false,
+        "hit": [
+          false,
+          true
+        ],
+        "gods": [
+          "六后白",
+          "蛇青玄"
+        ],
+        "element": [
+          "木水金",
+          "火木水"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "巳"
+      },
+      "丙寅5": {
+        "w": "戌午寅",
+        "xy": "丑戌",
+        "water": false,
+        "hit": [
+          false,
+          true
+        ],
+        "gods": [
+          "后白六",
+          "蛇玄青"
+        ],
+        "element": [
+          "水金木",
+          "火水木"
+        ],
+        "group": "受克",
+        "mask": "120",
+        "firstSeat": "寅"
+      },
+      "戊辰5": {
+        "w": "子申辰",
+        "xy": "丑子",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "蛇青玄",
+          "青蛇玄"
+        ],
+        "element": [
+          "火木水",
+          "木火水"
+        ],
+        "group": "克",
+        "mask": "000",
+        "firstSeat": "辰"
+      },
+      "戊辰9": {
+        "w": "子辰申",
+        "xy": "酉申",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "蛇玄青",
+          "青玄蛇"
+        ],
+        "element": [
+          "火水木",
+          "木水火"
+        ],
+        "group": "克",
+        "mask": "000",
+        "firstSeat": "申"
+      },
+      "己巳9": {
+        "w": "酉丑巳",
+        "xy": "亥酉",
+        "water": false,
+        "hit": [
+          false,
+          true
+        ],
+        "gods": [
+          "六后白",
+          "蛇青玄"
+        ],
+        "element": [
+          "木水金",
+          "火木水"
+        ],
+        "group": "克",
+        "mask": "000",
+        "firstSeat": "巳"
+      },
+      "庚午5": {
+        "w": "子申辰",
+        "xy": "辰寅",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "蛇青玄",
+          "青蛇玄"
+        ],
+        "element": [
+          "火木水",
+          "木火水"
+        ],
+        "group": "生",
+        "mask": "000",
+        "firstSeat": "辰"
+      },
+      "庚午9": {
+        "w": "辰申子",
+        "xy": "子戌",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "element": [
+          "水木火",
+          "水火木"
+        ],
+        "group": "生",
+        "mask": "000",
+        "firstSeat": "子"
+      },
+      "辛未9": {
+        "w": "亥卯未",
+        "xy": "寅亥",
+        "water": false,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "青玄蛇",
+          "六后白"
+        ],
+        "element": [
+          "木水火",
+          "木水金"
+        ],
+        "group": "生",
+        "mask": "120",
+        "firstSeat": "未"
+      },
+      "壬申5": {
+        "w": "子申辰",
+        "xy": "未辰",
+        "water": true,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "青玄蛇",
+          "六白后"
+        ],
+        "element": [
+          "木水火",
+          "木金水"
+        ],
+        "group": "同",
+        "mask": "000",
+        "firstSeat": "辰"
+      },
+      "乙亥9": {
+        "w": "未亥卯",
+        "xy": "申卯",
+        "water": false,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "青蛇玄",
+          "后六白"
+        ],
+        "element": [
+          "木火水",
+          "水木金"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "卯"
+      },
+      "丙子5": {
+        "w": "申辰子",
+        "xy": "丑申",
+        "water": true,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "玄青蛇",
+          "后白六"
+        ],
+        "element": [
+          "水木火",
+          "水金木"
+        ],
+        "group": "受克",
+        "mask": "120",
+        "firstSeat": "子"
+      },
+      "己卯9": {
+        "w": "亥卯未",
+        "xy": "亥未",
+        "water": false,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "蛇玄青",
+          "六白后"
+        ],
+        "element": [
+          "火水木",
+          "木金水"
+        ],
+        "group": "克",
+        "mask": "000",
+        "firstSeat": "未"
+      },
+      "庚辰5": {
+        "w": "子申辰",
+        "xy": "辰子",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "蛇青玄",
+          "青蛇玄"
+        ],
+        "element": [
+          "火木水",
+          "木火水"
+        ],
+        "group": "生",
+        "mask": "012",
+        "firstSeat": "辰"
+      },
+      "庚辰9": {
+        "w": "辰申子",
+        "xy": "子申",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "element": [
+          "水木火",
+          "水火木"
+        ],
+        "group": "生",
+        "mask": "012",
+        "firstSeat": "子"
+      },
+      "辛巳9": {
+        "w": "酉丑巳",
+        "xy": "寅酉",
+        "water": false,
+        "hit": [
+          false,
+          true
+        ],
+        "gods": [
+          "六白后",
+          "青蛇玄"
+        ],
+        "element": [
+          "木金水",
+          "木火水"
+        ],
+        "group": "生",
+        "mask": "120",
+        "firstSeat": "巳"
+      },
+      "壬午5": {
+        "w": "戌午寅",
+        "xy": "未寅",
+        "water": false,
+        "hit": [
+          false,
+          true
+        ],
+        "gods": [
+          "白后六",
+          "青玄蛇"
+        ],
+        "element": [
+          "金水木",
+          "木水火"
+        ],
+        "group": "同",
+        "mask": "000",
+        "firstSeat": "寅"
+      },
+      "甲申5": {
+        "w": "子申辰",
+        "xy": "戌辰",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "蛇青玄",
+          "青蛇玄"
+        ],
+        "element": [
+          "火木水",
+          "木火水"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "辰"
+      },
+      "甲申9": {
+        "w": "辰申子",
+        "xy": "午子",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "element": [
+          "水木火",
+          "水火木"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "子"
+      },
+      "乙酉5": {
+        "w": "巳丑酉",
+        "xy": "子巳",
+        "water": false,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "青蛇玄",
+          "玄青蛇"
+        ],
+        "element": [
+          "木火水",
+          "水木火"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "酉"
+      },
+      "乙酉9": {
+        "w": "申子辰",
+        "xy": "申丑",
+        "water": true,
+        "hit": [
+          false,
+          false
+        ],
+        "gods": [
+          "勾贵常",
+          "贵勾常"
+        ],
+        "element": [
+          "土土土",
+          "土土土"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "辰"
+      },
+      "丁亥10": {
+        "w": "午戌寅",
+        "xy": "戌寅",
+        "water": false,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "青蛇玄",
+          "六后白"
+        ],
+        "element": [
+          "木火水",
+          "木水金"
+        ],
+        "group": "受克",
+        "mask": "120",
+        "firstSeat": "卯"
+      },
+      "戊子9": {
+        "w": "辰申子",
+        "xy": "酉辰",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "element": [
+          "水木火",
+          "水火木"
+        ],
+        "group": "克",
+        "mask": "000",
+        "firstSeat": "子"
+      },
+      "己丑9": {
+        "w": "酉丑巳",
+        "xy": "亥巳",
+        "water": false,
+        "hit": [
+          false,
+          true
+        ],
+        "gods": [
+          "六后白",
+          "蛇青玄"
+        ],
+        "element": [
+          "木水金",
+          "火木水"
+        ],
+        "group": "克",
+        "mask": "000",
+        "firstSeat": "巳"
+      },
+      "庚寅5": {
+        "w": "子申辰",
+        "xy": "辰戌",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "蛇青玄",
+          "青蛇玄"
+        ],
+        "element": [
+          "火木水",
+          "木火水"
+        ],
+        "group": "生",
+        "mask": "000",
+        "firstSeat": "辰"
+      },
+      "庚寅9": {
+        "w": "辰申子",
+        "xy": "子午",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "element": [
+          "水木火",
+          "水火木"
+        ],
+        "group": "生",
+        "mask": "000",
+        "firstSeat": "子"
+      },
+      "辛卯9": {
+        "w": "亥卯未",
+        "xy": "寅未",
+        "water": false,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "青玄蛇",
+          "六后白"
+        ],
+        "element": [
+          "木水火",
+          "木水金"
+        ],
+        "group": "生",
+        "mask": "201",
+        "firstSeat": "未"
+      },
+      "壬辰5": {
+        "w": "子申辰",
+        "xy": "未子",
+        "water": true,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "青玄蛇",
+          "六白后"
+        ],
+        "element": [
+          "木水火",
+          "木金水"
+        ],
+        "group": "同",
+        "mask": "000",
+        "firstSeat": "辰"
+      },
+      "乙未9": {
+        "w": "亥卯未",
+        "xy": "申亥",
+        "water": false,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "蛇玄青",
+          "六白后"
+        ],
+        "element": [
+          "火水木",
+          "木金水"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "未"
+      },
+      "丙申5": {
+        "w": "子申辰",
+        "xy": "丑辰",
+        "water": true,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "蛇玄青",
+          "六后白"
+        ],
+        "element": [
+          "火水木",
+          "木水金"
+        ],
+        "group": "受克",
+        "mask": "201",
+        "firstSeat": "辰"
+      },
+      "己亥9": {
+        "w": "亥卯未",
+        "xy": "亥卯",
+        "water": false,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "蛇玄青",
+          "六白后"
+        ],
+        "element": [
+          "火水木",
+          "木金水"
+        ],
+        "group": "克",
+        "mask": "000",
+        "firstSeat": "未"
+      },
+      "庚子5": {
+        "w": "子申辰",
+        "xy": "辰申",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "蛇青玄",
+          "青蛇玄"
+        ],
+        "element": [
+          "火木水",
+          "木火水"
+        ],
+        "group": "生",
+        "mask": "201",
+        "firstSeat": "辰"
+      },
+      "庚子9": {
+        "w": "辰申子",
+        "xy": "子辰",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "element": [
+          "水木火",
+          "水火木"
+        ],
+        "group": "生",
+        "mask": "120",
+        "firstSeat": "子"
+      },
+      "辛丑5": {
+        "w": "巳丑酉",
+        "xy": "午酉",
+        "water": false,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "蛇青玄",
+          "玄蛇青"
+        ],
+        "element": [
+          "火木水",
+          "水火木"
+        ],
+        "group": "生",
+        "mask": "120",
+        "firstSeat": "酉"
+      },
+      "辛丑9": {
+        "w": "酉丑巳",
+        "xy": "寅巳",
+        "water": false,
+        "hit": [
+          false,
+          true
+        ],
+        "gods": [
+          "六白后",
+          "青蛇玄"
+        ],
+        "element": [
+          "木金水",
+          "木火水"
+        ],
+        "group": "生",
+        "mask": "201",
+        "firstSeat": "巳"
+      },
+      "壬寅5": {
+        "w": "戌午寅",
+        "xy": "未戌",
+        "water": false,
+        "hit": [
+          false,
+          true
+        ],
+        "gods": [
+          "白后六",
+          "青玄蛇"
+        ],
+        "element": [
+          "金水木",
+          "木水火"
+        ],
+        "group": "同",
+        "mask": "000",
+        "firstSeat": "寅"
+      },
+      "甲辰5": {
+        "w": "子申辰",
+        "xy": "戌子",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "蛇青玄",
+          "青蛇玄"
+        ],
+        "element": [
+          "火木水",
+          "木火水"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "辰"
+      },
+      "甲辰9": {
+        "w": "申子辰",
+        "xy": "午申",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "青蛇玄",
+          "蛇青玄"
+        ],
+        "element": [
+          "木火水",
+          "火木水"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "辰"
+      },
+      "乙巳5": {
+        "w": "酉巳丑",
+        "xy": "子丑",
+        "water": false,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "玄青蛇",
+          "蛇玄青"
+        ],
+        "element": [
+          "水木火",
+          "火水木"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "丑"
+      },
+      "乙巳9": {
+        "w": "酉丑巳",
+        "xy": "申酉",
+        "water": false,
+        "hit": [
+          false,
+          true
+        ],
+        "gods": [
+          "六后白",
+          "蛇青玄"
+        ],
+        "element": [
+          "木水金",
+          "火木水"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "巳"
+      },
+      "丙午5": {
+        "w": "戌午寅",
+        "xy": "丑寅",
+        "water": false,
+        "hit": [
+          false,
+          true
+        ],
+        "gods": [
+          "后白六",
+          "蛇玄青"
+        ],
+        "element": [
+          "水金木",
+          "火水木"
+        ],
+        "group": "受克",
+        "mask": "201",
+        "firstSeat": "寅"
+      },
+      "戊申5": {
+        "w": "子申辰",
+        "xy": "丑辰",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "蛇青玄",
+          "青蛇玄"
+        ],
+        "element": [
+          "火木水",
+          "木火水"
+        ],
+        "group": "克",
+        "mask": "000",
+        "firstSeat": "辰"
+      },
+      "戊申9": {
+        "w": "辰申子",
+        "xy": "酉子",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "element": [
+          "水木火",
+          "水火木"
+        ],
+        "group": "克",
+        "mask": "000",
+        "firstSeat": "子"
+      },
+      "己酉9": {
+        "w": "亥卯未",
+        "xy": "亥丑",
+        "water": false,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "蛇玄青",
+          "六白后"
+        ],
+        "element": [
+          "火水木",
+          "木金水"
+        ],
+        "group": "克",
+        "mask": "012",
+        "firstSeat": "未"
+      },
+      "庚戌5": {
+        "w": "子申辰",
+        "xy": "辰午",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "蛇青玄",
+          "青蛇玄"
+        ],
+        "element": [
+          "火木水",
+          "木火水"
+        ],
+        "group": "生",
+        "mask": "000",
+        "firstSeat": "辰"
+      },
+      "庚戌9": {
+        "w": "辰申子",
+        "xy": "子寅",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "element": [
+          "水木火",
+          "水火木"
+        ],
+        "group": "生",
+        "mask": "000",
+        "firstSeat": "子"
+      },
+      "辛亥9": {
+        "w": "未亥卯",
+        "xy": "寅卯",
+        "water": false,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "蛇青玄",
+          "白六后"
+        ],
+        "element": [
+          "火木水",
+          "金木水"
+        ],
+        "group": "生",
+        "mask": "201",
+        "firstSeat": "卯"
+      },
+      "乙卯9": {
+        "w": "亥卯未",
+        "xy": "申未",
+        "water": false,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "蛇玄青",
+          "六白后"
+        ],
+        "element": [
+          "火水木",
+          "木金水"
+        ],
+        "group": "受生",
+        "mask": "000",
+        "firstSeat": "未"
+      },
+      "丙辰5": {
+        "w": "子申辰",
+        "xy": "丑子",
+        "water": true,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "蛇玄青",
+          "六后白"
+        ],
+        "element": [
+          "火水木",
+          "木水金"
+        ],
+        "group": "受克",
+        "mask": "120",
+        "firstSeat": "辰"
+      },
+      "己未9": {
+        "w": "亥卯未",
+        "xy": "亥亥",
+        "water": false,
+        "hit": [
+          true,
+          false
+        ],
+        "gods": [
+          "蛇玄青",
+          "六白后"
+        ],
+        "element": [
+          "火水木",
+          "木金水"
+        ],
+        "group": "克",
+        "mask": "000",
+        "firstSeat": "未"
+      },
+      "庚申5": {
+        "w": "子申辰",
+        "xy": "辰辰",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "蛇青玄",
+          "青蛇玄"
+        ],
+        "element": [
+          "火木水",
+          "木火水"
+        ],
+        "group": "生",
+        "mask": "120",
+        "firstSeat": "辰"
+      },
+      "庚申9": {
+        "w": "辰申子",
+        "xy": "子子",
+        "water": true,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "玄青蛇",
+          "玄蛇青"
+        ],
+        "element": [
+          "水木火",
+          "水火木"
+        ],
+        "group": "生",
+        "mask": "201",
+        "firstSeat": "子"
+      },
+      "辛酉5": {
+        "w": "巳丑酉",
+        "xy": "午巳",
+        "water": false,
+        "hit": [
+          true,
+          true
+        ],
+        "gods": [
+          "蛇青玄",
+          "玄蛇青"
+        ],
+        "element": [
+          "火木水",
+          "水火木"
+        ],
+        "group": "生",
+        "mask": "012",
+        "firstSeat": "酉"
+      }
+    }
+  }
+}
