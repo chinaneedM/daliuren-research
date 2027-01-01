@@ -1,0 +1,194 @@
+{
+  "rows": {
+    "甲": {
+      "wealth": [
+        "丑",
+        "辰",
+        "未",
+        "戌"
+      ],
+      "tomb": "未",
+      "shared": true,
+      "direct": {
+        "丑": "妾",
+        "辰": "妻",
+        "未": "妾",
+        "戌": "妻"
+      },
+      "yinTomb": true
+    },
+    "乙": {
+      "wealth": [
+        "丑",
+        "辰",
+        "未",
+        "戌"
+      ],
+      "tomb": "未",
+      "shared": true,
+      "direct": {
+        "丑": "妾",
+        "辰": "妻",
+        "未": "妾",
+        "戌": "妻"
+      },
+      "yinTomb": true
+    },
+    "丙": {
+      "wealth": [
+        "申",
+        "酉"
+      ],
+      "tomb": "戌",
+      "shared": false,
+      "direct": {
+        "申": "妻",
+        "酉": "妾"
+      },
+      "yinTomb": false
+    },
+    "丁": {
+      "wealth": [
+        "申",
+        "酉"
+      ],
+      "tomb": "戌",
+      "shared": false,
+      "direct": {
+        "申": "妻",
+        "酉": "妾"
+      },
+      "yinTomb": false
+    },
+    "戊": {
+      "wealth": [
+        "子",
+        "亥"
+      ],
+      "tomb": "辰",
+      "shared": false,
+      "direct": {
+        "子": "妻",
+        "亥": "妾"
+      },
+      "yinTomb": false
+    },
+    "己": {
+      "wealth": [
+        "子",
+        "亥"
+      ],
+      "tomb": "辰",
+      "shared": false,
+      "direct": {
+        "子": "妻",
+        "亥": "妾"
+      },
+      "yinTomb": false
+    },
+    "庚": {
+      "wealth": [
+        "寅",
+        "卯"
+      ],
+      "tomb": "丑",
+      "shared": false,
+      "direct": {
+        "寅": "妻",
+        "卯": "妾"
+      },
+      "yinTomb": true
+    },
+    "辛": {
+      "wealth": [
+        "寅",
+        "卯"
+      ],
+      "tomb": "丑",
+      "shared": false,
+      "direct": {
+        "寅": "妻",
+        "卯": "妾"
+      },
+      "yinTomb": true
+    },
+    "壬": {
+      "wealth": [
+        "巳",
+        "午"
+      ],
+      "tomb": "辰",
+      "shared": false,
+      "direct": {
+        "巳": "妾",
+        "午": "妻"
+      },
+      "yinTomb": false
+    },
+    "癸": {
+      "wealth": [
+        "巳",
+        "午"
+      ],
+      "tomb": "辰",
+      "shared": false,
+      "direct": {
+        "巳": "妾",
+        "午": "妻"
+      },
+      "yinTomb": false
+    }
+  },
+  "mediators": {
+    "己": {
+      "nextStem": "庚",
+      "byStep": "庚申",
+      "record": "庚申",
+      "expectedElement": "申酉",
+      "partner": "乙",
+      "home": "辰",
+      "combined": "巳",
+      "inlaw": "卯"
+    },
+    "乙": {
+      "nextStem": "丙",
+      "byStep": "丙巳",
+      "record": "丙巳",
+      "expectedElement": "巳午",
+      "partner": "辛",
+      "home": "戌",
+      "combined": "申",
+      "inlaw": "戌"
+    },
+    "辛": {
+      "nextStem": "壬",
+      "byStep": "壬亥",
+      "record": "壬亥",
+      "expectedElement": "子亥",
+      "partner": "丁",
+      "home": "未",
+      "combined": "寅",
+      "inlaw": "未"
+    },
+    "丁": {
+      "nextStem": "戊",
+      "byStep": "戊巳",
+      "record": "庚申",
+      "expectedElement": "丑辰未戌",
+      "partner": "乙",
+      "home": "辰",
+      "combined": "巳",
+      "inlaw": "卯"
+    },
+    "癸": {
+      "nextStem": "甲",
+      "byStep": "甲寅",
+      "record": "甲寅",
+      "expectedElement": "寅卯",
+      "partner": "己",
+      "home": "未",
+      "combined": "亥",
+      "inlaw": "未"
+    }
+  }
+}

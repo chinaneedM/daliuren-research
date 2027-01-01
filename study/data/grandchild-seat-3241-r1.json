@@ -1,0 +1,269 @@
+{
+  "q": {
+    "key": "甲子6",
+    "delta": 7,
+    "lessons": [
+      "酉甲",
+      "辰酉",
+      "未子",
+      "寅未"
+    ],
+    "layer": "克",
+    "positions": "134",
+    "raw": "酉未寅",
+    "ground": {
+      "酉": "寅",
+      "未": "子",
+      "寅": "未"
+    },
+    "eligible": "寅",
+    "marks": {
+      "寅": [
+        "未=未己",
+        "戌=戌",
+        "丑=丑"
+      ]
+    },
+    "depths": {
+      "寅": 4
+    },
+    "parity_first": "寅",
+    "rank_first": "酉",
+    "depth_after_parity": "寅"
+  },
+  "variants": {
+    "K": "寅酉辰",
+    "T": "寅酉申",
+    "D": "寅酉辰",
+    "F": "寅酉辰",
+    "S": "寅酉辰",
+    "Y": "寅酉辰"
+  },
+  "trials": {
+    "子": {
+      "seats": "未寅巳",
+      "mask": "000",
+      "gods": [
+        "后勾蛇",
+        "白朱青"
+      ],
+      "matches": ""
+    },
+    "丑": {
+      "seats": "未寅午",
+      "mask": "000",
+      "gods": [
+        "后勾贵",
+        "白朱空"
+      ],
+      "matches": ""
+    },
+    "寅": {
+      "seats": "未寅未",
+      "mask": "000",
+      "gods": [
+        "后勾后",
+        "白朱白"
+      ],
+      "matches": ""
+    },
+    "卯": {
+      "seats": "未寅申",
+      "mask": "000",
+      "gods": [
+        "后勾阴",
+        "白朱常"
+      ],
+      "matches": ""
+    },
+    "辰": {
+      "seats": "未寅酉",
+      "mask": "000",
+      "gods": [
+        "后勾玄",
+        "白朱玄"
+      ],
+      "matches": "丑"
+    },
+    "巳": {
+      "seats": "未寅戌",
+      "mask": "002",
+      "gods": [
+        "后勾常",
+        "白朱阴"
+      ],
+      "matches": ""
+    },
+    "午": {
+      "seats": "未寅亥",
+      "mask": "002",
+      "gods": [
+        "后勾白",
+        "白朱后"
+      ],
+      "matches": ""
+    },
+    "未": {
+      "seats": "未寅子",
+      "mask": "000",
+      "gods": [
+        "后勾空",
+        "白朱贵"
+      ],
+      "matches": ""
+    },
+    "申": {
+      "seats": "未寅丑",
+      "mask": "000",
+      "gods": [
+        "后勾青",
+        "白朱蛇"
+      ],
+      "matches": ""
+    },
+    "酉": {
+      "seats": "未寅寅",
+      "mask": "000",
+      "gods": [
+        "后勾勾",
+        "白朱朱"
+      ],
+      "matches": ""
+    },
+    "戌": {
+      "seats": "未寅卯",
+      "mask": "001",
+      "gods": [
+        "后勾六",
+        "白朱六"
+      ],
+      "matches": ""
+    },
+    "亥": {
+      "seats": "未寅辰",
+      "mask": "001",
+      "gods": [
+        "后勾朱",
+        "白朱勾"
+      ],
+      "matches": ""
+    }
+  },
+  "examples": [
+    {
+      "key": "甲子1",
+      "seat": "寅",
+      "books": "KTDFSY"
+    },
+    {
+      "key": "甲子6",
+      "seat": "未",
+      "books": "KTDFSY"
+    },
+    {
+      "key": "甲子7",
+      "seat": "申",
+      "books": "KTDFSY"
+    },
+    {
+      "key": "乙丑8",
+      "seat": "酉",
+      "books": "KTDFSY"
+    },
+    {
+      "key": "乙丑12",
+      "seat": "丑",
+      "books": "KTDFSY"
+    },
+    {
+      "key": "甲戌1",
+      "seat": "寅",
+      "books": "KTDFSY"
+    },
+    {
+      "key": "甲戌7",
+      "seat": "申",
+      "books": "KTDFSY"
+    },
+    {
+      "key": "甲戌9",
+      "seat": "戌",
+      "books": "KTDFSY"
+    },
+    {
+      "key": "乙亥8",
+      "seat": "酉",
+      "books": "KTDFSY"
+    },
+    {
+      "key": "甲申1",
+      "seat": "寅",
+      "books": "KTDFSY"
+    },
+    {
+      "key": "甲申7",
+      "seat": "申",
+      "books": "KTDFSY"
+    },
+    {
+      "key": "甲午1",
+      "seat": "寅",
+      "books": "KTDFSY"
+    },
+    {
+      "key": "甲午3",
+      "seat": "辰",
+      "books": "SY"
+    },
+    {
+      "key": "甲午7",
+      "seat": "申",
+      "books": "KTDFSY"
+    },
+    {
+      "key": "甲午9",
+      "seat": "戌",
+      "books": "KTDFSY"
+    },
+    {
+      "key": "甲辰1",
+      "seat": "寅",
+      "books": "KTDFSY"
+    },
+    {
+      "key": "甲辰3",
+      "seat": "辰",
+      "books": "SY"
+    },
+    {
+      "key": "甲辰7",
+      "seat": "申",
+      "books": "KTDFSY"
+    },
+    {
+      "key": "甲辰8",
+      "seat": "酉",
+      "books": "KTDF"
+    },
+    {
+      "key": "乙巳8",
+      "seat": "酉",
+      "books": "KTDFSY"
+    },
+    {
+      "key": "甲寅1",
+      "seat": "寅",
+      "books": "KTDFSY"
+    },
+    {
+      "key": "甲寅7",
+      "seat": "申",
+      "books": "KTDFSY"
+    },
+    {
+      "key": "乙卯8",
+      "seat": "酉",
+      "books": "KTDFSY"
+    }
+  ]
+}
