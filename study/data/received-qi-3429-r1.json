@@ -1,0 +1,150 @@
+{
+  "申": {
+    "寅": {
+      "born": "丙",
+      "received": "庚",
+      "fetal": "",
+      "next": "卯",
+      "next_fetal": "庚",
+      "expected": "庚",
+      "match": true,
+      "children": "戊",
+      "child_match": false,
+      "stages": {
+        "甲": "官",
+        "丙": "生",
+        "戊": "病",
+        "庚": "绝",
+        "壬": "病"
+      }
+    },
+    "巳": {
+      "born": "庚",
+      "received": "戊壬",
+      "fetal": "",
+      "next": "午",
+      "next_fetal": "戊壬",
+      "expected": "壬戊",
+      "match": true,
+      "children": "壬",
+      "child_match": false,
+      "stages": {
+        "甲": "病",
+        "丙": "官",
+        "戊": "绝",
+        "庚": "生",
+        "壬": "绝"
+      }
+    },
+    "申": {
+      "born": "戊壬",
+      "received": "甲",
+      "fetal": "",
+      "next": "酉",
+      "next_fetal": "甲",
+      "expected": "甲",
+      "match": true,
+      "children": "庚甲",
+      "child_match": false,
+      "stages": {
+        "甲": "绝",
+        "丙": "病",
+        "戊": "生",
+        "庚": "官",
+        "壬": "生"
+      }
+    },
+    "亥": {
+      "born": "甲",
+      "received": "丙",
+      "fetal": "",
+      "next": "子",
+      "next_fetal": "丙",
+      "expected": "丙",
+      "match": true,
+      "children": "丙",
+      "child_match": true,
+      "stages": {
+        "甲": "生",
+        "丙": "绝",
+        "戊": "官",
+        "庚": "病",
+        "壬": "官"
+      }
+    }
+  },
+  "寅": {
+    "寅": {
+      "born": "丙戊",
+      "received": "庚",
+      "fetal": "",
+      "next": "卯",
+      "next_fetal": "庚",
+      "expected": "庚",
+      "match": true,
+      "children": "戊庚",
+      "child_match": false,
+      "stages": {
+        "甲": "官",
+        "丙": "生",
+        "戊": "生",
+        "庚": "绝",
+        "壬": "病"
+      }
+    },
+    "巳": {
+      "born": "庚",
+      "received": "壬",
+      "fetal": "",
+      "next": "午",
+      "next_fetal": "壬",
+      "expected": "壬戊",
+      "match": false,
+      "children": "壬",
+      "child_match": false,
+      "stages": {
+        "甲": "病",
+        "丙": "官",
+        "戊": "官",
+        "庚": "生",
+        "壬": "绝"
+      }
+    },
+    "申": {
+      "born": "壬",
+      "received": "甲",
+      "fetal": "",
+      "next": "酉",
+      "next_fetal": "甲",
+      "expected": "甲",
+      "match": true,
+      "children": "甲",
+      "child_match": true,
+      "stages": {
+        "甲": "绝",
+        "丙": "病",
+        "戊": "病",
+        "庚": "官",
+        "壬": "生"
+      }
+    },
+    "亥": {
+      "born": "甲",
+      "received": "丙戊",
+      "fetal": "",
+      "next": "子",
+      "next_fetal": "丙戊",
+      "expected": "丙",
+      "match": false,
+      "children": "丙",
+      "child_match": true,
+      "stages": {
+        "甲": "生",
+        "丙": "绝",
+        "戊": "绝",
+        "庚": "病",
+        "壬": "官"
+      }
+    }
+  }
+}
