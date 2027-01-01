@@ -1,6 +1,6 @@
 # SESSION-3455｜德庆、刑德与刑伤：同一德名下的三种关系域
 
-2027-01-01 · D8 · 承 3454。前篇：[子归母](SESSION-3454-D8-RETURN-MOTHER-R1.md)、[始克终与终克始](SESSION-3448-D8-END-CONTROL-R1.md)。原典：[《六壬大全》卷八](https://zh.wikisource.org/zh-hans/六壬大全/8) L456–457、L644–671、L673–；[卷九](https://zh.wikisource.org/zh-hans/六壬大全/9) L1108–1160；[卷十](https://zh.wikisource.org/zh-hans/六壬大全/10) L116–145。
+2027-01-01 · D8 · 承 3454。前篇：[子归母](SESSION-3454-D8-RETURN-MOTHER-R1.md)、[始克终与终克始](SESSION-3448-D8-END-CONTROL-R1.md)。原典：[《六壬大全》卷八](https://zh.wikisource.org/zh-hans/六壬大全/8) L456–457、L644–671、L673–675；[卷九](https://zh.wikisource.org/zh-hans/六壬大全/9) L1108–1160；[卷十](https://zh.wikisource.org/zh-hans/六壬大全/10) L116–145。
 
 ## 一、问题与边界
 
