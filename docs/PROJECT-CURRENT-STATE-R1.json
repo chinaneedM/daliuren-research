@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "state_version": "0.6.949",
+  "state_version": "0.6.950",
   "last_updated_date": "2027-01-01",
   "project": "大六壬·共同研习、历史考据与软件构建",
   "repository": "chinaneedM/daliuren-research",
@@ -3406,7 +3406,8 @@
     "docs/source-registry/objects/fe9de8edffe6c22bbe5a0d2234c30f8f1dce92de4f4ce836c1a179a6428c1b29.part",
     "study/SESSION-3483-D8-ZHIGUAN-FENJI-2025-EDITION-AND-ROUGH-COLLATION-VARIANTS-R1.md",
     "study/SESSION-3484-D8-ZHIGUAN-FENJI-NCL-CATALOGUE-AND-SIKU-DIGITAL-WITNESS-R1.md",
-    "study/SESSION-3485-D8-ZHIGUAN-FENJI-VOL15-CADAL-SCAN-AND-READING-CORRECTIONS-R1.md"
+    "study/SESSION-3485-D8-ZHIGUAN-FENJI-VOL15-CADAL-SCAN-AND-READING-CORRECTIONS-R1.md",
+    "study/SESSION-3486-D8-NCL-ZHIGUAN-FENJI-07855-07856-CATALOGUE-IDENTITY-R1.md"
   ],
   "pending_issue_ids": [
     "DLR-OPEN-0001",
@@ -3620,9 +3621,9 @@
     "checkpoint_is_not_turn_end": true,
     "fixed_minutes_or_unit_quota": false,
     "research_navigation": {
-      "latest_verified_record": "study/SESSION-3485-D8-ZHIGUAN-FENJI-VOL15-CADAL-SCAN-AND-READING-CORRECTIONS-R1.md",
-      "navigation_source": "SESSION-3485 §六",
-      "next_work_package": "SESSION-3486：使用Internet Archive 06071007.cn的PAGE NUMBERS JSON、OCR PAGE INDEX与CADAL06071007 202页扫描，定位“龙图阁”条原叶并记录扫描页号、原书叶码；当前IA OCR严重噪声且目标词无命中，不能据OCR无命中判断原文不存在。逐页查看候选影像，校“图书/图画”“瑞本/瑞木”及六阁数字。随后对读《宋会要辑稿》职官七、《玉海》卷52、《愧郯录》卷14原页，逐项登记类别词与数字异文。以NCL官方图录号07855继续查具体明抄本目录记录与卷十五存佚；追北京大学明抄清配本馆藏号。2025整理本校勘记仍未取得，所有“一本”异文不分配给具体参校本。六壬类具体卷数、书名目录仍OPEN；生产排盘算法冻结。"
+      "latest_verified_record": "study/SESSION-3486-D8-NCL-ZHIGUAN-FENJI-07855-07856-CATALOGUE-IDENTITY-R1.md",
+      "navigation_source": "SESSION-3486 §五",
+      "next_work_package": "SESSION-3487：追NCL-07855 1/2两部PDF直接文件页与单页图像，确认册次分配、卷十五所在册及缺叶情况；追NCL-07856五册的题名页、钱大昕序跋、藏印与卷次，检验其是否对应《玉海研究》论文所称“清王钰璋阁钞本”，不预设同一；查北京大学图书馆明抄清补本馆藏号及卷十五存佚。继续用CADAL06071007/Internet Archive 06071007.cn定位四库本卷十五“龙图阁”条原叶，OCR无命中不得作否定证据。2025整理本卷十五校勘记仍未取得，“一本”异文不分配到具体参校本。六壬小类具体卷数、书名目录仍OPEN；生产排盘算法冻结。"
     },
     "quality_scope": "RESEARCH_EVIDENCE_AND_SOFTWARE_FREEZE_UNCHANGED",
     "verification_scope": "PROTOCOL_DEPLOYMENT_ONLY_LONG_TURN_STABILITY_REQUIRES_OBSERVATION"
