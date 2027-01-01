@@ -1,0 +1,239 @@
+{
+  "labels": [
+    {
+      "title": "盈阳",
+      "line": 765,
+      "x": "卯",
+      "positive": true
+    },
+    {
+      "title": "盈阳",
+      "line": 765,
+      "x": "巳",
+      "positive": true
+    },
+    {
+      "title": "盈阳",
+      "line": 765,
+      "x": "未",
+      "positive": false
+    },
+    {
+      "title": "变盈",
+      "line": 768,
+      "x": "未",
+      "positive": false
+    },
+    {
+      "title": "变盈",
+      "line": 768,
+      "x": "酉",
+      "positive": false
+    },
+    {
+      "title": "溟濛",
+      "line": 776,
+      "x": "卯",
+      "positive": true
+    },
+    {
+      "title": "溟濛",
+      "line": 776,
+      "x": "亥",
+      "positive": false
+    },
+    {
+      "title": "溟濛",
+      "line": 776,
+      "x": "丑",
+      "positive": false
+    },
+    {
+      "title": "冥阴",
+      "line": 781,
+      "x": "子",
+      "positive": false
+    },
+    {
+      "title": "冥阴",
+      "line": 781,
+      "x": "戌",
+      "positive": false
+    },
+    {
+      "title": "偃蹇",
+      "line": 783,
+      "x": "申",
+      "positive": false
+    },
+    {
+      "title": "悖戾",
+      "line": 786,
+      "x": "午",
+      "positive": false
+    },
+    {
+      "title": "悖戾",
+      "line": 786,
+      "x": "申",
+      "positive": false
+    },
+    {
+      "title": "悖戾",
+      "line": 786,
+      "x": "戌",
+      "positive": false
+    },
+    {
+      "title": "凝阳",
+      "line": 789,
+      "x": "辰",
+      "positive": true
+    },
+    {
+      "title": "凝阳",
+      "line": 789,
+      "x": "申",
+      "positive": false
+    },
+    {
+      "title": "凝阳",
+      "line": 789,
+      "x": "午",
+      "positive": false
+    },
+    {
+      "title": "励明",
+      "line": 805,
+      "x": "巳",
+      "positive": true
+    },
+    {
+      "title": "回明",
+      "line": 808,
+      "x": "巳",
+      "positive": true
+    },
+    {
+      "title": "回明",
+      "line": 808,
+      "x": "卯",
+      "positive": true
+    },
+    {
+      "title": "回明",
+      "line": 808,
+      "x": "未",
+      "positive": false
+    },
+    {
+      "title": "转悖",
+      "line": 811,
+      "x": "巳",
+      "positive": true
+    },
+    {
+      "title": "转悖",
+      "line": 811,
+      "x": "卯",
+      "positive": true
+    },
+    {
+      "title": "转悖",
+      "line": 811,
+      "x": "丑",
+      "positive": false
+    },
+    {
+      "title": "断涧",
+      "line": 814,
+      "x": "卯",
+      "positive": true
+    },
+    {
+      "title": "断涧",
+      "line": 814,
+      "x": "丑",
+      "positive": false
+    },
+    {
+      "title": "断涧",
+      "line": 814,
+      "x": "亥",
+      "positive": false
+    }
+  ],
+  "models": {
+    "昼候选": {
+      "light": "卯辰巳午未申",
+      "bad": [
+        2,
+        3,
+        10,
+        11,
+        12,
+        15,
+        16,
+        20
+      ],
+      "branches": "午未申"
+    },
+    "半周": {
+      "light": "子丑寅卯辰巳",
+      "bad": [
+        7,
+        8,
+        23,
+        25
+      ],
+      "branches": "子丑"
+    },
+    "奇偶": {
+      "light": "子寅辰午申戌",
+      "bad": [
+        0,
+        1,
+        5,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        15,
+        16,
+        17,
+        18,
+        19,
+        21,
+        22,
+        24
+      ],
+      "branches": "子卯巳午申戌"
+    }
+  },
+  "exact": [
+    "卯辰巳",
+    "寅卯辰巳"
+  ],
+  "six": {
+    "子丑寅卯辰巳": 4,
+    "丑寅卯辰巳午": 5,
+    "寅卯辰巳午未": 5,
+    "卯辰巳午未申": 8,
+    "辰巳午未申酉": 14,
+    "巳午未申酉戌": 17,
+    "午未申酉戌亥": 23,
+    "未申酉戌亥子": 22,
+    "申酉戌亥子丑": 22,
+    "酉戌亥子丑寅": 19,
+    "戌亥子丑寅卯": 13,
+    "亥子丑寅卯辰": 10
+  },
+  "without_unseen": [
+    "卯巳",
+    "寅卯巳",
+    "卯辰巳",
+    "寅卯辰巳"
+  ]
+}

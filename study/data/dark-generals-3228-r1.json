@@ -1,0 +1,423 @@
+{
+  "fields": {
+    "四课": "酉亥巳未",
+    "干支初": "酉巳亥",
+    "三传": "亥丑卯",
+    "一三二四": "酉巳亥未"
+  },
+  "mask": "200",
+  "rows": [
+    {
+      "origin": "子",
+      "d": 1,
+      "labels": {
+        "四课": "玄后青白",
+        "干支初": "玄青后",
+        "三传": "后蛇六",
+        "一三二四": "玄青后白"
+      },
+      "phase": [],
+      "triplet": false,
+      "passes": false,
+      "quartet": false
+    },
+    {
+      "origin": "子",
+      "d": -1,
+      "labels": {
+        "四课": "六蛇白青",
+        "干支初": "六白蛇",
+        "三传": "蛇后玄",
+        "一三二四": "六白蛇青"
+      },
+      "phase": [
+        "昼"
+      ],
+      "triplet": false,
+      "passes": false,
+      "quartet": false
+    },
+    {
+      "origin": "丑",
+      "d": 1,
+      "labels": {
+        "四课": "常阴勾空",
+        "干支初": "常勾阴",
+        "三传": "阴贵朱",
+        "一三二四": "常勾阴空"
+      },
+      "phase": [],
+      "triplet": false,
+      "passes": false,
+      "quartet": false
+    },
+    {
+      "origin": "丑",
+      "d": -1,
+      "labels": {
+        "四课": "勾朱常空",
+        "干支初": "勾常朱",
+        "三传": "朱贵阴",
+        "一三二四": "勾常朱空"
+      },
+      "phase": [],
+      "triplet": false,
+      "passes": false,
+      "quartet": false
+    },
+    {
+      "origin": "寅",
+      "d": 1,
+      "labels": {
+        "四课": "白玄六青",
+        "干支初": "白六玄",
+        "三传": "玄后蛇",
+        "一三二四": "白六玄青"
+      },
+      "phase": [],
+      "triplet": false,
+      "passes": false,
+      "quartet": false
+    },
+    {
+      "origin": "寅",
+      "d": -1,
+      "labels": {
+        "四课": "青六玄白",
+        "干支初": "青玄六",
+        "三传": "六蛇后",
+        "一三二四": "青玄六白"
+      },
+      "phase": [],
+      "triplet": false,
+      "passes": false,
+      "quartet": false
+    },
+    {
+      "origin": "卯",
+      "d": 1,
+      "labels": {
+        "四课": "空常朱勾",
+        "干支初": "空朱常",
+        "三传": "常阴贵",
+        "一三二四": "空朱常勾"
+      },
+      "phase": [],
+      "triplet": false,
+      "passes": false,
+      "quartet": false
+    },
+    {
+      "origin": "卯",
+      "d": -1,
+      "labels": {
+        "四课": "空勾阴常",
+        "干支初": "空阴勾",
+        "三传": "勾朱贵",
+        "一三二四": "空阴勾常"
+      },
+      "phase": [],
+      "triplet": false,
+      "passes": false,
+      "quartet": false
+    },
+    {
+      "origin": "辰",
+      "d": 1,
+      "labels": {
+        "四课": "青白蛇六",
+        "干支初": "青蛇白",
+        "三传": "白玄后",
+        "一三二四": "青蛇白六"
+      },
+      "phase": [],
+      "triplet": false,
+      "passes": false,
+      "quartet": false
+    },
+    {
+      "origin": "辰",
+      "d": -1,
+      "labels": {
+        "四课": "白青后玄",
+        "干支初": "白后青",
+        "三传": "青六蛇",
+        "一三二四": "白后青玄"
+      },
+      "phase": [],
+      "triplet": false,
+      "passes": false,
+      "quartet": false
+    },
+    {
+      "origin": "巳",
+      "d": 1,
+      "labels": {
+        "四课": "勾空贵朱",
+        "干支初": "勾贵空",
+        "三传": "空常阴",
+        "一三二四": "勾贵空朱"
+      },
+      "phase": [],
+      "triplet": false,
+      "passes": false,
+      "quartet": false
+    },
+    {
+      "origin": "巳",
+      "d": -1,
+      "labels": {
+        "四课": "常空贵阴",
+        "干支初": "常贵空",
+        "三传": "空勾朱",
+        "一三二四": "常贵空阴"
+      },
+      "phase": [],
+      "triplet": false,
+      "passes": false,
+      "quartet": false
+    },
+    {
+      "origin": "午",
+      "d": 1,
+      "labels": {
+        "四课": "六青后蛇",
+        "干支初": "六后青",
+        "三传": "青白玄",
+        "一三二四": "六后青蛇"
+      },
+      "phase": [],
+      "triplet": false,
+      "passes": false,
+      "quartet": false
+    },
+    {
+      "origin": "午",
+      "d": -1,
+      "labels": {
+        "四课": "玄白蛇后",
+        "干支初": "玄蛇白",
+        "三传": "白青六",
+        "一三二四": "玄蛇白后"
+      },
+      "phase": [],
+      "triplet": false,
+      "passes": false,
+      "quartet": false
+    },
+    {
+      "origin": "未",
+      "d": 1,
+      "labels": {
+        "四课": "朱勾阴贵",
+        "干支初": "朱阴勾",
+        "三传": "勾空常",
+        "一三二四": "朱阴勾贵"
+      },
+      "phase": [],
+      "triplet": false,
+      "passes": false,
+      "quartet": false
+    },
+    {
+      "origin": "未",
+      "d": -1,
+      "labels": {
+        "四课": "阴常朱贵",
+        "干支初": "阴朱常",
+        "三传": "常空勾",
+        "一三二四": "阴朱常贵"
+      },
+      "phase": [],
+      "triplet": false,
+      "passes": false,
+      "quartet": false
+    },
+    {
+      "origin": "申",
+      "d": 1,
+      "labels": {
+        "四课": "蛇六玄后",
+        "干支初": "蛇玄六",
+        "三传": "六青白",
+        "一三二四": "蛇玄六后"
+      },
+      "phase": [],
+      "triplet": false,
+      "passes": false,
+      "quartet": true
+    },
+    {
+      "origin": "申",
+      "d": -1,
+      "labels": {
+        "四课": "后玄六蛇",
+        "干支初": "后六玄",
+        "三传": "玄白青",
+        "一三二四": "后六玄蛇"
+      },
+      "phase": [
+        "夜"
+      ],
+      "triplet": true,
+      "passes": false,
+      "quartet": true
+    },
+    {
+      "origin": "酉",
+      "d": 1,
+      "labels": {
+        "四课": "贵朱常阴",
+        "干支初": "贵常朱",
+        "三传": "朱勾空",
+        "一三二四": "贵常朱阴"
+      },
+      "phase": [],
+      "triplet": false,
+      "passes": false,
+      "quartet": false
+    },
+    {
+      "origin": "酉",
+      "d": -1,
+      "labels": {
+        "四课": "贵阴勾朱",
+        "干支初": "贵勾阴",
+        "三传": "阴常空",
+        "一三二四": "贵勾阴朱"
+      },
+      "phase": [],
+      "triplet": false,
+      "passes": false,
+      "quartet": false
+    },
+    {
+      "origin": "戌",
+      "d": 1,
+      "labels": {
+        "四课": "后蛇白玄",
+        "干支初": "后白蛇",
+        "三传": "蛇六青",
+        "一三二四": "后白蛇玄"
+      },
+      "phase": [],
+      "triplet": false,
+      "passes": false,
+      "quartet": false
+    },
+    {
+      "origin": "戌",
+      "d": -1,
+      "labels": {
+        "四课": "蛇后青六",
+        "干支初": "蛇青后",
+        "三传": "后玄白",
+        "一三二四": "蛇青后六"
+      },
+      "phase": [],
+      "triplet": false,
+      "passes": false,
+      "quartet": false
+    },
+    {
+      "origin": "亥",
+      "d": 1,
+      "labels": {
+        "四课": "阴贵空常",
+        "干支初": "阴空贵",
+        "三传": "贵朱勾",
+        "一三二四": "阴空贵常"
+      },
+      "phase": [],
+      "triplet": false,
+      "passes": false,
+      "quartet": false
+    },
+    {
+      "origin": "亥",
+      "d": -1,
+      "labels": {
+        "四课": "朱贵空勾",
+        "干支初": "朱空贵",
+        "三传": "贵阴常",
+        "一三二四": "朱空贵勾"
+      },
+      "phase": [],
+      "triplet": false,
+      "passes": false,
+      "quartet": false
+    }
+  ],
+  "matches": {
+    "K": [
+      {
+        "key": "己卯11",
+        "w": "亥丑卯",
+        "up": "酉亥巳未",
+        "gods": [
+          "六白蛇",
+          "后六玄"
+        ]
+      }
+    ],
+    "T": [
+      {
+        "key": "己卯11",
+        "w": "亥丑卯",
+        "up": "酉亥巳未",
+        "gods": [
+          "六白蛇",
+          "后六玄"
+        ]
+      }
+    ],
+    "D": [
+      {
+        "key": "己卯11",
+        "w": "亥丑卯",
+        "up": "酉亥巳未",
+        "gods": [
+          "六白蛇",
+          "后六玄"
+        ]
+      }
+    ],
+    "F": [
+      {
+        "key": "己卯11",
+        "w": "亥丑卯",
+        "up": "酉亥巳未",
+        "gods": [
+          "六白蛇",
+          "后六玄"
+        ]
+      }
+    ],
+    "S": [
+      {
+        "key": "己卯11",
+        "w": "亥丑卯",
+        "up": "酉亥巳未",
+        "gods": [
+          "六白蛇",
+          "后六玄"
+        ]
+      }
+    ],
+    "Y": [
+      {
+        "key": "己卯11",
+        "w": "亥丑卯",
+        "up": "酉亥巳未",
+        "gods": [
+          "六白蛇",
+          "后六玄"
+        ]
+      }
+    ]
+  },
+  "companion": [
+    "六",
+    "后"
+  ]
+}

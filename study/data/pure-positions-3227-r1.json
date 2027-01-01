@@ -1,0 +1,917 @@
+{
+  "books": {
+    "K": {
+      "乙酉3": {
+        "up": "寅子未巳",
+        "w": "未巳卯",
+        "initialIn": true,
+        "slots": "寅子未巳巳卯",
+        "allYin": false,
+        "unique": 5,
+        "missing": "丑酉亥"
+      },
+      "乙亥3": {
+        "up": "寅子酉未",
+        "w": "酉未巳",
+        "initialIn": true,
+        "slots": "寅子酉未未巳",
+        "allYin": false,
+        "unique": 5,
+        "missing": "丑卯亥"
+      },
+      "丁亥3": {
+        "up": "巳卯酉未",
+        "w": "酉未巳",
+        "initialIn": true,
+        "slots": "巳卯酉未未巳",
+        "allYin": true,
+        "unique": 4,
+        "missing": "丑亥"
+      },
+      "己丑11": {
+        "up": "酉亥卯巳",
+        "w": "卯巳未",
+        "initialIn": true,
+        "slots": "酉亥卯巳巳未",
+        "allYin": true,
+        "unique": 5,
+        "missing": "丑"
+      },
+      "己酉11": {
+        "up": "酉亥亥丑",
+        "w": "丑卯巳",
+        "initialIn": true,
+        "slots": "酉亥亥丑卯巳",
+        "allYin": true,
+        "unique": 5,
+        "missing": "未"
+      },
+      "己亥11": {
+        "up": "酉亥丑卯",
+        "w": "丑卯巳",
+        "initialIn": true,
+        "slots": "酉亥丑卯卯巳",
+        "allYin": true,
+        "unique": 5,
+        "missing": "未"
+      },
+      "辛丑11": {
+        "up": "子寅卯巳",
+        "w": "卯巳未",
+        "initialIn": true,
+        "slots": "子寅卯巳巳未",
+        "allYin": false,
+        "unique": 5,
+        "missing": "丑酉亥"
+      },
+      "辛酉11": {
+        "up": "子寅亥丑",
+        "w": "丑卯巳",
+        "initialIn": true,
+        "slots": "子寅亥丑卯巳",
+        "allYin": false,
+        "unique": 6,
+        "missing": "未酉"
+      },
+      "辛亥11": {
+        "up": "子寅丑卯",
+        "w": "丑卯巳",
+        "initialIn": true,
+        "slots": "子寅丑卯卯巳",
+        "allYin": false,
+        "unique": 5,
+        "missing": "未酉亥"
+      },
+      "癸酉3": {
+        "up": "亥酉未巳",
+        "w": "未巳卯",
+        "initialIn": true,
+        "slots": "亥酉未巳巳卯",
+        "allYin": true,
+        "unique": 5,
+        "missing": "丑"
+      },
+      "癸亥3": {
+        "up": "亥酉酉未",
+        "w": "未巳卯",
+        "initialIn": true,
+        "slots": "亥酉酉未巳卯",
+        "allYin": true,
+        "unique": 5,
+        "missing": "丑"
+      },
+      "癸丑11": {
+        "up": "卯巳卯巳",
+        "w": "卯巳未",
+        "initialIn": true,
+        "slots": "卯巳卯巳巳未",
+        "allYin": true,
+        "unique": 3,
+        "missing": "丑酉亥"
+      },
+      "癸酉11": {
+        "up": "卯巳亥丑",
+        "w": "丑卯巳",
+        "initialIn": true,
+        "slots": "卯巳亥丑卯巳",
+        "allYin": true,
+        "unique": 4,
+        "missing": "未酉"
+      },
+      "癸亥11": {
+        "up": "卯巳丑卯",
+        "w": "丑卯巳",
+        "initialIn": true,
+        "slots": "卯巳丑卯卯巳",
+        "allYin": true,
+        "unique": 3,
+        "missing": "未酉亥"
+      }
+    },
+    "T": {
+      "乙酉3": {
+        "up": "寅子未巳",
+        "w": "未巳卯",
+        "initialIn": true,
+        "slots": "寅子未巳巳卯",
+        "allYin": false,
+        "unique": 5,
+        "missing": "丑酉亥"
+      },
+      "乙亥3": {
+        "up": "寅子酉未",
+        "w": "酉未巳",
+        "initialIn": true,
+        "slots": "寅子酉未未巳",
+        "allYin": false,
+        "unique": 5,
+        "missing": "丑卯亥"
+      },
+      "丁亥3": {
+        "up": "巳卯酉未",
+        "w": "酉未巳",
+        "initialIn": true,
+        "slots": "巳卯酉未未巳",
+        "allYin": true,
+        "unique": 4,
+        "missing": "丑亥"
+      },
+      "己丑11": {
+        "up": "酉亥卯巳",
+        "w": "卯巳未",
+        "initialIn": true,
+        "slots": "酉亥卯巳巳未",
+        "allYin": true,
+        "unique": 5,
+        "missing": "丑"
+      },
+      "己酉11": {
+        "up": "酉亥亥丑",
+        "w": "丑卯巳",
+        "initialIn": true,
+        "slots": "酉亥亥丑卯巳",
+        "allYin": true,
+        "unique": 5,
+        "missing": "未"
+      },
+      "己亥11": {
+        "up": "酉亥丑卯",
+        "w": "丑卯巳",
+        "initialIn": true,
+        "slots": "酉亥丑卯卯巳",
+        "allYin": true,
+        "unique": 5,
+        "missing": "未"
+      },
+      "辛丑11": {
+        "up": "子寅卯巳",
+        "w": "卯巳未",
+        "initialIn": true,
+        "slots": "子寅卯巳巳未",
+        "allYin": false,
+        "unique": 5,
+        "missing": "丑酉亥"
+      },
+      "辛酉11": {
+        "up": "子寅亥丑",
+        "w": "丑卯巳",
+        "initialIn": true,
+        "slots": "子寅亥丑卯巳",
+        "allYin": false,
+        "unique": 6,
+        "missing": "未酉"
+      },
+      "辛亥11": {
+        "up": "子寅丑卯",
+        "w": "丑卯巳",
+        "initialIn": true,
+        "slots": "子寅丑卯卯巳",
+        "allYin": false,
+        "unique": 5,
+        "missing": "未酉亥"
+      },
+      "癸丑11": {
+        "up": "卯巳卯巳",
+        "w": "卯巳未",
+        "initialIn": true,
+        "slots": "卯巳卯巳巳未",
+        "allYin": true,
+        "unique": 3,
+        "missing": "丑酉亥"
+      },
+      "癸酉11": {
+        "up": "卯巳亥丑",
+        "w": "丑卯巳",
+        "initialIn": true,
+        "slots": "卯巳亥丑卯巳",
+        "allYin": true,
+        "unique": 4,
+        "missing": "未酉"
+      },
+      "癸亥11": {
+        "up": "卯巳丑卯",
+        "w": "丑卯巳",
+        "initialIn": true,
+        "slots": "卯巳丑卯卯巳",
+        "allYin": true,
+        "unique": 3,
+        "missing": "未酉亥"
+      },
+      "癸酉3": {
+        "up": "亥酉未巳",
+        "w": "未巳卯",
+        "initialIn": true,
+        "slots": "亥酉未巳巳卯",
+        "allYin": true,
+        "unique": 5,
+        "missing": "丑"
+      },
+      "癸亥3": {
+        "up": "亥酉酉未",
+        "w": "未巳卯",
+        "initialIn": true,
+        "slots": "亥酉酉未巳卯",
+        "allYin": true,
+        "unique": 5,
+        "missing": "丑"
+      }
+    },
+    "D": {
+      "乙酉3": {
+        "up": "寅子未巳",
+        "w": "未巳卯",
+        "initialIn": true,
+        "slots": "寅子未巳巳卯",
+        "allYin": false,
+        "unique": 5,
+        "missing": "丑酉亥"
+      },
+      "乙亥3": {
+        "up": "寅子酉未",
+        "w": "酉未巳",
+        "initialIn": true,
+        "slots": "寅子酉未未巳",
+        "allYin": false,
+        "unique": 5,
+        "missing": "丑卯亥"
+      },
+      "丁亥3": {
+        "up": "巳卯酉未",
+        "w": "酉未巳",
+        "initialIn": true,
+        "slots": "巳卯酉未未巳",
+        "allYin": true,
+        "unique": 4,
+        "missing": "丑亥"
+      },
+      "己丑11": {
+        "up": "酉亥卯巳",
+        "w": "卯巳未",
+        "initialIn": true,
+        "slots": "酉亥卯巳巳未",
+        "allYin": true,
+        "unique": 5,
+        "missing": "丑"
+      },
+      "己酉11": {
+        "up": "酉亥亥丑",
+        "w": "丑卯巳",
+        "initialIn": true,
+        "slots": "酉亥亥丑卯巳",
+        "allYin": true,
+        "unique": 5,
+        "missing": "未"
+      },
+      "己亥11": {
+        "up": "酉亥丑卯",
+        "w": "丑卯巳",
+        "initialIn": true,
+        "slots": "酉亥丑卯卯巳",
+        "allYin": true,
+        "unique": 5,
+        "missing": "未"
+      },
+      "辛丑11": {
+        "up": "子寅卯巳",
+        "w": "卯巳未",
+        "initialIn": true,
+        "slots": "子寅卯巳巳未",
+        "allYin": false,
+        "unique": 5,
+        "missing": "丑酉亥"
+      },
+      "辛酉11": {
+        "up": "子寅亥丑",
+        "w": "丑卯巳",
+        "initialIn": true,
+        "slots": "子寅亥丑卯巳",
+        "allYin": false,
+        "unique": 6,
+        "missing": "未酉"
+      },
+      "辛亥11": {
+        "up": "子寅丑卯",
+        "w": "丑卯巳",
+        "initialIn": true,
+        "slots": "子寅丑卯卯巳",
+        "allYin": false,
+        "unique": 5,
+        "missing": "未酉亥"
+      },
+      "癸丑11": {
+        "up": "卯巳卯巳",
+        "w": "卯巳未",
+        "initialIn": true,
+        "slots": "卯巳卯巳巳未",
+        "allYin": true,
+        "unique": 3,
+        "missing": "丑酉亥"
+      },
+      "癸酉11": {
+        "up": "卯巳亥丑",
+        "w": "丑卯巳",
+        "initialIn": true,
+        "slots": "卯巳亥丑卯巳",
+        "allYin": true,
+        "unique": 4,
+        "missing": "未酉"
+      },
+      "癸亥11": {
+        "up": "卯巳丑卯",
+        "w": "丑卯巳",
+        "initialIn": true,
+        "slots": "卯巳丑卯卯巳",
+        "allYin": true,
+        "unique": 3,
+        "missing": "未酉亥"
+      },
+      "癸酉3": {
+        "up": "亥酉未巳",
+        "w": "未巳卯",
+        "initialIn": true,
+        "slots": "亥酉未巳巳卯",
+        "allYin": true,
+        "unique": 5,
+        "missing": "丑"
+      },
+      "癸亥3": {
+        "up": "亥酉酉未",
+        "w": "未巳卯",
+        "initialIn": true,
+        "slots": "亥酉酉未巳卯",
+        "allYin": true,
+        "unique": 5,
+        "missing": "丑"
+      }
+    },
+    "F": {
+      "己亥11": {
+        "up": "酉亥丑卯",
+        "w": "丑卯巳",
+        "initialIn": true,
+        "slots": "酉亥丑卯卯巳",
+        "allYin": true,
+        "unique": 5,
+        "missing": "未"
+      },
+      "辛亥11": {
+        "up": "子寅丑卯",
+        "w": "丑卯巳",
+        "initialIn": true,
+        "slots": "子寅丑卯卯巳",
+        "allYin": false,
+        "unique": 5,
+        "missing": "未酉亥"
+      },
+      "癸亥11": {
+        "up": "卯巳丑卯",
+        "w": "丑卯巳",
+        "initialIn": true,
+        "slots": "卯巳丑卯卯巳",
+        "allYin": true,
+        "unique": 3,
+        "missing": "未酉亥"
+      },
+      "癸酉3": {
+        "up": "亥酉未巳",
+        "w": "未巳卯",
+        "initialIn": true,
+        "slots": "亥酉未巳巳卯",
+        "allYin": true,
+        "unique": 5,
+        "missing": "丑"
+      },
+      "癸酉11": {
+        "up": "卯巳亥丑",
+        "w": "丑卯巳",
+        "initialIn": true,
+        "slots": "卯巳亥丑卯巳",
+        "allYin": true,
+        "unique": 4,
+        "missing": "未酉"
+      },
+      "乙亥3": {
+        "up": "寅子酉未",
+        "w": "酉未巳",
+        "initialIn": true,
+        "slots": "寅子酉未未巳",
+        "allYin": false,
+        "unique": 5,
+        "missing": "丑卯亥"
+      },
+      "乙酉3": {
+        "up": "寅子未巳",
+        "w": "未巳卯",
+        "initialIn": true,
+        "slots": "寅子未巳巳卯",
+        "allYin": false,
+        "unique": 5,
+        "missing": "丑酉亥"
+      },
+      "丁亥3": {
+        "up": "巳卯酉未",
+        "w": "酉未巳",
+        "initialIn": true,
+        "slots": "巳卯酉未未巳",
+        "allYin": true,
+        "unique": 4,
+        "missing": "丑亥"
+      },
+      "己丑11": {
+        "up": "酉亥卯巳",
+        "w": "卯巳未",
+        "initialIn": true,
+        "slots": "酉亥卯巳巳未",
+        "allYin": true,
+        "unique": 5,
+        "missing": "丑"
+      },
+      "辛卯11": {
+        "up": "子寅巳未",
+        "w": "卯巳未",
+        "initialIn": false,
+        "slots": "子寅巳未巳未",
+        "allYin": false,
+        "unique": 4,
+        "missing": "丑酉亥"
+      },
+      "己酉11": {
+        "up": "酉亥亥丑",
+        "w": "丑卯巳",
+        "initialIn": true,
+        "slots": "酉亥亥丑卯巳",
+        "allYin": true,
+        "unique": 5,
+        "missing": "未"
+      },
+      "癸丑11": {
+        "up": "卯巳卯巳",
+        "w": "卯巳未",
+        "initialIn": true,
+        "slots": "卯巳卯巳巳未",
+        "allYin": true,
+        "unique": 3,
+        "missing": "丑酉亥"
+      },
+      "辛酉11": {
+        "up": "子寅亥丑",
+        "w": "丑卯巳",
+        "initialIn": true,
+        "slots": "子寅亥丑卯巳",
+        "allYin": false,
+        "unique": 6,
+        "missing": "未酉"
+      },
+      "癸亥3": {
+        "up": "亥酉酉未",
+        "w": "未巳卯",
+        "initialIn": true,
+        "slots": "亥酉酉未巳卯",
+        "allYin": true,
+        "unique": 5,
+        "missing": "丑"
+      }
+    },
+    "S": {
+      "己亥11": {
+        "up": "酉亥丑卯",
+        "w": "丑卯巳",
+        "initialIn": true,
+        "slots": "酉亥丑卯卯巳",
+        "allYin": true,
+        "unique": 5,
+        "missing": "未"
+      },
+      "辛亥11": {
+        "up": "子寅丑卯",
+        "w": "丑卯巳",
+        "initialIn": true,
+        "slots": "子寅丑卯卯巳",
+        "allYin": false,
+        "unique": 5,
+        "missing": "未酉亥"
+      },
+      "癸亥11": {
+        "up": "卯巳丑卯",
+        "w": "丑卯巳",
+        "initialIn": true,
+        "slots": "卯巳丑卯卯巳",
+        "allYin": true,
+        "unique": 3,
+        "missing": "未酉亥"
+      },
+      "癸酉3": {
+        "up": "亥酉未巳",
+        "w": "未巳卯",
+        "initialIn": true,
+        "slots": "亥酉未巳巳卯",
+        "allYin": true,
+        "unique": 5,
+        "missing": "丑"
+      },
+      "癸酉11": {
+        "up": "卯巳亥丑",
+        "w": "丑卯巳",
+        "initialIn": true,
+        "slots": "卯巳亥丑卯巳",
+        "allYin": true,
+        "unique": 4,
+        "missing": "未酉"
+      },
+      "乙亥3": {
+        "up": "寅子酉未",
+        "w": "酉未巳",
+        "initialIn": true,
+        "slots": "寅子酉未未巳",
+        "allYin": false,
+        "unique": 5,
+        "missing": "丑卯亥"
+      },
+      "乙酉3": {
+        "up": "寅子未巳",
+        "w": "未巳卯",
+        "initialIn": true,
+        "slots": "寅子未巳巳卯",
+        "allYin": false,
+        "unique": 5,
+        "missing": "丑酉亥"
+      },
+      "丁亥3": {
+        "up": "巳卯酉未",
+        "w": "酉未巳",
+        "initialIn": true,
+        "slots": "巳卯酉未未巳",
+        "allYin": true,
+        "unique": 4,
+        "missing": "丑亥"
+      },
+      "己丑11": {
+        "up": "酉亥卯巳",
+        "w": "卯巳未",
+        "initialIn": true,
+        "slots": "酉亥卯巳巳未",
+        "allYin": true,
+        "unique": 5,
+        "missing": "丑"
+      },
+      "辛丑11": {
+        "up": "子寅卯巳",
+        "w": "卯巳未",
+        "initialIn": true,
+        "slots": "子寅卯巳巳未",
+        "allYin": false,
+        "unique": 5,
+        "missing": "丑酉亥"
+      },
+      "己酉11": {
+        "up": "酉亥亥丑",
+        "w": "丑卯巳",
+        "initialIn": true,
+        "slots": "酉亥亥丑卯巳",
+        "allYin": true,
+        "unique": 5,
+        "missing": "未"
+      },
+      "癸丑11": {
+        "up": "卯巳卯巳",
+        "w": "卯巳未",
+        "initialIn": true,
+        "slots": "卯巳卯巳巳未",
+        "allYin": true,
+        "unique": 3,
+        "missing": "丑酉亥"
+      },
+      "辛酉11": {
+        "up": "子寅亥丑",
+        "w": "丑卯巳",
+        "initialIn": true,
+        "slots": "子寅亥丑卯巳",
+        "allYin": false,
+        "unique": 6,
+        "missing": "未酉"
+      },
+      "癸亥3": {
+        "up": "亥酉酉未",
+        "w": "未巳卯",
+        "initialIn": true,
+        "slots": "亥酉酉未巳卯",
+        "allYin": true,
+        "unique": 5,
+        "missing": "丑"
+      }
+    },
+    "Y": {
+      "己亥11": {
+        "up": "酉亥丑卯",
+        "w": "丑卯巳",
+        "initialIn": true,
+        "slots": "酉亥丑卯卯巳",
+        "allYin": true,
+        "unique": 5,
+        "missing": "未"
+      },
+      "辛亥11": {
+        "up": "子寅丑卯",
+        "w": "丑卯巳",
+        "initialIn": true,
+        "slots": "子寅丑卯卯巳",
+        "allYin": false,
+        "unique": 5,
+        "missing": "未酉亥"
+      },
+      "癸亥11": {
+        "up": "卯巳丑卯",
+        "w": "丑卯巳",
+        "initialIn": true,
+        "slots": "卯巳丑卯卯巳",
+        "allYin": true,
+        "unique": 3,
+        "missing": "未酉亥"
+      },
+      "癸酉3": {
+        "up": "亥酉未巳",
+        "w": "未巳卯",
+        "initialIn": true,
+        "slots": "亥酉未巳巳卯",
+        "allYin": true,
+        "unique": 5,
+        "missing": "丑"
+      },
+      "癸酉11": {
+        "up": "卯巳亥丑",
+        "w": "丑卯巳",
+        "initialIn": true,
+        "slots": "卯巳亥丑卯巳",
+        "allYin": true,
+        "unique": 4,
+        "missing": "未酉"
+      },
+      "乙亥3": {
+        "up": "寅子酉未",
+        "w": "酉未巳",
+        "initialIn": true,
+        "slots": "寅子酉未未巳",
+        "allYin": false,
+        "unique": 5,
+        "missing": "丑卯亥"
+      },
+      "乙酉3": {
+        "up": "寅子未巳",
+        "w": "未巳卯",
+        "initialIn": true,
+        "slots": "寅子未巳巳卯",
+        "allYin": false,
+        "unique": 5,
+        "missing": "丑酉亥"
+      },
+      "丁亥3": {
+        "up": "巳卯酉未",
+        "w": "酉未巳",
+        "initialIn": true,
+        "slots": "巳卯酉未未巳",
+        "allYin": true,
+        "unique": 4,
+        "missing": "丑亥"
+      },
+      "己丑11": {
+        "up": "酉亥卯巳",
+        "w": "卯巳未",
+        "initialIn": true,
+        "slots": "酉亥卯巳巳未",
+        "allYin": true,
+        "unique": 5,
+        "missing": "丑"
+      },
+      "辛丑11": {
+        "up": "子寅卯巳",
+        "w": "卯巳未",
+        "initialIn": true,
+        "slots": "子寅卯巳巳未",
+        "allYin": false,
+        "unique": 5,
+        "missing": "丑酉亥"
+      },
+      "己酉11": {
+        "up": "酉亥亥丑",
+        "w": "丑卯巳",
+        "initialIn": true,
+        "slots": "酉亥亥丑卯巳",
+        "allYin": true,
+        "unique": 5,
+        "missing": "未"
+      },
+      "癸丑11": {
+        "up": "卯巳卯巳",
+        "w": "卯巳未",
+        "initialIn": true,
+        "slots": "卯巳卯巳巳未",
+        "allYin": true,
+        "unique": 3,
+        "missing": "丑酉亥"
+      },
+      "辛酉11": {
+        "up": "子寅亥丑",
+        "w": "丑卯巳",
+        "initialIn": true,
+        "slots": "子寅亥丑卯巳",
+        "allYin": false,
+        "unique": 6,
+        "missing": "未酉"
+      },
+      "癸亥3": {
+        "up": "亥酉酉未",
+        "w": "未巳卯",
+        "initialIn": true,
+        "slots": "亥酉酉未巳卯",
+        "allYin": true,
+        "unique": 5,
+        "missing": "丑"
+      }
+    }
+  },
+  "relaxed": [
+    {
+      "key": "丁卯3",
+      "up": "巳卯丑亥",
+      "test": "酉未巳",
+      "inLessons": false,
+      "pool": "丑亥",
+      "depths": {
+        "丑": 2,
+        "亥": 6
+      },
+      "chosen": "亥酉未"
+    },
+    {
+      "key": "己卯3",
+      "up": "巳卯丑亥",
+      "test": "酉未巳",
+      "inLessons": false,
+      "pool": "丑亥",
+      "depths": {
+        "丑": 2,
+        "亥": 6
+      },
+      "chosen": "亥酉未"
+    },
+    {
+      "key": "癸巳3",
+      "up": "亥酉卯丑",
+      "test": "酉未巳",
+      "inLessons": true,
+      "pool": "丑",
+      "depths": {
+        "丑": 2
+      },
+      "chosen": "丑亥酉"
+    },
+    {
+      "key": "癸巳3",
+      "up": "亥酉卯丑",
+      "test": "未巳卯",
+      "inLessons": false,
+      "pool": "丑",
+      "depths": {
+        "丑": 2
+      },
+      "chosen": "丑亥酉"
+    },
+    {
+      "key": "癸卯3",
+      "up": "亥酉丑亥",
+      "test": "未巳卯",
+      "inLessons": false,
+      "pool": "丑亥",
+      "depths": {
+        "丑": 2,
+        "亥": 6
+      },
+      "chosen": "亥酉未"
+    },
+    {
+      "key": "丁卯11",
+      "up": "酉亥巳未",
+      "test": "丑卯巳",
+      "inLessons": false,
+      "pool": "酉",
+      "depths": {
+        "酉": 1
+      },
+      "chosen": "酉亥丑"
+    },
+    {
+      "key": "己巳11",
+      "up": "酉亥未酉",
+      "test": "丑卯巳",
+      "inLessons": false,
+      "pool": "亥",
+      "depths": {},
+      "chosen": "亥丑卯"
+    },
+    {
+      "key": "己卯11",
+      "up": "酉亥巳未",
+      "test": "丑卯巳",
+      "inLessons": false,
+      "pool": "亥",
+      "depths": {},
+      "chosen": "亥丑卯"
+    },
+    {
+      "key": "丁亥11",
+      "up": "酉亥丑卯",
+      "test": "卯巳未",
+      "inLessons": true,
+      "pool": "酉",
+      "depths": {
+        "酉": 1
+      },
+      "chosen": "酉亥丑"
+    },
+    {
+      "key": "丁酉11",
+      "up": "酉亥亥丑",
+      "test": "卯巳未",
+      "inLessons": false,
+      "pool": "酉",
+      "depths": {
+        "酉": 1
+      },
+      "chosen": "酉亥丑"
+    },
+    {
+      "key": "己亥11",
+      "up": "酉亥丑卯",
+      "test": "卯巳未",
+      "inLessons": true,
+      "pool": "丑卯",
+      "depths": {
+        "丑": 3,
+        "卯": 1
+      },
+      "chosen": "丑卯巳"
+    },
+    {
+      "key": "己酉11",
+      "up": "酉亥亥丑",
+      "test": "卯巳未",
+      "inLessons": false,
+      "pool": "丑",
+      "depths": {
+        "丑": 3
+      },
+      "chosen": "丑卯巳"
+    },
+    {
+      "key": "丁巳11",
+      "up": "酉亥未酉",
+      "test": "丑卯巳",
+      "inLessons": false,
+      "pool": "酉",
+      "depths": {
+        "酉": 1
+      },
+      "chosen": "酉亥丑"
+    }
+  ]
+}
