@@ -1,0 +1,4935 @@
+{
+  "pair": {
+    "子酉": "受生",
+    "丑辰": "同",
+    "寅亥": "受生",
+    "卯午": "生",
+    "辰丑": "同",
+    "巳申": "克",
+    "午卯": "受生",
+    "未戌": "同",
+    "申巳": "受克",
+    "酉子": "生",
+    "戌未": "同",
+    "亥寅": "生"
+  },
+  "rows": {
+    "甲子1寅巳申": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle"
+      ],
+      "ground": "申",
+      "control": [
+        "middle"
+      ],
+      "good": [
+        false,
+        true
+      ],
+      "gs": [
+        "蛇勾白",
+        "青朱后"
+      ]
+    },
+    "甲子10申亥寅": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle",
+        "seat"
+      ],
+      "ground": "亥",
+      "control": [
+        "first"
+      ],
+      "good": [
+        true,
+        false
+      ],
+      "gs": [
+        "青朱后",
+        "蛇勾白"
+      ]
+    },
+    "乙丑4丑戌未": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle",
+        "seat"
+      ],
+      "ground": "戌",
+      "control": [
+        "stem"
+      ],
+      "good": [
+        false,
+        true
+      ],
+      "gs": [
+        "蛇阴白",
+        "青朱后"
+      ]
+    },
+    "乙丑5巳酉丑": {
+      "table": [
+        "K",
+        "T"
+      ],
+      "end": [
+        "base"
+      ],
+      "ground": "巳",
+      "control": [
+        "stem"
+      ],
+      "good": [
+        true,
+        false
+      ],
+      "gs": [
+        "青玄蛇",
+        "玄蛇青"
+      ]
+    },
+    "乙丑10未戌丑": {
+      "table": [
+        "K",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "base"
+      ],
+      "ground": "戌",
+      "control": [
+        "stem"
+      ],
+      "good": [
+        true,
+        false
+      ],
+      "gs": [
+        "青朱后",
+        "蛇阴白"
+      ]
+    },
+    "乙丑12寅卯辰": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "day"
+      ],
+      "ground": "卯",
+      "control": [
+        "first",
+        "middle",
+        "stem",
+        "seat"
+      ],
+      "good": [
+        false,
+        false
+      ],
+      "gs": [
+        "朱六勾",
+        "空青勾"
+      ]
+    },
+    "丙寅4亥申巳": {
+      "table": [
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle",
+        "seat"
+      ],
+      "ground": "申",
+      "control": [
+        "first"
+      ],
+      "good": [
+        true,
+        false
+      ],
+      "gs": [
+        "贵玄空",
+        "朱后常"
+      ]
+    },
+    "丙寅10申亥寅": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle",
+        "seat"
+      ],
+      "ground": "亥",
+      "control": [
+        "first"
+      ],
+      "good": [
+        true,
+        false
+      ],
+      "gs": [
+        "六贵玄",
+        "蛇阴白"
+      ]
+    },
+    "丙寅11辰午申": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "base"
+      ],
+      "ground": "午",
+      "control": [
+        "middle",
+        "stem",
+        "seat"
+      ],
+      "good": [
+        false,
+        true
+      ],
+      "gs": [
+        "白青六",
+        "青六蛇"
+      ]
+    },
+    "丁卯1卯子午": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "first",
+        "day"
+      ],
+      "ground": "午",
+      "control": [
+        "middle"
+      ],
+      "good": [
+        false,
+        false
+      ],
+      "gs": [
+        "勾蛇白",
+        "空玄六"
+      ]
+    },
+    "丁卯4子酉午": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "day"
+      ],
+      "ground": "酉",
+      "control": [
+        "first"
+      ],
+      "good": [
+        false,
+        true
+      ],
+      "gs": [
+        "蛇阴白",
+        "六贵玄"
+      ]
+    },
+    "丁卯12辰巳午": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "day"
+      ],
+      "ground": "巳",
+      "control": [],
+      "good": [
+        false,
+        true
+      ],
+      "gs": [
+        "白空青",
+        "青勾六"
+      ]
+    },
+    "戊辰2卯寅丑": {
+      "table": [
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "day"
+      ],
+      "ground": "寅",
+      "control": [
+        "first",
+        "middle",
+        "seat"
+      ],
+      "good": [
+        false,
+        false
+      ],
+      "gs": [
+        "朱蛇贵",
+        "勾青空"
+      ]
+    },
+    "戊辰4寅亥申": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "base"
+      ],
+      "ground": "亥",
+      "control": [],
+      "good": [
+        false,
+        true
+      ],
+      "gs": [
+        "蛇阴白",
+        "青常后"
+      ]
+    },
+    "戊辰9子辰申": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "base"
+      ],
+      "ground": "辰",
+      "control": [],
+      "good": [
+        false,
+        true
+      ],
+      "gs": [
+        "蛇玄青",
+        "青玄蛇"
+      ]
+    },
+    "己巳4寅亥申": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "day"
+      ],
+      "ground": "亥",
+      "control": [
+        "branch"
+      ],
+      "good": [
+        false,
+        false
+      ],
+      "gs": [
+        "朱后常",
+        "空六贵"
+      ]
+    },
+    "己巳10申亥寅": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle",
+        "seat"
+      ],
+      "ground": "亥",
+      "control": [
+        "first"
+      ],
+      "good": [
+        false,
+        true
+      ],
+      "gs": [
+        "勾蛇阴",
+        "贵玄空"
+      ]
+    },
+    "庚午1申寅巳": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "first",
+        "base"
+      ],
+      "ground": "巳",
+      "control": [],
+      "good": [
+        false,
+        true
+      ],
+      "gs": [
+        "白蛇勾",
+        "后青朱"
+      ]
+    },
+    "庚午4巳寅亥": {
+      "table": [
+        "K",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle",
+        "seat"
+      ],
+      "ground": "寅",
+      "control": [],
+      "good": [
+        false,
+        false
+      ],
+      "gs": [
+        "勾蛇阴",
+        "朱青常"
+      ]
+    },
+    "庚午10酉子卯": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "day"
+      ],
+      "ground": "子",
+      "control": [
+        "first",
+        "stem"
+      ],
+      "good": [
+        false,
+        false
+      ],
+      "gs": [
+        "勾蛇阴",
+        "朱青常"
+      ]
+    },
+    "辛未1未丑戌": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "first",
+        "day"
+      ],
+      "ground": "戌",
+      "control": [],
+      "good": [
+        true,
+        true
+      ],
+      "gs": [
+        "后青常",
+        "青后常"
+      ]
+    },
+    "辛未4亥未未": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "base",
+        "seat"
+      ],
+      "ground": "戌",
+      "control": [],
+      "good": [
+        false,
+        true
+      ],
+      "gs": [
+        "白后后",
+        "六白白"
+      ]
+    },
+    "辛未5卯亥未": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "base"
+      ],
+      "ground": "亥",
+      "control": [
+        "first"
+      ],
+      "good": [
+        true,
+        true
+      ],
+      "gs": [
+        "六白后",
+        "后六白"
+      ]
+    },
+    "辛未7巳丑辰": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle"
+      ],
+      "ground": "戌",
+      "control": [],
+      "good": [
+        true,
+        false
+      ],
+      "gs": [
+        "后白阴",
+        "玄蛇阴"
+      ]
+    },
+    "辛未9亥卯未": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "base"
+      ],
+      "ground": "卯",
+      "control": [
+        "middle",
+        "seat"
+      ],
+      "good": [
+        true,
+        true
+      ],
+      "gs": [
+        "青玄蛇",
+        "六后白"
+      ]
+    },
+    "壬申1亥申寅": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "first",
+        "base"
+      ],
+      "ground": "寅",
+      "control": [
+        "middle",
+        "branch"
+      ],
+      "good": [
+        false,
+        true
+      ],
+      "gs": [
+        "空玄六",
+        "常青后"
+      ]
+    },
+    "壬申3午辰寅": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "base"
+      ],
+      "ground": "辰",
+      "control": [
+        "branch"
+      ],
+      "good": [
+        true,
+        false
+      ],
+      "gs": [
+        "后蛇六",
+        "玄后蛇"
+      ]
+    },
+    "壬申4巳寅亥": {
+      "table": [
+        "K",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle",
+        "seat"
+      ],
+      "ground": "寅",
+      "control": [],
+      "good": [
+        true,
+        true
+      ],
+      "gs": [
+        "贵六空",
+        "阴蛇勾"
+      ]
+    },
+    "壬申7寅申寅": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "base"
+      ],
+      "ground": "申",
+      "control": [
+        "middle",
+        "branch",
+        "seat"
+      ],
+      "good": [
+        false,
+        false
+      ],
+      "gs": [
+        "玄六玄",
+        "蛇白蛇"
+      ]
+    },
+    "壬申8辰酉寅": {
+      "table": [
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "base"
+      ],
+      "ground": "酉",
+      "control": [
+        "middle",
+        "branch",
+        "seat"
+      ],
+      "good": [
+        true,
+        true
+      ],
+      "gs": [
+        "后勾玄",
+        "后空蛇"
+      ]
+    },
+    "癸酉1丑戌未": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle"
+      ],
+      "ground": "未",
+      "control": [],
+      "good": [
+        false,
+        true
+      ],
+      "gs": [
+        "勾白阴",
+        "阴白勾"
+      ]
+    },
+    "癸酉4午卯子": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "day"
+      ],
+      "ground": "卯",
+      "control": [],
+      "good": [
+        true,
+        false
+      ],
+      "gs": [
+        "后朱青",
+        "玄贵六"
+      ]
+    },
+    "癸酉10辰未戌": {
+      "table": [
+        "K",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle",
+        "seat"
+      ],
+      "ground": "未",
+      "control": [],
+      "good": [
+        true,
+        false
+      ],
+      "gs": [
+        "后朱青",
+        "蛇勾白"
+      ]
+    },
+    "甲戌1寅巳申": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle"
+      ],
+      "ground": "申",
+      "control": [
+        "middle"
+      ],
+      "good": [
+        false,
+        true
+      ],
+      "gs": [
+        "蛇勾白",
+        "青朱后"
+      ]
+    },
+    "甲戌10申亥寅": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle",
+        "seat"
+      ],
+      "ground": "亥",
+      "control": [
+        "first"
+      ],
+      "good": [
+        true,
+        false
+      ],
+      "gs": [
+        "青朱后",
+        "蛇勾白"
+      ]
+    },
+    "乙亥4丑戌未": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle",
+        "seat"
+      ],
+      "ground": "戌",
+      "control": [
+        "stem"
+      ],
+      "good": [
+        false,
+        true
+      ],
+      "gs": [
+        "蛇阴白",
+        "青朱后"
+      ]
+    },
+    "乙亥10未戌丑": {
+      "table": [
+        "K",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "base"
+      ],
+      "ground": "戌",
+      "control": [
+        "stem"
+      ],
+      "good": [
+        true,
+        false
+      ],
+      "gs": [
+        "青朱后",
+        "蛇阴白"
+      ]
+    },
+    "丙子2戌酉申": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "base"
+      ],
+      "ground": "酉",
+      "control": [
+        "stem"
+      ],
+      "good": [
+        true,
+        true
+      ],
+      "gs": [
+        "后阴玄",
+        "后贵蛇"
+      ]
+    },
+    "丙子3丑亥酉": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "day"
+      ],
+      "ground": "亥",
+      "control": [
+        "stem"
+      ],
+      "good": [
+        false,
+        false
+      ],
+      "gs": [
+        "朱贵阴",
+        "勾朱贵"
+      ]
+    },
+    "丙子10申亥寅": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle",
+        "seat"
+      ],
+      "ground": "亥",
+      "control": [
+        "first"
+      ],
+      "good": [
+        true,
+        false
+      ],
+      "gs": [
+        "六贵玄",
+        "蛇阴白"
+      ]
+    },
+    "丙子11辰午申": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "base"
+      ],
+      "ground": "午",
+      "control": [
+        "middle",
+        "stem",
+        "seat"
+      ],
+      "good": [
+        false,
+        true
+      ],
+      "gs": [
+        "白青六",
+        "青六蛇"
+      ]
+    },
+    "丁丑1丑戌未": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle"
+      ],
+      "ground": "未",
+      "control": [],
+      "good": [
+        false,
+        true
+      ],
+      "gs": [
+        "朱后常",
+        "常后朱"
+      ]
+    },
+    "丁丑2子亥戌": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "base"
+      ],
+      "ground": "亥",
+      "control": [],
+      "good": [
+        false,
+        false
+      ],
+      "gs": [
+        "蛇贵后",
+        "玄阴后"
+      ]
+    },
+    "丁丑4子辰戌": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "base"
+      ],
+      "ground": "丑",
+      "control": [],
+      "good": [
+        false,
+        true
+      ],
+      "gs": [
+        "蛇青后",
+        "六白蛇"
+      ]
+    },
+    "丁丑10午戌辰": {
+      "table": [
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "day",
+        "seat"
+      ],
+      "ground": "丑",
+      "control": [],
+      "good": [
+        true,
+        true
+      ],
+      "gs": [
+        "青蛇白",
+        "六后青"
+      ]
+    },
+    "丁丑12申酉戌": {
+      "table": [
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "base"
+      ],
+      "ground": "酉",
+      "control": [],
+      "good": [
+        true,
+        false
+      ],
+      "gs": [
+        "六朱蛇",
+        "蛇贵后"
+      ]
+    },
+    "戊寅4寅亥申": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "base"
+      ],
+      "ground": "亥",
+      "control": [],
+      "good": [
+        false,
+        true
+      ],
+      "gs": [
+        "蛇阴白",
+        "青常后"
+      ]
+    },
+    "戊寅10申亥寅": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle",
+        "seat"
+      ],
+      "ground": "亥",
+      "control": [
+        "first"
+      ],
+      "good": [
+        true,
+        false
+      ],
+      "gs": [
+        "青朱后",
+        "蛇勾白"
+      ]
+    },
+    "戊寅11辰午申": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "base"
+      ],
+      "ground": "午",
+      "control": [
+        "middle",
+        "seat"
+      ],
+      "good": [
+        true,
+        true
+      ],
+      "gs": [
+        "六青白",
+        "六蛇后"
+      ]
+    },
+    "己卯1卯子午": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "first",
+        "day"
+      ],
+      "ground": "午",
+      "control": [
+        "middle"
+      ],
+      "good": [
+        true,
+        true
+      ],
+      "gs": [
+        "六贵空",
+        "青常朱"
+      ]
+    },
+    "己卯4子酉午": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "day"
+      ],
+      "ground": "酉",
+      "control": [
+        "first"
+      ],
+      "good": [
+        true,
+        false
+      ],
+      "gs": [
+        "贵玄空",
+        "勾蛇阴"
+      ]
+    },
+    "己卯12辰巳午": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "day"
+      ],
+      "ground": "巳",
+      "control": [],
+      "good": [
+        false,
+        false
+      ],
+      "gs": [
+        "勾青空",
+        "勾六朱"
+      ]
+    },
+    "庚辰1申寅巳": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "first",
+        "base"
+      ],
+      "ground": "巳",
+      "control": [],
+      "good": [
+        false,
+        true
+      ],
+      "gs": [
+        "白蛇勾",
+        "后青朱"
+      ]
+    },
+    "庚辰2卯寅丑": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "day"
+      ],
+      "ground": "寅",
+      "control": [
+        "first",
+        "middle",
+        "seat"
+      ],
+      "good": [
+        false,
+        false
+      ],
+      "gs": [
+        "朱蛇贵",
+        "勾青空"
+      ]
+    },
+    "庚辰4巳寅亥": {
+      "table": [
+        "K",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle",
+        "seat"
+      ],
+      "ground": "寅",
+      "control": [
+        "branch"
+      ],
+      "good": [
+        false,
+        false
+      ],
+      "gs": [
+        "勾蛇阴",
+        "朱青常"
+      ]
+    },
+    "庚辰10寅巳申": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle",
+        "seat"
+      ],
+      "ground": "巳",
+      "control": [
+        "middle",
+        "seat"
+      ],
+      "good": [
+        true,
+        false
+      ],
+      "gs": [
+        "后常青",
+        "白阴蛇"
+      ]
+    },
+    "辛巳4寅亥申": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "day"
+      ],
+      "ground": "亥",
+      "control": [
+        "branch"
+      ],
+      "good": [
+        false,
+        true
+      ],
+      "gs": [
+        "勾白阴",
+        "贵六空"
+      ]
+    },
+    "辛巳10申亥寅": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle",
+        "seat"
+      ],
+      "ground": "亥",
+      "control": [
+        "first",
+        "stem"
+      ],
+      "good": [
+        false,
+        false
+      ],
+      "gs": [
+        "朱青常",
+        "空玄贵"
+      ]
+    },
+    "辛巳12午未申": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "day"
+      ],
+      "ground": "未",
+      "control": [
+        "first",
+        "branch"
+      ],
+      "good": [
+        true,
+        false
+      ],
+      "gs": [
+        "贵后阴",
+        "勾青空"
+      ]
+    },
+    "壬午4巳寅亥": {
+      "table": [
+        "K",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle",
+        "seat"
+      ],
+      "ground": "寅",
+      "control": [],
+      "good": [
+        true,
+        true
+      ],
+      "gs": [
+        "贵六空",
+        "阴蛇勾"
+      ]
+    },
+    "壬午5戌午寅": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "base"
+      ],
+      "ground": "午",
+      "control": [],
+      "good": [
+        false,
+        true
+      ],
+      "gs": [
+        "白后六",
+        "青玄蛇"
+      ]
+    },
+    "壬午8辰酉寅": {
+      "table": [
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "base"
+      ],
+      "ground": "酉",
+      "control": [
+        "middle",
+        "seat"
+      ],
+      "good": [
+        true,
+        true
+      ],
+      "gs": [
+        "后勾玄",
+        "后空蛇"
+      ]
+    },
+    "壬午9未亥卯": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "day"
+      ],
+      "ground": "亥",
+      "control": [],
+      "good": [
+        false,
+        false
+      ],
+      "gs": [
+        "朱空阴",
+        "勾常贵"
+      ]
+    },
+    "壬午10酉子卯": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "day"
+      ],
+      "ground": "子",
+      "control": [
+        "first"
+      ],
+      "good": [
+        false,
+        false
+      ],
+      "gs": [
+        "勾白阴",
+        "空玄贵"
+      ]
+    },
+    "壬午12丑寅卯": {
+      "table": [
+        "K",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "day"
+      ],
+      "ground": "寅",
+      "control": [],
+      "good": [
+        true,
+        true
+      ],
+      "gs": [
+        "常玄阴",
+        "阴后贵"
+      ]
+    },
+    "癸未1丑戌未": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle"
+      ],
+      "ground": "未",
+      "control": [],
+      "good": [
+        false,
+        true
+      ],
+      "gs": [
+        "勾白阴",
+        "阴白勾"
+      ]
+    },
+    "癸未4戌未辰": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "base"
+      ],
+      "ground": "未",
+      "control": [],
+      "good": [
+        false,
+        true
+      ],
+      "gs": [
+        "白阴蛇",
+        "青常后"
+      ]
+    },
+    "癸未10辰未戌": {
+      "table": [
+        "K",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle",
+        "day",
+        "seat"
+      ],
+      "ground": "未",
+      "control": [],
+      "good": [
+        true,
+        false
+      ],
+      "gs": [
+        "后朱青",
+        "蛇勾白"
+      ]
+    },
+    "甲申1寅巳申": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle"
+      ],
+      "ground": "申",
+      "control": [
+        "middle"
+      ],
+      "good": [
+        false,
+        true
+      ],
+      "gs": [
+        "蛇勾白",
+        "青朱后"
+      ]
+    },
+    "甲申4巳寅亥": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle",
+        "base",
+        "seat"
+      ],
+      "ground": "寅",
+      "control": [],
+      "good": [
+        false,
+        false
+      ],
+      "gs": [
+        "勾蛇阴",
+        "朱青常"
+      ]
+    },
+    "甲申10申亥寅": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle",
+        "seat"
+      ],
+      "ground": "亥",
+      "control": [
+        "first",
+        "branch"
+      ],
+      "good": [
+        true,
+        false
+      ],
+      "gs": [
+        "青朱后",
+        "蛇勾白"
+      ]
+    },
+    "乙酉4丑戌未": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle",
+        "seat"
+      ],
+      "ground": "戌",
+      "control": [
+        "stem"
+      ],
+      "good": [
+        false,
+        true
+      ],
+      "gs": [
+        "蛇阴白",
+        "青朱后"
+      ]
+    },
+    "乙酉5巳酉丑": {
+      "table": [
+        "K",
+        "T"
+      ],
+      "end": [
+        "base"
+      ],
+      "ground": "巳",
+      "control": [
+        "stem"
+      ],
+      "good": [
+        true,
+        false
+      ],
+      "gs": [
+        "青玄蛇",
+        "玄蛇青"
+      ]
+    },
+    "乙酉6亥午丑": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "base"
+      ],
+      "ground": "午",
+      "control": [
+        "stem"
+      ],
+      "good": [
+        false,
+        true
+      ],
+      "gs": [
+        "蛇空后",
+        "六阴青"
+      ]
+    },
+    "乙酉10未戌丑": {
+      "table": [
+        "K",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "base"
+      ],
+      "ground": "戌",
+      "control": [
+        "stem"
+      ],
+      "good": [
+        true,
+        false
+      ],
+      "gs": [
+        "青朱后",
+        "蛇阴白"
+      ]
+    },
+    "乙酉11申戌子": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "day"
+      ],
+      "ground": "戌",
+      "control": [
+        "middle",
+        "seat"
+      ],
+      "good": [
+        false,
+        true
+      ],
+      "gs": [
+        "勾朱贵",
+        "贵阴常"
+      ]
+    },
+    "乙酉12亥子丑": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "base"
+      ],
+      "ground": "子",
+      "control": [
+        "stem"
+      ],
+      "good": [
+        true,
+        false
+      ],
+      "gs": [
+        "后贵蛇",
+        "玄常白"
+      ]
+    },
+    "丙戌4亥申巳": {
+      "table": [
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle",
+        "seat"
+      ],
+      "ground": "申",
+      "control": [
+        "first"
+      ],
+      "good": [
+        true,
+        false
+      ],
+      "gs": [
+        "贵玄空",
+        "朱后常"
+      ]
+    },
+    "丙戌10申亥寅": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle",
+        "seat"
+      ],
+      "ground": "亥",
+      "control": [
+        "first"
+      ],
+      "good": [
+        true,
+        false
+      ],
+      "gs": [
+        "六贵玄",
+        "蛇阴白"
+      ]
+    },
+    "丁亥4巳寅亥": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle",
+        "seat"
+      ],
+      "ground": "寅",
+      "control": [],
+      "good": [
+        false,
+        true
+      ],
+      "gs": [
+        "空六贵",
+        "常青朱"
+      ]
+    },
+    "丁亥10午戌寅": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "day",
+        "seat"
+      ],
+      "ground": "亥",
+      "control": [],
+      "good": [
+        true,
+        true
+      ],
+      "gs": [
+        "青蛇玄",
+        "六后白"
+      ]
+    },
+    "丁亥12申酉戌": {
+      "table": [
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "base"
+      ],
+      "ground": "酉",
+      "control": [],
+      "good": [
+        true,
+        false
+      ],
+      "gs": [
+        "六朱蛇",
+        "蛇贵后"
+      ]
+    },
+    "戊子2戌酉申": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "base"
+      ],
+      "ground": "酉",
+      "control": [],
+      "good": [
+        false,
+        false
+      ],
+      "gs": [
+        "玄常白",
+        "玄阴后"
+      ]
+    },
+    "戊子3丑亥酉": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "day"
+      ],
+      "ground": "亥",
+      "control": [],
+      "good": [
+        true,
+        false
+      ],
+      "gs": [
+        "贵阴常",
+        "空常阴"
+      ]
+    },
+    "戊子4寅亥申": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "base"
+      ],
+      "ground": "亥",
+      "control": [],
+      "good": [
+        false,
+        true
+      ],
+      "gs": [
+        "蛇阴白",
+        "青常后"
+      ]
+    },
+    "戊子10卯午酉": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "day"
+      ],
+      "ground": "午",
+      "control": [
+        "middle",
+        "seat"
+      ],
+      "good": [
+        true,
+        true
+      ],
+      "gs": [
+        "阴白勾",
+        "常后朱"
+      ]
+    },
+    "戊子11辰午申": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "base"
+      ],
+      "ground": "午",
+      "control": [
+        "middle",
+        "seat"
+      ],
+      "good": [
+        true,
+        true
+      ],
+      "gs": [
+        "六青白",
+        "六蛇后"
+      ]
+    },
+    "己丑1丑戌未": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle"
+      ],
+      "ground": "未",
+      "control": [],
+      "good": [
+        false,
+        false
+      ],
+      "gs": [
+        "蛇阴白",
+        "白阴蛇"
+      ]
+    },
+    "己丑2子亥戌": {
+      "table": [
+        "K",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "base"
+      ],
+      "ground": "亥",
+      "control": [],
+      "good": [
+        true,
+        true
+      ],
+      "gs": [
+        "贵后阴",
+        "常玄阴"
+      ]
+    },
+    "己丑4子辰戌": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "base"
+      ],
+      "ground": "丑",
+      "control": [],
+      "good": [
+        true,
+        false
+      ],
+      "gs": [
+        "贵勾阴",
+        "勾常朱"
+      ]
+    },
+    "己丑10午戌辰": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "day",
+        "seat"
+      ],
+      "ground": "丑",
+      "control": [],
+      "good": [
+        false,
+        false
+      ],
+      "gs": [
+        "空朱常",
+        "朱阴勾"
+      ]
+    },
+    "己丑12寅卯辰": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "day"
+      ],
+      "ground": "卯",
+      "control": [
+        "first",
+        "middle",
+        "seat"
+      ],
+      "good": [
+        false,
+        false
+      ],
+      "gs": [
+        "朱六勾",
+        "空青勾"
+      ]
+    },
+    "庚寅1申寅巳": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "first",
+        "base"
+      ],
+      "ground": "巳",
+      "control": [],
+      "good": [
+        false,
+        true
+      ],
+      "gs": [
+        "白蛇勾",
+        "后青朱"
+      ]
+    },
+    "庚寅4巳寅亥": {
+      "table": [
+        "K",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle",
+        "day",
+        "seat"
+      ],
+      "ground": "寅",
+      "control": [],
+      "good": [
+        false,
+        false
+      ],
+      "gs": [
+        "勾蛇阴",
+        "朱青常"
+      ]
+    },
+    "庚寅10申亥寅": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle",
+        "seat"
+      ],
+      "ground": "亥",
+      "control": [
+        "first",
+        "stem"
+      ],
+      "good": [
+        true,
+        false
+      ],
+      "gs": [
+        "青朱后",
+        "蛇勾白"
+      ]
+    },
+    "辛卯1卯子午": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "first",
+        "day"
+      ],
+      "ground": "午",
+      "control": [
+        "middle"
+      ],
+      "good": [
+        true,
+        false
+      ],
+      "gs": [
+        "六空贵",
+        "蛇阴勾"
+      ]
+    },
+    "辛卯3亥酉未": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "base"
+      ],
+      "ground": "酉",
+      "control": [
+        "branch"
+      ],
+      "good": [
+        false,
+        false
+      ],
+      "gs": [
+        "白玄后",
+        "玄白青"
+      ]
+    },
+    "辛卯9亥卯未": {
+      "table": [
+        "S",
+        "Y"
+      ],
+      "end": [
+        "base"
+      ],
+      "ground": "卯",
+      "control": [
+        "middle",
+        "branch",
+        "seat"
+      ],
+      "good": [
+        true,
+        true
+      ],
+      "gs": [
+        "青玄蛇",
+        "六后白"
+      ]
+    },
+    "辛卯11卯巳未": {
+      "table": [
+        "F"
+      ],
+      "end": [
+        "base"
+      ],
+      "ground": "巳",
+      "control": [
+        "first",
+        "branch"
+      ],
+      "good": [
+        false,
+        false
+      ],
+      "gs": [
+        "玄后蛇",
+        "蛇六青"
+      ]
+    },
+    "辛卯12辰巳午": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "day"
+      ],
+      "ground": "巳",
+      "control": [],
+      "good": [
+        false,
+        false
+      ],
+      "gs": [
+        "朱蛇贵",
+        "朱六勾"
+      ]
+    },
+    "壬辰4巳寅亥": {
+      "table": [
+        "K",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle",
+        "seat"
+      ],
+      "ground": "寅",
+      "control": [
+        "branch"
+      ],
+      "good": [
+        true,
+        true
+      ],
+      "gs": [
+        "贵六空",
+        "阴蛇勾"
+      ]
+    },
+    "壬辰10戌丑辰": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle",
+        "seat"
+      ],
+      "ground": "丑",
+      "control": [],
+      "good": [
+        true,
+        false
+      ],
+      "gs": [
+        "青常后",
+        "白阴蛇"
+      ]
+    },
+    "癸巳1丑戌未": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle"
+      ],
+      "ground": "未",
+      "control": [],
+      "good": [
+        false,
+        true
+      ],
+      "gs": [
+        "勾白阴",
+        "阴白勾"
+      ]
+    },
+    "癸巳4戌未辰": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "base"
+      ],
+      "ground": "未",
+      "control": [],
+      "good": [
+        false,
+        true
+      ],
+      "gs": [
+        "白阴蛇",
+        "青常后"
+      ]
+    },
+    "癸巳8午亥辰": {
+      "table": [
+        "K",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "base"
+      ],
+      "ground": "亥",
+      "control": [],
+      "good": [
+        false,
+        false
+      ],
+      "gs": [
+        "蛇空后",
+        "玄勾后"
+      ]
+    },
+    "癸巳10申亥寅": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle",
+        "seat"
+      ],
+      "ground": "亥",
+      "control": [
+        "first"
+      ],
+      "good": [
+        true,
+        true
+      ],
+      "gs": [
+        "六空玄",
+        "青常后"
+      ]
+    },
+    "甲午1寅巳申": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle"
+      ],
+      "ground": "申",
+      "control": [
+        "middle",
+        "branch"
+      ],
+      "good": [
+        false,
+        true
+      ],
+      "gs": [
+        "蛇勾白",
+        "青朱后"
+      ]
+    },
+    "甲午6酉辰亥": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "base"
+      ],
+      "ground": "辰",
+      "control": [
+        "middle",
+        "seat"
+      ],
+      "good": [
+        false,
+        false
+      ],
+      "gs": [
+        "勾玄朱",
+        "朱玄勾"
+      ]
+    },
+    "甲午10申亥寅": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle",
+        "seat"
+      ],
+      "ground": "亥",
+      "control": [
+        "first"
+      ],
+      "good": [
+        true,
+        false
+      ],
+      "gs": [
+        "青朱后",
+        "蛇勾白"
+      ]
+    },
+    "乙未1辰未丑": {
+      "table": [
+        "K",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "first",
+        "base"
+      ],
+      "ground": "丑",
+      "control": [
+        "stem"
+      ],
+      "good": [
+        false,
+        false
+      ],
+      "gs": [
+        "勾白蛇",
+        "勾蛇白"
+      ]
+    },
+    "乙未2戌卯午": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle"
+      ],
+      "ground": "未",
+      "control": [],
+      "good": [
+        true,
+        true
+      ],
+      "gs": [
+        "阴六空",
+        "阴青朱"
+      ]
+    },
+    "乙未4丑戌未": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle",
+        "seat"
+      ],
+      "ground": "戌",
+      "control": [
+        "stem"
+      ],
+      "good": [
+        false,
+        true
+      ],
+      "gs": [
+        "蛇阴白",
+        "青朱后"
+      ]
+    },
+    "乙未7戌辰戌": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "day"
+      ],
+      "ground": "辰",
+      "control": [
+        "stem"
+      ],
+      "good": [
+        false,
+        false
+      ],
+      "gs": [
+        "朱常朱",
+        "朱常朱"
+      ]
+    },
+    "乙未10未戌丑": {
+      "table": [
+        "K",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "base"
+      ],
+      "ground": "戌",
+      "control": [
+        "stem"
+      ],
+      "good": [
+        true,
+        false
+      ],
+      "gs": [
+        "青朱后",
+        "蛇阴白"
+      ]
+    },
+    "丙申4巳寅亥": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle",
+        "seat"
+      ],
+      "ground": "寅",
+      "control": [],
+      "good": [
+        false,
+        true
+      ],
+      "gs": [
+        "空六贵",
+        "常青朱"
+      ]
+    },
+    "丙申9酉丑巳": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "day"
+      ],
+      "ground": "丑",
+      "control": [],
+      "good": [
+        false,
+        true
+      ],
+      "gs": [
+        "朱阴空",
+        "贵常勾"
+      ]
+    },
+    "丙申10申亥寅": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle",
+        "seat"
+      ],
+      "ground": "亥",
+      "control": [
+        "first",
+        "branch"
+      ],
+      "good": [
+        true,
+        false
+      ],
+      "gs": [
+        "六贵玄",
+        "蛇阴白"
+      ]
+    },
+    "丁酉4午卯子": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "day"
+      ],
+      "ground": "卯",
+      "control": [],
+      "good": [
+        false,
+        false
+      ],
+      "gs": [
+        "白勾蛇",
+        "玄空六"
+      ]
+    },
+    "丁酉9亥卯午": {
+      "table": [
+        "Y"
+      ],
+      "end": [
+        "middle"
+      ],
+      "ground": "寅",
+      "control": [
+        "first"
+      ],
+      "good": [
+        true,
+        true
+      ],
+      "gs": [
+        "贵常青",
+        "阴空六"
+      ]
+    },
+    "丁酉10子卯午": {
+      "table": [
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle",
+        "seat"
+      ],
+      "ground": "卯",
+      "control": [
+        "first"
+      ],
+      "good": [
+        true,
+        false
+      ],
+      "gs": [
+        "后常青",
+        "玄空六"
+      ]
+    },
+    "戊戌4寅亥申": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "base"
+      ],
+      "ground": "亥",
+      "control": [],
+      "good": [
+        false,
+        true
+      ],
+      "gs": [
+        "蛇阴白",
+        "青常后"
+      ]
+    },
+    "戊戌10申亥寅": {
+      "table": [
+        "D"
+      ],
+      "end": [
+        "middle",
+        "seat"
+      ],
+      "ground": "亥",
+      "control": [
+        "first"
+      ],
+      "good": [
+        true,
+        false
+      ],
+      "gs": [
+        "青朱后",
+        "蛇勾白"
+      ]
+    },
+    "己亥4巳寅亥": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle",
+        "seat"
+      ],
+      "ground": "寅",
+      "control": [
+        "stem"
+      ],
+      "good": [
+        true,
+        false
+      ],
+      "gs": [
+        "青朱后",
+        "玄空六"
+      ]
+    },
+    "己亥10寅巳申": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle",
+        "seat"
+      ],
+      "ground": "巳",
+      "control": [
+        "middle",
+        "seat"
+      ],
+      "good": [
+        true,
+        false
+      ],
+      "gs": [
+        "阴白勾",
+        "空六贵"
+      ]
+    },
+    "庚子1申寅巳": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "first",
+        "base"
+      ],
+      "ground": "巳",
+      "control": [
+        "branch"
+      ],
+      "good": [
+        false,
+        true
+      ],
+      "gs": [
+        "白蛇勾",
+        "后青朱"
+      ]
+    },
+    "庚子10午酉子": {
+      "table": [
+        "K",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle",
+        "seat"
+      ],
+      "ground": "酉",
+      "control": [],
+      "good": [
+        false,
+        true
+      ],
+      "gs": [
+        "白勾蛇",
+        "后朱青"
+      ]
+    },
+    "辛丑1丑戌未": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle",
+        "base"
+      ],
+      "ground": "未",
+      "control": [],
+      "good": [
+        true,
+        true
+      ],
+      "gs": [
+        "青常后",
+        "后常青"
+      ]
+    },
+    "辛丑3亥酉未": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "base"
+      ],
+      "ground": "酉",
+      "control": [],
+      "good": [
+        false,
+        false
+      ],
+      "gs": [
+        "白玄后",
+        "玄白青"
+      ]
+    },
+    "辛丑4巳未未": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "base",
+        "seat"
+      ],
+      "ground": "戌",
+      "control": [],
+      "good": [
+        false,
+        false
+      ],
+      "gs": [
+        "蛇后后",
+        "玄白白"
+      ]
+    },
+    "辛丑7亥未辰": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "day"
+      ],
+      "ground": "戌",
+      "control": [],
+      "good": [
+        true,
+        true
+      ],
+      "gs": [
+        "青蛇阴",
+        "六白阴"
+      ]
+    },
+    "辛丑11卯巳未": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "base"
+      ],
+      "ground": "巳",
+      "control": [
+        "first"
+      ],
+      "good": [
+        false,
+        false
+      ],
+      "gs": [
+        "玄后蛇",
+        "蛇六青"
+      ]
+    },
+    "辛丑12寅卯辰": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "day"
+      ],
+      "ground": "卯",
+      "control": [
+        "first",
+        "middle",
+        "seat"
+      ],
+      "good": [
+        false,
+        true
+      ],
+      "gs": [
+        "勾六朱",
+        "贵蛇朱"
+      ]
+    },
+    "壬寅4巳寅亥": {
+      "table": [
+        "K",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle",
+        "day",
+        "seat"
+      ],
+      "ground": "寅",
+      "control": [],
+      "good": [
+        true,
+        true
+      ],
+      "gs": [
+        "贵六空",
+        "阴蛇勾"
+      ]
+    },
+    "壬寅5戌午寅": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "base"
+      ],
+      "ground": "午",
+      "control": [],
+      "good": [
+        false,
+        true
+      ],
+      "gs": [
+        "白后六",
+        "青玄蛇"
+      ]
+    },
+    "壬寅7寅申寅": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "base"
+      ],
+      "ground": "申",
+      "control": [
+        "middle",
+        "seat"
+      ],
+      "good": [
+        false,
+        false
+      ],
+      "gs": [
+        "玄六玄",
+        "蛇白蛇"
+      ]
+    },
+    "壬寅10申亥寅": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle",
+        "base",
+        "seat"
+      ],
+      "ground": "亥",
+      "control": [
+        "first"
+      ],
+      "good": [
+        true,
+        true
+      ],
+      "gs": [
+        "六空玄",
+        "青常后"
+      ]
+    },
+    "癸卯1丑戌未": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle"
+      ],
+      "ground": "未",
+      "control": [
+        "branch"
+      ],
+      "good": [
+        false,
+        true
+      ],
+      "gs": [
+        "勾白阴",
+        "阴白勾"
+      ]
+    },
+    "癸卯4戌未辰": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "base"
+      ],
+      "ground": "未",
+      "control": [
+        "branch"
+      ],
+      "good": [
+        false,
+        true
+      ],
+      "gs": [
+        "白阴蛇",
+        "青常后"
+      ]
+    },
+    "癸卯8午亥辰": {
+      "table": [
+        "K",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "base"
+      ],
+      "ground": "亥",
+      "control": [
+        "branch"
+      ],
+      "good": [
+        false,
+        false
+      ],
+      "gs": [
+        "蛇空后",
+        "玄勾后"
+      ]
+    },
+    "癸卯12辰巳午": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "day"
+      ],
+      "ground": "巳",
+      "control": [
+        "stem"
+      ],
+      "good": [
+        true,
+        false
+      ],
+      "gs": [
+        "后贵蛇",
+        "蛇朱六"
+      ]
+    },
+    "甲辰1寅巳申": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle"
+      ],
+      "ground": "申",
+      "control": [
+        "middle"
+      ],
+      "good": [
+        false,
+        true
+      ],
+      "gs": [
+        "蛇勾白",
+        "青朱后"
+      ]
+    },
+    "甲辰10申亥寅": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S"
+      ],
+      "end": [
+        "middle",
+        "seat"
+      ],
+      "ground": "亥",
+      "control": [
+        "first"
+      ],
+      "good": [
+        true,
+        false
+      ],
+      "gs": [
+        "青朱后",
+        "蛇勾白"
+      ]
+    },
+    "甲辰10申辰寅": {
+      "table": [
+        "Y"
+      ],
+      "end": [
+        "seat"
+      ],
+      "ground": "亥",
+      "control": [
+        "first"
+      ],
+      "good": [
+        true,
+        false
+      ],
+      "gs": [
+        "青玄后",
+        "蛇玄白"
+      ]
+    },
+    "乙巳1辰巳申": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle",
+        "day"
+      ],
+      "ground": "申",
+      "control": [
+        "middle",
+        "branch"
+      ],
+      "good": [
+        false,
+        false
+      ],
+      "gs": [
+        "勾青常",
+        "勾六贵"
+      ]
+    },
+    "乙巳2卯寅丑": {
+      "table": [
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "base"
+      ],
+      "ground": "寅",
+      "control": [
+        "first",
+        "middle",
+        "stem",
+        "seat"
+      ],
+      "good": [
+        true,
+        true
+      ],
+      "gs": [
+        "六朱蛇",
+        "青空白"
+      ]
+    },
+    "乙巳4丑戌未": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle",
+        "seat"
+      ],
+      "ground": "戌",
+      "control": [
+        "stem"
+      ],
+      "good": [
+        false,
+        true
+      ],
+      "gs": [
+        "蛇阴白",
+        "青朱后"
+      ]
+    },
+    "乙巳5酉巳丑": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "base"
+      ],
+      "ground": "巳",
+      "control": [
+        "stem"
+      ],
+      "good": [
+        false,
+        false
+      ],
+      "gs": [
+        "玄青蛇",
+        "蛇玄青"
+      ]
+    },
+    "乙巳6午丑申": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "day"
+      ],
+      "ground": "丑",
+      "control": [
+        "first",
+        "branch"
+      ],
+      "good": [
+        false,
+        true
+      ],
+      "gs": [
+        "空后勾",
+        "阴青贵"
+      ]
+    },
+    "乙巳10未戌丑": {
+      "table": [
+        "K",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "base"
+      ],
+      "ground": "戌",
+      "control": [
+        "stem"
+      ],
+      "good": [
+        true,
+        false
+      ],
+      "gs": [
+        "青朱后",
+        "蛇阴白"
+      ]
+    },
+    "丙午10申亥寅": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle",
+        "seat"
+      ],
+      "ground": "亥",
+      "control": [
+        "first"
+      ],
+      "good": [
+        true,
+        false
+      ],
+      "gs": [
+        "六贵玄",
+        "蛇阴白"
+      ]
+    },
+    "丁未1未丑戌": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "first",
+        "day",
+        "base"
+      ],
+      "ground": "戌",
+      "control": [],
+      "good": [
+        true,
+        false
+      ],
+      "gs": [
+        "常朱后",
+        "朱常后"
+      ]
+    },
+    "丁未2卯午午": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "first"
+      ],
+      "ground": "未",
+      "control": [],
+      "good": [
+        false,
+        false
+      ],
+      "gs": [
+        "勾白白",
+        "空六六"
+      ]
+    },
+    "丁未10亥戌戌": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "day",
+        "base",
+        "seat"
+      ],
+      "ground": "未",
+      "control": [],
+      "good": [
+        true,
+        true
+      ],
+      "gs": [
+        "贵蛇蛇",
+        "阴后后"
+      ]
+    },
+    "丁未12申酉戌": {
+      "table": [
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "day",
+        "base"
+      ],
+      "ground": "酉",
+      "control": [],
+      "good": [
+        true,
+        false
+      ],
+      "gs": [
+        "六朱蛇",
+        "蛇贵后"
+      ]
+    },
+    "戊申4寅亥申": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "base"
+      ],
+      "ground": "亥",
+      "control": [],
+      "good": [
+        false,
+        true
+      ],
+      "gs": [
+        "蛇阴白",
+        "青常后"
+      ]
+    },
+    "戊申10寅巳申": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle",
+        "base",
+        "seat"
+      ],
+      "ground": "巳",
+      "control": [
+        "middle",
+        "seat"
+      ],
+      "good": [
+        true,
+        false
+      ],
+      "gs": [
+        "后常青",
+        "白阴蛇"
+      ]
+    },
+    "己酉4午卯子": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "day"
+      ],
+      "ground": "卯",
+      "control": [
+        "stem"
+      ],
+      "good": [
+        false,
+        true
+      ],
+      "gs": [
+        "空六贵",
+        "阴白勾"
+      ]
+    },
+    "庚戌1申寅巳": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "first",
+        "base"
+      ],
+      "ground": "巳",
+      "control": [],
+      "good": [
+        false,
+        true
+      ],
+      "gs": [
+        "白蛇勾",
+        "后青朱"
+      ]
+    },
+    "庚戌4巳寅亥": {
+      "table": [
+        "K",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle",
+        "seat"
+      ],
+      "ground": "寅",
+      "control": [
+        "branch"
+      ],
+      "good": [
+        false,
+        false
+      ],
+      "gs": [
+        "勾蛇阴",
+        "朱青常"
+      ]
+    },
+    "庚戌10寅巳申": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle",
+        "seat"
+      ],
+      "ground": "巳",
+      "control": [
+        "middle",
+        "seat"
+      ],
+      "good": [
+        true,
+        false
+      ],
+      "gs": [
+        "后常青",
+        "白阴蛇"
+      ]
+    },
+    "辛亥1亥戌未": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle",
+        "base"
+      ],
+      "ground": "未",
+      "control": [],
+      "good": [
+        false,
+        false
+      ],
+      "gs": [
+        "白常后",
+        "玄常青"
+      ]
+    },
+    "辛亥3午辰寅": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "day"
+      ],
+      "ground": "辰",
+      "control": [
+        "stem"
+      ],
+      "good": [
+        true,
+        false
+      ],
+      "gs": [
+        "贵朱勾",
+        "勾朱贵"
+      ]
+    },
+    "辛亥4巳寅亥": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle",
+        "seat"
+      ],
+      "ground": "寅",
+      "control": [],
+      "good": [
+        false,
+        false
+      ],
+      "gs": [
+        "蛇勾白",
+        "玄贵六"
+      ]
+    },
+    "壬子10午酉子": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle",
+        "seat"
+      ],
+      "ground": "酉",
+      "control": [],
+      "good": [
+        false,
+        true
+      ],
+      "gs": [
+        "蛇勾白",
+        "六空玄"
+      ]
+    },
+    "癸丑1丑戌未": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle"
+      ],
+      "ground": "未",
+      "control": [],
+      "good": [
+        false,
+        true
+      ],
+      "gs": [
+        "勾白阴",
+        "阴白勾"
+      ]
+    },
+    "癸丑4戌未辰": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "day",
+        "base"
+      ],
+      "ground": "未",
+      "control": [],
+      "good": [
+        false,
+        true
+      ],
+      "gs": [
+        "白阴蛇",
+        "青常后"
+      ]
+    },
+    "癸丑8午亥辰": {
+      "table": [
+        "K",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "day",
+        "base"
+      ],
+      "ground": "亥",
+      "control": [],
+      "good": [
+        false,
+        false
+      ],
+      "gs": [
+        "蛇空后",
+        "玄勾后"
+      ]
+    },
+    "癸丑10辰未戌": {
+      "table": [
+        "K",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle",
+        "seat"
+      ],
+      "ground": "未",
+      "control": [],
+      "good": [
+        true,
+        false
+      ],
+      "gs": [
+        "后朱青",
+        "蛇勾白"
+      ]
+    },
+    "癸丑12寅卯辰": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "day",
+        "base"
+      ],
+      "ground": "卯",
+      "control": [
+        "first",
+        "middle",
+        "seat"
+      ],
+      "good": [
+        false,
+        true
+      ],
+      "gs": [
+        "玄阴后",
+        "后贵蛇"
+      ]
+    },
+    "甲寅1寅巳申": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle"
+      ],
+      "ground": "申",
+      "control": [
+        "middle"
+      ],
+      "good": [
+        false,
+        true
+      ],
+      "gs": [
+        "蛇勾白",
+        "青朱后"
+      ]
+    },
+    "甲寅4丑亥亥": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "day",
+        "base",
+        "seat"
+      ],
+      "ground": "寅",
+      "control": [
+        "first"
+      ],
+      "good": [
+        true,
+        false
+      ],
+      "gs": [
+        "贵阴阴",
+        "空常常"
+      ]
+    },
+    "甲寅4亥丑丑": {
+      "table": [
+        "F"
+      ],
+      "end": [
+        "seat"
+      ],
+      "ground": "辰",
+      "control": [
+        "stem",
+        "branch"
+      ],
+      "good": [
+        true,
+        true
+      ],
+      "gs": [
+        "阴贵贵",
+        "常空空"
+      ]
+    },
+    "甲寅6酉辰亥": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "day",
+        "base"
+      ],
+      "ground": "辰",
+      "control": [
+        "middle",
+        "seat"
+      ],
+      "good": [
+        false,
+        false
+      ],
+      "gs": [
+        "勾玄朱",
+        "朱玄勾"
+      ]
+    },
+    "甲寅10申亥寅": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle",
+        "seat"
+      ],
+      "ground": "亥",
+      "control": [
+        "first"
+      ],
+      "good": [
+        true,
+        false
+      ],
+      "gs": [
+        "青朱后",
+        "蛇勾白"
+      ]
+    },
+    "乙卯4丑戌未": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle",
+        "seat"
+      ],
+      "ground": "戌",
+      "control": [
+        "stem",
+        "branch"
+      ],
+      "good": [
+        false,
+        true
+      ],
+      "gs": [
+        "蛇阴白",
+        "青朱后"
+      ]
+    },
+    "乙卯12辰巳午": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "day"
+      ],
+      "ground": "巳",
+      "control": [],
+      "good": [
+        false,
+        false
+      ],
+      "gs": [
+        "勾青空",
+        "勾六朱"
+      ]
+    },
+    "丙辰2卯寅丑": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "day"
+      ],
+      "ground": "寅",
+      "control": [
+        "first",
+        "middle",
+        "seat"
+      ],
+      "good": [
+        false,
+        false
+      ],
+      "gs": [
+        "勾六朱",
+        "空白常"
+      ]
+    },
+    "丙辰4亥申巳": {
+      "table": [
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle",
+        "seat"
+      ],
+      "ground": "申",
+      "control": [
+        "first"
+      ],
+      "good": [
+        true,
+        false
+      ],
+      "gs": [
+        "贵玄空",
+        "朱后常"
+      ]
+    },
+    "丙辰6午丑申": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "base"
+      ],
+      "ground": "丑",
+      "control": [
+        "first",
+        "stem"
+      ],
+      "good": [
+        false,
+        false
+      ],
+      "gs": [
+        "白朱玄",
+        "玄勾后"
+      ]
+    },
+    "丙辰10申亥寅": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle",
+        "seat"
+      ],
+      "ground": "亥",
+      "control": [
+        "first"
+      ],
+      "good": [
+        true,
+        false
+      ],
+      "gs": [
+        "六贵玄",
+        "蛇阴白"
+      ]
+    },
+    "丁巳4亥申巳": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle",
+        "seat"
+      ],
+      "ground": "申",
+      "control": [
+        "first"
+      ],
+      "good": [
+        true,
+        false
+      ],
+      "gs": [
+        "贵玄空",
+        "朱后常"
+      ]
+    },
+    "丁巳10申亥寅": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle",
+        "seat"
+      ],
+      "ground": "亥",
+      "control": [
+        "first"
+      ],
+      "good": [
+        true,
+        false
+      ],
+      "gs": [
+        "六贵玄",
+        "蛇阴白"
+      ]
+    },
+    "丁巳12申酉戌": {
+      "table": [
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "base"
+      ],
+      "ground": "酉",
+      "control": [],
+      "good": [
+        true,
+        false
+      ],
+      "gs": [
+        "六朱蛇",
+        "蛇贵后"
+      ]
+    },
+    "戊午4寅亥申": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "base"
+      ],
+      "ground": "亥",
+      "control": [
+        "branch"
+      ],
+      "good": [
+        false,
+        true
+      ],
+      "gs": [
+        "蛇阴白",
+        "青常后"
+      ]
+    },
+    "戊午10酉子卯": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "day"
+      ],
+      "ground": "子",
+      "control": [
+        "first"
+      ],
+      "good": [
+        false,
+        false
+      ],
+      "gs": [
+        "勾蛇阴",
+        "朱青常"
+      ]
+    },
+    "己未1未丑戌": {
+      "table": [
+        "K",
+        "T",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "first",
+        "day",
+        "base"
+      ],
+      "ground": "戌",
+      "control": [],
+      "good": [
+        false,
+        false
+      ],
+      "gs": [
+        "白蛇阴",
+        "蛇白阴"
+      ]
+    },
+    "己未2卯午午": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "first"
+      ],
+      "ground": "未",
+      "control": [],
+      "good": [
+        true,
+        true
+      ],
+      "gs": [
+        "六空空",
+        "青朱朱"
+      ]
+    },
+    "己未10亥戌戌": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "day",
+        "base",
+        "seat"
+      ],
+      "ground": "未",
+      "control": [],
+      "good": [
+        false,
+        false
+      ],
+      "gs": [
+        "蛇朱朱",
+        "玄阴阴"
+      ]
+    },
+    "庚申1申寅巳": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "first",
+        "day",
+        "base"
+      ],
+      "ground": "巳",
+      "control": [],
+      "good": [
+        false,
+        true
+      ],
+      "gs": [
+        "白蛇勾",
+        "后青朱"
+      ]
+    },
+    "庚申4巳寅亥": {
+      "table": [
+        "K",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle",
+        "seat"
+      ],
+      "ground": "寅",
+      "control": [],
+      "good": [
+        false,
+        false
+      ],
+      "gs": [
+        "勾蛇阴",
+        "朱青常"
+      ]
+    },
+    "辛酉1酉戌未": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle",
+        "base"
+      ],
+      "ground": "未",
+      "control": [],
+      "good": [
+        false,
+        false
+      ],
+      "gs": [
+        "玄常后",
+        "白常青"
+      ]
+    },
+    "辛酉4午卯子": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "day"
+      ],
+      "ground": "卯",
+      "control": [],
+      "good": [
+        true,
+        true
+      ],
+      "gs": [
+        "贵六空",
+        "常后朱"
+      ]
+    },
+    "壬戌1亥戌未": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle",
+        "day"
+      ],
+      "ground": "未",
+      "control": [],
+      "good": [
+        false,
+        true
+      ],
+      "gs": [
+        "空白阴",
+        "常白勾"
+      ]
+    },
+    "壬戌3午辰寅": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "base"
+      ],
+      "ground": "辰",
+      "control": [],
+      "good": [
+        true,
+        false
+      ],
+      "gs": [
+        "后蛇六",
+        "玄后蛇"
+      ]
+    },
+    "壬戌4巳寅亥": {
+      "table": [
+        "K",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle",
+        "seat"
+      ],
+      "ground": "寅",
+      "control": [
+        "branch"
+      ],
+      "good": [
+        true,
+        true
+      ],
+      "gs": [
+        "贵六空",
+        "阴蛇勾"
+      ]
+    },
+    "壬戌8辰酉寅": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "base"
+      ],
+      "ground": "酉",
+      "control": [
+        "middle",
+        "seat"
+      ],
+      "good": [
+        true,
+        true
+      ],
+      "gs": [
+        "后勾玄",
+        "后空蛇"
+      ]
+    },
+    "壬戌10辰未戌": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle",
+        "seat"
+      ],
+      "ground": "未",
+      "control": [],
+      "good": [
+        true,
+        false
+      ],
+      "gs": [
+        "后朱青",
+        "蛇勾白"
+      ]
+    },
+    "癸亥1丑戌未": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle"
+      ],
+      "ground": "未",
+      "control": [],
+      "good": [
+        false,
+        true
+      ],
+      "gs": [
+        "勾白阴",
+        "阴白勾"
+      ]
+    },
+    "癸亥4巳寅亥": {
+      "table": [
+        "K",
+        "T",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle",
+        "seat"
+      ],
+      "ground": "寅",
+      "control": [],
+      "good": [
+        true,
+        true
+      ],
+      "gs": [
+        "贵六空",
+        "阴蛇勾"
+      ]
+    },
+    "癸亥8午亥辰": {
+      "table": [
+        "K",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "base"
+      ],
+      "ground": "亥",
+      "control": [],
+      "good": [
+        false,
+        false
+      ],
+      "gs": [
+        "蛇空后",
+        "玄勾后"
+      ]
+    },
+    "癸亥10辰未戌": {
+      "table": [
+        "K",
+        "D",
+        "F",
+        "S",
+        "Y"
+      ],
+      "end": [
+        "middle",
+        "seat"
+      ],
+      "ground": "未",
+      "control": [],
+      "good": [
+        true,
+        false
+      ],
+      "gs": [
+        "后朱青",
+        "蛇勾白"
+      ]
+    }
+  }
+}
