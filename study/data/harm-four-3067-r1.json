@@ -1,0 +1,620 @@
+{
+  "totals": {
+    "one": 10,
+    "two": 60,
+    "three": 10,
+    "five": 60
+  },
+  "mao": {
+    "乙未3": "亥寅巳",
+    "乙未2": "戌卯午",
+    "丁丑10": "午戌辰",
+    "丁亥10": "午戌寅",
+    "丁丑4": "子辰戌",
+    "戊申12": "戌酉午",
+    "戊寅9": "丑午酉",
+    "戊子5": "巳申丑",
+    "己酉2": "戌午申",
+    "己巳12": "申申午",
+    "己丑10": "午戌辰",
+    "己丑4": "子辰戌",
+    "庚午12": "戌未酉",
+    "辛卯4": "子未子",
+    "辛未12": "申亥申",
+    "癸未12": "申寅申"
+  },
+  "mao_with_harm": {
+    "乙未3": "亥寅巳",
+    "辛卯4": "子未子",
+    "辛未12": "申亥申"
+  },
+  "summary": {
+    "K": {
+      "legible": 700,
+      "chain": 2,
+      "both": 2,
+      "same": 2,
+      "exact": 2,
+      "covered": 21,
+      "mao_diff": {
+        "乙未3": "亥酉巳"
+      }
+    },
+    "T": {
+      "legible": 632,
+      "chain": 2,
+      "both": 2,
+      "same": 2,
+      "exact": 2,
+      "covered": 18,
+      "mao_diff": {}
+    },
+    "D": {
+      "legible": 710,
+      "chain": 2,
+      "both": 2,
+      "same": 2,
+      "exact": 2,
+      "covered": 22,
+      "mao_diff": {}
+    },
+    "F": {
+      "legible": 711,
+      "chain": 2,
+      "both": 2,
+      "same": 2,
+      "exact": 2,
+      "covered": 22,
+      "mao_diff": {}
+    },
+    "S": {
+      "legible": 720,
+      "chain": 2,
+      "both": 2,
+      "same": 2,
+      "exact": 2,
+      "covered": 22,
+      "mao_diff": {}
+    },
+    "Y": {
+      "legible": 720,
+      "chain": 2,
+      "both": 2,
+      "same": 2,
+      "exact": 2,
+      "covered": 22,
+      "mao_diff": {}
+    }
+  },
+  "cases": {
+    "丁酉8": {
+      "bases": "未酉",
+      "tops": "子寅",
+      "lessons": [
+        "子丁",
+        "巳子",
+        "寅酉",
+        "未寅"
+      ],
+      "mao": "",
+      "one": false,
+      "two": false,
+      "three": false,
+      "five": false,
+      "readings": {
+        "K": "未子巳",
+        "T": "未子巳",
+        "D": "未子巳",
+        "F": "未子巳",
+        "S": "未子巳",
+        "Y": "未子巳"
+      }
+    },
+    "丙寅10": {
+      "bases": "巳寅",
+      "tops": "申巳",
+      "lessons": [
+        "申丙",
+        "亥申",
+        "巳寅",
+        "申巳"
+      ],
+      "mao": "",
+      "one": false,
+      "two": false,
+      "three": false,
+      "five": false,
+      "readings": {
+        "K": "申亥寅",
+        "T": "申亥寅",
+        "D": "申亥寅",
+        "F": "申亥寅",
+        "S": "申亥寅",
+        "Y": "申亥寅"
+      }
+    },
+    "丙寅4": {
+      "bases": "巳寅",
+      "tops": "寅亥",
+      "lessons": [
+        "寅丙",
+        "亥寅",
+        "亥寅",
+        "申亥"
+      ],
+      "mao": "",
+      "one": false,
+      "two": false,
+      "three": false,
+      "five": false,
+      "readings": {
+        "K": "□□□",
+        "T": "□□□",
+        "D": "亥申巳",
+        "F": "亥申巳",
+        "S": "亥申巳",
+        "Y": "亥申巳"
+      }
+    },
+    "丙戌6": {
+      "bases": "巳戌",
+      "tops": "子巳",
+      "lessons": [
+        "子丙",
+        "未子",
+        "巳戌",
+        "子巳"
+      ],
+      "mao": "",
+      "one": false,
+      "two": false,
+      "three": false,
+      "five": false,
+      "readings": {
+        "K": "子未寅",
+        "T": "子未寅",
+        "D": "子未寅",
+        "F": "子未寅",
+        "S": "子未寅",
+        "Y": "子未寅"
+      }
+    },
+    "乙丑12": {
+      "bases": "辰丑",
+      "tops": "巳寅",
+      "lessons": [
+        "巳乙",
+        "午巳",
+        "寅丑",
+        "卯寅"
+      ],
+      "mao": "",
+      "one": false,
+      "two": true,
+      "three": false,
+      "five": false,
+      "readings": {
+        "K": "寅卯辰",
+        "T": "寅卯辰",
+        "D": "寅卯辰",
+        "F": "寅卯辰",
+        "S": "寅卯辰",
+        "Y": "寅卯辰"
+      }
+    },
+    "乙亥6": {
+      "bases": "辰亥",
+      "tops": "亥午",
+      "lessons": [
+        "亥乙",
+        "午亥",
+        "午亥",
+        "丑午"
+      ],
+      "mao": "",
+      "one": false,
+      "two": false,
+      "three": false,
+      "five": false,
+      "readings": {
+        "K": "午丑申",
+        "T": "午丑申",
+        "D": "午丑申",
+        "F": "午丑申",
+        "S": "午丑申",
+        "Y": "午丑申"
+      }
+    },
+    "乙未3": {
+      "bases": "辰未",
+      "tops": "寅巳",
+      "lessons": [
+        "寅乙",
+        "子寅",
+        "巳未",
+        "卯巳"
+      ],
+      "mao": "亥寅巳",
+      "one": false,
+      "two": true,
+      "three": false,
+      "five": false,
+      "readings": {
+        "K": "亥酉巳",
+        "T": "亥寅巳",
+        "D": "亥寅巳",
+        "F": "亥寅巳",
+        "S": "亥寅巳",
+        "Y": "亥寅巳"
+      }
+    },
+    "壬子2": {
+      "bases": "亥子",
+      "tops": "戌亥",
+      "lessons": [
+        "戌壬",
+        "酉戌",
+        "亥子",
+        "戌亥"
+      ],
+      "mao": "",
+      "one": false,
+      "two": false,
+      "three": false,
+      "five": false,
+      "readings": {
+        "K": "戌酉申",
+        "T": "□□□",
+        "D": "戌酉申",
+        "F": "戌酉申",
+        "S": "戌酉申",
+        "Y": "戌酉申"
+      }
+    },
+    "壬寅10": {
+      "bases": "亥寅",
+      "tops": "寅巳",
+      "lessons": [
+        "寅壬",
+        "巳寅",
+        "巳寅",
+        "申巳"
+      ],
+      "mao": "",
+      "one": false,
+      "two": true,
+      "three": false,
+      "five": false,
+      "readings": {
+        "K": "申亥寅",
+        "T": "申亥寅",
+        "D": "申亥寅",
+        "F": "申亥寅",
+        "S": "申亥寅",
+        "Y": "申亥寅"
+      }
+    },
+    "壬寅4": {
+      "bases": "亥寅",
+      "tops": "申亥",
+      "lessons": [
+        "申壬",
+        "巳申",
+        "亥寅",
+        "申亥"
+      ],
+      "mao": "",
+      "one": false,
+      "two": true,
+      "three": false,
+      "five": false,
+      "readings": {
+        "K": "巳寅亥",
+        "T": "□□□",
+        "D": "巳寅亥",
+        "F": "巳寅亥",
+        "S": "巳寅亥",
+        "Y": "巳寅亥"
+      }
+    },
+    "壬申10": {
+      "bases": "亥申",
+      "tops": "寅亥",
+      "lessons": [
+        "寅壬",
+        "巳寅",
+        "亥申",
+        "寅亥"
+      ],
+      "mao": "",
+      "one": false,
+      "two": false,
+      "three": false,
+      "five": false,
+      "readings": {
+        "K": "巳申亥",
+        "T": "巳申亥",
+        "D": "巳申亥",
+        "F": "巳申亥",
+        "S": "巳申亥",
+        "Y": "巳申亥"
+      }
+    },
+    "壬申4": {
+      "bases": "亥申",
+      "tops": "申巳",
+      "lessons": [
+        "申壬",
+        "巳申",
+        "巳申",
+        "寅巳"
+      ],
+      "mao": "",
+      "one": false,
+      "two": false,
+      "three": false,
+      "five": false,
+      "readings": {
+        "K": "巳寅亥",
+        "T": "□□□",
+        "D": "巳寅亥",
+        "F": "巳寅亥",
+        "S": "巳寅亥",
+        "Y": "巳寅亥"
+      }
+    },
+    "壬辰6": {
+      "bases": "亥辰",
+      "tops": "午亥",
+      "lessons": [
+        "午壬",
+        "丑午",
+        "亥辰",
+        "午亥"
+      ],
+      "mao": "",
+      "one": false,
+      "two": false,
+      "three": false,
+      "five": false,
+      "readings": {
+        "K": "午丑申",
+        "T": "午丑申",
+        "D": "午丑申",
+        "F": "午丑申",
+        "S": "午丑申",
+        "Y": "午丑申"
+      }
+    },
+    "己酉8": {
+      "bases": "未酉",
+      "tops": "子寅",
+      "lessons": [
+        "子己",
+        "巳子",
+        "寅酉",
+        "未寅"
+      ],
+      "mao": "",
+      "one": false,
+      "two": false,
+      "three": false,
+      "five": false,
+      "readings": {
+        "K": "未子巳",
+        "T": "未子巳",
+        "D": "未子巳",
+        "F": "未子巳",
+        "S": "未子巳",
+        "Y": "未子巳"
+      }
+    },
+    "庚寅10": {
+      "bases": "申寅",
+      "tops": "亥巳",
+      "lessons": [
+        "亥庚",
+        "寅亥",
+        "巳寅",
+        "申巳"
+      ],
+      "mao": "",
+      "one": true,
+      "two": false,
+      "three": false,
+      "five": false,
+      "readings": {
+        "K": "申亥寅",
+        "T": "申亥寅",
+        "D": "申亥寅",
+        "F": "申亥寅",
+        "S": "申亥寅",
+        "Y": "申亥寅"
+      }
+    },
+    "戊寅10": {
+      "bases": "巳寅",
+      "tops": "申巳",
+      "lessons": [
+        "申戊",
+        "亥申",
+        "巳寅",
+        "申巳"
+      ],
+      "mao": "",
+      "one": false,
+      "two": false,
+      "three": false,
+      "five": false,
+      "readings": {
+        "K": "申亥寅",
+        "T": "申亥寅",
+        "D": "申亥寅",
+        "F": "申亥寅",
+        "S": "申亥寅",
+        "Y": "申亥寅"
+      }
+    },
+    "戊戌6": {
+      "bases": "巳戌",
+      "tops": "子巳",
+      "lessons": [
+        "子戊",
+        "未子",
+        "巳戌",
+        "子巳"
+      ],
+      "mao": "",
+      "one": false,
+      "two": false,
+      "three": false,
+      "five": false,
+      "readings": {
+        "K": "子未寅",
+        "T": "子未寅",
+        "D": "子未寅",
+        "F": "子未寅",
+        "S": "子未寅",
+        "Y": "子未寅"
+      }
+    },
+    "戊申10": {
+      "bases": "巳申",
+      "tops": "申亥",
+      "lessons": [
+        "申戊",
+        "亥申",
+        "亥申",
+        "寅亥"
+      ],
+      "mao": "",
+      "one": false,
+      "two": true,
+      "three": false,
+      "five": false,
+      "readings": {
+        "K": "寅巳申",
+        "T": "寅巳申",
+        "D": "寅巳申",
+        "F": "寅巳申",
+        "S": "寅巳申",
+        "Y": "寅巳申"
+      }
+    },
+    "戊申4": {
+      "bases": "巳申",
+      "tops": "寅巳",
+      "lessons": [
+        "寅戊",
+        "亥寅",
+        "巳申",
+        "寅巳"
+      ],
+      "mao": "",
+      "one": false,
+      "two": true,
+      "three": false,
+      "five": false,
+      "readings": {
+        "K": "寅亥申",
+        "T": "寅亥申",
+        "D": "寅亥申",
+        "F": "寅亥申",
+        "S": "寅亥申",
+        "Y": "寅亥申"
+      }
+    },
+    "甲寅10": {
+      "bases": "寅寅",
+      "tops": "巳巳",
+      "lessons": [
+        "巳甲",
+        "申巳",
+        "巳寅",
+        "申巳"
+      ],
+      "mao": "",
+      "one": true,
+      "two": false,
+      "three": false,
+      "five": true,
+      "readings": {
+        "K": "申亥寅",
+        "T": "申亥寅",
+        "D": "申亥寅",
+        "F": "申亥寅",
+        "S": "申亥寅",
+        "Y": "申亥寅"
+      }
+    },
+    "甲申10": {
+      "bases": "寅申",
+      "tops": "巳亥",
+      "lessons": [
+        "巳甲",
+        "申巳",
+        "亥申",
+        "寅亥"
+      ],
+      "mao": "",
+      "one": true,
+      "two": false,
+      "three": false,
+      "five": false,
+      "readings": {
+        "K": "申亥寅",
+        "T": "申亥寅",
+        "D": "申亥寅",
+        "F": "申亥寅",
+        "S": "申亥寅",
+        "Y": "申亥寅"
+      }
+    },
+    "辛卯4": {
+      "bases": "戌卯",
+      "tops": "未子",
+      "lessons": [
+        "未辛",
+        "辰未",
+        "子卯",
+        "酉子"
+      ],
+      "mao": "子未子",
+      "one": false,
+      "two": true,
+      "three": false,
+      "five": false,
+      "readings": {
+        "K": "子未子",
+        "T": "子未子",
+        "D": "子未子",
+        "F": "子未子",
+        "S": "子未子",
+        "Y": "子未子"
+      }
+    },
+    "辛未12": {
+      "bases": "戌未",
+      "tops": "亥申",
+      "lessons": [
+        "亥辛",
+        "子亥",
+        "申未",
+        "酉申"
+      ],
+      "mao": "申亥申",
+      "one": false,
+      "two": true,
+      "three": false,
+      "five": false,
+      "readings": {
+        "K": "申亥申",
+        "T": "申亥申",
+        "D": "申亥申",
+        "F": "申亥申",
+        "S": "申亥申",
+        "Y": "申亥申"
+      }
+    }
+  }
+}
