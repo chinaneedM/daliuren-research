@@ -1,0 +1,379 @@
+{
+  "丁卯9": {
+    "line": [
+      966,
+      "回环"
+    ],
+    "b": "未卯",
+    "u": "亥卯未亥",
+    "words": {
+      "未亥卯": {
+        "tables": [
+          "K",
+          "T",
+          "D"
+        ],
+        "scope": {
+          "upper": true,
+          "literal": true,
+          "homed": true,
+          "equal": true,
+          "distinct": true,
+          "closed": true
+        },
+        "generals": [
+          "勾贵常",
+          "朱阴空"
+        ],
+        "void": {
+          "word": "未亥卯",
+          "void": "戌亥",
+          "seats": "卯未亥",
+          "mask": "012"
+        },
+        "missing": ""
+      },
+      "亥卯未": {
+        "tables": [
+          "S",
+          "Y"
+        ],
+        "scope": {
+          "upper": true,
+          "literal": true,
+          "homed": true,
+          "equal": true,
+          "distinct": true,
+          "closed": true
+        },
+        "generals": [
+          "贵常勾",
+          "阴空朱"
+        ],
+        "void": {
+          "word": "亥卯未",
+          "void": "戌亥",
+          "seats": "未亥卯",
+          "mask": "120"
+        },
+        "missing": ""
+      }
+    }
+  },
+  "庚午3": {
+    "line": [
+      1575,
+      "回环"
+    ],
+    "b": "申午",
+    "u": "午辰辰寅",
+    "words": {
+      "午辰寅": {
+        "tables": [
+          "K",
+          "T",
+          "D",
+          "F"
+        ],
+        "scope": {
+          "upper": true,
+          "literal": true,
+          "homed": true,
+          "equal": true,
+          "distinct": true,
+          "closed": false
+        },
+        "generals": [
+          "青六蛇",
+          "蛇六青"
+        ],
+        "void": {
+          "word": "午辰寅",
+          "void": "戌亥",
+          "seats": "申午辰",
+          "mask": "000"
+        },
+        "missing": ""
+      },
+      "寅子戌": {
+        "tables": [
+          "S",
+          "Y"
+        ],
+        "scope": {
+          "upper": false,
+          "literal": false,
+          "homed": false,
+          "equal": false,
+          "distinct": true,
+          "closed": false
+        },
+        "generals": [
+          "蛇后玄",
+          "青白玄"
+        ],
+        "void": {
+          "word": "寅子戌",
+          "void": "戌亥",
+          "seats": "辰寅子",
+          "mask": "001"
+        },
+        "missing": "子戌"
+      }
+    }
+  },
+  "癸酉5": {
+    "line": [
+      2241,
+      "回还"
+    ],
+    "b": "丑酉",
+    "u": "酉巳巳丑",
+    "words": {
+      "巳丑酉": {
+        "tables": [
+          "K",
+          "T",
+          "D",
+          "F",
+          "S",
+          "Y"
+        ],
+        "scope": {
+          "upper": true,
+          "literal": true,
+          "homed": true,
+          "equal": true,
+          "distinct": true,
+          "closed": true
+        },
+        "generals": [
+          "贵勾常",
+          "阴朱空"
+        ],
+        "void": {
+          "word": "巳丑酉",
+          "void": "戌亥",
+          "seats": "酉巳丑",
+          "mask": "000"
+        },
+        "missing": ""
+      }
+    }
+  },
+  "癸酉9": {
+    "line": [
+      2323,
+      "盘珠"
+    ],
+    "b": "丑酉",
+    "u": "巳酉丑巳",
+    "words": {
+      "酉丑巳": {
+        "tables": [
+          "K",
+          "D",
+          "F",
+          "S",
+          "Y"
+        ],
+        "scope": {
+          "upper": true,
+          "literal": true,
+          "homed": true,
+          "equal": true,
+          "distinct": true,
+          "closed": true
+        },
+        "generals": [
+          "勾常贵",
+          "空阴朱"
+        ],
+        "void": {
+          "word": "酉丑巳",
+          "void": "戌亥",
+          "seats": "巳酉丑",
+          "mask": "000"
+        },
+        "missing": ""
+      }
+    }
+  },
+  "丁亥9": {
+    "line": [
+      5501,
+      "回环"
+    ],
+    "b": "未亥",
+    "u": "亥卯卯未",
+    "words": {
+      "未亥卯": {
+        "tables": [
+          "K",
+          "D",
+          "S",
+          "Y"
+        ],
+        "scope": {
+          "upper": true,
+          "literal": true,
+          "homed": true,
+          "equal": true,
+          "distinct": true,
+          "closed": true
+        },
+        "generals": [
+          "勾贵常",
+          "朱阴空"
+        ],
+        "void": {
+          "word": "未亥卯",
+          "void": "午未",
+          "seats": "卯未亥",
+          "mask": "120"
+        },
+        "missing": ""
+      }
+    }
+  },
+  "戊子6": {
+    "line": [
+      5669,
+      "循环"
+    ],
+    "b": "巳子",
+    "u": "子未未寅",
+    "words": {
+      "子未寅": {
+        "tables": [
+          "K",
+          "T",
+          "D",
+          "F",
+          "S",
+          "Y"
+        ],
+        "scope": {
+          "upper": true,
+          "literal": true,
+          "homed": true,
+          "equal": true,
+          "distinct": true,
+          "closed": false
+        },
+        "generals": [
+          "蛇空后",
+          "青贵白"
+        ],
+        "void": {
+          "word": "子未寅",
+          "void": "午未",
+          "seats": "巳子未",
+          "mask": "012"
+        },
+        "missing": ""
+      }
+    }
+  },
+  "癸卯3": {
+    "line": [
+      8751,
+      "循环"
+    ],
+    "b": "丑卯",
+    "u": "亥酉丑亥",
+    "words": {
+      "丑亥酉": {
+        "tables": [
+          "K",
+          "T",
+          "D",
+          "F"
+        ],
+        "scope": {
+          "upper": true,
+          "literal": true,
+          "homed": true,
+          "equal": true,
+          "distinct": true,
+          "closed": false
+        },
+        "generals": [
+          "勾空常",
+          "朱勾空"
+        ],
+        "void": {
+          "word": "丑亥酉",
+          "void": "辰巳",
+          "seats": "卯丑亥",
+          "mask": "000"
+        },
+        "missing": ""
+      },
+      "亥酉未": {
+        "tables": [
+          "S",
+          "Y"
+        ],
+        "scope": {
+          "upper": false,
+          "literal": false,
+          "homed": false,
+          "equal": false,
+          "distinct": true,
+          "closed": false
+        },
+        "generals": [
+          "空常阴",
+          "勾空常"
+        ],
+        "void": {
+          "word": "亥酉未",
+          "void": "辰巳",
+          "seats": "丑亥酉",
+          "mask": "000"
+        },
+        "missing": "未"
+      }
+    }
+  },
+  "丁未9": {
+    "line": [
+      9812,
+      "回环"
+    ],
+    "b": "未未",
+    "u": "亥卯亥卯",
+    "words": {
+      "亥卯未": {
+        "tables": [
+          "K",
+          "T",
+          "D",
+          "F",
+          "S",
+          "Y"
+        ],
+        "scope": {
+          "upper": false,
+          "literal": true,
+          "homed": true,
+          "equal": false,
+          "distinct": true,
+          "closed": true
+        },
+        "generals": [
+          "贵常勾",
+          "阴空朱"
+        ],
+        "void": {
+          "word": "亥卯未",
+          "void": "寅卯",
+          "seats": "未亥卯",
+          "mask": "012"
+        },
+        "missing": "未"
+      }
+    }
+  }
+}
