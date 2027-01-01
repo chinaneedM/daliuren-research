@@ -1,0 +1,7241 @@
+{
+  "daily": {
+    "壬申": {
+      "ding": "卯",
+      "post": "寅",
+      "role": "生",
+      "same": false
+    },
+    "癸酉": {
+      "ding": "卯",
+      "post": "亥",
+      "role": "生",
+      "same": false
+    },
+    "壬午": {
+      "ding": "丑",
+      "post": "申",
+      "role": "受克",
+      "same": false
+    },
+    "癸未": {
+      "ding": "丑",
+      "post": "巳",
+      "role": "受克",
+      "same": false
+    },
+    "壬辰": {
+      "ding": "亥",
+      "post": "寅",
+      "role": "同",
+      "same": false
+    },
+    "癸巳": {
+      "ding": "亥",
+      "post": "亥",
+      "role": "同",
+      "same": true
+    },
+    "壬寅": {
+      "ding": "酉",
+      "post": "申",
+      "role": "受生",
+      "same": false
+    },
+    "癸卯": {
+      "ding": "酉",
+      "post": "巳",
+      "role": "受生",
+      "same": false
+    },
+    "壬子": {
+      "ding": "未",
+      "post": "寅",
+      "role": "受克",
+      "same": false
+    },
+    "癸丑": {
+      "ding": "未",
+      "post": "亥",
+      "role": "受克",
+      "same": false
+    },
+    "壬戌": {
+      "ding": "巳",
+      "post": "申",
+      "role": "克",
+      "same": false
+    },
+    "癸亥": {
+      "ding": "巳",
+      "post": "巳",
+      "role": "克",
+      "same": true
+    }
+  },
+  "obs": {
+    "壬申1": {
+      "xy": "亥申",
+      "target": "卯",
+      "required": "卯",
+      "control": "申酉",
+      "words": {
+        "K": {
+          "w": "亥申寅",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "w": "亥申寅",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "D": {
+          "w": "亥申寅",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "w": "亥申寅",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "亥申寅",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "亥申寅",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "壬申2": {
+      "xy": "戌未",
+      "target": "卯",
+      "required": "辰",
+      "control": "酉戌",
+      "words": {
+        "K": {
+          "w": "戌酉申",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "unknown": "□□□",
+          "p": "",
+          "core": false,
+          "wide": false
+        },
+        "D": {
+          "w": "戌酉申",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "w": "戌酉申",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "戌酉申",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "戌酉申",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "壬申3": {
+      "xy": "酉午",
+      "target": "卯",
+      "required": "巳",
+      "control": "戌亥",
+      "words": {
+        "K": {
+          "w": "午辰寅",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "w": "午辰寅",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "D": {
+          "w": "午辰寅",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "w": "午辰寅",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "午辰寅",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "午辰寅",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "壬申4": {
+      "xy": "申巳",
+      "target": "卯",
+      "required": "午",
+      "control": "子亥",
+      "words": {
+        "K": {
+          "w": "巳寅亥",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "unknown": "□□□",
+          "p": "",
+          "core": false,
+          "wide": false
+        },
+        "D": {
+          "w": "巳寅亥",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "w": "巳寅亥",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "巳寅亥",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "巳寅亥",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "壬申5": {
+      "xy": "未辰",
+      "target": "卯",
+      "required": "未",
+      "control": "子丑",
+      "words": {
+        "K": {
+          "w": "子申辰",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "w": "子申辰",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "D": {
+          "w": "子申辰",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "w": "子申辰",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "子申辰",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "子申辰",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "壬申6": {
+      "xy": "午卯",
+      "target": "卯",
+      "required": "申",
+      "control": "丑寅",
+      "words": {
+        "K": {
+          "w": "午丑申",
+          "p": "支",
+          "core": false,
+          "wide": true,
+          "ghost": false
+        },
+        "T": {
+          "w": "午丑申",
+          "p": "支",
+          "core": false,
+          "wide": true,
+          "ghost": false
+        },
+        "D": {
+          "w": "午丑申",
+          "p": "支",
+          "core": false,
+          "wide": true,
+          "ghost": false
+        },
+        "F": {
+          "w": "午丑申",
+          "p": "支",
+          "core": false,
+          "wide": true,
+          "ghost": false
+        },
+        "S": {
+          "w": "午丑申",
+          "p": "支",
+          "core": false,
+          "wide": true,
+          "ghost": false
+        },
+        "Y": {
+          "w": "午丑申",
+          "p": "支",
+          "core": false,
+          "wide": true,
+          "ghost": false
+        }
+      }
+    },
+    "壬申7": {
+      "xy": "巳寅",
+      "target": "卯",
+      "required": "酉",
+      "control": "寅卯",
+      "words": {
+        "K": {
+          "w": "寅申寅",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "w": "寅申寅",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "D": {
+          "w": "寅申寅",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "w": "寅申寅",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "寅申寅",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "寅申寅",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "壬申8": {
+      "xy": "辰丑",
+      "target": "卯",
+      "required": "戌",
+      "control": "卯辰",
+      "words": {
+        "K": {
+          "unknown": "□□□",
+          "p": "",
+          "core": false,
+          "wide": false
+        },
+        "T": {
+          "w": "辰酉寅",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "D": {
+          "w": "辰酉寅",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "w": "辰酉寅",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "辰酉寅",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "辰酉寅",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "壬申9": {
+      "xy": "卯子",
+      "target": "卯",
+      "required": "亥",
+      "control": "辰巳",
+      "words": {
+        "K": {
+          "w": "未亥卯",
+          "p": "干末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "T": {
+          "w": "未亥卯",
+          "p": "干末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "D": {
+          "w": "未亥卯",
+          "p": "干末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "F": {
+          "w": "未亥卯",
+          "p": "干末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "S": {
+          "w": "未亥卯",
+          "p": "干末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "Y": {
+          "w": "未亥卯",
+          "p": "干末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        }
+      }
+    },
+    "壬申10": {
+      "xy": "寅亥",
+      "target": "卯",
+      "required": "子",
+      "control": "巳午",
+      "words": {
+        "K": {
+          "w": "巳申亥",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "w": "巳申亥",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "D": {
+          "w": "巳申亥",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "w": "巳申亥",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "巳申亥",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "巳申亥",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "壬申11": {
+      "xy": "丑戌",
+      "target": "卯",
+      "required": "丑",
+      "control": "午未",
+      "words": {
+        "K": {
+          "w": "子寅辰",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "w": "子寅辰",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "D": {
+          "w": "子寅辰",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "w": "子寅辰",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "子寅辰",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "子寅辰",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "壬申12": {
+      "xy": "子酉",
+      "target": "卯",
+      "required": "寅",
+      "control": "未申",
+      "words": {
+        "K": {
+          "w": "丑寅卯",
+          "p": "末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "T": {
+          "unknown": "□□□",
+          "p": "",
+          "core": false,
+          "wide": false
+        },
+        "D": {
+          "w": "丑寅卯",
+          "p": "末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "F": {
+          "w": "丑寅卯",
+          "p": "末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "S": {
+          "w": "丑寅卯",
+          "p": "末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "Y": {
+          "w": "丑寅卯",
+          "p": "末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        }
+      }
+    },
+    "癸酉1": {
+      "xy": "丑酉",
+      "target": "卯",
+      "required": "卯",
+      "control": "申酉",
+      "words": {
+        "K": {
+          "w": "丑戌未",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": true
+        },
+        "T": {
+          "w": "丑戌未",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": true
+        },
+        "D": {
+          "w": "丑戌未",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": true
+        },
+        "F": {
+          "w": "丑戌未",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": true
+        },
+        "S": {
+          "w": "丑戌未",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": true
+        },
+        "Y": {
+          "w": "丑戌未",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": true
+        }
+      }
+    },
+    "癸酉2": {
+      "xy": "子申",
+      "target": "卯",
+      "required": "辰",
+      "control": "酉戌",
+      "words": {
+        "K": {
+          "w": "未午巳",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "w": "未午巳",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "D": {
+          "w": "未午巳",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "w": "未午巳",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "未午巳",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "未午巳",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "癸酉3": {
+      "xy": "亥未",
+      "target": "卯",
+      "required": "巳",
+      "control": "戌亥",
+      "words": {
+        "K": {
+          "w": "未巳卯",
+          "p": "末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "T": {
+          "w": "未巳卯",
+          "p": "末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "D": {
+          "w": "未巳卯",
+          "p": "末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "F": {
+          "w": "未巳卯",
+          "p": "末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "S": {
+          "w": "未巳卯",
+          "p": "末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "Y": {
+          "w": "未巳卯",
+          "p": "末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        }
+      }
+    },
+    "癸酉4": {
+      "xy": "戌午",
+      "target": "卯",
+      "required": "午",
+      "control": "子亥",
+      "words": {
+        "K": {
+          "w": "午卯子",
+          "p": "中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "T": {
+          "w": "午卯子",
+          "p": "中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "D": {
+          "w": "午卯子",
+          "p": "中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "F": {
+          "w": "午卯子",
+          "p": "中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "S": {
+          "w": "午卯子",
+          "p": "中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "Y": {
+          "w": "午卯子",
+          "p": "中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        }
+      }
+    },
+    "癸酉5": {
+      "xy": "酉巳",
+      "target": "卯",
+      "required": "未",
+      "control": "子丑",
+      "words": {
+        "K": {
+          "w": "巳丑酉",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "w": "巳丑酉",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "D": {
+          "w": "巳丑酉",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "w": "巳丑酉",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "巳丑酉",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "巳丑酉",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "癸酉6": {
+      "xy": "申辰",
+      "target": "卯",
+      "required": "申",
+      "control": "丑寅",
+      "words": {
+        "K": {
+          "w": "卯戌巳",
+          "p": "初",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "T": {
+          "w": "卯戌巳",
+          "p": "初",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "D": {
+          "w": "卯戌巳",
+          "p": "初",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "F": {
+          "w": "卯戌巳",
+          "p": "初",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "S": {
+          "w": "亥午丑",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "亥午丑",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "癸酉7": {
+      "xy": "未卯",
+      "target": "卯",
+      "required": "酉",
+      "control": "寅卯",
+      "words": {
+        "K": {
+          "w": "卯酉卯",
+          "p": "支初末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "T": {
+          "w": "卯酉卯",
+          "p": "支初末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "D": {
+          "w": "卯酉卯",
+          "p": "支初末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "F": {
+          "w": "卯酉卯",
+          "p": "支初末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "S": {
+          "w": "卯酉卯",
+          "p": "支初末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "Y": {
+          "w": "卯酉卯",
+          "p": "支初末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        }
+      }
+    },
+    "癸酉8": {
+      "xy": "午寅",
+      "target": "卯",
+      "required": "戌",
+      "control": "卯辰",
+      "words": {
+        "K": {
+          "w": "未子巳",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "w": "未子巳",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "D": {
+          "w": "未子巳",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "unknown": "□子巳",
+          "p": "",
+          "core": false,
+          "wide": false
+        },
+        "S": {
+          "w": "未子巳",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "未子巳",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "癸酉9": {
+      "xy": "巳丑",
+      "target": "卯",
+      "required": "亥",
+      "control": "辰巳",
+      "words": {
+        "K": {
+          "w": "酉丑巳",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "unknown": "□□□",
+          "p": "",
+          "core": false,
+          "wide": false
+        },
+        "D": {
+          "w": "酉丑巳",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "w": "酉丑巳",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "酉丑巳",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "酉丑巳",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "癸酉10": {
+      "xy": "辰子",
+      "target": "卯",
+      "required": "子",
+      "control": "巳午",
+      "words": {
+        "K": {
+          "w": "辰未戌",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": true
+        },
+        "T": {
+          "unknown": "□□□",
+          "p": "",
+          "core": false,
+          "wide": false
+        },
+        "D": {
+          "w": "辰未戌",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": true
+        },
+        "F": {
+          "w": "辰未戌",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": true
+        },
+        "S": {
+          "w": "辰未戌",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": true
+        },
+        "Y": {
+          "w": "辰未戌",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": true
+        }
+      }
+    },
+    "癸酉11": {
+      "xy": "卯亥",
+      "target": "卯",
+      "required": "丑",
+      "control": "午未",
+      "words": {
+        "K": {
+          "w": "丑卯巳",
+          "p": "干中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "T": {
+          "w": "丑卯巳",
+          "p": "干中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "D": {
+          "w": "丑卯巳",
+          "p": "干中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "F": {
+          "w": "丑卯巳",
+          "p": "干中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "S": {
+          "w": "丑卯巳",
+          "p": "干中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "Y": {
+          "w": "丑卯巳",
+          "p": "干中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        }
+      }
+    },
+    "癸酉12": {
+      "xy": "寅戌",
+      "target": "卯",
+      "required": "寅",
+      "control": "未申",
+      "words": {
+        "K": {
+          "w": "亥子丑",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "w": "亥子丑",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "D": {
+          "w": "亥子丑",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "w": "亥子丑",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "亥子丑",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "亥子丑",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "壬午1": {
+      "xy": "亥午",
+      "target": "丑",
+      "required": "丑",
+      "control": "寅卯",
+      "words": {
+        "K": {
+          "w": "亥午子",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "w": "亥午子",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "D": {
+          "w": "亥午子",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "w": "亥午子",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "亥午子",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "亥午子",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "壬午2": {
+      "xy": "戌巳",
+      "target": "丑",
+      "required": "寅",
+      "control": "卯辰",
+      "words": {
+        "K": {
+          "w": "戌酉申",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "unknown": "□□□",
+          "p": "",
+          "core": false,
+          "wide": false
+        },
+        "D": {
+          "w": "戌酉申",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "w": "戌酉申",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "戌酉申",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "戌酉申",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "壬午3": {
+      "xy": "酉辰",
+      "target": "丑",
+      "required": "卯",
+      "control": "辰巳",
+      "words": {
+        "K": {
+          "w": "寅子戌",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "w": "寅子戌",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "D": {
+          "w": "寅子戌",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "w": "寅子戌",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "寅子戌",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "寅子戌",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "壬午4": {
+      "xy": "申卯",
+      "target": "丑",
+      "required": "辰",
+      "control": "巳午",
+      "words": {
+        "K": {
+          "w": "巳寅亥",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "unknown": "□□□",
+          "p": "",
+          "core": false,
+          "wide": false
+        },
+        "D": {
+          "w": "巳寅亥",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "w": "巳寅亥",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "巳寅亥",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "巳寅亥",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "壬午5": {
+      "xy": "未寅",
+      "target": "丑",
+      "required": "巳",
+      "control": "午未",
+      "words": {
+        "K": {
+          "w": "戌午寅",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "w": "戌午寅",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "D": {
+          "w": "戌午寅",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "w": "戌午寅",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "戌午寅",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "戌午寅",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "壬午6": {
+      "xy": "午丑",
+      "target": "丑",
+      "required": "午",
+      "control": "未申",
+      "words": {
+        "K": {
+          "w": "午丑申",
+          "p": "支中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "T": {
+          "w": "午丑申",
+          "p": "支中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "D": {
+          "w": "午丑申",
+          "p": "支中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "F": {
+          "w": "午丑申",
+          "p": "支中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "S": {
+          "w": "午丑申",
+          "p": "支中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "Y": {
+          "w": "午丑申",
+          "p": "支中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        }
+      }
+    },
+    "壬午7": {
+      "xy": "巳子",
+      "target": "丑",
+      "required": "未",
+      "control": "申酉",
+      "words": {
+        "K": {
+          "w": "午子午",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "w": "午子午",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "D": {
+          "w": "午子午",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "w": "午子午",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "午子午",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "午子午",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "壬午8": {
+      "xy": "辰亥",
+      "target": "丑",
+      "required": "申",
+      "control": "酉戌",
+      "words": {
+        "K": {
+          "unknown": "□□□",
+          "p": "",
+          "core": false,
+          "wide": false
+        },
+        "T": {
+          "w": "辰酉寅",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "D": {
+          "w": "辰酉寅",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "w": "辰酉寅",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "辰酉寅",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "辰酉寅",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "壬午9": {
+      "xy": "卯戌",
+      "target": "丑",
+      "required": "酉",
+      "control": "戌亥",
+      "words": {
+        "K": {
+          "w": "未亥卯",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "w": "未亥卯",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "D": {
+          "w": "未亥卯",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "w": "未亥卯",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "未亥卯",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "未亥卯",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "壬午10": {
+      "xy": "寅酉",
+      "target": "丑",
+      "required": "戌",
+      "control": "子亥",
+      "words": {
+        "K": {
+          "w": "酉子卯",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "w": "酉子卯",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "D": {
+          "w": "酉子卯",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "w": "酉子卯",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "酉子卯",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "酉子卯",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "壬午11": {
+      "xy": "丑申",
+      "target": "丑",
+      "required": "亥",
+      "control": "子丑",
+      "words": {
+        "K": {
+          "w": "申戌子",
+          "p": "干",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "T": {
+          "w": "申戌子",
+          "p": "干",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "D": {
+          "w": "申戌子",
+          "p": "干",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "F": {
+          "w": "申戌子",
+          "p": "干",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "S": {
+          "w": "申戌子",
+          "p": "干",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "Y": {
+          "w": "申戌子",
+          "p": "干",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        }
+      }
+    },
+    "壬午12": {
+      "xy": "子未",
+      "target": "丑",
+      "required": "子",
+      "control": "丑寅",
+      "words": {
+        "K": {
+          "w": "丑寅卯",
+          "p": "初",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "T": {
+          "unknown": "□□□",
+          "p": "",
+          "core": false,
+          "wide": false
+        },
+        "D": {
+          "w": "丑寅卯",
+          "p": "初",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "F": {
+          "w": "丑寅卯",
+          "p": "初",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "S": {
+          "w": "丑寅卯",
+          "p": "初",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "Y": {
+          "w": "丑寅卯",
+          "p": "初",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        }
+      }
+    },
+    "癸未1": {
+      "xy": "丑未",
+      "target": "丑",
+      "required": "丑",
+      "control": "寅卯",
+      "words": {
+        "K": {
+          "w": "丑戌未",
+          "p": "干初",
+          "core": true,
+          "wide": true,
+          "ghost": true
+        },
+        "T": {
+          "w": "丑戌未",
+          "p": "干初",
+          "core": true,
+          "wide": true,
+          "ghost": true
+        },
+        "D": {
+          "w": "丑戌未",
+          "p": "干初",
+          "core": true,
+          "wide": true,
+          "ghost": true
+        },
+        "F": {
+          "w": "丑戌未",
+          "p": "干初",
+          "core": true,
+          "wide": true,
+          "ghost": true
+        },
+        "S": {
+          "w": "丑戌未",
+          "p": "干初",
+          "core": true,
+          "wide": true,
+          "ghost": true
+        },
+        "Y": {
+          "w": "丑戌未",
+          "p": "干初",
+          "core": true,
+          "wide": true,
+          "ghost": true
+        }
+      }
+    },
+    "癸未2": {
+      "xy": "子午",
+      "target": "丑",
+      "required": "寅",
+      "control": "卯辰",
+      "words": {
+        "K": {
+          "w": "巳辰卯",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "w": "巳辰卯",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "D": {
+          "w": "巳辰卯",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "w": "巳辰卯",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "巳辰卯",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "巳辰卯",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "癸未3": {
+      "xy": "亥巳",
+      "target": "丑",
+      "required": "卯",
+      "control": "辰巳",
+      "words": {
+        "K": {
+          "w": "巳卯丑",
+          "p": "末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "T": {
+          "w": "巳卯丑",
+          "p": "末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "D": {
+          "w": "巳卯丑",
+          "p": "末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "F": {
+          "w": "巳卯丑",
+          "p": "末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "S": {
+          "w": "巳卯丑",
+          "p": "末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "Y": {
+          "w": "巳卯丑",
+          "p": "末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        }
+      }
+    },
+    "癸未4": {
+      "xy": "戌辰",
+      "target": "丑",
+      "required": "辰",
+      "control": "巳午",
+      "words": {
+        "K": {
+          "w": "戌未辰",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": true
+        },
+        "T": {
+          "w": "戌未辰",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": true
+        },
+        "D": {
+          "w": "戌未辰",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": true
+        },
+        "F": {
+          "w": "戌未辰",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": true
+        },
+        "S": {
+          "w": "戌未辰",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": true
+        },
+        "Y": {
+          "w": "戌未辰",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": true
+        }
+      }
+    },
+    "癸未5": {
+      "xy": "酉卯",
+      "target": "丑",
+      "required": "巳",
+      "control": "午未",
+      "words": {
+        "K": {
+          "w": "巳丑酉",
+          "p": "中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "T": {
+          "w": "巳丑酉",
+          "p": "中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "D": {
+          "w": "巳丑酉",
+          "p": "中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "F": {
+          "w": "巳丑酉",
+          "p": "中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "S": {
+          "w": "卯亥未",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "卯亥未",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "癸未6": {
+      "xy": "申寅",
+      "target": "丑",
+      "required": "午",
+      "control": "未申",
+      "words": {
+        "K": {
+          "w": "卯戌巳",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "w": "卯戌巳",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "D": {
+          "w": "卯戌巳",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "w": "卯戌巳",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "卯戌巳",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "卯戌巳",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "癸未7": {
+      "xy": "未丑",
+      "target": "丑",
+      "required": "未",
+      "control": "申酉",
+      "words": {
+        "K": {
+          "w": "未丑未",
+          "p": "支中",
+          "core": true,
+          "wide": true,
+          "ghost": true
+        },
+        "T": {
+          "w": "未丑未",
+          "p": "支中",
+          "core": true,
+          "wide": true,
+          "ghost": true
+        },
+        "D": {
+          "w": "未丑未",
+          "p": "支中",
+          "core": true,
+          "wide": true,
+          "ghost": true
+        },
+        "F": {
+          "w": "未丑未",
+          "p": "支中",
+          "core": true,
+          "wide": true,
+          "ghost": true
+        },
+        "S": {
+          "w": "未丑未",
+          "p": "支中",
+          "core": true,
+          "wide": true,
+          "ghost": true
+        },
+        "Y": {
+          "w": "未丑未",
+          "p": "支中",
+          "core": true,
+          "wide": true,
+          "ghost": true
+        }
+      }
+    },
+    "癸未8": {
+      "xy": "午子",
+      "target": "丑",
+      "required": "申",
+      "control": "酉戌",
+      "words": {
+        "K": {
+          "w": "巳戌卯",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "w": "巳戌卯",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "D": {
+          "w": "巳戌卯",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "w": "巳戌卯",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "巳戌卯",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "巳戌卯",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "癸未9": {
+      "xy": "巳亥",
+      "target": "丑",
+      "required": "酉",
+      "control": "戌亥",
+      "words": {
+        "K": {
+          "w": "酉丑巳",
+          "p": "中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "T": {
+          "unknown": "□□□",
+          "p": "",
+          "core": false,
+          "wide": false
+        },
+        "D": {
+          "w": "酉丑巳",
+          "p": "中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "F": {
+          "w": "酉丑巳",
+          "p": "中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "S": {
+          "w": "酉丑巳",
+          "p": "中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "Y": {
+          "w": "酉丑巳",
+          "p": "中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        }
+      }
+    },
+    "癸未10": {
+      "xy": "辰戌",
+      "target": "丑",
+      "required": "戌",
+      "control": "子亥",
+      "words": {
+        "K": {
+          "w": "辰未戌",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": true
+        },
+        "T": {
+          "unknown": "□□□",
+          "p": "",
+          "core": false,
+          "wide": false
+        },
+        "D": {
+          "w": "辰未戌",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": true
+        },
+        "F": {
+          "w": "辰未戌",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": true
+        },
+        "S": {
+          "w": "辰未戌",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": true
+        },
+        "Y": {
+          "w": "辰未戌",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": true
+        }
+      }
+    },
+    "癸未11": {
+      "xy": "卯酉",
+      "target": "丑",
+      "required": "亥",
+      "control": "子丑",
+      "words": {
+        "K": {
+          "w": "巳未酉",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "w": "巳未酉",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "D": {
+          "w": "巳未酉",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "w": "巳未酉",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "巳未酉",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "巳未酉",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "癸未12": {
+      "xy": "寅申",
+      "target": "丑",
+      "required": "子",
+      "control": "丑寅",
+      "words": {
+        "K": {
+          "w": "申寅申",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "w": "申寅申",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "D": {
+          "w": "申寅申",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "w": "申寅申",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "申寅申",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "申寅申",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "壬辰1": {
+      "xy": "亥辰",
+      "target": "亥",
+      "required": "亥",
+      "control": "丑辰未戌",
+      "words": {
+        "K": {
+          "w": "亥辰戌",
+          "p": "干初",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "T": {
+          "w": "亥辰戌",
+          "p": "干初",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "D": {
+          "w": "亥辰戌",
+          "p": "干初",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "F": {
+          "w": "亥辰戌",
+          "p": "干初",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "S": {
+          "w": "亥辰戌",
+          "p": "干初",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "Y": {
+          "w": "亥辰戌",
+          "p": "干初",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        }
+      }
+    },
+    "壬辰2": {
+      "xy": "戌卯",
+      "target": "亥",
+      "required": "子",
+      "control": "寅巳申亥",
+      "words": {
+        "K": {
+          "w": "戌酉申",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "unknown": "□□□",
+          "p": "",
+          "core": false,
+          "wide": false
+        },
+        "D": {
+          "w": "戌酉申",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "w": "戌酉申",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "戌酉申",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "戌酉申",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "壬辰3": {
+      "xy": "酉寅",
+      "target": "亥",
+      "required": "丑",
+      "control": "子卯午酉",
+      "words": {
+        "K": {
+          "w": "寅子戌",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "w": "寅子戌",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "D": {
+          "w": "寅子戌",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "w": "寅子戌",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "寅子戌",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "寅子戌",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "壬辰4": {
+      "xy": "申丑",
+      "target": "亥",
+      "required": "寅",
+      "control": "丑辰未戌",
+      "words": {
+        "K": {
+          "w": "巳寅亥",
+          "p": "末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "T": {
+          "unknown": "□□□",
+          "p": "",
+          "core": false,
+          "wide": false
+        },
+        "D": {
+          "w": "巳寅亥",
+          "p": "末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "F": {
+          "w": "巳寅亥",
+          "p": "末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "S": {
+          "w": "巳寅亥",
+          "p": "末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "Y": {
+          "w": "巳寅亥",
+          "p": "末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        }
+      }
+    },
+    "壬辰5": {
+      "xy": "未子",
+      "target": "亥",
+      "required": "卯",
+      "control": "寅巳申亥",
+      "words": {
+        "K": {
+          "w": "子申辰",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "w": "子申辰",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "D": {
+          "w": "子申辰",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "w": "子申辰",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "子申辰",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "子申辰",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "壬辰6": {
+      "xy": "午亥",
+      "target": "亥",
+      "required": "辰",
+      "control": "子卯午酉",
+      "words": {
+        "K": {
+          "w": "午丑申",
+          "p": "支",
+          "core": false,
+          "wide": true,
+          "ghost": false
+        },
+        "T": {
+          "w": "午丑申",
+          "p": "支",
+          "core": false,
+          "wide": true,
+          "ghost": false
+        },
+        "D": {
+          "w": "午丑申",
+          "p": "支",
+          "core": false,
+          "wide": true,
+          "ghost": false
+        },
+        "F": {
+          "w": "午丑申",
+          "p": "支",
+          "core": false,
+          "wide": true,
+          "ghost": false
+        },
+        "S": {
+          "w": "午丑申",
+          "p": "支",
+          "core": false,
+          "wide": true,
+          "ghost": false
+        },
+        "Y": {
+          "w": "午丑申",
+          "p": "支",
+          "core": false,
+          "wide": true,
+          "ghost": false
+        }
+      }
+    },
+    "壬辰7": {
+      "xy": "巳戌",
+      "target": "亥",
+      "required": "巳",
+      "control": "丑辰未戌",
+      "words": {
+        "K": {
+          "w": "巳亥巳",
+          "p": "中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "T": {
+          "w": "巳亥巳",
+          "p": "中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "D": {
+          "w": "巳亥巳",
+          "p": "中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "F": {
+          "w": "巳亥巳",
+          "p": "中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "S": {
+          "w": "巳亥巳",
+          "p": "中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "Y": {
+          "w": "巳亥巳",
+          "p": "中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        }
+      }
+    },
+    "壬辰8": {
+      "xy": "辰酉",
+      "target": "亥",
+      "required": "午",
+      "control": "寅巳申亥",
+      "words": {
+        "K": {
+          "unknown": "□□□",
+          "p": "",
+          "core": false,
+          "wide": false
+        },
+        "T": {
+          "w": "寅未子",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "D": {
+          "w": "寅未子",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "w": "寅未子",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "寅未子",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "寅未子",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "壬辰9": {
+      "xy": "卯申",
+      "target": "亥",
+      "required": "未",
+      "control": "子卯午酉",
+      "words": {
+        "K": {
+          "w": "未亥卯",
+          "p": "中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "T": {
+          "w": "未亥卯",
+          "p": "中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "D": {
+          "w": "未亥卯",
+          "p": "中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "F": {
+          "w": "未亥卯",
+          "p": "中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "S": {
+          "w": "未亥卯",
+          "p": "中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "Y": {
+          "w": "未亥卯",
+          "p": "中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        }
+      }
+    },
+    "壬辰10": {
+      "xy": "寅未",
+      "target": "亥",
+      "required": "申",
+      "control": "丑辰未戌",
+      "words": {
+        "K": {
+          "w": "戌丑辰",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": true
+        },
+        "T": {
+          "w": "戌丑辰",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": true
+        },
+        "D": {
+          "w": "戌丑辰",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": true
+        },
+        "F": {
+          "w": "戌丑辰",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": true
+        },
+        "S": {
+          "w": "戌丑辰",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": true
+        },
+        "Y": {
+          "w": "戌丑辰",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": true
+        }
+      }
+    },
+    "壬辰11": {
+      "xy": "丑午",
+      "target": "亥",
+      "required": "酉",
+      "control": "寅巳申亥",
+      "words": {
+        "K": {
+          "w": "申戌子",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "w": "申戌子",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "D": {
+          "w": "申戌子",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "w": "申戌子",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "申戌子",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "申戌子",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "壬辰12": {
+      "xy": "子巳",
+      "target": "亥",
+      "required": "戌",
+      "control": "子卯午酉",
+      "words": {
+        "K": {
+          "w": "丑寅卯",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "unknown": "□□□",
+          "p": "",
+          "core": false,
+          "wide": false
+        },
+        "D": {
+          "w": "丑寅卯",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "w": "丑寅卯",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "丑寅卯",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "丑寅卯",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "癸巳1": {
+      "xy": "丑巳",
+      "target": "亥",
+      "required": "亥",
+      "control": "丑辰未戌",
+      "words": {
+        "K": {
+          "w": "丑戌未",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": true
+        },
+        "T": {
+          "w": "丑戌未",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": true
+        },
+        "D": {
+          "w": "丑戌未",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": true
+        },
+        "F": {
+          "w": "丑戌未",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": true
+        },
+        "S": {
+          "w": "丑戌未",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": true
+        },
+        "Y": {
+          "w": "丑戌未",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": true
+        }
+      }
+    },
+    "癸巳2": {
+      "xy": "子辰",
+      "target": "亥",
+      "required": "子",
+      "control": "寅巳申亥",
+      "words": {
+        "K": {
+          "w": "卯寅丑",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "w": "卯寅丑",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "D": {
+          "w": "卯寅丑",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "w": "卯寅丑",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "卯寅丑",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "卯寅丑",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "癸巳3": {
+      "xy": "亥卯",
+      "target": "亥",
+      "required": "丑",
+      "control": "子卯午酉",
+      "words": {
+        "K": {
+          "w": "丑亥酉",
+          "p": "干中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "T": {
+          "w": "丑亥酉",
+          "p": "干中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "D": {
+          "w": "丑亥酉",
+          "p": "干中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "F": {
+          "w": "丑亥酉",
+          "p": "干中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "S": {
+          "w": "丑亥酉",
+          "p": "干中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "Y": {
+          "w": "丑亥酉",
+          "p": "干中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        }
+      }
+    },
+    "癸巳4": {
+      "xy": "戌寅",
+      "target": "亥",
+      "required": "寅",
+      "control": "丑辰未戌",
+      "words": {
+        "K": {
+          "w": "戌未辰",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": true
+        },
+        "T": {
+          "w": "戌未辰",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": true
+        },
+        "D": {
+          "w": "戌未辰",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": true
+        },
+        "F": {
+          "w": "戌未辰",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": true
+        },
+        "S": {
+          "w": "戌未辰",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": true
+        },
+        "Y": {
+          "w": "戌未辰",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": true
+        }
+      }
+    },
+    "癸巳5": {
+      "xy": "酉丑",
+      "target": "亥",
+      "required": "卯",
+      "control": "寅巳申亥",
+      "words": {
+        "K": {
+          "w": "巳丑酉",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "w": "巳丑酉",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "D": {
+          "w": "巳丑酉",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "w": "巳丑酉",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "巳丑酉",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "巳丑酉",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "癸巳6": {
+      "xy": "申子",
+      "target": "亥",
+      "required": "辰",
+      "control": "子卯午酉",
+      "words": {
+        "K": {
+          "w": "卯戌巳",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "w": "卯戌巳",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "D": {
+          "w": "卯戌巳",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "w": "卯戌巳",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "卯戌巳",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "卯戌巳",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "癸巳7": {
+      "xy": "未亥",
+      "target": "亥",
+      "required": "巳",
+      "control": "丑辰未戌",
+      "words": {
+        "K": {
+          "w": "巳亥巳",
+          "p": "支中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "T": {
+          "w": "巳亥巳",
+          "p": "支中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "D": {
+          "w": "巳亥巳",
+          "p": "支中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "F": {
+          "w": "巳亥巳",
+          "p": "支中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "S": {
+          "w": "巳亥巳",
+          "p": "支中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "Y": {
+          "w": "巳亥巳",
+          "p": "支中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        }
+      }
+    },
+    "癸巳8": {
+      "xy": "午戌",
+      "target": "亥",
+      "required": "午",
+      "control": "寅巳申亥",
+      "words": {
+        "K": {
+          "w": "午亥辰",
+          "p": "中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "T": {
+          "unknown": "午□辰",
+          "p": "",
+          "core": false,
+          "wide": false
+        },
+        "D": {
+          "unknown": "□□□",
+          "p": "",
+          "core": false,
+          "wide": false
+        },
+        "F": {
+          "w": "午亥辰",
+          "p": "中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "S": {
+          "w": "午亥辰",
+          "p": "中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "Y": {
+          "w": "午亥辰",
+          "p": "中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        }
+      }
+    },
+    "癸巳9": {
+      "xy": "巳酉",
+      "target": "亥",
+      "required": "未",
+      "control": "子卯午酉",
+      "words": {
+        "K": {
+          "w": "酉丑巳",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "unknown": "□□□",
+          "p": "",
+          "core": false,
+          "wide": false
+        },
+        "D": {
+          "w": "酉丑巳",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "w": "酉丑巳",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "酉丑巳",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "酉丑巳",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "癸巳10": {
+      "xy": "辰申",
+      "target": "亥",
+      "required": "申",
+      "control": "丑辰未戌",
+      "words": {
+        "K": {
+          "w": "申亥寅",
+          "p": "中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "T": {
+          "w": "申亥寅",
+          "p": "中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "D": {
+          "w": "申亥寅",
+          "p": "中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "F": {
+          "w": "申亥寅",
+          "p": "中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "S": {
+          "w": "申亥寅",
+          "p": "中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "Y": {
+          "w": "申亥寅",
+          "p": "中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        }
+      }
+    },
+    "癸巳11": {
+      "xy": "卯未",
+      "target": "亥",
+      "required": "酉",
+      "control": "寅巳申亥",
+      "words": {
+        "K": {
+          "w": "未酉亥",
+          "p": "末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "T": {
+          "w": "未酉亥",
+          "p": "末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "D": {
+          "w": "未酉亥",
+          "p": "末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "F": {
+          "w": "未酉亥",
+          "p": "末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "S": {
+          "w": "未酉亥",
+          "p": "末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "Y": {
+          "w": "未酉亥",
+          "p": "末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        }
+      }
+    },
+    "癸巳12": {
+      "xy": "寅午",
+      "target": "亥",
+      "required": "戌",
+      "control": "子卯午酉",
+      "words": {
+        "K": {
+          "w": "未申酉",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "unknown": "□□□",
+          "p": "",
+          "core": false,
+          "wide": false
+        },
+        "D": {
+          "w": "未申酉",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "w": "未申酉",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "未申酉",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "未申酉",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "壬寅1": {
+      "xy": "亥寅",
+      "target": "酉",
+      "required": "酉",
+      "control": "巳午",
+      "words": {
+        "K": {
+          "w": "亥寅巳",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "w": "亥寅巳",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "D": {
+          "w": "亥寅巳",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "w": "亥寅巳",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "亥寅巳",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "亥寅巳",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "壬寅2": {
+      "xy": "戌丑",
+      "target": "酉",
+      "required": "戌",
+      "control": "午未",
+      "words": {
+        "K": {
+          "w": "子亥戌",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "w": "子亥戌",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "D": {
+          "w": "子亥戌",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "w": "子亥戌",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "子亥戌",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "子亥戌",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "壬寅3": {
+      "xy": "酉子",
+      "target": "酉",
+      "required": "亥",
+      "control": "未申",
+      "words": {
+        "K": {
+          "w": "戌申午",
+          "p": "干",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "T": {
+          "w": "戌申午",
+          "p": "干",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "D": {
+          "w": "戌申午",
+          "p": "干",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "F": {
+          "w": "戌申午",
+          "p": "干",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "S": {
+          "w": "戌申午",
+          "p": "干",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "Y": {
+          "w": "戌申午",
+          "p": "干",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        }
+      }
+    },
+    "壬寅4": {
+      "xy": "申亥",
+      "target": "酉",
+      "required": "子",
+      "control": "申酉",
+      "words": {
+        "K": {
+          "w": "巳寅亥",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "unknown": "□□□",
+          "p": "",
+          "core": false,
+          "wide": false
+        },
+        "D": {
+          "w": "巳寅亥",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "w": "巳寅亥",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "巳寅亥",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "巳寅亥",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "壬寅5": {
+      "xy": "未戌",
+      "target": "酉",
+      "required": "丑",
+      "control": "酉戌",
+      "words": {
+        "K": {
+          "w": "戌午寅",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "w": "戌午寅",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "D": {
+          "w": "戌午寅",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "w": "戌午寅",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "戌午寅",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "戌午寅",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "壬寅6": {
+      "xy": "午酉",
+      "target": "酉",
+      "required": "寅",
+      "control": "戌亥",
+      "words": {
+        "K": {
+          "w": "午丑申",
+          "p": "支",
+          "core": false,
+          "wide": true,
+          "ghost": false
+        },
+        "T": {
+          "w": "午丑申",
+          "p": "支",
+          "core": false,
+          "wide": true,
+          "ghost": false
+        },
+        "D": {
+          "w": "午丑申",
+          "p": "支",
+          "core": false,
+          "wide": true,
+          "ghost": false
+        },
+        "F": {
+          "w": "午丑申",
+          "p": "支",
+          "core": false,
+          "wide": true,
+          "ghost": false
+        },
+        "S": {
+          "w": "午丑申",
+          "p": "支",
+          "core": false,
+          "wide": true,
+          "ghost": false
+        },
+        "Y": {
+          "w": "午丑申",
+          "p": "支",
+          "core": false,
+          "wide": true,
+          "ghost": false
+        }
+      }
+    },
+    "壬寅7": {
+      "xy": "巳申",
+      "target": "酉",
+      "required": "卯",
+      "control": "子亥",
+      "words": {
+        "K": {
+          "w": "寅申寅",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "w": "寅申寅",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "D": {
+          "w": "寅申寅",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "w": "寅申寅",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "寅申寅",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "寅申寅",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "壬寅8": {
+      "xy": "辰未",
+      "target": "酉",
+      "required": "辰",
+      "control": "子丑",
+      "words": {
+        "K": {
+          "w": "子巳戌",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "w": "子巳戌",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "D": {
+          "w": "子巳戌",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "w": "子巳戌",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "子巳戌",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "子巳戌",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "壬寅9": {
+      "xy": "卯午",
+      "target": "酉",
+      "required": "巳",
+      "control": "丑寅",
+      "words": {
+        "K": {
+          "w": "未亥卯",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "w": "未亥卯",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "D": {
+          "w": "未亥卯",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "w": "未亥卯",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "未亥卯",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "未亥卯",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "壬寅10": {
+      "xy": "寅巳",
+      "target": "酉",
+      "required": "午",
+      "control": "寅卯",
+      "words": {
+        "K": {
+          "w": "申亥寅",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "w": "申亥寅",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "D": {
+          "w": "申亥寅",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "w": "申亥寅",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "申亥寅",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "申亥寅",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "壬寅11": {
+      "xy": "丑辰",
+      "target": "酉",
+      "required": "未",
+      "control": "卯辰",
+      "words": {
+        "K": {
+          "w": "辰午申",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "w": "辰午申",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "D": {
+          "w": "辰午申",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "w": "辰午申",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "辰午申",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "辰午申",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "壬寅12": {
+      "xy": "子卯",
+      "target": "酉",
+      "required": "申",
+      "control": "辰巳",
+      "words": {
+        "K": {
+          "w": "辰巳午",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "w": "辰巳午",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "D": {
+          "w": "辰巳午",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "w": "辰巳午",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "辰巳午",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "辰巳午",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "癸卯1": {
+      "xy": "丑卯",
+      "target": "酉",
+      "required": "酉",
+      "control": "巳午",
+      "words": {
+        "K": {
+          "w": "丑戌未",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": true
+        },
+        "T": {
+          "w": "丑戌未",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": true
+        },
+        "D": {
+          "w": "丑戌未",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": true
+        },
+        "F": {
+          "w": "丑戌未",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": true
+        },
+        "S": {
+          "w": "丑戌未",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": true
+        },
+        "Y": {
+          "w": "丑戌未",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": true
+        }
+      }
+    },
+    "癸卯2": {
+      "xy": "子寅",
+      "target": "酉",
+      "required": "戌",
+      "control": "午未",
+      "words": {
+        "K": {
+          "w": "丑子亥",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "w": "丑子亥",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "D": {
+          "w": "丑子亥",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "w": "丑子亥",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "丑子亥",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "丑子亥",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "癸卯3": {
+      "xy": "亥丑",
+      "target": "酉",
+      "required": "亥",
+      "control": "未申",
+      "words": {
+        "K": {
+          "w": "丑亥酉",
+          "p": "末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "T": {
+          "w": "丑亥酉",
+          "p": "末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "D": {
+          "w": "丑亥酉",
+          "p": "末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "F": {
+          "w": "丑亥酉",
+          "p": "末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "S": {
+          "w": "亥酉未",
+          "p": "中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "Y": {
+          "w": "亥酉未",
+          "p": "中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        }
+      }
+    },
+    "癸卯4": {
+      "xy": "戌子",
+      "target": "酉",
+      "required": "子",
+      "control": "申酉",
+      "words": {
+        "K": {
+          "w": "戌未辰",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": true
+        },
+        "T": {
+          "w": "戌未辰",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": true
+        },
+        "D": {
+          "w": "戌未辰",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": true
+        },
+        "F": {
+          "w": "戌未辰",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": true
+        },
+        "S": {
+          "w": "戌未辰",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": true
+        },
+        "Y": {
+          "w": "戌未辰",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": true
+        }
+      }
+    },
+    "癸卯5": {
+      "xy": "酉亥",
+      "target": "酉",
+      "required": "丑",
+      "control": "酉戌",
+      "words": {
+        "K": {
+          "w": "未卯亥",
+          "p": "干",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "T": {
+          "w": "未卯亥",
+          "p": "干",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "D": {
+          "w": "未卯亥",
+          "p": "干",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "F": {
+          "w": "未卯亥",
+          "p": "干",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "S": {
+          "w": "未卯亥",
+          "p": "干",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "Y": {
+          "w": "未卯亥",
+          "p": "干",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        }
+      }
+    },
+    "癸卯6": {
+      "xy": "申戌",
+      "target": "酉",
+      "required": "寅",
+      "control": "戌亥",
+      "words": {
+        "K": {
+          "w": "卯戌巳",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "w": "卯戌巳",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "D": {
+          "w": "卯戌巳",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "w": "卯戌巳",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "卯戌巳",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "卯戌巳",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "癸卯7": {
+      "xy": "未酉",
+      "target": "酉",
+      "required": "卯",
+      "control": "子亥",
+      "words": {
+        "K": {
+          "w": "卯酉卯",
+          "p": "支中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "T": {
+          "w": "卯酉卯",
+          "p": "支中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "D": {
+          "w": "卯酉卯",
+          "p": "支中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "F": {
+          "w": "卯酉卯",
+          "p": "支中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "S": {
+          "w": "卯酉卯",
+          "p": "支中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "Y": {
+          "w": "卯酉卯",
+          "p": "支中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        }
+      }
+    },
+    "癸卯8": {
+      "xy": "午申",
+      "target": "酉",
+      "required": "辰",
+      "control": "子丑",
+      "words": {
+        "K": {
+          "w": "午亥辰",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "unknown": "午□辰",
+          "p": "",
+          "core": false,
+          "wide": false
+        },
+        "D": {
+          "unknown": "□□□",
+          "p": "",
+          "core": false,
+          "wide": false
+        },
+        "F": {
+          "w": "午亥辰",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "午亥辰",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "午亥辰",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "癸卯9": {
+      "xy": "巳未",
+      "target": "酉",
+      "required": "巳",
+      "control": "丑寅",
+      "words": {
+        "K": {
+          "w": "酉丑巳",
+          "p": "初",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "T": {
+          "unknown": "□□□",
+          "p": "",
+          "core": false,
+          "wide": false
+        },
+        "D": {
+          "w": "酉丑巳",
+          "p": "初",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "F": {
+          "w": "酉丑巳",
+          "p": "初",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "S": {
+          "w": "酉丑巳",
+          "p": "初",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "Y": {
+          "w": "酉丑巳",
+          "p": "初",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        }
+      }
+    },
+    "癸卯10": {
+      "xy": "辰午",
+      "target": "酉",
+      "required": "午",
+      "control": "寅卯",
+      "words": {
+        "K": {
+          "w": "酉子卯",
+          "p": "初",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "T": {
+          "unknown": "□□□",
+          "p": "",
+          "core": false,
+          "wide": false
+        },
+        "D": {
+          "w": "酉子卯",
+          "p": "初",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "F": {
+          "w": "酉子卯",
+          "p": "初",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "S": {
+          "w": "酉子卯",
+          "p": "初",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "Y": {
+          "w": "酉子卯",
+          "p": "初",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        }
+      }
+    },
+    "癸卯11": {
+      "xy": "卯巳",
+      "target": "酉",
+      "required": "未",
+      "control": "卯辰",
+      "words": {
+        "K": {
+          "w": "未酉亥",
+          "p": "中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "T": {
+          "w": "未酉亥",
+          "p": "中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "D": {
+          "w": "未酉亥",
+          "p": "中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "F": {
+          "w": "未酉亥",
+          "p": "中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "S": {
+          "w": "未酉亥",
+          "p": "中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "Y": {
+          "w": "未酉亥",
+          "p": "中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        }
+      }
+    },
+    "癸卯12": {
+      "xy": "寅辰",
+      "target": "酉",
+      "required": "申",
+      "control": "辰巳",
+      "words": {
+        "K": {
+          "w": "辰巳午",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "w": "辰巳午",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "D": {
+          "w": "辰巳午",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "w": "辰巳午",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "辰巳午",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "辰巳午",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "壬子1": {
+      "xy": "亥子",
+      "target": "未",
+      "required": "未",
+      "control": "寅卯",
+      "words": {
+        "K": {
+          "w": "亥子卯",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "w": "亥子卯",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "D": {
+          "w": "亥子卯",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "w": "亥子卯",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "亥子卯",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "亥子卯",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "壬子2": {
+      "xy": "戌亥",
+      "target": "未",
+      "required": "申",
+      "control": "卯辰",
+      "words": {
+        "K": {
+          "w": "戌酉申",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "unknown": "□□□",
+          "p": "",
+          "core": false,
+          "wide": false
+        },
+        "D": {
+          "w": "戌酉申",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "w": "戌酉申",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "戌酉申",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "戌酉申",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "壬子3": {
+      "xy": "酉戌",
+      "target": "未",
+      "required": "酉",
+      "control": "辰巳",
+      "words": {
+        "K": {
+          "w": "戌申午",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "w": "戌申午",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "D": {
+          "w": "戌申午",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "w": "戌申午",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "戌申午",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "戌申午",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "壬子4": {
+      "xy": "申酉",
+      "target": "未",
+      "required": "戌",
+      "control": "巳午",
+      "words": {
+        "K": {
+          "w": "午卯子",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "w": "午卯子",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "D": {
+          "w": "午卯子",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "w": "午卯子",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "午卯子",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "午卯子",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "壬子5": {
+      "xy": "未申",
+      "target": "未",
+      "required": "亥",
+      "control": "午未",
+      "words": {
+        "K": {
+          "w": "未卯亥",
+          "p": "干初",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "T": {
+          "w": "未卯亥",
+          "p": "干初",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "D": {
+          "w": "未卯亥",
+          "p": "干初",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "F": {
+          "w": "未卯亥",
+          "p": "干初",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "S": {
+          "w": "未卯亥",
+          "p": "干初",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "Y": {
+          "w": "未卯亥",
+          "p": "干初",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        }
+      }
+    },
+    "壬子6": {
+      "xy": "午未",
+      "target": "未",
+      "required": "子",
+      "control": "未申",
+      "words": {
+        "K": {
+          "w": "午丑申",
+          "p": "支",
+          "core": false,
+          "wide": true,
+          "ghost": false
+        },
+        "T": {
+          "w": "午丑申",
+          "p": "支",
+          "core": false,
+          "wide": true,
+          "ghost": false
+        },
+        "D": {
+          "w": "午丑申",
+          "p": "支",
+          "core": false,
+          "wide": true,
+          "ghost": false
+        },
+        "F": {
+          "w": "午丑申",
+          "p": "支",
+          "core": false,
+          "wide": true,
+          "ghost": false
+        },
+        "S": {
+          "w": "午丑申",
+          "p": "支",
+          "core": false,
+          "wide": true,
+          "ghost": false
+        },
+        "Y": {
+          "w": "午丑申",
+          "p": "支",
+          "core": false,
+          "wide": true,
+          "ghost": false
+        }
+      }
+    },
+    "壬子7": {
+      "xy": "巳午",
+      "target": "未",
+      "required": "丑",
+      "control": "申酉",
+      "words": {
+        "K": {
+          "w": "午子午",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "w": "午子午",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "D": {
+          "w": "午子午",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "w": "午子午",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "午子午",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "午子午",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "壬子8": {
+      "xy": "辰巳",
+      "target": "未",
+      "required": "寅",
+      "control": "酉戌",
+      "words": {
+        "K": {
+          "w": "巳戌卯",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "w": "巳戌卯",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "D": {
+          "w": "巳戌卯",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "w": "巳戌卯",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "巳戌卯",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "巳戌卯",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "壬子9": {
+      "xy": "卯辰",
+      "target": "未",
+      "required": "卯",
+      "control": "戌亥",
+      "words": {
+        "K": {
+          "w": "未亥卯",
+          "p": "初",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "T": {
+          "w": "未亥卯",
+          "p": "初",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "D": {
+          "w": "未亥卯",
+          "p": "初",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "F": {
+          "w": "未亥卯",
+          "p": "初",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "S": {
+          "w": "未亥卯",
+          "p": "初",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "Y": {
+          "w": "未亥卯",
+          "p": "初",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        }
+      }
+    },
+    "壬子10": {
+      "xy": "寅卯",
+      "target": "未",
+      "required": "辰",
+      "control": "子亥",
+      "words": {
+        "K": {
+          "w": "午酉子",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "w": "午酉子",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "D": {
+          "w": "午酉子",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "w": "午酉子",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "午酉子",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "午酉子",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "壬子11": {
+      "xy": "丑寅",
+      "target": "未",
+      "required": "巳",
+      "control": "子丑",
+      "words": {
+        "K": {
+          "w": "辰午申",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "w": "辰午申",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "D": {
+          "w": "辰午申",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "w": "辰午申",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "辰午申",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "辰午申",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "壬子12": {
+      "xy": "子丑",
+      "target": "未",
+      "required": "午",
+      "control": "丑寅",
+      "words": {
+        "K": {
+          "w": "寅卯辰",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "w": "寅卯辰",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "D": {
+          "w": "寅卯辰",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "w": "寅卯辰",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "寅卯辰",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "寅卯辰",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "癸丑1": {
+      "xy": "丑丑",
+      "target": "未",
+      "required": "未",
+      "control": "寅卯",
+      "words": {
+        "K": {
+          "w": "丑戌未",
+          "p": "末",
+          "core": true,
+          "wide": true,
+          "ghost": true
+        },
+        "T": {
+          "w": "丑戌未",
+          "p": "末",
+          "core": true,
+          "wide": true,
+          "ghost": true
+        },
+        "D": {
+          "w": "丑戌未",
+          "p": "末",
+          "core": true,
+          "wide": true,
+          "ghost": true
+        },
+        "F": {
+          "w": "丑戌未",
+          "p": "末",
+          "core": true,
+          "wide": true,
+          "ghost": true
+        },
+        "S": {
+          "w": "丑戌未",
+          "p": "末",
+          "core": true,
+          "wide": true,
+          "ghost": true
+        },
+        "Y": {
+          "w": "丑戌未",
+          "p": "末",
+          "core": true,
+          "wide": true,
+          "ghost": true
+        }
+      }
+    },
+    "癸丑2": {
+      "xy": "子子",
+      "target": "未",
+      "required": "申",
+      "control": "卯辰",
+      "words": {
+        "K": {
+          "w": "子亥戌",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "w": "子亥戌",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "D": {
+          "w": "子亥戌",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "w": "子亥戌",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "子亥戌",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "子亥戌",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "癸丑3": {
+      "xy": "亥亥",
+      "target": "未",
+      "required": "酉",
+      "control": "辰巳",
+      "words": {
+        "K": {
+          "w": "亥酉未",
+          "p": "末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "T": {
+          "w": "亥酉未",
+          "p": "末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "D": {
+          "w": "亥酉未",
+          "p": "末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "F": {
+          "w": "亥酉未",
+          "p": "末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "S": {
+          "w": "亥酉未",
+          "p": "末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "Y": {
+          "w": "亥酉未",
+          "p": "末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        }
+      }
+    },
+    "癸丑4": {
+      "xy": "戌戌",
+      "target": "未",
+      "required": "戌",
+      "control": "巳午",
+      "words": {
+        "K": {
+          "w": "戌未辰",
+          "p": "中",
+          "core": true,
+          "wide": true,
+          "ghost": true
+        },
+        "T": {
+          "w": "戌未辰",
+          "p": "中",
+          "core": true,
+          "wide": true,
+          "ghost": true
+        },
+        "D": {
+          "w": "戌未辰",
+          "p": "中",
+          "core": true,
+          "wide": true,
+          "ghost": true
+        },
+        "F": {
+          "w": "戌未辰",
+          "p": "中",
+          "core": true,
+          "wide": true,
+          "ghost": true
+        },
+        "S": {
+          "w": "戌未辰",
+          "p": "中",
+          "core": true,
+          "wide": true,
+          "ghost": true
+        },
+        "Y": {
+          "w": "戌未辰",
+          "p": "中",
+          "core": true,
+          "wide": true,
+          "ghost": true
+        }
+      }
+    },
+    "癸丑5": {
+      "xy": "酉酉",
+      "target": "未",
+      "required": "亥",
+      "control": "午未",
+      "words": {
+        "K": {
+          "w": "巳丑酉",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "w": "巳丑酉",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "D": {
+          "w": "巳丑酉",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "w": "巳丑酉",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "巳丑酉",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "巳丑酉",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "癸丑6": {
+      "xy": "申申",
+      "target": "未",
+      "required": "子",
+      "control": "未申",
+      "words": {
+        "K": {
+          "w": "卯戌巳",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "w": "卯戌巳",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "D": {
+          "w": "卯戌巳",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "w": "卯戌巳",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "卯戌巳",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "卯戌巳",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "癸丑7": {
+      "xy": "未未",
+      "target": "未",
+      "required": "丑",
+      "control": "申酉",
+      "words": {
+        "K": {
+          "w": "未丑未",
+          "p": "干支初末",
+          "core": true,
+          "wide": true,
+          "ghost": true
+        },
+        "T": {
+          "w": "未丑未",
+          "p": "干支初末",
+          "core": true,
+          "wide": true,
+          "ghost": true
+        },
+        "D": {
+          "w": "未丑未",
+          "p": "干支初末",
+          "core": true,
+          "wide": true,
+          "ghost": true
+        },
+        "F": {
+          "w": "未丑未",
+          "p": "干支初末",
+          "core": true,
+          "wide": true,
+          "ghost": true
+        },
+        "S": {
+          "w": "未丑未",
+          "p": "干支初末",
+          "core": true,
+          "wide": true,
+          "ghost": true
+        },
+        "Y": {
+          "w": "未丑未",
+          "p": "干支初末",
+          "core": true,
+          "wide": true,
+          "ghost": true
+        }
+      }
+    },
+    "癸丑8": {
+      "xy": "午午",
+      "target": "未",
+      "required": "寅",
+      "control": "酉戌",
+      "words": {
+        "K": {
+          "w": "午亥辰",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "unknown": "午□辰",
+          "p": "",
+          "core": false,
+          "wide": false
+        },
+        "D": {
+          "unknown": "□□□",
+          "p": "",
+          "core": false,
+          "wide": false
+        },
+        "F": {
+          "w": "午亥辰",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "午亥辰",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "午亥辰",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "癸丑9": {
+      "xy": "巳巳",
+      "target": "未",
+      "required": "卯",
+      "control": "戌亥",
+      "words": {
+        "K": {
+          "w": "酉丑巳",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "unknown": "□□□",
+          "p": "",
+          "core": false,
+          "wide": false
+        },
+        "D": {
+          "w": "酉丑巳",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "w": "酉丑巳",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "酉丑巳",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "酉丑巳",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "癸丑10": {
+      "xy": "辰辰",
+      "target": "未",
+      "required": "辰",
+      "control": "子亥",
+      "words": {
+        "K": {
+          "w": "辰未戌",
+          "p": "中",
+          "core": true,
+          "wide": true,
+          "ghost": true
+        },
+        "T": {
+          "unknown": "□□□",
+          "p": "",
+          "core": false,
+          "wide": false
+        },
+        "D": {
+          "w": "辰未戌",
+          "p": "中",
+          "core": true,
+          "wide": true,
+          "ghost": true
+        },
+        "F": {
+          "w": "辰未戌",
+          "p": "中",
+          "core": true,
+          "wide": true,
+          "ghost": true
+        },
+        "S": {
+          "w": "辰未戌",
+          "p": "中",
+          "core": true,
+          "wide": true,
+          "ghost": true
+        },
+        "Y": {
+          "w": "辰未戌",
+          "p": "中",
+          "core": true,
+          "wide": true,
+          "ghost": true
+        }
+      }
+    },
+    "癸丑11": {
+      "xy": "卯卯",
+      "target": "未",
+      "required": "巳",
+      "control": "子丑",
+      "words": {
+        "K": {
+          "w": "卯巳未",
+          "p": "末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "T": {
+          "w": "卯巳未",
+          "p": "末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "D": {
+          "w": "卯巳未",
+          "p": "末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "F": {
+          "w": "卯巳未",
+          "p": "末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "S": {
+          "w": "卯巳未",
+          "p": "末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "Y": {
+          "w": "卯巳未",
+          "p": "末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        }
+      }
+    },
+    "癸丑12": {
+      "xy": "寅寅",
+      "target": "未",
+      "required": "午",
+      "control": "丑寅",
+      "words": {
+        "K": {
+          "w": "寅卯辰",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "w": "寅卯辰",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "D": {
+          "w": "寅卯辰",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "w": "寅卯辰",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "寅卯辰",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "寅卯辰",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "壬戌1": {
+      "xy": "亥戌",
+      "target": "巳",
+      "required": "巳",
+      "control": "子亥",
+      "words": {
+        "K": {
+          "w": "亥戌未",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "w": "亥戌未",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "D": {
+          "w": "亥戌未",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "w": "亥戌未",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "亥戌未",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "亥戌未",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "壬戌2": {
+      "xy": "戌酉",
+      "target": "巳",
+      "required": "午",
+      "control": "子丑",
+      "words": {
+        "K": {
+          "w": "戌酉申",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "unknown": "□□□",
+          "p": "",
+          "core": false,
+          "wide": false
+        },
+        "D": {
+          "w": "戌酉申",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "w": "戌酉申",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "戌酉申",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "戌酉申",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "壬戌3": {
+      "xy": "酉申",
+      "target": "巳",
+      "required": "未",
+      "control": "丑寅",
+      "words": {
+        "K": {
+          "w": "午辰寅",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "w": "午辰寅",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "D": {
+          "w": "午辰寅",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "w": "午辰寅",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "午辰寅",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "午辰寅",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "壬戌4": {
+      "xy": "申未",
+      "target": "巳",
+      "required": "申",
+      "control": "寅卯",
+      "words": {
+        "K": {
+          "w": "巳寅亥",
+          "p": "初",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "T": {
+          "unknown": "□□□",
+          "p": "",
+          "core": false,
+          "wide": false
+        },
+        "D": {
+          "w": "巳寅亥",
+          "p": "初",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "F": {
+          "w": "巳寅亥",
+          "p": "初",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "S": {
+          "w": "巳寅亥",
+          "p": "初",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "Y": {
+          "w": "巳寅亥",
+          "p": "初",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        }
+      }
+    },
+    "壬戌5": {
+      "xy": "未午",
+      "target": "巳",
+      "required": "酉",
+      "control": "卯辰",
+      "words": {
+        "K": {
+          "w": "未卯亥",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "w": "未卯亥",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "D": {
+          "w": "未卯亥",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "w": "未卯亥",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "未卯亥",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "未卯亥",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "壬戌6": {
+      "xy": "午巳",
+      "target": "巳",
+      "required": "戌",
+      "control": "辰巳",
+      "words": {
+        "K": {
+          "w": "午丑申",
+          "p": "支",
+          "core": false,
+          "wide": true,
+          "ghost": false
+        },
+        "T": {
+          "w": "午丑申",
+          "p": "支",
+          "core": false,
+          "wide": true,
+          "ghost": false
+        },
+        "D": {
+          "w": "午丑申",
+          "p": "支",
+          "core": false,
+          "wide": true,
+          "ghost": false
+        },
+        "F": {
+          "w": "午丑申",
+          "p": "支",
+          "core": false,
+          "wide": true,
+          "ghost": false
+        },
+        "S": {
+          "w": "午丑申",
+          "p": "支",
+          "core": false,
+          "wide": true,
+          "ghost": false
+        },
+        "Y": {
+          "w": "午丑申",
+          "p": "支",
+          "core": false,
+          "wide": true,
+          "ghost": false
+        }
+      }
+    },
+    "壬戌7": {
+      "xy": "巳辰",
+      "target": "巳",
+      "required": "亥",
+      "control": "巳午",
+      "words": {
+        "K": {
+          "w": "巳亥巳",
+          "p": "干初末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "T": {
+          "w": "巳亥巳",
+          "p": "干初末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "D": {
+          "w": "巳亥巳",
+          "p": "干初末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "F": {
+          "w": "巳亥巳",
+          "p": "干初末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "S": {
+          "w": "巳亥巳",
+          "p": "干初末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "Y": {
+          "w": "巳亥巳",
+          "p": "干初末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        }
+      }
+    },
+    "壬戌8": {
+      "xy": "辰卯",
+      "target": "巳",
+      "required": "子",
+      "control": "午未",
+      "words": {
+        "K": {
+          "w": "辰酉寅",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "w": "辰酉寅",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "D": {
+          "w": "辰酉寅",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "w": "辰酉寅",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "辰酉寅",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "辰酉寅",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "壬戌9": {
+      "xy": "卯寅",
+      "target": "巳",
+      "required": "丑",
+      "control": "未申",
+      "words": {
+        "K": {
+          "w": "未亥卯",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "w": "未亥卯",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "D": {
+          "w": "未亥卯",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "w": "未亥卯",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "未亥卯",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "未亥卯",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "壬戌10": {
+      "xy": "寅丑",
+      "target": "巳",
+      "required": "寅",
+      "control": "申酉",
+      "words": {
+        "K": {
+          "w": "辰未戌",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": true
+        },
+        "T": {
+          "w": "辰未戌",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": true
+        },
+        "D": {
+          "w": "辰未戌",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": true
+        },
+        "F": {
+          "w": "辰未戌",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": true
+        },
+        "S": {
+          "w": "辰未戌",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": true
+        },
+        "Y": {
+          "w": "辰未戌",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": true
+        }
+      }
+    },
+    "壬戌11": {
+      "xy": "丑子",
+      "target": "巳",
+      "required": "卯",
+      "control": "酉戌",
+      "words": {
+        "K": {
+          "w": "子寅辰",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "w": "子寅辰",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "D": {
+          "w": "子寅辰",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "w": "子寅辰",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "子寅辰",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "子寅辰",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "壬戌12": {
+      "xy": "子亥",
+      "target": "巳",
+      "required": "辰",
+      "control": "戌亥",
+      "words": {
+        "K": {
+          "w": "亥子丑",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "w": "亥子丑",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "D": {
+          "w": "亥子丑",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "w": "亥子丑",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "亥子丑",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "亥子丑",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "癸亥1": {
+      "xy": "丑亥",
+      "target": "巳",
+      "required": "巳",
+      "control": "子亥",
+      "words": {
+        "K": {
+          "w": "丑戌未",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": true
+        },
+        "T": {
+          "w": "丑戌未",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": true
+        },
+        "D": {
+          "w": "丑戌未",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": true
+        },
+        "F": {
+          "w": "丑戌未",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": true
+        },
+        "S": {
+          "w": "丑戌未",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": true
+        },
+        "Y": {
+          "w": "丑戌未",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": true
+        }
+      }
+    },
+    "癸亥2": {
+      "xy": "子戌",
+      "target": "巳",
+      "required": "午",
+      "control": "子丑",
+      "words": {
+        "K": {
+          "w": "戌酉申",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "w": "戌酉申",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "D": {
+          "w": "戌酉申",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "w": "戌酉申",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "戌酉申",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "戌酉申",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "癸亥3": {
+      "xy": "亥酉",
+      "target": "巳",
+      "required": "未",
+      "control": "丑寅",
+      "words": {
+        "K": {
+          "w": "未巳卯",
+          "p": "中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "T": {
+          "w": "未巳卯",
+          "p": "中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "D": {
+          "w": "未巳卯",
+          "p": "中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "F": {
+          "w": "未巳卯",
+          "p": "中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "S": {
+          "w": "未巳卯",
+          "p": "中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "Y": {
+          "w": "未巳卯",
+          "p": "中",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        }
+      }
+    },
+    "癸亥4": {
+      "xy": "戌申",
+      "target": "巳",
+      "required": "申",
+      "control": "寅卯",
+      "words": {
+        "K": {
+          "w": "巳寅亥",
+          "p": "初",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "T": {
+          "w": "巳寅亥",
+          "p": "初",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "D": {
+          "w": "巳寅亥",
+          "p": "初",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "F": {
+          "w": "巳寅亥",
+          "p": "初",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "S": {
+          "w": "巳寅亥",
+          "p": "初",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "Y": {
+          "w": "巳寅亥",
+          "p": "初",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        }
+      }
+    },
+    "癸亥5": {
+      "xy": "酉未",
+      "target": "巳",
+      "required": "酉",
+      "control": "卯辰",
+      "words": {
+        "K": {
+          "w": "未卯亥",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "w": "未卯亥",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "D": {
+          "w": "未卯亥",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "w": "未卯亥",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "未卯亥",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "未卯亥",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "癸亥6": {
+      "xy": "申午",
+      "target": "巳",
+      "required": "戌",
+      "control": "辰巳",
+      "words": {
+        "K": {
+          "w": "卯戌巳",
+          "p": "末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "T": {
+          "w": "卯戌巳",
+          "p": "末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "D": {
+          "w": "卯戌巳",
+          "p": "末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "F": {
+          "w": "卯戌巳",
+          "p": "末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "S": {
+          "w": "卯戌巳",
+          "p": "末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "Y": {
+          "w": "卯戌巳",
+          "p": "末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        }
+      }
+    },
+    "癸亥7": {
+      "xy": "未巳",
+      "target": "巳",
+      "required": "亥",
+      "control": "巳午",
+      "words": {
+        "K": {
+          "w": "巳亥巳",
+          "p": "支初末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "T": {
+          "w": "巳亥巳",
+          "p": "支初末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "D": {
+          "w": "巳亥巳",
+          "p": "支初末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "F": {
+          "w": "巳亥巳",
+          "p": "支初末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "S": {
+          "w": "巳亥巳",
+          "p": "支初末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "Y": {
+          "w": "巳亥巳",
+          "p": "支初末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        }
+      }
+    },
+    "癸亥8": {
+      "xy": "午辰",
+      "target": "巳",
+      "required": "子",
+      "control": "午未",
+      "words": {
+        "K": {
+          "w": "午亥辰",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "unknown": "午□辰",
+          "p": "",
+          "core": false,
+          "wide": false
+        },
+        "D": {
+          "unknown": "□□□",
+          "p": "",
+          "core": false,
+          "wide": false
+        },
+        "F": {
+          "w": "午亥辰",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "午亥辰",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "午亥辰",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    },
+    "癸亥9": {
+      "xy": "巳卯",
+      "target": "巳",
+      "required": "丑",
+      "control": "未申",
+      "words": {
+        "K": {
+          "w": "酉丑巳",
+          "p": "干末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "T": {
+          "unknown": "□□□",
+          "p": "干",
+          "core": true,
+          "wide": true
+        },
+        "D": {
+          "w": "酉丑巳",
+          "p": "干末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "F": {
+          "w": "酉丑巳",
+          "p": "干末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "S": {
+          "w": "酉丑巳",
+          "p": "干末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "Y": {
+          "w": "酉丑巳",
+          "p": "干末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        }
+      }
+    },
+    "癸亥10": {
+      "xy": "辰寅",
+      "target": "巳",
+      "required": "寅",
+      "control": "申酉",
+      "words": {
+        "K": {
+          "w": "辰未戌",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": true
+        },
+        "T": {
+          "unknown": "□□□",
+          "p": "",
+          "core": false,
+          "wide": false
+        },
+        "D": {
+          "w": "辰未戌",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": true
+        },
+        "F": {
+          "w": "辰未戌",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": true
+        },
+        "S": {
+          "w": "辰未戌",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": true
+        },
+        "Y": {
+          "w": "辰未戌",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": true
+        }
+      }
+    },
+    "癸亥11": {
+      "xy": "卯丑",
+      "target": "巳",
+      "required": "卯",
+      "control": "酉戌",
+      "words": {
+        "K": {
+          "w": "丑卯巳",
+          "p": "末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "T": {
+          "w": "丑卯巳",
+          "p": "末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "D": {
+          "w": "丑卯巳",
+          "p": "末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "F": {
+          "w": "丑卯巳",
+          "p": "末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "S": {
+          "w": "丑卯巳",
+          "p": "末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        },
+        "Y": {
+          "w": "丑卯巳",
+          "p": "末",
+          "core": true,
+          "wide": true,
+          "ghost": false
+        }
+      }
+    },
+    "癸亥12": {
+      "xy": "寅子",
+      "target": "巳",
+      "required": "辰",
+      "control": "戌亥",
+      "words": {
+        "K": {
+          "w": "丑寅卯",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "T": {
+          "w": "丑寅卯",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "D": {
+          "w": "丑寅卯",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "F": {
+          "w": "丑寅卯",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "S": {
+          "w": "丑寅卯",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        },
+        "Y": {
+          "w": "丑寅卯",
+          "p": "",
+          "core": false,
+          "wide": false,
+          "ghost": false
+        }
+      }
+    }
+  }
+}
