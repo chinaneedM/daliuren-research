@@ -1,0 +1,1087 @@
+{
+  "seats": {
+    "昼": {
+      "戌": 120,
+      "亥": 120,
+      "子": 120,
+      "丑": 120,
+      "申": 120,
+      "酉": 120
+    },
+    "夜": {
+      "戌": 120,
+      "亥": 120,
+      "子": 120,
+      "丑": 120,
+      "申": 120,
+      "酉": 120
+    }
+  },
+  "controls": {
+    "壬申7昼": {
+      "xy": "巳寅",
+      "wu": "寅",
+      "seat": "申",
+      "void": "戌亥"
+    },
+    "壬申7夜": {
+      "xy": "巳寅",
+      "wu": "午",
+      "seat": "子",
+      "void": "戌亥"
+    },
+    "辛亥12昼": {
+      "xy": "亥子",
+      "wu": "酉",
+      "seat": "申",
+      "void": "寅卯"
+    },
+    "辛亥12夜": {
+      "xy": "亥子",
+      "wu": "亥",
+      "seat": "戌",
+      "void": "寅卯"
+    }
+  },
+  "count": {
+    "house": 720,
+    "wu_hour_戌": 120,
+    "wu_hour_亥": 120,
+    "wu_hour_子": 120,
+    "wu_hour_丑": 120,
+    "wu_hour_申": 120,
+    "wu_hour_酉": 120,
+    "day": 360,
+    "noble": 30,
+    "feed": 9,
+    "empty_feed": 3
+  },
+  "houses": {
+    "甲子6": {
+      "xy": "酉未",
+      "hour": "子",
+      "period": "夜",
+      "general": "贵",
+      "empty": false,
+      "relation": "克",
+      "tomb": false
+    },
+    "甲子9": {
+      "xy": "午辰",
+      "hour": "子",
+      "period": "夜",
+      "general": "玄",
+      "empty": false,
+      "relation": "克",
+      "tomb": true
+    },
+    "乙丑6": {
+      "xy": "亥申",
+      "hour": "丑",
+      "period": "夜",
+      "general": "贵",
+      "empty": false,
+      "relation": "受生",
+      "tomb": false
+    },
+    "乙丑10": {
+      "xy": "未辰",
+      "hour": "丑",
+      "period": "夜",
+      "general": "勾",
+      "empty": false,
+      "relation": "同",
+      "tomb": true
+    },
+    "丙寅6": {
+      "xy": "子酉",
+      "hour": "寅",
+      "period": "夜",
+      "general": "贵",
+      "empty": false,
+      "relation": "克",
+      "tomb": false
+    },
+    "丙寅8": {
+      "xy": "戌未",
+      "hour": "寅",
+      "period": "夜",
+      "general": "阴",
+      "empty": false,
+      "relation": "受克",
+      "tomb": true
+    },
+    "丁卯5": {
+      "xy": "卯亥",
+      "hour": "卯",
+      "period": "昼",
+      "general": "贵",
+      "empty": true,
+      "relation": "生",
+      "tomb": false
+    },
+    "丁卯9": {
+      "xy": "亥未",
+      "hour": "卯",
+      "period": "昼",
+      "general": "勾",
+      "empty": false,
+      "relation": "受克",
+      "tomb": true
+    },
+    "戊辰1": {
+      "xy": "巳辰",
+      "hour": "辰",
+      "period": "昼",
+      "general": "六",
+      "empty": false,
+      "relation": "同",
+      "tomb": true
+    },
+    "戊辰4": {
+      "xy": "寅丑",
+      "hour": "辰",
+      "period": "昼",
+      "general": "贵",
+      "empty": false,
+      "relation": "同",
+      "tomb": false
+    },
+    "己巳6": {
+      "xy": "寅子",
+      "hour": "巳",
+      "period": "昼",
+      "general": "贵",
+      "empty": false,
+      "relation": "克",
+      "tomb": false
+    },
+    "己巳8": {
+      "xy": "子戌",
+      "hour": "巳",
+      "period": "昼",
+      "general": "朱",
+      "empty": true,
+      "relation": "受生",
+      "tomb": true
+    },
+    "庚午6": {
+      "xy": "卯丑",
+      "hour": "午",
+      "period": "昼",
+      "general": "贵",
+      "empty": false,
+      "relation": "受生",
+      "tomb": false
+    },
+    "庚午9": {
+      "xy": "子戌",
+      "hour": "午",
+      "period": "昼",
+      "general": "六",
+      "empty": true,
+      "relation": "受生",
+      "tomb": true
+    },
+    "辛未2": {
+      "xy": "酉午",
+      "hour": "未",
+      "period": "昼",
+      "general": "贵",
+      "empty": false,
+      "relation": "生",
+      "tomb": false
+    },
+    "辛未4": {
+      "xy": "未辰",
+      "hour": "未",
+      "period": "昼",
+      "general": "朱",
+      "empty": false,
+      "relation": "同",
+      "tomb": true
+    },
+    "壬申4": {
+      "xy": "申巳",
+      "hour": "申",
+      "period": "昼",
+      "general": "贵",
+      "empty": false,
+      "relation": "克",
+      "tomb": false
+    },
+    "壬申8": {
+      "xy": "辰丑",
+      "hour": "申",
+      "period": "昼",
+      "general": "常",
+      "empty": false,
+      "relation": "生",
+      "tomb": true
+    },
+    "癸酉7": {
+      "xy": "未卯",
+      "hour": "酉",
+      "period": "夜",
+      "general": "贵",
+      "empty": false,
+      "relation": "受克",
+      "tomb": false
+    },
+    "癸酉9": {
+      "xy": "巳丑",
+      "hour": "酉",
+      "period": "夜",
+      "general": "阴",
+      "empty": false,
+      "relation": "生",
+      "tomb": true
+    },
+    "甲戌4": {
+      "xy": "亥未",
+      "hour": "戌",
+      "period": "夜",
+      "general": "贵",
+      "empty": false,
+      "relation": "同",
+      "tomb": false
+    },
+    "甲戌7": {
+      "xy": "申辰",
+      "hour": "戌",
+      "period": "夜",
+      "general": "玄",
+      "empty": false,
+      "relation": "同",
+      "tomb": true
+    },
+    "乙亥4": {
+      "xy": "丑申",
+      "hour": "亥",
+      "period": "夜",
+      "general": "贵",
+      "empty": true,
+      "relation": "生",
+      "tomb": false
+    },
+    "乙亥8": {
+      "xy": "酉辰",
+      "hour": "亥",
+      "period": "夜",
+      "general": "常",
+      "empty": false,
+      "relation": "克",
+      "tomb": true
+    },
+    "丙子4": {
+      "xy": "寅酉",
+      "hour": "子",
+      "period": "夜",
+      "general": "贵",
+      "empty": true,
+      "relation": "生",
+      "tomb": false
+    },
+    "丙子9": {
+      "xy": "酉辰",
+      "hour": "子",
+      "period": "夜",
+      "general": "青",
+      "empty": false,
+      "relation": "克",
+      "tomb": true
+    },
+    "丁丑5": {
+      "xy": "卯酉",
+      "hour": "丑",
+      "period": "夜",
+      "general": "贵",
+      "empty": true,
+      "relation": "受生",
+      "tomb": false
+    },
+    "丁丑10": {
+      "xy": "戌辰",
+      "hour": "丑",
+      "period": "夜",
+      "general": "青",
+      "empty": false,
+      "relation": "同",
+      "tomb": true
+    },
+    "戊寅8": {
+      "xy": "戌未",
+      "hour": "寅",
+      "period": "夜",
+      "general": "贵",
+      "empty": false,
+      "relation": "受克",
+      "tomb": true
+    },
+    "己卯4": {
+      "xy": "辰子",
+      "hour": "卯",
+      "period": "昼",
+      "general": "贵",
+      "empty": false,
+      "relation": "生",
+      "tomb": false
+    },
+    "己卯9": {
+      "xy": "亥未",
+      "hour": "卯",
+      "period": "昼",
+      "general": "青",
+      "empty": false,
+      "relation": "受克",
+      "tomb": true
+    },
+    "庚辰1": {
+      "xy": "申辰",
+      "hour": "辰",
+      "period": "昼",
+      "general": "六",
+      "empty": false,
+      "relation": "同",
+      "tomb": true
+    },
+    "庚辰4": {
+      "xy": "巳丑",
+      "hour": "辰",
+      "period": "昼",
+      "general": "贵",
+      "empty": false,
+      "relation": "同",
+      "tomb": false
+    },
+    "辛巳8": {
+      "xy": "卯戌",
+      "hour": "巳",
+      "period": "昼",
+      "general": "勾",
+      "empty": false,
+      "relation": "受生",
+      "tomb": true
+    },
+    "辛巳12": {
+      "xy": "亥午",
+      "hour": "巳",
+      "period": "昼",
+      "general": "贵",
+      "empty": false,
+      "relation": "同",
+      "tomb": false
+    },
+    "壬午2": {
+      "xy": "戌巳",
+      "hour": "午",
+      "period": "昼",
+      "general": "贵",
+      "empty": false,
+      "relation": "同",
+      "tomb": false
+    },
+    "壬午9": {
+      "xy": "卯戌",
+      "hour": "午",
+      "period": "昼",
+      "general": "青",
+      "empty": false,
+      "relation": "受生",
+      "tomb": true
+    },
+    "癸未3": {
+      "xy": "亥巳",
+      "hour": "未",
+      "period": "昼",
+      "general": "贵",
+      "empty": false,
+      "relation": "生",
+      "tomb": false
+    },
+    "癸未4": {
+      "xy": "戌辰",
+      "hour": "未",
+      "period": "昼",
+      "general": "蛇",
+      "empty": false,
+      "relation": "同",
+      "tomb": true
+    },
+    "甲申8": {
+      "xy": "未丑",
+      "hour": "申",
+      "period": "昼",
+      "general": "贵",
+      "empty": false,
+      "relation": "生",
+      "tomb": true
+    },
+    "乙酉2": {
+      "xy": "卯申",
+      "hour": "酉",
+      "period": "夜",
+      "general": "贵",
+      "empty": false,
+      "relation": "同",
+      "tomb": false
+    },
+    "乙酉9": {
+      "xy": "申丑",
+      "hour": "酉",
+      "period": "夜",
+      "general": "青",
+      "empty": false,
+      "relation": "生",
+      "tomb": true
+    },
+    "丙戌2": {
+      "xy": "辰酉",
+      "hour": "戌",
+      "period": "夜",
+      "general": "贵",
+      "empty": false,
+      "relation": "受生",
+      "tomb": false
+    },
+    "丙戌7": {
+      "xy": "亥辰",
+      "hour": "戌",
+      "period": "夜",
+      "general": "白",
+      "empty": false,
+      "relation": "同",
+      "tomb": true
+    },
+    "丁亥3": {
+      "xy": "巳酉",
+      "hour": "亥",
+      "period": "夜",
+      "general": "贵",
+      "empty": false,
+      "relation": "生",
+      "tomb": false
+    },
+    "丁亥8": {
+      "xy": "子辰",
+      "hour": "亥",
+      "period": "夜",
+      "general": "白",
+      "empty": false,
+      "relation": "克",
+      "tomb": true
+    },
+    "戊子6": {
+      "xy": "子未",
+      "hour": "子",
+      "period": "夜",
+      "general": "贵",
+      "empty": true,
+      "relation": "克",
+      "tomb": false
+    },
+    "戊子9": {
+      "xy": "酉辰",
+      "hour": "子",
+      "period": "夜",
+      "general": "玄",
+      "empty": false,
+      "relation": "克",
+      "tomb": true
+    },
+    "己丑6": {
+      "xy": "寅申",
+      "hour": "丑",
+      "period": "夜",
+      "general": "贵",
+      "empty": false,
+      "relation": "受生",
+      "tomb": false
+    },
+    "己丑10": {
+      "xy": "戌辰",
+      "hour": "丑",
+      "period": "夜",
+      "general": "勾",
+      "empty": false,
+      "relation": "同",
+      "tomb": true
+    },
+    "庚寅8": {
+      "xy": "丑未",
+      "hour": "寅",
+      "period": "夜",
+      "general": "贵",
+      "empty": true,
+      "relation": "受克",
+      "tomb": true
+    },
+    "辛卯9": {
+      "xy": "寅未",
+      "hour": "卯",
+      "period": "昼",
+      "general": "蛇",
+      "empty": true,
+      "relation": "受克",
+      "tomb": true
+    },
+    "辛卯10": {
+      "xy": "丑午",
+      "hour": "卯",
+      "period": "昼",
+      "general": "贵",
+      "empty": true,
+      "relation": "受生",
+      "tomb": false
+    },
+    "壬辰1": {
+      "xy": "亥辰",
+      "hour": "辰",
+      "period": "昼",
+      "general": "蛇",
+      "empty": false,
+      "relation": "同",
+      "tomb": true
+    },
+    "壬辰12": {
+      "xy": "子巳",
+      "hour": "辰",
+      "period": "昼",
+      "general": "贵",
+      "empty": false,
+      "relation": "生",
+      "tomb": false
+    },
+    "癸巳1": {
+      "xy": "丑巳",
+      "hour": "巳",
+      "period": "昼",
+      "general": "贵",
+      "empty": false,
+      "relation": "同",
+      "tomb": false
+    },
+    "癸巳8": {
+      "xy": "午戌",
+      "hour": "巳",
+      "period": "昼",
+      "general": "青",
+      "empty": false,
+      "relation": "受生",
+      "tomb": true
+    },
+    "甲午6": {
+      "xy": "酉丑",
+      "hour": "午",
+      "period": "昼",
+      "general": "贵",
+      "empty": false,
+      "relation": "受生",
+      "tomb": false
+    },
+    "甲午9": {
+      "xy": "午戌",
+      "hour": "午",
+      "period": "昼",
+      "general": "六",
+      "empty": false,
+      "relation": "受生",
+      "tomb": true
+    },
+    "乙未4": {
+      "xy": "丑辰",
+      "hour": "未",
+      "period": "昼",
+      "general": "勾",
+      "empty": true,
+      "relation": "同",
+      "tomb": true
+    },
+    "乙未8": {
+      "xy": "酉子",
+      "hour": "未",
+      "period": "昼",
+      "general": "贵",
+      "empty": false,
+      "relation": "受克",
+      "tomb": false
+    },
+    "丙申8": {
+      "xy": "戌丑",
+      "hour": "申",
+      "period": "昼",
+      "general": "阴",
+      "empty": false,
+      "relation": "生",
+      "tomb": true
+    },
+    "丙申10": {
+      "xy": "申亥",
+      "hour": "申",
+      "period": "昼",
+      "general": "贵",
+      "empty": false,
+      "relation": "受生",
+      "tomb": false
+    },
+    "丁酉1": {
+      "xy": "未酉",
+      "hour": "酉",
+      "period": "夜",
+      "general": "贵",
+      "empty": false,
+      "relation": "同",
+      "tomb": false
+    },
+    "丁酉9": {
+      "xy": "亥丑",
+      "hour": "酉",
+      "period": "夜",
+      "general": "常",
+      "empty": false,
+      "relation": "生",
+      "tomb": true
+    },
+    "戊戌4": {
+      "xy": "寅未",
+      "hour": "戌",
+      "period": "夜",
+      "general": "贵",
+      "empty": false,
+      "relation": "同",
+      "tomb": false
+    },
+    "戊戌7": {
+      "xy": "亥辰",
+      "hour": "戌",
+      "period": "夜",
+      "general": "玄",
+      "empty": true,
+      "relation": "同",
+      "tomb": true
+    },
+    "己亥4": {
+      "xy": "辰申",
+      "hour": "亥",
+      "period": "夜",
+      "general": "贵",
+      "empty": false,
+      "relation": "生",
+      "tomb": false
+    },
+    "己亥8": {
+      "xy": "子辰",
+      "hour": "亥",
+      "period": "夜",
+      "general": "常",
+      "empty": true,
+      "relation": "克",
+      "tomb": true
+    },
+    "庚子6": {
+      "xy": "卯未",
+      "hour": "子",
+      "period": "夜",
+      "general": "贵",
+      "empty": false,
+      "relation": "克",
+      "tomb": false
+    },
+    "庚子9": {
+      "xy": "子辰",
+      "hour": "子",
+      "period": "夜",
+      "general": "玄",
+      "empty": true,
+      "relation": "克",
+      "tomb": true
+    },
+    "辛丑10": {
+      "xy": "丑辰",
+      "hour": "丑",
+      "period": "夜",
+      "general": "朱",
+      "empty": true,
+      "relation": "同",
+      "tomb": true
+    },
+    "辛丑12": {
+      "xy": "亥寅",
+      "hour": "丑",
+      "period": "夜",
+      "general": "贵",
+      "empty": false,
+      "relation": "克",
+      "tomb": false
+    },
+    "壬寅8": {
+      "xy": "辰未",
+      "hour": "寅",
+      "period": "夜",
+      "general": "常",
+      "empty": false,
+      "relation": "受克",
+      "tomb": true
+    },
+    "壬寅12": {
+      "xy": "子卯",
+      "hour": "寅",
+      "period": "夜",
+      "general": "贵",
+      "empty": false,
+      "relation": "同",
+      "tomb": false
+    },
+    "癸卯9": {
+      "xy": "巳未",
+      "hour": "卯",
+      "period": "昼",
+      "general": "朱",
+      "empty": false,
+      "relation": "受克",
+      "tomb": true
+    },
+    "癸卯11": {
+      "xy": "卯巳",
+      "hour": "卯",
+      "period": "昼",
+      "general": "贵",
+      "empty": true,
+      "relation": "受生",
+      "tomb": false
+    },
+    "甲辰1": {
+      "xy": "寅辰",
+      "hour": "辰",
+      "period": "昼",
+      "general": "六",
+      "empty": false,
+      "relation": "同",
+      "tomb": true
+    },
+    "甲辰4": {
+      "xy": "亥丑",
+      "hour": "辰",
+      "period": "昼",
+      "general": "贵",
+      "empty": false,
+      "relation": "同",
+      "tomb": false
+    },
+    "乙巳6": {
+      "xy": "亥子",
+      "hour": "巳",
+      "period": "昼",
+      "general": "贵",
+      "empty": false,
+      "relation": "克",
+      "tomb": false
+    },
+    "乙巳8": {
+      "xy": "酉戌",
+      "hour": "巳",
+      "period": "昼",
+      "general": "朱",
+      "empty": false,
+      "relation": "受生",
+      "tomb": true
+    },
+    "丙午8": {
+      "xy": "戌亥",
+      "hour": "午",
+      "period": "昼",
+      "general": "贵",
+      "empty": false,
+      "relation": "克",
+      "tomb": false
+    },
+    "丙午9": {
+      "xy": "酉戌",
+      "hour": "午",
+      "period": "昼",
+      "general": "蛇",
+      "empty": false,
+      "relation": "受生",
+      "tomb": true
+    },
+    "丁未4": {
+      "xy": "辰辰",
+      "hour": "未",
+      "period": "昼",
+      "general": "青",
+      "empty": false,
+      "relation": "同",
+      "tomb": true
+    },
+    "丁未9": {
+      "xy": "亥亥",
+      "hour": "未",
+      "period": "昼",
+      "general": "贵",
+      "empty": false,
+      "relation": "受克",
+      "tomb": false
+    },
+    "戊申8": {
+      "xy": "戌丑",
+      "hour": "申",
+      "period": "昼",
+      "general": "贵",
+      "empty": false,
+      "relation": "生",
+      "tomb": true
+    },
+    "己酉2": {
+      "xy": "午申",
+      "hour": "酉",
+      "period": "夜",
+      "general": "贵",
+      "empty": false,
+      "relation": "同",
+      "tomb": false
+    },
+    "己酉9": {
+      "xy": "亥丑",
+      "hour": "酉",
+      "period": "夜",
+      "general": "青",
+      "empty": false,
+      "relation": "生",
+      "tomb": true
+    },
+    "庚戌4": {
+      "xy": "巳未",
+      "hour": "戌",
+      "period": "夜",
+      "general": "贵",
+      "empty": false,
+      "relation": "同",
+      "tomb": false
+    },
+    "庚戌7": {
+      "xy": "寅辰",
+      "hour": "戌",
+      "period": "夜",
+      "general": "玄",
+      "empty": false,
+      "relation": "同",
+      "tomb": true
+    },
+    "辛亥8": {
+      "xy": "卯辰",
+      "hour": "亥",
+      "period": "夜",
+      "general": "阴",
+      "empty": false,
+      "relation": "克",
+      "tomb": true
+    },
+    "辛亥10": {
+      "xy": "丑寅",
+      "hour": "亥",
+      "period": "夜",
+      "general": "贵",
+      "empty": true,
+      "relation": "受生",
+      "tomb": false
+    },
+    "壬子9": {
+      "xy": "卯辰",
+      "hour": "子",
+      "period": "夜",
+      "general": "蛇",
+      "empty": false,
+      "relation": "克",
+      "tomb": true
+    },
+    "壬子10": {
+      "xy": "寅卯",
+      "hour": "子",
+      "period": "夜",
+      "general": "贵",
+      "empty": true,
+      "relation": "受生",
+      "tomb": false
+    },
+    "癸丑10": {
+      "xy": "辰辰",
+      "hour": "丑",
+      "period": "夜",
+      "general": "蛇",
+      "empty": false,
+      "relation": "同",
+      "tomb": true
+    },
+    "癸丑11": {
+      "xy": "卯卯",
+      "hour": "丑",
+      "period": "夜",
+      "general": "贵",
+      "empty": true,
+      "relation": "克",
+      "tomb": false
+    },
+    "甲寅8": {
+      "xy": "未未",
+      "hour": "寅",
+      "period": "夜",
+      "general": "贵",
+      "empty": false,
+      "relation": "受克",
+      "tomb": true
+    },
+    "乙卯4": {
+      "xy": "丑子",
+      "hour": "卯",
+      "period": "昼",
+      "general": "贵",
+      "empty": true,
+      "relation": "生",
+      "tomb": false
+    },
+    "乙卯9": {
+      "xy": "申未",
+      "hour": "卯",
+      "period": "昼",
+      "general": "青",
+      "empty": false,
+      "relation": "受克",
+      "tomb": true
+    },
+    "丙辰1": {
+      "xy": "巳辰",
+      "hour": "辰",
+      "period": "昼",
+      "general": "青",
+      "empty": false,
+      "relation": "同",
+      "tomb": true
+    },
+    "丙辰6": {
+      "xy": "子亥",
+      "hour": "辰",
+      "period": "昼",
+      "general": "贵",
+      "empty": false,
+      "relation": "受克",
+      "tomb": false
+    },
+    "丁巳7": {
+      "xy": "丑亥",
+      "hour": "巳",
+      "period": "昼",
+      "general": "贵",
+      "empty": false,
+      "relation": "克",
+      "tomb": false
+    },
+    "丁巳8": {
+      "xy": "子戌",
+      "hour": "巳",
+      "period": "昼",
+      "general": "蛇",
+      "empty": false,
+      "relation": "受生",
+      "tomb": true
+    },
+    "戊午6": {
+      "xy": "子丑",
+      "hour": "午",
+      "period": "昼",
+      "general": "贵",
+      "empty": true,
+      "relation": "受生",
+      "tomb": false
+    },
+    "戊午9": {
+      "xy": "酉戌",
+      "hour": "午",
+      "period": "昼",
+      "general": "六",
+      "empty": false,
+      "relation": "受生",
+      "tomb": true
+    },
+    "己未4": {
+      "xy": "辰辰",
+      "hour": "未",
+      "period": "昼",
+      "general": "勾",
+      "empty": false,
+      "relation": "同",
+      "tomb": true
+    },
+    "己未8": {
+      "xy": "子子",
+      "hour": "未",
+      "period": "昼",
+      "general": "贵",
+      "empty": true,
+      "relation": "受克",
+      "tomb": false
+    },
+    "庚申8": {
+      "xy": "丑丑",
+      "hour": "申",
+      "period": "昼",
+      "general": "贵",
+      "empty": true,
+      "relation": "生",
+      "tomb": true
+    },
+    "辛酉8": {
+      "xy": "卯寅",
+      "hour": "酉",
+      "period": "夜",
+      "general": "贵",
+      "empty": false,
+      "relation": "受克",
+      "tomb": false
+    },
+    "辛酉9": {
+      "xy": "寅丑",
+      "hour": "酉",
+      "period": "夜",
+      "general": "蛇",
+      "empty": true,
+      "relation": "生",
+      "tomb": true
+    },
+    "壬戌7": {
+      "xy": "巳辰",
+      "hour": "戌",
+      "period": "夜",
+      "general": "后",
+      "empty": false,
+      "relation": "同",
+      "tomb": true
+    },
+    "壬戌8": {
+      "xy": "辰卯",
+      "hour": "戌",
+      "period": "夜",
+      "general": "贵",
+      "empty": false,
+      "relation": "克",
+      "tomb": false
+    },
+    "癸亥8": {
+      "xy": "午辰",
+      "hour": "亥",
+      "period": "夜",
+      "general": "后",
+      "empty": false,
+      "relation": "克",
+      "tomb": true
+    },
+    "癸亥9": {
+      "xy": "巳卯",
+      "hour": "亥",
+      "period": "夜",
+      "general": "贵",
+      "empty": false,
+      "relation": "受生",
+      "tomb": false
+    }
+  }
+}
