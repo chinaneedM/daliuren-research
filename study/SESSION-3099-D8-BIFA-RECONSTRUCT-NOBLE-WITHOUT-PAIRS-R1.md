@@ -20,7 +20,7 @@
 | [蛇朱](https://github.com/kanripo/KR3g0031/blob/0b1e0f40ad3bfaa94e65ef5227a6346b098074cc/KR3g0031_010.txt#L146-L147)、[甲辰夜虎](https://github.com/kanripo/KR3g0031/blob/0b1e0f40ad3bfaa94e65ef5227a6346b098074cc/KR3g0031_010.txt#L306-L308)、[乙酉夜蛇](https://github.com/kanripo/KR3g0031/blob/0b1e0f40ad3bfaa94e65ef5227a6346b098074cc/KR3g0031_010.txt#L467)、[庚午暮贵](https://github.com/kanripo/KR3g0031/blob/0b1e0f40ad3bfaa94e65ef5227a6346b098074cc/KR3g0031_010.txt#L569-L571) | 2 |
 | [53 丙戌昼夜戌蛇](https://github.com/kanripo/KR3g0031/blob/0b1e0f40ad3bfaa94e65ef5227a6346b098074cc/KR3g0031_010.txt#L49-L55) | 1 |
 
-“庚午”用第二盘午加未、暮贵临干申，故未加申，详[3066](SESSION-3066-D8-GENGWU-NIGHT-NOBLE-AND-THREE-ARCHES-R1.md)。[通行卷十二](https://zh.wikisource.org/zh-hans/六壬大全/12)相应处有“临干本身”。壬寅、壬午返吟按支上取对支。第五十三法用天将乘蛇，地盘巳的蛇本位不重复计。见[1694](SESSION-1694-BINGXU-D5-DOUBLE-SNAKE-TOMB-CASE-R1.md)。
+“庚午”用第二盘午加未、暮贵临干申，故未加申，详[3065](SESSION-3065-D8-GENGWU-FIVE-FIRES-AND-TWO-CHARTS-R1.md)。[通行卷十二](https://zh.wikisource.org/zh-hans/六壬大全/12)相应处有“临干本身”。壬寅、壬午返吟按支上取对支。第五十三法用天将乘蛇，地盘巳的蛇本位不重复计。见[1694](SESSION-1694-BINGXU-D5-DOUBLE-SNAKE-TOMB-CASE-R1.md)。
 
 ### 最短复核与反例
 
