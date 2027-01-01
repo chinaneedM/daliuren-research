@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "state_version": "0.6.950",
+  "state_version": "0.6.951",
   "last_updated_date": "2027-01-01",
   "project": "大六壬·共同研习、历史考据与软件构建",
   "repository": "chinaneedM/daliuren-research",
@@ -3407,7 +3407,8 @@
     "study/SESSION-3483-D8-ZHIGUAN-FENJI-2025-EDITION-AND-ROUGH-COLLATION-VARIANTS-R1.md",
     "study/SESSION-3484-D8-ZHIGUAN-FENJI-NCL-CATALOGUE-AND-SIKU-DIGITAL-WITNESS-R1.md",
     "study/SESSION-3485-D8-ZHIGUAN-FENJI-VOL15-CADAL-SCAN-AND-READING-CORRECTIONS-R1.md",
-    "study/SESSION-3486-D8-NCL-ZHIGUAN-FENJI-07855-07856-CATALOGUE-IDENTITY-R1.md"
+    "study/SESSION-3486-D8-NCL-ZHIGUAN-FENJI-07855-07856-CATALOGUE-IDENTITY-R1.md",
+    "study/SESSION-3487-D8-NCL-07855-PDF-AND-LONGTU-COUNT-LEXICAL-VARIANTS-R1.md"
   ],
   "pending_issue_ids": [
     "DLR-OPEN-0001",
@@ -3621,9 +3622,9 @@
     "checkpoint_is_not_turn_end": true,
     "fixed_minutes_or_unit_quota": false,
     "research_navigation": {
-      "latest_verified_record": "study/SESSION-3486-D8-NCL-ZHIGUAN-FENJI-07855-07856-CATALOGUE-IDENTITY-R1.md",
-      "navigation_source": "SESSION-3486 §五",
-      "next_work_package": "SESSION-3487：追NCL-07855 1/2两部PDF直接文件页与单页图像，确认册次分配、卷十五所在册及缺叶情况；追NCL-07856五册的题名页、钱大昕序跋、藏印与卷次，检验其是否对应《玉海研究》论文所称“清王钰璋阁钞本”，不预设同一；查北京大学图书馆明抄清补本馆藏号及卷十五存佚。继续用CADAL06071007/Internet Archive 06071007.cn定位四库本卷十五“龙图阁”条原叶，OCR无命中不得作否定证据。2025整理本卷十五校勘记仍未取得，“一本”异文不分配到具体参校本。六壬小类具体卷数、书名目录仍OPEN；生产排盘算法冻结。"
+      "latest_verified_record": "study/SESSION-3487-D8-NCL-07855-PDF-AND-LONGTU-COUNT-LEXICAL-VARIANTS-R1.md",
+      "navigation_source": "SESSION-3487 §五",
+      "next_work_package": "SESSION-3488：继续获取NCL-07855 1 PDF文件页与实际内容；以NCL-07855 2的358页文件元数据为基础，定位其题名页、卷端、册次和卷十五是否在该部分，不凭页数推定卷次。追07856 PDF文件页与题名、钱大昕序跋、藏印、卷次，核与论文王钰璋阁抄本是否同一。同步追北大明抄清补本目录号。六阁异文以来源分层：四库本文字层“图书701、瑞本60”，《玉海》引《实录》“图画701”，《宋会要》与《愧郯录》“图画703、瑞木16”，识典粗校“图画701、瑞木60”；不校成单一数字。取得2025整理本校勘记后再分配“一本”异文。六壬小类卷数、书名目录仍OPEN；生产排盘算法冻结。"
     },
     "quality_scope": "RESEARCH_EVIDENCE_AND_SOFTWARE_FREEZE_UNCHANGED",
     "verification_scope": "PROTOCOL_DEPLOYMENT_ONLY_LONG_TURN_STABILITY_REQUIRES_OBSERVATION"
