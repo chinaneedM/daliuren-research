@@ -38,6 +38,7 @@
 | 明末新法日躔均数与年根递推 | [3058](../study/SESSION-3058-D8-XINFA-SOLAR-CENTER-AND-ANNUAL-ROOT-CONTROLS-R1.md) | 卷25/26三角公式、数字异读、根数及辛未节气候选；不以模型替代原颁历 |
 | 朔望弦、太阴与太阳入宫的四率插值 | [3059](../study/SESSION-3059-D8-GENGYIN-LUNAR-PHASE-INGRESS-INTERPOLATION-CONTROLS-R1.md) | 七政历法录文、1650年月朔对照、线性插值及角分精度反例；非古历精度实测或月将裁定 |
 | 罗睺计都、月孛及黄白道转换 | [3060](../study/SESSION-3060-D8-LUNAR-NODES-APOGEE-AND-ORBIT-PROJECTION-R1.md) | 唐明星曜语义与周期差、明历古度及对冲、黄白球面转换、1631年掩星与月食对照；不裁统一气场或星命效验 |
+| 前沿数学例检001（2027-01-01） | [研究记录](../study/FRONTIER-MATH-REVIEW-20270101-R1.md) | 新稿版本核查、有限轨迹最小矛盾证书、六爻二阶路径积分；非新理论已证或术数效验 |
 
 ## 准入规则
 

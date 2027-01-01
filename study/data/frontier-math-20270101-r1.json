@@ -1,0 +1,1337 @@
+{
+  "original": {
+    "subsets": 64,
+    "satisfiable": 40,
+    "unsatisfiable": 24,
+    "minimalConflicts": [
+      [
+        "仇指南",
+        "熊癸亥"
+      ],
+      [
+        "仇指南",
+        "迟丙子"
+      ]
+    ],
+    "minimalDeletions": [
+      [
+        "仇指南"
+      ],
+      [
+        "熊癸亥",
+        "迟丙子"
+      ]
+    ],
+    "all": [
+      {
+        "mask": 0,
+        "feasible": true,
+        "witness": 298,
+        "names": []
+      },
+      {
+        "mask": 1,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "迟丙辰"
+        ]
+      },
+      {
+        "mask": 2,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "宋代戊午"
+        ]
+      },
+      {
+        "mask": 3,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "迟丙辰",
+          "宋代戊午"
+        ]
+      },
+      {
+        "mask": 4,
+        "feasible": true,
+        "witness": 298,
+        "names": [
+          "仇指南"
+        ]
+      },
+      {
+        "mask": 5,
+        "feasible": true,
+        "witness": 301,
+        "names": [
+          "迟丙辰",
+          "仇指南"
+        ]
+      },
+      {
+        "mask": 6,
+        "feasible": true,
+        "witness": 355,
+        "names": [
+          "宋代戊午",
+          "仇指南"
+        ]
+      },
+      {
+        "mask": 7,
+        "feasible": true,
+        "witness": 355,
+        "names": [
+          "迟丙辰",
+          "宋代戊午",
+          "仇指南"
+        ]
+      },
+      {
+        "mask": 8,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "宋己未"
+        ]
+      },
+      {
+        "mask": 9,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "迟丙辰",
+          "宋己未"
+        ]
+      },
+      {
+        "mask": 10,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "宋代戊午",
+          "宋己未"
+        ]
+      },
+      {
+        "mask": 11,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "迟丙辰",
+          "宋代戊午",
+          "宋己未"
+        ]
+      },
+      {
+        "mask": 12,
+        "feasible": true,
+        "witness": 368,
+        "names": [
+          "仇指南",
+          "宋己未"
+        ]
+      },
+      {
+        "mask": 13,
+        "feasible": true,
+        "witness": 368,
+        "names": [
+          "迟丙辰",
+          "仇指南",
+          "宋己未"
+        ]
+      },
+      {
+        "mask": 14,
+        "feasible": true,
+        "witness": 368,
+        "names": [
+          "宋代戊午",
+          "仇指南",
+          "宋己未"
+        ]
+      },
+      {
+        "mask": 15,
+        "feasible": true,
+        "witness": 368,
+        "names": [
+          "迟丙辰",
+          "宋代戊午",
+          "仇指南",
+          "宋己未"
+        ]
+      },
+      {
+        "mask": 16,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "熊癸亥"
+        ]
+      },
+      {
+        "mask": 17,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "迟丙辰",
+          "熊癸亥"
+        ]
+      },
+      {
+        "mask": 18,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "宋代戊午",
+          "熊癸亥"
+        ]
+      },
+      {
+        "mask": 19,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "迟丙辰",
+          "宋代戊午",
+          "熊癸亥"
+        ]
+      },
+      {
+        "mask": 20,
+        "feasible": false,
+        "witness": null,
+        "names": [
+          "仇指南",
+          "熊癸亥"
+        ]
+      },
+      {
+        "mask": 21,
+        "feasible": false,
+        "witness": null,
+        "names": [
+          "迟丙辰",
+          "仇指南",
+          "熊癸亥"
+        ]
+      },
+      {
+        "mask": 22,
+        "feasible": false,
+        "witness": null,
+        "names": [
+          "宋代戊午",
+          "仇指南",
+          "熊癸亥"
+        ]
+      },
+      {
+        "mask": 23,
+        "feasible": false,
+        "witness": null,
+        "names": [
+          "迟丙辰",
+          "宋代戊午",
+          "仇指南",
+          "熊癸亥"
+        ]
+      },
+      {
+        "mask": 24,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "宋己未",
+          "熊癸亥"
+        ]
+      },
+      {
+        "mask": 25,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "迟丙辰",
+          "宋己未",
+          "熊癸亥"
+        ]
+      },
+      {
+        "mask": 26,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "宋代戊午",
+          "宋己未",
+          "熊癸亥"
+        ]
+      },
+      {
+        "mask": 27,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "迟丙辰",
+          "宋代戊午",
+          "宋己未",
+          "熊癸亥"
+        ]
+      },
+      {
+        "mask": 28,
+        "feasible": false,
+        "witness": null,
+        "names": [
+          "仇指南",
+          "宋己未",
+          "熊癸亥"
+        ]
+      },
+      {
+        "mask": 29,
+        "feasible": false,
+        "witness": null,
+        "names": [
+          "迟丙辰",
+          "仇指南",
+          "宋己未",
+          "熊癸亥"
+        ]
+      },
+      {
+        "mask": 30,
+        "feasible": false,
+        "witness": null,
+        "names": [
+          "宋代戊午",
+          "仇指南",
+          "宋己未",
+          "熊癸亥"
+        ]
+      },
+      {
+        "mask": 31,
+        "feasible": false,
+        "witness": null,
+        "names": [
+          "迟丙辰",
+          "宋代戊午",
+          "仇指南",
+          "宋己未",
+          "熊癸亥"
+        ]
+      },
+      {
+        "mask": 32,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "迟丙子"
+        ]
+      },
+      {
+        "mask": 33,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "迟丙辰",
+          "迟丙子"
+        ]
+      },
+      {
+        "mask": 34,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "宋代戊午",
+          "迟丙子"
+        ]
+      },
+      {
+        "mask": 35,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "迟丙辰",
+          "宋代戊午",
+          "迟丙子"
+        ]
+      },
+      {
+        "mask": 36,
+        "feasible": false,
+        "witness": null,
+        "names": [
+          "仇指南",
+          "迟丙子"
+        ]
+      },
+      {
+        "mask": 37,
+        "feasible": false,
+        "witness": null,
+        "names": [
+          "迟丙辰",
+          "仇指南",
+          "迟丙子"
+        ]
+      },
+      {
+        "mask": 38,
+        "feasible": false,
+        "witness": null,
+        "names": [
+          "宋代戊午",
+          "仇指南",
+          "迟丙子"
+        ]
+      },
+      {
+        "mask": 39,
+        "feasible": false,
+        "witness": null,
+        "names": [
+          "迟丙辰",
+          "宋代戊午",
+          "仇指南",
+          "迟丙子"
+        ]
+      },
+      {
+        "mask": 40,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "宋己未",
+          "迟丙子"
+        ]
+      },
+      {
+        "mask": 41,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "迟丙辰",
+          "宋己未",
+          "迟丙子"
+        ]
+      },
+      {
+        "mask": 42,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "宋代戊午",
+          "宋己未",
+          "迟丙子"
+        ]
+      },
+      {
+        "mask": 43,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "迟丙辰",
+          "宋代戊午",
+          "宋己未",
+          "迟丙子"
+        ]
+      },
+      {
+        "mask": 44,
+        "feasible": false,
+        "witness": null,
+        "names": [
+          "仇指南",
+          "宋己未",
+          "迟丙子"
+        ]
+      },
+      {
+        "mask": 45,
+        "feasible": false,
+        "witness": null,
+        "names": [
+          "迟丙辰",
+          "仇指南",
+          "宋己未",
+          "迟丙子"
+        ]
+      },
+      {
+        "mask": 46,
+        "feasible": false,
+        "witness": null,
+        "names": [
+          "宋代戊午",
+          "仇指南",
+          "宋己未",
+          "迟丙子"
+        ]
+      },
+      {
+        "mask": 47,
+        "feasible": false,
+        "witness": null,
+        "names": [
+          "迟丙辰",
+          "宋代戊午",
+          "仇指南",
+          "宋己未",
+          "迟丙子"
+        ]
+      },
+      {
+        "mask": 48,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "熊癸亥",
+          "迟丙子"
+        ]
+      },
+      {
+        "mask": 49,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "迟丙辰",
+          "熊癸亥",
+          "迟丙子"
+        ]
+      },
+      {
+        "mask": 50,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "宋代戊午",
+          "熊癸亥",
+          "迟丙子"
+        ]
+      },
+      {
+        "mask": 51,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "迟丙辰",
+          "宋代戊午",
+          "熊癸亥",
+          "迟丙子"
+        ]
+      },
+      {
+        "mask": 52,
+        "feasible": false,
+        "witness": null,
+        "names": [
+          "仇指南",
+          "熊癸亥",
+          "迟丙子"
+        ]
+      },
+      {
+        "mask": 53,
+        "feasible": false,
+        "witness": null,
+        "names": [
+          "迟丙辰",
+          "仇指南",
+          "熊癸亥",
+          "迟丙子"
+        ]
+      },
+      {
+        "mask": 54,
+        "feasible": false,
+        "witness": null,
+        "names": [
+          "宋代戊午",
+          "仇指南",
+          "熊癸亥",
+          "迟丙子"
+        ]
+      },
+      {
+        "mask": 55,
+        "feasible": false,
+        "witness": null,
+        "names": [
+          "迟丙辰",
+          "宋代戊午",
+          "仇指南",
+          "熊癸亥",
+          "迟丙子"
+        ]
+      },
+      {
+        "mask": 56,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "宋己未",
+          "熊癸亥",
+          "迟丙子"
+        ]
+      },
+      {
+        "mask": 57,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "迟丙辰",
+          "宋己未",
+          "熊癸亥",
+          "迟丙子"
+        ]
+      },
+      {
+        "mask": 58,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "宋代戊午",
+          "宋己未",
+          "熊癸亥",
+          "迟丙子"
+        ]
+      },
+      {
+        "mask": 59,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "迟丙辰",
+          "宋代戊午",
+          "宋己未",
+          "熊癸亥",
+          "迟丙子"
+        ]
+      },
+      {
+        "mask": 60,
+        "feasible": false,
+        "witness": null,
+        "names": [
+          "仇指南",
+          "宋己未",
+          "熊癸亥",
+          "迟丙子"
+        ]
+      },
+      {
+        "mask": 61,
+        "feasible": false,
+        "witness": null,
+        "names": [
+          "迟丙辰",
+          "仇指南",
+          "宋己未",
+          "熊癸亥",
+          "迟丙子"
+        ]
+      },
+      {
+        "mask": 62,
+        "feasible": false,
+        "witness": null,
+        "names": [
+          "宋代戊午",
+          "仇指南",
+          "宋己未",
+          "熊癸亥",
+          "迟丙子"
+        ]
+      },
+      {
+        "mask": 63,
+        "feasible": false,
+        "witness": null,
+        "names": [
+          "迟丙辰",
+          "宋代戊午",
+          "仇指南",
+          "宋己未",
+          "熊癸亥",
+          "迟丙子"
+        ]
+      }
+    ]
+  },
+  "variant": {
+    "subsets": 64,
+    "satisfiable": 64,
+    "unsatisfiable": 0,
+    "minimalConflicts": [],
+    "minimalDeletions": [
+      []
+    ],
+    "all": [
+      {
+        "mask": 0,
+        "feasible": true,
+        "witness": 298,
+        "names": []
+      },
+      {
+        "mask": 1,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "迟丙辰"
+        ]
+      },
+      {
+        "mask": 2,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "宋代戊午"
+        ]
+      },
+      {
+        "mask": 3,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "迟丙辰",
+          "宋代戊午"
+        ]
+      },
+      {
+        "mask": 4,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "仇粹言"
+        ]
+      },
+      {
+        "mask": 5,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "迟丙辰",
+          "仇粹言"
+        ]
+      },
+      {
+        "mask": 6,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "宋代戊午",
+          "仇粹言"
+        ]
+      },
+      {
+        "mask": 7,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "迟丙辰",
+          "宋代戊午",
+          "仇粹言"
+        ]
+      },
+      {
+        "mask": 8,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "宋己未"
+        ]
+      },
+      {
+        "mask": 9,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "迟丙辰",
+          "宋己未"
+        ]
+      },
+      {
+        "mask": 10,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "宋代戊午",
+          "宋己未"
+        ]
+      },
+      {
+        "mask": 11,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "迟丙辰",
+          "宋代戊午",
+          "宋己未"
+        ]
+      },
+      {
+        "mask": 12,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "仇粹言",
+          "宋己未"
+        ]
+      },
+      {
+        "mask": 13,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "迟丙辰",
+          "仇粹言",
+          "宋己未"
+        ]
+      },
+      {
+        "mask": 14,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "宋代戊午",
+          "仇粹言",
+          "宋己未"
+        ]
+      },
+      {
+        "mask": 15,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "迟丙辰",
+          "宋代戊午",
+          "仇粹言",
+          "宋己未"
+        ]
+      },
+      {
+        "mask": 16,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "熊癸亥"
+        ]
+      },
+      {
+        "mask": 17,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "迟丙辰",
+          "熊癸亥"
+        ]
+      },
+      {
+        "mask": 18,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "宋代戊午",
+          "熊癸亥"
+        ]
+      },
+      {
+        "mask": 19,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "迟丙辰",
+          "宋代戊午",
+          "熊癸亥"
+        ]
+      },
+      {
+        "mask": 20,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "仇粹言",
+          "熊癸亥"
+        ]
+      },
+      {
+        "mask": 21,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "迟丙辰",
+          "仇粹言",
+          "熊癸亥"
+        ]
+      },
+      {
+        "mask": 22,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "宋代戊午",
+          "仇粹言",
+          "熊癸亥"
+        ]
+      },
+      {
+        "mask": 23,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "迟丙辰",
+          "宋代戊午",
+          "仇粹言",
+          "熊癸亥"
+        ]
+      },
+      {
+        "mask": 24,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "宋己未",
+          "熊癸亥"
+        ]
+      },
+      {
+        "mask": 25,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "迟丙辰",
+          "宋己未",
+          "熊癸亥"
+        ]
+      },
+      {
+        "mask": 26,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "宋代戊午",
+          "宋己未",
+          "熊癸亥"
+        ]
+      },
+      {
+        "mask": 27,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "迟丙辰",
+          "宋代戊午",
+          "宋己未",
+          "熊癸亥"
+        ]
+      },
+      {
+        "mask": 28,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "仇粹言",
+          "宋己未",
+          "熊癸亥"
+        ]
+      },
+      {
+        "mask": 29,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "迟丙辰",
+          "仇粹言",
+          "宋己未",
+          "熊癸亥"
+        ]
+      },
+      {
+        "mask": 30,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "宋代戊午",
+          "仇粹言",
+          "宋己未",
+          "熊癸亥"
+        ]
+      },
+      {
+        "mask": 31,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "迟丙辰",
+          "宋代戊午",
+          "仇粹言",
+          "宋己未",
+          "熊癸亥"
+        ]
+      },
+      {
+        "mask": 32,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "迟丙子"
+        ]
+      },
+      {
+        "mask": 33,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "迟丙辰",
+          "迟丙子"
+        ]
+      },
+      {
+        "mask": 34,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "宋代戊午",
+          "迟丙子"
+        ]
+      },
+      {
+        "mask": 35,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "迟丙辰",
+          "宋代戊午",
+          "迟丙子"
+        ]
+      },
+      {
+        "mask": 36,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "仇粹言",
+          "迟丙子"
+        ]
+      },
+      {
+        "mask": 37,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "迟丙辰",
+          "仇粹言",
+          "迟丙子"
+        ]
+      },
+      {
+        "mask": 38,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "宋代戊午",
+          "仇粹言",
+          "迟丙子"
+        ]
+      },
+      {
+        "mask": 39,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "迟丙辰",
+          "宋代戊午",
+          "仇粹言",
+          "迟丙子"
+        ]
+      },
+      {
+        "mask": 40,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "宋己未",
+          "迟丙子"
+        ]
+      },
+      {
+        "mask": 41,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "迟丙辰",
+          "宋己未",
+          "迟丙子"
+        ]
+      },
+      {
+        "mask": 42,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "宋代戊午",
+          "宋己未",
+          "迟丙子"
+        ]
+      },
+      {
+        "mask": 43,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "迟丙辰",
+          "宋代戊午",
+          "宋己未",
+          "迟丙子"
+        ]
+      },
+      {
+        "mask": 44,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "仇粹言",
+          "宋己未",
+          "迟丙子"
+        ]
+      },
+      {
+        "mask": 45,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "迟丙辰",
+          "仇粹言",
+          "宋己未",
+          "迟丙子"
+        ]
+      },
+      {
+        "mask": 46,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "宋代戊午",
+          "仇粹言",
+          "宋己未",
+          "迟丙子"
+        ]
+      },
+      {
+        "mask": 47,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "迟丙辰",
+          "宋代戊午",
+          "仇粹言",
+          "宋己未",
+          "迟丙子"
+        ]
+      },
+      {
+        "mask": 48,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "熊癸亥",
+          "迟丙子"
+        ]
+      },
+      {
+        "mask": 49,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "迟丙辰",
+          "熊癸亥",
+          "迟丙子"
+        ]
+      },
+      {
+        "mask": 50,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "宋代戊午",
+          "熊癸亥",
+          "迟丙子"
+        ]
+      },
+      {
+        "mask": 51,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "迟丙辰",
+          "宋代戊午",
+          "熊癸亥",
+          "迟丙子"
+        ]
+      },
+      {
+        "mask": 52,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "仇粹言",
+          "熊癸亥",
+          "迟丙子"
+        ]
+      },
+      {
+        "mask": 53,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "迟丙辰",
+          "仇粹言",
+          "熊癸亥",
+          "迟丙子"
+        ]
+      },
+      {
+        "mask": 54,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "宋代戊午",
+          "仇粹言",
+          "熊癸亥",
+          "迟丙子"
+        ]
+      },
+      {
+        "mask": 55,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "迟丙辰",
+          "宋代戊午",
+          "仇粹言",
+          "熊癸亥",
+          "迟丙子"
+        ]
+      },
+      {
+        "mask": 56,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "宋己未",
+          "熊癸亥",
+          "迟丙子"
+        ]
+      },
+      {
+        "mask": 57,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "迟丙辰",
+          "宋己未",
+          "熊癸亥",
+          "迟丙子"
+        ]
+      },
+      {
+        "mask": 58,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "宋代戊午",
+          "宋己未",
+          "熊癸亥",
+          "迟丙子"
+        ]
+      },
+      {
+        "mask": 59,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "迟丙辰",
+          "宋代戊午",
+          "宋己未",
+          "熊癸亥",
+          "迟丙子"
+        ]
+      },
+      {
+        "mask": 60,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "仇粹言",
+          "宋己未",
+          "熊癸亥",
+          "迟丙子"
+        ]
+      },
+      {
+        "mask": 61,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "迟丙辰",
+          "仇粹言",
+          "宋己未",
+          "熊癸亥",
+          "迟丙子"
+        ]
+      },
+      {
+        "mask": 62,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "宋代戊午",
+          "仇粹言",
+          "宋己未",
+          "熊癸亥",
+          "迟丙子"
+        ]
+      },
+      {
+        "mask": 63,
+        "feasible": true,
+        "witness": 788,
+        "names": [
+          "迟丙辰",
+          "宋代戊午",
+          "仇粹言",
+          "宋己未",
+          "熊癸亥",
+          "迟丙子"
+        ]
+      }
+    ]
+  },
+  "paths": {
+    "starts": 64,
+    "orders": 720,
+    "paths": 46080,
+    "endpointClassesPerStart": 1,
+    "firstLevelClassesPerStart": 1,
+    "secondLevelClassesPerStart": 720,
+    "backtrackingCounterexamples": 64,
+    "twoStep": {
+      "firstThenSecond": [
+        2,
+        0
+      ],
+      "secondThenFirst": [
+        0,
+        2
+      ],
+      "note": "Entries are twice second-level integrals"
+    }
+  }
+}
