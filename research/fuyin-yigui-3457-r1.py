@@ -51,8 +51,10 @@ def main():
     # Only Yi and Gui produce a stem-vs-home overcoming relation.
     for stem in STEMS:
         rel = relation(stem, HOMES[stem])
-        if stem in ("乙", "癸"):
-            assert rel in ("a克b", "b克a"), (stem, HOMES[stem], rel)
+        if stem == "乙":
+            assert rel == "a克b", (stem, HOMES[stem], rel)
+        elif stem == "癸":
+            assert rel == "b克a", (stem, HOMES[stem], rel)
         else:
             assert rel not in ("a克b", "b克a"), (stem, HOMES[stem], rel)
 
@@ -72,6 +74,12 @@ def main():
     }
 
     # The directed map preserves 子卯 mutual punishment and the two triads.
+    # Distinguish the no-overcoming 丁卯 control from the overcoming 乙卯 case:
+    # 丁卯 begins 卯子 and cuts the mutual-punishment loop by冲午;
+    # 乙卯 begins at the overcoming place 辰, then returns to day-branch 卯,
+    # so its cited six-Yi sequence ends at the first punishment target 子.
+    assert ("卯", "子", "午") == ("卯", PUNISH["卯"], OPPOSITE["子"])
+    assert expected_yi["乙卯"] == ("辰", "卯", "子")
     assert PUNISH["子"] == "卯" and PUNISH["卯"] == "子"
     assert [PUNISH[x] for x in "寅巳申"] == list("巳申寅")
     assert [PUNISH[x] for x in "丑戌未"] == list("戌未丑")
