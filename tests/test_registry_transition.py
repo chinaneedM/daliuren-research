@@ -93,6 +93,8 @@ class TransitionTests(unittest.TestCase):
         anchor = self.commit()
         self.delta(m, 'w1')
         penultimate_tip = m['chain_tip']
+        m['chain_tip'] = 'f' * 64
+        self.write(REGISTRY, enc(m))
         introduced = self.commit()
         bad = dict(previous_chain='f' * 64, updated_on='2026-01-02',
                    entries=[], external_witnesses=[dict(self.reg['external_witnesses'][0], id='w2')],
