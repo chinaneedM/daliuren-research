@@ -59,6 +59,21 @@ class TransitionTests(unittest.TestCase):
     def test_mixed_migration(self):
         self.manifest();self.write('study/new.md',b'new');h=self.commit()
         with self.assertRaisesRegex(ValueError,'isolated'):transition(self.root,self.old,h)
+    def test_repair_historical_cumulative_snapshot_counts(self):
+        m = self.manifest()
+        self.delta(m, 'w2')
+        m['snapshot']['source_count'] = 1
+        m['snapshot']['witness_count'] = 2
+        self.write(REGISTRY, enc(m))
+        old = self.commit()
+        m['snapshot']['source_count'] = 1
+        m['snapshot']['witness_count'] = 1
+        self.write(REGISTRY, enc(m))
+        new = self.commit()
+        result = transition(self.root, old, new)
+        self.assertEqual(result['kind'], 'UNCHANGED')
+        self.assertEqual(result['result'], 'PASS')
+
     def test_append(self):
         m=self.manifest();h=self.commit();self.delta(m);new=self.commit();self.assertEqual(transition(self.root,h,new)['appended_deltas'],1)
         if shutil.which('node'):self.assertEqual(audit(self.root,new)['witness_count'],2)
