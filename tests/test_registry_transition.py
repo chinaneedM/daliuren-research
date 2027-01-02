@@ -143,6 +143,8 @@ class TransitionTests(unittest.TestCase):
         self.assertEqual(result['result'], 'PASS')
         self.assertEqual(result['historical_repair']['kind'], 'REPAIRED_TERMINAL_DELTA_CHAIN')
         self.assertEqual(result['historical_repair']['preserved_prior_deltas'], 1)
+        self.assertTrue(result['historical_repair']['original_terminal_preserved'])
+        self.assertEqual(result['historical_repair']['original_terminal_delta'], bad_ref['sha256'])
 
     def manifest_at(self, head):
         raw = self.git('show', f'{head}:{REGISTRY}')
