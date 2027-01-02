@@ -76,7 +76,7 @@ def _terminal_repair(repo, git, old_head, new_head, old_error):
     _, proof_raw = _git_blob(git, new_head, REPAIR_PROOF)
     proof = parse(proof_raw)
     required = {
-        'schema', 'anchor_head', 'broken_manifest_blob', 'broken_manifest_chain_tip',
+        'schema', 'anchor_head', 'broken_head', 'broken_manifest_blob', 'broken_manifest_chain_tip',
         'anchor_chain_tip', 'prefix_delta_count', 'total_delta_count',
         'penultimate_delta_sha256', 'penultimate_expected_chain_tip',
         'old_terminal_sha256', 'old_terminal_bytes', 'old_terminal_previous_chain',
@@ -86,10 +86,11 @@ def _terminal_repair(repo, git, old_head, new_head, old_error):
     }
     if not isinstance(proof, dict) or set(proof) != required or proof['schema'] != 'DALIUREN-REGISTRY-TERMINAL-REPAIR-R1':
         raise ValueError('invalid terminal repair proof')
-    for ancestor in (proof['anchor_head'], old_head):
+    for ancestor in (proof['anchor_head'], proof['broken_head'], old_head):
         git('merge-base', '--is-ancestor', ancestor, new_head)
-    git('merge-base', '--is-ancestor', proof['anchor_head'], old_head)
-    old_manifest_blob, old_manifest_raw = _git_blob(git, old_head, REGISTRY)
+    git('merge-base', '--is-ancestor', proof['anchor_head'], proof['broken_head'])
+    git('merge-base', '--is-ancestor', proof['broken_head'], old_head)
+    old_manifest_blob, old_manifest_raw = _git_blob(git, proof['broken_head'], REGISTRY)
     if old_manifest_blob != proof['broken_manifest_blob']:
         raise ValueError('broken manifest blob does not match proof')
     old_manifest = parse(old_manifest_raw)
@@ -147,7 +148,7 @@ def _terminal_repair(repo, git, old_head, new_head, old_error):
         raise ValueError('old terminal mismatch evidence differs')
     if new_tip != proof['new_chain_tip']:
         raise ValueError('corrected chain tip does not recompute')
-    return dict(schema='DALIUREN-REGISTRY-TRANSITION-R1', old_head=old_head, head=new_head,
+    return dict(schema='DALIUREN-REGISTRY-TRANSITION-R1', old_head=old_head, broken_head=proof['broken_head'], head=new_head,
                 tree=git('rev-parse', new_head+'^{tree}').decode().strip(),
                 kind='REPAIRED_TERMINAL_DELTA_CHAIN', appended_deltas=0,
                 source_count=len(new_reg['entries']), witness_count=len(new_reg['external_witnesses']),
@@ -161,7 +162,17 @@ def transition(repo, old_head, new_head):
     try:
         old, old_raw, old_reg, old_bind = load_pinned(git, old_head)
     except ValueError as exc:
-        return _terminal_repair(repo, git, old_head, new_head, exc)
+        repair_result = _terminal_repair(repo, git, old_head, new_head, exc)
+        return repair_result
+    # If an explicit repair proof exists at the new endpoint, validate the
+    # historical broken commit even though the adjacent base is already repaired.
+    try:
+        _proof_blob, _proof_raw = _git_blob(git, new_head, REPAIR_PROOF)
+    except ValueError:
+        _proof_raw = None
+    repair_result = None
+    if _proof_raw is not None:
+        repair_result = _terminal_repair(repo, git, old_head, new_head, ValueError('delta chain'))
     new, new_raw, new_reg, new_bind = load_pinned(git, new_head)
     if old is None and new is None:
         # Legacy corrections were permitted; do not imply their history is journaled.
@@ -201,10 +212,13 @@ def transition(repo, old_head, new_head):
             raise ValueError('prior object binding changed')
         added = len(new['deltas']) - len(old['deltas'])
         kind = 'APPEND' if added else 'UNCHANGED'
-    return dict(schema='DALIUREN-REGISTRY-TRANSITION-R1', old_head=old_head, head=new_head,
-                tree=git('rev-parse', new_head+'^{tree}').decode().strip(),
-                kind=kind, appended_deltas=added, source_count=len(new_reg['entries']),
-                witness_count=len(new_reg['external_witnesses']), result='PASS', scope='ENDPOINTS_ONLY')
+    result = dict(schema='DALIUREN-REGISTRY-TRANSITION-R1', old_head=old_head, head=new_head,
+                  tree=git('rev-parse', new_head+'^{tree}').decode().strip(),
+                  kind=kind, appended_deltas=added, source_count=len(new_reg['entries']),
+                  witness_count=len(new_reg['external_witnesses']), result='PASS', scope='ENDPOINTS_ONLY')
+    if repair_result is not None:
+        result['historical_repair'] = repair_result
+    return result
 
 
 if __name__ == '__main__':
