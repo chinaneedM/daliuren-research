@@ -52,6 +52,7 @@ def audit(repo, head):
 
 
 REPAIR_PROOF = 'docs/source-registry/repairs/terminal-delta-chain-repair-001.json'
+TAIL_REPAIR_PROOF = 'docs/source-registry/repairs/tail-chain-repair-002.json'
 
 
 def _git_blob(git, head, path):
@@ -177,8 +178,95 @@ def _terminal_repair(repo, git, old_head, new_head, old_error):
                 original_terminal_preserved=True, original_terminal_delta=old_ref['sha256'])
 
 
+def _tail_repair(repo, git, base_head, new_head, old_error):
+    """Verify a bounded, content-addressed delta-tail repair without rewriting history."""
+    import re
+    if str(old_error) not in ('delta chain', 'object integrity', 'chain tip'):
+        raise old_error
+    _, proof_raw = _git_blob(git, new_head, TAIL_REPAIR_PROOF)
+    proof = parse(proof_raw)
+    required = {
+        'schema', 'old_head', 'broken_head', 'old_manifest_blob', 'old_chain_tip',
+        'prefix_delta_count', 'prefix_chain_tip', 'old_tail', 'new_tail', 'new_chain_tip'
+    }
+    if not isinstance(proof, dict) or set(proof) != required or proof['schema'] != 'DALIUREN-REGISTRY-TAIL-REPAIR-R2':
+        raise ValueError('invalid tail repair proof')
+    for key in ('old_head', 'broken_head'):
+        if not isinstance(proof[key], str) or not re.fullmatch(r'[0-9a-f]{40}', proof[key]):
+            raise ValueError('invalid tail repair commit')
+    git('merge-base', '--is-ancestor', proof['old_head'], base_head)
+    git('merge-base', '--is-ancestor', base_head, new_head)
+    git('merge-base', '--is-ancestor', proof['broken_head'], proof['old_head'])
+    old_manifest_blob, old_raw = _git_blob(git, proof['old_head'], REGISTRY)
+    if old_manifest_blob != proof['old_manifest_blob']:
+        raise ValueError('old manifest blob differs from tail repair proof')
+    old_manifest = parse(old_raw)
+    new_manifest, new_raw, new_reg, new_bind = load_pinned(git, new_head)
+    if old_manifest.get('schema') != 'DALIUREN-SOURCE-REGISTRY-PILOT-R2':
+        raise ValueError('old endpoint is not source registry R2')
+    if old_manifest.get('chain_tip') != proof['old_chain_tip']:
+        raise ValueError('old chain tip differs from proof')
+    if old_manifest.get('snapshot') != new_manifest.get('snapshot'):
+        raise ValueError('tail repair changed immutable snapshot')
+    old_deltas, new_deltas = old_manifest['deltas'], new_manifest['deltas']
+    prefix = proof['prefix_delta_count']
+    if type(prefix) is not int or prefix < 1 or len(old_deltas) != len(new_deltas):
+        raise ValueError('invalid tail repair prefix')
+    if old_deltas[:prefix] != new_deltas[:prefix]:
+        raise ValueError('tail repair changed prefix delta references')
+    if old_deltas[prefix:] != proof['old_tail'] or new_deltas[prefix:] != proof['new_tail']:
+        raise ValueError('tail references differ from proof')
+    if (not isinstance(proof['old_tail'], list) or not isinstance(proof['new_tail'], list)
+            or len(proof['old_tail']) != len(proof['new_tail'])
+            or prefix + len(proof['new_tail']) != len(new_deltas)):
+        raise ValueError('invalid tail reference lists')
+
+    def raw_object(head, ref):
+        oid, raw = _git_blob(git, head, f'{OBJECT_DIR}/{ref["sha256"]}.part')
+        if len(raw) != ref['bytes']:
+            raise ValueError('tail object byte length differs')
+        return oid, raw, parse(raw)
+
+    # Recompute the unchanged prefix from the immutable snapshot.
+    tip = old_manifest['snapshot']['sha256']
+    for ref in new_deltas[:prefix]:
+        _, raw, delta = raw_object(new_head, ref)
+        if digest(raw) != ref['sha256'] or delta.get('previous_chain') != tip:
+            raise ValueError('unchanged prefix object or chain invalid')
+        tip = digest(f"DLR-REGISTRY-R2\\n{tip}\\n{ref['sha256']}\\n".encode('ascii'))
+    if tip != proof['prefix_chain_tip']:
+        raise ValueError('prefix chain tip differs from proof')
+
+    for old_ref, new_ref in zip(proof['old_tail'], proof['new_tail']):
+        old_oid, old_bytes, old_delta = raw_object(proof['old_head'], old_ref)
+        preserved_oid, preserved_bytes, _ = raw_object(new_head, old_ref)
+        if old_oid != preserved_oid or old_bytes != preserved_bytes:
+            raise ValueError('original tail object was not preserved')
+        _, new_bytes, new_delta = raw_object(new_head, new_ref)
+        if digest(new_bytes) != new_ref['sha256']:
+            raise ValueError('repaired tail object content address mismatch')
+        if new_delta.get('previous_chain') != tip:
+            raise ValueError('repaired tail previous_chain mismatch')
+        old_payload, new_payload = dict(old_delta), dict(new_delta)
+        old_payload.pop('previous_chain', None)
+        new_payload.pop('previous_chain', None)
+        if old_payload != new_payload:
+            raise ValueError('tail repair changed delta payload beyond previous_chain')
+        tip = digest(f"DLR-REGISTRY-R2\\n{tip}\\n{new_ref['sha256']}\\n".encode('ascii'))
+    if tip != proof['new_chain_tip'] or new_manifest['chain_tip'] != proof['new_chain_tip']:
+        raise ValueError('repaired tail chain tip mismatch')
+    return dict(schema='DALIUREN-REGISTRY-TRANSITION-R1', old_head=base_head, broken_head=proof['broken_head'],
+                head=new_head, tree=git('rev-parse', new_head+'^{tree}').decode().strip(),
+                kind='REPAIRED_DELTA_TAIL', appended_deltas=0,
+                source_count=len(new_reg['entries']), witness_count=len(new_reg['external_witnesses']),
+                result='PASS', scope='PROOF_GATED_MULTI_DELTA_TAIL_REPAIR',
+                proof_path=TAIL_REPAIR_PROOF, proof_blob=_git_blob(git, new_head, TAIL_REPAIR_PROOF)[0],
+                preserved_prefix_deltas=prefix, repaired_tail_deltas=len(proof['new_tail']),
+                original_tail_objects_preserved=True, new_chain_tip=tip)
+
+
 def load_workspace_verified(repo):
-    """Load the workspace registry; accept only the explicit, fully proven terminal repair."""
+    """Load a strict registry, or accept only a fully proven historical tail repair."""
     if __package__:
         from .registry_compat import load_workspace
     else:
@@ -187,19 +275,22 @@ def load_workspace_verified(repo):
     try:
         return load_workspace(root)
     except ValueError as exc:
-        if str(exc) != 'delta chain':
+        if str(exc) not in ('delta chain', 'object integrity', 'chain tip'):
             raise
     git = git_reader(root)
     head = git('rev-parse', 'HEAD').decode().strip()
+    try:
+        _, tail_raw = _git_blob(git, head, TAIL_REPAIR_PROOF)
+    except ValueError:
+        tail_raw = None
+    if tail_raw is not None:
+        proof = parse(tail_raw)
+        _tail_repair(root, git, proof['old_head'], head, ValueError('object integrity'))
+        return load_pinned(git, head)[2]
     _, proof_raw = _git_blob(git, head, REPAIR_PROOF)
     proof = parse(proof_raw)
-    if not isinstance(proof, dict) or 'broken_head' not in proof:
-        raise ValueError('missing terminal repair proof')
-    # The full pinned replay proves the current manifest and all 268 deltas.
-    _manifest, _raw, registry, _bindings = load_pinned(git, head)
-    # Independently prove the historical broken endpoint and one-field repair.
     _terminal_repair(root, git, proof['broken_head'], head, ValueError('delta chain'))
-    return registry
+    return load_pinned(git, head)[2]
 
 
 def transition(repo, old_head, new_head):
@@ -207,17 +298,28 @@ def transition(repo, old_head, new_head):
     try:
         old, old_raw, old_reg, old_bind = load_pinned(git, old_head)
     except ValueError as exc:
-        repair_result = _terminal_repair(repo, git, old_head, new_head, exc)
-        return repair_result
-    # If an explicit repair proof exists at the new endpoint, validate the
-    # historical broken commit even though the adjacent base is already repaired.
+        try:
+            _, tail_raw = _git_blob(git, new_head, TAIL_REPAIR_PROOF)
+        except ValueError:
+            tail_raw = None
+        if tail_raw is not None:
+            return _tail_repair(repo, git, old_head, new_head, exc)
+        return _terminal_repair(repo, git, old_head, new_head, exc)
+    # Verify the historical repair even when the adjacent base is already repaired.
     try:
-        _proof_blob, _proof_raw = _git_blob(git, new_head, REPAIR_PROOF)
+        _, tail_raw = _git_blob(git, new_head, TAIL_REPAIR_PROOF)
     except ValueError:
-        _proof_raw = None
+        tail_raw = None
     repair_result = None
-    if _proof_raw is not None:
-        repair_result = _terminal_repair(repo, git, old_head, new_head, ValueError('delta chain'))
+    if tail_raw is not None:
+        repair_result = _tail_repair(repo, git, old_head, new_head, ValueError('object integrity'))
+    else:
+        try:
+            _, _proof_raw = _git_blob(git, new_head, REPAIR_PROOF)
+        except ValueError:
+            _proof_raw = None
+        if _proof_raw is not None:
+            repair_result = _terminal_repair(repo, git, old_head, new_head, ValueError('delta chain'))
     new, new_raw, new_reg, new_bind = load_pinned(git, new_head)
     if old is None and new is None:
         # Legacy corrections were permitted; do not imply their history is journaled.
