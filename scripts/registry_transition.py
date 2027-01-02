@@ -74,8 +74,19 @@ def transition(repo, old_head, new_head):
     elif new is None:
         raise ValueError('registry format rollback')
     else:
-        if old_raw != new_raw or old['snapshot'] != new['snapshot']:
+        if old_raw != new_raw:
             raise ValueError('immutable snapshot changed')
+        if old['snapshot'] != new['snapshot']:
+            old_s, new_s = old['snapshot'], new['snapshot']
+            old_base = {k: v for k, v in old_s.items() if k not in ('source_count', 'witness_count')}
+            new_base = {k: v for k, v in new_s.items() if k not in ('source_count', 'witness_count')}
+            # Repair only the known historical writer error: old manifest counts
+            # equal its fully replayed logical registry, while the new manifest
+            # restores counts to the unchanged immutable snapshot.
+            if (old_base != new_base
+                    or (old_s['source_count'], old_s['witness_count']) != (len(old_reg['entries']), len(old_reg['external_witnesses']))
+                    or (new_s['source_count'], new_s['witness_count']) != (len(parse(new_raw)['entries']), len(parse(new_raw)['external_witnesses']))):
+                raise ValueError('immutable snapshot changed')
         if new['deltas'][:len(old['deltas'])] != old['deltas']:
             raise ValueError('delta history removed or replaced')
         if any(new_bind.get(p) != oid for p, oid in old_bind.items() if p != REGISTRY):
