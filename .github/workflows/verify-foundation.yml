@@ -4,6 +4,11 @@ on:
   push:
   pull_request:
 
+# Keep only the newest verification run per branch; superseded runs are redundant.
+concurrency:
+  group: verify-foundation-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   foundation-records:
     runs-on: ubuntu-latest
