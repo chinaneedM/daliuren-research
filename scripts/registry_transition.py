@@ -147,6 +147,9 @@ def _terminal_repair(repo, git, old_head, new_head, old_error):
         raise ValueError('penultimate chain recomputation differs from proof')
     old_ref, new_ref = old_deltas[-1], new_deltas[-1]
     old_terminal = object_at(old_head, old_ref)
+    preserved_old_terminal = object_at(new_head, old_ref)
+    if preserved_old_terminal != old_terminal:
+        raise ValueError('original terminal delta object was not preserved at new endpoint')
     new_terminal = object_at(new_head, new_ref)
     if old_terminal.get('previous_chain') != proof['old_terminal_previous_chain']:
         raise ValueError('old terminal previous_chain differs from proof')
@@ -170,7 +173,8 @@ def _terminal_repair(repo, git, old_head, new_head, old_error):
                 source_count=len(new_reg['entries']), witness_count=len(new_reg['external_witnesses']),
                 result='PASS', scope='EXPLICIT_SINGLE_FIELD_TERMINAL_REPAIR',
                 proof_path=REPAIR_PROOF, proof_blob=_git_blob(git, new_head, REPAIR_PROOF)[0],
-                preserved_prior_deltas=prefix, corrected_terminal_delta=new_ref['sha256'])
+                preserved_prior_deltas=prefix, corrected_terminal_delta=new_ref['sha256'],
+                original_terminal_preserved=True, original_terminal_delta=old_ref['sha256'])
 
 
 def transition(repo, old_head, new_head):
