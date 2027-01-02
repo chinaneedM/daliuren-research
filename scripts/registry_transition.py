@@ -177,6 +177,28 @@ def _terminal_repair(repo, git, old_head, new_head, old_error):
                 original_terminal_preserved=True, original_terminal_delta=old_ref['sha256'])
 
 
+def load_workspace_verified(repo):
+    """Load the workspace registry; accept only the explicit, fully proven terminal repair."""
+    from .registry_compat import load_workspace
+    root = Path(repo).resolve()
+    try:
+        return load_workspace(root)
+    except ValueError as exc:
+        if str(exc) != 'delta chain':
+            raise
+    git = git_reader(root)
+    head = git('rev-parse', 'HEAD').decode().strip()
+    _, proof_raw = _git_blob(git, head, REPAIR_PROOF)
+    proof = parse(proof_raw)
+    if not isinstance(proof, dict) or 'broken_head' not in proof:
+        raise ValueError('missing terminal repair proof')
+    # The full pinned replay proves the current manifest and all 268 deltas.
+    _manifest, _raw, registry, _bindings = load_pinned(git, head)
+    # Independently prove the historical broken endpoint and one-field repair.
+    _terminal_repair(root, git, proof['broken_head'], head, ValueError('delta chain'))
+    return registry
+
+
 def transition(repo, old_head, new_head):
     git = git_reader(repo)
     try:
