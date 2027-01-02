@@ -67,10 +67,15 @@ LOC 2012402528为另一件实体：明蓝格抄本、六十册六函，开端缺
 - 《明史》卷98：https://zh.wikisource.org/zh-hans/明史/卷98。
 - 《千顷堂书目》卷13：https://ctext.org/wiki.pl?chapter=579466&if=en&remap=gb。
 - 《也是翁藏书目录》卷6：https://www.shidianguji.com/book/NA05249/chapter/1kyal0gz3yomb。
-- 《读书敏求记》卷三：https://www.shidianguji.com/book/NA05249/chapter/1kyal0gz3yomb。
+- 《读书敏求记》卷三：https://www.shidianguji.com/zh/book/CADAL01020655/chapter/1kzup51bfi78i。
 - 国家珍贵古籍名录08440：https://www.nlc.cn/migrated/pcab.nlc.cn/gjml/gjzggj/201412/U020141217513656781431.pdf#page=144。
 - 2014《壬奇要略》套书ISBN及目录：https://www.sanmin.com.tw/product/index/004427565。
 - 2014 CiNii单册目录：https://ci.nii.ac.jp/ncid/BB1761445X。
 - 2020华龄版书目：https://www.yuntaigo.com/book.action?recordid=bG9raG5rZmM5Nzg3NTE2OTE1MzYz。
 - 2019《重刊术藏》目录：https://homeinmists.ilotus.org/docs/TaoitArtCanon.htm。
 - 2014论坛“作者佚名”整理说明：https://www.shuge.org/meet/topic/21241。
+
+
+## 八、《也是翁藏书目录》与《读书敏求记》两处书目文本的来源校正
+
+本轮对读发现，上述两条不是同一网页或同一书名：《也是翁藏书目录》卷六（识典编号NA05249）与《读书敏求记》卷三（CADAL01020655）是钱曾名下两种不同书目文本，均出现“壬课纂义十二卷”及夷山老叟得无伪子之传、撮辑十二册的记载。先前来源列表把《读书敏求记》链接误指向《也是翁藏书目录》页面，现已更正为CADAL01020655卷三。两处记载可视为同一书目作者/编纂传统下的平行文本，不应夸大为两位独立作者的独立证言；但它们确实分别出现在两种不同书目作品中。研究时须继续核对两本的版本、传抄关系及文本异文，不能简单按重复网页去重。
