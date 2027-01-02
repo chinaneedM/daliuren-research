@@ -1,0 +1,64 @@
+{
+  "previous_chain": "cd79c471aebc8bdd496d3df78450e954dc60c8176ce7ee47ef3d00157302d19e",
+  "updated_on": "2027-01-02",
+  "entries": [
+    {
+      "id": "DLR-SRC-0933",
+      "work_title": "Tohoku University Library FAQ：OPAC、古典籍资料与特藏阅览说明",
+      "author_attribution": "日本东北大学附属图书馆官方FAQ",
+      "user_holds_physical": false,
+      "user_edition": "NOT_REPORTED",
+      "source_class": "MODERN_SCHOLARLY_RESEARCH",
+      "online_location": "https://www.library.tohoku.ac.jp/guide/faq.html",
+      "digital_status": "ONLINE_TEXT_TARGETED_READ",
+      "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
+      "full_text_stored": false,
+      "notes": "SESSION-3546：官方FAQ说明古典籍、研究室资料、个人文库可能因未完成数据输入而无法在OPAC检索；未检出时应向Reference Service咨询。馆藏详情页的配架地点与索书号用于定位；禁带出只表示不可外借，多数仍可阅览，珍本/准珍本按特别规则阅览。"
+    },
+    {
+      "id": "DLR-SRC-0934",
+      "work_title": "Tohoku University Main Library：For Visitor及Overseas ILL说明",
+      "author_attribution": "日本东北大学附属图书馆官方访客服务说明",
+      "user_holds_physical": false,
+      "user_edition": "NOT_REPORTED",
+      "source_class": "MODERN_SCHOLARLY_RESEARCH",
+      "online_location": "https://www.library.tohoku.ac.jp/main_en/gakugai/gakugai.html",
+      "digital_status": "ONLINE_TEXT_TARGETED_READ",
+      "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
+      "full_text_stored": false,
+      "notes": "SESSION-3546：普通访客可登记入馆浏览；特藏不能外借；资料位置字段非LIB-开头可能不可用；经典资料应联系Rare Books Section。海外馆际互借/复制由海外图书馆及ILL工作人员办理，馆方不接受个人直接申请。"
+    }
+  ],
+  "external_witnesses": [
+    {
+      "id": "DLR-WIT-8135",
+      "related_source": "DLR-SRC-0933",
+      "url": "https://www.library.tohoku.ac.jp/guide/faq.html",
+      "provider": "Tohoku University Library官方FAQ",
+      "evidence_grade": "ONLINE_TEXT_TARGETED_READ",
+      "accessed_date": "2027-01-02",
+      "facts_checked": [
+        "L66–68：古典籍、研究室资料、个人文库等可能尚未输入OPAC；检索不到应向Reference Service咨询。",
+        "L70–79：馆藏详情的配架地点与索书号可定位资料；禁带出不等于不可阅览，珍本/准珍本有不同规则。"
+      ],
+      "limits": "一般FAQ；不证明目标NCID当前OPAC状态或具体call number，也不证明该册已被归为rare book。",
+      "rights": "仅存定位与必要摘要，不转载页面全文。"
+    },
+    {
+      "id": "DLR-WIT-8136",
+      "related_source": "DLR-SRC-0934",
+      "url": "https://www.library.tohoku.ac.jp/main_en/gakugai/gakugai.html",
+      "provider": "Tohoku University Main Library官方访客及海外ILL说明",
+      "evidence_grade": "ONLINE_TEXT_TARGETED_READ",
+      "accessed_date": "2027-01-02",
+      "facts_checked": [
+        "L21–29、41–53：校外访客可登记入馆；特藏不外借；目录位置非LIB-开头可能不可用；可通过Online Reference Form/email等咨询。",
+        "L85–90：经典资料使用问题应联系Rare Books Section。",
+        "L110–125：海外馆际互借/复制申请面向海外图书馆及ILL工作人员，不接受个人直接申请。"
+      ],
+      "limits": "一般服务规则；须由馆方确认目标资料具体状态、特藏分类、可用载体及阅览条件。",
+      "rights": "仅存定位与必要摘要，不转载页面全文。"
+    }
+  ],
+  "corrections": []
+}

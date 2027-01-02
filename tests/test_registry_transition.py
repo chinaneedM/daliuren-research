@@ -6,7 +6,7 @@ import unittest
 from unittest.mock import patch
 from pathlib import Path
 from scripts.registry_compat import REGISTRY, OBJECT_DIR, SOURCE, WITNESS, SCHEMA, digest
-from scripts.registry_transition import audit, transition, load_workspace_verified
+from scripts.registry_transition import audit, transition, load_workspace_verified, TAIL_REPAIR_PROOF
 from scripts import registry_consumer_audit
 
 
@@ -147,6 +147,68 @@ class TransitionTests(unittest.TestCase):
         self.assertEqual(result['historical_repair']['original_terminal_delta'], bad_ref['sha256'])
         workspace_registry = load_workspace_verified(self.root)
         self.assertEqual(len(workspace_registry['external_witnesses']), 3)
+
+    def test_proof_gated_multi_delta_tail_repair(self):
+        from scripts.registry_transition import TAIL_REPAIR_PROOF
+        import re
+        m = self.manifest()
+        self.commit()
+        self.delta(m, 'prefix-witness')
+        prefix_tip = m['chain_tip']
+        bad1 = dict(previous_chain='f' * 64, updated_on='2026-01-02',
+                    entries=[], external_witnesses=[dict(self.reg['external_witnesses'][0], id='tail-w1')],
+                    corrections=[])
+        raw1 = enc(bad1)
+        wrong_ref1 = dict(sha256='f' * 64, bytes=len(raw1))
+        self.write(f'{OBJECT_DIR}/{wrong_ref1["sha256"]}.part', raw1)
+        bad_tip = digest(f"DLR-REGISTRY-R2\\n{'f' * 64}\\n{wrong_ref1['sha256']}\\n".encode())
+        bad2 = dict(previous_chain=bad_tip, updated_on='2026-01-03',
+                    entries=[], external_witnesses=[dict(self.reg['external_witnesses'][0], id='tail-w2')],
+                    corrections=[])
+        raw2 = enc(bad2)
+        old_ref2 = self.put(raw2)
+        m['deltas'].extend([wrong_ref1, old_ref2])
+        m['chain_tip'] = digest(f"DLR-REGISTRY-R2\\n{bad_tip}\\n{old_ref2['sha256']}\\n".encode())
+        self.write(REGISTRY, enc(m))
+        old_chain_tip = m['chain_tip']
+        old_head = self.commit()
+        tree_line = self.git('ls-tree', '-z', old_head, '--', REGISTRY)
+        match = re.fullmatch(rb'100644 blob ([0-9a-f]{40})\\t([^\\x00]+)\\x00', tree_line)
+        self.assertIsNotNone(match)
+        old_manifest_blob = match[1].decode()
+
+        corrected1 = raw1.replace(('f' * 64).encode(), prefix_tip.encode(), 1)
+        new_ref1 = self.put(corrected1)
+        next_tip = digest(f"DLR-REGISTRY-R2\\n{prefix_tip}\\n{new_ref1['sha256']}\\n".encode())
+        corrected2 = raw2.replace(bad_tip.encode(), next_tip.encode(), 1)
+        new_ref2 = self.put(corrected2)
+        m['deltas'][-2:] = [new_ref1, new_ref2]
+        m['chain_tip'] = digest(f"DLR-REGISTRY-R2\\n{next_tip}\\n{new_ref2['sha256']}\\n".encode())
+        self.write(REGISTRY, enc(m))
+        proof = {
+            'schema': 'DALIUREN-REGISTRY-TAIL-REPAIR-R2',
+            'old_head': old_head,
+            'broken_head': old_head,
+            'old_manifest_blob': old_manifest_blob,
+            'old_chain_tip': old_chain_tip,
+            'prefix_delta_count': 1,
+            'prefix_chain_tip': prefix_tip,
+            'old_tail': [wrong_ref1, old_ref2],
+            'new_tail': [new_ref1, new_ref2],
+            'new_chain_tip': m['chain_tip']
+        }
+        self.write(TAIL_REPAIR_PROOF, enc(proof))
+        repaired = self.commit()
+        new = self.commit()
+        result = transition(self.root, repaired, new)
+        self.assertEqual(result['kind'], 'UNCHANGED')
+        self.assertEqual(result['result'], 'PASS')
+        self.assertEqual(result['historical_repair']['kind'], 'REPAIRED_DELTA_TAIL')
+        self.assertEqual(result['historical_repair']['preserved_prefix_deltas'], 1)
+        self.assertEqual(result['historical_repair']['repaired_tail_deltas'], 2)
+        self.assertTrue(result['historical_repair']['original_tail_objects_preserved'])
+        workspace = load_workspace_verified(self.root)
+        self.assertEqual(len(workspace['external_witnesses']), 4)
 
     def manifest_at(self, head):
         raw = self.git('show', f'{head}:{REGISTRY}')
