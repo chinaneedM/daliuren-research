@@ -87,6 +87,61 @@ class TransitionTests(unittest.TestCase):
         self.manifest();h=self.commit();self.manifest(self.raw+b' ');new=self.commit()
         with self.assertRaisesRegex(ValueError,'snapshot'):transition(self.root,h,new)
 
+    def test_proof_gated_terminal_delta_chain_repair(self):
+        from scripts.registry_transition import REPAIR_PROOF
+        m = self.manifest()
+        anchor = self.commit()
+        self.delta(m, 'w1')
+        penultimate_tip = m['chain_tip']
+        bad = dict(previous_chain='f' * 64, updated_on='2026-01-02',
+                   entries=[], external_witnesses=[dict(self.reg['external_witnesses'][0], id='w2')],
+                   corrections=[])
+        bad_ref = self.put(enc(bad))
+        m['deltas'].append(bad_ref)
+        m['chain_tip'] = '0' * 64
+        self.write(REGISTRY, enc(m))
+        old = self.commit()
+        broken_blob = self.git('ls-tree', '-z', old, '--', REGISTRY)
+        import re, hashlib
+        match = re.fullmatch(rb'100644 blob ([0-9a-f]{40})\\t([^\\x00]+)\\x00', broken_blob)
+        self.assertIsNotNone(match)
+        corrected = dict(bad, previous_chain=penultimate_tip)
+        corrected_ref = self.put(enc(corrected))
+        m['deltas'][-1] = corrected_ref
+        m['chain_tip'] = digest(f"DLR-REGISTRY-R2\\n{penultimate_tip}\\n{corrected_ref['sha256']}\\n".encode())
+        self.write(REGISTRY, enc(m))
+        proof = {
+            'schema': 'DALIUREN-REGISTRY-TERMINAL-REPAIR-R1',
+            'anchor_head': anchor,
+            'broken_manifest_blob': match[1].decode(),
+            'broken_manifest_chain_tip': '0' * 64,
+            'anchor_chain_tip': self.manifest_at(anchor)['chain_tip'],
+            'prefix_delta_count': 1,
+            'total_delta_count': 2,
+            'penultimate_delta_sha256': m['deltas'][0]['sha256'],
+            'penultimate_expected_chain_tip': penultimate_tip,
+            'old_terminal_sha256': bad_ref['sha256'],
+            'old_terminal_bytes': bad_ref['bytes'],
+            'old_terminal_previous_chain': 'f' * 64,
+            'old_terminal_replayed_tip': digest(f"DLR-REGISTRY-R2\\n{'f' * 64}\\n{bad_ref['sha256']}\\n".encode()),
+            'new_terminal_sha256': corrected_ref['sha256'],
+            'new_terminal_bytes': corrected_ref['bytes'],
+            'new_terminal_previous_chain': penultimate_tip,
+            'new_chain_tip': m['chain_tip'],
+            'introduced_by': 'fixture',
+            'downstream_append_by': 'fixture'
+        }
+        self.write(REPAIR_PROOF, enc(proof))
+        new = self.commit()
+        result = transition(self.root, old, new)
+        self.assertEqual(result['kind'], 'REPAIRED_TERMINAL_DELTA_CHAIN')
+        self.assertEqual(result['result'], 'PASS')
+        self.assertEqual(result['preserved_prior_deltas'], 1)
+
+    def manifest_at(self, head):
+        raw = self.git('show', f'{head}:{REGISTRY}')
+        return json.loads(raw)
+
     def test_ci_transition_consumer_detected(self):
         path = '.github/workflows/verify-foundation.yml'
         commands = (
