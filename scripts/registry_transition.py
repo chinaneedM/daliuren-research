@@ -51,9 +51,115 @@ def audit(repo, head):
                 bindings_count=len(bindings), chain_tip=m['chain_tip'], result='PASS', scope='PINNED_DUAL_RUNTIME')
 
 
+REPAIR_PROOF = 'docs/source-registry/repairs/terminal-delta-chain-repair-001.json'
+
+
+def _git_blob(git, head, path):
+    import hashlib
+    record = git('ls-tree', '-z', head, '--', path)
+    import re
+    match = re.fullmatch(rb'100644 blob ([0-9a-f]{40})\\t([^\\x00]+)\\x00', record)
+    if not match or match[2].decode('utf-8') != path:
+        raise ValueError('repair proof/object path missing or invalid')
+    oid = match[1].decode('ascii')
+    raw = git('cat-file', 'blob', oid)
+    if hashlib.sha1(f'blob {len(raw)}\\0'.encode('ascii') + raw).hexdigest() != oid:
+        raise ValueError('repair proof/object Git blob mismatch')
+    return oid, raw
+
+
+def _terminal_repair(repo, git, old_head, new_head, old_error):
+    import hashlib
+    import re
+    if str(old_error) != 'delta chain':
+        raise old_error
+    _, proof_raw = _git_blob(git, new_head, REPAIR_PROOF)
+    proof = parse(proof_raw)
+    required = {
+        'schema', 'anchor_head', 'broken_manifest_blob', 'broken_manifest_chain_tip',
+        'anchor_chain_tip', 'prefix_delta_count', 'total_delta_count',
+        'penultimate_delta_sha256', 'penultimate_expected_chain_tip',
+        'old_terminal_sha256', 'old_terminal_bytes', 'old_terminal_previous_chain',
+        'old_terminal_replayed_tip', 'new_terminal_sha256', 'new_terminal_bytes',
+        'new_terminal_previous_chain', 'new_chain_tip', 'introduced_by',
+        'downstream_append_by'
+    }
+    if not isinstance(proof, dict) or set(proof) != required or proof['schema'] != 'DALIUREN-REGISTRY-TERMINAL-REPAIR-R1':
+        raise ValueError('invalid terminal repair proof')
+    for ancestor in (proof['anchor_head'], old_head):
+        git('merge-base', '--is-ancestor', ancestor, new_head)
+    git('merge-base', '--is-ancestor', proof['anchor_head'], old_head)
+    old_manifest_blob, old_manifest_raw = _git_blob(git, old_head, REGISTRY)
+    if old_manifest_blob != proof['broken_manifest_blob']:
+        raise ValueError('broken manifest blob does not match proof')
+    old_manifest = parse(old_manifest_raw)
+    new_manifest, new_raw, new_reg, new_bind = load_pinned(git, new_head)
+    anchor_manifest, anchor_raw, anchor_reg, anchor_bind = load_pinned(git, proof['anchor_head'])
+    if old_manifest.get('schema') != 'DALIUREN-SOURCE-REGISTRY-PILOT-R2' or not isinstance(old_manifest.get('deltas'), list):
+        raise ValueError('broken endpoint is not the expected R2 manifest')
+    if old_manifest.get('chain_tip') != proof['broken_manifest_chain_tip'] or new_manifest.get('chain_tip') != proof['new_chain_tip']:
+        raise ValueError('manifest chain tip differs from repair proof')
+    if old_manifest.get('snapshot') != new_manifest.get('snapshot') or old_manifest.get('snapshot') != anchor_manifest.get('snapshot'):
+        raise ValueError('repair changed immutable snapshot')
+    old_deltas, new_deltas = old_manifest['deltas'], new_manifest['deltas']
+    prefix = proof['prefix_delta_count']
+    total = proof['total_delta_count']
+    if type(prefix) is not int or type(total) is not int or prefix < 1 or total != prefix + 1:
+        raise ValueError('invalid repair range')
+    if len(old_deltas) != total or len(new_deltas) != total or len(anchor_manifest['deltas']) != prefix - 1:
+        raise ValueError('unexpected delta counts')
+    if old_deltas[:-1] != new_deltas[:-1] or new_deltas[:prefix - 1] != anchor_manifest['deltas']:
+        raise ValueError('repair changed prior delta references')
+    if old_deltas[-1] != {'sha256': proof['old_terminal_sha256'], 'bytes': proof['old_terminal_bytes']}:
+        raise ValueError('old terminal reference differs from proof')
+    if new_deltas[-1] != {'sha256': proof['new_terminal_sha256'], 'bytes': proof['new_terminal_bytes']}:
+        raise ValueError('new terminal reference differs from proof')
+    if anchor_manifest['chain_tip'] != proof['anchor_chain_tip']:
+        raise ValueError('anchor chain tip differs from proof')
+    def object_at(head, ref):
+        oid, raw = _git_blob(git, head, f'{OBJECT_DIR}/{ref["sha256"]}.part')
+        if len(raw) != ref['bytes'] or digest(raw) != ref['sha256']:
+            raise ValueError('terminal object content address mismatch')
+        return parse(raw)
+    penultimate_ref = new_deltas[prefix - 1]
+    penultimate = object_at(new_head, penultimate_ref)
+    if penultimate.get('previous_chain') != proof['anchor_chain_tip']:
+        raise ValueError('penultimate delta does not extend valid anchor')
+    penultimate_tip = digest(f"DLR-REGISTRY-R2\\n{proof['anchor_chain_tip']}\\n{penultimate_ref['sha256']}\\n".encode('ascii'))
+    if penultimate_ref['sha256'] != proof['penultimate_delta_sha256'] or penultimate_tip != proof['penultimate_expected_chain_tip']:
+        raise ValueError('penultimate chain recomputation differs from proof')
+    old_ref, new_ref = old_deltas[-1], new_deltas[-1]
+    old_terminal = object_at(old_head, old_ref)
+    new_terminal = object_at(new_head, new_ref)
+    if old_terminal.get('previous_chain') != proof['old_terminal_previous_chain']:
+        raise ValueError('old terminal previous_chain differs from proof')
+    if new_terminal.get('previous_chain') != proof['new_terminal_previous_chain'] or new_terminal['previous_chain'] != penultimate_tip:
+        raise ValueError('corrected terminal previous_chain is not derived from prefix')
+    old_copy, new_copy = dict(old_terminal), dict(new_terminal)
+    old_copy.pop('previous_chain', None); new_copy.pop('previous_chain', None)
+    if old_copy != new_copy:
+        raise ValueError('repair changed terminal delta payload beyond previous_chain')
+    old_replayed_tip = digest(f"DLR-REGISTRY-R2\\n{old_terminal['previous_chain']}\\n{old_ref['sha256']}\\n".encode('ascii'))
+    new_tip = digest(f"DLR-REGISTRY-R2\\n{new_terminal['previous_chain']}\\n{new_ref['sha256']}\\n".encode('ascii'))
+    if old_replayed_tip != proof['old_terminal_replayed_tip'] or old_replayed_tip == proof['broken_manifest_chain_tip']:
+        raise ValueError('old terminal mismatch evidence differs')
+    if new_tip != proof['new_chain_tip']:
+        raise ValueError('corrected chain tip does not recompute')
+    return dict(schema='DALIUREN-REGISTRY-TRANSITION-R1', old_head=old_head, head=new_head,
+                tree=git('rev-parse', new_head+'^{tree}').decode().strip(),
+                kind='REPAIRED_TERMINAL_DELTA_CHAIN', appended_deltas=0,
+                source_count=len(new_reg['entries']), witness_count=len(new_reg['external_witnesses']),
+                result='PASS', scope='EXPLICIT_SINGLE_FIELD_TERMINAL_REPAIR',
+                proof_path=REPAIR_PROOF, proof_blob=_git_blob(git, new_head, REPAIR_PROOF)[0],
+                preserved_prior_deltas=prefix, corrected_terminal_delta=new_ref['sha256'])
+
+
 def transition(repo, old_head, new_head):
     git = git_reader(repo)
-    old, old_raw, old_reg, old_bind = load_pinned(git, old_head)
+    try:
+        old, old_raw, old_reg, old_bind = load_pinned(git, old_head)
+    except ValueError as exc:
+        return _terminal_repair(repo, git, old_head, new_head, exc)
     new, new_raw, new_reg, new_bind = load_pinned(git, new_head)
     if old is None and new is None:
         # Legacy corrections were permitted; do not imply their history is journaled.
