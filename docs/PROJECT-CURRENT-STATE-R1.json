@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "state_version": "0.7.018",
+  "state_version": "0.7.019",
   "last_updated_date": "2027-01-02",
   "project": "大六壬·共同研习、历史考据与软件构建",
   "repository": "chinaneedM/daliuren-research",
@@ -3648,9 +3648,9 @@
     "checkpoint_is_not_turn_end": true,
     "fixed_minutes_or_unit_quota": false,
     "research_navigation": {
-      "latest_verified_record": "study/SESSION-3575-D8-TAIL-REPAIR-TRANSITION-CHAIN-FORMULA-CORRECTION-R1.md",
-      "navigation_source": "SESSION-3575 §§一至六",
-      "next_work_package": "SESSION-3576：验收修正后的R3历史转换。run 53299113766已证明：Validate foundation、registry consumer audit、Python/Node双运行时及R2/R3精确回执均通过；R3 history transition失败在_tail_repair对前251项复算时，使用了字面反斜杠+n，而不是协议规定的LF换行字节，导致重新计算的chain_tip与正确前缀不一致。已统一修正registry_transition.py中尾段验证器的两处链哈希输入公式，并同步修正multi-tail端到端测试夹具的所有对应公式。下一轮必须验证R3 transition回执输出REPAIRED_DELTA_TAIL、251项前缀不变、17项旧对象保留、17项新对象及最终chain_tip一致；随后验收R3 archive/location、typed location、Tanyuan复算、确定性排盘单测/基准、Windows runtime parity及打包。若失败按日志修复，不改来源数据/对象或放宽哈希校验。全部通过后恢复《口鉴撮要歌》文本谱系研究。正式历史last_completed_work_unit仍为 SESSION-2523，正式 NEXT SESSION-2524、189 OPEN及P0 DLR-OPEN-0001保持不变；第三书、案例预注册、共同研习/独立复读及生产排盘软件冻结门禁不变。"
+      "latest_verified_record": "study/SESSION-3576-D8-CI-TAIL-REPAIR-ACCEPTANCE-AND-DENGTAN-CADAL-COLLATION-R1.md",
+      "navigation_source": "SESSION-3576 §§一至七",
+      "next_work_package": "SESSION-3577：继续正式NEXT SESSION-2524的《登坛必究》有限版本对勘。先读取CADAL02114705序卷第9页起，追至序末，确认其序题、作者署名、末尾纪年及与CADAL02092201自叙/徐鑾序/張朝瑞卷叙的对应关系；对CADAL02092201第8页后续页也追至序末，核实扫描叶面与识典完整录文一致处及差异。再回到CADAL02092205与02114709六壬部分，对第2页题签、校者行、版心、页4《六壬軍帳賦》及页5后续正文逐栏对勘；不得以数字页序代替原叶码，不得仅凭相同正文认定同版。W20:1029以CiNii原始馆目为独立后印本证据，明确区分1598自叙、1599张朝瑞序、目录所记1599叙与实际印年；继续查找实物刊记或更早印本，不能把序年写成刊年。并行按既有NEXT推进《口诀纂》林昌长/黄宾廷责任者分歧、《壬课纂义》及《集应钤》序跋原叶/馆目，维持不同作品与责任者分离。若原叶访问受阻，记录确切失败页与可用替代证据，不以未检得判亡佚。完成来源查重前不新增正式来源/见证ID。正式last_completed_work_unit仍为 SESSION-2523，正式 NEXT SESSION-2524、189 OPEN及P0 DLR-OPEN-0001保持不变；第三书、案例预注册、共同研习/独立复读及生产排盘软件冻结门禁不变。"
     },
     "quality_scope": "RESEARCH_EVIDENCE_AND_SOFTWARE_FREEZE_UNCHANGED",
     "verification_scope": "PROTOCOL_DEPLOYMENT_ONLY_LONG_TURN_STABILITY_REQUIRES_OBSERVATION"
