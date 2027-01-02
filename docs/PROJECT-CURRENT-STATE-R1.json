@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "state_version": "0.7.044",
+  "state_version": "0.7.045",
   "last_updated_date": "2027-01-03",
   "project": "大六壬·共同研习、历史考据与软件构建",
   "repository": "chinaneedM/daliuren-research",
@@ -3451,7 +3451,8 @@
     "study/SESSION-3632-D8-BASIC-CATALOGUE-DATABASE-SOURCE-CHAIN-AND-ACCESS-RECHECK-R1.md",
     "study/SESSION-3633-D8-TIANYIGE-PAGE2-DIRECT-IMAGE-RECOVERY-AND-CATALOGUE-ACCESS-BOUNDARY-R1.md",
     "study/SESSION-3634-D8-TIANYIGE-PAGES3-4-DUAL-WITNESS-CONTINUITY-AND-PAGE5-FAILURE-R1.md",
-    "study/SESSION-3635-D8-TIANYIGE-PAGE5-THUMBNAIL-RECOVERY-AND-PAGE6-7-CONTINUITY-R1.md"
+    "study/SESSION-3635-D8-TIANYIGE-PAGE5-THUMBNAIL-RECOVERY-AND-PAGE6-7-CONTINUITY-R1.md",
+    "study/SESSION-3636-D8-NLC-BIBLIOGRAPHIC-VS-IMAGE-RESOURCE-SPLIT-AND-TIANYI-PAGE-ACCESS-AUDIT-R1.md"
   ],
   "pending_issue_ids": [
     "DLR-OPEN-0001",
@@ -3665,9 +3666,9 @@
     "checkpoint_is_not_turn_end": true,
     "fixed_minutes_or_unit_quota": false,
     "research_navigation": {
-      "latest_verified_record": "study/SESSION-3635-D8-TIANYIGE-PAGE5-THUMBNAIL-RECOVERY-AND-PAGE6-7-CONTINUITY-R1.md",
-      "navigation_source": "SESSION-3635 §§一至六",
-      "next_work_package": "SESSION-3636：继续善2323 PDF第8页以后尝试330px缩略图，观察城守一卷内容单元边界；低清图只登记页序和版面，不作逐字校勘。继续善2324 PDF第5–7页尝试330px/1280px，必要时从Commons当前页面实际列出的链接切换尺寸，不下载1.71GB整文件。善2323 p.5–7的330px缩略图已成功读取，1280px仍失败；善2324 p.5的330/1280及p.6的330均失败，原因未知，不概括为整个thumb服务故障。通过书格目录文件（若可访问）或Commons文件清单建立两套馆藏分册—卷目映射，寻找共同卷目/共同原叶；此前善2324 p.1–4天文二、善2323 p.1–4城守一卷，尚无同叶。国家图书馆基本数据库馆外检索及ISBN 978-7-5013-6152-6的2017目录TXT/纸本仍待获取。继续CADAL02114705第33页以后王鸣鹤自序末署。正式last_completed_work_unit仍为SESSION-2523，正式NEXT仍为SESSION-2524，189 OPEN/P0 DLR-OPEN-0001、第三书门禁、案例预注册、共同研习/独立复读及生产排盘软件冻结不变。"
+      "latest_verified_record": "study/SESSION-3636-D8-NLC-BIBLIOGRAPHIC-VS-IMAGE-RESOURCE-SPLIT-AND-TIANYI-PAGE-ACCESS-AUDIT-R1.md",
+      "navigation_source": "SESSION-3636 §§一至五",
+      "next_work_package": "SESSION-3637：继续寻找国家图书馆“中华古籍资源库——天津图书馆古籍”子库的实际检索结果页，检索《登坛必究》/王鸣鹤；本轮确认该库是免注册全文影像库，与“全国古籍普查登记基本数据库／中华古籍书目数据库”不是同一系统，未取得检索结果，不能据无结果判馆藏不存在。继续国家古籍普查登记基本数据库馆外用户正常入口；若需登录/验证码/会话，用户端操作，不绕过。继续获取2017天一阁目录TXT/纸本，必要时拟官方咨询草稿，发送需用户授权。继续善2323/善2324 Commons页图，尝试当前页面真实链接提供的330px缩略图；本轮未目验第5–8页新图，善2323 p.5–7既有330px读取结论保持，善2324 p.5–6失败结论保持。建立两套PDF分册—卷目映射，寻找共同卷目后才做同叶版本对校。继续CADAL02114705第33页以后王鸣鹤自序末署。正式last_completed_work_unit仍为SESSION-2523，正式NEXT仍为SESSION-2524，189 OPEN/P0 DLR-OPEN-0001、第三书门禁、案例预注册、共同研习/独立复读及生产排盘软件冻结不变。"
     },
     "quality_scope": "RESEARCH_EVIDENCE_AND_SOFTWARE_FREEZE_UNCHANGED",
     "verification_scope": "PROTOCOL_DEPLOYMENT_ONLY_LONG_TURN_STABILITY_REQUIRES_OBSERVATION"
