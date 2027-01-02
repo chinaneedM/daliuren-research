@@ -1,0 +1,92 @@
+{
+  "previous_chain": "bcb4368e571681388c63e05aa65f7480a8fb6c2f6e4d1db1481f3cdd183c34d8",
+  "updated_on": "2027-01-02",
+  "entries": [
+    {
+      "id": "DLR-SRC-0939",
+      "work_title": "早稻田大学图书馆古典籍总合数据库：武備志240巻（存237巻）NCID BB11663281",
+      "author_attribution": "明·茅元仪辑（馆藏目录著录）",
+      "user_holds_physical": false,
+      "user_edition": "NOT_REPORTED",
+      "source_class": "HISTORICAL_PRIMARY_TEXT",
+      "online_location": "https://ge.nii.ac.jp/ncid/BB11663281",
+      "digital_status": "CATALOG_METADATA",
+      "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
+      "full_text_stored": false,
+      "notes": "SESSION-3550：目录著录刻本，卷首含天启元年辛酉序，收卷1–237、缺卷238–240；卷148–237为占度载93卷中的现存90卷；81册。此记录为馆藏书目与版本描述，不等于全本已数字化。"
+    },
+    {
+      "id": "DLR-SRC-0940",
+      "work_title": "书格《武备志》明天启元年刊本（日本内阁文库藏）版本说明与数字图像",
+      "author_attribution": "明·茅元仪辑",
+      "user_holds_physical": false,
+      "user_edition": "NOT_REPORTED",
+      "source_class": "HISTORICAL_PRIMARY_TEXT",
+      "online_location": "https://www.shuge.org/view/wu_bei_zhi/",
+      "digital_status": "FACSIMILE_VERIFIED",
+      "redistribution_rights": "CC_BY_4_0_AS_STATED_BY_HOST",
+      "full_text_stored": false,
+      "notes": "SESSION-3550：书格称其为明天启元年（1621）刊本，日本内阁文库藏，80册；目录列占度载93卷、卷148–240；页面说明2024-04-30已将此前标注的清初莲溪草堂修补本更正为明天启元年刊本。页面含卷首、序文、凡例、总目等代表性页图。"
+    },
+    {
+      "id": "DLR-SRC-0941",
+      "work_title": "识典古籍《武备志》序文数字录文（SDZJ0647）",
+      "author_attribution": "明·茅元仪辑；序文署名依各序",
+      "user_holds_physical": false,
+      "user_edition": "NOT_REPORTED",
+      "source_class": "HISTORICAL_PRIMARY_TEXT",
+      "online_location": "https://www.shidianguji.com/book/SDZJ0647/chapter/1lp5od7bz7qbk",
+      "digital_status": "ONLINE_TEXT_TARGETED_READ",
+      "redistribution_rights": "NOT_ESTABLISHED_FOR_DIGITAL_CONTENT",
+      "full_text_stored": false,
+      "notes": "SESSION-3550：序文转录记占度载96卷，合240卷；与书格天启元年刊本总目93卷及早稻田馆藏记录93卷存在差异。数字录文未提供该句对应原刻页影，需回到原序图像核字。"
+    }
+  ],
+  "external_witnesses": [
+    {
+      "id": "DLR-WIT-8144",
+      "related_source": "DLR-SRC-0939",
+      "url": "https://ge.nii.ac.jp/ncid/BB11663281",
+      "provider": "早稻田大学图书馆古典籍总合数据库/NII目录",
+      "evidence_grade": "CATALOG_METADATA",
+      "accessed_date": "2027-01-02",
+      "facts_checked": [
+        "书目说明刻本，卷首有天启元年辛酉序；卷1–237存，卷238–240缺；81册。",
+        "分部著录：卷1–18兵诀评18卷；卷19–51战略考33卷；卷52–92阵练制41卷；卷93–147军资乘55卷；卷148–237占度载93卷（存90卷）。"
+      ],
+      "limits": "目录描述的总分部范围与现存范围须区分；该册组缺末三卷，不能代表完整240卷原貌。",
+      "rights": "仅存目录定位和必要字段，不转载原书影像。"
+    },
+    {
+      "id": "DLR-WIT-8145",
+      "related_source": "DLR-SRC-0940",
+      "url": "https://www.shuge.org/view/wu_bei_zhi/",
+      "provider": "书格《武备志》明天启元年刊本介绍及数字页图",
+      "evidence_grade": "FACSIMILE_VERIFIED",
+      "accessed_date": "2027-01-02",
+      "facts_checked": [
+        "L95–108：页面标为明天启元年刊本，著录全书240卷、占度载93卷。",
+        "L109–110：记载清初汪允文收藏后修补重印本存在避清讳改字、抽掉李维桢序等差异。",
+        "L141–169：占度载卷148–240；列明天启元年1621刊本、八十册、日本内阁文库藏及多篇天启序文。",
+        "L201：页面更新记录称2024-04-30将原标清初修补本更正为明天启元年刊本。",
+        "页面图像wu_bei_zhi01、02可见自序/序文页与天启辛酉署款。"
+      ],
+      "limits": "书格版本说明及所展示的数字页图，非完整馆方编目记录；本轮未下载14.1GB全彩资源，未逐页核对卷182/183/185。",
+      "rights": "页面声明CC BY 4.0；仅登记页图定位及必要描述，不将整部PDF复制入仓库。"
+    },
+    {
+      "id": "DLR-WIT-8146",
+      "related_source": "DLR-SRC-0941",
+      "url": "https://www.shidianguji.com/book/SDZJ0647/chapter/1lp5od7bz7qbk",
+      "provider": "识典古籍《武备志》序文数字录文",
+      "evidence_grade": "ONLINE_TEXT_TARGETED_READ",
+      "accessed_date": "2027-01-02",
+      "facts_checked": [
+        "L7：数字录文转录序文称兵诀评18卷、战略考31卷、阵练制41卷、军资乘55卷、占度载96卷，合240卷。"
+      ],
+      "limits": "机器/平台录文，不是原刻图像；该分项总和为241卷，与“合240卷”自身矛盾，且与原刻总目及馆藏目录的战略考33卷、占度载93卷不一致。需核原序字形和是否为刻本讹误/录文误识。",
+      "rights": "仅存短句定位及研究摘要，不转载序文全文。"
+    }
+  ],
+  "corrections": []
+}
