@@ -188,14 +188,14 @@ class TransitionTests(unittest.TestCase):
         raw1 = enc(bad1)
         wrong_ref1 = dict(sha256='f' * 64, bytes=len(raw1))
         self.write(f'{OBJECT_DIR}/{wrong_ref1["sha256"]}.part', raw1)
-        bad_tip = digest(f"DLR-REGISTRY-R2\\n{'f' * 64}\\n{wrong_ref1['sha256']}\\n".encode())
+        bad_tip = digest(f"DLR-REGISTRY-R2\n{'f' * 64}\n{wrong_ref1['sha256']}\n".encode())
         bad2 = dict(previous_chain=bad_tip, updated_on='2026-01-03',
                     entries=[], external_witnesses=[dict(self.reg['external_witnesses'][0], id='tail-w2')],
                     corrections=[])
         raw2 = enc(bad2)
         old_ref2 = self.put(raw2)
         m['deltas'].extend([wrong_ref1, old_ref2])
-        m['chain_tip'] = digest(f"DLR-REGISTRY-R2\\n{bad_tip}\\n{old_ref2['sha256']}\\n".encode())
+        m['chain_tip'] = digest(f"DLR-REGISTRY-R2\n{bad_tip}\n{old_ref2['sha256']}\n".encode())
         self.write(REGISTRY, enc(m))
         old_chain_tip = m['chain_tip']
         old_head = self.commit()
@@ -206,11 +206,11 @@ class TransitionTests(unittest.TestCase):
 
         corrected1 = raw1.replace(('f' * 64).encode(), prefix_tip.encode(), 1)
         new_ref1 = self.put(corrected1)
-        next_tip = digest(f"DLR-REGISTRY-R2\\n{prefix_tip}\\n{new_ref1['sha256']}\\n".encode())
+        next_tip = digest(f"DLR-REGISTRY-R2\n{prefix_tip}\n{new_ref1['sha256']}\n".encode())
         corrected2 = raw2.replace(bad_tip.encode(), next_tip.encode(), 1)
         new_ref2 = self.put(corrected2)
         m['deltas'][-2:] = [new_ref1, new_ref2]
-        m['chain_tip'] = digest(f"DLR-REGISTRY-R2\\n{next_tip}\\n{new_ref2['sha256']}\\n".encode())
+        m['chain_tip'] = digest(f"DLR-REGISTRY-R2\n{next_tip}\n{new_ref2['sha256']}\n".encode())
         self.write(REGISTRY, enc(m))
         proof = {
             'schema': 'DALIUREN-REGISTRY-TAIL-REPAIR-R2',

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "state_version": "0.7.017",
+  "state_version": "0.7.018",
   "last_updated_date": "2027-01-02",
   "project": "大六壬·共同研习、历史考据与软件构建",
   "repository": "chinaneedM/daliuren-research",
@@ -3648,9 +3648,9 @@
     "checkpoint_is_not_turn_end": true,
     "fixed_minutes_or_unit_quota": false,
     "research_navigation": {
-      "latest_verified_record": "study/SESSION-3574-D8-TAIL-REPAIR-CI-FAILURE-TRIAGE-AND-CORRECTION-NOTE-SCHEMA-R1.md",
-      "navigation_source": "SESSION-3574 §§一至九",
-      "next_work_package": "SESSION-3575：验收Node双运行时对非变更型学术解释校正记录的镜像支持。最新Actions 53298872548已证明Validate foundation与registry consumer audit通过，但Python/Node双运行时阶段失败：Node scripts/registry_pinned_replay.mjs仍只接受table/id/before/after/reason/evidence，未镜像Python新增的精确字段校正记录模式。已补Node分支，需确认其target_source可来自累计或同批新增source，basis至少命中累计或同批新增witness；随后检查完整Python/Node回放、R2/R3回执和历史转换。若失败按日志修复，不修改来源数据或哈希/链门禁。全部基础门禁通过后继续排盘和桌面验收；完整通过后恢复《口鉴撮要歌》文本谱系研究。正式历史last_completed_work_unit仍为 SESSION-2523，正式 NEXT SESSION-2524、189 OPEN及P0 DLR-OPEN-0001保持不变；第三书、案例预注册、共同研习/独立复读及生产排盘软件冻结门禁不变。"
+      "latest_verified_record": "study/SESSION-3575-D8-TAIL-REPAIR-TRANSITION-CHAIN-FORMULA-CORRECTION-R1.md",
+      "navigation_source": "SESSION-3575 §§一至六",
+      "next_work_package": "SESSION-3576：验收修正后的R3历史转换。run 53299113766已证明：Validate foundation、registry consumer audit、Python/Node双运行时及R2/R3精确回执均通过；R3 history transition失败在_tail_repair对前251项复算时，使用了字面反斜杠+n，而不是协议规定的LF换行字节，导致重新计算的chain_tip与正确前缀不一致。已统一修正registry_transition.py中尾段验证器的两处链哈希输入公式，并同步修正multi-tail端到端测试夹具的所有对应公式。下一轮必须验证R3 transition回执输出REPAIRED_DELTA_TAIL、251项前缀不变、17项旧对象保留、17项新对象及最终chain_tip一致；随后验收R3 archive/location、typed location、Tanyuan复算、确定性排盘单测/基准、Windows runtime parity及打包。若失败按日志修复，不改来源数据/对象或放宽哈希校验。全部通过后恢复《口鉴撮要歌》文本谱系研究。正式历史last_completed_work_unit仍为 SESSION-2523，正式 NEXT SESSION-2524、189 OPEN及P0 DLR-OPEN-0001保持不变；第三书、案例预注册、共同研习/独立复读及生产排盘软件冻结门禁不变。"
     },
     "quality_scope": "RESEARCH_EVIDENCE_AND_SOFTWARE_FREEZE_UNCHANGED",
     "verification_scope": "PROTOCOL_DEPLOYMENT_ONLY_LONG_TURN_STABILITY_REQUIRES_OBSERVATION"

@@ -233,7 +233,7 @@ def _tail_repair(repo, git, base_head, new_head, old_error):
         _, raw, delta = raw_object(new_head, ref)
         if digest(raw) != ref['sha256'] or delta.get('previous_chain') != tip:
             raise ValueError('unchanged prefix object or chain invalid')
-        tip = digest(f"DLR-REGISTRY-R2\\n{tip}\\n{ref['sha256']}\\n".encode('ascii'))
+        tip = digest(f"DLR-REGISTRY-R2\n{tip}\n{ref['sha256']}\n".encode('ascii'))
     if tip != proof['prefix_chain_tip']:
         raise ValueError('prefix chain tip differs from proof')
 
@@ -252,7 +252,7 @@ def _tail_repair(repo, git, base_head, new_head, old_error):
         new_payload.pop('previous_chain', None)
         if old_payload != new_payload:
             raise ValueError('tail repair changed delta payload beyond previous_chain')
-        tip = digest(f"DLR-REGISTRY-R2\\n{tip}\\n{new_ref['sha256']}\\n".encode('ascii'))
+        tip = digest(f"DLR-REGISTRY-R2\n{tip}\n{new_ref['sha256']}\n".encode('ascii'))
     if tip != proof['new_chain_tip'] or new_manifest['chain_tip'] != proof['new_chain_tip']:
         raise ValueError('repaired tail chain tip mismatch')
     return dict(schema='DALIUREN-REGISTRY-TRANSITION-R1', old_head=base_head, broken_head=proof['broken_head'],
