@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "state_version": "0.7.010",
+  "state_version": "0.7.011",
   "last_updated_date": "2027-01-02",
   "project": "大六壬·共同研习、历史考据与软件构建",
   "repository": "chinaneedM/daliuren-research",
@@ -3648,9 +3648,9 @@
     "checkpoint_is_not_turn_end": true,
     "fixed_minutes_or_unit_quota": false,
     "research_navigation": {
-      "latest_verified_record": "study/SESSION-3570-D8-CI-QUEUE-THROTTLING-AND-VERIFICATION-RUN-COALESCING-R1.md",
-      "navigation_source": "SESSION-3570 §§一至五",
-      "next_work_package": "SESSION-3571：在concurrency配置生效后，检查最新HEAD触发的唯一工作流是否替换此前同分支待执行run，并观察旧的无并发控制queued/in_progress运行自然收敛。不要再连续推送提交；优先等待当前最新run分配runner。runner启动后核验foundation-records、proof-gated修复历史回执、Python/Node双运行时、R2/R3、排盘测试和桌面作业。若失败按日志修复，保持来源对象/记录不变。完整Actions通过后恢复《口鉴撮要歌》前十页结构细化与文献实体对照。正式last_completed_work_unit仍为 SESSION-2523，正式 NEXT SESSION-2524、189 OPEN及P0 DLR-OPEN-0001保持不变；第三书、案例预注册、共同研习/独立复读及软件冻结门禁不变。"
+      "latest_verified_record": "study/SESSION-3571-D8-FOUNDATION-VALIDATOR-REPAIR-PROOF-INTEGRATION-R1.md",
+      "navigation_source": "SESSION-3571 §§一至六",
+      "next_work_package": "SESSION-3572：检查最新HEAD的Actions run是否开始；优先验收verify_project_state.py是否通过proof-verified workspace loader、proof-gated terminal repair端到端测试、Python/Node双运行时回放、R2/R3回执与历史转换回执。若foundation失败，读取首个精确日志并修复，不改来源记录或放宽链校验。基础门禁通过后检查排盘单测/基准和桌面作业；完整通过后恢复《口鉴撮要歌》前十页结构细化及《口鉴撮要歌》《口鉴奥旨》《六壬口鉴》篇章级对照。当前旧的无并发控制运行仍可能占用runner；新workflow并发控制已生效，不再连续推送非必要提交。正式last_completed_work_unit仍为 SESSION-2523，正式 NEXT SESSION-2524、189 OPEN及P0 DLR-OPEN-0001保持不变；第三书、案例预注册、共同研习/独立复读及软件冻结门禁不变。"
     },
     "quality_scope": "RESEARCH_EVIDENCE_AND_SOFTWARE_FREEZE_UNCHANGED",
     "verification_scope": "PROTOCOL_DEPLOYMENT_ONLY_LONG_TURN_STABILITY_REQUIRES_OBSERVATION"
