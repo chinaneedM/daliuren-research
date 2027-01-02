@@ -45,3 +45,8 @@ Windows Runtime Parity同样在该字段检查处失败。新multi-tail端到端
 ## 八、同批新增来源与见证的引用顺序
 
 最新run 53298657339的精确错误进一步显示，DLR-COR校正记录的target_source也可能与basis见证一样，在同一delta中首次登记。apply()在corrections阶段执行时，累计registry尚未追加该delta的entries。因此target_source验证现调整为“此前累计source ID + 当前delta entries中的source ID”；basis验证为“此前累计witness ID + 当前delta external_witnesses中的witness ID”。同一delta末尾仍执行原有row与validate完整结构校验。测试现以同一delta新增source和witness作为校正目标与证据，另保留无witness basis的拒绝反例。
+
+
+## 九、Node独立回放器的镜像校验补齐
+
+run 53298872548的Validate foundation与registry consumer audit均通过，但双运行时步骤在Node scripts/registry_pinned_replay.mjs失败。日志显示Node仍将所有非旧特例corrections解释为before/after行变更，未实现Python端刚增加的非变更型学术解释校正记录模式。已在Node apply()增加同一精确字段集分支：校正目标source可来自累计registry或当前delta entries；basis见证可来自累计registry或当前delta external_witnesses；要求至少命中一个见证ID；解释字段和basis均作严格非空检查；记录不修改source行。普通before/after校正路径保持原样。下一次Actions必须证明Python/Node对全部268项增量的结果完全一致。

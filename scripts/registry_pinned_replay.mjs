@@ -46,6 +46,18 @@ function apply(r,d){keys(d,'previous_chain updated_on entries external_witnesses
    for(const k of ['reason','corrected_claim','evidence_locator','effect'])assert.ok(str(c[k])&&c[k].trim());
    continue;
   }
+  // Non-mutating scholarly interpretation note. It records a revised reading
+  // without changing the source row; its source and witness may be appended
+  // in this same atomic delta.
+  if(Object.keys(c).sort().join(' ')==='basis field id previous_interpretation revised_interpretation target_source'){
+   assert.match(c.id,/^DLR-COR-[0-9]{4}-[0-9]{2}$/);
+   assert.ok(str(c.target_source)&&([...r.entries,...d.entries].some(x=>x.id===c.target_source)));
+   for(const k of ['field','previous_interpretation','revised_interpretation'])assert.ok(str(c[k])&&c[k].trim());
+   assert.ok(Array.isArray(c.basis)&&c.basis.length&&c.basis.every(x=>str(x)&&x.trim()));
+   const witnessIds=new Set([...r.external_witnesses,...d.external_witnesses].map(x=>x.id));
+   assert.ok(c.basis.some(x=>witnessIds.has(x)),'scholarly correction note lacks registered witness basis');
+   continue;
+  }
   keys(c,'table id before after reason evidence');assert.ok(tables.includes(c.table));row(c.table,c.before);row(c.table,c.after);const k=JSON.stringify([c.table,c.id]);assert.ok(!touched.has(k));touched.add(k);assert.ok(str(c.reason)&&c.reason.trim()&&str(c.evidence)&&c.evidence.trim());const i=r[c.table].findIndex(x=>x.id===c.id);assert.ok(i>=0);assert.deepEqual(r[c.table][i],c.before);assert.equal(c.after.id,c.id);assert.notDeepEqual(c.before,c.after);r[c.table][i]=c.after;}
  for(const t of tables){for(const x of d[t])row(t,x);r[t].push(...d[t]);}r.updated_on=d.updated_on;return validate(r);}
 export function replay(m,read){keys(m,'schema snapshot deltas chain_tip');assert.equal(m.schema,'DALIUREN-SOURCE-REGISTRY-PILOT-R2');assert.ok(Array.isArray(m.deltas));const s=m.snapshot;keys(s,'sha256 bytes parts source_count witness_count');assert.ok(hex(s.sha256)&&Array.isArray(s.parts)&&s.parts.length);for(const k of ['bytes','source_count','witness_count'])assert.ok(Number.isSafeInteger(s[k])&&s[k]>=0);
