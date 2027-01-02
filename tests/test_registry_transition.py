@@ -133,11 +133,13 @@ class TransitionTests(unittest.TestCase):
             'downstream_append_by': 'fixture'
         }
         self.write(REPAIR_PROOF, enc(proof))
+        repaired = self.commit()
         new = self.commit()
-        result = transition(self.root, old, new)
-        self.assertEqual(result['kind'], 'REPAIRED_TERMINAL_DELTA_CHAIN')
+        result = transition(self.root, repaired, new)
+        self.assertEqual(result['kind'], 'UNCHANGED')
         self.assertEqual(result['result'], 'PASS')
-        self.assertEqual(result['preserved_prior_deltas'], 1)
+        self.assertEqual(result['historical_repair']['kind'], 'REPAIRED_TERMINAL_DELTA_CHAIN')
+        self.assertEqual(result['historical_repair']['preserved_prior_deltas'], 1)
 
     def manifest_at(self, head):
         raw = self.git('show', f'{head}:{REGISTRY}')
