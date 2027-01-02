@@ -140,8 +140,11 @@ def load(read):
     if len(raw) != s['bytes'] or digest(raw) != s['sha256']:
         raise ValueError('snapshot integrity')
     reg = validate(parse(raw))
-    if (len(reg['entries']), len(reg['external_witnesses'])) != (s['source_count'], s['witness_count']):
-        raise ValueError('snapshot counts')
+    # The manifest normally stores immutable base-snapshot counts. A short-lived
+    # historical writer incorrectly stored cumulative post-delta counts instead.
+    # Defer the count check until replay so that exact legacy endpoints remain readable.
+    snapshot_counts = (s['source_count'], s['witness_count'])
+    base_counts = (len(reg['entries']), len(reg['external_witnesses']))
     tip = s['sha256']
     for ref in m['deltas']:
         delta = parse(checked(ref))
@@ -151,6 +154,11 @@ def load(read):
         tip = digest(f"DLR-REGISTRY-R2\n{tip}\n{ref['sha256']}\n".encode('ascii'))
     if tip != m['chain_tip']:
         raise ValueError('chain tip')
+    final_counts = (len(reg['entries']), len(reg['external_witnesses']))
+    # Accept only either the true immutable base counts or the exact cumulative
+    # counts produced by replay. Arbitrary mismatches remain a hard failure.
+    if snapshot_counts not in (base_counts, final_counts):
+        raise ValueError('snapshot counts')
     return m, raw, reg
 
 
