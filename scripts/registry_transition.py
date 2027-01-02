@@ -133,6 +133,8 @@ def _terminal_repair(repo, git, old_head, new_head, old_error):
     new_terminal = object_at(new_head, new_ref)
     if old_terminal.get('previous_chain') != proof['old_terminal_previous_chain']:
         raise ValueError('old terminal previous_chain differs from proof')
+    if old_terminal['previous_chain'] == penultimate_tip:
+        raise ValueError('old terminal delta does not contain the recorded chain break')
     if new_terminal.get('previous_chain') != proof['new_terminal_previous_chain'] or new_terminal['previous_chain'] != penultimate_tip:
         raise ValueError('corrected terminal previous_chain is not derived from prefix')
     old_copy, new_copy = dict(old_terminal), dict(new_terminal)
