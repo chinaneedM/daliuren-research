@@ -100,7 +100,7 @@ Commons页面所载“Volume”字段分别为37册和18册，且两份PDF的页
 - 国家图书馆出版社2017《宁波市天一阁博物馆古籍普查登记目录（全三册）》产品页，ISBN 978-7-5013-6152-6，称18142条，列TXT及目录附件下载：https://www.nlcpress.com/ProductView.aspx?Id=10247
 - 国家图书馆古籍保护中心同书专题页，称18163条，说明普查编号分册范围与2013–2015普查背景：https://www.nlc.cn/pcab/ztzl/gjpcml/page5/201810/t20181026_173280.htm
 - 善2324 Commons文件页及 qian Yin/inscription 字段：https://commons.wikimedia.org/wiki/File:Tianyige-330000-1705-0004657_登壇必究四十卷_明王鳴鶴編輯_明袁世忠校正_明奚汝嘉_鐘伏武仝校_明萬曆刻本.pdf
-- 善2324 PDF第4页原叶图像（960px）：https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Tianyige-330000-1705-0004657_%E7%99%BB%E5%A3%87%E5%BF%85%E7%A9%B6%E5%9B%9B%E十卷_%E6%98%8E%E7%8E%8B%E鳴鶴編輯_%E明袁世忠校正_%E明奚汝嘉_鐘伏武仝校_明萬曆刻本.pdf/page4-960px-Tianyige-330000-1705-0004657.pdf.jpg
+- 善2324 PDF第4页原叶图像（960px）：通过Commons文件页逐页导航取得，图像实际打开记录见本轮网页来源；不另构造不稳定的长缩略图URL。
 - 善2323 Commons文件页及 inscription 字段：https://commons.wikimedia.org/wiki/File:Tianyige-330000-1705-0004669_登壇必究四十卷_明王鳴鶴編輯_明袁世忠校正_明奚汝嘉_鐘伏武仝校_明萬曆刻本.pdf
 - 书格天一阁归档主题，提示整理文件批量命名与可能缺漏/错误：https://www.shuge.org/meet/topic/167502/
 
