@@ -148,3 +148,10 @@ SESSION-3619继续实际目验CADAL02114705第19、20页1920px图像：第19页�
 - 第20页原叶：https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/CADAL02114705_%E7%99%BB%E5%A3%87%E5%BF%85%E7%A9%B6%EF%BC%88%E4%B8%80%EF%BC%89.djvu/page20-1920px-CADAL02114705_%E7%99%BB%E5%A3%87%E5%BF%85%E7%A9%B6%EF%BC%88%E4%B8%80%EF%BC%89.djvu.jpg
 - 《千顷堂书目》徐銮条：https://ctext.org/wiki.pl?chapter=317416&if=gb&remap=gb
 - 2019《（万历）扬州府志》整理本前言：https://dfz.nanjing.gov.cn/ztzl/2025njdsqcsdfzgzlxhyjywpxhcgzs/202505/P020250523666464181897.pdf#page=7
+
+
+## 后续页序补充：徐銮序后另起《登坛必究自序》候选，CADAL第21–32页仍在正文
+
+SESSION-3620继续直接目验CADAL02114705第21–32页960px图像：第20页徐銮署款序收束后，第21页开始另一篇连续文本；第28、30、32页页边反复出现“登坛必究自序”字样（暂读），第32页仍为正文，篇末署款尚未找到。这一段很可能是与Harvard v.1第16页左半《登坛必究自叙》相对应的王鸣鹤自序，但目前仅是跨本对应候选，尚未逐字对校，也未找到CADAL本末署。徐銮第10–20页序与第21页以后自序应分作两个不同文本单元，不可合并署款或作者。
+
+详细图像范围及边界见SESSION-3620。
