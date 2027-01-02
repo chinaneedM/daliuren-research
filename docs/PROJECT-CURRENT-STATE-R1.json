@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "state_version": "0.7.043",
+  "state_version": "0.7.044",
   "last_updated_date": "2027-01-03",
   "project": "大六壬·共同研习、历史考据与软件构建",
   "repository": "chinaneedM/daliuren-research",
@@ -3450,7 +3450,8 @@
     "study/SESSION-3631-D8-NLC-CATALOGUE-DATABASE-ACCESS-AND-PREFACE-COUNT-CRITICAL-REVIEW-R1.md",
     "study/SESSION-3632-D8-BASIC-CATALOGUE-DATABASE-SOURCE-CHAIN-AND-ACCESS-RECHECK-R1.md",
     "study/SESSION-3633-D8-TIANYIGE-PAGE2-DIRECT-IMAGE-RECOVERY-AND-CATALOGUE-ACCESS-BOUNDARY-R1.md",
-    "study/SESSION-3634-D8-TIANYIGE-PAGES3-4-DUAL-WITNESS-CONTINUITY-AND-PAGE5-FAILURE-R1.md"
+    "study/SESSION-3634-D8-TIANYIGE-PAGES3-4-DUAL-WITNESS-CONTINUITY-AND-PAGE5-FAILURE-R1.md",
+    "study/SESSION-3635-D8-TIANYIGE-PAGE5-THUMBNAIL-RECOVERY-AND-PAGE6-7-CONTINUITY-R1.md"
   ],
   "pending_issue_ids": [
     "DLR-OPEN-0001",
@@ -3664,9 +3665,9 @@
     "checkpoint_is_not_turn_end": true,
     "fixed_minutes_or_unit_quota": false,
     "research_navigation": {
-      "latest_verified_record": "study/SESSION-3634-D8-TIANYIGE-PAGES3-4-DUAL-WITNESS-CONTINUITY-AND-PAGE5-FAILURE-R1.md",
-      "navigation_source": "SESSION-3634 §§一至六",
-      "next_work_package": "SESSION-3635：尝试从Commons当前页面真实列出的其他缩略图尺寸（330px、1280px）读取善2324/善2323 PDF第5页；若仍失败，转第6页验证是否为page5单页损坏或通用缩略图故障，不下载整本大文件。利用PDF书签/书格归档目录建立两套PDF分册—卷目映射，寻找善2324天文二与善2323城守一卷以外的共同卷目/共同篇章；共同同叶未确认前不做版本学异同判断。国家图书馆中华古籍书目数据库馆外用户入口需要用户正常浏览器交互，本工具未取得动态按钮链接，未检索两个普查号；如需用户端操作，提供字段清单。继续取得ISBN 978-7-5013-6152-6的TXT/纸本目录，继续CADAL02114705第33页以后王鸣鹤自序末署。正式last_completed_work_unit仍为SESSION-2523，正式NEXT仍为SESSION-2524，189 OPEN/P0 DLR-OPEN-0001、第三书门禁、案例预注册、共同研习/独立复读及生产排盘软件冻结不变。"
+      "latest_verified_record": "study/SESSION-3635-D8-TIANYIGE-PAGE5-THUMBNAIL-RECOVERY-AND-PAGE6-7-CONTINUITY-R1.md",
+      "navigation_source": "SESSION-3635 §§一至六",
+      "next_work_package": "SESSION-3636：继续善2323 PDF第8页以后尝试330px缩略图，观察城守一卷内容单元边界；低清图只登记页序和版面，不作逐字校勘。继续善2324 PDF第5–7页尝试330px/1280px，必要时从Commons当前页面实际列出的链接切换尺寸，不下载1.71GB整文件。善2323 p.5–7的330px缩略图已成功读取，1280px仍失败；善2324 p.5的330/1280及p.6的330均失败，原因未知，不概括为整个thumb服务故障。通过书格目录文件（若可访问）或Commons文件清单建立两套馆藏分册—卷目映射，寻找共同卷目/共同原叶；此前善2324 p.1–4天文二、善2323 p.1–4城守一卷，尚无同叶。国家图书馆基本数据库馆外检索及ISBN 978-7-5013-6152-6的2017目录TXT/纸本仍待获取。继续CADAL02114705第33页以后王鸣鹤自序末署。正式last_completed_work_unit仍为SESSION-2523，正式NEXT仍为SESSION-2524，189 OPEN/P0 DLR-OPEN-0001、第三书门禁、案例预注册、共同研习/独立复读及生产排盘软件冻结不变。"
     },
     "quality_scope": "RESEARCH_EVIDENCE_AND_SOFTWARE_FREEZE_UNCHANGED",
     "verification_scope": "PROTOCOL_DEPLOYMENT_ONLY_LONG_TURN_STABILITY_REQUIRES_OBSERVATION"
