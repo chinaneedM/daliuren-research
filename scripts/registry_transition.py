@@ -58,12 +58,12 @@ def _git_blob(git, head, path):
     import hashlib
     record = git('ls-tree', '-z', head, '--', path)
     import re
-    match = re.fullmatch(rb'100644 blob ([0-9a-f]{40})\\t([^\\x00]+)\\x00', record)
+    match = re.fullmatch(rb'100644 blob ([0-9a-f]{40})\t([^\x00]+)\x00', record)
     if not match or match[2].decode('utf-8') != path:
         raise ValueError('repair proof/object path missing or invalid')
     oid = match[1].decode('ascii')
     raw = git('cat-file', 'blob', oid)
-    if hashlib.sha1(f'blob {len(raw)}\\0'.encode('ascii') + raw).hexdigest() != oid:
+    if hashlib.sha1(f'blob {len(raw)}\0'.encode('ascii') + raw).hexdigest() != oid:
         raise ValueError('repair proof/object Git blob mismatch')
     return oid, raw
 
@@ -125,7 +125,7 @@ def _terminal_repair(repo, git, old_head, new_head, old_error):
     penultimate = object_at(new_head, penultimate_ref)
     if penultimate.get('previous_chain') != proof['anchor_chain_tip']:
         raise ValueError('penultimate delta does not extend valid anchor')
-    penultimate_tip = digest(f"DLR-REGISTRY-R2\\n{proof['anchor_chain_tip']}\\n{penultimate_ref['sha256']}\\n".encode('ascii'))
+    penultimate_tip = digest(f"DLR-REGISTRY-R2\n{proof['anchor_chain_tip']}\n{penultimate_ref['sha256']}\n".encode('ascii'))
     if penultimate_ref['sha256'] != proof['penultimate_delta_sha256'] or penultimate_tip != proof['penultimate_expected_chain_tip']:
         raise ValueError('penultimate chain recomputation differs from proof')
     old_ref, new_ref = old_deltas[-1], new_deltas[-1]
@@ -139,8 +139,8 @@ def _terminal_repair(repo, git, old_head, new_head, old_error):
     old_copy.pop('previous_chain', None); new_copy.pop('previous_chain', None)
     if old_copy != new_copy:
         raise ValueError('repair changed terminal delta payload beyond previous_chain')
-    old_replayed_tip = digest(f"DLR-REGISTRY-R2\\n{old_terminal['previous_chain']}\\n{old_ref['sha256']}\\n".encode('ascii'))
-    new_tip = digest(f"DLR-REGISTRY-R2\\n{new_terminal['previous_chain']}\\n{new_ref['sha256']}\\n".encode('ascii'))
+    old_replayed_tip = digest(f"DLR-REGISTRY-R2\n{old_terminal['previous_chain']}\n{old_ref['sha256']}\n".encode('ascii'))
+    new_tip = digest(f"DLR-REGISTRY-R2\n{new_terminal['previous_chain']}\n{new_ref['sha256']}\n".encode('ascii'))
     if old_replayed_tip != proof['old_terminal_replayed_tip'] or old_replayed_tip == proof['broken_manifest_chain_tip']:
         raise ValueError('old terminal mismatch evidence differs')
     if new_tip != proof['new_chain_tip']:
