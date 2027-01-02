@@ -17,7 +17,7 @@
 - 后续提交df62a892268e3aebfc0b1071cedb38368964fa09新增第268个delta 226d0f1fa1535e3d8b5974047352c2ee596cc1b4ddb3ebf6d0a376965f46f174，其previous_chain取值为旧manifest的61f06d...。因此在按序回放第267个delta后，读取第268个delta时，previous_chain与计算链头78f87a...不符，触发delta chain。
 - 第268个delta对象与其路径的摘要/字节长度已由读取工具核对；本轮未修改对象或manifest。
 
-**定位结论**：不是SESSION-3563/3564引入的学术记录错误，而是第267个delta之后manifest的chain_tip已与顺序回放结果分离；第268个delta沿用了该陈旧chain_tip，令当前加载器在第268项处失败。尚未查明第267次写入为何生成错误chain_tip，亦未完成全历史双运行时重放。
+**定位结论（进一步追溯）**：第267个delta的错误链头是在提交1b362ebf7b86b817d483562d544855b27e52ae49中引入的。其前一提交f451e851461b40a433f2e921fbddf3885f81f94d仅暂存SESSION-3560临时delta，前态为266个delta、chain_tip=c7648729...；提交1b362新增第267个delta并将manifest chain_tip写为61f06d...，但按该delta实际SHA256对象384329...及其previous_chain=c764...重算应为78f87a...。随后957a02d24bff2f1d3aeb2c7d11ced0fe4e31700d将临时对象按内容摘要存储，实测其Git blob SHA与临时对象相同、内容字节完全相同；836a4837c47a0bd8fe00e9f2e1035a4f8c3dc318再移除临时路径。因此不是后续对象搬移改变了delta内容，错误已存在于1b362的manifest更新。提交df62...追加第268项时沿用61f06...，导致当前回放在第268项报错。已锁定错误引入提交及受影响delta；但为何写入器将chain_tip写成61f06仍未查明，亦未完成全历史双运行时重放。
 
 ## 三、不可越过的恢复门禁
 
