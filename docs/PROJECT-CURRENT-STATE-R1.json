@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "state_version": "0.7.046",
+  "state_version": "0.7.047",
   "last_updated_date": "2027-01-03",
   "project": "大六壬·共同研习、历史考据与软件构建",
   "repository": "chinaneedM/daliuren-research",
@@ -3454,7 +3454,8 @@
     "study/SESSION-3635-D8-TIANYIGE-PAGE5-THUMBNAIL-RECOVERY-AND-PAGE6-7-CONTINUITY-R1.md",
     "study/SESSION-3636-D8-NLC-BIBLIOGRAPHIC-VS-IMAGE-RESOURCE-SPLIT-AND-TIANYI-PAGE-ACCESS-AUDIT-R1.md",
     "study/SESSION-3637-D8-DENGTAN-BIJIU-CROSS-WITNESS-CATALOGUE-AND-OCR-ANCHOR-R1.md",
-    "study/SESSION-3637-D8-DENGTAN-OCR-VOLUME-ANCHORS-AND-COMMONS-DUPLICATE-CLASSIFICATION-R1.md"
+    "study/SESSION-3637-D8-DENGTAN-OCR-VOLUME-ANCHORS-AND-COMMONS-DUPLICATE-CLASSIFICATION-R1.md",
+    "study/SESSION-3638-D8-DENGTAN-OCR-ADDITIONAL-VOLUMES-AND-TIANJIN-DIRECT-RESOURCE-BINDING-R1.md"
   ],
   "pending_issue_ids": [
     "DLR-OPEN-0001",
@@ -3668,9 +3669,9 @@
     "checkpoint_is_not_turn_end": true,
     "fixed_minutes_or_unit_quota": false,
     "research_navigation": {
-      "latest_verified_record": "study/SESSION-3637-D8-DENGTAN-OCR-VOLUME-ANCHORS-AND-COMMONS-DUPLICATE-CLASSIFICATION-R1.md",
-      "navigation_source": "SESSION-3637 §§一至五",
-      "next_work_package": "SESSION-3638：继续识典古籍卷级OCR索引，补充《登坛必究》40卷篇题；本轮已核11个卷次锚点，尤其卷五《辑六壬说》是晚明兵书中的六壬军占材料，OCR仅作定位、必须回原影校勘。对Commons 37组CADAL020922与37组无编号Internet Archive DJVU建立一一对应清单，抽查第2、10、20、37册页数、文件历史、SHA-1和首尾页图像；两组第1册均209页/1900×3000，IA标识02092201.cn与CADAL编号02092201相合，当前仅列高度可能重复归档候选，不能宣称已证明图像/字节相同。Commons 183文件已拆分为CADAL020922 37、CADAL021147 33、Harvard 42、天津32、天一阁2、IA别名37；类别文件数不是独立版本数。继续分析CADAL02114705与CADAL02092201的分册/卷次对应，利用天津图书馆32册PDF定位卷端，与天一阁善2323/2324建立共同卷目后再对校原叶。继续天一阁页图、NLC普查数据库两编号原始记录、2017目录TXT/纸本及CADAL02114705第33页以后自序末署。正式last_completed_work_unit仍为SESSION-2523，正式NEXT仍为SESSION-2524，189 OPEN/P0 DLR-OPEN-0001、第三书门禁、案例预注册、共同研习/独立复读及生产排盘软件冻结不变。"
+      "latest_verified_record": "study/SESSION-3638-D8-DENGTAN-OCR-ADDITIONAL-VOLUMES-AND-TIANJIN-DIRECT-RESOURCE-BINDING-R1.md",
+      "navigation_source": "SESSION-3638 §§一至五",
+      "next_work_package": "SESSION-3639：继续补全识典古籍《登坛必究》40卷篇题索引，当前已取得14个卷次锚点，重点检索卷一、二、六、八、九、十一、十三、十五、十九、二十一至三十、三十二、三十四至三十八、四十；OCR只作导航，不作原叶定本。继续核对天津图书馆GBZX0301013373第1–5册Commons文件页及卷端/目录，当前第4册PDF第1页封面已实际读取，页上蓝色09871暂读、不能认作索书号。其Commons机构字段链接到真实NLC详情URL https://read.nlc.cn/allSearch/searchDetail?fid=GBZX0301013373&indexName=data_892&searchType=10023&showType=1，本轮点击仍不可访问；该记录是天津图书馆馆藏，不是天一阁0004657/0004669。继续核查CADAL020922与无编号IA DJVU的37项重复归档候选，抽查第2、10、20、37册文件历史、页数、SHA-1及首尾页图像，未证图像同一前不合并。继续CADAL02114705第33页以后自序末署，及天一阁两藏共同卷目/同叶定位。继续NLC普查数据库两天一阁编号原始记录和2017目录TXT/纸本。正式last_completed_work_unit仍为SESSION-2523，正式NEXT仍为SESSION-2524，189 OPEN/P0 DLR-OPEN-0001、第三书门禁、案例预注册、共同研习/独立复读及生产排盘软件冻结不变。"
     },
     "quality_scope": "RESEARCH_EVIDENCE_AND_SOFTWARE_FREEZE_UNCHANGED",
     "verification_scope": "PROTOCOL_DEPLOYMENT_ONLY_LONG_TURN_STABILITY_REQUIRES_OBSERVATION"
