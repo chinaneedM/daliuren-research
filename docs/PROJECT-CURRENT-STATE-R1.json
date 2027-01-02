@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "state_version": "0.7.035",
+  "state_version": "0.7.036",
   "last_updated_date": "2027-01-03",
   "project": "大六壬·共同研习、历史考据与软件构建",
   "repository": "chinaneedM/daliuren-research",
@@ -3442,7 +3442,8 @@
     "study/SESSION-3623-D8-NLC-TIANJIN-DENGTAN-V1-ALTERNATE-WITNESS-ACCESS-AUDIT-R1.md",
     "study/SESSION-3624-D8-TIANYIGE-SHAN2323-SHAN2324-DENGTAN-TWO-WITNESS-INITIAL-COLLATION-R1.md",
     "study/SESSION-3625-D8-TIANYIGE-DENGTAN-SECTION-IDENTIFICATION-AND-PDF-ORDER-CORRECTION-R1.md",
-    "study/SESSION-3626-D8-TIANYIGE-CATALOGUE-COUNT-DISCREPANCY-AND-TIANWEN-LEAF-AUDIT-R1.md"
+    "study/SESSION-3626-D8-TIANYIGE-CATALOGUE-COUNT-DISCREPANCY-AND-TIANWEN-LEAF-AUDIT-R1.md",
+    "study/SESSION-3627-D8-TIANYIGE-CATALOGUE-COUNT-AND-RANGE-RECONCILIATION-R1.md"
   ],
   "pending_issue_ids": [
     "DLR-OPEN-0001",
@@ -3656,9 +3657,9 @@
     "checkpoint_is_not_turn_end": true,
     "fixed_minutes_or_unit_quota": false,
     "research_navigation": {
-      "latest_verified_record": "study/SESSION-3626-D8-TIANYIGE-CATALOGUE-COUNT-DISCREPANCY-AND-TIANWEN-LEAF-AUDIT-R1.md",
-      "navigation_source": "SESSION-3626 §§一至八",
-      "next_work_package": "SESSION-3627：优先获取2017《宁波市天一阁博物馆古籍普查登记目录》TXT/目录附件，检索普查号330000-1705-0004657与0004669，核对两条原始著录的索书号、卷数、版本、批校题跋、册数、存卷；查清出版社产品页18142条与国家图书馆专题页18163条相差21条的统计口径。若附件入口仍不可用，记录失败并寻找合法纸本/其他馆藏目录副本，不把总量差异擅自归因。继续善2324 PDF第5页以后及善2323 PDF第4页以后，优先寻找共同卷次/篇章并建立PDF页—原书叶—卷次—物理册映射；确认同叶后再做版框/鱼尾/刻字对照。善2324 qian Yin“方阴文卷二首叶”与inscription字段分开解释；善2323未显示qian Yin字段不等于实物无印。天一阁SPA原始记录仍待正常检索。继续CADAL02114705第33页以后自序末署，保留1598/1599分轴。正式last_completed_work_unit仍为SESSION-2523，正式NEXT SESSION-2524，189 OPEN/P0 DLR-OPEN-0001、第三书门禁、案例预注册、共同研习/独立复读及生产排盘软件冻结不变。"
+      "latest_verified_record": "study/SESSION-3627-D8-TIANYIGE-CATALOGUE-COUNT-AND-RANGE-RECONCILIATION-R1.md",
+      "navigation_source": "SESSION-3627 §§一至五",
+      "next_work_package": "SESSION-3628：优先寻找并取得国家图书馆出版社2017目录TXT/目录附件的可访问直链，检索330000-1705-0004657与0004669的逐条原始著录；若下载入口不可用，尝试天一阁官方平台对应SearchPage及馆方目录查询，不将Commons元数据冒充目录原始记录。并行继续善2324 PDF第5页以后及善2323 PDF第4页以后，寻找可确认的共同卷次/篇章，建立PDF页—原书叶—卷次—物理册映射；确认同叶后再做版框/鱼尾/刻字对照。另继续CADAL02114705第33页以后自序末署。统计口径暂保留18142（出版社产品页）、18163（国家古籍保护中心出版物介绍）、18161（后续汇入全国数据库）三个不同来源/时间口径，须寻找原始附件或馆方解释，不能自行归因。正式last_completed_work_unit仍为SESSION-2523，正式NEXT仍为SESSION-2524，189 OPEN/P0 DLR-OPEN-0001、第三书门禁、案例预注册、共同研习/独立复读及生产排盘软件冻结不变。"
     },
     "quality_scope": "RESEARCH_EVIDENCE_AND_SOFTWARE_FREEZE_UNCHANGED",
     "verification_scope": "PROTOCOL_DEPLOYMENT_ONLY_LONG_TURN_STABILITY_REQUIRES_OBSERVATION"
