@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "state_version": "0.6.999",
+  "state_version": "0.7.000",
   "last_updated_date": "2027-01-02",
   "project": "大六壬·共同研习、历史考据与软件构建",
   "repository": "chinaneedM/daliuren-research",
@@ -3648,9 +3648,9 @@
     "checkpoint_is_not_turn_end": true,
     "fixed_minutes_or_unit_quota": false,
     "research_navigation": {
-      "latest_verified_record": "study/SESSION-3559-D8-YUYUESHI-AND-KOUJIAN-PAGE-LEVEL-FINGERPRINT-AND-BIBLIOGRAPHIC-CORRECTION-R1.md",
-      "navigation_source": "SESSION-3559 §§一至八",
-      "next_work_package": "SESSION-3560：继续追查《玉钥匙心诀》2018第235种出版物版权页、CIP、出版社目录、编者说明和底本说明；纠正ISBN后不再依赖该字段做单种唯一匹配；比较2024页面图1–8与古籍屋/国学书阁175页PDF的可见图片、题名页、页码和缺损，若无法取得相同文件的可核哈希/完整页序则保留传播链假说；以《玉钥匙心诀》目录末段和《武备志》卷184/185正文做更细标题—正文映射，特别核“占大盗”与卷185“未为大贼/论盗方路/寻贼消息”的关系，不把主题相似当作抄袭；继续以台北国图官方原件入口、书号05768、登记号rarecatx0175308查微卷、册次目录及《口鉴撮要歌》题名，若入口不可访问则保存失败路径和馆方联系方式；继续追查《口诀纂》2014附件、2020华龄版卷三/卷四合法样页及版权页/凡例，《口鉴撮要歌》《口鉴奥旨》《六壬口鉴》《毕法赋》继续分立；定向验收SESSION-3554至3559的CI排队结果，失败先修复registry/state gate，不再连续触发无效提交。正式last_completed_work_unit仍为SESSION-2523，正式NEXT SESSION-2524、189 OPEN及P0 DLR-OPEN-0001保持不变；第三书、案例预注册、共同研习/独立复读与软件冻结门禁不变。"
+      "latest_verified_record": "study/SESSION-3560-D8-YUYUESHI-SERIES-CATALOGUE-AND-175-SPREAD-PAGE-COUNT-RECONCILIATION-R1.md",
+      "navigation_source": "SESSION-3560 §§一至八",
+      "next_work_package": "SESSION-3561：继续寻找2018年第235种实物版权页、CIP、出版社原始总目、版心及木刻/影印说明，优先通过图书馆馆藏和出版者目录，不以商品ISBN字段作为唯一键；查《周易书斋总书目》其他页/版次及出版者信息，判断其是否直接来源于九州出版社书目，保留书商目录证据等级；如能合法取得《玉钥匙心诀》175页PDF公开首末页或更多预览，比较2024跨页图页码、缺损边缘、版面位置和字迹，未取得完整文件哈希前不声称字节级相同；继续将《玉钥匙心诀》“占大盗”等标题与《武备志》卷185具体正文、课例作主题映射，寻找长段同文和异文，若仅有标题相近则停止来源方向判断；追查台北国图书号05768、登记号rarecatx0175308的官方册次目录与微卷访问方式，记录rbook入口不可访问事实和馆方联系方式，未获馆方确认前不声称《口鉴撮要歌》在原件中的位置已证实；继续追查《口诀纂》2014附件、2020华龄版卷三/卷四合法样页与版权页/凡例，保持不同文本实体。正式last_completed_work_unit仍为SESSION-2523，正式NEXT SESSION-2524、189 OPEN及P0 DLR-OPEN-0001保持不变；第三书、案例预注册、共同研习/独立复读和软件冻结门禁不变。"
     },
     "quality_scope": "RESEARCH_EVIDENCE_AND_SOFTWARE_FREEZE_UNCHANGED",
     "verification_scope": "PROTOCOL_DEPLOYMENT_ONLY_LONG_TURN_STABILITY_REQUIRES_OBSERVATION"
