@@ -6,7 +6,7 @@ import unittest
 from unittest.mock import patch
 from pathlib import Path
 from scripts.registry_compat import REGISTRY, OBJECT_DIR, SOURCE, WITNESS, SCHEMA, digest
-from scripts.registry_transition import audit, transition
+from scripts.registry_transition import audit, transition, load_workspace_verified
 from scripts import registry_consumer_audit
 
 
@@ -145,6 +145,8 @@ class TransitionTests(unittest.TestCase):
         self.assertEqual(result['historical_repair']['preserved_prior_deltas'], 1)
         self.assertTrue(result['historical_repair']['original_terminal_preserved'])
         self.assertEqual(result['historical_repair']['original_terminal_delta'], bad_ref['sha256'])
+        workspace_registry = load_workspace_verified(self.root)
+        self.assertEqual(len(workspace_registry['external_witnesses']), 3)
 
     def manifest_at(self, head):
         raw = self.git('show', f'{head}:{REGISTRY}')
