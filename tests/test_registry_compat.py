@@ -45,6 +45,28 @@ class CompatTests(unittest.TestCase):
         ref = self.put(raw(d)); m['deltas'].append(ref); m['chain_tip'] = digest(f"DLR-REGISTRY-R2\n{m['chain_tip']}\n{ref['sha256']}\n".encode()); self.write(REGISTRY,raw(m))
         got = load_workspace(self.root); self.assertEqual(got['entries'],[after]); self.assertEqual(len(got['external_witnesses']),2)
 
+    def test_historical_cumulative_snapshot_counts(self):
+        m = self.manifest()
+        d = dict(previous_chain=m['chain_tip'], updated_on='2026-12-21',
+                 entries=[], external_witnesses=[dict(self.reg['external_witnesses'][0], id='w2')],
+                 corrections=[])
+        ref = self.put(raw(d)); m['deltas'].append(ref)
+        m['chain_tip'] = digest(f"DLR-REGISTRY-R2\\n{d['previous_chain']}\\n{ref['sha256']}\\n".encode())
+        # Historical writer bug: cumulative counts were placed in snapshot fields.
+        m['snapshot']['source_count'] = 1
+        m['snapshot']['witness_count'] = 2
+        self.write(REGISTRY, raw(m))
+        loaded = load_workspace(self.root)
+        self.assertEqual(len(loaded['entries']), 1)
+        self.assertEqual(len(loaded['external_witnesses']), 2)
+
+    def test_arbitrary_snapshot_count_mismatch_rejected(self):
+        m = self.manifest()
+        m['snapshot']['witness_count'] = 7
+        self.write(REGISTRY, raw(m))
+        with self.assertRaisesRegex(ValueError, 'snapshot counts'):
+            load_workspace(self.root)
+
     def test_correction_only_delta_preserves_counts(self):
         m = self.manifest()
         before = self.reg['external_witnesses'][0]
