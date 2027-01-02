@@ -88,8 +88,24 @@ def _terminal_repair(repo, git, old_head, new_head, old_error):
         raise ValueError('invalid terminal repair proof')
     for ancestor in (proof['anchor_head'], proof['broken_head'], old_head):
         git('merge-base', '--is-ancestor', ancestor, new_head)
+    for key in ('anchor_head', 'broken_head', 'introduced_by', 'downstream_append_by'):
+        if not isinstance(proof[key], str) or not re.fullmatch(r'[0-9a-f]{40}', proof[key]):
+            raise ValueError('invalid repair proof commit')
+    git('merge-base', '--is-ancestor', proof['anchor_head'], proof['introduced_by'])
+    git('merge-base', '--is-ancestor', proof['introduced_by'], proof['downstream_append_by'])
+    git('merge-base', '--is-ancestor', proof['downstream_append_by'], proof['broken_head'])
     git('merge-base', '--is-ancestor', proof['anchor_head'], proof['broken_head'])
     git('merge-base', '--is-ancestor', proof['broken_head'], old_head)
+    introduced_blob, introduced_raw = _git_blob(git, proof['introduced_by'], REGISTRY)
+    introduced_manifest = parse(introduced_raw)
+    if (len(introduced_manifest.get('deltas', [])) != proof['prefix_delta_count']
+            or introduced_manifest.get('chain_tip') != proof['old_terminal_previous_chain']):
+        raise ValueError('introduced-by manifest does not match proof')
+    downstream_blob, downstream_raw = _git_blob(git, proof['downstream_append_by'], REGISTRY)
+    downstream_manifest = parse(downstream_raw)
+    if (len(downstream_manifest.get('deltas', [])) != proof['total_delta_count']
+            or downstream_manifest.get('chain_tip') != proof['broken_manifest_chain_tip']):
+        raise ValueError('downstream-append manifest does not match proof')
     old_manifest_blob, old_manifest_raw = _git_blob(git, proof['broken_head'], REGISTRY)
     if old_manifest_blob != proof['broken_manifest_blob']:
         raise ValueError('broken manifest blob does not match proof')
