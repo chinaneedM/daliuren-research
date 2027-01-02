@@ -113,6 +113,7 @@ class TransitionTests(unittest.TestCase):
         proof = {
             'schema': 'DALIUREN-REGISTRY-TERMINAL-REPAIR-R1',
             'anchor_head': anchor,
+            'broken_head': old,
             'broken_manifest_blob': match[1].decode(),
             'broken_manifest_chain_tip': '0' * 64,
             'anchor_chain_tip': self.manifest_at(anchor)['chain_tip'],
