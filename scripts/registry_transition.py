@@ -179,7 +179,10 @@ def _terminal_repair(repo, git, old_head, new_head, old_error):
 
 def load_workspace_verified(repo):
     """Load the workspace registry; accept only the explicit, fully proven terminal repair."""
-    from .registry_compat import load_workspace
+    if __package__:
+        from .registry_compat import load_workspace
+    else:
+        from registry_compat import load_workspace
     root = Path(repo).resolve()
     try:
         return load_workspace(root)
