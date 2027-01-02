@@ -57,3 +57,31 @@ proof文件新增精确broken_head：
 5. 完整Actions全部通过后，才将SESSION-3566标记验收完成，并恢复《口鉴撮要歌》前十页结构细化与文献实体对照。
 
 正式last_completed_work_unit仍为SESSION-2523、正式NEXT SESSION-2524、189 OPEN/P0=1、第三书门禁及生产排盘软件冻结均不变。本SESSION只完善历史修复证明，不引入术理结论或生产算法变化。
+
+
+## 六、端到端测试夹具的前驱链一致性修正
+
+本轮进一步检查测试夹具，发现模拟 introduced_by 提交时，manifest.chain_tip 仍是合法 penultimate_tip，而损坏末端delta的previous_chain被设为全f值。这样测试无法满足生产证明中的约束“introduced_by manifest.chain_tip == old_terminal_previous_chain”，即使生产证明字段和代码正确，夹具仍会失败。
+
+已修正 tests/test_registry_transition.py：
+- 先生成有效的前缀delta，保留其独立重算值 penultimate_tip；
+- 将introduced提交的manifest chain_tip明确设为故障链头（测试用全f值），模拟第267次写入错误；
+- downstream/broken提交追加previous_chain指向该故障链头的末端delta；
+- 修复后的末端delta previous_chain回指penultimate_tip；
+- 保持相邻base已修复场景及历史证明检查。
+
+最新测试代码Blob：15215d0e149248cc314aa0f63d1facd62465255a。
+对应Actions run 53288918527仍为queued，五个job均未分配runner；尚未取得测试执行结果。
+
+## 七、当前验收边界与下一工作包
+
+本轮完成的是静态逻辑审查和测试夹具一致性修正，不等于实际执行测试。proof-gated repair尚未获得CI验收。
+
+下一工作包 SESSION-3568：
+1. 等待run 53288918527的runner；若仍queued，记录平台排队状态，不制造无意义提交。
+2. runner启动后，首先检查foundation-records的Validate foundation、registry consumer audit、双运行时回放、R2/R3回执、R3历史转换和新增端到端测试。
+3. 特别确认历史转换回执含historical_repair，并绑定broken_head=df62a892268e3aebfc0b1071cedb38368964fa09、introduced_by=1b362ebf7b86b817d483562d544855b27e52ae49、downstream_append_by=df62a892268e3aebfc0b1071cedb38368964fa09。
+4. 全部基础步骤通过后再验收其他桌面与排盘测试。任何失败均按日志修复，不更改历史来源行、不放宽链校验。
+5. 完整Actions成功后恢复《口鉴撮要歌》前十页结构细化与文献实体对照。
+
+正式历史last_completed_work_unit仍为SESSION-2523，正式NEXT SESSION-2524、189 OPEN/P0=1、第三书门禁及生产排盘软件冻结不变。
