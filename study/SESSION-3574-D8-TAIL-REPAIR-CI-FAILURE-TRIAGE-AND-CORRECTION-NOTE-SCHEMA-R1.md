@@ -31,3 +31,12 @@ Windows Runtime Parity同样在该字段检查处失败。新multi-tail端到端
 检查新Actions的foundation-records和windows-runtime-parity日志。若失败，按首个真实错误修正，不放宽SHA-256、previous_chain、来源字段或旧对象保留门禁。基础门禁通过后继续验收排盘及桌面测试；完整通过后恢复《口鉴撮要歌》文本谱系研究。
 
 正式历史last_completed_work_unit仍为SESSION-2523；正式NEXT SESSION-2524；189 OPEN/P0=1；第三书门禁、案例预注册、共同研习/独立复读和生产排盘软件冻结不变。
+
+
+## 七、同批见证注册顺序的补充修正
+
+最新Actions run 53298460146显示，前述非变更型解释校正分支已识别正确，但在第266项delta上仍拒绝basis：其见证DLR-WIT-8180与校正记录同处一个delta。apply()先遍历corrections，再把该delta的external_witnesses追加到累计registry，因此只查询此前累计见证会产生错误拒绝。
+
+已修正basis校验：可用见证集合为“此前已登记见证 + 当前delta同时追加的external_witnesses ID”；校正记录仍必须至少引用其中一个真实见证ID。delta结束时原有row()/validate()继续验证新见证行结构及来源关联。测试同步改为校正basis引用同一delta新增的new-witness，并保留缺少见证ID时必须拒绝的反例。
+
+该修正只调整同一原子delta内部的校验时序，不改变delta内容、来源数据或校正的非变更语义。

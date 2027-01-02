@@ -46,18 +46,19 @@ class TransitionTests(unittest.TestCase):
             'field': 'ISBN',
             'previous_interpretation': '旧解释',
             'revised_interpretation': '修订后的审慎解释',
-            'basis': ['legacy-X', 'SESSION-3559 §三']
+            'basis': ['new-witness', 'SESSION-3559 §三']
         }
         delta = {
             'previous_chain': '0' * 64,
             'updated_on': '2026-12-21',
             'entries': [],
-            'external_witnesses': [],
+            'external_witnesses': [dict(self.reg['external_witnesses'][0], id='new-witness')],
             'corrections': [note]
         }
         apply(reg, delta)
         self.assertEqual(reg['entries'][0], original)
         self.assertEqual(reg['external_witnesses'][0]['id'], 'legacy-X')
+        self.assertEqual(reg['external_witnesses'][1]['id'], 'new-witness')
         bad = dict(delta, corrections=[dict(note, basis=['SESSION-3559 §三'])])
         with self.assertRaisesRegex(ValueError, 'witness basis'):
             apply(json.loads(json.dumps(self.reg)), bad)

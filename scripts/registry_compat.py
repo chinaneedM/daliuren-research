@@ -112,7 +112,7 @@ def apply(reg, delta):
                     or not isinstance(c['basis'], list) or not c['basis']
                     or not all(isinstance(x, str) and x.strip() for x in c['basis'])):
                 raise ValueError('invalid non-mutating scholarly correction note')
-            witness_ids = {x['id'] for x in reg['external_witnesses']}
+            witness_ids = {x['id'] for x in reg['external_witnesses']} | {x.get('id') for x in delta['external_witnesses'] if isinstance(x, dict)}
             if not any(x in witness_ids for x in c['basis']):
                 raise ValueError('scholarly correction note lacks registered witness basis')
             continue
