@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "state_version": "0.7.009",
+  "state_version": "0.7.010",
   "last_updated_date": "2027-01-02",
   "project": "大六壬·共同研习、历史考据与软件构建",
   "repository": "chinaneedM/daliuren-research",
@@ -3648,9 +3648,9 @@
     "checkpoint_is_not_turn_end": true,
     "fixed_minutes_or_unit_quota": false,
     "research_navigation": {
-      "latest_verified_record": "study/SESSION-3568-D8-TERMINAL-OBJECT-PRESERVATION-GATE-AND-CI-QUEUE-RECHECK-R1.md",
-      "navigation_source": "SESSION-3568 §§一至四",
-      "next_work_package": "SESSION-3569：核对最新HEAD和Actions运行记录，确定9b0c32b之后是否有实际push run；若runner启动，优先检查foundation-records失败步骤及日志；若仍queued，记录状态并避免空提交。若测试失败，按具体失败修正验证器或夹具，保留旧对象和链规则。若基础门禁通过，核对Python/Node独立回放、R2/R3回执、历史转换证明、档案/位置索引及确定性排盘测试。完整Actions通过后结束来源台账治理阻断，恢复《口鉴撮要歌》前十页结构细化及《口鉴撮要歌》《口鉴奥旨》《六壬口鉴》篇章级对照。正式last_completed_work_unit仍为 SESSION-2523，正式 NEXT SESSION-2524、189 OPEN及P0 DLR-OPEN-0001保持不变；第三书、案例预注册、共同研习/独立复读及软件冻结门禁不变。"
+      "latest_verified_record": "study/SESSION-3570-D8-CI-QUEUE-THROTTLING-AND-VERIFICATION-RUN-COALESCING-R1.md",
+      "navigation_source": "SESSION-3570 §§一至五",
+      "next_work_package": "SESSION-3571：在concurrency配置生效后，检查最新HEAD触发的唯一工作流是否替换此前同分支待执行run，并观察旧的无并发控制queued/in_progress运行自然收敛。不要再连续推送提交；优先等待当前最新run分配runner。runner启动后核验foundation-records、proof-gated修复历史回执、Python/Node双运行时、R2/R3、排盘测试和桌面作业。若失败按日志修复，保持来源对象/记录不变。完整Actions通过后恢复《口鉴撮要歌》前十页结构细化与文献实体对照。正式last_completed_work_unit仍为 SESSION-2523，正式 NEXT SESSION-2524、189 OPEN及P0 DLR-OPEN-0001保持不变；第三书、案例预注册、共同研习/独立复读及软件冻结门禁不变。"
     },
     "quality_scope": "RESEARCH_EVIDENCE_AND_SOFTWARE_FREEZE_UNCHANGED",
     "verification_scope": "PROTOCOL_DEPLOYMENT_ONLY_LONG_TURN_STABILITY_REQUIRES_OBSERVATION"
