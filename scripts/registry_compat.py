@@ -105,7 +105,7 @@ def apply(reg, delta):
         if set(c) == {'id', 'target_source', 'field', 'previous_interpretation', 'revised_interpretation', 'basis'}:
             if (not isinstance(c['id'], str) or not re.fullmatch(r'DLR-COR-[0-9]{4}-[0-9]{2}', c['id'])
                     or not isinstance(c['target_source'], str)
-                    or c['target_source'] not in positions['entries']
+                    or c['target_source'] not in (set(positions['entries']) | {x.get('id') for x in delta['entries'] if isinstance(x, dict)})
                     or not isinstance(c['field'], str) or not c['field'].strip()
                     or not isinstance(c['previous_interpretation'], str) or not c['previous_interpretation'].strip()
                     or not isinstance(c['revised_interpretation'], str) or not c['revised_interpretation'].strip()

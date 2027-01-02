@@ -42,7 +42,7 @@ class TransitionTests(unittest.TestCase):
         original = json.loads(json.dumps(reg['entries'][0]))
         note = {
             'id': 'DLR-COR-3559-01',
-            'target_source': 's',
+            'target_source': 'new-source',
             'field': 'ISBN',
             'previous_interpretation': '旧解释',
             'revised_interpretation': '修订后的审慎解释',
@@ -51,7 +51,7 @@ class TransitionTests(unittest.TestCase):
         delta = {
             'previous_chain': '0' * 64,
             'updated_on': '2026-12-21',
-            'entries': [],
+            'entries': [dict(self.reg['entries'][0], id='new-source')],
             'external_witnesses': [dict(self.reg['external_witnesses'][0], id='new-witness')],
             'corrections': [note]
         }

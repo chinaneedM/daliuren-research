@@ -40,3 +40,8 @@ Windows Runtime Parity同样在该字段检查处失败。新multi-tail端到端
 已修正basis校验：可用见证集合为“此前已登记见证 + 当前delta同时追加的external_witnesses ID”；校正记录仍必须至少引用其中一个真实见证ID。delta结束时原有row()/validate()继续验证新见证行结构及来源关联。测试同步改为校正basis引用同一delta新增的new-witness，并保留缺少见证ID时必须拒绝的反例。
 
 该修正只调整同一原子delta内部的校验时序，不改变delta内容、来源数据或校正的非变更语义。
+
+
+## 八、同批新增来源与见证的引用顺序
+
+最新run 53298657339的精确错误进一步显示，DLR-COR校正记录的target_source也可能与basis见证一样，在同一delta中首次登记。apply()在corrections阶段执行时，累计registry尚未追加该delta的entries。因此target_source验证现调整为“此前累计source ID + 当前delta entries中的source ID”；basis验证为“此前累计witness ID + 当前delta external_witnesses中的witness ID”。同一delta末尾仍执行原有row与validate完整结构校验。测试现以同一delta新增source和witness作为校正目标与证据，另保留无witness basis的拒绝反例。

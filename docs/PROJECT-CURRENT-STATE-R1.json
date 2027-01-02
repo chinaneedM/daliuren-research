@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "state_version": "0.7.015",
+  "state_version": "0.7.016",
   "last_updated_date": "2027-01-02",
   "project": "大六壬·共同研习、历史考据与软件构建",
   "repository": "chinaneedM/daliuren-research",
@@ -3649,8 +3649,8 @@
     "fixed_minutes_or_unit_quota": false,
     "research_navigation": {
       "latest_verified_record": "study/SESSION-3574-D8-TAIL-REPAIR-CI-FAILURE-TRIAGE-AND-CORRECTION-NOTE-SCHEMA-R1.md",
-      "navigation_source": "SESSION-3574 §§一至七",
-      "next_work_package": "SESSION-3575：重新验收最新HEAD的Actions。前次失败的直接根因是第266、268项含有非变更型学术解释校正记录，其basis见证与该delta同时追加，apply先处理corrections后追加witnesses，故须将同批external_witness IDs纳入basis可用集合；不得只查此前累计witness。另核对multi-tail test的ls-tree TAB/NUL regex已修正。最新验证须通过foundation load_workspace、proof-gated tail repair fixture、registry consumer audit、Python/Node parity及R2/R3历史回执。失败按日志修复，不修改来源行或旧对象。基础门禁通过后继续排盘及桌面验收；全部通过后恢复《口鉴撮要歌》文本谱系研究。正式历史last_completed_work_unit仍为 SESSION-2523，正式 NEXT SESSION-2524、189 OPEN及P0 DLR-OPEN-0001保持不变；第三书、案例预注册、共同研习/独立复读及生产排盘软件冻结门禁不变。"
+      "navigation_source": "SESSION-3574 §§一至八",
+      "next_work_package": "SESSION-3575：重新验收最新HEAD。最新Actions 53298657339在Validate foundation中进一步揭示非变更型解释校正可能同时引用同一delta中新追加的source和witness；registry_compat已修正为允许target_source来自累计source或当前delta entries，basis至少命中累计witness或当前delta external_witnesses。测试改为同批新增source和witness均被引用，且缺失witness时拒绝。继续检查最新Actions：Validate foundation、multi-delta-tail fixture、registry consumer audit、Python/Node双运行时及R2/R3历史回执。若失败按精确日志修复，不改来源数据、不放宽哈希/链校验。全部基础门禁通过后再验收排盘及桌面测试；完整通过后恢复《口鉴撮要歌》文本谱系研究。正式历史last_completed_work_unit仍为 SESSION-2523，正式 NEXT SESSION-2524、189 OPEN及P0 DLR-OPEN-0001保持不变；第三书、案例预注册、共同研习/独立复读及生产排盘软件冻结门禁不变。"
     },
     "quality_scope": "RESEARCH_EVIDENCE_AND_SOFTWARE_FREEZE_UNCHANGED",
     "verification_scope": "PROTOCOL_DEPLOYMENT_ONLY_LONG_TURN_STABILITY_REQUIRES_OBSERVATION"
