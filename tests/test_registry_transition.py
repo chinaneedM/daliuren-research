@@ -103,12 +103,12 @@ class TransitionTests(unittest.TestCase):
         old = self.commit()
         broken_blob = self.git('ls-tree', '-z', old, '--', REGISTRY)
         import re, hashlib
-        match = re.fullmatch(rb'100644 blob ([0-9a-f]{40})\\t([^\\x00]+)\\x00', broken_blob)
+        match = re.fullmatch(rb'100644 blob ([0-9a-f]{40})\t([^\x00]+)\x00', broken_blob)
         self.assertIsNotNone(match)
         corrected = dict(bad, previous_chain=penultimate_tip)
         corrected_ref = self.put(enc(corrected))
         m['deltas'][-1] = corrected_ref
-        m['chain_tip'] = digest(f"DLR-REGISTRY-R2\\n{penultimate_tip}\\n{corrected_ref['sha256']}\\n".encode())
+        m['chain_tip'] = digest(f"DLR-REGISTRY-R2\n{penultimate_tip}\n{corrected_ref['sha256']}\n".encode())
         self.write(REGISTRY, enc(m))
         proof = {
             'schema': 'DALIUREN-REGISTRY-TERMINAL-REPAIR-R1',
@@ -123,7 +123,7 @@ class TransitionTests(unittest.TestCase):
             'old_terminal_sha256': bad_ref['sha256'],
             'old_terminal_bytes': bad_ref['bytes'],
             'old_terminal_previous_chain': 'f' * 64,
-            'old_terminal_replayed_tip': digest(f"DLR-REGISTRY-R2\\n{'f' * 64}\\n{bad_ref['sha256']}\\n".encode()),
+            'old_terminal_replayed_tip': digest(f"DLR-REGISTRY-R2\n{'f' * 64}\n{bad_ref['sha256']}\n".encode()),
             'new_terminal_sha256': corrected_ref['sha256'],
             'new_terminal_bytes': corrected_ref['bytes'],
             'new_terminal_previous_chain': penultimate_tip,
