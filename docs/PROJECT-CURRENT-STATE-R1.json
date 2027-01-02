@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "state_version": "0.7.005",
+  "state_version": "0.7.006",
   "last_updated_date": "2027-01-02",
   "project": "大六壬·共同研习、历史考据与软件构建",
   "repository": "chinaneedM/daliuren-research",
@@ -3648,9 +3648,9 @@
     "checkpoint_is_not_turn_end": true,
     "fixed_minutes_or_unit_quota": false,
     "research_navigation": {
-      "latest_verified_record": "study/SESSION-3565-D8-SOURCE-REGISTRY-DELTA-CHAIN-FAILURE-ISOLATION-R1.md",
-      "navigation_source": "SESSION-3565 §§一至五",
-      "next_work_package": "SESSION-3566：在不改动权威来源数据的前提下，定向追查第267个delta的生成提交、实际写入工具、提交前manifest与Actions历史；确认chain_tip错误是生成器计算、并发写入、旧HEAD覆盖还是对象引用/链头混淆。取得确切根因后，制定独立的恢复方案和最小复现测试；若无安全且符合迁移契约的修复路径，保持失败状态并暂停新来源增量写入。只有基础门禁恢复后，才恢复SESSION-3565原计划的《口鉴撮要歌》前十页结构细化与文献实体对照。正式last_completed_work_unit仍为 SESSION-2523，正式 NEXT SESSION-2524、189 OPEN及P0 DLR-OPEN-0001保持不变；第三书、案例预注册、共同研习/独立复读及软件冻结门禁不变。"
+      "latest_verified_record": "study/SESSION-3566-D8-SOURCE-REGISTRY-TERMINAL-CHAIN-REPAIR-CANDIDATE-R1.md",
+      "navigation_source": "SESSION-3566 §§一至五",
+      "next_work_package": "SESSION-3567：定向验收SESSION-3566的proof-gated终端delta修复。检查Actions run 53287508045及后续最新HEAD运行；优先验证foundation-records中的工作树回放、registry_transition.py独立双运行时、terminal repair端到端夹具、R2/R3固定HEAD回执和历史转换。若失败，读取精确日志并修复验证代码/测试，不改动来源数据；若全部通过，再验收其余桌面/排盘测试和完整Actions。通过后恢复SESSION-3565原计划的《口鉴撮要歌》前十页结构细化与文献实体对照。正式last_completed_work_unit仍为 SESSION-2523，正式 NEXT SESSION-2524、189 OPEN及P0 DLR-OPEN-0001保持不变；第三书、案例预注册、共同研习/独立复读及软件冻结门禁不变。"
     },
     "quality_scope": "RESEARCH_EVIDENCE_AND_SOFTWARE_FREEZE_UNCHANGED",
     "verification_scope": "PROTOCOL_DEPLOYMENT_ONLY_LONG_TURN_STABILITY_REQUIRES_OBSERVATION"
