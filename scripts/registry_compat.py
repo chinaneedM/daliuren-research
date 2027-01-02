@@ -99,6 +99,23 @@ def apply(reg, delta):
                     or not all(isinstance(c[k], str) and c[k].strip() for k in ('reason', 'corrected_claim', 'evidence_locator', 'effect'))):
                 raise ValueError('invalid legacy non-mutating analysis note')
             continue
+        # Explicit non-mutating scholarly interpretation notes. These preserve
+        # an earlier claim for audit while recording a narrower/revised reading;
+        # they do not alter the source row itself.
+        if set(c) == {'id', 'target_source', 'field', 'previous_interpretation', 'revised_interpretation', 'basis'}:
+            if (not isinstance(c['id'], str) or not re.fullmatch(r'DLR-COR-[0-9]{4}-[0-9]{2}', c['id'])
+                    or not isinstance(c['target_source'], str)
+                    or c['target_source'] not in positions['entries']
+                    or not isinstance(c['field'], str) or not c['field'].strip()
+                    or not isinstance(c['previous_interpretation'], str) or not c['previous_interpretation'].strip()
+                    or not isinstance(c['revised_interpretation'], str) or not c['revised_interpretation'].strip()
+                    or not isinstance(c['basis'], list) or not c['basis']
+                    or not all(isinstance(x, str) and x.strip() for x in c['basis'])):
+                raise ValueError('invalid non-mutating scholarly correction note')
+            witness_ids = {x['id'] for x in reg['external_witnesses']}
+            if not any(x in witness_ids for x in c['basis']):
+                raise ValueError('scholarly correction note lacks registered witness basis')
+            continue
         fields(c, 'table id before after reason evidence')
         t, k = c['table'], c['id']
         if t not in TABLES or not isinstance(k, str) or k not in positions[t] or (t, k) in touched:

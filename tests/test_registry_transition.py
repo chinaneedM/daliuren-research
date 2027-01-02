@@ -36,6 +36,32 @@ class TransitionTests(unittest.TestCase):
     def delta(self,m,id='new'):
         d=dict(previous_chain=m['chain_tip'],updated_on='2026-12-21',entries=[],external_witnesses=[dict(self.reg['external_witnesses'][0],id=id)],corrections=[])
         a=self.put(enc(d));m['deltas'].append(a);m['chain_tip']=digest(f"DLR-REGISTRY-R2\n{m['chain_tip']}\n{a['sha256']}\n".encode());self.write(REGISTRY,enc(m))
+    def test_non_mutating_scholarly_correction_note(self):
+        from scripts.registry_compat import apply
+        reg = json.loads(json.dumps(self.reg))
+        original = json.loads(json.dumps(reg['entries'][0]))
+        note = {
+            'id': 'DLR-COR-3559-01',
+            'target_source': 's',
+            'field': 'ISBN',
+            'previous_interpretation': '旧解释',
+            'revised_interpretation': '修订后的审慎解释',
+            'basis': ['legacy-X', 'SESSION-3559 §三']
+        }
+        delta = {
+            'previous_chain': '0' * 64,
+            'updated_on': '2026-12-21',
+            'entries': [],
+            'external_witnesses': [],
+            'corrections': [note]
+        }
+        apply(reg, delta)
+        self.assertEqual(reg['entries'][0], original)
+        self.assertEqual(reg['external_witnesses'][0]['id'], 'legacy-X')
+        bad = dict(delta, corrections=[dict(note, basis=['SESSION-3559 §三'])])
+        with self.assertRaisesRegex(ValueError, 'witness basis'):
+            apply(json.loads(json.dumps(self.reg)), bad)
+
     def test_legacy_unchanged(self):
         self.assertEqual(transition(self.root,self.old,self.commit())['kind'],'LEGACY_UNCHANGED')
     def test_legacy_append(self):
@@ -173,7 +199,7 @@ class TransitionTests(unittest.TestCase):
         old_chain_tip = m['chain_tip']
         old_head = self.commit()
         tree_line = self.git('ls-tree', '-z', old_head, '--', REGISTRY)
-        match = re.fullmatch(rb'100644 blob ([0-9a-f]{40})\\t([^\\x00]+)\\x00', tree_line)
+        match = re.fullmatch(rb'100644 blob ([0-9a-f]{40})\t([^\x00]+)\x00', tree_line)
         self.assertIsNotNone(match)
         old_manifest_blob = match[1].decode()
 
