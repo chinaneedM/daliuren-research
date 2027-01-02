@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "state_version": "0.7.039",
+  "state_version": "0.7.040",
   "last_updated_date": "2027-01-03",
   "project": "大六壬·共同研习、历史考据与软件构建",
   "repository": "chinaneedM/daliuren-research",
@@ -3446,7 +3446,8 @@
     "study/SESSION-3627-D8-TIANYIGE-CATALOGUE-COUNT-AND-RANGE-RECONCILIATION-R1.md",
     "study/SESSION-3628-D8-TIANYIGE-COUNT-CORRECTION-ARCHIVE-AND-IMAGE-ACCESS-AUDIT-R1.md",
     "study/SESSION-3629-D8-TIANYIGE-2017-CATALOGUE-INTERNAL-COUNT-CONFLICT-AND-OPEN-PLATFORM-RECHECK-R1.md",
-    "study/SESSION-3630-D8-TIANYIGE-PREFACE-COUNT-CONFIRMATION-AND-PAGE4-5-IMAGE-RECHECK-R1.md"
+    "study/SESSION-3630-D8-TIANYIGE-PREFACE-COUNT-CONFIRMATION-AND-PAGE4-5-IMAGE-RECHECK-R1.md",
+    "study/SESSION-3631-D8-NLC-CATALOGUE-DATABASE-ACCESS-AND-PREFACE-COUNT-CRITICAL-REVIEW-R1.md"
   ],
   "pending_issue_ids": [
     "DLR-OPEN-0001",
@@ -3660,9 +3661,9 @@
     "checkpoint_is_not_turn_end": true,
     "fixed_minutes_or_unit_quota": false,
     "research_navigation": {
-      "latest_verified_record": "study/SESSION-3630-D8-TIANYIGE-PREFACE-COUNT-CONFIRMATION-AND-PAGE4-5-IMAGE-RECHECK-R1.md",
-      "navigation_source": "SESSION-3630 §§一至五",
-      "next_work_package": "SESSION-3631：继续取得ISBN 978-7-5013-6152-6对应的2017纸本目录或TXT附件，核对前言18163、出版社商品简介18142及编号分界10448/10390，并取得普查号330000-1705-0004657/0004669逐条原始著录。当前最有力的网页文本证据是出版社同页前言与国家古籍保护中心前言均明确18163，18142仅见出版社商品简介摘要，暂列摘要字段疑似误植但未作纸本勘误。2019网页原文1816、2022 PDF原文18161继续分层。继续天一阁官方平台SearchPage可访问性核查；善2324 PDF第3/4页缩略图已重新成功读取，第5页导航成功但缩略图仍Internal Error，不得记为已目验。继续善2323第4页以后及两馆藏共同篇章/同叶定位，之后再作版本学对照；继续CADAL02114705第33页以后王鸣鹤自序末署。正式last_completed_work_unit仍为SESSION-2523，正式NEXT仍为SESSION-2524，189 OPEN/P0 DLR-OPEN-0001、第三书门禁、案例预注册、共同研习/独立复读及生产排盘软件冻结不变。"
+      "latest_verified_record": "study/SESSION-3631-D8-NLC-CATALOGUE-DATABASE-ACCESS-AND-PREFACE-COUNT-CRITICAL-REVIEW-R1.md",
+      "navigation_source": "SESSION-3631 §§一至六",
+      "next_work_package": "SESSION-3632：继续尝试国家古籍普查登记基本数据库馆外用户入口，实际按330000-1705-0004657与0004669检索，取得索书号、题名、著者、版本、册数、存缺卷、收藏单位字段；当前web工具只能打开数据库外层页面，尚未提交查询。若交互应用不可操作，记录准确限制，尝试官方读者云门户或联系国家古籍保护中心，不猜测API。继续寻找ISBN 978-7-5013-6152-6的2017出版社TXT/目录附件或纸本；核实出版社同页商品简介18142、前言18163及编号边界差异，保留前言自承书目可能存在欠缺和谬误这一限制。核对湖南大学OPAC书目详情及“含光盘”字段是否与目录附件有关，未证前不推断随书光盘内容。继续天一阁善2324 PDF第5页影像读取、善2323第4页以后及两套共同篇章定位；继续CADAL02114705第33页以后自序末署。正式last_completed_work_unit仍为SESSION-2523，正式NEXT仍为SESSION-2524，189 OPEN/P0 DLR-OPEN-0001、第三书门禁、案例预注册、共同研习/独立复读及生产排盘软件冻结不变。"
     },
     "quality_scope": "RESEARCH_EVIDENCE_AND_SOFTWARE_FREEZE_UNCHANGED",
     "verification_scope": "PROTOCOL_DEPLOYMENT_ONLY_LONG_TURN_STABILITY_REQUIRES_OBSERVATION"
