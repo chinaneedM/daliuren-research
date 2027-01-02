@@ -95,7 +95,7 @@ Commons文件页的qian Yin（钤印）字段明确记录：
 
 ### 善2324
 - Commons文件页及馆藏字段（含“方阴文卷二首叶”）：https://commons.wikimedia.org/wiki/File:Tianyige-330000-1705-0004657_登壇必究四十卷_明王鳴鶴編輯_明袁世忠校正_明奚汝嘉_鐘伏武仝校_明萬曆刻本.pdf
-- PDF第1页960px图像：https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Tianyige-330000-1705-0004657_%E7%99%BB%E5%A3%87%E5%BF%85%E7%A9%B6%E5%9B%9B%E5%8D%81%E5%8D%B7_%E6%98%8E%E7%8E%8B%E9%B3%B4%E9%B6%B4%E7%B7%A8%E8%BC%AF_%E6%98%8E%E8%A2%81%E4%B8%96%E5%BF%A0%E6%A0%A1%E6%AD%A3_%E6%98%8E%E5%A5%9A%E6%B1%9D%E5%98%89_%E9%90%98%E4%BC%8F%E6%AD%A6%E4%BB%9D%E6%A0%A1_%E6%98%8E%E8%90%AC%E6%9B%86%E5%88%BB%E6%9C%AC.pdf/page1-960px-Tianyige-330000-1705-0004657_%E7%99%BB%E5%A3%87%E5%BF%85%E7%A9%B6%E5%9B%9B%E5%8D%81%E5%8D%B7_%E6%98%8E%E7%8E%8B%E9%B3%B4%E鶴編輯_%E明袁世忠校正_%E明奚汝嘉_鐘伏武仝校_明萬曆刻本.pdf.jpg
+- PDF第1–4页960px图像：从上述Commons文件页使用逐页导航读取；图像页序依次为page1至page4。
 - PDF第2页960px图像：Commons文件页逐页导航，page=2。
 - PDF第3页960px图像：Commons文件页逐页导航，page=3。
 - PDF第4页960px图像：Commons文件页逐页导航，page=4。
