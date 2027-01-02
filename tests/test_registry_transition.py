@@ -93,6 +93,7 @@ class TransitionTests(unittest.TestCase):
         anchor = self.commit()
         self.delta(m, 'w1')
         penultimate_tip = m['chain_tip']
+        introduced = self.commit()
         bad = dict(previous_chain='f' * 64, updated_on='2026-01-02',
                    entries=[], external_witnesses=[dict(self.reg['external_witnesses'][0], id='w2')],
                    corrections=[])
@@ -129,8 +130,8 @@ class TransitionTests(unittest.TestCase):
             'new_terminal_bytes': corrected_ref['bytes'],
             'new_terminal_previous_chain': penultimate_tip,
             'new_chain_tip': m['chain_tip'],
-            'introduced_by': 'fixture',
-            'downstream_append_by': 'fixture'
+            'introduced_by': introduced,
+            'downstream_append_by': old
         }
         self.write(REPAIR_PROOF, enc(proof))
         repaired = self.commit()
