@@ -10,11 +10,13 @@ from pathlib import Path
 
 if __package__:
     from .context_location_ref_r3 import load_location, load_pinned_location
-    from .registry_compat import load_workspace, load_pinned
+    from .registry_compat import load_pinned
+    from .registry_transition import load_workspace_verified
     from .recovery_receipt_transport import encode_receipt
 else:
     from context_location_ref_r3 import load_location, load_pinned_location
-    from registry_compat import load_workspace, load_pinned
+    from registry_compat import load_pinned
+    from registry_transition import load_workspace_verified
     from recovery_receipt_transport import encode_receipt
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -79,7 +81,7 @@ def verify():
     assert not missing, "Missing files: " + repr(missing)
     state = load(STATE)
     load_location(state["current_study_location"], lambda path: (ROOT / path).read_bytes())
-    sources = load_workspace(ROOT)
+    sources = load_workspace_verified(ROOT)
     issues = load(ISSUES)
     assert state["repository"] == "chinaneedM/daliuren-research"
     assert state["default_branch"] == "main"
