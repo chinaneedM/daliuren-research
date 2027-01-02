@@ -51,7 +51,7 @@ class CompatTests(unittest.TestCase):
                  entries=[], external_witnesses=[dict(self.reg['external_witnesses'][0], id='w2')],
                  corrections=[])
         ref = self.put(raw(d)); m['deltas'].append(ref)
-        m['chain_tip'] = digest(f"DLR-REGISTRY-R2\\n{d['previous_chain']}\\n{ref['sha256']}\\n".encode())
+        m['chain_tip'] = digest(f"DLR-REGISTRY-R2\n{d['previous_chain']}\n{ref['sha256']}\n".encode())
         # Historical writer bug: cumulative counts were placed in snapshot fields.
         m['snapshot']['source_count'] = 1
         m['snapshot']['witness_count'] = 2
