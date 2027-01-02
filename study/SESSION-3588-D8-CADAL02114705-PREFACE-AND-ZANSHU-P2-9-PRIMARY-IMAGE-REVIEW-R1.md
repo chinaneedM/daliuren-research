@@ -48,9 +48,7 @@ Wikimedia Commons《登壇必究》分类页列有两组不同的CADAL数字对�
   https://commons.wikimedia.org/wiki/Category:登壇必究
 - CADAL02114705首册文件页（198页、2000×3000、4.42MB、王鸣鹤辑、PD标记）：
   https://commons.wikimedia.org/wiki/File:CADAL02114705_登壇必究（一）.djvu
-- 页2图像：
-  https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/CADAL02114705_%E7%99%BB%E5%A3%87%E5%BF%85%E7%A9%B6%EF%BC%88%E4%B8%80%EF%BC%89.djvu/page2-1920px-CADAL02114705_%E7%99%BB%E5%A3%87%E必究%EF%BC%88%E4%B8%80%EF%BC%89.djvu.jpg
-- 页3–9通过同一Commons文件页的逐页导航取得；页4使用960px，页9使用1920px大图。
+- 页2–9图像：通过上述Commons文件页的逐页导航取得；页2、9使用1920px大图，页4使用960px，其他页使用500px预览。
 
 ## 六、下一步
 
